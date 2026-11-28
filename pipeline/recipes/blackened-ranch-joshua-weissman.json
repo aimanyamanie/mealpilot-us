@@ -1,0 +1,223 @@
+{
+  "slug": "blackened-ranch-joshua-weissman",
+  "market": "US",
+  "title": "Blackened-Spice Ranch",
+  "summary": "A herby buttermilk ranch on a mayo and crème fraîche base, spiked with blackening spices (smoked paprika, cayenne, onion and celery powder), fresh garlic and a little MSG.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Xo-DWTwumI8.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 21,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 5,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Fast Food Sauces But Better' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this video: https://www.joshuaweissman.com/recipes/popeyes-blackened-ranch-sauce-copycat-recipe (serves 30, prep 10 min, cook 5 min). Where they differ the video wins: dill 1 Tbsp in the video, 2 Tbsp on the page. From the written recipe: garlic, 3 cloves (the video gives no amount). MSG: he says about 1/4 tsp, 'maybe even' a second amount the captions garble (the page gives 1/4-1/2 tsp), then adds a little more after tasting, so we count the top of the range, 1/2 tsp (estimated). Servings: our estimate of 21 uses of 2 Tbsp (rule 14), from about 2 2/3 cups of ranch; the page's 30 is not used. Mayonnaise: he uses the homemade mayo made at the start of the video (see easy-mayonnaise-joshua-weissman); we enter it as the existing mayonnaise slug (USDA regular mayonnaise), which is close in fat and calories. Crème fraîche is the first-named option and is counted; sour cream is the alternative and is excluded (rule 9). Crème fraîche and celery powder have no close USDA record; see the proxies on the new slugs creme-fraiche and celery-powder. Salt and black pepper are to taste and not counted.",
+  "ingredients": [
+    {
+      "group": "Ranch",
+      "ingredient": "mayonnaise",
+      "text": "1 cup mayonnaise (homemade)",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup of mayo",
+      "t": 974.16
+    },
+    {
+      "group": "Ranch",
+      "ingredient": "creme-fraiche",
+      "text": "1/2 cup crème fraîche",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half a cup of creme fresh",
+      "t": 977.04
+    },
+    {
+      "group": "Ranch",
+      "ingredient": "sour-cream",
+      "text": "Or 1/2 cup sour cream, instead of the crème fraîche",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "is effectively sour cream",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 979.36
+    },
+    {
+      "group": "Ranch",
+      "ingredient": "dijon-mustard",
+      "text": "1 Tbsp Dijon mustard",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "tablespoon of dijon mustard",
+      "t": 982.24
+    },
+    {
+      "group": "Ranch",
+      "ingredient": "buttermilk",
+      "text": "1/2 cup buttermilk",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "of buttermilk",
+      "t": 984.16
+    },
+    {
+      "group": "Ranch",
+      "ingredient": "chives",
+      "text": "2 Tbsp chives, thinly sliced",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tbsps of thinly sliced chives",
+      "preparation": "thinly sliced",
+      "t": 984.16
+    },
+    {
+      "group": "Ranch",
+      "ingredient": "parsley",
+      "text": "1/4 cup parsley, finely chopped",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of finely chopped parsley",
+      "preparation": "finely chopped",
+      "t": 986.56
+    },
+    {
+      "group": "Ranch",
+      "ingredient": "dill-fresh",
+      "text": "1 Tbsp fresh dill, finely chopped",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of finely chopped dill",
+      "preparation": "finely chopped",
+      "t": 988.639
+    },
+    {
+      "group": "Blackened spices",
+      "ingredient": "paprika",
+      "text": "1 tsp smoked paprika",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 teaspoon of smoked paprika",
+      "t": 993.68
+    },
+    {
+      "group": "Blackened spices",
+      "ingredient": "onion-powder",
+      "text": "1/2 tsp onion powder",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of onion powder",
+      "t": 995.6
+    },
+    {
+      "group": "Blackened spices",
+      "ingredient": "cayenne",
+      "text": "3/4 tsp cayenne",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "3/4 of a teaspoon of cayenne",
+      "t": 1000.48
+    },
+    {
+      "group": "Blackened spices",
+      "ingredient": "celery-powder",
+      "text": "1/4 tsp celery powder",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/4 teaspoon of celery powder",
+      "t": 1003.68
+    },
+    {
+      "group": "Blackened spices",
+      "ingredient": "garlic",
+      "text": "3 cloves garlic, grated",
+      "quantity": 3,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "i want fresh garlic",
+      "preparation": "grated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/popeyes-blackened-ranch-sauce-copycat-recipe",
+      "amount_note": "No amount in the video ('instead of adding garlic powder, I want fresh garlic'); the written recipe gives 3 cloves garlic, grated.",
+      "t": 1007.759
+    },
+    {
+      "group": "Blackened spices",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little bit of salt to",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1012.88
+    },
+    {
+      "group": "Blackened spices",
+      "ingredient": "black-pepper",
+      "text": "Freshly cracked black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little fresh cracked black",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1014.88
+    },
+    {
+      "group": "Blackened spices",
+      "ingredient": "msg",
+      "text": "1/4-1/2 tsp MSG",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "msg. i'd add about a/4 teaspoon, maybe",
+      "amount_source": "our_estimate",
+      "amount_note": "He says about 1/4 tsp, 'maybe even' more (the captions garble the second figure; the written recipe gives 1/4-1/2 tsp), then adds a little more after tasting, so we count 1/2 tsp.",
+      "t": 1032.64
+    }
+  ],
+  "steps": [
+    {
+      "t": 974,
+      "text": "In a large bowl, combine the mayonnaise, crème fraîche (or sour cream), Dijon, buttermilk, chives, parsley and dill."
+    },
+    {
+      "t": 990,
+      "text": "Add the blackening spices: smoked paprika, onion powder, cayenne and celery powder, then the grated fresh garlic, a little salt and black pepper."
+    },
+    {
+      "t": 1016,
+      "text": "Whisk thoroughly, since the crème fraîche can resist mixing at first. Taste and adjust the salt."
+    },
+    {
+      "t": 1032,
+      "text": "Stir in the MSG, taste, add a touch more if you like, and mix until smooth."
+    }
+  ]
+}

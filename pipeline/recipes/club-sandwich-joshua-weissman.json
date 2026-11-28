@@ -1,0 +1,518 @@
+{
+  "slug": "club-sandwich-joshua-weissman",
+  "market": "US",
+  "title": "Turkey Club with Homemade Bread, Shawarma-Spiced Turkey and Mayo",
+  "summary": "A triple-decker turkey club built from scratch: homemade sandwich bread, roasted and thinly sliced shawarma-spiced turkey breast, garlicky homemade mayo, crisp bacon, tomato, lettuce and pepper jack.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/_tx6VaBC_Bc.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 90,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Ultimate Club Sandwich At Home' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it links this video): https://www.joshuaweissman.com/recipes/the-ultimate-club-sandwich-at-home-recipe (serves 8, prep 30 min, cook 1 hr 30 min). Servings: 8 (stated, written recipe); the video builds one sandwich from three slices of toast and says to multiply. Times stated from the page; the dough rises about 1 1/2 hours twice, and the roasted turkey must chill several hours, ideally overnight; none of that is in prep_minutes. He makes the bread, deli turkey and mayo from scratch in the video, so they are grouped lines here. Bread: the dough makes two loaves but 8 sandwiches use about 24 slices, so 75% of each dough ingredient is counted (our estimate; the arithmetic is in each line). Dusting flour and greasing oil are not counted. Turkey: the page gives 1-2 bone-in, skin-on breasts of about 2-3 lb; we enter the low end, 2 lb as bought (house rule 12 logic; the lead converts to edible weight). He says the skin can be kept or peeled; the slug is skin-on. All of the turkey is assumed to go into the 8 sandwiches. Spice rub: he says you will use about half and save the rest, so 50% is counted; the olive oil rub is counted in full. Mayo: all amounts stated in the video; the garlic is optional but added (house rule 11). It is spread on four surfaces per sandwich ('a lot of mayo') and counted in full; the optional extra 1/2 cup of oil is not added and not counted. From the written recipe: 1 lb bacon, 2 large tomatoes, 8 oz pepper jack, 1/4 cup milk for brushing. The bacon line uses raw cured bacon, so the fat that renders out onto the baking sheet is counted too and fat is overstated; the lead may want a cooked-bacon conversion. Lettuce: the page lists a head each of iceberg and green leaf, clearly more than goes on; we estimate 120 g of each. Tomato seasoning (1/4 tsp flaky salt, 2 tsp olive oil) is our estimate; black pepper to taste is not counted. Pepper jack is optional but he adds it, so it counts. Pepper jack uses USDA Monterey Jack as a proxy (see new_h6.csv).",
+  "ingredients": [
+    {
+      "group": "Sandwich bread (2 loaves; 75% counted)",
+      "ingredient": "water",
+      "text": "2 cups (480 g) lukewarm water",
+      "quantity": 360,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 cups or 480 g of lukewarm",
+      "amount_source": "our_estimate",
+      "amount_note": "480 g stated (both loaves). Two loaves are baked; 8 sandwiches x 3 slices = 24 slices, which we put at about 75% of the two 9-inch loaves (about 16 slices each, or about 40 g slices from roughly 1,330 g of bread). Our estimate. 480 g x 0.75 = 360 g.",
+      "t": 105.36
+    },
+    {
+      "group": "Sandwich bread (2 loaves; 75% counted)",
+      "ingredient": "yeast-instant",
+      "text": "14 g yeast",
+      "quantity": 10.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "14 grams of yeast",
+      "amount_source": "our_estimate",
+      "amount_note": "14 g stated (both loaves). Two loaves are baked; 8 sandwiches x 3 slices = 24 slices, which we put at about 75% of the two 9-inch loaves (about 16 slices each, or about 40 g slices from roughly 1,330 g of bread). Our estimate. 14 g x 0.75 = 10.5 g.",
+      "t": 108.24
+    },
+    {
+      "group": "Sandwich bread (2 loaves; 75% counted)",
+      "ingredient": "sugar",
+      "text": "1/3 cup (67 g) sugar",
+      "quantity": 50.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "67 grams of sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "67 g stated (both loaves). Two loaves are baked; 8 sandwiches x 3 slices = 24 slices, which we put at about 75% of the two 9-inch loaves (about 16 slices each, or about 40 g slices from roughly 1,330 g of bread). Our estimate. 67 g x 0.75 = 50.25 g.",
+      "t": 114.64
+    },
+    {
+      "group": "Sandwich bread (2 loaves; 75% counted)",
+      "ingredient": "salt",
+      "text": "2 1/2 tsp (12 g) salt",
+      "quantity": 9,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "12 g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "12 g stated (both loaves). Two loaves are baked; 8 sandwiches x 3 slices = 24 slices, which we put at about 75% of the two 9-inch loaves (about 16 slices each, or about 40 g slices from roughly 1,330 g of bread). Our estimate. 12 g x 0.75 = 9 g.",
+      "t": 126.799
+    },
+    {
+      "group": "Sandwich bread (2 loaves; 75% counted)",
+      "ingredient": "butter-unsalted",
+      "text": "3 1/2 Tbsp (47 g) softened unsalted butter",
+      "quantity": 35.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "47 grams of softened unsalted butter",
+      "amount_source": "our_estimate",
+      "amount_note": "47 g stated (both loaves). Two loaves are baked; 8 sandwiches x 3 slices = 24 slices, which we put at about 75% of the two 9-inch loaves (about 16 slices each, or about 40 g slices from roughly 1,330 g of bread). Our estimate. 47 g x 0.75 = 35.25 g.",
+      "t": 139.36
+    },
+    {
+      "group": "Sandwich bread (2 loaves; 75% counted)",
+      "ingredient": "bread-flour",
+      "text": "5 3/4 cups (862 g) bread flour",
+      "quantity": 646.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "862 gram of ... bread flour",
+      "amount_source": "our_estimate",
+      "amount_note": "862 g stated (both loaves). Two loaves are baked; 8 sandwiches x 3 slices = 24 slices, which we put at about 75% of the two 9-inch loaves (about 16 slices each, or about 40 g slices from roughly 1,330 g of bread). Our estimate. 862 g x 0.75 = 646.5 g.",
+      "t": 167.04
+    },
+    {
+      "group": "Sandwich bread (2 loaves; 75% counted)",
+      "ingredient": "milk-whole",
+      "text": "1/4 cup whole milk, to brush the loaves",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a little bit of whole milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-ultimate-club-sandwich-at-home-recipe",
+      "amount_note": "The video says a little whole milk, brushed on; the written recipe gives 1/4 cup (4 Tbsp). Two loaves are baked; 8 sandwiches x 3 slices = 24 slices, which we put at about 75% of the two 9-inch loaves (about 16 slices each, or about 40 g slices from roughly 1,330 g of bread). Our estimate. 4 x 0.75 = 3 Tbsp.",
+      "t": 331.199
+    },
+    {
+      "group": "Sandwich bread (2 loaves; 75% counted)",
+      "ingredient": "olive-oil",
+      "text": "Olive oil or baking spray, to grease the bowl and pans",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "grease this with olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "greasing; amount not stated",
+      "t": 210.239
+    },
+    {
+      "group": "Sandwich bread (2 loaves; 75% counted)",
+      "ingredient": "bread-flour",
+      "text": "Flour, for dusting while rolling",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "give it a light dusting with flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 255.04
+    },
+    {
+      "group": "Shawarma-spiced turkey",
+      "ingredient": "turkey-breast-bone-in",
+      "text": "1-2 skin-on, bone-in split turkey breasts (about 2-3 lb)",
+      "quantity": 726,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "turkey breast. the beauty of making your own",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-ultimate-club-sandwich-at-home-recipe",
+      "amount_note": "as bought, bone-in. The video gives no weight; the written recipe gives 1-2 breasts, about 2-3 lb (0.9-1.4 kg). We use the low end, 2 lb. As bought: 2 lb = 907 g with bone. Counted 726 g after 20% bone (USDA SR28 refuse for chicken breast, NDB 05057, as a proxy).",
+      "t": 367.6
+    },
+    {
+      "group": "Shawarma-spiced turkey",
+      "ingredient": "olive-oil",
+      "text": "1 1/2 Tbsp extra-virgin olive oil",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 and 1/2 tbsp of extra virgin",
+      "t": 402.08
+    },
+    {
+      "group": "Shawarma-spiced turkey",
+      "ingredient": "turmeric",
+      "text": "1 tsp ground turmeric",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "one teaspoon of turmeric",
+      "amount_source": "our_estimate",
+      "amount_note": "1 tsp stated (full mix). He says you will probably use only half of the spice mix and should save the rest, so 50% is counted (stated share, house rule 10).",
+      "t": 407.6
+    },
+    {
+      "group": "Shawarma-spiced turkey",
+      "ingredient": "cumin",
+      "text": "2 Tbsp ground cumin",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "two tablespoons of cumin",
+      "amount_source": "our_estimate",
+      "amount_note": "2 Tbsp stated (full mix). He says you will probably use only half of the spice mix and should save the rest, so 50% is counted (stated share, house rule 10).",
+      "t": 409.28
+    },
+    {
+      "group": "Shawarma-spiced turkey",
+      "ingredient": "kosher-salt",
+      "text": "1 1/2 Tbsp kosher salt",
+      "quantity": "2 1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "one and a half tablespoons of kosher salt",
+      "amount_source": "our_estimate",
+      "amount_note": "1 1/2 Tbsp (4 1/2 tsp) stated (full mix). He says you will probably use only half of the spice mix and should save the rest, so 50% is counted (stated share, house rule 10).",
+      "t": 411.12
+    },
+    {
+      "group": "Shawarma-spiced turkey",
+      "ingredient": "cayenne",
+      "text": "1/2 tsp cayenne",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "half a teaspoon of cayenne",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 tsp stated (full mix). He says you will probably use only half of the spice mix and should save the rest, so 50% is counted (stated share, house rule 10).",
+      "t": 412.4
+    },
+    {
+      "group": "Shawarma-spiced turkey",
+      "ingredient": "ginger-ground",
+      "text": "1/2 tsp ground (dried) ginger",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "half a teaspoon of dried ginger",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 tsp stated (full mix). He says you will probably use only half of the spice mix and should save the rest, so 50% is counted (stated share, house rule 10).",
+      "t": 414.24
+    },
+    {
+      "group": "Shawarma-spiced turkey",
+      "ingredient": "cinnamon",
+      "text": "1/2 tsp ground cinnamon",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "teaspoon of cinnamon",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 tsp stated (full mix). He says you will probably use only half of the spice mix and should save the rest, so 50% is counted (stated share, house rule 10).",
+      "t": 416.4
+    },
+    {
+      "group": "Shawarma-spiced turkey",
+      "ingredient": "paprika",
+      "text": "1 Tbsp smoked paprika",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "one tablespoon of smoked paprika",
+      "amount_source": "our_estimate",
+      "amount_note": "1 Tbsp (3 tsp) stated (full mix). He says you will probably use only half of the spice mix and should save the rest, so 50% is counted (stated share, house rule 10).",
+      "t": 416.4
+    },
+    {
+      "group": "Shawarma-spiced turkey",
+      "ingredient": "coriander",
+      "text": "1 tsp ground coriander",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "1 teaspoon of ground coriander",
+      "amount_source": "our_estimate",
+      "amount_note": "1 tsp stated (full mix). He says you will probably use only half of the spice mix and should save the rest, so 50% is counted (stated share, house rule 10).",
+      "t": 418.72
+    },
+    {
+      "group": "Mayonnaise",
+      "ingredient": "egg-yolk",
+      "text": "2 egg yolks (from 2 whole eggs)",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two whole eggs",
+      "preparation": "separated; whites not used",
+      "t": 571.68
+    },
+    {
+      "group": "Mayonnaise",
+      "ingredient": "water",
+      "text": "1 Tbsp water",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of water",
+      "t": 597.92
+    },
+    {
+      "group": "Mayonnaise",
+      "ingredient": "dijon-mustard",
+      "text": "1 1/2 Tbsp Dijon mustard",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 and 1/2 tbsp of dijon mustard",
+      "t": 599.92
+    },
+    {
+      "group": "Mayonnaise",
+      "ingredient": "sugar",
+      "text": "1/2 tsp sugar",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of sugar",
+      "t": 603.04
+    },
+    {
+      "group": "Mayonnaise",
+      "ingredient": "kosher-salt",
+      "text": "1 tsp kosher salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 tsp of kosher salt",
+      "t": 603.04
+    },
+    {
+      "group": "Mayonnaise",
+      "ingredient": "garlic",
+      "text": "2 cloves garlic, finely grated (optional)",
+      "quantity": 2,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "two cloves of garlic",
+      "preparation": "finely grated",
+      "t": 605.519
+    },
+    {
+      "group": "Mayonnaise",
+      "ingredient": "lemon-juice",
+      "text": "Juice of 1 lemon",
+      "quantity": 1,
+      "unit": "lemon",
+      "basis": "stated",
+      "evidence": "juice of one whole lemon",
+      "qualifier": "yields",
+      "t": 617.6
+    },
+    {
+      "group": "Mayonnaise",
+      "ingredient": "canola-oil",
+      "text": "1 cup neutral oil (canola, vegetable or avocado; not olive oil)",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup of a neutral",
+      "t": 621.44
+    },
+    {
+      "group": "Mayonnaise",
+      "ingredient": "canola-oil",
+      "text": "Up to 1/2 cup more oil, for a thicker mayo",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "another 1/2 cup of oil",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 658.88
+    },
+    {
+      "group": "Bacon, toppings and assembly",
+      "ingredient": "bacon-cooked",
+      "text": "1 lb thick-cut smoky bacon, oven-baked until crisp",
+      "quantity": 131,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "take bacon",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-ultimate-club-sandwich-at-home-recipe",
+      "amount_note": "No amount in the video; the written recipe gives 1 lb (454 g) thick-cut bacon. Raw weight; the rendered fat stays on the baking sheet (see notes). 1 lb thick-cut smoky bacon as bought = 454 g raw; baked crisp and drained, so counted as cooked bacon: 131 g, from USDA's slice weights (raw slice 28 g, FDC 168277; cooked slice 8.1 g, FDC 167914).",
+      "t": 674.16
+    },
+    {
+      "group": "Bacon, toppings and assembly",
+      "ingredient": "tomato",
+      "text": "2 large red heirloom tomatoes, thinly sliced",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "thinly slice your tomato",
+      "preparation": "sliced 1/4 inch thick",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-ultimate-club-sandwich-at-home-recipe",
+      "amount_note": "No amount in the video; the written recipe gives 2 large red heirloom tomatoes.",
+      "t": 695.519
+    },
+    {
+      "group": "Bacon, toppings and assembly",
+      "ingredient": "salt",
+      "text": "Flaky salt, for the tomatoes",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "flaky salt",
+      "amount_note": "'A little bit of flaky salt' stated; 1/4 tsp for two tomatoes is our estimate.",
+      "t": 698.399
+    },
+    {
+      "group": "Bacon, toppings and assembly",
+      "ingredient": "black-pepper",
+      "text": "Freshly cracked black pepper, for the tomatoes",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "fresh cracked black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 698.399
+    },
+    {
+      "group": "Bacon, toppings and assembly",
+      "ingredient": "olive-oil",
+      "text": "A touch of extra-virgin olive oil, for the tomatoes",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "touch of extra-virgin olive oil",
+      "amount_note": "'A touch' stated; 2 tsp for two tomatoes is our estimate.",
+      "t": 699.92
+    },
+    {
+      "group": "Bacon, toppings and assembly",
+      "ingredient": "lettuce-iceberg",
+      "text": "Iceberg lettuce leaves",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "iceberg lettuce and fresh green leaf",
+      "amount_note": "'A little bit' per sandwich in the video; the written recipe lists 1 head for shopping. Our estimate: about 15 g per sandwich x 8 = 120 g.",
+      "t": 710.56
+    },
+    {
+      "group": "Bacon, toppings and assembly",
+      "ingredient": "lettuce-green-leaf",
+      "text": "Green leaf lettuce leaves",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "iceberg lettuce and fresh green leaf",
+      "amount_note": "He says pick one lettuce or use both, and uses both. 'A little bit' per sandwich; the written recipe lists 1 head for shopping. Our estimate: about 15 g per sandwich x 8 = 120 g.",
+      "t": 710.56
+    },
+    {
+      "group": "Bacon, toppings and assembly",
+      "ingredient": "pepper-jack",
+      "text": "8 oz sliced pepper jack cheese (optional, 1 slice per sandwich)",
+      "quantity": 8,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "pepper jack cheese",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-ultimate-club-sandwich-at-home-recipe",
+      "amount_note": "The video adds one optional slice of pepper jack per sandwich; the written recipe gives 8 oz (227 g) for 8 sandwiches.",
+      "t": 720.8
+    }
+  ],
+  "steps": [
+    {
+      "t": 105,
+      "text": "Bread: whisk the yeast into the lukewarm water until dissolved, then the sugar and the salt. Pour into a stand mixer bowl and add the softened butter."
+    },
+    {
+      "t": 163,
+      "text": "With the mixer on low, add the bread flour about 1/2-3/4 cup at a time, then mix on medium-low 3-5 minutes until smooth and elastic. Knead a few more times by hand."
+    },
+    {
+      "t": 208,
+      "text": "Shape into a ball, place in a greased bowl, flatten, cover and let rise about 1 1/2 hours until doubled (or overnight in the fridge)."
+    },
+    {
+      "t": 233,
+      "text": "Degas and divide the dough in half. Roll each half into a 9 x 6 inch rectangle, roll up tightly into a cylinder and place seam side down in a greased loaf pan."
+    },
+    {
+      "t": 300,
+      "text": "Cover and proof about 1 1/2 hours, until doubled and about 1/2 inch above the rim (or slide on a Pullman lid)."
+    },
+    {
+      "t": 331,
+      "text": "Brush the tops with milk and bake at 375°F for 25-30 minutes. Cool 5 minutes in the pans, turn out and cool completely on a rack."
+    },
+    {
+      "t": 381,
+      "text": "Turkey: prick the skin all over without piercing the meat. Rub with the olive oil."
+    },
+    {
+      "t": 407,
+      "text": "Mix the turmeric, cumin, kosher salt, cayenne, ginger, cinnamon, smoked paprika and coriander. Rub about half of it generously over and under the skin; save the rest for another use."
+    },
+    {
+      "t": 455,
+      "text": "Set the breast on a rack over a sheet pan with about 1/2 inch of water underneath. Roast at 450°F for 15 minutes, then at 300°F until it reaches 150°F inside (held there at least 3 1/2 minutes), about 1 hour; take it to 165°F if you prefer."
+    },
+    {
+      "t": 504,
+      "text": "Cool to room temperature, then refrigerate until fully chilled, ideally overnight. Remove the bones and slice as thinly as you can, by knife or on a deli slicer."
+    },
+    {
+      "t": 571,
+      "text": "Mayo: separate the eggs and put the yolks in a tall container with the water, Dijon, sugar, kosher salt, finely grated garlic and lemon juice. Pour in the neutral oil."
+    },
+    {
+      "t": 637,
+      "text": "Set an immersion blender at the bottom, blend until it emulsifies, then slowly lift it to blend in the rest of the oil. Add up to 1/2 cup more oil if you want it thicker."
+    },
+    {
+      "t": 674,
+      "text": "Lay the bacon on a parchment-lined baking sheet, put it in a cold oven set to 400°F and bake about 20 minutes, until crisp (less if you like it softer)."
+    },
+    {
+      "t": 690,
+      "text": "For each sandwich, toast three slices of bread. Slice the tomatoes thinly and season with flaky salt, black pepper and a little olive oil."
+    },
+    {
+      "t": 703,
+      "text": "Assemble: mayo on the bottom slice, then bacon, tomatoes and lettuce. Add the second slice, mayo side down, and spread mayo on top of it, then pile on turkey and a slice of pepper jack. Mayo the third slice and set it on top."
+    },
+    {
+      "t": 726,
+      "text": "Pin each corner with a long toothpick, then cut the sandwich into quarters."
+    }
+  ]
+}

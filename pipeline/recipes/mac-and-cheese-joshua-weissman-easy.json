@@ -1,0 +1,196 @@
+{
+  "slug": "mac-and-cheese-joshua-weissman-easy",
+  "market": "US",
+  "title": "Easy Stovetop Mac and Cheese",
+  "summary": "A quick stovetop mac with a small roux sauce seasoned with chicken bouillon, smoked paprika and onion powder, melted with cheddar, American cheese and Gouda.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/UhByCuLYt2g.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Mac And Cheese At Home (2 Ways)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://www.joshuaweissman.com/recipes/the-best-mac-and-cheese-2-ways (the page as a whole says serves 8 with prep and cook N/A, and gives each version its own servings and times). Version 2 of 2 (the easy stovetop version); the other is mac-and-cheese-joshua-weissman-baked. Servings: the page gives 3-4 for this version; 4 is used (he also frames it as a weeknight dinner for two). Times: the page gives 5 min prep and 20 min 'active time'; we use 20 as cook_minutes. The video states every amount. Cheese weights come from the written recipe (1 cup = 90 g; 1/2 cup Gouda = 45 g); the video gives cups only. The written recipe specifies smoked Gouda; USDA has only plain Gouda. Chicken bouillon is called optional but he adds it, so it is counted (house rule 11). Smoked paprika uses the paprika record. He tastes and says it needs no salt, so no salt is counted in the sauce. Not counted: salt in the pasta water (house rule 4) and the reserved pasta water, which he decides not to add.",
+  "ingredients": [
+    {
+      "group": "Pasta",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, for very salty pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "kosher salt",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water (house rule 4)",
+      "t": 269.28
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "8 oz small elbow macaroni",
+      "quantity": 8,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "8 oz or half a pound of small elbow macaroni",
+      "t": 286.72
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "butter-unsalted",
+      "text": "2 Tbsp unsalted butter",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tbsps of butter in unsalted",
+      "t": 304.88
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "flour-all-purpose",
+      "text": "2 Tbsp all-purpose flour",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tablespoons of allpurpose flour",
+      "t": 307.039
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "chicken-bouillon",
+      "text": "2 tsp chicken bouillon powder (Knorr or Lee Kum Kee)",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of chicken bullion powder",
+      "amount_note": "He calls it optional but adds it on camera, so it is counted (house rule 11).",
+      "t": 318.08
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "paprika",
+      "text": "1/2 tsp smoked paprika",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of smoked paprika",
+      "t": 325.36
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "onion-powder",
+      "text": "1/2 tsp onion powder",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of onion powder",
+      "t": 327.199
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "milk-whole",
+      "text": "1 1/4 cups whole milk",
+      "quantity": "1 1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 and 1/4 cup of whole milk",
+      "t": 332.08
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "heavy-cream",
+      "text": "1/2 cup heavy cream",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a/2 cup of heavy cream",
+      "t": 347.039,
+      "qualifier": "fluid"
+    },
+    {
+      "group": "Cheese",
+      "ingredient": "cheddar",
+      "text": "1 cup (90 g) sharp cheddar, shredded",
+      "quantity": 90,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 cup each of cheddar cheese and american cheese shredded",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-mac-and-cheese-2-ways",
+      "amount_note": "The video says 1 cup; the written recipe weighs it as 90 g (sharp cheddar). Grams used because a cup of shredded cheese varies a lot (USDA's shredded cup is about 113 g).",
+      "t": 362.72
+    },
+    {
+      "group": "Cheese",
+      "ingredient": "american-cheese",
+      "text": "1 cup (90 g) American cheese, shredded or chopped",
+      "quantity": 90,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 cup each of cheddar cheese and american cheese shredded",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-mac-and-cheese-2-ways",
+      "amount_note": "The video says 1 cup; the written recipe weighs it as 90 g.",
+      "t": 362.72
+    },
+    {
+      "group": "Cheese",
+      "ingredient": "gouda",
+      "text": "1/2 cup (45 g) Gouda (smoked in the written recipe), shredded",
+      "quantity": 45,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "half a cup of gouda",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-mac-and-cheese-2-ways",
+      "amount_note": "The video says 1/2 cup of Gouda; the written recipe gives 1/2 cup (45 g) smoked Gouda.",
+      "t": 371.28
+    }
+  ],
+  "steps": [
+    {
+      "t": 266,
+      "text": "Bring a pot of water to a boil and salt it generously. Cook the macaroni until done; do not add oil to the water."
+    },
+    {
+      "t": 303,
+      "text": "In a second pot over medium heat, melt the butter, whisk in the flour and cook 30-60 seconds, stirring."
+    },
+    {
+      "t": 316,
+      "text": "Stir in the bouillon powder, smoked paprika and onion powder until fragrant."
+    },
+    {
+      "t": 331,
+      "text": "Whisk in the milk and then the cream and cook over medium to medium-low, whisking, 2-3 minutes until slightly thickened but still fairly loose."
+    },
+    {
+      "t": 361,
+      "text": "Turn off the heat. Add half the cheddar, American and Gouda, stir until melted, then add the rest."
+    },
+    {
+      "t": 389,
+      "text": "Reserve about a cup of pasta water, drain the macaroni and stir it into the sauce until creamy and glossy. Loosen with pasta water a tablespoon at a time only if it is too thick."
+    },
+    {
+      "t": 420,
+      "text": "Taste before adding salt; the bouillon usually seasons it enough. Serve."
+    }
+  ]
+}

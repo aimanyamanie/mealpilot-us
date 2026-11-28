@@ -1,0 +1,98 @@
+{
+  "slug": "mayonnaise-joshua-weissman-by-hand",
+  "market": "US",
+  "title": "Hand-Whisked Mayonnaise",
+  "summary": "Classic whisked mayonnaise: egg yolks and mustard whisked smooth, then about a cup of oil added drop by drop and finally in a thin stream until thick.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/FSFTqzmuzy8.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 10,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Sauces Everyone Needs to Know' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this video: https://www.joshuaweissman.com/recipes/homemade-mayonnaise-recipe (serves 8, prep 5 min, cook 5 min; one page for both versions). By-hand version; see mayonnaise-joshua-weissman for the immersion-blender version. Times are left null because the page's times cover both versions. The video states the yolks, mustard and oil; he says only 'mustard', and the page names Dijon, so Dijon is used. Oil: 'about 1 cup', entered as canola-oil (the page says neutral oil). Servings: our estimate of 10 uses of 2 Tbsp (rule 14), from about 1 1/4 cups; the page's 8 covers the other version. Salt and the extra acid are 'to taste' / 'if needed' at the end, not counted.",
+  "ingredients": [
+    {
+      "group": "Mayonnaise",
+      "ingredient": "egg-yolk",
+      "text": "2 egg yolks",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "add in two egg yolks",
+      "t": 220.76
+    },
+    {
+      "group": "Mayonnaise",
+      "ingredient": "dijon-mustard",
+      "text": "1 Tbsp Dijon mustard",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tbsp of mustard",
+      "t": 223.0
+    },
+    {
+      "group": "Mayonnaise",
+      "ingredient": "canola-oil",
+      "text": "About 1 cup neutral oil",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "oil, about 1 cup total",
+      "t": 229.64
+    },
+    {
+      "group": "Mayonnaise",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "taste and adjust salt levels",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 244.6
+    },
+    {
+      "group": "Mayonnaise",
+      "ingredient": "lemon-juice",
+      "text": "Lemon juice or other acid, if needed",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "additional acid if needed",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 245.96
+    }
+  ],
+  "steps": [
+    {
+      "t": 219,
+      "text": "Set the bowl on a damp towel so it stays put. Whisk the egg yolks and mustard until smooth and a little paler."
+    },
+    {
+      "t": 228,
+      "text": "Whisking constantly, add the oil literally a drop at a time. Once it starts to thicken, switch to a very thin, steady stream until all the oil is in and the mayo holds its shape."
+    },
+    {
+      "t": 243,
+      "text": "Taste, then adjust with salt and a little acid if it needs it."
+    }
+  ]
+}

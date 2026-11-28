@@ -16,8 +16,8 @@ thigh,count,,,thighs
 breast,count,,,breasts
 stick,count,,,sticks
 pat,count,,,pats
-dash,count,,,dashes
-pinch,count,,,pinches
+dash,volume,,0.616,dashes
+pinch,volume,,0.308,pinches
 sprig,count,,,sprigs
 slice,count,,,slices
 piece,count,,,pieces

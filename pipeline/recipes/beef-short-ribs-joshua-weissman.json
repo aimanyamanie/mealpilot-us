@@ -1,0 +1,459 @@
+{
+  "slug": "beef-short-ribs-joshua-weissman",
+  "market": "US",
+  "title": "Red Wine Braised Short Ribs with Polenta and Chive Gremolata",
+  "summary": "Flour-dusted bone-in short ribs seared and oven-braised in reduced red wine, beef stock and shiro dashi, then glazed in the reduced braising liquid with honey and balsamic, served on orange-scented pecorino polenta with a chive, lemon zest and horseradish gremolata.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/8Bzi_ybXw10.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 210,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Beef Short Ribs Ever' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://joshuaweissman.com/recipes/the-best-short-ribs-ever-recipe (serves 6, prep 30 min, cook 3 hr 30 min). Servings: 6 stated on the page; the video uses six large ribs, one per plate. In the video the braise takes 2 1/2-3 hours at 300°F. He calls the polenta an optional side, but he makes it and plates every rib on it, and the written recipe includes it, so it is part of this recipe; it is counted in full. Where the video and the written recipe differ, the video wins: beef stock 1 quart (page: 2 qts) and two medium onions (page: 1 yellow onion). From the written recipe: the rib weight, about 3 lb (1.4 kg) for the six ribs, entered as bought with bone (the lead converts it to edible weight; the page asks for at least 75% meat). Braising liquid: strained, skimmed, reduced and served as the glaze, so everything dissolved in it counts (wine, stock, shiro dashi, tomato paste, sugar, the salt on the vegetables). The onions, carrots, celery and garlic head are strained out and discarded, and the bouquet garni (thyme, bay leaf, peppercorns) is removed, so these are not counted. The searing oil has no amount and mostly ends up in the fat he skims off, so it is not counted; the rendered beef fat he skims is part of the rib record, so fat may be somewhat overstated. Our estimates: 1 Tbsp kosher salt for seasoning the ribs 'very generously' (about 1 tsp per lb as bought; much falls off); 1/2 tsp kosher salt on the vegetables; flour dusting, about 1/2 cup used of which 25% is counted as the coating that sticks (house rule 3), 2 Tbsp; zest of 3 lemons at 1 Tbsp per lemon. Ranges: horseradish 1-2 Tbsp, we use 1 Tbsp. The red wine is counted as the full 750 mL bottle he reduces to 2 cups; the USDA table-wine record includes alcohol calories, much of which cooks off over the reduction and 3-hour braise, so energy is overstated. Shiro dashi is optional in the video but he adds it, so it counts (house rule 11); it uses soy sauce as a proxy (see new_h10.csv / new_h9.csv). Not counted: black pepper on the ribs, the extra 'touch more butter' and salt to taste in the polenta (no amounts). Polenta uses USDA cornmeal (medium-grind polenta, 1 cup = 150 g on the page); fresh horseradish uses USDA prepared horseradish as a proxy. The ribs are better made a day ahead: he says chilling the strained liquid overnight lets the fat be lifted off.",
+  "ingredients": [
+    {
+      "group": "Short ribs",
+      "ingredient": "beef-short-rib-bone-in",
+      "text": "6 large, thick bone-in beef short ribs (about 3 lb)",
+      "quantity": 912,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "six large, powerful, proud, thick",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/the-best-short-ribs-ever-recipe",
+      "amount_note": "as bought, bone-in. The video gives six large ribs but no weight; the written recipe gives 'about 3 lb / 1.4 kg total'. As bought: 3 lb = 1361 g with bone. Counted 912 g after 33% bone (our estimate; USDA gives no short-rib bone yield).",
+      "t": 121.36
+    },
+    {
+      "group": "Short ribs",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, very generously on all sides",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "season them on all sides with kosher salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount stated ('very, very, very generously'). 1 Tbsp (9 g) is our estimate, about 1 tsp per lb of ribs as bought; he notes much of it falls off.",
+      "t": 190.4
+    },
+    {
+      "group": "Short ribs",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, on all sides",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "hit it with some pepper again on all sides",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 205.68
+    },
+    {
+      "group": "Short ribs",
+      "ingredient": "flour-all-purpose",
+      "text": "All-purpose flour, for dusting (about 1/2 cup used)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "sprinkle a little bit of allpurpose flour",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the page ('for dusting'). We estimate about 1/2 cup used to coat six ribs, excess shaken off; 25% counted as dry dredge that sticks (house rule 3): 2 Tbsp.",
+      "t": 220.159
+    },
+    {
+      "group": "Short ribs",
+      "ingredient": "canola-oil",
+      "text": "High-smoke-point oil (avocado, canola), for searing",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "we're going to add enough high heat oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; mostly skimmed off with the fat",
+      "t": 255.519
+    },
+    {
+      "group": "Braise",
+      "ingredient": "red-wine",
+      "text": "1 bottle (750 mL) red wine, reduced to 2 cups",
+      "quantity": 750,
+      "unit": "ml",
+      "basis": "stated",
+      "evidence": "pour a bottle of red wine ... reduce that until two cups remain",
+      "preparation": "boiled down to 2 cups, about 10 minutes",
+      "t": 287.6
+    },
+    {
+      "group": "Braise (strained out)",
+      "ingredient": "onion",
+      "text": "2 medium yellow onions, peeled and cut in large rough pieces",
+      "quantity": 2,
+      "unit": "medium",
+      "basis": "stated",
+      "evidence": "medium yellow onion ... do it again with our next onion",
+      "in_nutrition": false,
+      "excluded_reason": "strained out of the braising liquid and discarded",
+      "t": 44.8
+    },
+    {
+      "group": "Braise (strained out)",
+      "ingredient": "carrot",
+      "text": "2 medium carrots, peeled, in 1/2-inch coins",
+      "quantity": 2,
+      "unit": "medium",
+      "basis": "stated",
+      "evidence": "two medium sized carrots peeled",
+      "in_nutrition": false,
+      "excluded_reason": "strained out of the braising liquid and discarded",
+      "t": 71.36
+    },
+    {
+      "group": "Braise (strained out)",
+      "ingredient": "celery",
+      "text": "4 ribs celery, in 1/2-inch pieces",
+      "quantity": 160,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "four ribs of celery",
+      "amount_source": "our_estimate",
+      "amount_note": "4 ribs stated; converted at USDA's 40 g per medium stalk (no 'rib' unit).",
+      "in_nutrition": false,
+      "excluded_reason": "strained out of the braising liquid and discarded",
+      "t": 82.08
+    },
+    {
+      "group": "Braise (strained out)",
+      "ingredient": "garlic",
+      "text": "1 whole head garlic, unpeeled, halved crosswise",
+      "quantity": 1,
+      "unit": "head",
+      "basis": "stated",
+      "evidence": "i want a whole head",
+      "in_nutrition": false,
+      "excluded_reason": "strained out of the braising liquid and discarded",
+      "t": 96.88
+    },
+    {
+      "group": "Braise",
+      "ingredient": "kosher-salt",
+      "text": "A little kosher salt, on the vegetables",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a little bit of kosher salt",
+      "amount_source": "our_estimate",
+      "amount_note": "'A little bit' stated; 1/2 tsp is our estimate. The vegetables are strained out, but the salt dissolves into the liquid that becomes the glaze.",
+      "t": 314.96
+    },
+    {
+      "group": "Braise",
+      "ingredient": "tomato-paste",
+      "text": "3 Tbsp tomato paste",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "three tablespoons of tomato paste",
+      "t": 331.199
+    },
+    {
+      "group": "Braise",
+      "ingredient": "sugar",
+      "text": "1 Tbsp sugar",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add 1 tbsp of sugar",
+      "t": 351.919
+    },
+    {
+      "group": "Braise",
+      "ingredient": "beef-broth",
+      "text": "1 quart beef stock",
+      "quantity": 1,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "one quart of beefto",
+      "amount_note": "The video says 1 quart; the written recipe says 2 qts. The video wins.",
+      "t": 358.96
+    },
+    {
+      "group": "Braise",
+      "ingredient": "shiro-dashi",
+      "text": "1/2 cup shiro dashi (optional)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a/2 cup of shirashi",
+      "optional": true,
+      "t": 361.6
+    },
+    {
+      "group": "Bouquet garni (removed)",
+      "ingredient": "thyme-fresh",
+      "text": "A small bundle of fresh thyme",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a nice little bundle of thyme",
+      "in_nutrition": false,
+      "excluded_reason": "tied in a cheesecloth bouquet garni and removed",
+      "t": 392.24
+    },
+    {
+      "group": "Bouquet garni (removed)",
+      "ingredient": "bay-leaf",
+      "text": "1 bay leaf",
+      "quantity": 1,
+      "unit": null,
+      "basis": "stated",
+      "evidence": "one bay leaf",
+      "in_nutrition": false,
+      "excluded_reason": "tied in a cheesecloth bouquet garni and removed",
+      "t": 393.36
+    },
+    {
+      "group": "Bouquet garni (removed)",
+      "ingredient": "black-pepper",
+      "text": "About 1 Tbsp whole black peppercorns",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "around a tablespoon of whole black peppercorns",
+      "qualifier": "whole",
+      "in_nutrition": false,
+      "excluded_reason": "tied in a cheesecloth bouquet garni and removed",
+      "t": 395.919
+    },
+    {
+      "group": "Gremolata",
+      "ingredient": "chives",
+      "text": "About 1/2 cup very thinly sliced chives (1-2 bunches)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half cup of thinly sliced chives",
+      "preparation": "very thinly sliced",
+      "t": 559.92
+    },
+    {
+      "group": "Gremolata",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 3 lemons, finely chopped",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "three lemons. you're going to zest these",
+      "amount_source": "our_estimate",
+      "amount_note": "Zest of 3 lemons stated; 1 Tbsp per lemon is our conversion (same as other catalogue recipes).",
+      "preparation": "finely chopped",
+      "t": 568.32
+    },
+    {
+      "group": "Gremolata",
+      "ingredient": "horseradish",
+      "text": "About 1 Tbsp freshly grated horseradish (from a 1-inch piece)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "you only need about a tablespoon, maybe two tablespoons",
+      "preparation": "peeled and finely grated",
+      "amount_note": "He says about 1 Tbsp, maybe 2 if you like it spicy; we use the low end, 1 Tbsp.",
+      "t": 638.72
+    },
+    {
+      "group": "Polenta",
+      "ingredient": "chicken-broth",
+      "text": "1 quart plus 1 cup (5 cups) chicken stock",
+      "quantity": 5,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 quart in a cup of chicken stock",
+      "t": 676.72
+    },
+    {
+      "group": "Polenta",
+      "ingredient": "cornmeal",
+      "text": "1 cup polenta",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup of palenta",
+      "t": 689.44
+    },
+    {
+      "group": "Polenta",
+      "ingredient": "pecorino-romano",
+      "text": "About 1/2 cup freshly grated Pecorino Romano",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "grated",
+      "basis": "stated",
+      "evidence": "about a/2 cup of pecarino, fresh grated",
+      "t": 729.519
+    },
+    {
+      "group": "Polenta",
+      "ingredient": "butter-unsalted",
+      "text": "About 1/4 cup cold unsalted butter, cubed",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a/4 cup of cold unsalted butter cubed",
+      "t": 737.279
+    },
+    {
+      "group": "Polenta",
+      "ingredient": "butter-unsalted",
+      "text": "A touch more butter, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "i'm actually going to add a touch more butter",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 758.88
+    },
+    {
+      "group": "Polenta",
+      "ingredient": "kosher-salt",
+      "text": "Salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "does it need more salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 757.36
+    },
+    {
+      "group": "Polenta",
+      "ingredient": "orange-juice",
+      "text": "1 Tbsp orange juice",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of orange juice",
+      "t": 772.079
+    },
+    {
+      "group": "Polenta",
+      "ingredient": "orange-zest",
+      "text": "1 Tbsp orange zest",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "tablespoon of orange zest",
+      "t": 774.8
+    },
+    {
+      "group": "Glaze",
+      "ingredient": "honey",
+      "text": "1 Tbsp honey",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add a tablespoon of honey",
+      "t": 874.959
+    },
+    {
+      "group": "Glaze",
+      "ingredient": "balsamic-vinegar",
+      "text": "1 1/2 Tbsp balsamic vinegar",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 and 1/2 tbsps of balsamic vinegar",
+      "t": 874.959
+    },
+    {
+      "group": "Glaze",
+      "ingredient": "butter-unsalted",
+      "text": "A couple of tablespoons (2 Tbsp) cold unsalted butter",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a couple tablespoons of cold unsalted butter",
+      "t": 878.079
+    }
+  ],
+  "steps": [
+    {
+      "t": 44,
+      "text": "Cut two peeled onions into large rough chunks, two carrots into thick coins and four celery ribs into 1/2-inch pieces. Halve a whole unpeeled head of garlic crosswise. Keep the pieces large; they only flavor the braise and get strained out."
+    },
+    {
+      "t": 121,
+      "text": "Choose six thick, meaty short ribs (about a third bone, not half). Season them heavily on every side with kosher salt and black pepper, then rub them all over with flour and shake off the excess."
+    },
+    {
+      "t": 245,
+      "text": "Heat a little high-smoke-point oil in a large lidded Dutch oven over medium-high. Sear the ribs two or three at a time for 2-3 minutes per side until deep golden on at least two sides. Set aside."
+    },
+    {
+      "t": 287,
+      "text": "Meanwhile, boil the bottle of red wine in a saucepan until about 2 cups remain, about 10 minutes; keep the heat moderate so it does not flare."
+    },
+    {
+      "t": 309,
+      "text": "Lower the heat to medium, add all the vegetables and a little salt, stir, and let them take on a little color. Raise to medium-high, stir in the tomato paste and cook 1-2 minutes, stirring often, until it darkens and just starts to catch on the bottom."
+    },
+    {
+      "t": 351,
+      "text": "Stir in the sugar, then the beef stock, the reduced wine and the shiro dashi. Bring to a boil."
+    },
+    {
+      "t": 381,
+      "text": "Wrap the thyme, bay leaf and peppercorns in a double layer of cheesecloth and tie it closed with twine."
+    },
+    {
+      "t": 429,
+      "text": "Reduce to a gentle simmer. Nestle the ribs in bone side down in a single layer, add the herb bundle, and cover the surface with a parchment cartouche cut to fit the pot."
+    },
+    {
+      "t": 536,
+      "text": "Return to a simmer, cover with the lid and braise in a 300°F oven for about 2 1/2-3 hours, until very tender."
+    },
+    {
+      "t": 548,
+      "text": "Gremolata: slice the chives as thinly as you can (about 1/2 cup). Zest three lemons and chop the zest fine. Grate about a tablespoon of peeled fresh horseradish. Toss everything together gently by hand, cover and chill."
+    },
+    {
+      "t": 676,
+      "text": "Polenta: bring the chicken stock to a boil, then lower to just above medium and sprinkle in the polenta gradually while whisking constantly so no lumps form. Simmer on low until thick and creamy, a few minutes."
+    },
+    {
+      "t": 726,
+      "text": "Off the heat, whisk in the pecorino, then the cold butter a few tablespoons at a time until emulsified. Taste and adjust salt, cheese or butter, then stir in the orange juice and zest. Keep warm."
+    },
+    {
+      "t": 793,
+      "text": "Lift the ribs out carefully and set aside; discard the herb bundle. Strain the braising liquid through a fine sieve into a clean pot, pressing gently, and skim off as much fat as you can (or chill overnight and lift off the fat)."
+    },
+    {
+      "t": 859,
+      "text": "Boil the liquid, then reduce at medium-low until glossy and slightly thickened. Off the heat, add the honey, balsamic and cold butter, return to a simmer and cook about a minute until it is the consistency of maple syrup."
+    },
+    {
+      "t": 888,
+      "text": "Return the ribs to the glaze and baste them. Spoon about 1/2-1 cup of polenta onto each plate, top with a glazed rib and finish with a spoonful of gremolata."
+    }
+  ]
+}

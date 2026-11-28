@@ -1,0 +1,181 @@
+{
+  "slug": "kfc-sauce-joshua-weissman",
+  "market": "US",
+  "title": "Sweet Two-Mustard Dipping Sauce",
+  "summary": "A KFC-style sweet, creamy dipping sauce of mayo, ketchup and honey with yellow and Dijon mustard, Worcestershire, warm spices and a splash of vinegar.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Xo-DWTwumI8.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 9,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 5,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Fast Food Sauces But Better' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this video: https://www.joshuaweissman.com/recipes/kfc-sauce-copycat-recipe (serves 16, prep 5 min, cook 5 min). The video states every amount except the yellow mustard; from the written recipe: yellow mustard, 2 Tbsp. Servings: our estimate of 9 uses of 2 Tbsp (rule 14), from about 1 cup plus 2 Tbsp of sauce; the page's 16 is not used. Mayonnaise: he uses the homemade mayo made at the start of the video (see easy-mayonnaise-joshua-weissman); we enter it as the existing mayonnaise slug (USDA regular mayonnaise), which is close in fat and calories. Cayenne is optional in his words but he adds the pinch, so it is counted (rule 11). Salt and pepper are to taste and not counted.",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "mayonnaise",
+      "text": "1/2 cup mayonnaise (homemade)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "cup of, you guessed it, mayonnaise",
+      "t": 1138.0
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "ketchup",
+      "text": "2 Tbsp ketchup",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tbsp of ketchup",
+      "t": 1138.0
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "honey",
+      "text": "2 Tbsp honey",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tbsps of honey",
+      "t": 1141.28
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "mustard-yellow",
+      "text": "2 Tbsp yellow mustard",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "yellow mustard for that",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/kfc-sauce-copycat-recipe",
+      "amount_note": "The video names yellow mustard but gives no amount; the written recipe gives 2 Tbsp (30 g).",
+      "t": 1153.039
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "dijon-mustard",
+      "text": "2 Tbsp Dijon mustard",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "i've also got two ... of dijon mustard",
+      "t": 1162.96
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "worcestershire-sauce",
+      "text": "2 tsp Worcestershire sauce",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of worsty sherie",
+      "t": 1170.72
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "paprika",
+      "text": "1/2 tsp smoked paprika",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of smoked paprika",
+      "t": 1173.2
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "cayenne",
+      "text": "A pinch of cayenne (optional)",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "a pinch of cayenne",
+      "t": 1175.039
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic-powder",
+      "text": "1/2 tsp garlic powder",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a half teaspoon of garlic powder",
+      "t": 1179.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "onion-powder",
+      "text": "1/4 tsp onion powder",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a/4 teaspoon of onion powder",
+      "t": 1181.84
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "white-vinegar",
+      "text": "2 tsp white distilled vinegar",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 tsp of white distilled vinegar",
+      "t": 1181.84
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "season that with salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1198.88
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "touch of pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1200.4
+    }
+  ],
+  "steps": [
+    {
+      "t": 1135,
+      "text": "In a bowl, combine the mayonnaise, ketchup and honey."
+    },
+    {
+      "t": 1151,
+      "text": "Add both mustards, the Worcestershire, smoked paprika, cayenne (leave it out for no heat), garlic powder, onion powder and vinegar."
+    },
+    {
+      "t": 1198,
+      "text": "Season with salt and a little pepper and whisk until completely smooth."
+    }
+  ]
+}

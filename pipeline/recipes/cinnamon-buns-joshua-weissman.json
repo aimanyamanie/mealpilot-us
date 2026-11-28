@@ -1,0 +1,308 @@
+{
+  "slug": "cinnamon-buns-joshua-weissman",
+  "market": "US",
+  "title": "Scandinavian-Style Cinnamon Cardamom Buns",
+  "summary": "Rich, buttery cardamom dough folded around a brown sugar, cinnamon and cardamom butter, cut into strips, twisted into knots and baked in buttered, sugared muffin tins so the bottoms caramelize.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/N3QgxolJbNE.json"
+  },
+  "cuisine": "Scandinavian",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 24,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 60,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Cinnamon Buns At Home' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe (it links this video): https://joshuaweissman.com/recipes/the-best-cinnamon-buns-scandinavian-style-recipe (serves 24, prep 20 min, cook 1 hr). Servings: 24 buns, stated in the video (24 one-inch strips) and on the page. Times are the page's figures; the video's bake is 18-20 min at 375°F, and hands-on mixing, rolling and shaping take well over 20 min, so treat both as rough. Not in the times: first rise 45-60 min and second proof about 1 hour, both at room temperature. Amounts are stated in the video. Where the video says a combined measure, the page's gram figure is used for the same amount: whole milk '1 cup plus 2 tsp' = 250 g, dough butter '3/4 cup plus a tablespoon' = 190 g, and dough salt (caption garbled as '1 tbsp plus a/ teaspoon') = 1 Tbsp + 1/2 tsp, 12 g. Light and dark brown sugar both use the brown sugar record. Active dry yeast uses the shared instant/active dry yeast slug. Muffin tins: he says less than a teaspoon, maybe just half a teaspoon, of light brown sugar per tin; we count 1/2 tsp x 24 tins = 4 Tbsp. The softened butter brushed in the tins has no amount; 2 Tbsp (1/4 tsp per tin) is our estimate, counted because it caramelizes onto the buns. Egg wash (1 egg + 2 Tbsp milk) is counted at 50% (house rule 3). Pearl sugar is optional, but he sprinkles a tiny pinch on each bun, so it counts (house rule 11): our estimate 1/16 tsp x 24 = 1 1/2 tsp, using granulated sugar as a proxy. Not counted: flour for the board (dusting flour, house rule 15) and oil or butter to grease the rising bowl (no amount, not eaten in any real quantity).",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "milk-whole",
+      "text": "1 cup + 2 tsp (250 g) whole milk, warmed to about 95°F",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 cup plus 2 tsps whole milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/the-best-cinnamon-buns-scandinavian-style-recipe",
+      "amount_note": "The video says 1 cup plus 2 tsp; the written recipe gives the same amount as 250 g, which we use to avoid a combined measure.",
+      "preparation": "warmed to about 95°F",
+      "t": 65.76
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "1 Tbsp + 2 tsp (12 g) active dry yeast",
+      "quantity": 12,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 tbsp plus 2 tsps or 12 g of active dry yeast",
+      "t": 71.2
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg",
+      "text": "1 large egg, ideally at room temperature",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one whole egg ideally room temperature",
+      "t": 80.32
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "1/4 cup + 1 Tbsp (65 g) granulated sugar",
+      "quantity": 65,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1/4 cup plus 1 tbspoon or 65 g of granulated sugar",
+      "t": 83.68
+    },
+    {
+      "group": "Dough",
+      "ingredient": "cardamom",
+      "text": "2 tsp ground cardamom",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 tepoon of cardamom",
+      "t": 89.04
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "1 Tbsp + 1/2 tsp (12 g) fine sea salt",
+      "quantity": 12,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 tbsp plus a/ teaspoon of fine sea salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/the-best-cinnamon-buns-scandinavian-style-recipe",
+      "amount_note": "The caption is garbled ('1 tbsp plus a/ teaspoon'); the written recipe gives 1 Tbsp + 1/2 tsp (12 g).",
+      "t": 89.04
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "4 1/3 cups (650 g) bread flour",
+      "quantity": 650,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "650 gram of bread flour",
+      "t": 117.2
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "3/4 cup + 1 Tbsp (190 g) unsalted butter, fully softened",
+      "quantity": 190,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3/4 of a cup plus a tablespoon of fully softened unsalted butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/the-best-cinnamon-buns-scandinavian-style-recipe",
+      "amount_note": "The video says 3/4 cup plus 1 Tbsp; the written recipe gives the same amount as 190 g, which we use to avoid a combined measure.",
+      "preparation": "fully softened",
+      "t": 125.36
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "Flour, for the board",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly flour our board",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 326.16
+    },
+    {
+      "group": "Filling",
+      "ingredient": "butter-unsalted",
+      "text": "200 g (3/4 cup + 2 Tbsp) unsalted butter, softened",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 gram on the dot",
+      "preparation": "softened",
+      "t": 252.879
+    },
+    {
+      "group": "Filling",
+      "ingredient": "brown-sugar",
+      "text": "50 g (about 1/4 cup) dark brown sugar",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g or roughly 1/4 cup of dark brown sugar",
+      "t": 266.96
+    },
+    {
+      "group": "Filling",
+      "ingredient": "salt",
+      "text": "1 1/2 tsp fine sea salt",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 and 1/2 teasp of fine sea salt",
+      "t": 274.56
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cinnamon",
+      "text": "1 Tbsp (10 g) ground cinnamon",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "tablespoon or 10 g of ground cinnamon",
+      "t": 275.84
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cardamom",
+      "text": "1 tsp ground cardamom",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 teaspoon of ground cardamom",
+      "t": 278.72
+    },
+    {
+      "group": "Filling",
+      "ingredient": "brown-sugar",
+      "text": "200 g (1 cup packed) light brown sugar",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of light brown sugar",
+      "t": 284.96
+    },
+    {
+      "group": "Muffin tins",
+      "ingredient": "butter-unsalted",
+      "text": "Softened butter, brushed thinly in 24 muffin cups",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "brush each tin with a little bit of softened butter",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount given ('doesn't need a lot'). Our estimate: about 1/4 tsp per cup x 24 = 6 tsp = 2 Tbsp. Counted because it caramelizes onto the bun bottoms.",
+      "t": 644.079
+    },
+    {
+      "group": "Muffin tins",
+      "ingredient": "brown-sugar",
+      "text": "Light brown sugar, about 1/2 tsp per muffin cup",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "less than a teaspoon maybe even just a half teaspoon",
+      "amount_source": "our_estimate",
+      "amount_note": "He says less than a teaspoon, maybe just half a teaspoon, per tin. We take 1/2 tsp x 24 tins = 12 tsp = 4 Tbsp; some is shaken out.",
+      "t": 659.12,
+      "qualifier": "packed"
+    },
+    {
+      "group": "Egg wash and topping",
+      "ingredient": "egg",
+      "text": "1 large egg, for the egg wash",
+      "quantity": "1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "one whole egg and 2 tablespoon of whole milk",
+      "amount_source": "our_estimate",
+      "amount_note": "1 egg stated; 50% counted as egg wash (house rule 3).",
+      "t": 719.12
+    },
+    {
+      "group": "Egg wash and topping",
+      "ingredient": "milk-whole",
+      "text": "2 Tbsp whole milk, for the egg wash",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "one whole egg and 2 tablespoon of whole milk",
+      "amount_source": "our_estimate",
+      "amount_note": "2 Tbsp stated; 50% counted as egg wash (house rule 3).",
+      "t": 719.12
+    },
+    {
+      "group": "Egg wash and topping",
+      "ingredient": "sugar",
+      "text": "Swedish pearl sugar, a tiny pinch per bun (optional; he uses it)",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a little sprinkle of pearl sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "He adds a 'little tiny pinch' to each bun. Our estimate: 1/16 tsp x 24 = 1 1/2 tsp. Granulated sugar is the proxy for pearl sugar.",
+      "t": 752.8
+    }
+  ],
+  "steps": [
+    {
+      "t": 65,
+      "text": "In a stand mixer bowl, stir the yeast into the lukewarm milk (about 95°F). Whisk in the egg, then the sugar, cardamom and salt."
+    },
+    {
+      "t": 112,
+      "text": "With the dough hook on very low, add the bread flour about 1/2 cup at a time. Add the softened butter and mix on low about 4 minutes, scraping down as needed, until the dough comes together."
+    },
+    {
+      "t": 142,
+      "text": "Raise to medium and knead about 10 minutes, until the dough is smooth, pulls away from the bowl and passes the windowpane test. Add a little flour only if it stays very sticky."
+    },
+    {
+      "t": 217,
+      "text": "Shape the dough into a ball with a sealed bottom, set it in a lightly greased bowl, flatten slightly, cover and let rise at room temperature 45-60 minutes, until close to doubled."
+    },
+    {
+      "t": 250,
+      "text": "Filling: beat the softened butter until creamy, then beat in the dark brown sugar, salt, cinnamon and cardamom, and finally the light brown sugar. It should be soft and spreadable but hold its shape."
+    },
+    {
+      "t": 316,
+      "text": "Press the gas out of the dough and roll it on a lightly floured board to a rectangle about 22 x 15 inches. Dot the filling over it and spread a thin, even layer almost to the edges."
+    },
+    {
+      "t": 422,
+      "text": "Fold the dough in thirds like a letter, brushing off any loose flour first, then roll it gently, without much pressure, to about 24 inches long and a little over 8 inches wide."
+    },
+    {
+      "t": 485,
+      "text": "Mark and cut 24 strips about 1 inch wide. Stretch each strip gently to 18-20 inches, stopping once filling starts to escape, twist it a few times, wrap it twice around two fingers, bring the end over the top and tuck it underneath to make a knot."
+    },
+    {
+      "t": 638,
+      "text": "Brush 24 muffin cups thinly with softened butter, sprinkle about 1/2 tsp light brown sugar into each and shake it around, then set a knot in each cup. (On a parchment-lined sheet pan, skip the butter and sugar.)"
+    },
+    {
+      "t": 708,
+      "text": "Cover with greased plastic wrap and proof at room temperature about 1 hour, until about 1 1/2 times bigger. Meanwhile whisk the egg and milk for the egg wash."
+    },
+    {
+      "t": 734,
+      "text": "Brush the buns lightly with egg wash and sprinkle each with a tiny pinch of pearl sugar if you like. Bake at 375°F for 18-20 minutes, until golden on top and caramelized underneath."
+    },
+    {
+      "t": 784,
+      "text": "Cool 2-3 minutes in the tin, then move to a wire rack for 5-10 minutes. Serve warm; rewarm in the oven if they cool completely."
+    }
+  ]
+}

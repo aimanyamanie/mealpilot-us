@@ -1,0 +1,459 @@
+{
+  "slug": "cuban-sandwich-joshua-weissman",
+  "market": "US",
+  "title": "Cuban Sandwich (Cubano) with Homemade Bread",
+  "summary": "Sanguich's Miami-style Cubano: homemade lard-enriched Cuban bread layered with mustard-and-garlic slow-roasted pork, sweet ham, quick dill pickles and Swiss, then pressed crisp in lard.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/doEnG5E8Hh4.json"
+  },
+  "cuisine": "Cuban",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 60,
+  "cook_minutes": 240,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Ultimate Cuban Sandwiches At Home (Cubanos)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Made with the family behind Sanguich (Miami). Written recipe for the same video (it links this video): https://www.joshuaweissman.com/recipes/the-best-cuban-sandwich-recipe (serves 8, prep 1 hour plus overnight, cook 4 hours). Servings: he says the 1 1/2 lb of ham is for eight sandwiches at 3 oz per 8 inches of loaf, and the page says serves 8, so 8 (stated). Times are the page's; the overnight chill of the lechon and pickles and the two proofs (30 min and 30-45 min) are not in prep_minutes. The bread is made from scratch and kept here as grouped lines; the whole dough (three 12 oz loaves, cut to 8-inch lengths) goes into the 8 sandwiches, so it is counted in full. Lechon share: the roast is much bigger than the sandwiches need. He states 3 oz of lechon per sandwich (24 oz for 8); with an assumed ~67% cooked yield that is about half of a 4.5 lb roast (the midpoint of the page's 4-5 lb), so 50% of the pork, mustard, sugar, garlic and salt is counted (our estimate on his stated share; arithmetic on the pork line). The mustard-sugar coat and garlic stay on the meat, so they are treated like a thick marinade. Garlic: the video says almost a pint, the page 1 cup (220 g); 220 g is about 1.6 cups, so we use 220 g. Our estimates: roast salt 2 Tbsp kosher (to taste on the page), the sugar sprinkle 2 Tbsp, assembly mustard 1 tsp per sandwich, and the pressing lard 1 1/2 tsp per sandwich. From the written recipe: pork weight, 1 lb baby cucumbers, 1 lb Swiss cheese, fennel 1/2 tsp (captions garbled). Not counted: the pickling brine and its spices, garlic, jalapeño and dill (poured off; the salt the pickles absorb is therefore missing, so sodium is understated), lard for greasing the bowl, and the water misted on the loaves. Rendered fat for pressing comes from the roast itself; it is entered with the lard record. Colman's mustard is entered as prepared yellow mustard (he calls it yellow mustard); Dijon uses the existing Dijon slug. The ham is city ham (he notes sweet ham is traditional).",
+  "ingredients": [
+    {
+      "group": "Cuban bread",
+      "ingredient": "bread-flour",
+      "text": "625 g bread flour",
+      "quantity": 625,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "approximately 625 ... g of bread flour",
+      "t": 51.28
+    },
+    {
+      "group": "Cuban bread",
+      "ingredient": "sugar",
+      "text": "38 g sugar",
+      "quantity": 38,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "38 g of sugar",
+      "t": 53.68
+    },
+    {
+      "group": "Cuban bread",
+      "ingredient": "kosher-salt",
+      "text": "About 10 g salt",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of salt",
+      "t": 56.48
+    },
+    {
+      "group": "Cuban bread",
+      "ingredient": "yeast-instant",
+      "text": "21 g instant yeast (3 packets)",
+      "quantity": 21,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "21 g of the instant yeast",
+      "t": 56.48
+    },
+    {
+      "group": "Cuban bread",
+      "ingredient": "lard",
+      "text": "6 Tbsp lard, softened",
+      "quantity": 6,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "i like a lot of lard ... have 6 tablespoons",
+      "preparation": "softened, room temperature",
+      "t": 59.92
+    },
+    {
+      "group": "Cuban bread",
+      "ingredient": "water",
+      "text": "About 321 g water, warmed to 105°F",
+      "quantity": 321,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "you're looking at about 321 g",
+      "t": 66.56
+    },
+    {
+      "group": "Cuban bread",
+      "ingredient": "lard",
+      "text": "Extra lard, for greasing the bowl",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add some lard to the base",
+      "excluded_reason": "amount not stated; greases the bowl",
+      "in_nutrition": false,
+      "t": 139.2
+    },
+    {
+      "group": "Lechon (50% share counted)",
+      "ingredient": "pork-shoulder",
+      "text": "1 boneless pork butt (shoulder), about 4-5 lb",
+      "quantity": "2 1/4",
+      "unit": "lb",
+      "basis": "estimated",
+      "evidence": "beautiful boston butt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-cuban-sandwich-recipe",
+      "amount_note": "No weight in the video; the written recipe gives 4-5 lb, midpoint 4.5 lb. He says each 8-inch sandwich gets 3 oz of lechon, so 8 sandwiches use 24 oz (680 g) cooked lechon. At an assumed ~67% cooked yield, that is ~1,015 g raw, about 50% of a 4.5 lb (2,041 g) roast, so 50% of each lechon ingredient is counted (house rule 10 by analogy; our estimate). 4.5 lb x 50% = 2 1/4 lb.",
+      "t": 360.8
+    },
+    {
+      "group": "Lechon (50% share counted)",
+      "ingredient": "dijon-mustard",
+      "text": "10 oz Dijon mustard",
+      "quantity": 5,
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "this is dijon mustard ... 10 oz",
+      "amount_note": "10 oz stated (whole roast). He says each 8-inch sandwich gets 3 oz of lechon, so 8 sandwiches use 24 oz (680 g) cooked lechon. At an assumed ~67% cooked yield, that is ~1,015 g raw, about 50% of a 4.5 lb (2,041 g) roast, so 50% of each lechon ingredient is counted (house rule 10 by analogy; our estimate). 10 oz x 50% = 5 oz.",
+      "t": 331.199
+    },
+    {
+      "group": "Lechon (50% share counted)",
+      "ingredient": "brown-sugar",
+      "text": "1/2 cup brown sugar, mixed into the mustard",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "a/2 cup of brown sugar",
+      "amount_note": "1/2 cup stated (whole roast). He says each 8-inch sandwich gets 3 oz of lechon, so 8 sandwiches use 24 oz (680 g) cooked lechon. At an assumed ~67% cooked yield, that is ~1,015 g raw, about 50% of a 4.5 lb (2,041 g) roast, so 50% of each lechon ingredient is counted (house rule 10 by analogy; our estimate). 1/2 cup x 50% = 1/4 cup.",
+      "t": 342.479,
+      "qualifier": "packed"
+    },
+    {
+      "group": "Lechon (50% share counted)",
+      "ingredient": "garlic",
+      "text": "Almost a pint of peeled garlic cloves (220 g), pushed into the roast",
+      "quantity": 110,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "almost a pint of garlic cloves",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-cuban-sandwich-recipe",
+      "amount_note": "The video says almost a pint; the written recipe says 1 cup (220 g), and 220 g of cloves is about 1.6 cups by volume, so the two agree; we use 220 g. He says each 8-inch sandwich gets 3 oz of lechon, so 8 sandwiches use 24 oz (680 g) cooked lechon. At an assumed ~67% cooked yield, that is ~1,015 g raw, about 50% of a 4.5 lb (2,041 g) roast, so 50% of each lechon ingredient is counted (house rule 10 by analogy; our estimate). 220 g x 50% = 110 g.",
+      "t": 404.4
+    },
+    {
+      "group": "Lechon (50% share counted)",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, generously, all over the roast",
+      "quantity": "1",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "salt her with kosher salt",
+      "amount_note": "No amount in the video or the written recipe ('to taste'). We estimate 2 Tbsp (18 g) kosher salt for a 4.5 lb roast (about 0.9%), then count 50% per the stated share: 1 Tbsp. House rule 4.",
+      "t": 421.84
+    },
+    {
+      "group": "Lechon (50% share counted)",
+      "ingredient": "brown-sugar",
+      "text": "Brown sugar, sprinkled on top before the uncovered finish",
+      "quantity": "1",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "brown sugar, and we're going to sprinkle",
+      "amount_note": "No amount in the video ('plus more for sprinkling' in the written recipe). We estimate 2 Tbsp, then count 50% per the stated share: 1 Tbsp.",
+      "t": 522.159,
+      "qualifier": "packed"
+    },
+    {
+      "group": "Pickles",
+      "ingredient": "white-vinegar",
+      "text": "1 1/2 cups distilled white vinegar",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one and 1/2 cups of vinegar",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off (house rule)",
+      "t": 579.12
+    },
+    {
+      "group": "Pickles",
+      "ingredient": "water",
+      "text": "3/4 cup water",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3/4 cups of water",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off (house rule)",
+      "t": 581.36
+    },
+    {
+      "group": "Pickles",
+      "ingredient": "kosher-salt",
+      "text": "1 Tbsp kosher salt",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of kosher salt",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off (house rule)",
+      "t": 585.76
+    },
+    {
+      "group": "Pickles",
+      "ingredient": "dill-seed",
+      "text": "1 tsp dill seed",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "add our dill seeds ... teaspoon is fine",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off (house rule)",
+      "t": 587.519
+    },
+    {
+      "group": "Pickles",
+      "ingredient": "coriander",
+      "text": "1 tsp coriander seed",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "here we have coriander. one teaspoon",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off (house rule)",
+      "t": 600.56
+    },
+    {
+      "group": "Pickles",
+      "ingredient": "fennel-seed",
+      "text": "1/2 tsp fennel seed",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "teaspoon of fennel",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-cuban-sandwich-recipe",
+      "amount_note": "The captions read 'One teaspoon/ teaspoon of fennel'; the written recipe gives 1/2 tsp.",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off (house rule)",
+      "t": 603.76
+    },
+    {
+      "group": "Pickles",
+      "ingredient": "allspice",
+      "text": "About 4 allspice berries",
+      "quantity": 4,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "about four allspice",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off (house rule)",
+      "t": 605.44
+    },
+    {
+      "group": "Pickles",
+      "ingredient": "cloves",
+      "text": "3 whole cloves",
+      "quantity": 3,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "three cloves",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off (house rule)",
+      "t": 605.44
+    },
+    {
+      "group": "Pickles",
+      "ingredient": "garlic",
+      "text": "2 garlic cloves",
+      "quantity": 2,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "two garlic cloves",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off (house rule)",
+      "t": 608.24
+    },
+    {
+      "group": "Pickles",
+      "ingredient": "chili-flakes",
+      "text": "A pinch of red pepper flakes",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "pinch of red pepper",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off (house rule)",
+      "t": 611.6
+    },
+    {
+      "group": "Pickles",
+      "ingredient": "jalapeno",
+      "text": "1/2 jalapeño, seeded",
+      "quantity": "1/2",
+      "unit": "pepper",
+      "basis": "stated",
+      "evidence": "jalapeno deseeded ... half",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off (house rule)",
+      "t": 616.16
+    },
+    {
+      "group": "Pickles",
+      "ingredient": "dill-fresh",
+      "text": "2-4 sprigs fresh dill",
+      "quantity": 2,
+      "unit": "sprig",
+      "basis": "stated",
+      "evidence": "two or four twigs",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off (house rule)",
+      "t": 621.44
+    },
+    {
+      "group": "Pickles",
+      "ingredient": "cucumber",
+      "text": "1 lb baby cucumbers, sliced about 1/8 inch thick",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "slice our cuces",
+      "preparation": "sliced about 1/8 inch thick on a mandoline",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-cuban-sandwich-recipe",
+      "amount_note": "No weight in the video; the written recipe gives 1 lb (454 g) baby cucumbers. All of it is counted, since he piles pickles on generously.",
+      "t": 638.16
+    },
+    {
+      "group": "Assembly and pressing",
+      "ingredient": "mustard-yellow",
+      "text": "Colman's mustard, a zigzag on the bottom half of each loaf",
+      "quantity": 8,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "coleman's mustard",
+      "amount_note": "No amount in the video or the written recipe. We estimate 1 tsp per sandwich x 8 = 8 tsp. He calls it yellow mustard, so the prepared yellow mustard record is used.",
+      "t": 790.0
+    },
+    {
+      "group": "Assembly and pressing",
+      "ingredient": "ham",
+      "text": "1 1/2 lb thinly sliced sweet (city) ham",
+      "quantity": "1 1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "you'll need a pound and a half of thinly sliced ham",
+      "preparation": "sliced very thin",
+      "t": 756.399
+    },
+    {
+      "group": "Assembly and pressing",
+      "ingredient": "swiss-cheese",
+      "text": "1 lb sliced Swiss cheese",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "go in with swiss cheese",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-cuban-sandwich-recipe",
+      "amount_note": "No amount in the video; the written recipe gives 1 lb (454 g) sliced Swiss.",
+      "t": 826.0
+    },
+    {
+      "group": "Assembly and pressing",
+      "ingredient": "lard",
+      "text": "Fat skimmed from the chilled lechon juices, for the press and brushing the tops",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "grab that same lard",
+      "amount_note": "No amount in the video or the written recipe. We estimate 1 1/2 tsp per sandwich (coating the press plus brushing the top) x 8 = 12 tsp = 4 Tbsp. It is the roast's own rendered fat; the lard record is used.",
+      "t": 856.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 51,
+      "text": "Bread: combine the bread flour, sugar, salt, instant yeast and softened lard in a stand mixer. Start mixing on low and pour in the 105°F water a little at a time."
+    },
+    {
+      "t": 82,
+      "text": "Once the dough pulls away from the bowl and slaps the sides, knead about 5 minutes more, until it feels like dry chewing gum and passes the windowpane test. Shape it into a ball."
+    },
+    {
+      "t": 124,
+      "text": "Grease a large bowl with lard, add the dough, cover and leave at room temperature about 30 minutes, until doubled. Press out the gas."
+    },
+    {
+      "t": 154,
+      "text": "Divide the dough: three 12 oz pieces for long loaves, or 5 oz pieces for one 8-inch loaf per person. Roll each into a long rope (18-24 inches for the large loaves), fold and roll it tight, and set it seam-side down on a parchment-lined sheet."
+    },
+    {
+      "t": 218,
+      "text": "Cover loosely with plastic wrap or a damp towel and proof 30-45 minutes, until puffed and about doubled in volume."
+    },
+    {
+      "t": 257,
+      "text": "Uncover, score each loaf lengthwise with a sharp blade and mist with water. If you like, put a small pan of water in the oven for steam. Bake at 375°F (350-400°F depending on your oven) about 25 minutes, then cool."
+    },
+    {
+      "t": 331,
+      "text": "Lechon: stir the Dijon mustard and brown sugar together until smooth and caramel colored."
+    },
+    {
+      "t": 376,
+      "text": "Stab deep holes all over the pork butt with a knife and push a garlic clove into each one, widening the holes with your thumb as needed."
+    },
+    {
+      "t": 420,
+      "text": "Season the roast generously with kosher salt on all sides, then roll it in the mustard mixture to coat."
+    },
+    {
+      "t": 457,
+      "text": "Set it in a deep roasting pan or hotel pan with a probe thermometer in the thickest part, lay parchment on top so the meat doesn't touch the foil, and seal tightly with foil. Roast at 325°F, 2-3 hours, until it reaches 145-150°F inside."
+    },
+    {
+      "t": 509,
+      "text": "Uncover, sprinkle brown sugar over the top, raise the oven to 350°F and roast uncovered about 15 minutes more, until at least 160°F inside and lightly caramelized."
+    },
+    {
+      "t": 540,
+      "text": "Move the pork to a tray to cool. Save the juices and rendered fat. Cool both until no longer hot, then wrap the pork and refrigerate everything until fully chilled (overnight is best)."
+    },
+    {
+      "t": 579,
+      "text": "Pickles: in a covered pot, bring the vinegar, water, salt, dill seed, coriander, fennel, allspice, cloves, garlic, red pepper flakes, half jalapeño and dill sprigs to a boil. Simmer until the jalapeño softens and dulls in color, then cool to room temperature."
+    },
+    {
+      "t": 638,
+      "text": "Slice the cucumbers about 1/8 inch thick, ideally on a mandoline, and pack them into a jar. Pour the cooled brine and all the spices over, seal, shake, and wait at least 30 minutes."
+    },
+    {
+      "t": 688,
+      "text": "Slice the ham as thinly as possible (a meat slicer helps). Halve the chilled lechon to get a flat side, then slice it thin too."
+    },
+    {
+      "t": 780,
+      "text": "Split an 8-inch length of bread. Zigzag mustard on the bottom half only, then cover end to end with about 3 oz of lechon folded into ruffles, then 3 oz of ham the same way, a generous layer of pickles and Swiss cheese. Close the sandwich."
+    },
+    {
+      "t": 837,
+      "text": "Heat a sandwich press or griddle to about 355°F. Scoop the solidified fat off the chilled juices, coat the press with it and brush some on top of the sandwich."
+    },
+    {
+      "t": 862,
+      "text": "Press about 5 minutes, turning once for even pressing, until the center is hot and the cheese has fully melted. Slice on a long bias and serve."
+    }
+  ]
+}

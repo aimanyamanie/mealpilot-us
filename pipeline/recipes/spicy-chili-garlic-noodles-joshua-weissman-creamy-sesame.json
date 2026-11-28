@@ -1,0 +1,222 @@
+{
+  "slug": "spicy-chili-garlic-noodles-joshua-weissman-creamy-sesame",
+  "market": "US",
+  "title": "Creamy Chili Sesame Peanut Noodles",
+  "summary": "Fresh lo mein noodles tossed in a no-cook sauce of tahini, smooth peanut butter, soy, vinegar, brown sugar, garlic, ginger, shiro dashi and chili crisp, loosened with starchy noodle water.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/9BnVOZ1chKE.json"
+  },
+  "cuisine": "Chinese",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Easiest Spicy Chili Garlic Noodles (2 Ways)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Version 2 of 2 (the creamy chili sesame-peanut version); the classic chili oil version is a separate file pointing to the same transcript (house rule 6). The written recipe page for this video (https://www.joshuaweissman.com/recipes/the-easiest-spicy-chili-garlic-noodles-2-ways) covers only the first version, so there is no written recipe for this one; every amount comes from the video. Servings: 4, estimated; he gives no count for this version, and 1 lb of fresh noodles matches the 3-4 servings he gives for the first version. Times are left null: the page's 30 + 30 minutes are for the first version, and the video only says the noodles take 15-20 minutes in general. Ranges: ginger '1 and 1/2 in, 2 in knob', low end 1 1/2 in, entered as 15 g (our estimate, about 10 g per inch). The sauce is made for the dish and all of it is tossed with the noodles, so it counts in full. Ginger and shiro dashi are called optional but he adds both, so they count (house rule 11). He sets aside about 1/3 cup of noodle water and adds half of it; that water is counted, though it adds almost nothing. Not counted: the drizzle of chili crunch, sliced green onions and crushed peanuts on top (garnish with no amount, house rule 8). Mirin (Kikkoman aji-mirin record) contains a little alcohol; it is a seasoning, not optional, and is counted. Proxies and new slugs (new_h11.csv): tahini, peanut butter, shiro dashi (soy sauce proxy, shared with other helpers), fresh lo mein noodles (egg-noodles-fresh, USDA fresh-refrigerated pasta).",
+  "ingredients": [
+    {
+      "group": "Creamy sauce",
+      "ingredient": "tahini",
+      "text": "1/4 cup tahini (well roasted)",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of tahini",
+      "t": 258.8
+    },
+    {
+      "group": "Creamy sauce",
+      "ingredient": "peanut-butter",
+      "text": "3 Tbsp smooth creamy peanut butter",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "3 tablespoons of a creamy peanut butter",
+      "t": 258.8
+    },
+    {
+      "group": "Creamy sauce",
+      "ingredient": "soy-sauce",
+      "text": "2 1/2 Tbsp soy sauce",
+      "quantity": "2 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 and 1/2 tbsps of soy sauce",
+      "t": 282.0
+    },
+    {
+      "group": "Creamy sauce",
+      "ingredient": "white-vinegar",
+      "text": "1 Tbsp white distilled vinegar",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of white distilled vinegar",
+      "t": 282.0
+    },
+    {
+      "group": "Creamy sauce",
+      "ingredient": "brown-sugar",
+      "text": "1 Tbsp light brown sugar",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of light brown sugar",
+      "t": 282.0,
+      "qualifier": "packed"
+    },
+    {
+      "group": "Creamy sauce",
+      "ingredient": "mirin",
+      "text": "1 tsp mirin",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one teaspoon of mirin",
+      "t": 288.08
+    },
+    {
+      "group": "Creamy sauce",
+      "ingredient": "garlic",
+      "text": "3 garlic cloves, grated",
+      "quantity": 3,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "three cloves of garlic, grated",
+      "preparation": "grated",
+      "t": 288.08
+    },
+    {
+      "group": "Creamy sauce",
+      "ingredient": "ginger",
+      "text": "1 1/2-2 in knob ginger, grated (optional)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2in knob of ginger, grated",
+      "preparation": "grated",
+      "amount_source": "our_estimate",
+      "amount_note": "He says 1 1/2 to 2 in; low end 1 1/2 in, at about 10 g per inch of knob (our estimate) = 15 g. Optional, but he adds it.",
+      "t": 294.0
+    },
+    {
+      "group": "Creamy sauce",
+      "ingredient": "shiro-dashi",
+      "text": "1 Tbsp shiro dashi (optional)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of shiadashi",
+      "amount_note": "Called optional but he adds it (house rule 11).",
+      "t": 306.24
+    },
+    {
+      "group": "Creamy sauce",
+      "ingredient": "chili-crisp",
+      "text": "1 Tbsp chili crisp (Lao Gan Ma)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of a chili crisp",
+      "t": 314.8
+    },
+    {
+      "group": "Creamy sauce",
+      "ingredient": "water",
+      "text": "About 1/3 cup starchy noodle water, half added",
+      "quantity": "1/6",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of your noodle water ... yeah, 1/3 cup",
+      "amount_note": "He saves about 1/3 cup and adds half of it ('let's just add half of it'), so 1/6 cup; more only if the sauce is too thick.",
+      "t": 371.2
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "egg-noodles-fresh",
+      "text": "1 lb fresh lo mein (egg) noodles",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one pound of these bad boys",
+      "t": 363.44
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "chili-crisp",
+      "text": "A drizzle of chili crunch",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a drizzle of spicy chili crunch",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 446.72
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "green-onion",
+      "text": "Thinly sliced green onion curls",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "thinly sliced green onions, and crushed peanuts",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 451.28
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "peanuts-roasted",
+      "text": "Crushed peanuts",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "thinly sliced green onions, and crushed peanuts",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 451.28
+    }
+  ],
+  "steps": [
+    {
+      "t": 259,
+      "text": "In a large bowl, whisk the tahini, peanut butter, soy sauce, vinegar, brown sugar, mirin, grated garlic and ginger, shiro dashi and chili crisp until smooth."
+    },
+    {
+      "t": 358,
+      "text": "Boil the fresh noodles according to the package (about 6-8 minutes). Before draining, scoop out about 1/3 cup of the cooking water, then drain."
+    },
+    {
+      "t": 389,
+      "text": "Whisk about half of the hot noodle water into the sauce until it is smooth and loose, like Alfredo sauce, adding more water only if it is too thick."
+    },
+    {
+      "t": 410,
+      "text": "Add the noodles to the bowl and toss until fully coated."
+    },
+    {
+      "t": 418,
+      "text": "For curly green onions, slice them very thin on a steep angle and drop them in ice water briefly, then dry."
+    },
+    {
+      "t": 443,
+      "text": "Divide the noodles among bowls and finish with a drizzle of chili crunch, the green onions and crushed peanuts."
+    }
+  ]
+}

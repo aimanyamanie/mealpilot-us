@@ -1,0 +1,127 @@
+{
+  "slug": "chimichurri-joshua-weissman",
+  "market": "US",
+  "title": "Hand-Chopped Chimichurri",
+  "summary": "A knife-and-bowl chimichurri of finely chopped parsley, shallot, garlic and Fresno chile, dressed with red wine vinegar and extra-virgin olive oil.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/FSFTqzmuzy8.json"
+  },
+  "cuisine": "Argentine",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 12,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Sauces Everyone Needs to Know' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe 'Chimichurri (2 Ways)' for this video: https://www.joshuaweissman.com/recipes/chimichurri-recipe (serves 4, prep 10 min, cook 5 min; one page for this 'OG' version and the herb sauce, fresh-herb-sauce-joshua-weissman). Times are left null because the page's times cover both. From the written recipe: garlic, 4 cloves (he says 'maybe two to four'). Our estimates: the top half of one bunch of parsley, leaves and some stem, = 50 g; half a shallot = 20 g (USDA gives no per-shallot weight). The Fresno uses the red-chili slug (14 g per pepper). Salt: 'season it generously' has no amount and is not counted. Servings: our estimate of 12 uses of 2 Tbsp (rule 14), from about 1 1/2 cups; the page's 4 is not used.",
+  "ingredients": [
+    {
+      "group": "Chimichurri",
+      "ingredient": "parsley",
+      "text": "1 bunch flat-leaf parsley, top half (leaves and some stem), very finely chopped",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "bunch of parsley, one bunch",
+      "preparation": "very finely chopped",
+      "amount_source": "our_estimate",
+      "amount_note": "1 bunch stated; he uses the top half (leaves and some stem) and keeps the lower stems for stock. 50 g is our estimate.",
+      "t": 1065.48
+    },
+    {
+      "group": "Chimichurri",
+      "ingredient": "shallot",
+      "text": "1/2 shallot, very finely chopped",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a half ... of a shallot, very finely",
+      "preparation": "very finely chopped",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 shallot stated; 20 g is our estimate (half of a 40 g shallot; USDA gives no per-shallot weight).",
+      "t": 1114.04
+    },
+    {
+      "group": "Chimichurri",
+      "ingredient": "garlic",
+      "text": "4 cloves garlic, finely chopped",
+      "quantity": 4,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "maybe two to four cloves of garlic",
+      "preparation": "finely chopped",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/chimichurri-recipe",
+      "amount_note": "Video: 'maybe two to four cloves'; the written recipe gives 4 cloves, which we use.",
+      "t": 1115.8
+    },
+    {
+      "group": "Chimichurri",
+      "ingredient": "red-chili",
+      "text": "1 red Fresno chile, seeded and finely chopped",
+      "quantity": 1,
+      "unit": "pepper",
+      "basis": "stated",
+      "evidence": "a red fresno",
+      "preparation": "seeded, finely chopped",
+      "t": 1119.88
+    },
+    {
+      "group": "Chimichurri",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, generously",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "season it generously with salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1140.679
+    },
+    {
+      "group": "Chimichurri",
+      "ingredient": "red-wine-vinegar",
+      "text": "3 Tbsp red wine vinegar",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about 3 tbsp of red wine vinegar",
+      "t": 1142.76
+    },
+    {
+      "group": "Chimichurri",
+      "ingredient": "olive-oil",
+      "text": "1/2 cup extra-virgin olive oil",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half a cup of extra virgin olive oil",
+      "t": 1145.159
+    }
+  ],
+  "steps": [
+    {
+      "t": 1063,
+      "text": "Take the leafy top half of a bunch of parsley (save the lower stems for stock). Bundle it tightly and slice it thin in one direction, then chop across until very fine."
+    },
+    {
+      "t": 1109,
+      "text": "Put the parsley in a bowl. Add the finely chopped shallot and garlic, and the Fresno chile, seeded if you want less heat and cut into fine batons, then a fine dice."
+    },
+    {
+      "t": 1139,
+      "text": "Season generously with salt, stir in the red wine vinegar, then the olive oil, and mix. Serve with steak, as a marinade or over roasted vegetables."
+    }
+  ]
+}

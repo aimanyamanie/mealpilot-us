@@ -1,0 +1,134 @@
+{
+  "slug": "no-blender-salsa-joshua-weissman",
+  "market": "US",
+  "title": "Molcajete Salsa (No Blender)",
+  "summary": "Broiled Roma tomatoes ground in a molcajete with a serrano, garlic and kosher salt, brightened with lime and, if you like, a little raw onion.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/9rr869yngGQ.json"
+  },
+  "cuisine": "Mexican",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 10,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 10,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'No Blender Salsa' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). No written recipe for this salsa was found on joshuaweissman.com (searched the site for molcajete and roasted tomato salsa). The captions are auto-generated. Servings (estimated, house rule 14): the batch is about 1 1/4-1 1/3 cups (4 Roma tomatoes 248 g + serrano 6 g + 1/4 onion 27.5 g + garlic + salt + lime juice 44 g, about 330 g before the broiled tomatoes lose some juice), so 10 servings of 2 Tbsp, the FDA reference amount for salsa. Times are our estimate (about 10 minutes broiling, 10 minutes hands-on); the video gives none. Estimates: he says only 'some Roma tomatoes', so we use 4 (248 g at USDA 62 g per plum tomato), a usual count for one serrano, one garlic clove and one lime. The serrano is entered as 6 g (USDA serrano, raw: 1 pepper is about 6 g), because the green-chili slug's USDA per-pepper weight (45 g) is for a much larger chili. The quarter onion is optional; we count it because the captions narrate him chopping it and then adding it ('add in your onion if you're using it'), but we cannot see the video to confirm (house rule 11; judgment call). The extra salt at the end is to taste and not counted; the stated 1 tsp kosher salt is counted. The chips are a serving suggestion and not part of the recipe.",
+  "ingredients": [
+    {
+      "group": "Salsa",
+      "ingredient": "tomato",
+      "text": "4 Roma tomatoes, broiled until soft",
+      "quantity": 4,
+      "unit": "whole",
+      "qualifier": "plum",
+      "preparation": "broiled until soft",
+      "basis": "estimated",
+      "evidence": "first you need some roma tomatoes",
+      "amount_source": "our_estimate",
+      "amount_note": "He says only 'some Roma tomatoes'; 4 is our estimate for a batch with one serrano, one garlic clove and one lime (4 x 62 g USDA plum tomato = 248 g).",
+      "t": 1.44
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "green-chili",
+      "text": "1 serrano chili, thinly sliced and roughly chopped",
+      "quantity": 6,
+      "unit": "g",
+      "preparation": "thinly sliced and roughly chopped",
+      "basis": "estimated",
+      "evidence": "take one serrano chili",
+      "amount_source": "our_estimate",
+      "amount_note": "1 serrano stated; entered as 6 g, our conversion from USDA serrano, raw (1 pepper about 6.1 g). The green-chili slug's per-pepper weight (45 g) is for a larger chili.",
+      "t": 2.68
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "onion",
+      "text": "1/4 onion, finely chopped (optional)",
+      "quantity": "1/4",
+      "unit": "medium",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "optionally, a quarter of an onion finely chopped",
+      "optional": true,
+      "amount_note": "Optional; counted because the captions narrate him chopping it and adding it at the end ('add in your onion if you're using it'). Size not stated; medium assumed.",
+      "t": 5.92
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "garlic",
+      "text": "1 clove garlic",
+      "quantity": 1,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "one clove of garlic",
+      "t": 9.48
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "kosher-salt",
+      "text": "1 tsp kosher salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "teaspoon of kosher salt",
+      "t": 9.48
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "lime-juice",
+      "text": "Juice of 1 lime",
+      "quantity": 1,
+      "unit": "lime",
+      "basis": "stated",
+      "evidence": "the juice of one lime",
+      "t": 16.96
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "kosher-salt",
+      "text": "Additional salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "additional salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 18.2
+    }
+  ],
+  "steps": [
+    {
+      "t": 1,
+      "text": "Broil the Roma tomatoes until they are soft and blistered."
+    },
+    {
+      "t": 3,
+      "text": "Slice the serrano thinly, then chop it roughly. If using onion, chop a quarter of one finely and keep it aside."
+    },
+    {
+      "t": 7,
+      "text": "Put the serrano, garlic clove and kosher salt in a molcajete and grind for a few seconds into a smooth paste."
+    },
+    {
+      "t": 12,
+      "text": "Add the broiled tomatoes and grind until the salsa is as chunky or smooth as you like."
+    },
+    {
+      "t": 17,
+      "text": "Stir in the lime juice, adjust the salt, fold in the onion if using, and serve with chips."
+    }
+  ]
+}

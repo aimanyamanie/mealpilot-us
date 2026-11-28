@@ -1,0 +1,145 @@
+{
+  "slug": "mashed-potatoes-joshua-weissman-robuchon-style",
+  "market": "US",
+  "title": "Robuchon-Style Mashed Potatoes (1 lb Butter)",
+  "summary": "Small Yukon Golds boiled in their skins, peeled, milled, and slowly emulsified with a full pound of cold butter and a little warm milk for a glossy, very rich purée.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/kSspDhrvNok.json"
+  },
+  "cuisine": "French",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Mashed Potatoes 2 Ways' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://www.joshuaweissman.com/recipes/the-best-mashed-potatoes-2-ways (one page for both versions: serves 8, prep 20 min, cook 40 min). Version 2 of 2 (his riff on Robuchon's potatoes; the page calls it 'My 1 lb Butter Mashed Potatoes'); the other version is mashed-potatoes-joshua-weissman-classic. Servings: the page gives 8 for the whole page; this version is a full batch (3 1/2 lb potatoes, 1 lb butter), so 8 is used (stated, written recipe). He calls it very rich, best served in small portions, so a typical serving may be smaller. Times are left null: the page's 20 + 40 minutes are given once for both versions together. The potatoes boil 20-30 minutes and the butter takes 5-10 minutes to work in. The video states the potatoes, butter and milk. Milk: he adds 1/4 cup, then another 1/4 cup, so 1/2 cup is counted (the written recipe says 1/4 cup); further spoonfuls 'if needed' are not counted. From the written recipe: 2 Tbsp chives for the garnish. Our estimate: 2 tsp kosher salt for 'very generously'. The potatoes are entered at the unpeeled weight; the skins are removed after cooking. Black pepper is not counted (no amount).",
+  "ingredients": [
+    {
+      "group": "Potatoes",
+      "ingredient": "potato-yukon",
+      "text": "3 1/2 lb small Yukon Gold potatoes, boiled whole in their skins, then peeled",
+      "quantity": "3 1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "3 and 1/2 lb of small yukon gold potatoes",
+      "preparation": "boiled whole, peeled after cooking",
+      "amount_note": "Weight as bought, with skins; the skins are pulled off after boiling, so this slightly overstates the potato eaten.",
+      "t": 393.44
+    },
+    {
+      "group": "Mash",
+      "ingredient": "butter-unsalted",
+      "text": "1 lb cold unsalted butter, cubed",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one solid pound of cubed unsalted butter",
+      "t": 536.72
+    },
+    {
+      "group": "Mash",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, very generously, to taste",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season it taste with salt very generously",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount stated; 2 tsp kosher salt is our estimate for 'very generously' on 3 1/2 lb of potatoes and 1 lb of unsalted butter.",
+      "t": 573.519
+    },
+    {
+      "group": "Mash",
+      "ingredient": "milk-whole",
+      "text": "1/2 cup warm whole milk, in two additions",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup or 60 ml of warm whole milk",
+      "amount_note": "He starts with 1/4 cup (60 ml) and later adds 'another 1/4 cup of milk', so 1/2 cup in all. The written recipe lists 1/4 cup (with a note); the video wins.",
+      "t": 592.88
+    },
+    {
+      "group": "Mash",
+      "ingredient": "milk-whole",
+      "text": "More milk, about 1 Tbsp at a time, only if needed",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a tablespoon at a time",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 635.279
+    },
+    {
+      "group": "To serve",
+      "ingredient": "chives",
+      "text": "2 Tbsp chives, very thinly sliced",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "thinly sliced chives",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-mashed-potatoes-2-ways",
+      "amount_note": "No amount in the video; the written recipe gives 2 Tbsp (8 g).",
+      "t": 669.519
+    },
+    {
+      "group": "To serve",
+      "ingredient": "black-pepper",
+      "text": "Freshly cracked black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "touch of fresh cracked black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 671.279
+    }
+  ],
+  "steps": [
+    {
+      "t": 386,
+      "text": "Put the whole, unpeeled small Yukon Golds in a pot of cold water, bring to a boil over medium-high heat and cook 20-30 minutes, checking from 20 minutes, until a knife slides in and out easily. Drain."
+    },
+    {
+      "t": 436,
+      "text": "Let them cool a few minutes so the skins loosen, then, wearing gloves, pinch and pull the skins off, finishing any stubborn bits with a paring knife. No peel can remain."
+    },
+    {
+      "t": 496,
+      "text": "Pass the peeled potatoes through a food mill or ricer back into the pan."
+    },
+    {
+      "t": 526,
+      "text": "Over medium heat, stir the potatoes to bring them together, then add the cold butter a handful at a time, stirring constantly and letting each addition melt and emulsify before the next, 5-10 minutes in all."
+    },
+    {
+      "t": 573,
+      "text": "Season generously with salt."
+    },
+    {
+      "t": 592,
+      "text": "Stir in the warm milk a splash at a time, turning the heat down or off once the potatoes are hot, until the mash is loose and glossy but holds its shape. Add more milk a spoonful at a time if it is still stiff."
+    },
+    {
+      "t": 657,
+      "text": "Spoon into a round mound, make dimples around the edge with a spatula, and finish with chives and cracked black pepper. Serve right away."
+    }
+  ]
+}

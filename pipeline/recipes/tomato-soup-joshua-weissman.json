@@ -1,0 +1,204 @@
+{
+  "slug": "tomato-soup-joshua-weissman",
+  "market": "US",
+  "title": "Spicy Guanciale Tomato Soup",
+  "summary": "A vodka-sauce-style tomato soup: crisp guanciale, shallot, red pepper and cayenne simmered with crushed San Marzanos, blended smooth and finished with cream.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/-H3pjmp_aDg.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Grilled Cheese of All Time' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it links this video): https://www.joshuaweissman.com/recipes/the-best-grilled-cheese-sandwich-recipe (serves 4 for the grilled cheese and soup together; prep 20 min, cook 45 min, not split). This is the optional soup he serves with the grilled cheese (grilled-cheese-joshua-weissman); it is a separate recipe because he says the sandwich can be eaten alone. Servings: 4 (stated, written recipe, which serves the soup alongside 4 sandwiches). Times left null: the page's times cover both dishes. The video states every amount except salt. Ranges: cayenne 1-2 1/2 tsp, we use 1 (he says start with 1); shallots 1-2 depending on size, entered as 60 g (our estimate). Tomato paste is optional but he adds it, so it counts (house rule 11). Bacon is named as an alternative to guanciale and is not counted. The guanciale and its fat are blended into the soup, so all of it counts. Salt: 1/4 tsp with the vegetables and 1/2 tsp to finish, both our estimates (house rule 4). Black pepper on top has no amount and is excluded (garnish). Guanciale uses USDA fresh pork jowl (see its pick note), so sodium is understated.",
+  "ingredients": [
+    {
+      "group": "Tomato soup",
+      "ingredient": "guanciale",
+      "text": "4 oz guanciale (or bacon), cut into 1/4-inch dice",
+      "quantity": 4,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "start with 4 oz of a nice guanciale",
+      "preparation": "1/4-inch dice",
+      "t": 60.799
+    },
+    {
+      "group": "Tomato soup",
+      "ingredient": "olive-oil",
+      "text": "1 Tbsp extra-virgin olive oil",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "tablespoon of olive oil",
+      "t": 128.492
+    },
+    {
+      "group": "Tomato soup",
+      "ingredient": "shallot",
+      "text": "1-2 shallots, finely chopped (depending on size)",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one to two shallots depending on their size",
+      "preparation": "finely chopped",
+      "amount_note": "He says one to two shallots depending on size; USDA gives no per-shallot weight, so 60 g (one large or two small) is our estimate.",
+      "t": 114.68
+    },
+    {
+      "group": "Tomato soup",
+      "ingredient": "bell-pepper-red",
+      "text": "1 red bell pepper, roughly chopped",
+      "quantity": 1,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "one red bell pepper",
+      "preparation": "cored, roughly chopped into 1-inch pieces",
+      "t": 84.04
+    },
+    {
+      "group": "Tomato soup",
+      "ingredient": "garlic",
+      "text": "2 cloves garlic, finely chopped",
+      "quantity": 2,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "two cloves of garlic finely",
+      "preparation": "finely chopped",
+      "t": 142.572
+    },
+    {
+      "group": "Tomato soup",
+      "ingredient": "kosher-salt",
+      "text": "A touch of salt, with the vegetables",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "touch of salt",
+      "amount_note": "'Touch of salt' stated; 1/4 tsp kosher salt is our estimate (the written recipe says kosher salt, to taste).",
+      "t": 146.692
+    },
+    {
+      "group": "Tomato soup",
+      "ingredient": "cayenne",
+      "text": "1-2 1/2 tsp cayenne (start with 1)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 to 2 and 1/2 teaspoons of cayenne powder",
+      "amount_note": "He gives 1 to 2 1/2 tsp and says to start with 1; we use 1 tsp.",
+      "t": 159.652
+    },
+    {
+      "group": "Tomato soup",
+      "ingredient": "tomato-paste",
+      "text": "1/4 cup tomato paste (optional)",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of tomato paste",
+      "t": 168.212
+    },
+    {
+      "group": "Tomato soup",
+      "ingredient": "tomatoes-crushed",
+      "text": "1 (28 oz) can crushed San Marzano tomatoes",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "28 oz can of crushed tomatoes",
+      "t": 186.932
+    },
+    {
+      "group": "Tomato soup",
+      "ingredient": "water",
+      "text": "1 1/2 cups water",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 and 1/2 cups of water",
+      "t": 189.572
+    },
+    {
+      "group": "Tomato soup",
+      "ingredient": "heavy-cream",
+      "text": "1/2 cup heavy whipping cream",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half cup of heavy whipping cream",
+      "t": 252.054,
+      "qualifier": "fluid"
+    },
+    {
+      "group": "Tomato soup",
+      "ingredient": "kosher-salt",
+      "text": "Salt to taste, before serving",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "keep adding salt and tasting",
+      "amount_note": "He seasons with salt to taste before serving; 1/2 tsp kosher salt for about 6 cups of soup is our estimate (the canned tomatoes are already salted).",
+      "t": 264.414
+    },
+    {
+      "group": "Tomato soup",
+      "ingredient": "black-pepper",
+      "text": "Freshly cracked black pepper, to finish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "top with a little fresh cracked black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 565.617
+    }
+  ],
+  "steps": [
+    {
+      "t": 69,
+      "text": "Dice the guanciale into 1/4-inch cubes. Core the bell pepper and chop it into rough 1-inch pieces. Peel and finely chop the shallots."
+    },
+    {
+      "t": 124,
+      "text": "Cook the guanciale with the olive oil in a medium-large saucepan over medium-low, stirring often, 3-5 minutes, until most of the fat has rendered and it is crisp and golden."
+    },
+    {
+      "t": 141,
+      "text": "Add the shallot, bell pepper, finely chopped garlic and a little salt. Cover and cook over medium-low, stirring now and then, about 5 minutes, until the peppers are very soft."
+    },
+    {
+      "t": 160,
+      "text": "Stir in the cayenne (start with 1 tsp) and the tomato paste, then the crushed tomatoes and water. Bring to a boil over medium-high, then simmer on low 4-5 minutes."
+    },
+    {
+      "t": 210,
+      "text": "Blend everything, guanciale included, on high until completely smooth. Return to the pot to keep hot, or refrigerate to reheat later."
+    },
+    {
+      "t": 246,
+      "text": "When ready to serve, bring the soup back to a simmer, stir in the cream, and season with salt to taste."
+    },
+    {
+      "t": 564,
+      "text": "Ladle into bowls and finish with cracked black pepper."
+    }
+  ]
+}

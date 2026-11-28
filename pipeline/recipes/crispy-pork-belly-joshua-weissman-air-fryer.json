@@ -1,0 +1,335 @@
+{
+  "slug": "crispy-pork-belly-joshua-weissman-air-fryer",
+  "market": "US",
+  "title": "Crispy Pork Belly (Siu Yuk), Air Fryer",
+  "summary": "Cantonese crispy pork belly made in an air fryer: the cured, dried belly cooks low under a salt crust, then crisps at high heat into puffy crackling; served over rice with honey-soy glazed bok choy.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/6yC2kEr9m-o.json"
+  },
+  "cuisine": "Cantonese",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Crispy Pork Belly At Home (Siu Yuk)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Version: the air-fryer method (the second of two ways). He says the air fryer limits how big a piece you can cook; neither the video nor the page gives a separate weight, so the page's 3 lb is used (a smaller piece, or batches, may be needed). The salt crust on the skin is scraped off after the first cook and is not counted; the oil brushed on the skin is our estimate (1 tsp). In the video he tastes the air-fryer pork on its own; the rice and bok choy are kept because the page serves the whole recipe over them. Written recipe for the same video (it links this video): https://www.joshuaweissman.com/recipes/crispy-pork-belly-siu-yuk-recipe (serves 8, prep 30 min, cook 3 hours; one page for both methods, the rice and the bok choy). Servings: 8 (stated, written recipe). Times are left null: the page's 30 + 180 minutes cover both methods and the sides together and are not split by method. The belly is cured and dried uncovered in the fridge about 24 hours (page: 12-24 hours) and rests 10-30 minutes after cooking; neither is in the times. House rule 6: the video shows two ways (oven and air fryer), so there is one file for each; the belly, cure, rice and bok choy lines are repeated. He plates the pork over rice with the bok choy, and the page lists both for the whole recipe, so they are part of the dish. From the written recipe: 3 lb pork belly, 1 Tbsp vinegar for brushing, 2 cups rice and 2 cups water, 4 heads bok choy. The cure paste stays on the meat and is counted in full. Pork belly is counted at its raw weight; some fat renders into the foil during roasting, so fat is overstated. Not counted: the blanching and ice water, the salt rubbed on the skin to dry it (amount not stated; it draws out moisture), the little salt on the bok choy, and the ginger-scallion sauce he mentions but does not make. Vinegar: rice vinegar is named first, white distilled vinegar is the alternative. Rice: he names medium or short grain; medium (first named) is entered with the page's 2 cups. Five-spice is a new slug (see new_h8.csv).",
+  "ingredients": [
+    {
+      "group": "Pork belly",
+      "ingredient": "pork-belly",
+      "text": "3 lb skin-on pork belly",
+      "quantity": 3,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "skin on pork belly",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/crispy-pork-belly-siu-yuk-recipe",
+      "amount_note": "No weight in the video ('a beautiful piece'); the written recipe gives 3 lb (1,361 g).",
+      "t": 32.279
+    },
+    {
+      "group": "Pork belly",
+      "ingredient": "water",
+      "text": "Boiling water, for blanching, and ice water, for chilling",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "beautiful pot of boiling water",
+      "excluded_reason": "blanching and chilling water; poured off",
+      "in_nutrition": false,
+      "t": 39.36
+    },
+    {
+      "group": "Cure",
+      "ingredient": "kosher-salt",
+      "text": "2 1/2 tsp kosher salt",
+      "quantity": "2 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 and 1/2 tps of kosher salt",
+      "t": 121.36
+    },
+    {
+      "group": "Cure",
+      "ingredient": "sugar",
+      "text": "1 1/2 tsp sugar",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 and/ 12 tp of sugar",
+      "t": 121.36
+    },
+    {
+      "group": "Cure",
+      "ingredient": "white-pepper",
+      "text": "1/2 tsp ground white pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of ground white pepper",
+      "t": 123.28
+    },
+    {
+      "group": "Cure",
+      "ingredient": "five-spice",
+      "text": "1/2 tsp five-spice powder",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of ground five spice",
+      "t": 125.52
+    },
+    {
+      "group": "Cure",
+      "ingredient": "shaoxing-wine",
+      "text": "2 tsp Shaoxing wine",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 teaspoons of shing wine",
+      "t": 129.16
+    },
+    {
+      "group": "Cure",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, scattered over the skin to dry it",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "we're going to salt the skin",
+      "excluded_reason": "amount not stated; most of it draws out moisture and does not stay on the skin",
+      "in_nutrition": false,
+      "t": 167.599
+    },
+    {
+      "group": "Roasting",
+      "ingredient": "rice-vinegar",
+      "text": "A touch of rice vinegar (or white distilled vinegar), brushed on the skin",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "rice vinegar or white distilled vinegar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/crispy-pork-belly-siu-yuk-recipe",
+      "amount_note": "The video says 'very lightly'; the written recipe gives 1 Tbsp for brushing. White vinegar is the alternative and is not counted.",
+      "t": 476.639
+    },
+    {
+      "group": "Roasting",
+      "ingredient": "kosher-salt",
+      "text": "A thick layer of salt covering the whole skin, scraped off after the first cook",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "coat the entire skin with a layer of salt",
+      "excluded_reason": "salt crust, scraped off",
+      "in_nutrition": false,
+      "t": 483.72
+    },
+    {
+      "group": "Roasting",
+      "ingredient": "canola-oil",
+      "text": "A very small amount of vegetable oil, brushed on the skin",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a little bit of vegetable oil",
+      "amount_note": "'A very, very small amount', no figure in the video or the written recipe; 1 tsp is our estimate.",
+      "t": 545.2
+    },
+    {
+      "group": "Rice",
+      "ingredient": "rice-medium-grain-dry",
+      "text": "2 cups medium- or short-grain white rice, steamed",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "steamed white rice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/crispy-pork-belly-siu-yuk-recipe",
+      "amount_note": "The video gives no amount ('lots of steamed white rice') and names medium or short grain; the written recipe gives 2 cups (380 g) short-grain rice. Medium grain, named first, is entered (house rule 9); the page's amount is used.",
+      "t": 565.32
+    },
+    {
+      "group": "Rice",
+      "ingredient": "water",
+      "text": "2 cups water, for cooking the rice",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "steamed white rice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/crispy-pork-belly-siu-yuk-recipe",
+      "amount_note": "Not in the video; the written recipe gives 2 cups (473 mL) water for the rice cooker.",
+      "t": 565.32
+    },
+    {
+      "group": "Glazed bok choy",
+      "ingredient": "bok-choy",
+      "text": "4 heads bok choy, quartered through the root",
+      "quantity": 4,
+      "unit": "head",
+      "basis": "stated",
+      "evidence": "box choy",
+      "preparation": "quartered lengthwise, root on",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/crispy-pork-belly-siu-yuk-recipe",
+      "amount_note": "No count in the video; the written recipe gives 4 heads. These are small-to-medium heads that he halves and quarters, not USDA's large mature head; see new_h8.csv.",
+      "t": 333.6
+    },
+    {
+      "group": "Glazed bok choy",
+      "ingredient": "garlic",
+      "text": "2 cloves garlic, very finely chopped",
+      "quantity": 2,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "two cloves of garlic",
+      "preparation": "very finely chopped",
+      "t": 345.199
+    },
+    {
+      "group": "Glazed bok choy",
+      "ingredient": "canola-oil",
+      "text": "2 Tbsp neutral high-heat oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tbspoon of a neutral high",
+      "t": 367.96
+    },
+    {
+      "group": "Glazed bok choy",
+      "ingredient": "kosher-salt",
+      "text": "A little salt",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "very lightly with salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 381.12
+    },
+    {
+      "group": "Glazed bok choy",
+      "ingredient": "water",
+      "text": "About 1/3 cup water, to steam",
+      "quantity": "1/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about 1/3 cup of water",
+      "t": 409.56
+    },
+    {
+      "group": "Glazed bok choy",
+      "ingredient": "soy-sauce",
+      "text": "1 Tbsp soy sauce",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of soy sauce",
+      "t": 426.68
+    },
+    {
+      "group": "Glazed bok choy",
+      "ingredient": "rice-vinegar",
+      "text": "2 tsp rice vinegar",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 tasps of rice vinegar",
+      "t": 428.56
+    },
+    {
+      "group": "Glazed bok choy",
+      "ingredient": "honey",
+      "text": "1 Tbsp honey",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of honey",
+      "t": 428.56
+    }
+  ],
+  "steps": [
+    {
+      "t": 39,
+      "text": "Bring a pot of water to a boil. Lay the pork belly in skin-side down for 1 minute, until the skin changes color, then flip and blanch the other side about 30 seconds."
+    },
+    {
+      "t": 68,
+      "text": "Chill the belly skin-side down in ice water until cold, then set it on a wire rack and pat dry."
+    },
+    {
+      "t": 89,
+      "text": "Holding a knife upright, scrape firmly across the skin to clean it, without cutting it. Wipe the knife and pat the skin dry again thoroughly."
+    },
+    {
+      "t": 117,
+      "text": "Whisk the salt, sugar, white pepper and five-spice, then add the Shaoxing wine to make a crumbly paste."
+    },
+    {
+      "t": 134,
+      "text": "Turn the belly meat-side up and score the meat in a crosshatch about 1/2 inch deep. Rub the paste into the meat only, keeping it off the skin."
+    },
+    {
+      "t": 165,
+      "text": "Flip it skin-side up and salt the skin all over. Refrigerate uncovered overnight, about 24 hours, until the skin is dry and leathery. Trim off any part without skin."
+    },
+    {
+      "t": 326,
+      "text": "Rice: rinse and steam the rice (a rice cooker is easiest) and keep it warm."
+    },
+    {
+      "t": 331,
+      "text": "Bok choy: halve each head, then quarter it through the root. Finely chop the garlic."
+    },
+    {
+      "t": 365,
+      "text": "Heat the oil in a 12-inch stainless pan until very hot. Sear the bok choy cut-side down in batches, about 2 minutes per side, salting lightly, until charred in spots."
+    },
+    {
+      "t": 400,
+      "text": "Return all the bok choy to the pan, lower the heat to medium, add the water, then turn to low and steam 3-4 minutes (covered if you like) until tender-crisp."
+    },
+    {
+      "t": 426,
+      "text": "Whisk the soy sauce, rice vinegar and honey. Turn the heat to medium-high, pour it over the bok choy and boil 2-3 minutes, tossing, until reduced to a glaze. Turn off the heat and toss in the garlic."
+    },
+    {
+      "t": 470,
+      "text": "After curing, brush the skin very lightly with rice vinegar, then cover the whole skin with a thick layer of salt, keeping it from falling down the sides."
+    },
+    {
+      "t": 498,
+      "text": "Fold foil up around the belly into a snug box with the skin exposed. Place it in an air fryer preheated to 250°F and cook 30 minutes."
+    },
+    {
+      "t": 517,
+      "text": "Set it on a rack, lift it out of the foil and brush or pick off the salt crust. Return it to the foil, keeping the skin uncovered, and brush the skin with a very small amount of oil."
+    },
+    {
+      "t": 549,
+      "text": "Air fry at 400°F for 30-40 minutes, checking halfway and again near the end, until the skin is puffed, crisp and not burnt. Rest before cutting."
+    },
+    {
+      "t": 563,
+      "text": "Serve the pork belly in a bowl over steamed rice with the bok choy."
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "slug": "spicy-vodka-pasta-joshua-weissman",
+  "market": "US",
+  "title": "Spicy Gochujang Vodka Rigatoni with Guanciale",
+  "summary": "Rigatoni in a creamy vodka sauce of crisp guanciale, fresh Fresno chiles, garlic, gochujang and caramelized tomato paste, emulsified with pecorino and cold butter.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/S-E0KQW-Nl0.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Spicy Vodka Pasta' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it links this video): https://www.joshuaweissman.com/recipes/the-perfect-spicy-vodka-pasta-recipe (serves 4, prep 15 min, cook 15 min). Servings and times are from the written recipe. Pasta: he offers dried rigatoni or homemade extruded semolina rigatoni (500 g semolina + 250 g water, dried overnight) and cooks both to compare. Dried is named first and is the default in the written recipe ('dried or homemade'), so 1 lb dried rigatoni is counted (written recipe; the video gives no amount); the homemade dough is excluded as an alternative (house rule 9). The overnight drying is not in the times. The video states every sauce amount. Vodka 1 Tbsp is cooked into the sauce and is counted (recipe contains alcohol). Our estimates: kosher salt 1/2 tsp with the chiles and garlic ('a little bit') and 1/2 tsp in the cream sauce ('just a touch'). About 1/4 cup pasta water is counted as water. Not counted: salt in the pasta water (house rule 4); the final salt adjustment (only if needed); bacon (alternative to guanciale); pecorino or Parmigiano and black pepper at serving (no amount). Guanciale uses the existing pork jowl proxy (sodium understated). Fresno chiles use the red-chili slug at 14 g each.",
+  "ingredients": [
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "1 lb dried rigatoni",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "with dried rigatoni",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-perfect-spicy-vodka-pasta-recipe",
+      "amount_note": "No amount in the video; the written recipe gives 1 lb (454 g), dried or homemade.",
+      "t": 371.28
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "kosher-salt",
+      "text": "Salt for the pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "season it generously with salt",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water (house rule)",
+      "t": 272.64
+    },
+    {
+      "group": "Homemade rigatoni (alternative)",
+      "ingredient": "semolina",
+      "text": "500 g semolina flour (homemade extruded rigatoni)",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "500 g of semolina flour",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 55.92
+    },
+    {
+      "group": "Homemade rigatoni (alternative)",
+      "ingredient": "water",
+      "text": "250 g water (homemade rigatoni dough)",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 g of water",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 61.2
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "1/4 cup extra-virgin olive oil",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of extra virgin olive oil",
+      "t": 282.88
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "guanciale",
+      "text": "4 oz guanciale, cut in 1/8-inch cubes",
+      "quantity": 4,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "you're going to need about 4 oz of",
+      "preparation": "cut into 1/8-inch cubes",
+      "t": 252.32
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "bacon",
+      "text": "Bacon, in place of guanciale",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "you can also use bacon",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 246.48
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "red-chili",
+      "text": "2 red Fresno chiles, seeded and finely diced",
+      "quantity": 2,
+      "unit": "pepper",
+      "basis": "stated",
+      "evidence": "i got two red fresnos",
+      "preparation": "seeded, finely diced",
+      "t": 147.12
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "5 cloves garlic, thinly sliced",
+      "quantity": 5,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "five cloves of garlic",
+      "preparation": "thinly sliced",
+      "t": 240.96
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, a little with the chiles and garlic",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season with a little bit of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little bit'); 1/2 tsp (1.5 g) is our estimate.",
+      "t": 307.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sugar",
+      "text": "2 1/2 tsp granulated sugar",
+      "quantity": "2 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 and 1/2 teaspoon of granulated sugar",
+      "t": 312.16
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "gochujang",
+      "text": "3 Tbsp gochujang",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "3 tablespoons of an unlikely choice go jang",
+      "t": 326.96
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomato-paste",
+      "text": "1 cup tomato paste",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup of the nicest tomato paste",
+      "t": 340.0
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "vodka",
+      "text": "1 Tbsp vodka",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "the vodka 1 tbsp",
+      "amount_note": "Cooked into the sauce; counted (recipe contains alcohol).",
+      "t": 387.68
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "water",
+      "text": "1/4 cup water",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of water",
+      "t": 392.24
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "heavy-cream",
+      "text": "1 1/2 cups heavy whipping cream",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 and 1/2 cups of heavy whipping cream",
+      "t": 397.12,
+      "qualifier": "fluid"
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, a touch in the cream sauce",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season this with just a touch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('just a touch'); 1/2 tsp (1.5 g) is our estimate.",
+      "t": 402.64
+    },
+    {
+      "group": "To finish",
+      "ingredient": "pecorino-romano",
+      "text": "3/4 cup grated pecorino",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3/4 of a cup of shredded pecorino cheese",
+      "qualifier": "grated",
+      "amount_note": "He says shredded; the written recipe says grated, 75 g, which matches the grated-cup weight.",
+      "t": 435.28
+    },
+    {
+      "group": "To finish",
+      "ingredient": "butter-unsalted",
+      "text": "2 Tbsp ice-cold unsalted butter, cubed",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tbsp of ice cold butter",
+      "t": 439.92
+    },
+    {
+      "group": "To finish",
+      "ingredient": "water",
+      "text": "About 1/4 cup pasta water, added a ladle at a time",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about 1/4 cup of pasta water",
+      "t": 464.8
+    },
+    {
+      "group": "To finish",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, final adjustment",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "adjust salt levels as needed cuz this is the",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; only if needed after tasting",
+      "t": 493.68
+    },
+    {
+      "group": "To finish",
+      "ingredient": "pecorino-romano",
+      "text": "More pecorino or Parmigiano, grated over to serve",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some more pecarino or parmesan riciano",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, no amount",
+      "t": 504.4
+    },
+    {
+      "group": "To finish",
+      "ingredient": "black-pepper",
+      "text": "Freshly cracked black pepper, to serve",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "fresh cracked black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 510.08
+    }
+  ],
+  "steps": [
+    {
+      "t": 55,
+      "text": "Optional homemade rigatoni: mix the semolina and water by hand into a dry dough that just holds together, extrude it through a rigatoni die, cut to length, toss with semolina and dry uncovered in the fridge overnight. Or use dried rigatoni."
+    },
+    {
+      "t": 147,
+      "text": "Stem and seed the Fresno chiles and dice them very finely; thinly slice the garlic; cut the guanciale into 1/8-inch cubes."
+    },
+    {
+      "t": 272,
+      "text": "Bring a pot of water to a boil and salt it heavily."
+    },
+    {
+      "t": 282,
+      "text": "Warm the olive oil in a deep sauté pan over medium-low and cook the guanciale, stirring often, until crisp and brown."
+    },
+    {
+      "t": 305,
+      "text": "Add the chiles and garlic for 30-45 seconds until fragrant, salt lightly, then stir in the sugar."
+    },
+    {
+      "t": 326,
+      "text": "Stir in the gochujang and tomato paste and cook 2-3 minutes until the paste starts to caramelize on the pan. Start the dried pasta now and cook until al dente."
+    },
+    {
+      "t": 385,
+      "text": "Add the vodka and water to loosen, then the cream and a touch of salt. Bring to a boil on medium-high, then simmer on low 1-2 minutes; turn it off if the pasta is not ready."
+    },
+    {
+      "t": 432,
+      "text": "Lift the pasta into the sauce with a spider, toss, then add the pecorino and cold butter and toss or stir hard, adding about 1/4 cup pasta water a ladle at a time, until glossy and clinging. Taste and adjust salt."
+    },
+    {
+      "t": 504,
+      "text": "Serve topped with more grated pecorino or Parmigiano and cracked black pepper."
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "slug": "steak-frites-joshua-weissman-easy",
+  "market": "US",
+  "title": "Easy Steak Frites with Frozen Fries and Sauce au Poivre",
+  "summary": "Butter-basted New York strip with store-bought frozen fries deep-fried until crisp and a quick brandy, peppercorn and cream pan sauce.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/7TSexgaX8SY.json"
+  },
+  "cuisine": "French",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Perfect Steak Frites At Home' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe (serves 2, prep 30 min, cook 30 min, one page for both fry methods and both sauces). This file is the easier version: store-bought frozen fries deep-fried, with the au poivre sauce (he says either sauce works on the plate). Servings: 2, stated on the page. Times are left null: the page's 30 + 30 minutes cover both fry methods and both sauces together, are not split by version, and leave out the steaks' 30-minute tempering and (from scratch) the freezing of the fries, ideally overnight. The video shows two fry methods (from scratch and store-bought frozen) and two sauces (a L'Entrecôte-style sauce he calls better, and an easier au poivre); we pair the better and the easier ones as two versions (house rule 6), and the steak lines are repeated in both. Steak: no weight is given anywhere; 14 oz per 1 1/2-inch New York strip is our estimate (28 oz for two). Our estimate of 1 3/4 tsp kosher salt for seasoning the steaks 'very generously' is counted. The searing oil (2-3 Tbsp; page 2 Tbsp) stays in the pan when the steak is lifted out and is not counted; the 1/4 cup basting butter is counted in full because he bastes with it and spoons it over the resting steak, though some is left in the pan. The basting garlic and thyme (counts from the page) are not plated and are not counted. Chives for garnish count at the page's 2 Tbsp (house rule 8); flaky salt and pepper have no amount and are not counted. New York strip uses the USDA top loin steak record. Fries: no amount in the video or on the page; 1 1/2 lb (680 g) for two is our estimate, matching the page's potato amount for the from-scratch fries. The 3 quarts of frying oil are not counted; absorbed oil is 10% of the frozen weight, 68 g (house rule 2). He says most frozen fries are pre-seasoned and need no salt, so none is counted. The USDA frozen-fries record is unprepared, as with other catalogue recipes. Sauce au poivre: counted in full; it is a small pan sauce (about 2/3 cup after reducing, plus butter) for two plates, spooned over the steak. Amounts from the page: 1 Tbsp peppercorns and 2 cloves garlic; shallot 40 g and 1/4 tsp salt are our estimates. The brandy is part of the recipe, not optional, so it counts as stated; it is flambéed and reduced by 80-90%, so its alcohol energy is overstated. Worcestershire 1-2 tsp, optional but added: 1 tsp counted.",
+  "ingredients": [
+    {
+      "group": "Fries",
+      "ingredient": "french-fries-frozen",
+      "text": "Store-bought frozen fries (any brand)",
+      "quantity": "1 1/2",
+      "unit": "lb",
+      "basis": "estimated",
+      "evidence": "find any brand of frozen fries",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the page. 1 1/2 lb (680 g) for two is our estimate, matching the potato amount the written recipe gives for the from-scratch fries.",
+      "t": 925.199
+    },
+    {
+      "group": "Fries",
+      "ingredient": "canola-oil",
+      "text": "About 3 quarts vegetable oil in a 7-quart pot, for frying at 325-350°F",
+      "quantity": 3,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "vegetable oil 3 quarts in a 7 qu pot",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 935.759
+    },
+    {
+      "group": "Fries",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 68,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "vegetable oil 3 quarts in a 7 qu pot",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw (frozen) weight of the fried food (house rule 2): 680 g x 10% = 68 g.",
+      "t": 935.759
+    },
+    {
+      "group": "Fries",
+      "ingredient": "kosher-salt",
+      "text": "Salt, only if needed (most frozen fries are pre-seasoned)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "taste one first before seasoning them",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; he says they usually need none",
+      "t": 951.0
+    },
+    {
+      "group": "Steak",
+      "ingredient": "beef-strip-steak",
+      "text": "2 large New York strip steaks, 1 1/2-2 inches thick, at room temperature",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "we have a beautiful new york strip",
+      "amount_source": "our_estimate",
+      "amount_note": "Neither the video nor the written recipe gives a weight: the video asks for New York strip (or ribeye) at least 1 1/2-2 inches thick, the page says 2 large. 14 oz per steak at 1 1/2 inches is our estimate: 2 x 14 = 28 oz. Boneless cut, no bone adjustment.",
+      "t": 306.32
+    },
+    {
+      "group": "Steak",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt (Diamond Crystal), very generously on both sides",
+      "quantity": "1 3/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season it very generously with kosher salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount stated; he says much of it falls off. Our estimate: about 1 tsp per lb of steak, 1 3/4 tsp for 28 oz.",
+      "t": 376.16
+    },
+    {
+      "group": "Steak",
+      "ingredient": "black-pepper",
+      "text": "A little black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little bit of pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 387.759
+    },
+    {
+      "group": "Steak",
+      "ingredient": "canola-oil",
+      "text": "2-3 Tbsp high-heat oil (vegetable, canola, avocado), for searing",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about two to 3 tablespoons",
+      "in_nutrition": false,
+      "excluded_reason": "searing oil left in the pan; the steak is lifted out",
+      "amount_note": "2-3 Tbsp stated; the written recipe gives 2 Tbsp.",
+      "t": 408.16
+    },
+    {
+      "group": "Steak",
+      "ingredient": "garlic",
+      "text": "4 cloves garlic, lightly crushed, for basting",
+      "quantity": 4,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "lightly crushed garlic to the pan",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "No count in the video; the written recipe gives 4 cloves.",
+      "in_nutrition": false,
+      "excluded_reason": "basting aromatic; not plated",
+      "t": 501.56
+    },
+    {
+      "group": "Steak",
+      "ingredient": "thyme-fresh",
+      "text": "A handful of fresh thyme (about 10 sprigs), for basting",
+      "quantity": 10,
+      "unit": "sprig",
+      "basis": "stated",
+      "evidence": "a handful of fresh thyme",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "'A handful' in the video; the written recipe gives 10 sprigs.",
+      "in_nutrition": false,
+      "excluded_reason": "basting aromatic; not plated",
+      "t": 501.56
+    },
+    {
+      "group": "Steak",
+      "ingredient": "butter-unsalted",
+      "text": "About 1/4 cup unsalted butter, for basting",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "butter probably closer to 1/4 cup",
+      "amount_note": "He says a few tablespoons, closer to 1/4 cup (the page also says 1/4 cup). Counted in full: he bastes the steak with it in the pan and again while it rests, though some stays in the pan.",
+      "t": 507.56
+    },
+    {
+      "group": "To finish",
+      "ingredient": "chives",
+      "text": "Thinly sliced chives, to garnish",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "thinly sliced chives and serve immediately",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "No amount in the video; the written recipe gives 2 Tbsp (6 g) for garnish, so it counts (house rule 8).",
+      "t": 1002.8
+    },
+    {
+      "group": "To finish",
+      "ingredient": "salt",
+      "text": "Flaky salt, on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of flaky salt on top",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1001.639
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "butter-unsalted",
+      "text": "2 1/2 Tbsp unsalted butter",
+      "quantity": "2 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 and 1/2 tbsp of unsalted butter",
+      "t": 763.04
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "black-pepper",
+      "text": "1 Tbsp black peppercorns, roughly cracked",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "rough cracked black pepper corns",
+      "qualifier": "whole",
+      "preparation": "roughly cracked",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "No amount in the video; the written recipe gives 1 Tbsp (12 g).",
+      "t": 769.639
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "shallot",
+      "text": "1 shallot, finely diced",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "shallot one this is much simpler",
+      "amount_source": "our_estimate",
+      "amount_note": "1 shallot stated, no size; USDA has no per-shallot weight, so 40 g (a medium shallot) is our estimate.",
+      "t": 743.279
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "garlic",
+      "text": "2 cloves garlic, thinly sliced",
+      "quantity": 2,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "i also like a little garlic",
+      "preparation": "thinly sliced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "No count in the video; the written recipe gives 2 cloves.",
+      "t": 754.0
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "kosher-salt",
+      "text": "A touch of salt, and more to taste at the end",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "just a touch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "'A touch' with the shallots and 'a little salt to taste' at the end; 1/4 tsp kosher salt in all is our estimate.",
+      "t": 785.279
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "brandy",
+      "text": "1/4 cup brandy, flambéed and reduced",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "brandy 1/4 cup",
+      "amount_note": "Counted as stated; he reduces it by 80-90% and it may ignite, so most of its alcohol energy is lost and energy is overstated. The page also allows cognac or whisky.",
+      "t": 801.88
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "beef-broth",
+      "text": "1/2 cup beef stock",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a/2 cup of beef stock",
+      "t": 814.399
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "heavy-cream",
+      "text": "1/2 cup heavy cream",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/2 cup of heavy cream",
+      "qualifier": "fluid",
+      "t": 830.079
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "butter-unsalted",
+      "text": "A couple of tablespoons cold butter, to finish",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a couple of tablespoons of cold butter",
+      "t": 847.32
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "worcestershire-sauce",
+      "text": "1-2 tsp Worcestershire sauce (optional)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "teaspoon 2 teaspoons of wor shure sauce",
+      "optional": true,
+      "amount_note": "He says about 1-2 tsp, optional, and adds it; we use the low end, 1 tsp.",
+      "t": 865.279
+    }
+  ],
+  "steps": [
+    {
+      "t": 306,
+      "text": "Use thick New York strip (or ribeye) steaks, 1 1/2-2 inches thick, brought to room temperature. Score the fat cap in a 1/4-inch crosshatch without cutting into the meat."
+    },
+    {
+      "t": 364,
+      "text": "Pat the steaks very dry. Season heavily with kosher salt and a little pepper on both sides, from high up, then drag them through the fallen seasoning. Let them sit on paper towels to soak up moisture."
+    },
+    {
+      "t": 402,
+      "text": "Heat 2-3 Tbsp high-heat oil in a 12-inch stainless skillet over medium-high until barely smoking. Lay the steaks in away from you and press for full contact. Sear 2-3 minutes until a crust forms, flip, and sear about 1 minute more."
+    },
+    {
+      "t": 485,
+      "text": "Lower to medium, tilt the steak onto its fat cap at the edge of the pan to render and crisp it. Add the crushed garlic, thyme and about 1/4 cup butter."
+    },
+    {
+      "t": 516,
+      "text": "When the butter has melted, tilt the pan and baste the steak continuously for 1-2 minutes, until it reads 135°F inside for medium rare. Rest it 5 minutes with the garlic on top, spooning over a little more of the brown butter."
+    },
+    {
+      "t": 743,
+      "text": "Sauce: finely dice the shallot and thinly slice the garlic. Roughly crack the peppercorns into large pieces."
+    },
+    {
+      "t": 763,
+      "text": "Melt 2 1/2 Tbsp butter in a pan over medium. Toast the cracked peppercorns about 25 seconds, then add the shallot, garlic and a touch of salt and soften on medium-low about 2 minutes."
+    },
+    {
+      "t": 799,
+      "text": "Raise the heat to medium-high and add the brandy, carefully, as it may ignite. Reduce it by 80-90%."
+    },
+    {
+      "t": 814,
+      "text": "Add the beef stock, bring to a boil and reduce by half, 1-2 minutes. Add the cream and simmer 30 seconds to a minute until it coats a spoon."
+    },
+    {
+      "t": 845,
+      "text": "Off the heat, swirl in a couple of tablespoons of cold butter until glossy. Season with salt and add a teaspoon or two of Worcestershire."
+    },
+    {
+      "t": 925,
+      "text": "Fries: heat about 3 quarts vegetable oil in a 7-quart pot to 325-350°F. Fry store-bought frozen fries straight from the freezer, about 2 minutes, until golden and crisp. Drain well and taste before salting; most are already seasoned."
+    },
+    {
+      "t": 968,
+      "text": "Pile fries on two-thirds of a large plate. Slice the rested steak a little under 1/4 inch thick, fan it beside the fries, spoon the sauce down one side so it covers half the steak and some fries, and finish with flaky salt and chives."
+    }
+  ]
+}

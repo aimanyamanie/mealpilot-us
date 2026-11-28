@@ -1,0 +1,207 @@
+{
+  "slug": "chewy-brownies-joshua-weissman",
+  "market": "US",
+  "title": "Chewy Brown Butter Dulce de Leche Brownies",
+  "summary": "Dense, taffy-chewy brownies made with deeply browned butter, dulce de leche, 70% dark chocolate and powdered sugar, baked low and slow in an 8x8 pan.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/njNUwh3Yu2A.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 9,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 25,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Chewy Brownies You'll Ever Eat' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe (it links this video): https://www.joshuaweissman.com/recipes/best-ever-chewy-brownies-recipe (serves 9, prep 20 min, cook 20-25 min plus cooling). Servings: 9, stated in the video ('nine even squares') and on the page. Cook time is the upper end of the 20-25 min bake at 325°F; cooling to room temperature before slicing is not included. Every amount is stated in the video and matches the page. The extra 4 oz chopped chocolate is optional, but he adds it (70% dark), so it counts (house rule 11). Not counted: the baking spray for the pan (greasing, no amount). The browned butter loses some water, which does not change its calories; it is entered as raw butter.",
+  "ingredients": [
+    {
+      "group": "Brown butter base",
+      "ingredient": "butter-unsalted",
+      "text": "6 1/2 Tbsp (92 g) unsalted butter, browned",
+      "quantity": "6 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "six and a half tablespoons ... of unsalted butter",
+      "preparation": "browned",
+      "t": 36.96
+    },
+    {
+      "group": "Brown butter base",
+      "ingredient": "dulce-de-leche",
+      "text": "1/2 cup (150 g) dulce de leche",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "add half a cup ... of dulce de leche",
+      "t": 66.72
+    },
+    {
+      "group": "Brown butter base",
+      "ingredient": "chocolate-dark",
+      "text": "8 oz (227 g) 70% dark chocolate, finely chopped",
+      "quantity": 8,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "8 oz of finely chopped dark chocolate around 70% cacao",
+      "preparation": "finely chopped",
+      "t": 90.92
+    },
+    {
+      "group": "Batter",
+      "ingredient": "egg",
+      "text": "1 large egg",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one egg and one egg yolk",
+      "t": 110.44
+    },
+    {
+      "group": "Batter",
+      "ingredient": "egg-yolk",
+      "text": "1 large egg yolk",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one egg and one egg yolk",
+      "t": 110.44
+    },
+    {
+      "group": "Batter",
+      "ingredient": "vanilla-extract",
+      "text": "2 tsp vanilla extract",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 tsp of vanilla extract",
+      "t": 114.6
+    },
+    {
+      "group": "Batter",
+      "ingredient": "canola-oil",
+      "text": "2 1/2 Tbsp vegetable oil",
+      "quantity": "2 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 and 1/2 tbsp of vegetable oil",
+      "t": 114.6
+    },
+    {
+      "group": "Batter",
+      "ingredient": "baking-soda",
+      "text": "1/8 tsp baking soda",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "eighth of a teaspoon of baking soda",
+      "t": 116.92
+    },
+    {
+      "group": "Batter",
+      "ingredient": "salt",
+      "text": "1/2 tsp fine sea salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of fine sea salt",
+      "t": 119.4
+    },
+    {
+      "group": "Batter",
+      "ingredient": "powdered-sugar",
+      "text": "1 1/4 cups (150 g) powdered sugar",
+      "quantity": "1 1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 and 1/4 cup of powdered sugar",
+      "t": 130.16
+    },
+    {
+      "group": "Batter",
+      "ingredient": "cocoa-powder",
+      "text": "1/4 cup unsweetened cocoa powder",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a 1/4 cup of cocoa powder",
+      "t": 148.24
+    },
+    {
+      "group": "Batter",
+      "ingredient": "flour-all-purpose",
+      "text": "5 Tbsp all-purpose flour",
+      "quantity": 5,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "5 tablespoons of all-purpose flour",
+      "t": 150.24
+    },
+    {
+      "group": "Batter",
+      "ingredient": "chocolate-dark",
+      "text": "4 oz (113 g) 70% dark chocolate, chopped (optional; he uses it)",
+      "quantity": 4,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "you can add 4 oz of finely chopped chocolate",
+      "preparation": "finely chopped",
+      "t": 163.0
+    },
+    {
+      "group": "Pan",
+      "ingredient": "canola-oil",
+      "text": "Baking spray, for the pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of baking spray",
+      "in_nutrition": false,
+      "excluded_reason": "pan greasing, amount not stated",
+      "t": 212.84
+    }
+  ],
+  "steps": [
+    {
+      "t": 36,
+      "text": "Melt the butter in a small pot over medium heat, then keep cooking, swirling now and then, until it is very deeply browned (nearly black flecks) and smells nutty, a few minutes."
+    },
+    {
+      "t": 65,
+      "text": "Turn off the heat and whisk in the dulce de leche until it comes together, then stir in the chopped dark chocolate until melted. It may look broken; that is fine."
+    },
+    {
+      "t": 109,
+      "text": "In a large bowl, whisk the egg and yolk, then the vanilla, oil, baking soda and salt. Whisk in the chocolate mixture until even."
+    },
+    {
+      "t": 130,
+      "text": "Whisk in the powdered sugar, then use a spatula to mix in the cocoa powder and flour until smooth and very thick. Fold in the extra chopped chocolate if using."
+    },
+    {
+      "t": 173,
+      "text": "Cut a parchment sling to the width of an 8x8-inch pan, spray the pan lightly so the paper sticks, and press it in. Scrape in the batter and flatten it into an even layer."
+    },
+    {
+      "t": 229,
+      "text": "Bake at 325°F for 20-25 minutes."
+    },
+    {
+      "t": 236,
+      "text": "Cool completely to room temperature, then lift out with the sling and cut into 9 squares."
+    }
+  ]
+}

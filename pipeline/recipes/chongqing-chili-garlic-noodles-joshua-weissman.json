@@ -1,0 +1,405 @@
+{
+  "slug": "chongqing-chili-garlic-noodles-joshua-weissman",
+  "market": "US",
+  "title": "Chongqing-Style Chili Oil Noodles with Crispy Pork",
+  "summary": "Fresh wheat noodles in a bowl of homemade spiced Sichuan chili oil with garlic water, sesame paste, numbing peppercorn and a splash of stock, topped with soy-glazed crispy ground pork, peanuts and green onion.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/ZruAfXHBrNk.json"
+  },
+  "cuisine": "Chinese",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 45,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Chili Garlic Noodles Ever' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it links this video): https://www.joshuaweissman.com/recipes/best-chili-garlic-noodles-recipe (prep 15 min, cook 45 min; no servings given). Servings: 4, estimated: he uses 'a half, maybe 3/4 of a pound' of noodles per bowl and the written recipe uses 2 lb of noodles, so 4 bowls at the low end. Per-bowl amounts from the video are multiplied by 4: sesame paste about 2 tsp per bowl (the page gives 1/4 cup in total; the video wins, 8 tsp) and a pinch of ground green Sichuan peppercorn per bowl (the video gives no amount; the page lists 2 Tbsp in total but its method says a pinch per bowl; we use 4 pinches). Chili oil: the 2 cups of oil and its seasonings make far more than four bowls take; he ladles a generous ladleful into each bowl and spoons more on top, and the oil is tossed with the noodles, so 50% of the chili oil is counted (house rule 10 default for a tossed sauce, rather than 25% for a brushed or dunked oil, because it is mixed through the noodles); text keeps the full batch. The aromatics fried in the oil (garlic, shallots, star anise, black cardamom, cinnamon) are strained out and not counted. Garlic water: 2 Tbsp grated garlic + 4 Tbsp water; he adds 'a tablespoon or two' per bowl, so 1 Tbsp x 4 bowls = 4 of the 6 Tbsp, two-thirds, is counted (house rule 10, stated share). Ranges, low end used: sugar and soy sauce for the pork (video 1 1/2 Tbsp sugar and 3-4 Tbsp soy; page 1-2 Tbsp sugar), 3-4 garlic cloves. From the written recipe: 2 lb Chongqing noodles and 2 cups chicken stock; the stock is optional ('to your liking') but he adds it in the video, so it counts (house rule 11). The spray oil for the pork pan is not counted (amount not stated). Proxies: Sichuan chili flakes use the red pepper flakes slug; Sichuan peppercorn (red and green) uses the existing black-pepper proxy; toasted rapeseed oil uses its existing canola proxy; fresh Chongqing noodles are a new slug proxied by USDA fresh-refrigerated pasta (which contains egg); sesame paste is a new slug (USDA sesame butter paste). See new_h11.csv.",
+  "ingredients": [
+    {
+      "group": "Chili oil (half counted)",
+      "ingredient": "canola-oil",
+      "text": "1 1/2 cups neutral oil (vegetable, canola or avocado)",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "1 and 1/2 cups of a neutral tasting oil",
+      "amount_source": "our_estimate",
+      "amount_note": "1 1/2 cups stated (full batch); 50% of the chili oil counted (house rule 10).",
+      "t": 100.799
+    },
+    {
+      "group": "Chili oil (half counted)",
+      "ingredient": "toasted-rapeseed-oil",
+      "text": "1/2 cup toasted rapeseed oil",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "half a cup of rape seed oil",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 cup stated (full batch); 50% of the chili oil counted (house rule 10).",
+      "t": 109.04
+    },
+    {
+      "group": "Chili oil (half counted)",
+      "ingredient": "garlic",
+      "text": "10 whole peeled garlic cloves",
+      "quantity": 10,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "10 cloves of whole peeled garlic",
+      "in_nutrition": false,
+      "excluded_reason": "oil aromatic, strained out",
+      "t": 117.36
+    },
+    {
+      "group": "Chili oil (half counted)",
+      "ingredient": "shallot",
+      "text": "2 shallots, peeled and halved",
+      "quantity": 2,
+      "unit": null,
+      "basis": "stated",
+      "evidence": "two shallots cut in half",
+      "in_nutrition": false,
+      "excluded_reason": "oil aromatic, strained out",
+      "t": 121.28
+    },
+    {
+      "group": "Chili oil (half counted)",
+      "ingredient": "star-anise",
+      "text": "4 star anise",
+      "quantity": 4,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "four star",
+      "in_nutrition": false,
+      "excluded_reason": "oil aromatic, strained out",
+      "t": 123.36
+    },
+    {
+      "group": "Chili oil (half counted)",
+      "ingredient": "cardamom",
+      "text": "3 black cardamom pods",
+      "quantity": 3,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "three black cardamom pods",
+      "in_nutrition": false,
+      "excluded_reason": "oil aromatic, strained out",
+      "t": 125.68
+    },
+    {
+      "group": "Chili oil (half counted)",
+      "ingredient": "cinnamon",
+      "text": "1 cinnamon stick",
+      "quantity": 1,
+      "unit": "stick",
+      "basis": "stated",
+      "evidence": "one cinnamon stick",
+      "in_nutrition": false,
+      "excluded_reason": "oil aromatic, strained out",
+      "t": 125.68
+    },
+    {
+      "group": "Chili oil (half counted)",
+      "ingredient": "chili-flakes",
+      "text": "2/3 cup Sichuan chili flakes",
+      "quantity": "1/3",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "into sichuan chili flakes ... 2/3 of a cup of that",
+      "amount_source": "our_estimate",
+      "amount_note": "2/3 cup stated (full batch; the written recipe says 40 g); 50% of the chili oil counted (house rule 10).",
+      "t": 172.56
+    },
+    {
+      "group": "Chili oil (half counted)",
+      "ingredient": "sichuan-peppercorn",
+      "text": "2 tsp ground red Sichuan peppercorn",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "2 tsp of ground red sichuan peppercorn",
+      "amount_source": "our_estimate",
+      "amount_note": "2 tsp stated (full batch); 50% of the chili oil counted (house rule 10).",
+      "t": 185.599,
+      "qualifier": "ground"
+    },
+    {
+      "group": "Chili oil (half counted)",
+      "ingredient": "kosher-salt",
+      "text": "1 1/2 Tbsp kosher salt",
+      "quantity": "3/4",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "one and a half tablespoons of kosher salt",
+      "amount_source": "our_estimate",
+      "amount_note": "1 1/2 Tbsp stated (full batch); 50% of the chili oil counted (house rule 10).",
+      "t": 197.04
+    },
+    {
+      "group": "Chili oil (half counted)",
+      "ingredient": "msg",
+      "text": "2 tsp MSG",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "2 tsp of msg",
+      "amount_source": "our_estimate",
+      "amount_note": "2 tsp stated (full batch); 50% of the chili oil counted (house rule 10).",
+      "t": 205.599
+    },
+    {
+      "group": "Chili oil (half counted)",
+      "ingredient": "sugar",
+      "text": "1 Tbsp sugar",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "1 tbsp of sugar to balance things out",
+      "amount_source": "our_estimate",
+      "amount_note": "1 Tbsp stated (full batch); 50% of the chili oil counted (house rule 10).",
+      "t": 205.599
+    },
+    {
+      "group": "Chili oil (half counted)",
+      "ingredient": "sesame-seeds",
+      "text": "1 Tbsp toasted sesame seeds",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "of toasted sesame seeds for a little crunch",
+      "amount_source": "our_estimate",
+      "amount_note": "1 Tbsp stated (full batch); 50% of the chili oil counted (house rule 10).",
+      "t": 211.92
+    },
+    {
+      "group": "Chili oil (half counted)",
+      "ingredient": "black-vinegar",
+      "text": "1 Tbsp Chinese black vinegar",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "1 tbsp of chinese black vinegar",
+      "amount_source": "our_estimate",
+      "amount_note": "1 Tbsp stated (full batch); 50% of the chili oil counted (house rule 10). He says most of it boils off; we count it anyway.",
+      "t": 229.599
+    },
+    {
+      "group": "Crispy pork",
+      "ingredient": "canola-oil",
+      "text": "A touch of spray oil, for the pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a touch of spray oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 274.479
+    },
+    {
+      "group": "Crispy pork",
+      "ingredient": "pork-ground",
+      "text": "1 lb high-fat ground pork (70-80% lean)",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "lb of ground pork. it's been heated",
+      "t": 281.199
+    },
+    {
+      "group": "Crispy pork",
+      "ingredient": "sugar",
+      "text": "1 1/2 Tbsp sugar",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 and 1/2 tablespoons of sugar",
+      "amount_note": "The written recipe says 1-2 Tbsp, to taste; the video's 1 1/2 Tbsp is used.",
+      "t": 362.0
+    },
+    {
+      "group": "Crispy pork",
+      "ingredient": "soy-sauce",
+      "text": "3-4 Tbsp soy sauce",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "3 to 4 tablespoons of soy sauce",
+      "amount_note": "He says 3 to 4 Tbsp; we use the low end, 3.",
+      "t": 363.919
+    },
+    {
+      "group": "Crispy pork",
+      "ingredient": "garlic",
+      "text": "3-4 garlic cloves, finely chopped",
+      "quantity": 3,
+      "unit": "clove",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "three to four cloves of finely chopped garlic",
+      "amount_note": "He says 3 to 4 cloves; we use the low end, 3.",
+      "t": 378.56
+    },
+    {
+      "group": "Garlic water (two-thirds counted)",
+      "ingredient": "garlic",
+      "text": "2 Tbsp grated fresh garlic",
+      "quantity": "1 1/3",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "about 2 tablespoon of garlic paste",
+      "amount_source": "our_estimate",
+      "amount_note": "2 Tbsp stated (full batch, 6 Tbsp of garlic water with the water). He adds 'a tablespoon or two' per bowl; 1 Tbsp x 4 bowls = 4 of 6 Tbsp, so two-thirds is counted (house rule 10): 1 1/3 Tbsp.",
+      "t": 406.639
+    },
+    {
+      "group": "Garlic water (two-thirds counted)",
+      "ingredient": "water",
+      "text": "4 Tbsp water",
+      "quantity": "2 2/3",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "4 tablespoon of water",
+      "amount_source": "our_estimate",
+      "amount_note": "4 Tbsp stated (full batch); two-thirds counted as above: 2 2/3 Tbsp.",
+      "t": 409.36
+    },
+    {
+      "group": "Bowls",
+      "ingredient": "wheat-noodles-fresh",
+      "text": "2 lb fresh Chongqing noodles (or any straight wheat noodle), about 1/2 lb per bowl",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "these specific chongqing style noodles",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/best-chili-garlic-noodles-recipe",
+      "amount_note": "The video says about 1/2-3/4 lb per bowl; the written recipe gives 2 lb (908 g) in total, which we read as 4 bowls.",
+      "t": 434.639
+    },
+    {
+      "group": "Bowls",
+      "ingredient": "sesame-paste",
+      "text": "About 2 tsp Chinese sesame paste per bowl",
+      "quantity": 8,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "sesame paste to your ... i put in about 2 tsps",
+      "amount_source": "our_estimate",
+      "amount_note": "About 2 tsp per bowl stated x 4 bowls (our servings estimate) = 8 tsp. The written recipe lists 1/4 cup in total; the video's per-bowl amount wins.",
+      "t": 495.36
+    },
+    {
+      "group": "Bowls",
+      "ingredient": "sichuan-peppercorn",
+      "text": "A pinch of ground green Sichuan peppercorn per bowl",
+      "quantity": 4,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "ground green sichuan pepperc corn",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video. The written recipe lists 2 Tbsp in its ingredients but says a pinch per bowl in the method; 1 pinch x 4 bowls is our estimate.",
+      "t": 493.12
+    },
+    {
+      "group": "Bowls",
+      "ingredient": "peanuts-roasted",
+      "text": "About 1/2 cup toasted peanuts, roughly chopped",
+      "quantity": "1/2",
+      "unit": "cup",
+      "preparation": "roughly chopped",
+      "basis": "stated",
+      "evidence": "cup of roughly chopped toasted peanuts",
+      "t": 416.72
+    },
+    {
+      "group": "Bowls",
+      "ingredient": "green-onion",
+      "text": "About 1 cup thinly sliced green onion",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "chopped",
+      "preparation": "thinly sliced",
+      "basis": "stated",
+      "evidence": "about 1 cup of thinly sliced green onion",
+      "t": 419.039
+    },
+    {
+      "group": "Bowls",
+      "ingredient": "chicken-broth",
+      "text": "2 cups hot chicken stock, to your liking (optional)",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "heated chicken stock to your liking",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/best-chili-garlic-noodles-recipe",
+      "amount_note": "The video adds stock 'to your liking' with no amount; the written recipe gives 2 cups (480 mL), optional. He adds it in the video, so it counts (house rule 11).",
+      "t": 501.52
+    }
+  ],
+  "steps": [
+    {
+      "t": 101,
+      "text": "Chili oil: in a 2-quart saucepan combine the neutral oil, toasted rapeseed oil, whole garlic cloves, halved shallots, star anise, black cardamom and cinnamon stick."
+    },
+    {
+      "t": 129,
+      "text": "Bring to a gentle simmer over medium heat and cook slowly for 20-30 minutes, until the aromatics are deeply browned but not burnt."
+    },
+    {
+      "t": 143,
+      "text": "Strain the oil through a fine metal strainer, discard the solids, return the oil to the pot and heat it over medium to 350°F."
+    },
+    {
+      "t": 170,
+      "text": "In a large heatproof bowl, whisk together the Sichuan chili flakes, ground red Sichuan peppercorn, kosher salt, MSG, sugar and sesame seeds."
+    },
+    {
+      "t": 220,
+      "text": "Once the oil hits 350°F, carefully pour it over the chili mixture and whisk. Stir in the black vinegar, standing back from the steam. Cool, then use or refrigerate airtight."
+    },
+    {
+      "t": 272,
+      "text": "Pork: lightly spray a 12-inch skillet and heat over medium-high. Press the ground pork into one flat layer and sear undisturbed 2-3 minutes until browned underneath."
+    },
+    {
+      "t": 312,
+      "text": "Flip and mash the pork as finely as you can with a masher or spatula, cooking 3-4 minutes, then keep cooking 1-2 minutes more, stirring now and then, until about half of it is crispy and the fat has rendered."
+    },
+    {
+      "t": 360,
+      "text": "Over medium heat, add the sugar and soy sauce, toss and cook 1-2 minutes until glazed. Turn off the heat and stir in the chopped garlic."
+    },
+    {
+      "t": 403,
+      "text": "Grate garlic to get about 2 Tbsp of paste and stir it into the water to make garlic water. Chop the toasted peanuts and thinly slice the green onions."
+    },
+    {
+      "t": 445,
+      "text": "Boil the fresh noodles 1 1/2-2 minutes (dried noodles per the package)."
+    },
+    {
+      "t": 481,
+      "text": "In each serving bowl, add a generous ladle of chili oil, a tablespoon or two of garlic water, a pinch of ground green Sichuan peppercorn, about 2 tsp sesame paste, some peanuts and green onion, and hot chicken stock to taste."
+    },
+    {
+      "t": 503,
+      "text": "Add the noodles, top with the crispy pork, more chili oil, peanuts and green onion, and serve."
+    }
+  ]
+}

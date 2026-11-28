@@ -1,0 +1,168 @@
+{
+  "slug": "fluffy-pancakes-joshua-weissman-ricotta",
+  "market": "US",
+  "title": "Fluffy Lemon Ricotta Pancakes",
+  "summary": "Quick pancakes made fluffy and moist with whole-milk ricotta, whole milk and a little lemon zest, mixed lumpy and cooked on a hot griddle.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/4r7Yl15-F7c.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Fluffy Pancakes (2 Ways)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe (it links this video): https://joshuaweissman.com/recipes/the-fluffiest-pancakes-youll-ever-make (one page for both versions: serves 6, prep 15 min, cook 30 min; it does not say whether the 6 servings are per version or for the page). Version 1 of 2: ricotta pancakes (from his cookbook). Servings: we apply the page's 6 to this version; the batter (about 3 cups) makes roughly 12-14 quarter-cup pancakes, about 2 each. Times are left null: the page's 15 + 30 min cover both versions and are not split. Every amount is stated in the video. The lemon zest is optional, but he adds it, so it counts (house rule 11); 2 tsp of zest is our estimate. The video does not grease the cast-iron griddle on camera; the page's butter or cooking spray for greasing is not included. Not counted: maple syrup and butter for serving (no amounts). The page notes a 5-minute batter rest; the video cooks right away.",
+  "ingredients": [
+    {
+      "group": "Dry",
+      "ingredient": "flour-all-purpose",
+      "text": "1 1/2 cups all-purpose flour",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 and 1/2 cups of allpurpose flour",
+      "t": 48.32
+    },
+    {
+      "group": "Dry",
+      "ingredient": "baking-powder",
+      "text": "2 tsp baking powder",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 tesps of baking powder",
+      "t": 50.8
+    },
+    {
+      "group": "Dry",
+      "ingredient": "baking-soda",
+      "text": "1/4 tsp baking soda",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/4 teaspoon of baking soda",
+      "t": 52.64
+    },
+    {
+      "group": "Dry",
+      "ingredient": "sugar",
+      "text": "2 Tbsp sugar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tbsps of sugar",
+      "t": 54.719
+    },
+    {
+      "group": "Dry",
+      "ingredient": "kosher-salt",
+      "text": "2 tsp kosher salt",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 tsps of kosher salt",
+      "t": 54.719
+    },
+    {
+      "group": "Dry",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 1 lemon (optional; he uses it)",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "the zest of one lemon",
+      "amount_source": "our_estimate",
+      "amount_note": "Stated as the zest of one lemon (the written recipe says one small lemon). 2 tsp of zest is our estimate for one small lemon.",
+      "t": 60.32
+    },
+    {
+      "group": "Wet",
+      "ingredient": "egg",
+      "text": "2 large eggs",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two whole eggs",
+      "t": 74.799
+    },
+    {
+      "group": "Wet",
+      "ingredient": "milk-whole",
+      "text": "1 cup whole milk",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup of whole milk",
+      "t": 77.2
+    },
+    {
+      "group": "Wet",
+      "ingredient": "canola-oil",
+      "text": "1 Tbsp neutral oil (canola, vegetable or avocado)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of a neutral tasting oil",
+      "t": 84.479
+    },
+    {
+      "group": "Wet",
+      "ingredient": "ricotta",
+      "text": "1 cup whole-milk ricotta",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup of whole milk ricotta",
+      "t": 92.64
+    },
+    {
+      "group": "To serve",
+      "ingredient": "maple-syrup",
+      "text": "Maple syrup and butter, for serving",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "maple syrup butter if you want",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 14.4
+    }
+  ],
+  "steps": [
+    {
+      "t": 48,
+      "text": "Whisk the flour, baking powder, baking soda, sugar, kosher salt and lemon zest together."
+    },
+    {
+      "t": 72,
+      "text": "In another bowl, whisk the eggs, then whisk in the milk and the oil, then the ricotta, until smooth."
+    },
+    {
+      "t": 108,
+      "text": "Pour the wet mixture into the dry and fold gently with the whisk just until combined. Leave lumps; overmixing makes them tough."
+    },
+    {
+      "t": 128,
+      "text": "Heat a cast-iron griddle or nonstick pan over medium heat. Pour 1/4-cup mounds of batter and round them out a little."
+    },
+    {
+      "t": 151,
+      "text": "Cook 2-3 minutes, until evenly browned underneath, flip, and cook just 30-45 seconds more, until it feels set. Repeat with the rest of the batter and serve with maple syrup and butter."
+    }
+  ]
+}

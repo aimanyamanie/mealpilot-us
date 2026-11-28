@@ -1,0 +1,130 @@
+{
+  "slug": "bechamel-joshua-weissman",
+  "market": "US",
+  "title": "Seasoned Béchamel",
+  "summary": "A classic white sauce: a quick butter-and-flour roux whisked with warm whole milk until glossy and nappé, then seasoned with salt, nutmeg and pepper.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/FSFTqzmuzy8.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 9,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Sauces Everyone Needs to Know' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this video: https://www.joshuaweissman.com/recipes/bechamel-recipe (serves 4, prep 5 min, cook 10 min). The video states the butter, flour and milk and matches the page. He says the best béchamels use milk reduced by half (4 cups down to 2) but uses plain hot whole milk; either way 2 cups of milk solids end up in the sauce, so 2 cups whole milk is counted. Seasonings (salt, nutmeg, black pepper and 'maybe some fresh garlic') have no amounts and are not counted. Servings: our estimate of 9 uses of 1/4 cup, a typical amount of a poured or layered white sauce (rule 14), from about 2 1/4 cups; the page's 4 is not used. Not written as its own recipe: he describes turning it into a Mornay by adding 1/4-1/2 the volume of grated cheese plus nutmeg, but does not make it in the video.",
+  "ingredients": [
+    {
+      "group": "Roux",
+      "ingredient": "butter-unsalted",
+      "text": "1/4 cup unsalted butter",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a quarter cup of unsalted",
+      "t": 616.6
+    },
+    {
+      "group": "Roux",
+      "ingredient": "flour-all-purpose",
+      "text": "1/4 cup all-purpose flour",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a quarter cup ... of all-purpose flour",
+      "t": 626.6
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "milk-whole",
+      "text": "2 cups whole milk, warmed",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two cups ... of milk",
+      "t": 681.6
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "kosher-salt",
+      "text": "Salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of salt, some fresh grated",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 816.04
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "nutmeg",
+      "text": "Freshly grated nutmeg, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some fresh grated ... nutmeg",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 816.04
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 817.64
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "garlic",
+      "text": "Fresh garlic, optional",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "maybe some ... fresh garlic",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 817.64
+    }
+  ],
+  "steps": [
+    {
+      "t": 616,
+      "text": "Melt the butter in a small pot over medium heat."
+    },
+    {
+      "t": 623,
+      "text": "Whisk in the flour a little at a time and cook, stirring often, 30-60 seconds, just long enough to cook out the raw flour taste without browning the roux."
+    },
+    {
+      "t": 698,
+      "text": "Add the warm whole milk a little at a time, whisking out any lumps after each addition as it thickens."
+    },
+    {
+      "t": 727,
+      "text": "Once all the milk is in, keep whisking over the heat; after a short stall it will suddenly thicken and turn glossy, about 2 minutes. It is ready when it coats a spoon and a finger drawn through leaves a clean line."
+    },
+    {
+      "t": 813,
+      "text": "Season with salt, freshly grated nutmeg, black pepper and, if you like, a little fresh garlic."
+    }
+  ]
+}

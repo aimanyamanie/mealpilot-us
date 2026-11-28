@@ -1,0 +1,337 @@
+{
+  "slug": "jianbing-joshua-weissman",
+  "market": "US",
+  "title": "Loaded Jianbing with Chinese Sausage",
+  "summary": "A large thin crepe cooked with a layer of egg, brushed with a doubanjiang-hoisin sauce and folded around herbs, cucumber, pickled mustard root, crisped Chinese sausage and fried wonton crackers.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/KJ5CW1Hsums.json"
+  },
+  "cuisine": "Chinese",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Authentic Chinese Breakfast At Home (Jianbing)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw), made with guest chef Jackie of Bing Mi in Portland. Written recipe for the same video (it links this video): https://joshuaweissman.com/recipes/jianbing-chinese-breakfast-recipe (serves 8, prep 30 min, cook 30 min). Servings: 8 (stated, written recipe; it lists 16 eggs for the topping at two per crepe). The video states the batter and sauce amounts. From the written recipe: 1 package (18 oz) egg roll wrappers, 12 oz Chinese sausage, 1 English cucumber, 1 bunch cilantro, 1 bunch green onions, 2 x 80 g packages zha cai and 16 eggs for the topping. Our estimates: 1 bunch cilantro = 60 g, 1 bunch green onions = 6 medium. Batter: counted in full. At the 6 oz (170 g) he uses per 15-inch crepe, the batter (about 1.8 kg) makes roughly 10 crepes, not 8, so per-serving batter is probably overstated by about 25%; we did not scale it because the written recipe gives 8 servings for the whole batch. The flour is counted as the video's 4 cups (the page says 600 g); the 'tiny bit more' flour added to thicken is not counted. Sauce: the batch is about 11 Tbsp (1/4 cup bean paste, 1/4 cup hoisin, 1 Tbsp each sesame oil, water and chili crisp); the written recipe spreads about 1 Tbsp per jianbing (the video says 2/3 to one spoonful), so 8 of 11 Tbsp (8/11, about 73%) is counted under house rule 10; text keeps the full batch. The chili crisp is optional on the page but he adds it in the video, so it counts (house rule 11). Chef Jackie's house spice blend is not disclosed and not counted. Wontons: the halved egg roll wrappers are deep-fried in about 3 quarts of oil; the pot of oil is excluded and absorbed oil is 10% of the wrapper weight (house rule 2). Each loaded jianbing takes four halves (two wrappers), so the 18 oz package (about 16 wrappers) is used up. Chinese sausage: counted at its raw weight; he drains off the rendered fat, which is not subtracted, so fat is somewhat overstated. Oil wiped on the pan for each crepe is not counted (amount not stated). Proxies and new slugs (new_h11.csv): doubanjiang, hoisin sauce, Chinese sausage, zha cai and 2% milk; egg roll wrappers use the existing wonton-wrapper slug (USDA wonton wrappers, including egg roll wrappers).",
+  "ingredients": [
+    {
+      "group": "Crepe batter",
+      "ingredient": "milk-2-percent",
+      "text": "2 cups 2% milk (or whole milk)",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "we're going to do two cups of milk. we use the 2% milk",
+      "t": 75.04
+    },
+    {
+      "group": "Crepe batter",
+      "ingredient": "water",
+      "text": "2 cups water",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "and then two cups of water",
+      "t": 79.04
+    },
+    {
+      "group": "Crepe batter",
+      "ingredient": "kosher-salt",
+      "text": "1 tsp kosher salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "we do 1 teaspoon of salt",
+      "amount_note": "The video says 'salt'; the written recipe specifies kosher salt (3 g).",
+      "t": 82.479
+    },
+    {
+      "group": "Crepe batter",
+      "ingredient": "flour-all-purpose",
+      "text": "4 cups all-purpose flour",
+      "quantity": 4,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "we've got four cups of allpurpose flour",
+      "amount_note": "The written recipe gives 600 g for the 4 cups; the video's cup measure is used.",
+      "t": 88.08
+    },
+    {
+      "group": "Crepe batter",
+      "ingredient": "flour-all-purpose",
+      "text": "A little extra flour, if the batter looks thin",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "you can always add a tiny bit more flour",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 101.68
+    },
+    {
+      "group": "Crepe batter",
+      "ingredient": "egg",
+      "text": "5 large eggs",
+      "quantity": 5,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "add five large eggs",
+      "t": 143.44
+    },
+    {
+      "group": "Bing sauce (brushed)",
+      "ingredient": "doubanjiang",
+      "text": "1/4 cup doubanjiang (fermented broad bean paste)",
+      "quantity": 2.91,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "we add the bean paste first and same amount of hoyen ... another 1/4 cup hoison sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "1/4 cup (4 Tbsp) stated: 'same amount' as the 1/4 cup hoisin; the page also gives 1/4 cup (80 g). Share counted: about 1 Tbsp of the 11 Tbsp batch per jianbing x 8 = 8/11 (house rule 10): 4 x 8/11 = 2.91 Tbsp.",
+      "t": 201.2
+    },
+    {
+      "group": "Bing sauce (brushed)",
+      "ingredient": "hoisin-sauce",
+      "text": "1/4 cup hoisin sauce",
+      "quantity": 2.91,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "another 1/4 cup hoison sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "1/4 cup (4 Tbsp) stated. Share counted: 8/11 of the batch (house rule 10): 4 x 8/11 = 2.91 Tbsp.",
+      "t": 205.12
+    },
+    {
+      "group": "Bing sauce (brushed)",
+      "ingredient": "sesame-oil",
+      "text": "1 Tbsp toasted sesame oil",
+      "quantity": 0.73,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "1 tbsp or 15 mls of toasted sesame oil",
+      "amount_source": "our_estimate",
+      "amount_note": "1 Tbsp stated. Share counted: 8/11 of the batch (house rule 10) = 0.73 Tbsp.",
+      "t": 205.12
+    },
+    {
+      "group": "Bing sauce (brushed)",
+      "ingredient": "water",
+      "text": "1 Tbsp water",
+      "quantity": 0.73,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "1 tbspoon or 15 mls of water",
+      "amount_source": "our_estimate",
+      "amount_note": "1 Tbsp stated. Share counted: 8/11 of the batch (house rule 10) = 0.73 Tbsp.",
+      "t": 207.76
+    },
+    {
+      "group": "Bing sauce (brushed)",
+      "ingredient": "chili-crisp",
+      "text": "1 Tbsp chili crisp (Lao Gan Ma), optional",
+      "quantity": 0.73,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "add a tablespoon chili crisp",
+      "amount_source": "our_estimate",
+      "amount_note": "1 Tbsp stated; optional on the page but added in the video (house rule 11). Share counted: 8/11 of the batch (house rule 10) = 0.73 Tbsp.",
+      "t": 216.4
+    },
+    {
+      "group": "Crispy wontons",
+      "ingredient": "wonton-wrapper",
+      "text": "1 package (18 oz) egg roll wrappers, cut in half",
+      "quantity": 18,
+      "unit": "oz",
+      "preparation": "halved",
+      "basis": "stated",
+      "evidence": "just want wrappers split in half",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/jianbing-chinese-breakfast-recipe",
+      "amount_note": "The video gives no count; the written recipe gives 1 package (18 oz) of egg roll wrappers, halved. Four halves go in each of the 8 jianbing, which uses about the whole package.",
+      "t": 437.28
+    },
+    {
+      "group": "Crispy wontons",
+      "ingredient": "canola-oil",
+      "text": "About 3 quarts neutral oil, for frying at 350°F",
+      "quantity": 3,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "3 quarts of oil, 350 fahrenheit",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 453.039
+    },
+    {
+      "group": "Crispy wontons",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 51,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "3 quarts of oil, 350 fahrenheit",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule): 18 oz egg roll wrappers = 510 g; no coating. 510 x 0.10 = 51 g.",
+      "t": 453.039
+    },
+    {
+      "group": "Chinese sausage",
+      "ingredient": "chinese-sausage",
+      "text": "12 oz Chinese sausage (lap cheong), sliced on a bias and crisped",
+      "quantity": 12,
+      "unit": "oz",
+      "preparation": "sliced 1/4 in on a bias, pan-crisped and drained",
+      "basis": "stated",
+      "evidence": "and that is the chinese sausage",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/jianbing-chinese-breakfast-recipe",
+      "amount_note": "The video says about one link per jianbing; the written recipe gives 1 package (about 12 oz / 340 g). Raw weight; the rendered fat he drains off is not subtracted.",
+      "t": 376.88
+    },
+    {
+      "group": "Fillings",
+      "ingredient": "cucumber",
+      "text": "1 English cucumber, cut into 1/4-inch matchsticks",
+      "quantity": 1,
+      "unit": "whole",
+      "preparation": "cut into 1/4-inch matchsticks",
+      "basis": "stated",
+      "evidence": "this is an english cucumber",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/jianbing-chinese-breakfast-recipe",
+      "amount_note": "The video gives no amount; the written recipe gives 1 English cucumber (USDA's whole-cucumber portion, 301 g, is a regular cucumber; an English cucumber is usually larger).",
+      "t": 296.32
+    },
+    {
+      "group": "Fillings",
+      "ingredient": "cilantro",
+      "text": "1 bunch cilantro, coarsely chopped",
+      "quantity": 60,
+      "unit": "g",
+      "preparation": "coarsely chopped",
+      "basis": "estimated",
+      "evidence": "cilantro. we just give it a coarse chop",
+      "amount_source": "our_estimate",
+      "amount_note": "The written recipe gives 1 bunch; 60 g per bunch is our estimate.",
+      "t": 300.479
+    },
+    {
+      "group": "Fillings",
+      "ingredient": "green-onion",
+      "text": "1 bunch green onions, thinly sliced",
+      "quantity": 6,
+      "unit": "medium",
+      "preparation": "thinly sliced",
+      "basis": "estimated",
+      "evidence": "and then green onion. how do you like these cuts",
+      "amount_source": "our_estimate",
+      "amount_note": "The written recipe gives 1 bunch; 6 medium green onions per bunch is our estimate.",
+      "t": 304.479
+    },
+    {
+      "group": "Fillings",
+      "ingredient": "zha-cai",
+      "text": "2 packages (80 g each) zha cai (pickled mustard root)",
+      "quantity": 160,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "pickled mustard root",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/jianbing-chinese-breakfast-recipe",
+      "amount_note": "The video says 5-6 pieces on each side per jianbing; the written recipe gives 2 packages of 80 g (2.8 oz) each = 160 g.",
+      "t": 327.28
+    },
+    {
+      "group": "Cooking and assembly",
+      "ingredient": "egg",
+      "text": "16 large eggs, 2 per crepe",
+      "quantity": 16,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two eggs in this one",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/jianbing-chinese-breakfast-recipe",
+      "amount_note": "The video uses two eggs per crepe; the written recipe gives 16 eggs for its 8 servings.",
+      "t": 675.519
+    },
+    {
+      "group": "Cooking and assembly",
+      "ingredient": "canola-oil",
+      "text": "Vegetable oil, wiped on the pan with a paper towel",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "vegetable oil is fine",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 595.519
+    }
+  ],
+  "steps": [
+    {
+      "t": 75,
+      "text": "Batter: combine the milk, water and salt, then whisk in the flour gradually. If it looks thin, add a little more flour; it should be a bit looser than pancake batter."
+    },
+    {
+      "t": 126,
+      "text": "Blend the batter with a stick blender until smooth, under 2 minutes. Add the 5 eggs and blend briefly until it is about as thin as heavy cream. Cover and refrigerate."
+    },
+    {
+      "t": 201,
+      "text": "Sauce: stir together the doubanjiang, hoisin, sesame oil and water until smooth, then mix in the chili crisp."
+    },
+    {
+      "t": 285,
+      "text": "Cut the cucumber on a bias into 1/4-inch slices, then into matchsticks. Coarsely chop the cilantro and slice the green onions fairly thin. Leave the pickled mustard root whole."
+    },
+    {
+      "t": 385,
+      "text": "Slice the Chinese sausage on a bias."
+    },
+    {
+      "t": 437,
+      "text": "Cut the egg roll wrappers in half into rectangles. Fry a few at a time in 350°F oil, keeping them flat, about 20-30 seconds per side until lightly golden and blistered. Drain upright, then cool on a wire rack."
+    },
+    {
+      "t": 537,
+      "text": "Cook the sausage in a pan over medium heat, tossing, 2-3 minutes until it crisps and renders much of its fat. Drain off the fat."
+    },
+    {
+      "t": 591,
+      "text": "Heat a 15-inch pan or griddle (or a 12-inch skillet) over medium to medium-high heat and wipe it with a little oil on a paper towel."
+    },
+    {
+      "t": 657,
+      "text": "Pour in 6 oz of batter (4 oz for a 12-inch pan) and spread it outward in a spiral with a crepe spreader into a thin, even round."
+    },
+    {
+      "t": 676,
+      "text": "Crack 2 eggs onto the crepe, break the yolks and spread the egg in a thin layer almost to the edge. When mostly set, flip briefly to finish the egg, then flip back."
+    },
+    {
+      "t": 740,
+      "text": "Spread about a tablespoon of sauce over the egg. Line up green onion, cilantro, 5-6 pieces of pickled mustard root on each side, cucumber and the sausage, leaving a small gap down the middle."
+    },
+    {
+      "t": 798,
+      "text": "Lay two stacks of two wonton crackers along the fillings, fold the crepe up around them like a burrito, cut it in half through the gap and stack the halves. Repeat with the remaining batter."
+    }
+  ]
+}

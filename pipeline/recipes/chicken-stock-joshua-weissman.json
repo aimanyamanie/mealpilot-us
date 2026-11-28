@@ -1,0 +1,207 @@
+{
+  "slug": "chicken-stock-joshua-weissman",
+  "market": "US",
+  "title": "Roasted Chicken Stock",
+  "summary": "A brown chicken stock from a roasted carcass, wings, giblets and a drumstick, with the roasting-pan fond scraped into the pot, simmered gently with onion, carrot and celery and refreshed with fresh vegetables before straining.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/CgMy3Ww-r_c.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 210,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'PROPER chicken stock' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). The stock page on joshuaweissman.com (https://www.joshuaweissman.com/amp/homemade-chicken-stock) is a different method (bones drizzled with oil and roasted at 425°F; no deglazing; no fresh vegetables at the end; no yield) and is not used for amounts. The video gives no amounts. Nutrition counts only what ends up in the stock: the bones, giblets, chicken pieces and both rounds of vegetables are strained out, and the water and baking spray become the stock, so all of those lines are excluded and one line carries the finished stock, estimated at 8 cups (2 quarts) (our estimate: roughly 2 lb of carcass, wings, giblets and a drumstick covered with about 3 quarts of water plus the 1 cup deglazing water, reduced by gentle simmering for 2-3 hours). Proxy for that line: the new slug chicken-stock-homemade proposes USDA SR Legacy 'Soup, stock, chicken, home-prepared', because the existing chicken-broth slug is a ready-to-serve commercial broth with added salt; he adds no salt, so the commercial record would overstate sodium (judgment call; if the lead prefers, the line can use chicken-broth instead). Some fat from the skin, the drumstick and the baking spray stays in the stock unless skimmed; the home-prepared stock record carries a typical amount. Servings (estimated, house rule 14): 8 servings of 1 cup, the FDA reference amount for soups and broths. Times (estimated): about 15 minutes hands-on; cook time about 3.5 hours (roasting about 40 minutes, our estimate, as he gives no roasting time; simmering 2-3 hours as stated, 2.5 used; then 15-20 minutes with the fresh vegetables). Bone-in pieces are entered without weights because no weights are given and they are excluded anyway.",
+  "ingredients": [
+    {
+      "group": "Bones",
+      "ingredient": "chicken-whole",
+      "text": "Carcass of 1 whole chicken (meat removed and saved for another use)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "use this carcass as the sole to your stock",
+      "amount_note": "as bought, bone-in; no weight given. Carcass only; the meat is reserved for something else.",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; strained out (the stock is counted on its own line)",
+      "t": 5.6
+    },
+    {
+      "group": "Bones",
+      "ingredient": "chicken-wing",
+      "text": "Wings from the chicken",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "the wings",
+      "amount_note": "as bought, bone-in; no weight given",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; strained out (the stock is counted on its own line)",
+      "t": 9.12
+    },
+    {
+      "group": "Bones",
+      "ingredient": "chicken-giblets",
+      "text": "Giblets from the chicken",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "the giblets",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; strained out (the stock is counted on its own line)",
+      "t": 10.8
+    },
+    {
+      "group": "Bones",
+      "ingredient": "chicken-drumstick",
+      "text": "1 chicken drumstick",
+      "quantity": 1,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "threw in a chicken drumstick",
+      "amount_note": "as bought, bone-in",
+      "in_nutrition": false,
+      "excluded_reason": "strained out (the stock is counted on its own line)",
+      "t": 10.8
+    },
+    {
+      "group": "Bones",
+      "ingredient": "canola-oil",
+      "text": "Baking spray, to coat the bones for roasting",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "spray those with baking spray",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; any fat that reaches the stock is part of the stock line",
+      "t": 12.32
+    },
+    {
+      "group": "Stock",
+      "ingredient": "water",
+      "text": "About 1 cup boiling water, to deglaze the roasting pan",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about a cup of boiling water",
+      "in_nutrition": false,
+      "excluded_reason": "becomes the stock (counted on its own line)",
+      "t": 22.0
+    },
+    {
+      "group": "Stock",
+      "ingredient": "onion",
+      "text": "Onion, roughly chopped",
+      "quantity": null,
+      "unit": null,
+      "preparation": "roughly chopped",
+      "basis": "to_taste",
+      "evidence": "rough chopped me of onion",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; strained out (the stock is counted on its own line)",
+      "t": 27.359
+    },
+    {
+      "group": "Stock",
+      "ingredient": "carrot",
+      "text": "Carrots, roughly chopped",
+      "quantity": null,
+      "unit": null,
+      "preparation": "roughly chopped",
+      "basis": "to_taste",
+      "evidence": "onion, carrots",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; strained out (the stock is counted on its own line)",
+      "t": 28.48
+    },
+    {
+      "group": "Stock",
+      "ingredient": "celery",
+      "text": "Celery, roughly chopped",
+      "quantity": null,
+      "unit": null,
+      "preparation": "roughly chopped",
+      "basis": "to_taste",
+      "evidence": "carrots, celery",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; strained out (the stock is counted on its own line)",
+      "t": 28.48
+    },
+    {
+      "group": "Stock",
+      "ingredient": "water",
+      "text": "Water, to cover",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add in enough water to cover",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; becomes the stock (counted on its own line)",
+      "t": 30.48
+    },
+    {
+      "group": "Finish",
+      "ingredient": "onion",
+      "text": "A little extra fresh mirepoix (onion, carrot, celery), finely chopped",
+      "quantity": null,
+      "unit": null,
+      "preparation": "finely chopped",
+      "basis": "to_taste",
+      "evidence": "a little extra fresh mirua, more finely chopped",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; strained out (the stock is counted on its own line)",
+      "t": 37.12
+    },
+    {
+      "group": "Finished stock",
+      "ingredient": "chicken-stock-homemade",
+      "text": "Finished chicken stock, strained (our yield estimate: about 8 cups)",
+      "quantity": 8,
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "strain it through a fine mesh strainer",
+      "amount_source": "our_estimate",
+      "amount_note": "Yield not stated. About 2 lb of bones and pieces covered by about 3 quarts water plus 1 cup deglazing water, simmered 2-3 hours, leaves roughly 2 quarts; 8 cups is our estimate. Counted as USDA home-prepared chicken stock, standing in for everything strained out.",
+      "t": 42.48
+    }
+  ],
+  "steps": [
+    {
+      "t": 2,
+      "text": "If starting with a whole chicken, break it down and keep the meat for another dish; the carcass is the base of the stock."
+    },
+    {
+      "t": 9,
+      "text": "Coat the carcass, wings, giblets and a drumstick lightly with baking spray and roast at 450°F until deeply browned."
+    },
+    {
+      "t": 18,
+      "text": "Move the roasted pieces to a stockpot. Pour about a cup of boiling water into the hot roasting pan and scrape up all the browned bits, then add that liquid to the pot."
+    },
+    {
+      "t": 27,
+      "text": "Add roughly chopped onion, carrot and celery and enough water to cover. Bring to a gentle simmer, never a boil, and cook 2-3 hours, skimming now and then."
+    },
+    {
+      "t": 37,
+      "text": "Add a little more finely chopped fresh onion, carrot and celery and simmer 15-20 minutes more."
+    },
+    {
+      "t": 42,
+      "text": "Strain through a fine-mesh strainer and discard the solids."
+    }
+  ]
+}

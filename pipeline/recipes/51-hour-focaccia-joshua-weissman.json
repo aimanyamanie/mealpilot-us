@@ -1,0 +1,176 @@
+{
+  "slug": "51-hour-focaccia-joshua-weissman",
+  "market": "US",
+  "title": "51-Hour Cold-Fermented Focaccia",
+  "summary": "A very wet four-ingredient dough built with hand stretch-and-folds, cold-fermented for up to two days, then proofed in olive-oiled pans, dimpled and baked hot for an airy crumb and a crisp, lacy base.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/TveUI2jD_2c.json"
+  },
+  "cuisine": "Italian",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 18,
+  "servings_basis": "estimated",
+  "prep_minutes": 30,
+  "cook_minutes": 25,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '51 Hour Ultra Airy Focaccia at Home' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://www.joshuaweissman.com/recipes/51-hour-focaccia-bread-recipe (dough makes 2 loaves, 9 x 13 inch; header says 'Serves 2 people'; prep 51 hrs, cook 25 min). Servings: 18 (estimated). The page's 'serves 2' matches the two loaves, not portions; he cuts pieces of roughly 3 x 4 inches, which gives about 9 per 9 x 13 pan, so 2 x 9 = 18. Times: cook 25 min is the page's (the video says 20-30 min at 500°F); prep 30 min is our estimate of hands-on work (mixing, four stretch-and-folds, dividing, dimpling). Not in prep: 15 min rest, 2 hours of folds 30 minutes apart, 24-48 hours in the fridge, about 3 hours final proof, and a 1-hour oven preheat. The video states the flour, water, yeast and salt in grams (salt per the page is fine sea salt). Olive oil: he puts 2-3 Tbsp in each pan, so we count the midpoint, 2 1/2 Tbsp x 2 = 5 Tbsp (estimated); pan oil stays with the bread. Not counted, as he gives no amount: the oil for greasing the fermenting container, the generous drizzle before dimpling, and the flaky salt on top, so the oil and salt are understated. The optional extra drizzle after baking is not counted (not clearly added, house rule 11). Cooking spray on the board is not listed. The video also makes an apple-olive relish and a mortadella, turkey and burrata sandwich on the focaccia; those are serving ideas and are not part of this recipe.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "900 g bread flour",
+      "quantity": 900,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "bread flour. 900 g to be specific",
+      "t": 37.28
+    },
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "720 g lukewarm water (85-90°F)",
+      "quantity": 720,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "720 g of water",
+      "t": 42.08
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "5 g instant yeast",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of instant yeast",
+      "t": 49.6
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "16 g fine sea salt",
+      "quantity": 16,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "16 g of salt",
+      "t": 55.36
+    },
+    {
+      "group": "Pans and topping",
+      "ingredient": "olive-oil",
+      "text": "Extra-virgin olive oil, for greasing the container",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "oil it generously with olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 255.44
+    },
+    {
+      "group": "Pans and topping",
+      "ingredient": "olive-oil",
+      "text": "2-3 Tbsp extra-virgin olive oil in each of two 9 x 13 pans",
+      "quantity": 5,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "two, three tablespoons in each of those",
+      "amount_source": "our_estimate",
+      "amount_note": "He says 2-3 Tbsp in each of two pans; midpoint 2 1/2 Tbsp x 2 pans = 5 Tbsp. Pan oil stays with the bread and is counted.",
+      "t": 363.04
+    },
+    {
+      "group": "Pans and topping",
+      "ingredient": "olive-oil",
+      "text": "Extra-virgin olive oil, drizzled generously before dimpling",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "hit this generously with olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 443.36
+    },
+    {
+      "group": "Pans and topping",
+      "ingredient": "salt",
+      "text": "Flaky salt, for the top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "touch of flaky salt on the top",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 461.36
+    },
+    {
+      "group": "Pans and topping",
+      "ingredient": "olive-oil",
+      "text": "Extra-virgin olive oil, to finish after baking (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "with a little additional extra-virgin olive oil",
+      "optional": true,
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 485.6
+    }
+  ],
+  "steps": [
+    {
+      "t": 42,
+      "text": "Stir the yeast and salt into the lukewarm water until dissolved. Break up the flour in a large bowl and pour in the liquid."
+    },
+    {
+      "t": 75,
+      "text": "Mix by hand until no dry flour remains. The dough will be very wet, loose and sticky."
+    },
+    {
+      "t": 100,
+      "text": "Optionally, slap the dough against the bowl with a cupped hand for 30 seconds to a minute to build strength. Cover and rest 15 minutes."
+    },
+    {
+      "t": 138,
+      "text": "With a damp hand, lift one side of the dough, stretch it up and fold it over itself, working around the bowl. Cover and repeat every 30 minutes for four sets in all (2 hours); the dough gets stronger, smoother and airier each time, so handle it more gently at the end."
+    },
+    {
+      "t": 235,
+      "text": "Scrape the dough into a generously olive-oiled container (a clear half hotel pan keeps it rectangular), wrap tightly so no air gets in, and refrigerate at least 24 hours, ideally 48."
+    },
+    {
+      "t": 323,
+      "text": "Spray the board and the dough lightly, turn it out in one piece and cut it into two equal halves."
+    },
+    {
+      "t": 363,
+      "text": "Pour 2-3 Tbsp olive oil into each of two 9 x 13 pans. With oiled hands, lift each half into a pan and coax it gently toward the edges without pressing it down."
+    },
+    {
+      "t": 414,
+      "text": "Cover tightly and proof at room temperature about 3 hours, until doubled, bubbly, up to the pan edges and wobbly when shaken. Preheat the oven to 500°F for an hour."
+    },
+    {
+      "t": 443,
+      "text": "Drizzle generously with olive oil, oil your hands, and dimple straight down to the bottom of the pan without flattening the dough. Sprinkle with flaky salt."
+    },
+    {
+      "t": 466,
+      "text": "Bake 20-30 minutes until deep golden. Cool in the pan a minute or two, then move straight to a wire rack so the bottom stays crisp. Finish with a little more olive oil if you like."
+    }
+  ]
+}

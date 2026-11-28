@@ -1,0 +1,421 @@
+{
+  "slug": "khao-soi-joshua-weissman",
+  "market": "US",
+  "title": "Khao Soi (Northern Thai Curry Noodle Soup)",
+  "summary": "Drumsticks poached in a coconut curry broth built on a charred shallot, ginger, turmeric and guajillo paste, served over egg noodles with crispy fried noodles, raw shallot and pickled mustard greens.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/bBqwT03GlrQ.json"
+  },
+  "cuisine": "Thai",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Perfect Khao Soi At Home' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://www.joshuaweissman.com/recipes/perfect-thai-khao-soi-noodles-recipe (serves 4, prep 30 min, cook 1 hour). He also divides the dish among four bowls in the video. The video states every paste and broth amount, and they match the written recipe. Curry paste: he makes a double batch and uses half, freezing the rest, so every paste line is counted at 50% (house rule 10); text keeps the full batch. Our estimates: black cardamom seed weight (5 g for 7 pods, 2.5 g counted); shallot weight 40 g per medium shallot (paste and topping); 1/4 tsp kosher salt on the fried noodles; absorbed frying oil for the 4 oz of fried noodles (10%, arithmetic on that line). Range: 6-8 drumsticks; 8 is used because he plates two per bowl in four bowls. Drumsticks are entered as a bone-in count with no weight (house rule 12); the lead converts to edible weight. Not counted: the extra fish sauce and lime he adds to taste (he says it needed quite a bit more fish sauce, so sodium is understated), the optional extra coconut milk and palm sugar he mentions, the splash of water in the paste, the 2 quarts of frying oil, and garnishes with no amount (green onion, pickled mustard greens, cilantro, lime wedges). Proxies (see new_h12.csv): fresh turmeric uses raw ginger root; black soy sauce uses regular soy sauce (its sugar is understated); palm sugar uses brown sugar; fresh egg/wonton noodles use USDA fresh-refrigerated pasta; coriander seeds use the ground coriander record; black cardamom uses the cardamom record.",
+  "ingredients": [
+    {
+      "group": "Curry paste (double batch, half used)",
+      "ingredient": "cardamom",
+      "text": "7 black cardamom pods, seeds only",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "chinese black cardamom ... you want seven of these pods",
+      "amount_source": "our_estimate",
+      "amount_note": "7 pods stated (full double batch). Full double batch stated; he uses half and freezes the rest, so 50% is counted (house rule 10). Seed weight is our estimate: about 0.7 g of seeds per pod, so 5 g for 7 pods; half = 2.5 g. The husks are discarded.",
+      "t": 44.719
+    },
+    {
+      "group": "Curry paste (double batch, half used)",
+      "ingredient": "coriander",
+      "text": "3 1/2 Tbsp coriander seeds, toasted",
+      "quantity": "1 3/4",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "3 and 1/2 tbsps of coriander seeds",
+      "amount_source": "our_estimate",
+      "amount_note": "3 1/2 Tbsp stated (full double batch). Full double batch stated; he uses half and freezes the rest, so 50% is counted (house rule 10). The written recipe says 3.5 Tbsp = 30 g; the video's volume is used.",
+      "t": 69.28
+    },
+    {
+      "group": "Curry paste (double batch, half used)",
+      "ingredient": "shallot",
+      "text": "4 medium shallots, halved and charred",
+      "quantity": 80,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "we have four shallots",
+      "amount_source": "our_estimate",
+      "amount_note": "4 medium shallots stated (full double batch). Full double batch stated; he uses half and freezes the rest, so 50% is counted (house rule 10). Weight is our estimate: 40 g per medium shallot (USDA gives no per-shallot weight), so 160 g; half = 80 g.",
+      "t": 107.2
+    },
+    {
+      "group": "Curry paste (double batch, half used)",
+      "ingredient": "ginger",
+      "text": "2 oz ginger, peeled, halved and charred",
+      "quantity": 1,
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "2 oz of ginger",
+      "amount_source": "our_estimate",
+      "amount_note": "2 oz stated (full double batch). Full double batch stated; he uses half and freezes the rest, so 50% is counted (house rule 10).",
+      "t": 107.2
+    },
+    {
+      "group": "Curry paste (double batch, half used)",
+      "ingredient": "turmeric-fresh",
+      "text": "1 oz fresh turmeric, peeled, halved and charred",
+      "quantity": "1/2",
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "1 oz of turmeric",
+      "amount_source": "our_estimate",
+      "amount_note": "1 oz stated (full double batch). Full double batch stated; he uses half and freezes the rest, so 50% is counted (house rule 10).",
+      "t": 109.52
+    },
+    {
+      "group": "Curry paste (double batch, half used)",
+      "ingredient": "dried-chili",
+      "text": "2 oz dried guajillo chiles, seeded and snipped",
+      "quantity": 1,
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "2 oz of guillo chilis",
+      "amount_source": "our_estimate",
+      "amount_note": "2 oz stated (full double batch). Full double batch stated; he uses half and freezes the rest, so 50% is counted (house rule 10).",
+      "t": 243.92
+    },
+    {
+      "group": "Curry paste (double batch, half used)",
+      "ingredient": "garlic",
+      "text": "4 cloves garlic",
+      "quantity": 2,
+      "unit": "clove",
+      "basis": "estimated",
+      "evidence": "four cloves of fresh garlic",
+      "amount_source": "our_estimate",
+      "amount_note": "4 cloves stated (full double batch). Full double batch stated; he uses half and freezes the rest, so 50% is counted (house rule 10).",
+      "t": 267.479
+    },
+    {
+      "group": "Curry paste (double batch, half used)",
+      "ingredient": "kosher-salt",
+      "text": "4 tsp kosher salt",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "four teaspoon of kosher salt",
+      "amount_source": "our_estimate",
+      "amount_note": "4 tsp stated (full double batch). Full double batch stated; he uses half and freezes the rest, so 50% is counted (house rule 10).",
+      "t": 269.84
+    },
+    {
+      "group": "Curry paste (double batch, half used)",
+      "ingredient": "water",
+      "text": "Water, a splash if the blender struggles",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little splash of water",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 294.639
+    },
+    {
+      "group": "Broth and chicken",
+      "ingredient": "coconut-oil",
+      "text": "2 Tbsp coconut oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tablespoons of coconut oil",
+      "t": 335.44
+    },
+    {
+      "group": "Broth and chicken",
+      "ingredient": "coconut-milk",
+      "text": "2 1/4 cups full-fat coconut milk",
+      "quantity": "2 1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "2 and 1/4 cup of coconut milk",
+      "t": 352.72
+    },
+    {
+      "group": "Broth and chicken",
+      "ingredient": "water",
+      "text": "2 3/4 cups water",
+      "quantity": "2 3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "2 and 3/4 of a cup of water",
+      "t": 366.639
+    },
+    {
+      "group": "Broth and chicken",
+      "ingredient": "dark-soy-sauce",
+      "text": "1 1/2 Tbsp black soy sauce",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 and 1/2 tbsp of black soy",
+      "t": 374.319
+    },
+    {
+      "group": "Broth and chicken",
+      "ingredient": "soy-sauce",
+      "text": "2 Tbsp soy sauce",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tbsps of just regular soy sauce",
+      "t": 376.479
+    },
+    {
+      "group": "Broth and chicken",
+      "ingredient": "palm-sugar",
+      "text": "3 Tbsp palm sugar, finely chopped",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "3 tbsps of finely chopped palm sugar",
+      "preparation": "finely chopped",
+      "t": 379.039
+    },
+    {
+      "group": "Broth and chicken",
+      "ingredient": "chicken-drumstick",
+      "text": "6-8 chicken drumsticks (8 used: two per bowl)",
+      "quantity": 8,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "six to eight chicken drumsticks",
+      "amount_note": "as bought, bone-in. He says 6-8 depending on size and then plates two per bowl in four bowls, so 8 is used. No weight is stated; count only (a typical bone-in drumstick is about 4 oz).",
+      "t": 390.56
+    },
+    {
+      "group": "Broth and chicken",
+      "ingredient": "fish-sauce",
+      "text": "3 Tbsp fish sauce",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "3 tablespoons of fish sauce",
+      "t": 564.08
+    },
+    {
+      "group": "Broth and chicken",
+      "ingredient": "lime-juice",
+      "text": "4 Tbsp fresh lime juice",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "four tablespoons of fresh lime juice",
+      "t": 565.04
+    },
+    {
+      "group": "Broth and chicken",
+      "ingredient": "fish-sauce",
+      "text": "More fish sauce, to taste (he adds quite a bit more)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "it needed more fish sauce",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 585.48
+    },
+    {
+      "group": "Broth and chicken",
+      "ingredient": "lime-juice",
+      "text": "More lime juice, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "touch more lime juice",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 590.0
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "egg-noodles-fresh",
+      "text": "16 oz fresh flat egg or wonton noodles (about 4 oz fried, the rest boiled)",
+      "quantity": 16,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "16 ounces of noodles",
+      "t": 444.4
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "canola-oil",
+      "text": "Vegetable oil for frying, about 2 quarts in a 4-quart pot, at 350°F",
+      "quantity": 2,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "vegetable oil",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 457.599
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 11,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "vegetable oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule). About 4 oz of noodles are fried: 113.4 g, no coating. x 10% = 11.3 g, rounded to 11 g.",
+      "t": 457.599
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "kosher-salt",
+      "text": "Salt, sprinkled on the hot fried noodles",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season this with salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount stated; 1/4 tsp kosher salt is our estimate for about 4 oz of fried noodles.",
+      "t": 481.36
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "shallot",
+      "text": "3 medium shallots, very thinly sliced and rinsed",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "three nice mediumsized shallots",
+      "amount_source": "our_estimate",
+      "amount_note": "3 medium shallots stated; the weight is our estimate at 40 g per medium shallot (USDA gives no per-shallot weight).",
+      "t": 492.08
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "green-onion",
+      "text": "Green onions, thinly sliced",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "thinly slice some green onions",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 523.2
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "pickled-mustard-greens",
+      "text": "Pickled mustard greens, chopped",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "pickled mustard greens",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 538.56
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "cilantro",
+      "text": "Fresh cilantro",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "fresh cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 650.56
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "lime-juice",
+      "text": "Lime wedges, to serve",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a couple lime wedges",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 652.48
+    }
+  ],
+  "steps": [
+    {
+      "t": 45,
+      "text": "Crack open the black cardamom pods, keep the seeds and discard the husks."
+    },
+    {
+      "t": 69,
+      "text": "Toast the coriander seeds in a dry pan over medium heat, moving them constantly, until fragrant and lightly browned, about 5 minutes. Let cool."
+    },
+    {
+      "t": 112,
+      "text": "Peel the ginger and turmeric with the tip of a spoon (gloves help with turmeric), then halve them and the shallots, trimming the shallot root ends."
+    },
+    {
+      "t": 180,
+      "text": "Char the halves cut side down in a very hot dry pan, pressing them flat, 2-4 minutes, until blackened in spots."
+    },
+    {
+      "t": 244,
+      "text": "Blend the seeded, snipped guajillo chiles with the cardamom and coriander to a fine powder; set the powder aside."
+    },
+    {
+      "t": 265,
+      "text": "Blend the charred vegetables with the garlic and salt, starting low and working up to high, then add the spice powder and blend until very smooth, adding only a splash of water if needed. Set aside half of the paste for another time (it freezes well)."
+    },
+    {
+      "t": 335,
+      "text": "Melt the coconut oil in a deep sauté pan over medium heat and fry half of the paste until it starts to stick and catch slightly."
+    },
+    {
+      "t": 352,
+      "text": "Stir in the coconut milk, scraping the bottom, then the water, both soy sauces and the palm sugar. Bring to a boil over medium-high, then drop to a gentle simmer."
+    },
+    {
+      "t": 391,
+      "text": "Lower in the drumsticks, cover, and braise on low about 40 minutes until tender, checking halfway and adding a splash of water if it reduces too much."
+    },
+    {
+      "t": 444,
+      "text": "Cut about 4 oz of the noodles into 3-inch lengths and fry them in batches in 350°F oil until puffed, golden and crisp, 30-60 seconds. Drain and salt right away."
+    },
+    {
+      "t": 492,
+      "text": "Slice the shallots paper-thin on a mandoline and rinse them under running water. Slice the green onions and chop the pickled mustard greens."
+    },
+    {
+      "t": 560,
+      "text": "Off the heat, stir the fish sauce and lime juice into the broth. Taste and adjust with more fish sauce, lime or palm sugar until balanced."
+    },
+    {
+      "t": 612,
+      "text": "Boil the remaining noodles until just al dente and drain."
+    },
+    {
+      "t": 636,
+      "text": "Divide the noodles among four bowls, add two drumsticks to each, ladle in the broth, and top with mustard greens, green onion, shallots, fried noodles, cilantro and lime wedges."
+    }
+  ]
+}

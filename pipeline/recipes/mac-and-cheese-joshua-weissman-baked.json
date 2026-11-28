@@ -1,0 +1,191 @@
+{
+  "slug": "mac-and-cheese-joshua-weissman-baked",
+  "market": "US",
+  "title": "Baked Cheddar and Gruyère Mac and Cheese",
+  "summary": "Elbow macaroni folded into a creamy béchamel-based cheddar and Gruyère sauce, layered with more cheese and baked, then broiled for a crisp top.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/UhByCuLYt2g.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 40,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Mac And Cheese At Home (2 Ways)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://www.joshuaweissman.com/recipes/the-best-mac-and-cheese-2-ways (the page as a whole says serves 8 with prep and cook N/A, and gives each version its own servings and times). Version 1 of 2 (the baked version from his cookbook); the other is mac-and-cheese-joshua-weissman-easy. Servings: the page gives 6-8 for this version (and 8 for the page as a whole); 8 is used. Times: the page gives this version 5 min prep and 40 min 'active time'; we use 40 as cook_minutes. The video states every amount except the salt. Cheddar: 3 cups in the video; 270 g from his 'same exact amount' for the Gruyère and from the written recipe. Our estimate: 1 tsp kosher salt to season the sauce. Not counted: salt in the pasta water (house rule 4), cooking spray for the dish, the optional nutmeg (not clearly added), and any splash of reserved pasta water. Course: set to main; it is also commonly served as a side, in which case portions would be smaller.",
+  "ingredients": [
+    {
+      "group": "Cheese",
+      "ingredient": "cheddar",
+      "text": "3 cups (270 g) sharp cheddar, coarsely grated",
+      "quantity": 270,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three cups of sharp cheddar",
+      "amount_note": "He says 3 cups, then gives the Gruyère as 'same exact amount, three cups or 270 g'; the written recipe also weighs the cheddar at 270 g (it says medium-sharp).",
+      "t": 55.52
+    },
+    {
+      "group": "Cheese",
+      "ingredient": "gruyere",
+      "text": "3 cups (270 g) Gruyère, coarsely grated",
+      "quantity": 270,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "same exact amount three cups or 270 g",
+      "t": 75.6
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "canola-oil",
+      "text": "Cooking spray (or butter or oil), to grease the 9x13 dish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little cooking spray",
+      "in_nutrition": false,
+      "excluded_reason": "pan greasing, amount not stated",
+      "t": 84.32
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, for very salty pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "salt that very very generously",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water (house rule 4)",
+      "t": 109.52
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "1 lb large elbow macaroni, cooked 1-2 minutes short of the package time",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one lb of any large elbow macaroni",
+      "t": 115.119
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 cup unsalted butter",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/2 cup of butter unsalted in",
+      "t": 97.68
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "flour-all-purpose",
+      "text": "1/2 cup (75 g) all-purpose flour",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "half a cup or 75 g of allpurpose flour",
+      "t": 130.479
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "milk-whole",
+      "text": "3 cups whole milk, in two additions",
+      "quantity": 3,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 and 1/2 cups of milk ... that is three cups total",
+      "t": 143.76
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "heavy-cream",
+      "text": "1 1/4 cups heavy whipping cream",
+      "quantity": "1 1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 and 1/4 cup or 310 ml of heavy whipping cream",
+      "t": 154.959,
+      "qualifier": "fluid"
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, to taste in the sauce",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season it taste with salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount stated; 1 tsp kosher salt is our estimate for seasoning the sauce of a 1 lb batch.",
+      "t": 172.0
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "nutmeg",
+      "text": "A little freshly grated nutmeg, optional",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little fresh nutmeg if you want",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 174.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 45,
+      "text": "Coarsely grate the cheddar and Gruyère onto parchment and toss them together."
+    },
+    {
+      "t": 80,
+      "text": "Grease a 9x13-inch baking dish with cooking spray, butter or oil. Heat the oven to 325°F."
+    },
+    {
+      "t": 97,
+      "text": "Melt the butter in a large sauté pan over medium heat until fully melted."
+    },
+    {
+      "t": 105,
+      "text": "Meanwhile, boil the macaroni in very well-salted water for 1-2 minutes less than the package says (about 8 minutes); it finishes in the oven."
+    },
+    {
+      "t": 130,
+      "text": "Whisk the flour into the butter and cook 30-60 seconds. Whisk in half the milk and let it thicken, then the rest, then the cream, cooking and whisking until thickened."
+    },
+    {
+      "t": 163,
+      "text": "Off the heat, whisk in half of the cheese mix until smooth, and season well with salt now (a little nutmeg is optional)."
+    },
+    {
+      "t": 180,
+      "text": "Lift the pasta into the sauce with a spider and fold together, keeping it a little loose; a splash of pasta water helps if it is thick."
+    },
+    {
+      "t": 220,
+      "text": "Layer half the mac and cheese in the dish, then half the remaining cheese, then the rest of the pasta, and finish with the last of the cheese on top."
+    },
+    {
+      "t": 248,
+      "text": "Bake at 325°F for 15-20 minutes, then broil on high 1-3 minutes until the top is browned and crisp."
+    }
+  ]
+}

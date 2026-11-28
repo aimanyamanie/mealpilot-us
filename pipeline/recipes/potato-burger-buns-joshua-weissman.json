@@ -1,0 +1,231 @@
+{
+  "slug": "potato-burger-buns-joshua-weissman",
+  "market": "US",
+  "title": "Soft Potato Burger Buns",
+  "summary": "Soft, lightly sweet enriched buns made with fresh riced russet potato, milk, egg and butter, brushed with milk before baking and with melted butter straight out of the oven.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/yvfVAvJZ-8A.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 40,
+  "cook_minutes": 20,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Burger Buns Ever' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://www.joshuaweissman.com/post/the-best-burger-buns-recipe (serves 12; 10-12 buns of about 105 g; prep 2 hours, cook 20 min). A component: buns used inside burgers and sandwiches (house rule 7), so meal_slots is empty. Servings: 12 buns, one bun per use (stated: the page says serves 12 and the video says 10-12 buns of about 105 g). Times: cook 20 min is the page's (the video bakes 15-17 min at 375°F); prep 40 min is our estimate of hands-on work, because the page's 2 hours mostly covers the 1 1/2-2 hour rise (not in prep, house rule 13); the potato also boils 20-40 minutes and the buns proof 20-30 minutes. The video states the dough in grams. Potato: he says you need 1/2 cup of riced, sieved potato (about one medium russet); we use the page's 120 g of russet potato and enter it as boiled potato flesh, because a half cup of riced potato has no reliable weight. Yeast: the video just says yeast; the page says active dry (same slug). Salt per the page is fine sea salt. Turmeric (optional, for color) is counted because he adds it; amylase (optional, about 1 g) is listed but not counted, as an enzyme with no nutrition record. Not counted, as he gives no amounts: the milk brushed on before baking, the melted butter brushed on after, cooking spray, and any extra flour for a sticky dough. Hand-mixing swap: without a stand mixer he replaces the 30 g butter with more vegetable oil; we count the stand-mixer version he makes. The burger shown at the end (smashed patties, onion, American cheese, sauce, pickles) is a separate recipe and not included. Not listed as ingredients: 1 g amylase (optional) (not food; discarded or used in trace amounts).",
+  "ingredients": [
+    {
+      "group": "Potato",
+      "ingredient": "potato-boiled",
+      "text": "1/2 cup (120 g) boiled, riced and sieved russet potato (about 1 medium potato, peeled)",
+      "quantity": 120,
+      "unit": "g",
+      "preparation": "peeled, boiled whole, riced and pressed through a fine sieve",
+      "basis": "stated",
+      "evidence": "you only need a/2 cup of this",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/post/the-best-burger-buns-recipe",
+      "amount_note": "Video: 1/2 cup of riced potato. Page: 120 g russet potato; the page's gram weight is used. Cooked weight.",
+      "t": 158.8
+    },
+    {
+      "group": "Dough",
+      "ingredient": "milk-whole",
+      "text": "245 g whole milk, 90-95°F",
+      "quantity": 245,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "245 g of milk",
+      "t": 187.68
+    },
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "55 g water, 90-95°F",
+      "quantity": 55,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "55 g of water",
+      "t": 187.68
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "7 g active dry yeast",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 g of yeast",
+      "t": 194.96
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "50 g granulated sugar",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of granulated sugar",
+      "t": 200.64
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "575 g bread flour",
+      "quantity": 575,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "575 g of bread flour",
+      "t": 231.68
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "14 g fine sea salt",
+      "quantity": 14,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "14 g of salt",
+      "t": 231.68
+    },
+    {
+      "group": "Dough",
+      "ingredient": "turmeric",
+      "text": "1/2 tsp ground turmeric (optional, for color)",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half teaspoon small pinch of turmeric powder",
+      "amount_note": "Page: 1/2 tsp (<1 g).",
+      "t": 244.24
+    },
+    {
+      "group": "Dough",
+      "ingredient": "canola-oil",
+      "text": "25 g vegetable oil",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of vegetable oil",
+      "t": 263.52
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg",
+      "text": "1 large egg",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one whole egg",
+      "amount_note": "Size from the written recipe (1 large egg).",
+      "t": 270.32
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg-yolk",
+      "text": "1 large egg yolk",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "an egg yolk",
+      "t": 270.32
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "30 g unsalted butter, softened",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "softened",
+      "basis": "stated",
+      "evidence": "30 g of softened butter",
+      "t": 286.96
+    },
+    {
+      "group": "Finishing",
+      "ingredient": "milk-whole",
+      "text": "Whole milk, for brushing before baking",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "brush lightly with whole milk",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 473.84
+    },
+    {
+      "group": "Finishing",
+      "ingredient": "butter-unsalted",
+      "text": "Melted butter, for brushing after baking",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "brush those immediately with melted butter",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 491.68
+    }
+  ],
+  "steps": [
+    {
+      "t": 58,
+      "text": "Peel a russet potato and boil it whole (20-40 minutes depending on size) until extremely soft. If cutting it to speed things up, keep pieces at least 1 1/2 inches so they don't get waterlogged."
+    },
+    {
+      "t": 104,
+      "text": "Cut the potato to fit a ricer and press it through on the finest setting, then push it through a fine metal sieve with a spatula for a perfectly smooth purée. Measure 1/2 cup (120 g); freeze any extra."
+    },
+    {
+      "t": 188,
+      "text": "Warm the milk and water to 90-95°F, whisk in the yeast and sugar vigorously, and let it sit about 2 minutes to dissolve."
+    },
+    {
+      "t": 232,
+      "text": "In a stand mixer bowl, whisk the bread flour, salt, amylase and turmeric."
+    },
+    {
+      "t": 264,
+      "text": "With the dough hook on low, add the yeast mixture, oil, egg, yolk and potato. Mix on medium-low, scraping the sides now and then, 3-5 minutes until smooth. (By hand: mix, then knead until smooth, using extra oil in place of the butter.)"
+    },
+    {
+      "t": 287,
+      "text": "Add the softened butter and mix on medium-low 2-3 minutes more. The dough will be very soft and sticky; add flour only a tablespoon at a time if you must, or slap it against the bowl or slap-and-fold it on the counter for up to 10 minutes until smooth."
+    },
+    {
+      "t": 354,
+      "text": "With greased hands, put the dough in a greased bowl, cover airtight and let it rise at room temperature 1 1/2-2 hours, until doubled."
+    },
+    {
+      "t": 387,
+      "text": "Spray the dough to loosen it, punch it down, turn it out with a bench scraper (no flour) and divide into pieces of about 105 g, which makes 10-12."
+    },
+    {
+      "t": 422,
+      "text": "Fold the edges of each piece to the center, flip it, and roll it under a cupped hand, keeping your fingertips on the board, into a tight ball. Set on a lightly greased, parchment-lined sheet."
+    },
+    {
+      "t": 450,
+      "text": "Spray the tops, flatten each ball slightly with a flat-bottomed cup, cover with plastic and proof at room temperature 20-30 minutes, until about 1 1/2 times the size."
+    },
+    {
+      "t": 474,
+      "text": "Brush the tops with a thin, even layer of whole milk and bake at 375°F (convection if you have it) for 15-17 minutes, until lightly browned."
+    },
+    {
+      "t": 492,
+      "text": "Brush with melted butter as soon as they come out to keep the crust soft, move to a wire rack and cool to room temperature before slicing."
+    }
+  ]
+}

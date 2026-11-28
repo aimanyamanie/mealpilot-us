@@ -1,0 +1,97 @@
+{
+  "slug": "garlic-oil-joshua-weissman",
+  "market": "US",
+  "title": "Garlic Oil and Confit Garlic",
+  "summary": "Whole garlic cloves gently cooked in just enough oil to cover, giving a garlic-flavored oil plus soft, spreadable slow-cooked cloves.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/lHlbTz29BP4.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 16,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 12,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Garlic Oil' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). No written recipe for this garlic oil was found on joshuaweissman.com. The captions are auto-generated. The video gives no amounts; our estimates are 1 cup peeled whole garlic cloves (136 g, USDA) and 1 cup oil, about what it takes to just cover a cup of cloves in a small pan. Oil: he says any oil works and names olive, avocado and canola; olive oil is named first and counted, the others are excluded as alternatives (house rule 9). Both the oil and the cloves are kept and eaten (he stores them together and spreads the cloves on bread), so both count. Servings (estimated, house rule 14): 16 servings of 1 Tbsp of oil (the FDA reference amount for oils) with about 1/16 of the cloves each. Times (estimated): about 5 minutes to heat to a sizzle, then 5-7 minutes on low as stated; cooling to room temperature is extra. Storage of garlic in oil at room temperature carries a botulism risk; refrigerate it and use it within a few days (our safety note, not from the video).",
+  "ingredients": [
+    {
+      "group": "Garlic oil",
+      "ingredient": "garlic",
+      "text": "1 cup whole peeled garlic cloves",
+      "quantity": 1,
+      "unit": "cup",
+      "preparation": "whole, peeled",
+      "basis": "estimated",
+      "evidence": "add some whole garlic cloves to your pan",
+      "amount_source": "our_estimate",
+      "amount_note": "He says 'some'; 1 cup (136 g, USDA) is our estimate.",
+      "t": 0.0
+    },
+    {
+      "group": "Garlic oil",
+      "ingredient": "olive-oil",
+      "text": "Oil, just enough to cover the garlic (about 1 cup); olive oil, avocado oil or canola oil",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "it could be olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "'Just enough to cover' read as about 1 cup for 1 cup of cloves (our estimate). Olive oil is the first-named option (house rule 9).",
+      "t": 5.759
+    },
+    {
+      "group": "Garlic oil",
+      "ingredient": "avocado-oil",
+      "text": "Avocado oil, instead of olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "it could be avocado oil",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 5.759
+    },
+    {
+      "group": "Garlic oil",
+      "ingredient": "canola-oil",
+      "text": "Canola oil, instead of olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "it could be canola oil",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 6.879
+    }
+  ],
+  "steps": [
+    {
+      "t": 1,
+      "text": "Put the whole peeled garlic cloves in a small pan and pour in just enough oil to cover them."
+    },
+    {
+      "t": 9,
+      "text": "Heat over medium-low. As soon as the garlic begins to sizzle, turn the heat to low and cook gently for about 5-7 minutes."
+    },
+    {
+      "t": 15,
+      "text": "Turn off the heat and let the oil cool to room temperature."
+    },
+    {
+      "t": 17,
+      "text": "Pour the oil and cloves into a container together and refrigerate. Spread the soft cloves on bread and use the oil for cooking or to make a garlic mayo."
+    }
+  ]
+}

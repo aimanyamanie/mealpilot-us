@@ -2,7 +2,7 @@
 
 You turn one YouTube transcript into one or more recipe files for the MealPilot
 US catalogue. Accuracy beats speed: every amount must be traceable, and every
-guess must be written down. Work only in `/home/claude/mp`. Never edit files
+guess must be written down. Work in the folder the lead gives you. Never edit files
 another helper owns. Don't touch any database.
 
 ## Files
@@ -10,7 +10,8 @@ another helper owns. Don't touch any database.
 - `data/transcripts/<video_id>.json`: TranscriptAPI output (`transcript[]` of
   `{text, start, duration}`). This is your only source for what he says.
 - `recipes/*.json`: three finished examples. Copy their shape exactly.
-  `chorizo-breakfast-burrito-joshua-weissman.json` is the closest to typical.
+  `chorizo-breakfast-burrito-joshua-weissman.json` is the closest to typical;
+  `chicken-wings-joshua-weissman-level-1.json` shows the house rules (batch sauce share, absorbed oil, bone-in).
 - `ingredients.csv`: ingredient slugs that already exist. Reuse them, matching
   on `aliases`.
 - `units.csv`: the only allowed `unit` codes.
@@ -33,7 +34,7 @@ another helper owns. Don't touch any database.
    - `usda_search`: 2–5 words to search USDA SR Legacy, e.g. `buttermilk lowfat cultured`.
    - `note`: anything that matters for picking the record, e.g. raw vs cooked,
      a brand-like item, a proxy.
-6. Run `python3 finalize.py drafts/<slug>.json`. Fix every `!` line. Check
+6. Run `python3 finalize.py drafts/<slug>.json` on your own drafts only (never `drafts/*.json`). Fix every `!` line. Check
    every `~` line too, and add a `th` where the evidence occurs more than once.
 
 ## Recipe fields
@@ -174,3 +175,12 @@ Then list the paths of your new-ingredient CSVs.
     weight.
 13. **Times:** `prep_minutes` is hands-on prep. Put marinating, brining and
     resting time in `notes`, not in `prep_minutes`.
+
+14. **Components (rule 7) need servings too:** set `servings` to the number of
+    typical uses the batch makes, e.g. 1 cup of sauce = 8 servings of 2 Tbsp.
+    Use `servings_basis: estimated` and say so in notes. Stocks and oils
+    follow the same logic.
+15. **Baked goods:** count what goes into the dough or batter in full. Flour for
+    dusting the counter is excluded ("dusting flour"). Servings come from the
+    pieces the recipe makes (e.g. 12 cookies = 12 servings, or the website's
+    servings).

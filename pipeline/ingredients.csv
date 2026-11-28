@@ -187,3 +187,151 @@ white-pepper,White pepper,spices,plant,false,false,false,170933,,white pepper,
 wonton-wrapper,Wonton wrapper,grains,plant,true,false,false,172802,wheat;egg,wonton wrapper,"Wonton wrappers usually contain egg, so flagged."
 worcestershire-sauce,Worcestershire sauce,condiments,fish,false,false,false,171610,fish,worcestershire sauce,"Contains anchovies, so not tagged vegetarian."
 xanthan-gum,Xanthan gum,pantry,plant,false,false,false,169045,,xanthan gum,"No USDA xanthan gum; seed gums (guar, locust bean) are the proxy."
+anchovy,"Anchovy fillets, oil-packed",seafood,fish,false,false,false,174183,fish,"anchovy;anchovy fillets, oil-packed","European anchovy, canned in oil, drained solids; 1 anchovy (fillet) = 4 g. Not the Foundation record, which has no energy value."
+apricot-jam,Apricot jam,condiments,plant,false,false,false,170645,,apricot jam,"Apricot jam and preserves; 1 Tbsp = 20 g, cups scale from it."
+bacon-cooked,"Bacon, cooked crisp",meat,pork,false,false,false,167914,,"bacon cooked;bacon, cooked crisp","Cured bacon, cooked, baked (oven-baked crisp). Recipes enter cooked weight."
+balsamic-vinegar,Balsamic vinegar,condiments,plant,false,false,false,172241,,balsamic vinegar,
+barley-malt-syrup,Barley malt syrup,pantry,plant,true,false,false,169660,,barley malt syrup,"Malt syrup (barley malt extract); 1 Tbsp = 21 g. Barley, so gluten."
+basil-fresh,Fresh basil,herbs,plant,false,false,false,172232,,basil fresh;fresh basil,Fresh basil; also used for Thai basil. A plain cup uses USDA's whole-leaf cup (24 g).
+beef-bouillon,Beef bouillon powder,pantry,beef,true,false,false,171560,wheat;soy,beef bouillon;beef bouillon powder,"Dry beef bouillon powder (very high sodium). Commercial bouillons often contain wheat and soy, so flagged. USDA gives only packet (6 g) and cube (3.6 g) weights; recipes use tsp, which needs a portion row."
+beef-brisket,"Beef brisket, raw",meat,beef,false,false,false,168664,,"beef brisket;beef brisket, raw","Whole brisket, lean and fat, trimmed to 1/8 in fat, all grades, raw."
+beef-broth,Beef stock or broth,pantry,beef,false,false,false,171538,,beef broth;beef stock or broth,"Canned ready-to-serve beef broth; 1 cup = 240 g, quarts scale from it."
+beef-chuck,Beef chuck roast,meat,beef,false,false,false,168668,,beef chuck;beef chuck roast,"Chuck arm pot roast, lean and fat, trimmed to 1/8 in fat, choice, raw."
+beef-ground-70,"Ground beef, 70% lean",meat,beef,false,false,false,168652,,"beef ground 70;ground beef, 70% lean","Ground beef 70/30, raw."
+beef-ground-80,"Ground beef, 80% lean / 20% fat",meat,beef,false,false,false,174036,,"beef ground 80;ground beef, 80% lean / 20% fat","Ground beef 80/20, raw (also for 75-80% lean). Not the Foundation record, which has no energy value."
+beef-shank,"Beef shank, cross-cut, bone-in",meat,beef,false,false,false,169442,,"beef shank;beef shank, cross-cut, bone-in","Beef shank crosscuts, lean only, cooked, simmered. Recipes enter cooked edible weight from USDA's own yield on this record: 1 lb raw shank with bone and fat gives 170 g cooked lean ('piece, cooked, excluding refuse (yield from 1 lb raw meat with refuse)'). Rendered fat that stays in the braise is not counted."
+beef-short-rib-bone-in,"Beef short ribs, bone-in",meat,beef,false,false,false,169439,,"beef short rib bone in;beef short ribs, bone-in","Beef rib, short ribs, lean and fat, choice, raw. Recipes enter edible weight: as-bought weight less 33% bone (our estimate; USDA lists no bone yield for short ribs)."
+beef-strip-steak,New York strip steak,meat,beef,false,false,false,173116,,beef strip steak;new york strip steak,"Short loin, top loin (NY strip) steak, lean only, trimmed to 1/8 in fat, choice, raw. No lean-and-fat top loin record in the lookup and the Foundation NY strip record has no energy value, so the fat cap is understated."
+beef-tenderloin,"Beef tenderloin, center cut",meat,beef,false,false,false,173109,,"beef tenderloin;beef tenderloin, center cut","No US beef tenderloin record with energy in the lookup (the Foundation one has none); New Zealand imported tenderloin, lean and fat, raw is the proxy."
+beef-top-round,"Beef top round, raw",meat,beef,false,false,false,173983,,"beef top round;beef top round, raw","Top round roast, boneless, lean and fat, trimmed to 0 in fat, choice, raw (retail grade). The 1/8 in record in the lookup is prime grade, which is fattier."
+bell-pepper-green,Green bell pepper,produce,plant,false,false,false,170427,,bell pepper green;green bell pepper,"Green bell pepper, raw; 1 medium = 119 g (whole row in extra_portions)."
+bok-choy,Bok choy,produce,plant,false,false,false,170390,,bok choy,"Pak-choi, raw. USDA's 1 head = 840 g is a large mature head; the recipe's heads are likely smaller, so check before trusting a head count."
+bourbon,Bourbon whiskey,pantry,plant,false,false,true,174819,,bourbon;bourbon whiskey,"Distilled whiskey, 86 proof; 1 fl oz = 27.8 g. Contains alcohol."
+brandy,"Brandy or cognac, 80 proof",pantry,plant,false,false,true,174815,,"brandy;brandy or cognac, 80 proof","No USDA brandy; distilled spirits (gin, rum, vodka, whiskey), 80 proof is the proxy (same alcohol content). Flambéed and reduced in the recipe, so energy is overstated."
+bread-flour,Bread flour,grains,plant,true,false,false,168896,wheat,bread flour,Enriched white bread flour; 1 cup = 137 g.
+breadcrumbs,"Breadcrumbs, dry, plain",grains,plant,true,false,false,174928,wheat,"breadcrumbs;breadcrumbs, dry, plain",Dry grated plain breadcrumbs; 1 cup = 108 g. Not panko.
+broccolini,Broccolini,produce,plant,false,false,false,170379,,broccolini,No USDA broccolini; raw broccoli is the proxy (broccolini is a broccoli x gai lan cross).
+butter-salted,"Butter, salted",dairy,dairy,false,false,false,173410,milk,"butter salted;butter, salted","Salted stick butter; 1 cup = 227 g. Not the Foundation record, which has no energy value."
+cajun-seasoning,Cajun seasoning,spices,plant,false,false,false,171329,,cajun seasoning,"No USDA Cajun seasoning; paprika is the proxy, so sodium is understated. The branded Cajun records list 0 kcal (label rounding) and are unusable."
+capers,"Capers, canned",condiments,plant,false,false,false,172238,,"capers;capers, canned",Canned capers; 1 Tbsp drained = 8.6 g.
+celery-powder,Celery powder,spices,plant,false,false,false,170920,,celery powder,No USDA celery powder; celery seed (its usual base) is the proxy.
+challah,Challah (egg bread),grains,plant,true,false,false,172673,wheat;egg,challah,Egg bread (challah); 1 slice (5 x 3 x 1/2 in) = 40 g.
+cheddar,"Cheddar cheese, sharp",dairy,dairy,false,true,false,170899,milk,"cheddar;cheddar cheese, sharp","Sharp cheddar, SR Legacy (sliced record; same cheese grated). Rennet source varies, so treated as not vegetarian."
+chicken-drumstick,"Chicken drumstick, bone-in, skin-on",poultry,poultry,false,false,false,172373,,"chicken drumstick;chicken drumstick, bone-in, skin-on","Drumstick, meat and skin, raw. Recipes count drumsticks ('whole'); see the whole row and the bone-yield lines for the lead."
+chicken-giblets,"Chicken giblets, raw",poultry,poultry,false,false,false,171057,,"chicken giblets;chicken giblets, raw","Broiler/fryer giblets, raw. Only on an excluded (strained-out) stock line."
+chicken-stock-homemade,"Chicken stock, home-prepared (unsalted)",pantry,poultry,false,false,false,172884,,"chicken stock homemade;chicken stock, home-prepared",Home-prepared chicken stock; 1 cup = 240 g.
+chinese-sausage,Chinese sausage (lap cheong),meat,pork,true,false,false,2066352,soy;wheat,chinese sausage,"No SR Legacy lap cheong; branded Wei-Chuan Chinese-style sausage record. Most lap cheong contain soy sauce and some rice wine, so flagged for soy, wheat and gluten."
+chocolate-dark,"Dark chocolate, 70-85% cacao",pantry,plant,false,false,false,170273,milk;soy,"chocolate dark;dark chocolate, 70-85% cacao","Dark chocolate, 70-85% cacao. Most bars contain soy lecithin and many are made on milk lines, so flagged for soy and milk."
+cocoa-powder,"Cocoa powder, unsweetened",pantry,plant,false,false,false,169593,,"cocoa powder;cocoa powder, unsweetened",Natural unsweetened cocoa powder; 1 cup = 86 g.
+coconut-milk,"Coconut milk, canned, full-fat",pantry,plant,false,false,false,170173,,"coconut milk;coconut milk, canned, full-fat",Canned coconut milk (expressed from grated meat and water); 1 cup = 226 g. Not tagged tree_nuts (FDA no longer lists coconut as a tree nut).
+coconut-oil,Coconut oil,oils,plant,false,false,false,171412,,coconut oil,
+corn-tortilla,Corn tortilla,grains,plant,false,false,false,175036,,corn tortilla,"Corn tortilla, ready to bake or fry; recipes enter grams for 4-inch tortillas."
+cornmeal,Cornmeal,grains,plant,false,false,false,168867,,cornmeal,Degermed enriched yellow cornmeal; also used for polenta. 1 cup = 157 g.
+cream-cheese,Cream cheese,dairy,dairy,false,false,false,173418,milk,cream cheese,Full-fat cream cheese; also used for whipped cream cheese entered by weight.
+creme-fraiche,Crème fraîche,dairy,dairy,false,false,false,170859,milk,creme fraiche;crème fraîche,No SR Legacy crème fraîche; heavy whipping cream (36% fat) is the proxy and matches the branded crème fraîche labels closely. A plain cup needs the extra row because USDA lists only fluid and whipped cups.
+croutons,"Croutons, plain",grains,plant,true,false,false,172751,wheat,"croutons;croutons, plain",Plain croutons. Only on an excluded garnish line.
+daikon,Daikon radish,produce,plant,false,false,false,168451,,daikon;daikon radish,"Oriental radish (daikon), raw."
+dark-soy-sauce,Dark (black) soy sauce,condiments,plant,true,false,false,174277,soy;wheat,dark soy sauce,"No USDA dark soy sauce; regular shoyu is the proxy, so sugar and molasses are understated."
+dates,"Dates, Medjool",produce,plant,false,false,false,168191,,"dates;dates, medjool","Medjool dates; 1 date, pitted = 24 g."
+dill-seed,Dill seed,spices,plant,false,false,false,170925,,dill seed,
+doubanjiang,Doubanjiang (spicy fermented broad bean paste),condiments,plant,true,false,false,172442,soy;wheat,doubanjiang,"No USDA doubanjiang (Sichuan chili bean paste); miso, another fermented soybean paste, is the proxy, so sodium and chili are understated. Most doubanjiang contains wheat flour, so flagged."
+duck-fat,Duck fat,oils,poultry,false,false,false,171401,,duck fat,"No duck fat record in the lookup (search returned duck meat and sauce); lard, another rendered animal fat with the same energy, is the proxy. The SR 'Fat, duck' record could be searched for directly."
+dulce-de-leche,Dulce de leche,pantry,dairy,false,false,false,173461,milk,dulce de leche,"Dulce de leche; 1 Tbsp = 19 g, cups scale from it."
+egg-noodles-fresh,Fresh egg noodles (wonton or lo mein),grains,plant,true,false,false,169727,wheat;egg,egg noodles fresh;fresh egg noodles,"Fresh-refrigerated egg pasta, as purchased (uncooked); proxy for fresh wonton or lo mein noodles."
+espresso,"Espresso, brewed",pantry,plant,false,false,false,171891,,"espresso;espresso, brewed","Brewed espresso; 1 fl oz = 29.6 g, cups scale from it."
+fennel-seed,Fennel seed,spices,plant,false,false,false,171323,,fennel seed,
+five-spice,Chinese five-spice powder,spices,plant,false,false,false,171316,,five spice;chinese five-spice powder,"No USDA five-spice; anise seed is the proxy (as for star anise, its main spice). Branded five-spice records list 0 kcal (label rounding)."
+french-bread,French bread (baguette),grains,plant,true,false,false,172675,wheat,french bread,French or Vienna bread. No whole-baguette weight in USDA; count lines need a gram weight.
+gelatin,"Gelatin, unflavored, dry powder",pantry,pork,false,false,false,169599,,"gelatin;gelatin, unflavored, dry powder","Unflavored gelatin powder; 1 envelope = 7 g. US gelatin is usually from pork skin and beef hides, so tagged pork to be safe. Only on excluded lines."
+glutinous-rice,"Glutinous (sweet) rice, raw",grains,plant,false,false,false,168883,,"glutinous rice;glutinous rice, raw","Glutinous (sweet) rice, white, uncooked; 1 cup = 185 g. No gluten despite the name."
+golden-syrup,Golden syrup (Lyle's),pantry,plant,false,false,false,168839,,golden syrup,"No USDA golden syrup; the corn, refiner's syrup and sugar table blend is the proxy (refiner's syrup is golden syrup's base). 1 cup = 316 g."
+gouda,Gouda cheese (incl. smoked),dairy,dairy,false,true,false,171241,milk,gouda;gouda cheese,"No smoked Gouda record; plain Gouda is the proxy. Rennet source varies, so treated as not vegetarian."
+gruyere,Gruyère cheese,dairy,dairy,false,true,false,171242,milk,gruyere;gruyère cheese,"Traditional animal rennet, so not vegetarian."
+half-and-half,Half-and-half,dairy,dairy,false,false,false,171255,milk,half and half;half-and-half,
+ham,"Ham, sliced (city ham)",meat,pork,false,false,false,173864,,"ham;ham, sliced","Sliced ham, regular (about 11% fat); city ham."
+hamburger-bun-white,"Hamburger bun, white (potato, milk or seeded)",grains,plant,true,false,false,172796,wheat,"hamburger bun white;hamburger bun, white","Plain hamburger or hot dog roll; proxy for potato, milk and large seeded buns, which are heavier than USDA's 44 g roll. Potato and milk buns usually contain milk."
+hoisin-sauce,Hoisin sauce,condiments,plant,true,false,false,172886,soy;wheat,hoisin sauce,"Hoisin sauce, ready to serve; 1 Tbsp = 16 g. Most brands contain soy and wheat."
+horseradish,"Horseradish, fresh grated",condiments,plant,false,false,false,173472,,"horseradish;horseradish, fresh grated",No raw horseradish root record; prepared horseradish is the proxy (adds vinegar and some sodium).
+italian-sausage,"Italian sausage, pork, raw",meat,pork,false,false,false,171631,,"italian sausage;italian sausage, pork, raw","Italian pork sausage, mild, raw."
+ladyfingers,Ladyfingers (savoiardi),grains,plant,true,false,false,174959,wheat;egg,ladyfingers,Ladyfinger cookies (USDA's ladyfinger record; savoiardi labels show similar energy but less fat). Recipes enter grams.
+lard,Lard (pork fat),oils,pork,false,false,false,171401,,lard,Lard; 1 Tbsp = 12.8 g.
+leek,Leek,produce,plant,false,false,false,169246,,leek,"Leek, bulb and lower leaf, raw; 1 leek = 89 g (whole row in extra_portions)."
+lemongrass,"Lemongrass, fresh",herbs,plant,false,false,false,168573,,"lemongrass;lemongrass, fresh","Lemongrass, raw; recipes enter grams."
+lettuce-green-leaf,Green leaf lettuce,produce,plant,false,false,false,169249,,lettuce green leaf;green leaf lettuce,
+liquid-smoke,Liquid smoke,condiments,plant,false,false,false,2680455,,liquid smoke,"No SR record; branded Colgin liquid smoke (0 kcal, 0 mg sodium); label 1 tsp = 4.5 g."
+mango,"Mango, raw",produce,plant,false,false,false,169910,,"mango;mango, raw","Mango, raw; 1 fruit without refuse = 336 g (whole row in extra_portions). Not the Foundation records, which have no energy value."
+maple-syrup,Maple syrup,pantry,plant,false,false,false,169661,,maple syrup,Pure maple syrup. Only on excluded serving lines.
+mascarpone,Mascarpone,dairy,dairy,false,false,false,2289625,milk,mascarpone,"No SR Legacy mascarpone; branded Murray's mascarpone record (cream cheese would understate fat by about a fifth). Acid-set. Its label serving (1 Tbsp = 28 g) looks like 2 Tbsp, so the cup row uses another mascarpone label."
+milk-2-percent,"Milk, reduced fat (2%)",dairy,dairy,false,false,false,171267,milk,"milk 2 percent;milk, reduced fat",
+milk-bread,Japanese milk bread (shokupan),grains,plant,true,false,false,174924,wheat;milk,milk bread;japanese milk bread,"No USDA milk bread; commercial white bread is the proxy, so fat and sugar are somewhat understated. Shokupan contains milk and butter. Recipes enter grams."
+milk-chocolate,Milk chocolate,pantry,plant,false,false,false,167587,milk;soy,milk chocolate,Milk chocolate. Most bars also contain soy lecithin.
+milk-whole,Whole milk,dairy,dairy,false,false,false,171265,milk,milk whole;whole milk,"Whole milk, 3.25% fat; 1 cup = 244 g."
+molasses,Molasses,pantry,plant,false,false,false,168820,,molasses,"Molasses (USDA has no separate blackstrap record in the lookup); 1 cup = 337 g, tablespoons scale from it."
+mortadella,Mortadella,meat,pork,false,false,false,174573,,mortadella,"Mortadella, beef and pork. Pistachio mortadella would add tree nuts."
+mushroom-cremini,Cremini mushrooms,produce,plant,false,false,false,168434,,mushroom cremini;cremini mushrooms,
+mushroom-shiitake,"Shiitake mushrooms, fresh",produce,plant,false,false,false,169242,,"mushroom shiitake;shiitake mushrooms, fresh","Fresh shiitake, raw."
+mustard-powder,Dry mustard powder (hot),spices,plant,false,false,false,170929,,mustard powder;dry mustard powder,Ground mustard seed (dry hot mustard).
+onion-flakes,Dried onion flakes (dehydrated onion),spices,plant,false,false,false,170002,,onion flakes;dried onion flakes,Dehydrated onion flakes; 1 Tbsp = 5 g.
+oyster-sauce,Oyster sauce,condiments,shellfish,true,false,false,174529,shellfish;wheat,oyster sauce,"Oyster sauce, ready to serve; 1 Tbsp = 18 g. Most brands thicken with wheat flour, so flagged for wheat and gluten."
+palm-sugar,Palm sugar,pantry,plant,false,false,false,168833,,palm sugar,No USDA palm sugar; brown sugar is the proxy (both about 95% sugar). Chopped palm sugar is weighed as packed brown sugar (tbsp row in extra_portions).
+peach-jam,Peach jam,condiments,plant,false,false,false,169641,,peach jam,No peach-specific record; generic jams and preserves is the proxy.
+peanut-butter,"Peanut butter, creamy",pantry,plant,false,false,false,174266,peanuts,"peanut butter;peanut butter, creamy",Smooth peanut butter with salt; 2 Tbsp = 32 g.
+peanut-oil,Peanut oil,oils,plant,false,false,false,171410,peanuts,peanut oil,"Peanut oil. Highly refined peanut oil is exempt from allergen labelling, but unrefined oils keep peanut protein, so flagged."
+pepper-jack,Pepper jack cheese,dairy,dairy,false,true,false,170844,milk,pepper jack;pepper jack cheese,"No USDA pepper jack; Monterey Jack (its base cheese) is the proxy. Rennet source varies, so treated as not vegetarian."
+perilla-leaf,"Perilla leaf (tía tô, shiso)",herbs,plant,false,false,false,172232,,perilla leaf,No USDA perilla; fresh basil (another mint-family leaf) is the proxy. Recipes enter grams.
+pickled-mustard-greens,Pickled mustard greens,condiments,plant,false,false,false,1866205,,pickled mustard greens,"No SR pickled mustard greens; branded Akiyama takana (pickled mustard green) record, which carries the pickle's sodium (raw mustard greens would not). Only on an excluded garnish line."
+pine-nuts,Pine nuts,pantry,plant,false,false,false,170591,tree_nuts,pine nuts,Dried pine nuts; 1 cup = 135 g.
+poppy-seeds,Poppy seeds,spices,plant,false,false,false,171330,,poppy seeds,
+pork-belly,"Pork belly, skinless, raw",meat,pork,false,false,false,167812,,"pork belly;pork belly, skinless, raw","Fresh pork belly, raw; used for skin-on and skinless belly. The Foundation skin-on record has no energy value."
+pork-loin-chop-boneless,"Pork loin chop, boneless, raw",meat,pork,false,false,false,168286,,"pork loin chop boneless;pork loin chop, boneless, raw","Center loin chop, boneless, lean and fat, raw."
+pork-shoulder,Pork shoulder (Boston butt),meat,pork,false,false,false,167843,,pork shoulder,"Fresh pork shoulder, whole, lean and fat, raw."
+pork-stock,Pork stock (unsalted),pantry,pork,false,false,false,172884,,pork stock,No USDA pork stock; unsalted home-prepared chicken stock is the proxy. 1 cup = 240 g.
+potato-boiled,"Potato, boiled, flesh without skin",produce,plant,false,false,false,170440,,"potato boiled;potato, boiled, flesh without skin","Potato boiled without skin, flesh, no salt (cooked weight)."
+potato-chips,"Potato chips, plain, salted",pantry,plant,false,false,false,169677,,"potato chips;potato chips, plain, salted",Plain salted potato chips; kettle chips are similar per 100 g.
+potato-russet,Russet potato,produce,plant,false,false,false,170026,,potato russet;russet potato,"No raw russet record in the lookup (only baked); raw potato, flesh and skin (all types) is the proxy. Recipes enter weight."
+potato-yukon,Yukon Gold potato,produce,plant,false,false,false,170028,,potato yukon;yukon gold potato,"No USDA Yukon Gold; white potato, flesh and skin, raw is the proxy. 1 medium = 213 g."
+powdered-sugar,Powdered sugar,pantry,plant,false,false,false,169656,,powdered sugar,"Powdered sugar; a plain cup is unsifted, 120 g (cup row in extra_portions), which matches the recipe's 1 1/4 cups = 150 g."
+prosciutto,"Prosciutto, thin-sliced",meat,pork,false,false,false,2495531,,"prosciutto;prosciutto, thin-sliced","No SR Legacy prosciutto; branded Campofrio prosciutto record (sodium about 2,300 mg per 100 g). Recipes enter grams."
+provolone,Provolone,dairy,dairy,false,true,false,170850,milk,provolone,"1 slice (1 oz) = 28 g. Rennet source varies, so treated as not vegetarian."
+puff-pastry,"Puff pastry, frozen, ready to bake",grains,plant,true,false,false,172790,wheat;milk,"puff pastry;puff pastry, frozen, ready to bake","Frozen puff pastry, ready to bake (unbaked). USDA's is made with shortening; the recipe's all-butter pastry contains milk, so flagged."
+red-wine,Red wine (dry),pantry,plant,false,false,true,173190,,red wine,Red table wine; 1 fl oz = 29.4 g. Contains alcohol.
+red-wine-vinegar,Red wine vinegar,condiments,plant,false,false,false,172240,,red wine vinegar,
+rice-noodles,"Rice noodles / rice vermicelli, dry",grains,plant,false,false,false,169742,,"rice noodles;rice noodles / rice vermicelli, dry","Rice noodles, dry (weighed dry)."
+rice-noodles-cooked,"Rice noodles, cooked",grains,plant,false,false,false,168914,,"rice noodles cooked;rice noodles, cooked","Rice noodles, cooked; 1 cup = 176 g."
+rice-paper,Rice paper (bánh tráng) wrapper,grains,plant,false,false,false,2455388,,rice paper;rice paper wrapper,"No SR rice paper; branded Kim-Seng rice paper record. Its label gives no per-sheet weight, and the recipe line has no unit."
+ricotta,"Ricotta, whole milk",dairy,dairy,false,false,false,170851,milk,"ricotta;ricotta, whole milk",Whole-milk ricotta; 1 cup = 246 g. Acid-set.
+sage-fresh,Fresh sage leaves,herbs,plant,false,false,false,170935,,sage fresh;fresh sage leaves,No fresh sage record; ground dried sage is the proxy and overstates nutrients per gram. Recipes enter a few grams.
+semolina,Semolina flour,grains,plant,true,false,false,169715,wheat,semolina;semolina flour,Enriched semolina. Only on excluded lines.
+sesame-paste,Chinese sesame paste (zhima jiang),pantry,plant,false,false,false,170191,sesame,sesame paste;chinese sesame paste,"Sesame butter, paste (whole roasted seeds); 1 Tbsp = 16 g."
+sherry-dry,Dry sherry,pantry,plant,false,false,true,175112,,sherry dry;dry sherry,No USDA sherry; dry dessert wine (about 15% alcohol) is the proxy. Contains alcohol.
+sherry-vinegar,Sherry vinegar,condiments,plant,false,false,false,172240,,sherry vinegar,No USDA sherry vinegar; red wine vinegar is the proxy.
+shiro-dashi,Shiro dashi (white soy dashi concentrate),condiments,fish,true,false,false,2085350,soy;wheat;fish,shiro dashi,"No SR shiro dashi; branded Ninben shiro dashi record (white soy sauce, bonito and kelp dashi). Label 1 Tbsp = 15 mL. May contain a little alcohol from mirin."
+smoked-salmon,Smoked salmon (nova lox),seafood,fish,false,false,false,171985,fish,smoked salmon,"Chinook salmon, smoked (lox), regular."
+sodium-citrate,Sodium citrate (food grade),pantry,mineral,false,false,false,175040,,sodium citrate,"No USDA sodium citrate; baking soda (also 0 kcal, sodium 27.4% vs sodium citrate's ~23.5%) stands in so the sodium is counted; it overstates sodium by about 16%."
+spam,SPAM (canned pork luncheon meat),meat,pork,false,false,false,172951,,spam,"Canned pork with ham luncheon meat, the SR record that names Spam (Hormel). 1 can = 12 oz."
+spinach,"Spinach, raw",produce,plant,false,false,false,168462,,"spinach;spinach, raw",Raw spinach; 1 cup = 30 g.
+strawberry,"Strawberries, raw",produce,plant,false,false,false,167762,,"strawberry;strawberries, raw","Raw strawberries; 1 medium = 12 g, 1 large = 18 g (whole row in extra_portions uses medium)."
+sweetened-condensed-milk,Sweetened condensed milk,dairy,dairy,false,false,false,171275,milk,sweetened condensed milk,Canned sweetened condensed milk; 1 cup = 306 g.
+swiss-cheese,Swiss cheese,dairy,dairy,false,true,false,171251,milk,swiss cheese,"Traditional animal rennet, so not vegetarian."
+tahini,Tahini,pantry,plant,false,false,false,170189,sesame,tahini,Tahini from roasted and toasted kernels; 1 Tbsp = 15 g.
+tarragon-fresh,Fresh tarragon,herbs,plant,false,false,false,170416,,tarragon fresh;fresh tarragon,"No fresh tarragon record (dried only, far too concentrated); fresh parsley is the proxy."
+telera-roll,Telera roll (or bolillo),grains,plant,true,false,false,172795,wheat,telera roll,No SR telera; French roll is the proxy (branded telera labels are close in energy). Recipes enter grams (about 110 g per roll).
+tomatoes-canned-whole,"Tomatoes, canned whole peeled (with juice)",pantry,plant,false,false,false,170051,,"tomatoes canned whole;tomatoes, canned whole peeled",Canned red tomatoes packed in tomato juice (whole can with juice).
+turkey-breast-bone-in,"Turkey breast, bone-in, skin-on, raw",poultry,poultry,false,false,false,171528,,"turkey breast bone in;turkey breast, bone-in, skin-on, raw","Turkey retail parts, breast, meat and skin, raw. Recipes enter edible weight: as-bought weight less 20% bone (USDA SR28 refuse for chicken breast, NDB 05057, as a proxy; no turkey bone figure in our lookup)."
+turmeric-fresh,Fresh turmeric root,produce,plant,false,false,false,169231,,turmeric fresh;fresh turmeric root,No raw turmeric root record; raw ginger root (a related rhizome) is the proxy.
+vanilla-bean,"Vanilla bean (pod, seeds scraped)",pantry,plant,false,false,false,383686,,vanilla bean,"No SR vanilla bean; branded Morton Bassett vanilla bean record (0 kcal per label). Only the seeds go in, so the count is nutritionally negligible either way; label 1/4 bean = 0.8 g."
+vanilla-extract,Vanilla extract,pantry,plant,false,false,true,173471,,vanilla extract,"Pure vanilla extract (about 35% alcohol, so flagged); also stands in for vanilla bean paste, which has some added sugar. 1 tsp = 4.2 g."
+vanilla-ice-cream,Vanilla ice cream,dairy,dairy,false,false,false,167575,milk;egg,vanilla ice cream,"Regular vanilla ice cream; custard-style brands contain egg, so flagged. Only on an excluded serving line."
+vodka,"Vodka, 80 proof",pantry,plant,false,false,true,174818,,"vodka;vodka, 80 proof","Vodka, 80 proof. Contains alcohol."
+watermelon-rind,"Watermelon rind, peeled (white part)",produce,plant,false,false,false,169225,,"watermelon rind;watermelon rind, peeled","No USDA watermelon rind; peeled raw cucumber (pale, low-sugar, mostly water) is the proxy."
+wheat-noodles-fresh,"Fresh wheat noodles, no egg (Chongqing / alkaline noodles)",grains,plant,true,false,false,169727,wheat,"wheat noodles fresh;fresh wheat noodles, no egg","No USDA fresh eggless Chinese wheat noodle; fresh-refrigerated pasta, as purchased is the proxy by water content. That record is made with egg; the noodles themselves are egg-free, so egg is not flagged."
+white-wine,Dry white wine,pantry,plant,false,false,true,174837,,white wine;dry white wine,White table wine. Contains alcohol.
+white-wine-vinegar,White wine vinegar,condiments,plant,false,false,false,172240,,white wine vinegar,No USDA white wine vinegar; red wine vinegar is the proxy (nutritionally near-identical).
+whole-wheat-flour,Whole wheat flour,grains,plant,true,false,false,790085,wheat,whole wheat flour,"Foundation whole wheat flour, unenriched (has energy). The only SR whole-grain wheat flour in the lookup is soft (pastry) wheat, a poorer match for bread and pizza flour."
+wood-ear-mushroom,"Wood ear mushroom, rehydrated",produce,plant,false,false,false,169237,,"wood ear mushroom;wood ear mushroom, rehydrated","Jew's ear (wood ear), raw; used for soaked weight."
+yeast-fresh,"Yeast, fresh (compressed)",pantry,plant,false,false,false,175042,,"yeast fresh;yeast, fresh",Compressed (fresh cake) yeast; 1 cake = 17 g.
+yeast-instant,"Yeast, instant or active dry",pantry,plant,false,false,false,175043,,"yeast instant;yeast, instant or active dry","Active dry yeast, also used for instant; 1 packet = 7.2 g (package row in extra_portions)."
+yellow-squash,Yellow summer squash,produce,plant,false,false,false,168464,,yellow squash;yellow summer squash,"Yellow crookneck or straightneck summer squash, raw. This record has only a sliced-cup weight; count lines need a whole weight."
+zha-cai,Zha cai (Sichuan pickled mustard root),condiments,plant,false,false,false,1866205,,zha cai,"No USDA or branded zha cai in the lookup; branded Akiyama takana (pickled mustard green) is the proxy. Zha cai is saltier and often has chili oil, so sodium and fat are likely understated."
+popcorn-kernels,Popcorn kernels,grains,plant,false,false,false,170246,,popcorn kernels;popcorn,"SR Legacy 'Snacks, popcorn, air-popped (Unsalted)'. Unpopped kernels have the same nutrients per gram as air-popped popcorn; salt and fat are counted separately."
+ramen-noodles-instant,Instant ramen with seasoning packet,grains,plant,true,false,false,171177,wheat;soy,instant ramen;ramen noodles;ramen,"SR Legacy 'Soup, ramen noodle, any flavor, dry' (noodles plus seasoning). Standard US pack about 3 oz (85 g). Most seasoning packets contain soy."

@@ -1,0 +1,507 @@
+{
+  "slug": "chopped-cheese-joshua-weissman",
+  "market": "US",
+  "title": "Chopped Cheese on Homemade Sesame Hoagie Rolls",
+  "summary": "A New York bodega-style chopped cheese: 80/20 beef seared and chopped with Sazón, onion, green pepper and jalapeño, melted with American cheese, on homemade sesame hoagie rolls with lettuce, salted tomato and a dilly mayo-ketchup sauce.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/iFZwO4MqyiY.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Chopped Cheese At Home' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). No written recipe for this video was found on joshuaweissman.com (searched; the site's chopped cheese page, https://www.joshuaweissman.com/recipes/best-cheap-chopped-cheese-sandwich-recipe, belongs to a different 'But Cheaper' video, xf7JKgAhF3I, and was not used). So every amount below is from the video or is our estimate, and times are left null. Servings: 4, estimated. He divides the dough into four rolls and fills each with one portion of the 1 1/2 lb of beef; he never says 'serves 4', so the basis is estimated. The hoagie rolls are baked from scratch in the video and kept here as grouped lines (he also offers store-bought hoagie rolls first; that option is listed but not counted, because the video makes the bread). Each roll is about 210 g of dough. Egg wash counted at 50% (house rule 3). Sesame seeds: 1 Tbsp is our estimate for 'generously'. Optional items counted because he adds them on camera (house rule 11): the dill pickle and fresh dill in the sauce, the jalapeño, and the butter-toasting of the rolls. Pepper jack is the alternative cheese and is not counted. Baking spray for the bowl and pans is not counted. Sauce: spread on both sides of each roll; it is made for these four sandwiches and is counted in full (house rule 10, spread). That is about 1 cup of sauce in all, roughly 4 Tbsp per sandwich, so if some is left over this overstates it. Our estimates: lettuce 140 g (type not named; iceberg assumed), 2 medium tomatoes, 1 green bell pepper (he breaks down one), 2 cloves garlic in the vegetables (amount never given), 1 Tbsp oil for the skillet, 2 Tbsp butter for toasting, and salt: 1/4 tsp each for the tomatoes, the vegetables and the beef (house rule 4). Salt and black pepper 'to taste' in the sauce are not counted. Timing from the video, for reference: first rise 1-1 1/2 hours, second proof 45-60 minutes, oven preheat 20-30 minutes, bake 15-18 minutes at 400°F; vegetables 3-5 minutes, beef 3 minutes untouched then about 5 minutes more. Hands-on prep time is not stated.",
+  "ingredients": [
+    {
+      "group": "Sesame hoagie rolls (homemade, makes 4)",
+      "ingredient": "french-bread",
+      "text": "Store-bought hoagie rolls (option one, instead of baking)",
+      "quantity": 4,
+      "unit": "whole",
+      "basis": "estimated",
+      "evidence": "go buy a hoagie roll",
+      "amount_note": "Not counted: he bakes his own rolls in the video. 4 = one roll per sandwich.",
+      "amount_source": "our_estimate",
+      "in_nutrition": false,
+      "excluded_reason": "alternative (he bakes the rolls in the video)",
+      "t": 64.519
+    },
+    {
+      "group": "Sesame hoagie rolls (homemade, makes 4)",
+      "ingredient": "water",
+      "text": "1 cup + 2 Tbsp warm water (90-100°F)",
+      "quantity": "1 1/8",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup plus two tablespoons of warm water",
+      "t": 92.88
+    },
+    {
+      "group": "Sesame hoagie rolls (homemade, makes 4)",
+      "ingredient": "yeast-instant",
+      "text": "1 packet instant yeast",
+      "quantity": 1,
+      "unit": "package",
+      "basis": "stated",
+      "evidence": "one packet of instant yeast",
+      "amount_note": "A standard packet is 7 g (2 1/4 tsp).",
+      "t": 100.44
+    },
+    {
+      "group": "Sesame hoagie rolls (homemade, makes 4)",
+      "ingredient": "sugar",
+      "text": "2 Tbsp granulated sugar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two tablespoons of granulated sugar",
+      "t": 103.52
+    },
+    {
+      "group": "Sesame hoagie rolls (homemade, makes 4)",
+      "ingredient": "bread-flour",
+      "text": "3 1/2 cups bread flour",
+      "quantity": "3 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3 and 1/2 cups of bread flour",
+      "t": 126.479
+    },
+    {
+      "group": "Sesame hoagie rolls (homemade, makes 4)",
+      "ingredient": "salt",
+      "text": "2 1/2 tsp fine sea salt",
+      "quantity": "2 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 and 1/2 teaspoons of fine sea salt",
+      "t": 128.759
+    },
+    {
+      "group": "Sesame hoagie rolls (homemade, makes 4)",
+      "ingredient": "butter-unsalted",
+      "text": "3 Tbsp unsalted butter, room temperature",
+      "quantity": 3,
+      "unit": "tbsp",
+      "preparation": "softened",
+      "basis": "stated",
+      "evidence": "3 tablespoons of room temperature unsalted butter",
+      "t": 171.84
+    },
+    {
+      "group": "Sesame hoagie rolls (homemade, makes 4)",
+      "ingredient": "canola-oil",
+      "text": "Baking spray, for the rising bowl and the baking sheets",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "spray a bowl with a little bit of baking spray",
+      "in_nutrition": false,
+      "excluded_reason": "greasing spray for the bowl and pan; not eaten",
+      "t": 219.0
+    },
+    {
+      "group": "Sesame hoagie rolls (homemade, makes 4)",
+      "ingredient": "egg",
+      "text": "2 eggs beaten with 1 Tbsp water (egg wash)",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "egg wash consisting of two eggs beaten with a tablespoon of water",
+      "amount_note": "2 eggs stated; egg wash counted at 50% (house rule 3), so 1 egg. He brushes only a thin layer, so even this may overstate.",
+      "amount_source": "our_estimate",
+      "t": 456.2
+    },
+    {
+      "group": "Sesame hoagie rolls (homemade, makes 4)",
+      "ingredient": "water",
+      "text": "1 Tbsp water, for the egg wash",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "egg wash consisting of two eggs beaten with a tablespoon of water",
+      "amount_note": "1 Tbsp stated; egg wash counted at 50% (house rule 3).",
+      "amount_source": "our_estimate",
+      "t": 456.2
+    },
+    {
+      "group": "Sesame hoagie rolls (homemade, makes 4)",
+      "ingredient": "sesame-seeds",
+      "text": "Raw sesame seeds, sprinkled on generously",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "untoasted sesame seeds, sprinkle them on generously",
+      "amount_note": "No amount stated; 1 Tbsp across 4 rolls is our estimate for a generous coating. Counted as part of the bread, not a garnish. The raw seeds toast in the oven.",
+      "amount_source": "our_estimate",
+      "t": 481.48
+    },
+    {
+      "group": "Dilly burger-style sauce (spread)",
+      "ingredient": "mayonnaise",
+      "text": "1/2 cup mayonnaise",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/2 cup of mayo",
+      "t": 554.8
+    },
+    {
+      "group": "Dilly burger-style sauce (spread)",
+      "ingredient": "ketchup",
+      "text": "1/4 cup ketchup (Heinz)",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of ketchup",
+      "t": 561.8
+    },
+    {
+      "group": "Dilly burger-style sauce (spread)",
+      "ingredient": "hot-sauce",
+      "text": "1 Tbsp hot sauce, any kind",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of your favorite hot sauce",
+      "t": 564.4
+    },
+    {
+      "group": "Dilly burger-style sauce (spread)",
+      "ingredient": "garlic",
+      "text": "2 cloves garlic, grated",
+      "quantity": 2,
+      "unit": "clove",
+      "preparation": "grated",
+      "basis": "stated",
+      "evidence": "grate in two cloves of fresh garlic",
+      "t": 578.96
+    },
+    {
+      "group": "Dilly burger-style sauce (spread)",
+      "ingredient": "dill-pickle",
+      "text": "1 dill pickle, finely chopped (optional; he adds it)",
+      "quantity": 1,
+      "unit": "whole",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "one dill pickle, finely chopped",
+      "t": 590.88
+    },
+    {
+      "group": "Dilly burger-style sauce (spread)",
+      "ingredient": "dill-fresh",
+      "text": "2 Tbsp fresh dill, finely chopped (optional; he adds it)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "2 tbsp of finely chopped dill",
+      "t": 592.48
+    },
+    {
+      "group": "Dilly burger-style sauce (spread)",
+      "ingredient": "salt",
+      "text": "Salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "salt and generous pepper to taste",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 597.6
+    },
+    {
+      "group": "Dilly burger-style sauce (spread)",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, generously, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "salt and generous pepper to taste",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 597.6
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "lettuce-iceberg",
+      "text": "Lettuce, outer leaves removed, very thinly shredded",
+      "quantity": 140,
+      "unit": "g",
+      "preparation": "finely shredded",
+      "basis": "estimated",
+      "evidence": "lettuce. very important component",
+      "amount_note": "No amount or type stated. Iceberg is our assumption (a crisp head lettuce, as on bodega chopped cheese). 140 g is about 2 cups shredded (USDA ~72 g per cup), roughly 1/2 cup per sandwich.",
+      "amount_source": "our_estimate",
+      "t": 620.6
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "tomato",
+      "text": "Tomatoes, sliced, salted and blotted between paper towels",
+      "quantity": 2,
+      "unit": "medium",
+      "preparation": "sliced",
+      "basis": "estimated",
+      "evidence": "tomatoes. slice them",
+      "amount_note": "No count stated; 2 medium tomatoes for 4 sandwiches is our estimate (a few slices per sandwich).",
+      "amount_source": "our_estimate",
+      "t": 687.44
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "salt",
+      "text": "Salt, for curing the tomato slices",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season them with salt",
+      "amount_note": "Our estimate for salting the tomato slices (house rule 4: small estimated salt is counted). Plain 'salt' is not specified as kosher, so the table-salt slug is used.",
+      "amount_source": "our_estimate",
+      "t": 698.44
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "onion",
+      "text": "1 onion, finely chopped",
+      "quantity": 1,
+      "unit": "whole",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "you have one whole onion",
+      "t": 728.04
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "bell-pepper-green",
+      "text": "1 green bell pepper, seeded and finely diced",
+      "quantity": 1,
+      "unit": "whole",
+      "preparation": "finely diced",
+      "basis": "estimated",
+      "evidence": "bell peppers, same exact thing",
+      "amount_note": "He names green pepper as essential but gives no count; he breaks down one pepper on camera, so we use 1.",
+      "amount_source": "our_estimate",
+      "t": 765.0
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "jalapeno",
+      "text": "1 jalapeño, finely chopped (optional; he adds it)",
+      "quantity": 1,
+      "unit": "pepper",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "the one jalapeno negotiable",
+      "t": 722.36
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "canola-oil",
+      "text": "Vegetable oil, just enough to coat a 12-inch skillet",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "just enough vegetable oil to coat the bottom",
+      "amount_note": "No amount stated; 1 Tbsp to film a 12-inch skillet is our estimate. Shallow pan oil that stays with the vegetables, so counted.",
+      "amount_source": "our_estimate",
+      "t": 849.52
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "salt",
+      "text": "Salt for the vegetables (a touch, then a touch more)",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "add a touch of salt to taste",
+      "amount_note": "Our estimate for a 'touch of salt' (house rule 4: small estimated salt is counted). Plain 'salt' is not specified as kosher, so the table-salt slug is used. Covers both touches.",
+      "amount_source": "our_estimate",
+      "t": 861.96
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "garlic",
+      "text": "Garlic, stirred in off the heat",
+      "quantity": 2,
+      "unit": "clove",
+      "basis": "estimated",
+      "evidence": "add your garlic and just a touch more salt to taste",
+      "amount_note": "He adds garlic to the vegetables but never says how much; 2 cloves is our estimate (matching the 2 in the sauce).",
+      "amount_source": "our_estimate",
+      "t": 878.0
+    },
+    {
+      "group": "Beef and cheese",
+      "ingredient": "beef-ground-80",
+      "text": "1 1/2 lb 80/20 ground beef",
+      "quantity": "1 1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "1 and 1/2 lbs of 80/20 ground beef",
+      "t": 916.8
+    },
+    {
+      "group": "Beef and cheese",
+      "ingredient": "sazon-seasoning",
+      "text": "2 tsp Sazón",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "sprinkle on 2 tsp of sazón",
+      "t": 939.04
+    },
+    {
+      "group": "Beef and cheese",
+      "ingredient": "salt",
+      "text": "Salt for the beef (a touch)",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "add a touch of salt to taste",
+      "amount_note": "Our estimate for a 'touch of salt' (house rule 4: small estimated salt is counted). Plain 'salt' is not specified as kosher, so the table-salt slug is used.",
+      "amount_source": "our_estimate",
+      "t": 945.24
+    },
+    {
+      "group": "Beef and cheese",
+      "ingredient": "american-cheese",
+      "text": "8 slices American cheese (2 per sandwich)",
+      "quantity": 8,
+      "unit": "slice",
+      "basis": "stated",
+      "evidence": "two slices of american cheese to each portion",
+      "amount_note": "2 slices per portion stated; 4 portions (one per roll).",
+      "t": 1022.28,
+      "qualifier": "3/4 oz"
+    },
+    {
+      "group": "Beef and cheese",
+      "ingredient": "pepper-jack",
+      "text": "Pepper jack cheese, instead of American",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "american cheese or pepper jack",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 991.88
+    },
+    {
+      "group": "Toasting and assembly",
+      "ingredient": "butter-unsalted",
+      "text": "Butter, generously, for toasting the split rolls",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "generously butter a grill or a large pan",
+      "amount_note": "No amount stated; 2 Tbsp for 4 rolls is our estimate. Toasting is optional, but he does it on camera, so it is counted (house rule 11).",
+      "amount_source": "our_estimate",
+      "t": 1002.839
+    }
+  ],
+  "steps": [
+    {
+      "t": 91,
+      "text": "Rolls: whisk the warm water (90-100°F), instant yeast and sugar in a stand mixer bowl. If unsure the yeast is alive, wait 5-6 minutes for it to foam."
+    },
+    {
+      "t": 126,
+      "text": "Whisk the bread flour with the fine sea salt. With the dough hook on low, add the flour a couple of spoonfuls at a time; once half is in, go to medium and add the rest."
+    },
+    {
+      "t": 168,
+      "text": "When the dough comes together, add the soft butter on medium-high; once absorbed, knead on medium 4-5 minutes until smooth, elastic and not sticky. Knead briefly by hand."
+    },
+    {
+      "t": 216,
+      "text": "Shape into a ball, put it in a lightly greased bowl, cover, and let it rise at room temperature 1-1 1/2 hours until doubled."
+    },
+    {
+      "t": 245,
+      "text": "Degas gently and turn out (no flour needed). Cut into 4 even pieces of about 210 g."
+    },
+    {
+      "t": 291,
+      "text": "Roll each piece about 1/4 inch thick into a rough rectangle, then roll it up tightly from the near edge into a log, pressing harder at the ends to taper them, to about 9 inches. Pinch the seam closed."
+    },
+    {
+      "t": 373,
+      "text": "Put two rolls on each parchment-lined, lightly sprayed sheet tray, spaced apart. Cover (another tray wrapped in plastic, a damp towel or plastic wrap) and proof 45-60 minutes until doubled and puffy."
+    },
+    {
+      "t": 456,
+      "text": "Brush thinly with the egg wash and sprinkle generously with raw sesame seeds. Score one long slash down each roll with a blade held at about 45°."
+    },
+    {
+      "t": 520,
+      "text": "Bake in a fully preheated 400°F oven, spraying the oven and rolls lightly with water as they go in, 15-18 minutes until deep golden and cooked through."
+    },
+    {
+      "t": 546,
+      "text": "Sauce: whisk the mayonnaise, ketchup, hot sauce, grated garlic, chopped pickle and dill with salt and plenty of pepper. Taste and adjust."
+    },
+    {
+      "t": 620,
+      "text": "Pull off the outer lettuce leaves and shred the head as thinly as you can; roll up loose leaves and slice them thin."
+    },
+    {
+      "t": 687,
+      "text": "Slice the tomatoes, salt them, and let them sit between paper towels while you work."
+    },
+    {
+      "t": 719,
+      "text": "Finely chop the onion, green bell pepper and jalapeño (remove the jalapeño pith for less heat)."
+    },
+    {
+      "t": 843,
+      "text": "Heat a thin film of vegetable oil in a 12-inch skillet over medium to medium-high. Add the chopped vegetables with a little salt and cook 3-5 minutes, stirring, until soft and lightly colored."
+    },
+    {
+      "t": 876,
+      "text": "Turn off the heat, stir in the garlic and a little more salt, and let it warm through for about 30 seconds. Move the vegetables to a bowl."
+    },
+    {
+      "t": 912,
+      "text": "In the hot skillet over medium-high, press the ground beef flat and sear 3 minutes without touching it."
+    },
+    {
+      "t": 936,
+      "text": "Chop the beef up, add the Sazón and a little salt, flip and keep chopping (a potato masher helps) for about 5 minutes, until the fat renders and the beef is browned and slightly crisp."
+    },
+    {
+      "t": 973,
+      "text": "Off the heat, stir the vegetables back in. Taste and adjust the salt or Sazón."
+    },
+    {
+      "t": 995,
+      "text": "Split the rolls lengthwise, leaving a hinge, and toast them cut side down in a generously buttered pan over medium heat for 1-2 minutes until golden."
+    },
+    {
+      "t": 1016,
+      "text": "Rewarm the filling two portions at a time, shape each to fit a roll, top each with 2 slices of American cheese and let it melt."
+    },
+    {
+      "t": 1028,
+      "text": "Spread sauce on both sides of each roll, add lettuce and the salted tomatoes, scoop in the cheesy beef, wrap tightly in foil or parchment for 1-2 minutes, then cut in half and serve."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "vinaigrette-joshua-weissman",
+  "market": "US",
+  "title": "Dijon Rice Vinegar Vinaigrette",
+  "summary": "A sharp, equal-parts vinaigrette of rice vinegar and olive oil, emulsified with Dijon and softened with a little honey; shaken in a jar or blended.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/FSFTqzmuzy8.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 9,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 5,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Sauces Everyone Needs to Know' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this video: https://www.joshuaweissman.com/recipes/vinaigrette-recipe (serves 8, prep 5 min, cook 5 min). The video states the Dijon ('a couple tablespoons'; the page says 2 Tbsp), the vinegar and the honey. Oil: he uses equal parts oil and acid, so 1/2 cup to match the 1/2 cup vinegar, and he pours olive oil; the page gives 1/2 cup extra-virgin olive oil. Honey is optional on the page but he adds it, so it is counted. Servings: our estimate of 9 uses of 2 Tbsp (rule 14), from about 1 1/8 cups; the page's 8 is close. Salt is to taste and not counted. He says the ratio is up to you.",
+  "ingredients": [
+    {
+      "group": "Vinaigrette",
+      "ingredient": "dijon-mustard",
+      "text": "2 Tbsp Dijon mustard",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a couple tablespoons of dijon mustard",
+      "t": 344.08
+    },
+    {
+      "group": "Vinaigrette",
+      "ingredient": "rice-vinegar",
+      "text": "1/2 cup rice vinegar",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "roughly a half cup of",
+      "t": 347.64
+    },
+    {
+      "group": "Vinaigrette",
+      "ingredient": "olive-oil",
+      "text": "1/2 cup extra-virgin olive oil (equal parts with the vinegar)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "parts oil, equal parts acid",
+      "amount_note": "'Equal parts oil, equal parts acid' with the 1/2 cup vinegar; the written recipe also gives 1/2 cup extra-virgin olive oil.",
+      "t": 364.24
+    },
+    {
+      "group": "Vinaigrette",
+      "ingredient": "honey",
+      "text": "2 tsp honey",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "little bit of honey for some sweetness, like 2 tsp",
+      "t": 370.08
+    },
+    {
+      "group": "Vinaigrette",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "touch of salt to taste",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 371.8
+    }
+  ],
+  "steps": [
+    {
+      "t": 345,
+      "text": "Combine the Dijon, rice vinegar, olive oil, honey and a little salt."
+    },
+    {
+      "t": 376,
+      "text": "Emulsify: either whisk the vinegar and Dijon and slowly stream in the oil, use an immersion blender, or seal it in a jar and shake hard. Blending keeps it emulsified longest; shaken, it will be slightly broken but still cling."
+    },
+    {
+      "t": 422,
+      "text": "Aim for a thick, glossy, fully emulsified dressing, and use it on salads, fish or any savory dish."
+    }
+  ]
+}

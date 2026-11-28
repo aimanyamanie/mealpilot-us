@@ -1,0 +1,156 @@
+{
+  "slug": "spicy-ketchup-joshua-weissman",
+  "market": "US",
+  "title": "Charred Red Jalapeño Spicy Ketchup",
+  "summary": "Ketchup blended with charred, peeled red jalapeños, cider vinegar, smoked paprika, cayenne and a little honey for a smoky, properly spicy burger ketchup.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Xo-DWTwumI8.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 10,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Fast Food Sauces But Better' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this video: https://www.joshuaweissman.com/recipes/whataburger-spicy-ketchup-copycat-recipe (serves 16, prep 10 min, cook 10 min). The video states every amount except the garlic powder, where the captions read 'a/ teaspoon'; from the written recipe: 1/2 tsp. Servings: our estimate of 10 uses of 2 Tbsp (rule 14), from about 1 1/3 cups of ketchup; the page's 16 is not used. The red jalapeños use the red-chili slug (14 g per pepper); he says red Fresnos also work. Salt: 'a little pinch of salt to taste' is counted as 1 pinch of kosher salt (the page names kosher salt). Straining for extra gloss is optional and does not change the counted amounts.",
+  "ingredients": [
+    {
+      "group": "Chiles",
+      "ingredient": "red-chili",
+      "text": "2 red jalapeños (or red Fresnos), charred and peeled",
+      "quantity": 2,
+      "unit": "pepper",
+      "basis": "stated",
+      "evidence": "two red ... jalapenos",
+      "preparation": "charred black, steamed and peeled",
+      "t": 1430.08
+    },
+    {
+      "group": "Ketchup",
+      "ingredient": "ketchup",
+      "text": "1 cup ketchup (Heinz)",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup of, ... you guessed it, ketchup",
+      "t": 1504.88
+    },
+    {
+      "group": "Ketchup",
+      "ingredient": "apple-cider-vinegar",
+      "text": "1 Tbsp apple cider vinegar",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp apple cider vinegar",
+      "t": 1514.24
+    },
+    {
+      "group": "Ketchup",
+      "ingredient": "worcestershire-sauce",
+      "text": "1 tsp Worcestershire sauce",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 teaspoon of worsture sauce",
+      "t": 1516.32
+    },
+    {
+      "group": "Ketchup",
+      "ingredient": "paprika",
+      "text": "1 tsp smoked paprika",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 teaspoon of smoked",
+      "t": 1518.32
+    },
+    {
+      "group": "Ketchup",
+      "ingredient": "garlic-powder",
+      "text": "1/2 tsp garlic powder",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a/ teaspoon of ... garlic powder",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/whataburger-spicy-ketchup-copycat-recipe",
+      "amount_note": "The captions read 'a/ teaspoon of garlic powder' (the figure is garbled); the written recipe gives 1/2 tsp (1 g).",
+      "t": 1522.4
+    },
+    {
+      "group": "Ketchup",
+      "ingredient": "onion-powder",
+      "text": "1/4 tsp onion powder",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a/4 teaspoon of onion",
+      "t": 1524.64
+    },
+    {
+      "group": "Ketchup",
+      "ingredient": "cayenne",
+      "text": "1 tsp cayenne",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 teaspoon of ... cayenne powder",
+      "t": 1531.6
+    },
+    {
+      "group": "Ketchup",
+      "ingredient": "honey",
+      "text": "2 tsp honey",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoon of honey",
+      "t": 1539.44
+    },
+    {
+      "group": "Ketchup",
+      "ingredient": "kosher-salt",
+      "text": "A little pinch of kosher salt, to taste",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "a little pinch of salt to taste",
+      "t": 1549.279
+    }
+  ],
+  "steps": [
+    {
+      "t": 1430,
+      "text": "Char the red jalapeños directly over a gas flame, with a torch or under the broiler until blackened all over."
+    },
+    {
+      "t": 1455,
+      "text": "Put them in a bowl, cover with plastic wrap or foil and let them steam 3-5 minutes to soften."
+    },
+    {
+      "t": 1469,
+      "text": "Peel off the blackened skin: wrap a damp paper towel around each pepper at the stem end, pinch it in a ring with your thumb and finger, and push the pepper through so the skin rubs off."
+    },
+    {
+      "t": 1498,
+      "text": "Blend the peeled chiles with the ketchup, cider vinegar, Worcestershire, smoked paprika, garlic powder, onion powder, cayenne, honey and a pinch of salt on high until as smooth as possible."
+    },
+    {
+      "t": 1557,
+      "text": "Taste and adjust the salt. For extra gloss, press it through a fine-mesh strainer."
+    }
+  ]
+}

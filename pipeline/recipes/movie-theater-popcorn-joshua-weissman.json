@@ -1,0 +1,125 @@
+{
+  "slug": "movie-theater-popcorn-joshua-weissman",
+  "market": "US",
+  "title": "Movie Theater Popcorn with Clarified Butter",
+  "summary": "Popcorn popped in clarified butter with a pinch of turmeric for color, then tossed with a blended salt, sugar and MSG powder.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/89PRK8OpwHA.json"
+  },
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "cuisine": "American",
+  "course": "snack",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "notes": "Video: 'Movie Theater Popcorn with REAL Ingredients' (Short) on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Auto-generated captions. Written recipe: https://www.joshuaweissman.com/recipes/ultimate-movie-theater-popcorn-recipe (serves 4, prep 10 min, cook 10 min). The video gives 'a couple tablespoons' of clarified butter (we use 2 Tbsp; the page says 4 Tbsp) and no other amounts, so kernels, turmeric and the seasoning come from the page. The page's seasoning batch is 40 g kosher salt, 12 g sugar and 5 g MSG (57 g), of which 1 Tbsp (10 g) goes on the popcorn; each seasoning line counts 10/57 of its batch amount (house rule 10, stated share).",
+  "ingredients": [
+    {
+      "group": "Popcorn",
+      "ingredient": "ghee",
+      "text": "2 Tbsp clarified butter",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a couple tablespoons of clarified butter",
+      "t": 5.84
+    },
+    {
+      "group": "Popcorn",
+      "ingredient": "turmeric",
+      "text": "1 tsp ground turmeric",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "powdered turmeric",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/ultimate-movie-theater-popcorn-recipe",
+      "amount_note": "The video says 'a little bit'; the written recipe gives 1 tsp (2 g).",
+      "t": 10.2
+    },
+    {
+      "group": "Popcorn",
+      "ingredient": "popcorn-kernels",
+      "text": "1 cup (240 g) popcorn kernels",
+      "quantity": 240,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "then your popcorn kernels",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/ultimate-movie-theater-popcorn-recipe",
+      "amount_note": "No amount in the video; the written recipe gives 1 cup (240 g).",
+      "t": 10.2
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "kosher-salt",
+      "text": "1/4 cup (40 g) kosher salt, blended (10/57 of the batch counted)",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "combine salt, sugar, msg",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/ultimate-movie-theater-popcorn-recipe",
+      "amount_note": "Written recipe: 40 g salt in a 57 g seasoning batch, 10 g of which goes on the popcorn: 40 x 10/57 = 7 g.",
+      "t": 12.52
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "sugar",
+      "text": "1 Tbsp (12 g) granulated sugar, blended (10/57 of the batch counted)",
+      "quantity": 2.1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "combine salt, sugar, msg",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/ultimate-movie-theater-popcorn-recipe",
+      "amount_note": "Written recipe: 12 g sugar in the 57 g batch; 12 x 10/57 = 2.1 g.",
+      "t": 12.52
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "msg",
+      "text": "1/2 Tbsp (5 g) MSG, blended (10/57 of the batch counted)",
+      "quantity": 0.9,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "combine salt, sugar, msg",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/ultimate-movie-theater-popcorn-recipe",
+      "amount_note": "Written recipe: 5 g MSG in the 57 g batch; 5 x 10/57 = 0.9 g.",
+      "t": 12.52
+    }
+  ],
+  "steps": [
+    {
+      "t": 4,
+      "text": "Melt the clarified butter in a large pot over medium heat."
+    },
+    {
+      "t": 9,
+      "text": "When it's hot, stir in the turmeric and the popcorn kernels, cover, and let them pop."
+    },
+    {
+      "t": 12,
+      "text": "Meanwhile, blend the salt, sugar and MSG to a fine powder."
+    },
+    {
+      "t": 17,
+      "text": "When the popping slows, take the pot off the heat, season with the powder, toss and serve hot."
+    }
+  ]
+}

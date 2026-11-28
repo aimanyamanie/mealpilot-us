@@ -1,0 +1,184 @@
+{
+  "slug": "pan-sauce-joshua-weissman",
+  "market": "US",
+  "title": "Butter Pan Sauce",
+  "summary": "A pan sauce made from the browned bits left after searing meat: shallot and garlic sweated in butter, stock and a sweet vinegar reduced, then mounted with cold butter and finished with lemon and herbs.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/FSFTqzmuzy8.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 2,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 5,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Sauces Everyone Needs to Know' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this video: https://www.joshuaweissman.com/recipes/pan-sauce-recipe (serves 2, prep 10 min, cook 5 min). The written recipe differs from the video in most amounts (1 small shallot, 2 cloves garlic, 1/2 cup stock, 1 Tbsp cold butter, no honey); the video wins. Ranges in the video, entered at the midpoint (our estimate): shallot and garlic 'a tablespoon or two' each = 1 1/2 Tbsp; stock '3/4 of a cup to a cup' = 7/8 cup. He says only 'broth or stock'; the page says chicken stock, and he is cooking chicken. The sweet vinegar is not named in the video ('a vinegar that has a lot of sugar in it'); the page names balsamic, and 'a little splash' is our estimate of 1 Tbsp. Honey: he says you can also add about 2 tsp, but it is not clear he does and the page has no honey, so it is excluded (rule 11). Lemon juice 'a little bit' = our estimate of 1 tsp. Cold butter: 'a couple tablespoons' then 'about a tablespoon' more = our estimate of 3 Tbsp in total. From the written recipe: parsley, 1 Tbsp (he names parsley first among the herbs). The fond from the seared meat is not counted. Servings: our estimate of 2 uses of 1/4 cup, one plate each (rule 14), from about 1/3 cup of reduced liquid plus the butter; it matches the page's 2.",
+  "ingredients": [
+    {
+      "group": "Aromatics",
+      "ingredient": "butter-unsalted",
+      "text": "About 1 Tbsp butter, for the pan",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about a tablespoon of butter",
+      "t": 1309.76
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "shallot",
+      "text": "1-2 Tbsp shallot, finely chopped",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "chopped onion like shallot, like a tablespoon or two",
+      "preparation": "finely chopped",
+      "amount_source": "our_estimate",
+      "amount_note": "'A tablespoon or two' stated; we use the midpoint, 1 1/2 Tbsp.",
+      "t": 1318.24
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "garlic",
+      "text": "1-2 Tbsp garlic, finely chopped",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "or two chopped ... garlic",
+      "preparation": "finely chopped",
+      "amount_source": "our_estimate",
+      "amount_note": "'Tablespoon or two' stated; we use the midpoint, 1 1/2 Tbsp.",
+      "t": 1321.48
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "kosher-salt",
+      "text": "A little pinch of kosher salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "a little pinch of salt to",
+      "t": 1323.0
+    },
+    {
+      "group": "Reduction",
+      "ingredient": "chicken-broth",
+      "text": "3/4-1 cup chicken stock",
+      "quantity": "7/8",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "about 3/4 of a cup to a",
+      "amount_source": "our_estimate",
+      "amount_note": "'About 3/4 of a cup to a cup' stated; we use the midpoint, 7/8 cup. Chicken stock per the written recipe; the video says broth or stock.",
+      "t": 1353.88
+    },
+    {
+      "group": "Reduction",
+      "ingredient": "balsamic-vinegar",
+      "text": "A splash of sweet vinegar, such as balsamic",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a vinegar that has a lot of sugar in it ... a little splash of that",
+      "amount_source": "our_estimate",
+      "amount_note": "'A little splash' of a sugary vinegar; 1 Tbsp is our estimate. Balsamic is the vinegar named in the written recipe.",
+      "t": 1361.6
+    },
+    {
+      "group": "Reduction",
+      "ingredient": "honey",
+      "text": "About 2 tsp honey, optional",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little bit of honey, like 2 tsp of honey",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 1368.44
+    },
+    {
+      "group": "Finish",
+      "ingredient": "lemon-juice",
+      "text": "A little lemon juice",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a little bit of lemon juice",
+      "amount_source": "our_estimate",
+      "amount_note": "'A little bit' stated; 1 tsp is our estimate.",
+      "t": 1393.56
+    },
+    {
+      "group": "Finish",
+      "ingredient": "butter-unsalted",
+      "text": "About 3 Tbsp cold unsalted butter, cubed, added a little at a time",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a couple tablespoons at a time of",
+      "amount_source": "our_estimate",
+      "amount_note": "'A couple tablespoons at a time', then 'about a tablespoon at a time' more until thick; we count 2 + 1 = 3 Tbsp.",
+      "t": 1403.76
+    },
+    {
+      "group": "Finish",
+      "ingredient": "parsley",
+      "text": "1 Tbsp fresh parsley (or thyme, dill, oregano), chopped",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "fresh chopped parsley",
+      "preparation": "finely chopped",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/pan-sauce-recipe",
+      "amount_note": "He stirs in fresh herbs with no amount, naming parsley first; the written recipe gives 1 Tbsp (5 g) parsley.",
+      "t": 1450.6
+    },
+    {
+      "group": "Finish",
+      "ingredient": "kosher-salt",
+      "text": "More salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add salt as necessary",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1468.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 1304,
+      "text": "After searing meat and setting it aside to rest, add about a tablespoon of butter to the same pan, with its browned bits, over medium heat."
+    },
+    {
+      "t": 1313,
+      "text": "Add the chopped shallot and garlic with a pinch of salt and sweat about a minute, until fragrant and a little soft; their moisture starts lifting the fond."
+    },
+    {
+      "t": 1347,
+      "text": "Pour in the stock and a splash of a sweet vinegar. Turn the heat to medium-high, boil and reduce by about half, until slightly thick and glossy (about 1/3 cup left)."
+    },
+    {
+      "t": 1391,
+      "text": "Add a little lemon juice, then turn off the heat. Swirl in cold cubed butter a couple of tablespoons at a time, then about a tablespoon more, until the sauce emulsifies and thickens; do not add so much that it turns to melted butter."
+    },
+    {
+      "t": 1447,
+      "text": "Stir in chopped fresh herbs, taste and salt. Spoon onto the plate and set the sliced meat on top (or pour it over)."
+    }
+  ]
+}

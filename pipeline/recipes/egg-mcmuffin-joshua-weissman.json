@@ -1,0 +1,343 @@
+{
+  "slug": "egg-mcmuffin-joshua-weissman",
+  "market": "US",
+  "title": "Homemade Egg McMuffin with Seared Spam",
+  "summary": "A from-scratch take on the Egg McMuffin: large pan-cooked English muffins toasted in butter, seared Spam in place of Canadian bacon, American cheese and a ring-molded runny egg.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/ILArlisjE3k.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The McDonald's Egg McMuffin But Better' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it links this video): https://www.joshuaweissman.com/recipes/mcdonalds-egg-mcmuffin-but-better-copycat-recipe (serves 6; prep 30 min plus 1 hr 15 min proofing; cook 15-20 min). An older page, https://www.joshuaweissman.com/recipes/best-mcdonalds-egg-mcmuffin-recipe, belongs to a different video (ham, cheddar, sriracha mayo) and was not used. Servings: 6 (stated, written recipe): the dough makes about 6 large muffins and the page lists 6 eggs, 6 cheese slices and 1 can of Spam. In the video he says the Spam 'makes enough for four sandwiches, so you do four slices'; it is unclear whether this means the whole recipe, so we follow the page. Times: prep 30 and cook 20 (top of the page's 15-20 min range), stated; proofing (45-60 min first rise, 15-30 min second) and 30-60 min cooling of the muffins are not in prep_minutes. The video states all muffin amounts in grams. From the written recipe: 1 can of Spam, 6 eggs, 6 slices of American cheese. Our estimates: butter for toasting (3 Tbsp) and for the eggs (3 Tbsp), from his 1 Tbsp per panful; 2 tsp oil to sear the Spam; 1/2 tsp kosher salt on the eggs. Not counted: the sauce, which he serves on the side and keeps out of the taste test (house rule 1; about 500 kcal for the batch, mostly mayonnaise and sour cream); oil for greasing the bowl; cornmeal for the baking sheet and flour for the counter (dusting). He says store-bought English muffins also work; the homemade ones are counted because he makes them. Spam uses the SR Legacy canned pork-and-ham luncheon meat record (see new_h6.csv).",
+  "ingredients": [
+    {
+      "group": "English muffins",
+      "ingredient": "water",
+      "text": "150 g water, at about 90°F",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 grams of water",
+      "t": 145.599
+    },
+    {
+      "group": "English muffins",
+      "ingredient": "milk-whole",
+      "text": "120 g whole milk, at about 90°F",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "120 grams of milk",
+      "amount_note": "The video says milk; the written recipe specifies whole milk.",
+      "t": 145.599
+    },
+    {
+      "group": "English muffins",
+      "ingredient": "yeast-instant",
+      "text": "9 g instant yeast",
+      "quantity": 9,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "9 g of ... instant yeast",
+      "t": 153.68
+    },
+    {
+      "group": "English muffins",
+      "ingredient": "sugar",
+      "text": "10 g granulated sugar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of granulated",
+      "t": 155.84
+    },
+    {
+      "group": "English muffins",
+      "ingredient": "flour-all-purpose",
+      "text": "400 g all-purpose flour",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 g of allpurpose flour",
+      "t": 173.36
+    },
+    {
+      "group": "English muffins",
+      "ingredient": "salt",
+      "text": "8 g fine sea salt",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "of fine sea salt",
+      "t": 177.519
+    },
+    {
+      "group": "English muffins",
+      "ingredient": "butter-unsalted",
+      "text": "42 g butter, melted and slightly cooled",
+      "quantity": 42,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "42 grams of lightly",
+      "preparation": "melted, slightly cooled",
+      "t": 201.599
+    },
+    {
+      "group": "English muffins",
+      "ingredient": "canola-oil",
+      "text": "Neutral oil, to grease the bowl",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly grease that with a neutral oil",
+      "in_nutrition": false,
+      "excluded_reason": "greasing the bowl; amount not stated",
+      "t": 294.08
+    },
+    {
+      "group": "English muffins",
+      "ingredient": "flour-all-purpose",
+      "text": "All-purpose flour, for dusting the work surface",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "dust a work surface with",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 321.36
+    },
+    {
+      "group": "English muffins",
+      "ingredient": "cornmeal",
+      "text": "Fine or medium cornmeal, to dust the baking sheet",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "fine cornmeal",
+      "in_nutrition": false,
+      "excluded_reason": "dusting; amount not stated",
+      "t": 312.639
+    },
+    {
+      "group": "Sauce (on the side)",
+      "ingredient": "mayonnaise",
+      "text": "1/4 cup mayonnaise",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a/4 cup of mayonnaise",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 441.759
+    },
+    {
+      "group": "Sauce (on the side)",
+      "ingredient": "sour-cream",
+      "text": "1/4 cup sour cream",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of sour",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 444.319
+    },
+    {
+      "group": "Sauce (on the side)",
+      "ingredient": "paprika",
+      "text": "1 tsp smoked paprika",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 teaspoon of smoked paprika",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 454.479
+    },
+    {
+      "group": "Sauce (on the side)",
+      "ingredient": "hot-sauce",
+      "text": "1 Tbsp hot sauce (Cholula, Tabasco or your favorite)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of hot sauce",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 456.319
+    },
+    {
+      "group": "Sauce (on the side)",
+      "ingredient": "garlic-powder",
+      "text": "1 tsp granulated garlic",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "teaspoon of granulated garlic",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 463.44
+    },
+    {
+      "group": "Sauce (on the side)",
+      "ingredient": "kosher-salt",
+      "text": "Salt and black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "touch of salt and fresh cracked",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 466.08
+    },
+    {
+      "group": "Spam",
+      "ingredient": "spam",
+      "text": "1 (12 oz) can Spam, cut into 1/2-inch slices",
+      "quantity": 12,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "take your spam out of the can",
+      "preparation": "sliced 1/2 inch thick",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/mcdonalds-egg-mcmuffin-but-better-copycat-recipe",
+      "amount_note": "The video takes the Spam out of the can without a count; the written recipe gives 1 can for 6 sandwiches. The 12 oz classic can size is our assumption.",
+      "t": 486.319
+    },
+    {
+      "group": "Spam",
+      "ingredient": "canola-oil",
+      "text": "A little vegetable oil (or butter), for searing",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "little vegetable oil or butter",
+      "amount_note": "'A little' stated; 2 tsp for searing six slices is our estimate. Butter is named as the alternative and not counted.",
+      "t": 491.44
+    },
+    {
+      "group": "Eggs and assembly",
+      "ingredient": "butter-unsalted",
+      "text": "Butter, for toasting the muffins (about 1 Tbsp per panful)",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "butter to our pan",
+      "amount_note": "He uses 1 Tbsp per panful to toast one split muffin, says you can toast more at once, and wipes the pan out lightly afterward. Our estimate: 1/2 Tbsp per sandwich x 6 = 3 Tbsp.",
+      "t": 508.08
+    },
+    {
+      "group": "Eggs and assembly",
+      "ingredient": "butter-unsalted",
+      "text": "Butter, for frying the eggs (about 1 Tbsp per panful)",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "another ... tablespoon of butter",
+      "amount_note": "He melts 1 Tbsp to cook one egg in a ring mold and says several can cook at once. Our estimate: 1/2 Tbsp per egg x 6 = 3 Tbsp.",
+      "t": 542.0
+    },
+    {
+      "group": "Eggs and assembly",
+      "ingredient": "egg",
+      "text": "6 large eggs",
+      "quantity": 6,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "gently crack that in there",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/mcdonalds-egg-mcmuffin-but-better-copycat-recipe",
+      "amount_note": "One egg per sandwich; the video cooks one as an example, the written recipe lists 6 large eggs.",
+      "t": 555.76
+    },
+    {
+      "group": "Eggs and assembly",
+      "ingredient": "kosher-salt",
+      "text": "A touch of salt on each egg",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "touch of salt on top",
+      "amount_note": "'A touch of salt' on each egg; 1/2 tsp kosher salt for 6 eggs is our estimate.",
+      "t": 560.24
+    },
+    {
+      "group": "Eggs and assembly",
+      "ingredient": "american-cheese",
+      "text": "6 slices American cheese",
+      "quantity": 6,
+      "unit": "slice",
+      "basis": "stated",
+      "evidence": "a slice of american cheese",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/mcdonalds-egg-mcmuffin-but-better-copycat-recipe",
+      "amount_note": "One slice per sandwich in the video; the written recipe lists 6 slices.",
+      "t": 585.04,
+      "qualifier": "3/4 oz"
+    }
+  ],
+  "steps": [
+    {
+      "t": 146,
+      "text": "English muffins: warm the water and milk to about 90°F (not above 100°F), then stir in the yeast and sugar until dissolved. Whisk the flour and fine sea salt in a large bowl."
+    },
+    {
+      "t": 200,
+      "text": "Add the yeast mixture and the melted, slightly cooled butter to the flour and mix by hand into a shaggy dough. Knead 5-8 minutes until smooth, cover and rest 5 minutes."
+    },
+    {
+      "t": 254,
+      "text": "Knead about 5 minutes more, gently, until soft and supple and it passes the windowpane test. Shape into a ball, place in a lightly oiled bowl, cover tightly and let rise at room temperature 45-60 minutes, until doubled."
+    },
+    {
+      "t": 311,
+      "text": "Dust a baking sheet generously with cornmeal. Turn the dough onto a floured surface without knocking out the air and roll it gently to 3/4 inch thick. Cut out rounds with a 3 1/4-3 1/2 inch ring and space them on the sheet; re-knead the scraps for another batch if you like."
+    },
+    {
+      "t": 376,
+      "text": "Cover loosely with plastic wrap and proof 15-30 minutes."
+    },
+    {
+      "t": 395,
+      "text": "Cook the muffins a few at a time in a covered pan over medium-low, 6-7 minutes, then flip, raise to medium and cook 3-4 minutes more, until 190-210°F inside. Cool on a rack 30-60 minutes before using."
+    },
+    {
+      "t": 440,
+      "text": "Sauce (optional, on the side): whisk the mayonnaise, sour cream, smoked paprika, hot sauce and granulated garlic with salt and pepper to taste."
+    },
+    {
+      "t": 488,
+      "text": "Slice the Spam 1/2 inch thick and sear in a skillet over medium heat with a little oil, about 2 minutes per side."
+    },
+    {
+      "t": 506,
+      "text": "Split the muffins and toast them cut side down in butter until evenly golden (or use a toaster). Wipe the pan lightly."
+    },
+    {
+      "t": 543,
+      "text": "Melt more butter over medium, set a ring mold in the pan and crack in an egg without breaking the yolk. Salt it, return the Spam to the pan to rewarm, then cover on low and check every 30 seconds until the white is set and the yolk still runny."
+    },
+    {
+      "t": 583,
+      "text": "Assemble: bottom muffin, hot Spam, a slice of American cheese, the egg, then the top. Serve with the sauce on the side if you like."
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "slug": "fire-sauce-joshua-weissman",
+  "market": "US",
+  "title": "Dried-Chile Fire Sauce",
+  "summary": "A smooth, moderately hot taco sauce of rehydrated ancho and guajillo chiles blended with tomato paste, vinegar, garlic and warm spices.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Xo-DWTwumI8.json"
+  },
+  "cuisine": "Mexican-American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 26,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Fast Food Sauces But Better' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this video: https://www.joshuaweissman.com/recipes/taco-bell-fire-sauce-copycat-recipe (serves 50, prep 10 min, cook 10 min). The video states every amount and matches the page (the page specifies smoked paprika; the video says paprika). The chiles soak 5-10 minutes in the boiling water. Servings: our estimate of 26 uses of 2 Tbsp (rule 14): he blends in all the soaking water, so the batch is about 3 1/4 cups (6 oz tomato paste, 2 1/2 cups water, the chiles, vinegar and spices); the page's 50 is not used. Guajillo: the dried-chili record's 0.5 g per pepper fits chile de árbol, so we enter 3 guajillos as 18 g (about 6 g each, the same estimate as the breakfast burrito file). Ancho uses the dried ancho record (17 g each). The water is counted in full because it is all blended in. Salt: 'generous pinch of salt to taste' counted as 1 pinch of kosher salt (the page names kosher salt); he adds more to taste at the end, not counted.",
+  "ingredients": [
+    {
+      "group": "Chiles",
+      "ingredient": "ancho-chili",
+      "text": "1 large dried ancho chile, stemmed and seeded",
+      "quantity": 1,
+      "unit": "pepper",
+      "basis": "stated",
+      "evidence": "one large ancho chili",
+      "preparation": "stemmed and seeded",
+      "t": 373.68
+    },
+    {
+      "group": "Chiles",
+      "ingredient": "dried-chili",
+      "text": "3 dried guajillo chiles, stemmed and seeded",
+      "quantity": 18,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "three guillo chilis",
+      "preparation": "stemmed and seeded",
+      "amount_source": "our_estimate",
+      "amount_note": "3 guajillos stated. Converted to grams by us at about 6 g per dried guajillo (the dried-chili record's 0.5 g per pepper is for chile de árbol): 3 x 6 g = 18 g.",
+      "t": 392.479
+    },
+    {
+      "group": "Chiles",
+      "ingredient": "water",
+      "text": "2 1/2 cups boiling water, for soaking (all blended in)",
+      "quantity": "2 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "2 and 1/2 cups of boiling water",
+      "t": 413.12
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "onion-powder",
+      "text": "1/2 tsp onion powder",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of onion powder",
+      "t": 441.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "cayenne",
+      "text": "1 tsp cayenne",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 tspoon of cayenne powder",
+      "t": 441.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "paprika",
+      "text": "1 tsp smoked paprika",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 tspoon of paprika",
+      "t": 443.759
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "cumin",
+      "text": "1 1/2 tsp ground cumin",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 and 1/2 tesps of cumin",
+      "t": 445.28
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "4 cloves garlic, peeled",
+      "quantity": 4,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "four cloves of peeled garlic",
+      "t": 445.28
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "white-vinegar",
+      "text": "2 Tbsp white distilled vinegar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tbsp of white distilled vinegar",
+      "t": 448.08
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "A generous pinch of kosher salt, plus more to taste",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "generous pinch of salt to taste",
+      "t": 450.96
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomato-paste",
+      "text": "1 can (6 oz) tomato paste",
+      "quantity": 6,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "a full 6oz can of",
+      "t": 452.639
+    }
+  ],
+  "steps": [
+    {
+      "t": 373,
+      "text": "Pull the stems off the ancho and guajillo chiles, open them up and shake out the seeds so the sauce blends smooth."
+    },
+    {
+      "t": 413,
+      "text": "Put the chiles in a bowl in an even layer and cover with the boiling water. Soak 5-10 minutes, until they tear easily."
+    },
+    {
+      "t": 439,
+      "text": "Move the chiles to a blender, keeping the soaking water. Add the onion powder, cayenne, paprika, cumin, garlic, vinegar, a pinch of salt and the tomato paste."
+    },
+    {
+      "t": 474,
+      "text": "Blend, starting at medium and working up to high, pouring in the soaking water gradually until the sauce is completely smooth. Taste, adjust the salt and transfer to a bowl."
+    }
+  ]
+}

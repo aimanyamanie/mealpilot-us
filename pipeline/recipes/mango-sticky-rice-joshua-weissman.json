@@ -1,0 +1,198 @@
+{
+  "slug": "mango-sticky-rice-joshua-weissman",
+  "market": "US",
+  "title": "Mango Sticky Rice",
+  "summary": "Soaked and steamed glutinous rice that drinks up a warm, lightly cardamom-scented sweet coconut milk, served with fanned ripe mango, a thickened coconut sauce and toasted sesame seeds.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/KAfbkuBF6L0.json"
+  },
+  "cuisine": "Thai",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 40,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Perfect Mango Sticky Rice At Home' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://www.joshuaweissman.com/recipes/perfect-mango-sticky-rice-recipe (serves 4; prep 5 min + 12 h soak, cook 40 min). Times are the page's; not in prep: the rice soaks overnight (at least 3-4 hours) and the dressed rice rests 30 minutes to 3 hours. The video states the rice, sugars, salt, cornstarch and that one whole can of coconut milk is split in half; the can size, 13.5 oz (400 mL), comes from the page, so each half is entered as 200 mL. From the written recipe: 1 Tbsp (10 g) toasted sesame seeds (the video gives no amount; a garnish with an amount counts, house rule 8). Mango: he says two mangoes give the four cheeks the recipe needs; we count 2 whole mangoes (edible flesh), although only the cheeks are plated and the flesh left on the seeds is his snack, so this somewhat overstates the mango. The cardamom pods (optional, not traditional; he uses them) are steeped and removed, so they are not counted. The soaking water is drained and not counted. A splash of water to loosen the sauce is only used if it gets too thick and is not listed.",
+  "ingredients": [
+    {
+      "group": "Sticky rice",
+      "ingredient": "glutinous-rice",
+      "text": "1 1/2 cups glutinous (sweet) rice",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 and 1/2 cups of gluttonous rice",
+      "amount_note": "Page: 1.5 cups (300 g), dry.",
+      "t": 56.879
+    },
+    {
+      "group": "Sticky rice",
+      "ingredient": "water",
+      "text": "Filtered water, to cover, for soaking",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "cover that with filtered water",
+      "in_nutrition": false,
+      "excluded_reason": "soaking water, drained",
+      "t": 73.76
+    },
+    {
+      "group": "Soaking coconut milk",
+      "ingredient": "coconut-milk",
+      "text": "1/2 can (200 mL of a 13.5 oz can) full-fat coconut milk",
+      "quantity": 200,
+      "unit": "ml",
+      "basis": "stated",
+      "evidence": "this is half of our can of full fat coconut milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-mango-sticky-rice-recipe",
+      "amount_note": "Video: half of one can. Page: 1x 13.5 oz (400 mL) can, divided, so 200 mL here.",
+      "t": 193.68
+    },
+    {
+      "group": "Soaking coconut milk",
+      "ingredient": "sugar",
+      "text": "1/4 cup granulated sugar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "we got 1/4 cup of white sugar",
+      "t": 204.4
+    },
+    {
+      "group": "Soaking coconut milk",
+      "ingredient": "kosher-salt",
+      "text": "1/2 tsp kosher salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half teaspoon of kosher salt",
+      "t": 204.4
+    },
+    {
+      "group": "Soaking coconut milk",
+      "ingredient": "cardamom",
+      "text": "3 green cardamom pods, cracked and lightly toasted (optional)",
+      "quantity": 3,
+      "unit": null,
+      "preparation": "cracked and lightly toasted",
+      "basis": "stated",
+      "evidence": "three cracked cardamom pods",
+      "in_nutrition": false,
+      "excluded_reason": "steeped and removed",
+      "t": 212.239
+    },
+    {
+      "group": "Coconut sauce (drizzled)",
+      "ingredient": "coconut-milk",
+      "text": "1/2 can (200 mL of a 13.5 oz can) full-fat coconut milk",
+      "quantity": 200,
+      "unit": "ml",
+      "basis": "stated",
+      "evidence": "the other half of our coconut milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-mango-sticky-rice-recipe",
+      "amount_note": "Video: the other half of the can. Page: 1x 13.5 oz (400 mL) can, divided, so 200 mL here.",
+      "t": 234.879
+    },
+    {
+      "group": "Coconut sauce (drizzled)",
+      "ingredient": "sugar",
+      "text": "1/4 cup granulated sugar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "another 1/4 cup of sugar",
+      "t": 239.84
+    },
+    {
+      "group": "Coconut sauce (drizzled)",
+      "ingredient": "cornstarch",
+      "text": "1/2 tsp cornstarch, made into a slurry with a little of the warm coconut mixture",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a half teaspoon of cornstarch",
+      "t": 255.84
+    },
+    {
+      "group": "To serve",
+      "ingredient": "mango",
+      "text": "2 ripe mangoes, peeled, cheeks cut off and thinly sliced",
+      "quantity": 2,
+      "unit": "whole",
+      "preparation": "peeled, cheeked, thinly sliced",
+      "basis": "stated",
+      "evidence": "two mangoes will get you four cheeks",
+      "amount_note": "Counted as 2 whole mangoes; only the four cheeks are served, so this somewhat overstates the mango eaten.",
+      "t": 474.479
+    },
+    {
+      "group": "To serve",
+      "ingredient": "sesame-seeds",
+      "text": "1 Tbsp (10 g) toasted sesame seeds",
+      "quantity": 1,
+      "unit": "tbsp",
+      "preparation": "toasted",
+      "basis": "stated",
+      "evidence": "top with toasted sesame seeds on the rice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-mango-sticky-rice-recipe",
+      "amount_note": "No amount in the video; page: 1 Tbsp (10 g) toasted sesame seeds, for garnish.",
+      "t": 514.399
+    }
+  ],
+  "steps": [
+    {
+      "t": 57,
+      "text": "Cover the glutinous rice with filtered water and soak it, covered, in the fridge overnight (at least 3-4 hours). It should look plumper and slightly translucent."
+    },
+    {
+      "t": 113,
+      "text": "Drain the rice. Line a steamer basket with cheesecloth, leaving some overhang, set it over a shallow pot of simmering water and spread the rice in evenly."
+    },
+    {
+      "t": 145,
+      "text": "Cover and steam 20-30 minutes, until chewy and mochi-like with no hard grains in the middle. Check from 20 minutes and keep water in the pot, below the basket, the whole time."
+    },
+    {
+      "t": 196,
+      "text": "Meanwhile, warm half the coconut milk with 1/4 cup sugar, the salt and the cardamom pods over medium heat until the sugar dissolves and it is steaming. Let it steep about 3 minutes, then take it off the heat."
+    },
+    {
+      "t": 237,
+      "text": "Sauce: heat the rest of the coconut milk with the other 1/4 cup sugar until dissolved and steaming. Whisk the cornstarch with a couple of tablespoons of the hot mixture until smooth, stir it back in and cook, stirring, just until it thickens to a honey-like pour. It thickens more as it cools; loosen with a few drops of water if needed."
+    },
+    {
+      "t": 338,
+      "text": "Lift the steamed rice out in the cheesecloth into a large bowl and break it up lightly. Remove the cardamom pods from the steeping milk (squeeze them out first), pour the milk over the rice and fold gently."
+    },
+    {
+      "t": 386,
+      "text": "Cover and let the rice sit 30 minutes to 3 hours until it has absorbed all the liquid."
+    },
+    {
+      "t": 424,
+      "text": "Peel the mangoes with a sharp peeler, then cut each cheek off as close to the flat seed as you can. Slice the cheeks thinly."
+    },
+    {
+      "t": 501,
+      "text": "Pack rice into a small bowl and turn it out onto a plate. Fan the mango beside it, drizzle the thick coconut sauce over the rice (start light), and finish with toasted sesame seeds."
+    }
+  ]
+}

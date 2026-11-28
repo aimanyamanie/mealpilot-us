@@ -1,0 +1,209 @@
+{
+  "slug": "fluffy-pancakes-joshua-weissman-yeasted",
+  "market": "US",
+  "title": "Yeasted Diner-Style Pancakes with Whipped Brown Butter",
+  "summary": "Tall, soft pancakes from a fermented buttermilk-yeast batter, cooked one per small pan and finished under the broiler, topped with whipped salted brown butter and maple syrup.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/4r7Yl15-F7c.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Fluffy Pancakes (2 Ways)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe (it links this video): https://joshuaweissman.com/recipes/the-fluffiest-pancakes-youll-ever-make (one page for both versions: serves 6, prep 15 min, cook 30 min; it does not say whether the 6 servings are per version or for the page). Version 2 of 2: yeasted pancakes inspired by Golden Diner, with whipped brown butter. Servings: we apply the page's 6 to this version; the batter (about 5 1/2-6 cups) fills his 8 oz ladle about 6 times, one thick 7-inch pancake per person. (The page says about 1/2 cup of batter per pancake; the video uses a full 8 oz ladle.) Times are left null: the page's 15 + 30 min cover both versions and are not split. Not in any time: the pre-ferment's 1 hour at room temperature and the batter's 10-minute rest. Every amount is stated in the video; the flour is 1 1/2 cups in the pre-ferment plus 1 cup in the dry mix (the page's 2 1/2 cups, divided). Whipped brown butter: 1 cup salted butter is made and dolloped on top; no share is stated, so 50% is counted (house rule 10). Not counted: the optional spray for the ladle and maple syrup for serving (no amount). The video cooks in a dry nonstick pan; the page's cooking spray for greasing is not included.",
+  "ingredients": [
+    {
+      "group": "Pre-ferment",
+      "ingredient": "water",
+      "text": "2 cups lukewarm water",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two cups of water",
+      "t": 184.4
+    },
+    {
+      "group": "Pre-ferment",
+      "ingredient": "buttermilk",
+      "text": "1 3/4 cups lukewarm buttermilk",
+      "quantity": "1 3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 and 3/4 of a cup of buttermilk",
+      "t": 184.4
+    },
+    {
+      "group": "Pre-ferment",
+      "ingredient": "yeast-instant",
+      "text": "6 g (2 tsp) instant yeast",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "six g on the dot of instant yeast",
+      "t": 187.44
+    },
+    {
+      "group": "Pre-ferment",
+      "ingredient": "flour-all-purpose",
+      "text": "1 1/2 cups all-purpose flour",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 and 1/2 cups of allpurpose flour",
+      "t": 218.239
+    },
+    {
+      "group": "Dry mix",
+      "ingredient": "flour-all-purpose",
+      "text": "1 cup all-purpose flour",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 cup of allpurpose flour",
+      "t": 249.599
+    },
+    {
+      "group": "Dry mix",
+      "ingredient": "sugar",
+      "text": "1/4 cup granulated sugar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of granulated sugar",
+      "t": 249.599
+    },
+    {
+      "group": "Dry mix",
+      "ingredient": "kosher-salt",
+      "text": "2 tsp kosher salt",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of salt kosher salt",
+      "t": 252.08
+    },
+    {
+      "group": "Dry mix",
+      "ingredient": "baking-soda",
+      "text": "1 tsp baking soda",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one teaspoon of baking soda",
+      "t": 254.72
+    },
+    {
+      "group": "Wet mix",
+      "ingredient": "egg",
+      "text": "2 large eggs",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two whole eggs",
+      "t": 276.32
+    },
+    {
+      "group": "Wet mix",
+      "ingredient": "canola-oil",
+      "text": "3 Tbsp vegetable oil",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "3 tbsps of vegetable oil",
+      "t": 276.32
+    },
+    {
+      "group": "Wet mix",
+      "ingredient": "vanilla-extract",
+      "text": "1 tsp vanilla extract",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 teaspoon of vanilla extract",
+      "t": 278.24
+    },
+    {
+      "group": "Cooking",
+      "ingredient": "canola-oil",
+      "text": "Cooking spray for the ladle, optional",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "optionally you can spray the ladle",
+      "optional": true,
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 315.36
+    },
+    {
+      "group": "Whipped brown butter (topping)",
+      "ingredient": "butter-salted",
+      "text": "2 sticks (1 cup) salted butter, browned and whipped over ice",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "two sticks or one cup of salted butter",
+      "amount_source": "our_estimate",
+      "amount_note": "1 cup stated (full batch). It is dolloped on top and more is made than goes on the pancakes; no share is stated, so 50% is counted (house rule 10). Browning drives off water only, so the butter record is used as is.",
+      "t": 364.56
+    },
+    {
+      "group": "To serve",
+      "ingredient": "maple-syrup",
+      "text": "Maple syrup, for serving",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "more maple syrup",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 40.16
+    }
+  ],
+  "steps": [
+    {
+      "t": 182,
+      "text": "Pre-ferment: whisk the lukewarm water and buttermilk (no warmer than 95°F) with the instant yeast until it dissolves, then whisk in 1 1/2 cups flour just until mostly smooth. Leave at room temperature 1 hour, until bubbly."
+    },
+    {
+      "t": 247,
+      "text": "Whisk the remaining 1 cup flour with the sugar, kosher salt and baking soda. In another bowl, mix the eggs, oil and vanilla."
+    },
+    {
+      "t": 290,
+      "text": "Gently whisk the egg mixture into the pre-ferment, then fold in the dry mix without whisking hard. Let the batter rest about 10 minutes."
+    },
+    {
+      "t": 305,
+      "text": "Heat a 7-inch nonstick, ovenproof pan over medium heat. Pour in one full 8 oz ladle of batter and cook about 3 minutes, until the underside just starts to brown."
+    },
+    {
+      "t": 338,
+      "text": "Take the pan off the heat and slide it under the broiler for a few minutes (his took close to 5) to set the top without browning it. Loosen and flip out onto a plate. Repeat with the rest."
+    },
+    {
+      "t": 364,
+      "text": "Whipped brown butter: melt the salted butter in a medium pot over medium heat and cook 3-4 minutes, stirring, until the milk solids are very dark brown. Pour it, with the browned bits, into a bowl set over an ice bath."
+    },
+    {
+      "t": 403,
+      "text": "Whisk constantly over the ice, moving the bowl on and off the ice, until it turns creamy and spreadable like soft butter; do not let it set solid. Serve dolloped on the pancakes with maple syrup."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "herb-oil-joshua-weissman",
+  "market": "US",
+  "title": "Bright Green Herb Oil",
+  "summary": "Soft herbs blended with oil at a 1:4 ratio by weight until the blender heats it to 149°F, then strained slowly through cheesecloth for a vivid green oil.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/UzBt9UKzTDg.json"
+  },
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "cuisine": "General",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 14,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "notes": "Video: 'easy herb oil' (Short) on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Auto-generated captions; no written recipe found. He gives only the ratio, 1:4 herb to oil by weight, and names no herb or oil. We assume a batch of 50 g soft herbs (basil as the proxy) and 200 g neutral oil (our estimate). The herb solids are strained out, so only the oil is counted. Servings: about 190 g of oil after straining losses, 14 servings of 1 Tbsp (our estimate). Straining happens in the fridge and takes hours.",
+  "ingredients": [
+    {
+      "group": "Herb oil",
+      "ingredient": "basil-fresh",
+      "text": "50 g soft herbs (any blendable herb)",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "soft blendable herbs",
+      "amount_source": "our_estimate",
+      "amount_note": "He gives only the 1:4 herb-to-oil ratio; a 50 g batch is our estimate.",
+      "in_nutrition": false,
+      "excluded_reason": "strained out through cheesecloth",
+      "t": 3.52
+    },
+    {
+      "group": "Herb oil",
+      "ingredient": "canola-oil",
+      "text": "200 g neutral oil",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "the ratio is 1:4 herb to oil in grams",
+      "amount_source": "our_estimate",
+      "amount_note": "Four times the herb weight per his 1:4 ratio (our estimate of a 50 g herb batch).",
+      "t": 5.359
+    }
+  ],
+  "steps": [
+    {
+      "t": 3,
+      "text": "Put the soft herbs in a blender with four times their weight in oil."
+    },
+    {
+      "t": 10,
+      "text": "Blend on high until the mixture reaches 149°F."
+    },
+    {
+      "t": 16,
+      "text": "Pour into a fine-mesh strainer lined with cheesecloth and let it drip through slowly in the fridge. Keep the green oil."
+    }
+  ]
+}

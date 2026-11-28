@@ -57,3 +57,28 @@ file records the decisions and why.
 `measures.resolve_grams` now prefers an exact qualifier match over a substring
 match. Before, `packed` also matched `unpacked` for brown sugar.
 Test: `test_exact_qualifier_beats_substring`.
+
+## Added for batches 3–5 (2026-11-24)
+
+- **Pinch and dash are volumes:** a pinch is 1/16 tsp (0.308 mL) and a dash is 1/8 tsp
+  (0.616 mL), so every ingredient's teaspoon weight converts them (`units.csv`).
+- **More bone-in cuts**, entered as edible weight:
+
+  | Cut | Rule | Source |
+  |---|---|---|
+  | Beef shank | 170 g cooked lean per 1 lb raw | USDA 169442's own yield portion |
+  | Beef short ribs | less 33% bone | our estimate; USDA has no short-rib bone yield |
+  | Turkey breast | less 20% bone | USDA's chicken-breast figure, NDB 05057, as a proxy |
+  | Chicken drumstick, counted | 95 g each | USDA 130 g drumstick less 27% leg bone |
+
+- **Bacon cooked crisp and drained** is counted as cooked bacon: raw weight x 8.1/28
+  (USDA cooked vs raw slice weights).
+- **Components need servings:** the number of typical uses the batch makes (for example
+  2 Tbsp of sauce, 1 Tbsp of oil, 1 cup of stock), estimated unless the source says so.
+- **Baked goods:** dusting flour is not counted; servings are the pieces the recipe makes.
+- **Non-food items** (food-grade lye, baking enzymes) are left out of the ingredient list
+  and mentioned in the recipe notes.
+- **Stand-in records** where USDA has no match:
+  - sodium citrate uses baking soda, to count its sodium (overstated by about 16%)
+  - doubanjiang uses miso
+  - duck fat uses lard

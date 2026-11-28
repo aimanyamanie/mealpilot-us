@@ -1,0 +1,169 @@
+{
+  "slug": "bacon-egg-cheese-ramen-joshua-weissman",
+  "market": "US",
+  "title": "Bacon, Egg and Cheese Ramen",
+  "summary": "Instant ramen in a creamy broth of half-and-half, water, mayo, sriracha, egg yolk and the seasoning packets, topped with soft-boiled eggs, crispy bacon, green onion, sesame and chili oil.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/ka28U1wXYQE.json"
+  },
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "cuisine": "Asian fusion",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 2,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 10,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "notes": "Video: 'Bacon Egg and Cheese Ramen' (Short) on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Auto-generated captions; no matching written recipe on joshuaweissman.com was found. The broth amounts (mayo, sriracha, yolk, water, half-and-half) are stated. He says 'your ramen spice packets' (plural), so we assume 2 packs of instant ramen with their seasoning, for 2 servings (estimated). Toppings have no amounts and are our estimates: 2 soft-boiled eggs (one per bowl), 4 slices of bacon cooked crisp (counted as cooked bacon, 4 x 8.1 g, USDA 167914 slice), 1 green onion, 1 tsp sesame seeds, 1 tsp chili oil (branded chili crisp record as the proxy). The title says cheese, but no cheese is named in the captions, so none is counted.",
+  "ingredients": [
+    {
+      "group": "Ramen",
+      "ingredient": "ramen-noodles-instant",
+      "text": "2 packs instant ramen, noodles and seasoning packets",
+      "quantity": 170,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "your ramen spice packets",
+      "amount_source": "our_estimate",
+      "amount_note": "He says 'spice packets' (plural); we assume 2 standard 3 oz packs, 85 g each = 170 g (our estimate).",
+      "t": 2.36
+    },
+    {
+      "group": "Broth",
+      "ingredient": "mayonnaise",
+      "text": "1 Tbsp mayo",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of mayo",
+      "t": 2.36
+    },
+    {
+      "group": "Broth",
+      "ingredient": "sriracha",
+      "text": "2 Tbsp sriracha",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tbsp of sriracha",
+      "t": 2.36
+    },
+    {
+      "group": "Broth",
+      "ingredient": "egg-yolk",
+      "text": "1 egg yolk",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one egg yolk",
+      "t": 5.2
+    },
+    {
+      "group": "Broth",
+      "ingredient": "water",
+      "text": "1 cup water",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "cup of water",
+      "t": 7.76
+    },
+    {
+      "group": "Broth",
+      "ingredient": "half-and-half",
+      "text": "1 cup half-and-half",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup of half and half",
+      "t": 7.76
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "egg",
+      "text": "2 soft-boiled eggs",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "top with soft boiled eggs",
+      "amount_source": "our_estimate",
+      "amount_note": "No count given; one per bowl (our estimate).",
+      "t": 10.48
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "bacon-cooked",
+      "text": "4 slices bacon, cooked crisp",
+      "quantity": 32,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "crispy bacon",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount given; 4 slices (2 per bowl), counted as cooked bacon at USDA's 8.1 g per cooked slice (FDC 167914): 32 g.",
+      "t": 12.16
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "green-onion",
+      "text": "1 green onion, sliced",
+      "quantity": 1,
+      "unit": "medium",
+      "basis": "estimated",
+      "evidence": "green onions",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount given (our estimate).",
+      "t": 10.48
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "sesame-seeds",
+      "text": "1 tsp sesame seeds",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "sesame seeds",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount given (our estimate).",
+      "t": 12.16
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "chili-crisp",
+      "text": "1 tsp chili oil",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a little chili oil",
+      "amount_source": "our_estimate",
+      "amount_note": "He says 'a little'; 1 tsp (our estimate).",
+      "t": 13.88
+    }
+  ],
+  "steps": [
+    {
+      "t": 2,
+      "text": "Whisk the mayo, sriracha, ramen seasoning and egg yolk in a pot, then whisk in the water and half-and-half."
+    },
+    {
+      "t": 8,
+      "text": "Bring it to a gentle simmer and cook the noodles in it until tender, stirring so the yolk doesn't scramble."
+    },
+    {
+      "t": 10,
+      "text": "Divide into bowls and top with halved soft-boiled eggs, green onion, crispy bacon, sesame seeds and a little chili oil."
+    }
+  ]
+}

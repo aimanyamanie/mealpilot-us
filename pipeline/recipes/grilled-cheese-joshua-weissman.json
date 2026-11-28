@@ -1,0 +1,171 @@
+{
+  "slug": "grilled-cheese-joshua-weissman",
+  "market": "US",
+  "title": "Challah Grilled Cheese with Homemade Three-Cheese American Cheese",
+  "summary": "Buttery challah grilled cheese filled with a homemade 'American' cheese made by melting cheddar, Gruyère and smoked Gouda with sodium citrate, then setting it into a gratable block.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/-H3pjmp_aDg.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Grilled Cheese of All Time' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it links this video): https://www.joshuaweissman.com/recipes/the-best-grilled-cheese-sandwich-recipe (serves 4; prep 20 min plus overnight for the cheese to set; cook 45 min). The page covers the grilled cheese and the optional tomato soup together; the soup is its own recipe here (tomato-soup-joshua-weissman), because he says you can eat the sandwich on its own. Servings: 4 (stated, written recipe). Times are left null: the page's 20 + 45 minutes include the soup and are not split; the cheese block must chill overnight or until solid. Homemade American cheese: the video states every amount (sodium citrate and salt in grams from the written recipe). He says the block makes at least 20 grilled cheeses and keeps 7 days in the fridge (the page says 4 months frozen), so 1/5 of the block is counted for these 4 sandwiches, about 1.4 oz of cheese each; he says he went light and would add more, so this may understate. Our estimates: 8 slices of challah (2 per sandwich; the page lists 1 loaf without a count) and 1 Tbsp butter per sandwich for the skillet ('just enough to coat the bottom'). He says store-bought American cheese also works; not counted (alternative). Proxies: smoked Gouda uses USDA plain Gouda; challah uses USDA egg bread; sodium citrate has no USDA SR Legacy record (see new_h6.csv): it adds sodium (about 23% by weight for trisodium citrate dihydrate) and no calories.",
+  "ingredients": [
+    {
+      "group": "Homemade American cheese (block; 1/5 counted)",
+      "ingredient": "water",
+      "text": "1 cup water",
+      "quantity": "1/5",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "1 cup of water",
+      "amount_source": "our_estimate",
+      "amount_note": "1 cup stated (full block). He says the block makes 'at least 20 grilled cheeses'; this recipe makes 4, so 4/20 = 1/5 of the batch is counted (stated share, house rule 10 logic).",
+      "t": 307.214
+    },
+    {
+      "group": "Homemade American cheese (block; 1/5 counted)",
+      "ingredient": "sodium-citrate",
+      "text": "2 Tbsp (24 g) sodium citrate",
+      "quantity": 4.8,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 tbsp of that is going to go",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-grilled-cheese-sandwich-recipe",
+      "amount_note": "2 Tbsp stated in the video; the written recipe weighs it at 24 g. He says the block makes 'at least 20 grilled cheeses'; this recipe makes 4, so 4/20 = 1/5 of the batch is counted (stated share, house rule 10 logic). 24 g x 1/5 = 4.8 g.",
+      "t": 325.094
+    },
+    {
+      "group": "Homemade American cheese (block; 1/5 counted)",
+      "ingredient": "salt",
+      "text": "1 tsp (4 g) fine sea salt",
+      "quantity": 0.8,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "1 tsp fine sea salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-grilled-cheese-sandwich-recipe",
+      "amount_note": "1 tsp stated in the video; the written recipe weighs it at 4 g. He says the block makes 'at least 20 grilled cheeses'; this recipe makes 4, so 4/20 = 1/5 of the batch is counted (stated share, house rule 10 logic). 4 g x 1/5 = 0.8 g.",
+      "t": 359.574
+    },
+    {
+      "group": "Homemade American cheese (block; 1/5 counted)",
+      "ingredient": "cheddar",
+      "text": "12 oz sharp cheddar, coarsely grated",
+      "quantity": "2 2/5",
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "12 oz of cheddar",
+      "qualifier": "shredded",
+      "preparation": "coarsely grated",
+      "amount_source": "our_estimate",
+      "amount_note": "12 oz stated (full block). He says the block makes 'at least 20 grilled cheeses'; this recipe makes 4, so 4/20 = 1/5 of the batch is counted (stated share, house rule 10 logic). 12 x 1/5 = 2.4 oz.",
+      "t": 300.374
+    },
+    {
+      "group": "Homemade American cheese (block; 1/5 counted)",
+      "ingredient": "gruyere",
+      "text": "6 oz Gruyère, coarsely grated",
+      "quantity": "1 1/5",
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "6 oz of gruyère",
+      "qualifier": "shredded",
+      "preparation": "coarsely grated",
+      "amount_source": "our_estimate",
+      "amount_note": "6 oz stated (full block). He says the block makes 'at least 20 grilled cheeses'; this recipe makes 4, so 4/20 = 1/5 of the batch is counted (stated share, house rule 10 logic). 6 x 1/5 = 1.2 oz.",
+      "t": 300.374
+    },
+    {
+      "group": "Homemade American cheese (block; 1/5 counted)",
+      "ingredient": "gouda",
+      "text": "10 oz smoked Gouda, coarsely grated",
+      "quantity": 2,
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "10 oz of smoked gouda",
+      "qualifier": "shredded",
+      "preparation": "coarsely grated",
+      "amount_source": "our_estimate",
+      "amount_note": "10 oz stated (full block). He says the block makes 'at least 20 grilled cheeses'; this recipe makes 4, so 4/20 = 1/5 of the batch is counted (stated share, house rule 10 logic). 10 x 1/5 = 2 oz.",
+      "t": 303.054
+    },
+    {
+      "group": "Grilled cheese",
+      "ingredient": "challah",
+      "text": "8 slices challah, 1/2 inch thick (2 per sandwich)",
+      "quantity": 8,
+      "unit": "slice",
+      "basis": "estimated",
+      "evidence": "for our bread, we are using challah",
+      "preparation": "sliced 1/2 inch thick",
+      "amount_note": "Two slices per sandwich, 4 sandwiches; neither the video nor the written recipe (1 loaf, slices not counted) gives a number. Our estimate.",
+      "t": 521.937
+    },
+    {
+      "group": "Grilled cheese",
+      "ingredient": "butter-unsalted",
+      "text": "Unsalted butter, enough to coat the skillet for each sandwich",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "butter a skillet just enough to coat the bottom",
+      "amount_note": "He butters the skillet 'just enough to coat the bottom' for each sandwich; 1 Tbsp per sandwich x 4 is our estimate.",
+      "t": 533.897
+    }
+  ],
+  "steps": [
+    {
+      "t": 300,
+      "text": "Coarsely grate the cheddar, Gruyère and smoked Gouda."
+    },
+    {
+      "t": 307,
+      "text": "Warm the water in a saucepan over medium heat, add the sodium citrate and fine sea salt, and swirl until fully dissolved."
+    },
+    {
+      "t": 369,
+      "text": "Add the cheese a handful at a time, starting with the cheddar, then the Gruyère, then the Gouda, whisking each addition until it melts; lower the heat if it starts to boil. Keep stirring over medium until completely smooth, like a nacho cheese sauce."
+    },
+    {
+      "t": 435,
+      "text": "Pour into a small loaf pan (a mini Pullman works well), tap out air bubbles, cover loosely and refrigerate overnight or until solid. Keep up to 7 days in the fridge, or grate into portions and freeze."
+    },
+    {
+      "t": 502,
+      "text": "Grate as much of the cheese block as you need; chill it first if it is too soft to grate."
+    },
+    {
+      "t": 532,
+      "text": "Slice the challah 1/2 inch thick. Melt just enough butter to coat a skillet over medium heat."
+    },
+    {
+      "t": 538,
+      "text": "When the butter bubbles, lay in one slice, pile on grated cheese, top with a second slice and toast 2-3 minutes until deep golden. Flip and toast 2-3 minutes more, until the cheese is fully melted. Repeat for each sandwich."
+    },
+    {
+      "t": 560,
+      "text": "Cut on the diagonal and serve, with the tomato soup if you made it."
+    }
+  ]
+}

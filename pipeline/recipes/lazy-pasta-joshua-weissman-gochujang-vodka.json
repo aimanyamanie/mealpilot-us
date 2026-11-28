@@ -1,0 +1,258 @@
+{
+  "slug": "lazy-pasta-joshua-weissman-gochujang-vodka",
+  "market": "US",
+  "title": "Lazy Gochujang Vodka Rigatoni",
+  "summary": "Rigatoni in a quick vodka sauce built on gochujang and fried tomato paste, enriched with heavy cream and emulsified with cold butter and Pecorino Romano.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/7TIrZDzLnAQ.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Lazy Pasta Recipes (15 mins)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this pasta: https://www.joshuaweissman.com/recipes/quick-easy-vodka-pasta-recipe (serves 4, prep 5 min, cook 10 min; the page does not link a video, but its ingredients match this segment: 1 shallot, 3-4 garlic cloves, 3 Tbsp gochujang, 1/2 cup tomato paste, 1 Tbsp vodka, 1 1/2 cups cream). Recipe 2 of 3 in the video (gochujang vodka rigatoni); aglio e olio and pesto are separate files. Servings and times are from the written recipe. From the written recipe: 1 lb rigatoni (the video gives no amount) and 2 Tbsp butter (the video says 1-2 Tbsp; the page's 28 g is 2 Tbsp). Ranges: garlic 3-4 cloves, the low end counted. Our estimates: shallot weight 40 g (one medium); kosher salt 1/2 tsp for the sweat and 1/2 tsp to finish. Vodka: he says it 'doesn't do anything' and can be left out, but he adds 1 Tbsp and simmers it into the sauce, so it is counted and the recipe contains alcohol (lead's instruction: alcohol cooked into a sauce counts; house rule 11 on optional alcohol was not applied because he adds it). Not counted: salt in the pasta water (house rule 4); the optional 1-2 Tbsp pasta water to help melt the cheese; Parmigiano or pecorino at serving (no amount). Pecorino totals 3/4 cup grated, matching the written recipe (75 g).",
+  "ingredients": [
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "1 lb rigatoni",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "now i have a rigatoni",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/quick-easy-vodka-pasta-recipe",
+      "amount_note": "No amount in the video; the written recipe gives 1 lb (454 g).",
+      "t": 390.08
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "kosher-salt",
+      "text": "Salt for the pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "boiling water heavily season with salt",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water (house rule)",
+      "t": 385.28
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "1/4 cup extra-virgin olive oil",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a quarter cup of extra virgin olive oil",
+      "t": 429.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "shallot",
+      "text": "1 shallot, finely diced",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one finely chopped shallot",
+      "preparation": "finely diced",
+      "amount_source": "our_estimate",
+      "amount_note": "1 shallot stated (written recipe: 1 medium); USDA gives no per-shallot weight, so 40 g for a medium shallot is our estimate.",
+      "t": 435.32
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "3-4 cloves garlic, thinly sliced",
+      "quantity": 3,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "three to four cloves of thinly sliced garlic",
+      "preparation": "thinly sliced",
+      "amount_note": "Range stated (3-4, also in the written recipe); the low end is counted.",
+      "t": 436.96
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, to sweat the shallot and garlic",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season that ... immediately with salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; 1/2 tsp (1.5 g) is our estimate.",
+      "t": 438.64
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "gochujang",
+      "text": "3 Tbsp gochujang",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "3 tbsp of gochujang",
+      "t": 464.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomato-paste",
+      "text": "1/2 cup tomato paste",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a half cup of tomato paste",
+      "t": 468.0
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "vodka",
+      "text": "1 Tbsp vodka",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of vodka",
+      "amount_note": "He says it can be left out, but he adds it and it is cooked into the sauce, so it is counted (recipe contains alcohol).",
+      "t": 522.28
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "water",
+      "text": "1/4 cup water",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a quarter cup of water",
+      "t": 534.12
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "heavy-cream",
+      "text": "1 1/2 cups heavy cream",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 and 1/2 cups of heavy cream",
+      "t": 540.4,
+      "qualifier": "fluid"
+    },
+    {
+      "group": "To finish",
+      "ingredient": "butter-unsalted",
+      "text": "1-2 Tbsp cold unsalted butter, cubed",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 ... to 2 tbsp of unsalted butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/quick-easy-vodka-pasta-recipe",
+      "amount_note": "The video and the written recipe give 1-2 Tbsp; the written recipe's weight, 28 g, is 2 Tbsp, so 2 Tbsp is counted.",
+      "t": 580.52
+    },
+    {
+      "group": "To finish",
+      "ingredient": "pecorino-romano",
+      "text": "About 1/2 cup grated Pecorino Romano, for the first toss",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about 1/2 cup pecorino",
+      "qualifier": "grated",
+      "t": 585.56
+    },
+    {
+      "group": "To finish",
+      "ingredient": "pecorino-romano",
+      "text": "Remaining 1/4 cup grated Pecorino Romano",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "remaining 1/4 cup of fresh grated",
+      "qualifier": "grated",
+      "t": 607.6
+    },
+    {
+      "group": "To finish",
+      "ingredient": "water",
+      "text": "1-2 Tbsp pasta water, only if needed",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon or two of your pasta water",
+      "in_nutrition": false,
+      "excluded_reason": "optional, only if the cheese needs help melting",
+      "t": 619.32
+    },
+    {
+      "group": "To finish",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt to finish",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season ... taste with salt",
+      "amount_source": "our_estimate",
+      "amount_note": "He tastes and says it needs a little salt; no amount. 1/2 tsp (1.5 g) is our estimate.",
+      "t": 653.72
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parmigiano-reggiano",
+      "text": "Parmigiano or pecorino, to serve",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add a little bit of parmigiano or",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, no amount",
+      "t": 661.36
+    }
+  ],
+  "steps": [
+    {
+      "t": 385,
+      "text": "Bring a pot of heavily salted water to a boil and start the rigatoni (about 10 minutes); start the sauce 3-4 minutes later."
+    },
+    {
+      "t": 400,
+      "text": "Finely dice the shallot: halve it, make thin lengthwise cuts, one horizontal cut, then slice across at 1/8-inch intervals. Thinly slice the garlic."
+    },
+    {
+      "t": 427,
+      "text": "Put the olive oil, shallot and garlic into a skillet over medium, salt right away and let them sweat 1-2 minutes without coloring."
+    },
+    {
+      "t": 464,
+      "text": "Stir in the gochujang and tomato paste and keep stirring over medium until the paste fries in the oil and starts to catch on the pan."
+    },
+    {
+      "t": 522,
+      "text": "Add the vodka and water and stir, then add the cream and stir or whisk until smooth."
+    },
+    {
+      "t": 564,
+      "text": "Lift the al dente rigatoni into the simmering sauce with a spider. Add the cold butter and about 1/2 cup pecorino, turn off the heat and toss hard until glossy."
+    },
+    {
+      "t": 605,
+      "text": "Add the remaining pecorino and keep tossing until silky, loosening with a splash of pasta water if needed. Taste, salt, and serve with a little extra cheese."
+    }
+  ]
+}

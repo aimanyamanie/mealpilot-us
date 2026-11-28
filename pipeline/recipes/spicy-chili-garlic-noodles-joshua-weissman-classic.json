@@ -1,0 +1,178 @@
+{
+  "slug": "spicy-chili-garlic-noodles-joshua-weissman-classic",
+  "market": "US",
+  "title": "Quick Chili Garlic Noodles",
+  "summary": "Dried knife-cut wheat noodles tossed in a fast homemade chili oil: hot peanut oil poured over garlic, green onion, Sichuan chili flakes, soy sauces, sugar, MSG and black vinegar.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/9BnVOZ1chKE.json"
+  },
+  "cuisine": "Chinese",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Easiest Spicy Chili Garlic Noodles (2 Ways)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Version 1 of 2 (the classic chili oil version); the creamy sesame-peanut version is a separate file pointing to the same transcript (house rule 6). Written recipe for the same video (it links this video): https://www.joshuaweissman.com/recipes/the-easiest-spicy-chili-garlic-noodles-2-ways (serves 4, prep 30 min, cook 30 min). The page covers only this first version, even though its title says 2 ways. Servings: he says it 'serves like three to four people'; the page says 4, so 4 (stated). Times are the page's; in the video he says the dish takes about 15-20 minutes. Every amount is stated in the video. Ranges: noodles '6 to 8 oz', and he says he uses close to 7, so 7 oz; garnish green onions 'one to two... maybe three', low end 1 (the page says 2-3). The chili oil is made for this dish and the noodles are tossed in all of it, so it counts in full (house rule 10, last point). MSG is called optional but he puts it in, so it counts (house rule 11). Salt or extra soy 'if needed' at the end is not added and not counted. Peanut oil is his first-named oil. Dried knife-cut noodles use the dried wheat pasta slug as a proxy (same flour-and-water food); dark soy sauce uses the shared dark-soy-sauce slug (shoyu proxy). See new_h11.csv.",
+  "ingredients": [
+    {
+      "group": "Quick chili oil",
+      "ingredient": "peanut-oil",
+      "text": "1/3 cup peanut oil (or vegetable or canola), heated to about 350°F",
+      "quantity": "1/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/3 cup of peanut oil, vegetable oil, canola oil",
+      "t": 56.32
+    },
+    {
+      "group": "Quick chili oil",
+      "ingredient": "green-onion",
+      "text": "2 large green onions, very finely chopped (white and green)",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two large green onions",
+      "preparation": "thinly sliced, then very finely chopped",
+      "t": 62.16
+    },
+    {
+      "group": "Quick chili oil",
+      "ingredient": "garlic",
+      "text": "3 garlic cloves, minced",
+      "quantity": 3,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "our garlic, three cloves",
+      "preparation": "minced, not too fine",
+      "t": 97.04
+    },
+    {
+      "group": "Quick chili oil",
+      "ingredient": "chili-flakes",
+      "text": "3 Tbsp Sichuan chili flakes",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "3 tbsps of sichuan chili flakes",
+      "t": 144.64
+    },
+    {
+      "group": "Quick chili oil",
+      "ingredient": "dark-soy-sauce",
+      "text": "1 Tbsp dark soy sauce (or use 2 Tbsp regular soy in total)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of dark soy sauce",
+      "t": 144.64
+    },
+    {
+      "group": "Quick chili oil",
+      "ingredient": "soy-sauce",
+      "text": "1 Tbsp regular soy sauce",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of regular soy sauce",
+      "t": 144.64
+    },
+    {
+      "group": "Quick chili oil",
+      "ingredient": "msg",
+      "text": "1 tsp MSG (optional)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one teaspoon of msg, optional",
+      "t": 154.88
+    },
+    {
+      "group": "Quick chili oil",
+      "ingredient": "sugar",
+      "text": "2 tsp granulated sugar",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 tsps of granulated sugar",
+      "t": 154.88
+    },
+    {
+      "group": "Quick chili oil",
+      "ingredient": "black-vinegar",
+      "text": "2 tsp Chinese black vinegar",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of a black chinese vinegar",
+      "t": 161.44
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "pasta-dry",
+      "text": "6-8 oz dried knife-cut noodles (he uses about 7 oz)",
+      "quantity": 7,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "6 to 8 oz of noodles ... close to seven",
+      "amount_note": "He says 6 to 8 oz and that he is using close to 7; we use 7 oz. Dried knife-cut wheat noodles use the dried pasta record as a proxy.",
+      "t": 210.48
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "green-onion",
+      "text": "1-2 green onions, thinly sliced into rounds",
+      "quantity": 1,
+      "unit": "medium",
+      "basis": "stated",
+      "evidence": "more green onion. one to two of them",
+      "preparation": "thinly sliced into rounds",
+      "amount_note": "He says one to two (maybe three); we use the low end, 1.",
+      "t": 127.76
+    }
+  ],
+  "steps": [
+    {
+      "t": 56,
+      "text": "Heat the peanut oil in a small pan over medium heat until it reaches about 350°F."
+    },
+    {
+      "t": 64,
+      "text": "Meanwhile, thinly slice two green onions, then chop them very fine and put them in a bowl big enough to toss the noodles in."
+    },
+    {
+      "t": 97,
+      "text": "Mince the garlic, stopping before it becomes a paste so it does not turn bitter under the hot oil, and add it to the bowl. Slice a green onion or two into thin rounds for the garnish."
+    },
+    {
+      "t": 145,
+      "text": "Add the chili flakes, dark and regular soy sauce, MSG, sugar and black vinegar to the bowl and stir."
+    },
+    {
+      "t": 174,
+      "text": "Carefully pour the hot oil over the mixture from a safe distance (it will sizzle hard), then whisk."
+    },
+    {
+      "t": 192,
+      "text": "Boil the noodles according to the package until al dente, then lift them with a spider straight into the chili oil, bringing a little starchy water with them."
+    },
+    {
+      "t": 230,
+      "text": "Toss until coated, taste and add a little salt or soy sauce if needed, then divide among bowls, top with the green onion rounds and serve."
+    }
+  ]
+}

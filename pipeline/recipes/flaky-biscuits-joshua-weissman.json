@@ -1,0 +1,237 @@
+{
+  "slug": "flaky-biscuits-joshua-weissman",
+  "market": "US",
+  "title": "Flaky Cheddar Buttermilk Biscuits with Garlic Butter",
+  "summary": "Tall, layered buttermilk biscuits with chunks of cold butter and sharp cheddar, laminated with a few book folds, baked hot and brushed with garlic butter.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/7YmQDbJOelY.json"
+  },
+  "cuisine": "American (Southern)",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 10,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 18,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Flaky Biscuits Ever' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). No written recipe page links this video. The closest written recipe is https://www.joshuaweissman.com/recipes/best-buttermilk-biscuits-recipe, which links an older video (YJG38AL2rMc) but lists the same formula gram for gram (450 g flour, 23 g sugar, 23 g baking powder, 5 g garlic powder, 10 g salt, 168 g butter, 296 ml buttermilk, 224 g cheddar); it serves 12, prep 15-20 min, cook 10 min (its own method bakes 15-18 min). Servings: 10, stated in this video (3-inch cutter, scraps re-rolled once, 'boom, 10 biscuits'); the page's 12 is not used. Times: prep 20 min is the page's upper figure; cook 18 min is the upper end of the video's 15-18 min bake at 425°F. All dough amounts are stated in the video. He says he may not use all 296 ml of buttermilk; we count all of it. Cheddar and garlic powder are optional, but he adds both in the video, so both count (house rule 11). The butter in the dough is not called unsalted in the video; the page says unsalted. Garlic butter: the video gives no butter amount; 1/4 cup salted butter is from the page above (same recipe, other video), and it is counted in full because he brushes it on the finished biscuits (no leftover mentioned). Our estimate: 1 Tbsp buttermilk for brushing the tops ('the thinnest veneer'). Not counted: dusting flour (house rule 15), flaky salt on top, and the optional softened butter and honey he suggests for serving (no amounts).",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "450 g (3 cups) all-purpose flour",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 g of all-purpose flour",
+      "t": 40.32
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "23 g (1 1/2 Tbsp) granulated sugar",
+      "quantity": 23,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "23 g of granulated sugar",
+      "t": 50.08
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "10 g (2 tsp) fine sea salt",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of a fine sea salt",
+      "t": 52.6
+    },
+    {
+      "group": "Dough",
+      "ingredient": "baking-powder",
+      "text": "23 g (1 1/2 Tbsp) baking powder",
+      "quantity": 23,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "23 g of baking powder",
+      "t": 52.6
+    },
+    {
+      "group": "Dough",
+      "ingredient": "garlic-powder",
+      "text": "5 g (1 tsp) garlic powder (optional; he uses it)",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of garlic powder",
+      "t": 56.68
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "168 g (3/4 cup) ice-cold butter, in large cubes",
+      "quantity": 168,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "168 g of ice-cold butter",
+      "preparation": "ice-cold, cut into large cubes",
+      "t": 67.48
+    },
+    {
+      "group": "Dough",
+      "ingredient": "cheddar",
+      "text": "224 g (8 oz) sharp cheddar, freshly grated and cold (optional; he uses it)",
+      "quantity": 224,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "224 g of fresh grated cold sharp cheddar",
+      "preparation": "freshly grated, cold",
+      "t": 120.48
+    },
+    {
+      "group": "Dough",
+      "ingredient": "buttermilk",
+      "text": "296 ml (1 1/4 cups) ice-cold buttermilk",
+      "quantity": 296,
+      "unit": "ml",
+      "basis": "stated",
+      "evidence": "296 ml of an ice-cold buttermilk",
+      "t": 151.36
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "All-purpose flour, for dusting",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "dust that with a touch of all-purpose flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 200.2
+    },
+    {
+      "group": "Bake",
+      "ingredient": "buttermilk",
+      "text": "A little extra buttermilk, brushed thinly on the tops",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a little bit of extra buttermilk",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount given; he brushes 'the thinnest veneer' on 10 biscuit tops. 1 Tbsp is our estimate.",
+      "t": 428.68
+    },
+    {
+      "group": "Garlic butter (brushed on top)",
+      "ingredient": "butter-salted",
+      "text": "1/4 cup (56 g) salted butter, melted",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "time to make your butter topping",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/best-buttermilk-biscuits-recipe",
+      "amount_note": "The video shows the butter but gives no amount. 1/4 cup (56 g) salted butter is from his written recipe for the same biscuit formula (that page links an older video). Counted in full: it is brushed on the finished biscuits.",
+      "t": 449.8
+    },
+    {
+      "group": "Garlic butter (brushed on top)",
+      "ingredient": "garlic",
+      "text": "1 clove garlic, finely chopped",
+      "quantity": 1,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "one clove of my finely chopped garlic",
+      "preparation": "finely chopped",
+      "t": 474.04
+    },
+    {
+      "group": "Garlic butter (brushed on top)",
+      "ingredient": "salt",
+      "text": "Flaky salt, for sprinkling",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add a little bit of some flaky salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 496.52
+    },
+    {
+      "group": "To serve (optional)",
+      "ingredient": "butter-unsalted",
+      "text": "Softened butter, for serving",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add a little bit of softened butter",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 508.68
+    },
+    {
+      "group": "To serve (optional)",
+      "ingredient": "honey",
+      "text": "Honey, for serving",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add some honey",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 510.16
+    }
+  ],
+  "steps": [
+    {
+      "t": 40,
+      "text": "Pulse (or whisk) the flour, sugar, fine sea salt, baking powder and garlic powder together in a food processor."
+    },
+    {
+      "t": 67,
+      "text": "Add the cold butter cubes and pulse only a few times, until you have uneven, pea-size and larger chunks of butter. Do not overwork it; the big pieces make the flaky layers."
+    },
+    {
+      "t": 105,
+      "text": "Tip the mixture into a large bowl and toss in the cold grated cheddar with your hands, touching it as little as possible so the butter stays solid."
+    },
+    {
+      "t": 151,
+      "text": "Add the cold buttermilk gradually, mixing with a fork (you may not need all of it). Knead very briefly in the bowl, then turn the shaggy dough onto the counter and press and fold it just until it holds together."
+    },
+    {
+      "t": 199,
+      "text": "Dust lightly with flour and roll into a rough rectangle. Fold it in thirds like a book, roll it out again to about 1/2 inch, and repeat the fold once more if it still looks loose."
+    },
+    {
+      "t": 300,
+      "text": "Roll the dough to a sheet no thinner than about 3/4 inch. Cut rounds with a 3-inch cutter, pressing straight down and lifting straight up without twisting. Gently press the scraps together, roll again to 3/4 inch and cut more, for about 10."
+    },
+    {
+      "t": 420,
+      "text": "Space the biscuits on a parchment-lined sheet pan and brush just the tops with a very thin coat of buttermilk. Bake at 425°F for 15-18 minutes, until deep golden brown."
+    },
+    {
+      "t": 451,
+      "text": "Meanwhile, melt the butter in a small pot over medium heat. Turn off the heat, let it calm down if it is bubbling hard, and swirl in the chopped garlic without cooking it."
+    },
+    {
+      "t": 489,
+      "text": "Brush the garlic butter over the biscuits as soon as they come out of the oven and sprinkle with flaky salt. Serve hot, or cool on a wire rack; reheat leftovers in a low oven, not the microwave."
+    }
+  ]
+}

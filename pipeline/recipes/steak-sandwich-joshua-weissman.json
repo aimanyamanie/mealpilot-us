@@ -1,0 +1,471 @@
+{
+  "slug": "steak-sandwich-joshua-weissman",
+  "market": "US",
+  "title": "Seared Strip Steak Sandwich with Onion Jam and Horseradish Mayo",
+  "summary": "Butter-basted New York strip, sliced and piled on toasted baguette with a quick balsamic onion jam, a herby horseradish-caper mayo and a lemony red onion and herb salad.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/eBSG7OqYegc.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 45,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Steak Sandwich Ever' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw) (the title in the transcript metadata; it was assigned to us as 'The Perfect Steak Sandwich At Home'). Written recipe for the same video (it links this video): https://www.joshuaweissman.com/recipes/the-best-steak-sandwich-ever-recipe (serves 4, prep 30 min, cook 45 min). Servings: 4, stated in the video ('enough for four sandwiches') and on the page. Times from the written recipe. Not in prep_minutes: tempering the steaks about 30 minutes, resting at least 5 minutes, the optional overnight dry-brine on a rack, and the optional overnight wrap of the baguettes to soften the crust. Onion jam and mayo are spreads made for these four sandwiches and are counted in full (house rule 10, spread). He says to spread 'some of' the onion jam, and the mayo is about 1 3/4 cups with its add-ins (about 7 Tbsp per sandwich, on both halves), so if some of either is left over this overstates it. From the written recipe: steak weight 2 lb total (the video gives only thickness), 1 small red onion, 1/2 cup parsley leaves and 1/2 cup chives for the herb salad. Diced pickle: video 'one, maybe two small' pickles, 'maybe a couple tablespoons'; page 2 Tbsp; 2 Tbsp used. Optional items counted because he adds them (house rule 11): the pickle and the fresh horseradish in the mayo. Basting garlic and thyme are aromatics and are not counted. Basting butter (4 Tbsp) and pan oil (2 Tbsp) are counted in full; much of both stays in the pan, so fat may be overstated. Our estimates: kosher salt 1/2 tsp in the jam and 2 tsp on the steaks (house rule 4); lemon zest 1 Tbsp per lemon (two lemons zested, one in the mayo, one in the salad); butter for toasting the bread 3 Tbsp ('a few tablespoons'). Not counted: salt and pepper to taste in the mayo, and the touch of flaky salt and pepper on the sliced steak. Fresh horseradish uses USDA prepared horseradish as a proxy (see new_h7.csv).",
+  "ingredients": [
+    {
+      "group": "Quick onion jam (spread)",
+      "ingredient": "butter-unsalted",
+      "text": "3 Tbsp unsalted butter",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "3 tbsp of unsalted butter",
+      "t": 100.6
+    },
+    {
+      "group": "Quick onion jam (spread)",
+      "ingredient": "onion",
+      "text": "2 medium yellow onions, finely diced (about 1/2 inch)",
+      "quantity": 2,
+      "unit": "medium",
+      "preparation": "finely diced",
+      "basis": "stated",
+      "evidence": "two medium-sized yellow onions",
+      "t": 56.08
+    },
+    {
+      "group": "Quick onion jam (spread)",
+      "ingredient": "kosher-salt",
+      "text": "Salt: a touch to sweat the onions, a touch more at the end",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "touch of salt. it's going to help draw",
+      "amount_note": "No amount stated; 1/2 tsp kosher salt (1.5 g) for both touches is our estimate (house rule 4). The written recipe names kosher salt.",
+      "amount_source": "our_estimate",
+      "t": 108.84
+    },
+    {
+      "group": "Quick onion jam (spread)",
+      "ingredient": "brown-sugar",
+      "text": "3 Tbsp light brown sugar",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "3 tablespoons of light brown sugar",
+      "t": 142.64,
+      "qualifier": "packed"
+    },
+    {
+      "group": "Quick onion jam (spread)",
+      "ingredient": "water",
+      "text": "1 Tbsp water (plus splashes to deglaze if the onions darken)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tablespoon of water",
+      "t": 144.6
+    },
+    {
+      "group": "Quick onion jam (spread)",
+      "ingredient": "balsamic-vinegar",
+      "text": "2 Tbsp balsamic vinegar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tablespoons of balsamic vinegar",
+      "t": 146.8
+    },
+    {
+      "group": "Horseradish herb mayo (spread)",
+      "ingredient": "mayonnaise",
+      "text": "1 cup good mayonnaise (Duke's or Kewpie)",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 cup of a nice quality mayonnaise",
+      "t": 195.519
+    },
+    {
+      "group": "Horseradish herb mayo (spread)",
+      "ingredient": "parsley",
+      "text": "2 Tbsp parsley, finely chopped",
+      "quantity": 2,
+      "unit": "tbsp",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "2 tablespoons of finely chopped parsley",
+      "t": 209.16
+    },
+    {
+      "group": "Horseradish herb mayo (spread)",
+      "ingredient": "chives",
+      "text": "2 Tbsp chives, very thinly sliced",
+      "quantity": 2,
+      "unit": "tbsp",
+      "preparation": "thinly sliced",
+      "basis": "stated",
+      "evidence": "2 tablespoons of very thinly sliced chives",
+      "t": 210.64
+    },
+    {
+      "group": "Horseradish herb mayo (spread)",
+      "ingredient": "thyme-fresh",
+      "text": "2 tsp fresh thyme, finely chopped",
+      "quantity": 2,
+      "unit": "tsp",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "2 teaspoons of finely chopped thyme",
+      "t": 214.76
+    },
+    {
+      "group": "Horseradish herb mayo (spread)",
+      "ingredient": "capers",
+      "text": "1 Tbsp capers, finely chopped",
+      "quantity": 1,
+      "unit": "tbsp",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "1 tablespoon of finely chopped capers",
+      "t": 219.64
+    },
+    {
+      "group": "Horseradish herb mayo (spread)",
+      "ingredient": "dill-pickle",
+      "text": "1-2 small dill pickles, finely diced (about 2 Tbsp)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "preparation": "finely diced",
+      "basis": "stated",
+      "evidence": "one, maybe two small dill pickles ... a couple tablespoons of very finely diced dill pickle",
+      "amount_note": "Video: one or two small pickles, 'maybe a couple tablespoons' diced; the written recipe says 2 Tbsp (30 g). 2 Tbsp used. Optional, but he adds it.",
+      "t": 226.32
+    },
+    {
+      "group": "Horseradish herb mayo (spread)",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 1 lemon",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "the zest of one lemon, optionally",
+      "amount_note": "Zest of 1 lemon stated; 1 Tbsp of zest per lemon is our estimate.",
+      "amount_source": "our_estimate",
+      "t": 255.48
+    },
+    {
+      "group": "Horseradish herb mayo (spread)",
+      "ingredient": "horseradish",
+      "text": "About 2 tsp fresh horseradish, grated (optional; he adds it)",
+      "quantity": 2,
+      "unit": "tsp",
+      "preparation": "freshly grated",
+      "basis": "stated",
+      "evidence": "two teaspoons of fresh grated horseradish",
+      "t": 257.2
+    },
+    {
+      "group": "Horseradish herb mayo (spread)",
+      "ingredient": "garlic",
+      "text": "1 clove garlic, finely grated",
+      "quantity": 1,
+      "unit": "clove",
+      "preparation": "finely grated",
+      "basis": "stated",
+      "evidence": "one clove of garlic finely grated",
+      "t": 273.12
+    },
+    {
+      "group": "Horseradish herb mayo (spread)",
+      "ingredient": "lemon-juice",
+      "text": "Juice of the zested lemon",
+      "quantity": 1,
+      "unit": "lemon",
+      "basis": "stated",
+      "evidence": "the juice from your zested lemon, the whole thing",
+      "t": 278.24
+    },
+    {
+      "group": "Horseradish herb mayo (spread)",
+      "ingredient": "salt",
+      "text": "Salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "season with salt to taste, fresh cracked black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 295.28
+    },
+    {
+      "group": "Horseradish herb mayo (spread)",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, freshly cracked, heavy",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "season with salt to taste, fresh cracked black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 295.28
+    },
+    {
+      "group": "Steak",
+      "ingredient": "beef-strip-steak",
+      "text": "2 New York strip steaks, at least 1-1 1/2 inches thick (about 2 lb total)",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "two stunning new york strips",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-steak-sandwich-ever-recipe",
+      "amount_note": "The video gives no weight; the written recipe says 2 strip steaks, 1-1 1/2 in thick, about 2 lb (908 g) total. Ribeye is his only allowed alternative.",
+      "t": 316.48
+    },
+    {
+      "group": "Steak",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, generously, on all sides",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season this generously with kosher salt on both sides",
+      "amount_note": "No amount stated; 2 tsp kosher salt (6 g, about 0.7% of 2 lb) is our estimate for a generous coating (house rule 4).",
+      "amount_source": "our_estimate",
+      "t": 359.96
+    },
+    {
+      "group": "Steak",
+      "ingredient": "canola-oil",
+      "text": "A couple Tbsp high-heat neutral oil (vegetable, canola or avocado)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "just enough to coat the bottom, couple tablespoons",
+      "amount_note": "Counted as shallow pan oil; much of it stays in the pan, so this may overstate.",
+      "t": 400.24
+    },
+    {
+      "group": "Steak",
+      "ingredient": "butter-unsalted",
+      "text": "About 4 Tbsp butter, for basting",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about 4 tablespoons of butter",
+      "amount_note": "Counted in full: he pours the remaining butter over the resting steaks; some drips off, so this may overstate.",
+      "t": 458.56
+    },
+    {
+      "group": "Steak",
+      "ingredient": "garlic",
+      "text": "A couple cloves garlic, lightly crushed (optional)",
+      "quantity": 2,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "couple of cloves of garlic if you want",
+      "in_nutrition": false,
+      "excluded_reason": "basting aromatic; not eaten",
+      "t": 458.56
+    },
+    {
+      "group": "Steak",
+      "ingredient": "thyme-fresh",
+      "text": "Fresh thyme sprigs (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some fresh thyme, also optional",
+      "in_nutrition": false,
+      "excluded_reason": "basting aromatic; not eaten",
+      "t": 462.92
+    },
+    {
+      "group": "Herb salad",
+      "ingredient": "onion-red",
+      "text": "Red onion, very thinly sliced",
+      "quantity": 1,
+      "unit": "small",
+      "preparation": "very thinly sliced",
+      "basis": "stated",
+      "evidence": "thinly slice some red onion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-steak-sandwich-ever-recipe",
+      "amount_note": "Video: 'some red onion'; written recipe: 1 small red onion.",
+      "t": 530.8
+    },
+    {
+      "group": "Herb salad",
+      "ingredient": "parsley",
+      "text": "Fresh parsley leaves",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "fresh parsley leaves",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-steak-sandwich-ever-recipe",
+      "amount_note": "No amount in the video; written recipe: 1/2 cup (20 g) parsley leaves.",
+      "t": 533.64
+    },
+    {
+      "group": "Herb salad",
+      "ingredient": "chives",
+      "text": "Chives, cut in 1-inch batons",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "chive batons",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-steak-sandwich-ever-recipe",
+      "amount_note": "No amount in the video; written recipe: 1/2 cup (20 g) chives in 1-inch batons.",
+      "t": 535.2
+    },
+    {
+      "group": "Herb salad",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 1 lemon",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "the zest of one lemon, then give it",
+      "amount_note": "Zest of 1 lemon stated; 1 Tbsp of zest per lemon is our estimate.",
+      "amount_source": "our_estimate",
+      "t": 539.92
+    },
+    {
+      "group": "Bread and assembly",
+      "ingredient": "french-bread",
+      "text": "2 baguettes (8 pieces for 4 sandwiches), or mini ciabatta or buns",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "two whole baguettes",
+      "amount_note": "'Probably two whole baguettes' for 8 pieces (4 sandwiches); the written recipe also says 2 baguettes. A standard baguette is about 250 g.",
+      "t": 566.68
+    },
+    {
+      "group": "Bread and assembly",
+      "ingredient": "butter-unsalted",
+      "text": "A few Tbsp unsalted butter, for toasting the bread",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a few tablespoons of unsalted butter",
+      "amount_note": "'A few tablespoons' with no number (written recipe: no amount); 3 Tbsp is our estimate.",
+      "amount_source": "our_estimate",
+      "t": 573.52
+    },
+    {
+      "group": "Bread and assembly",
+      "ingredient": "salt",
+      "text": "A touch of flaky salt on the sliced steak",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a touch of flaky salt and fresh cracked black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 607.68
+    },
+    {
+      "group": "Bread and assembly",
+      "ingredient": "black-pepper",
+      "text": "Fresh cracked black pepper on the sliced steak",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a touch of flaky salt and fresh cracked black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 607.68
+    }
+  ],
+  "steps": [
+    {
+      "t": 56,
+      "text": "Onion jam: halve the onions and dice them finely, about 1/2-inch pieces or smaller."
+    },
+    {
+      "t": 96,
+      "text": "Melt the butter in a medium saucepan over medium heat until bubbling. Add the onions and a little salt and stir to coat."
+    },
+    {
+      "t": 121,
+      "text": "Cook 10-15 minutes, stirring, until the onions are soft and light golden-tan; add a spoonful of water whenever they start to get too dark."
+    },
+    {
+      "t": 142,
+      "text": "Stir in the brown sugar, water and balsamic vinegar and simmer over medium to medium-low 5-10 minutes, until the liquid reduces to a thick, dark syrup. Season so it is salty-sweet."
+    },
+    {
+      "t": 194,
+      "text": "Mayo: stir the parsley, chives, thyme and capers into the mayonnaise."
+    },
+    {
+      "t": 224,
+      "text": "Cut the pickle into 1/4-inch planks, then sticks, then a fine dice, and add it."
+    },
+    {
+      "t": 255,
+      "text": "Add the lemon zest, fresh grated horseradish, grated garlic and the juice of the zested lemon. Season with salt and plenty of black pepper and whisk."
+    },
+    {
+      "t": 316,
+      "text": "Pick well-marbled New York strips (or ribeye) at least 1 inch thick. If you have time, salt them the day before and leave them uncovered on a rack in the fridge."
+    },
+    {
+      "t": 358,
+      "text": "Salt the steaks generously from high above on both sides and the edges. Set them on paper towels and let them come to room temperature, about 30 minutes."
+    },
+    {
+      "t": 388,
+      "text": "Heat a 12-inch stainless steel skillet over medium-high until very hot, then add a couple of tablespoons of high-heat oil."
+    },
+    {
+      "t": 431,
+      "text": "Pat the steaks dry, lay them in, and sear 2-3 minutes, then flip."
+    },
+    {
+      "t": 455,
+      "text": "Lower the heat to medium, add the butter, crushed garlic and thyme, and baste the steaks continuously for 1-2 minutes. Pull them at 125-130°F for medium rare (no higher than 135°F)."
+    },
+    {
+      "t": 494,
+      "text": "Move the steaks to a rack, pour the remaining pan butter over them, and rest at least 5 minutes."
+    },
+    {
+      "t": 526,
+      "text": "Herb salad: toss very thinly sliced red onion with parsley leaves, 1-inch chive batons and lemon zest."
+    },
+    {
+      "t": 558,
+      "text": "Cut the bread into 8 pieces for 4 sandwiches. Toast the cut sides in bubbling butter in a large skillet over medium heat, 2-3 minutes per batch, until golden."
+    },
+    {
+      "t": 585,
+      "text": "Trim off excess fat or gristle, halve the strips lengthwise, and slice against the grain about 1/2 inch thick."
+    },
+    {
+      "t": 599,
+      "text": "Spread mayo on the bottom bread, add an even layer of herb salad, then the steak with a little flaky salt and pepper. Spread onion jam on top, add the mayo-spread top piece, and serve."
+    }
+  ]
+}

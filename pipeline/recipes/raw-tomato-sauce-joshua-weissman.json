@@ -1,0 +1,90 @@
+{
+  "slug": "raw-tomato-sauce-joshua-weissman",
+  "market": "US",
+  "title": "Blender Raw Tomato Sauce",
+  "summary": "An uncooked tomato sauce of canned San Marzano tomatoes blitzed with garlic, salt, a pinch of sugar and a little olive oil, meant to finish cooking on a pizza or flatbread.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/FSFTqzmuzy8.json"
+  },
+  "cuisine": "Italian",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 13,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Sauces Everyone Needs to Know' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this video: https://www.joshuaweissman.com/recipes/tomato-sauce-recipe (serves 4, prep 5 min, cook 55 min; one page for the raw and the cooked sauce). Raw version; the cooked one is tomato-butter-onion-sauce-joshua-weissman. Times are left null: the page's cook time belongs to the cooked sauce, and this one is only blended. Where they differ the video wins: a 28-oz can of peeled San Marzano tomatoes (the page says crushed tomatoes) and 2 tsp olive oil (the page says 2 Tbsp). Salt: '2 1/2 tsp of salt'; the page names kosher salt (13 g), so the kosher-salt slug is used. Servings: our estimate of 13 uses of 1/4 cup, a typical amount for one pizza or flatbread (rule 14), from about 3 1/4 cups of sauce; the page's 4 is not used. The can weight includes its juice, all of which is blended in.",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "tomatoes-canned-whole",
+      "text": "1 can (28 oz) peeled San Marzano tomatoes, with juice",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "28-oz can of peeled san marzano",
+      "t": 472.84
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "3 whole cloves garlic",
+      "quantity": 3,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "three whole cloves of garlic",
+      "t": 475.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "2 1/2 tsp kosher salt",
+      "quantity": "2 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 and 1/2 tsp of salt",
+      "t": 477.52
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sugar",
+      "text": "1/2 tsp sugar",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/2 tsp of sugar",
+      "t": 477.52
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "2 tsp extra-virgin olive oil",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 tsp of extra-virgin olive",
+      "t": 482.08
+    }
+  ],
+  "steps": [
+    {
+      "t": 472,
+      "text": "Put the tomatoes with their juice, garlic, salt, sugar and olive oil in a food processor (or mash or food-mill them). The pinch of sugar is only there to soften the acidity."
+    },
+    {
+      "t": 491,
+      "text": "Blend on high until smooth and fairly thick. Taste, then use on pizza or flatbread, where it finishes cooking in the oven."
+    }
+  ]
+}

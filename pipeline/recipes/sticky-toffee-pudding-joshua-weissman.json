@@ -1,0 +1,323 @@
+{
+  "slug": "sticky-toffee-pudding-joshua-weissman",
+  "market": "US",
+  "title": "Sticky Toffee Pudding",
+  "summary": "A soft, nutmeg-spiced Medjool date cake, pricked while hot and soaked with half of a rich golden-syrup and treacle toffee sauce, then cut into squares and served warm with more sauce.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/RBkhdRBp1xo.json"
+  },
+  "cuisine": "British",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 9,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 60,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Most Underrated Dessert: Sticky Toffee Pudding' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://www.joshuaweissman.com/post/sticky-toffee-pudding-recipe (serves 9, prep 20 min, cook 1 hour). Servings: 9 (stated; also nine 3 x 3 inch squares from the 9 x 9 dish). The video states every amount except the date weight: 'about one cup' of chopped Medjool dates is entered as the page's 155 g, because a cup of chopped dates has no reliable weight. Toffee sauce: he pours half over the cake and drizzles the rest over the squares and the ice cream, so the whole batch is treated as eaten and counted in full (house rule 10, sauce made for the dish and fully used). The vanilla in the sauce is called optional but he adds it, so it counts. Lyle's golden syrup and Lyle's treacle are first-named (light corn syrup and molasses are his alternatives): treacle is entered under molasses and golden syrup under a new golden-syrup slug (both proxies; see the ingredient CSV). Vanilla bean paste is entered as vanilla extract (proxy; he names extract as the swap). Salt: the sauce's 'generous pinch' is entered as 1 pinch of kosher salt; it is meant to taste a little salty, so sodium may be understated. Not counted: the softened butter for greasing the dish and the vanilla ice cream served on top (no amounts given in the video or on the page).",
+  "ingredients": [
+    {
+      "group": "Date paste",
+      "ingredient": "dates",
+      "text": "About 1 cup (155 g) Medjool dates, pitted and finely chopped",
+      "quantity": 155,
+      "unit": "g",
+      "preparation": "pitted, chopped",
+      "basis": "stated",
+      "evidence": "a melee date to be specific about one cup of these beauties",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/post/sticky-toffee-pudding-recipe",
+      "amount_note": "Video: about 1 cup. Page: 1 cup (155 g) pitted dates, roughly chopped; the page's gram weight is used.",
+      "t": 43.44
+    },
+    {
+      "group": "Date paste",
+      "ingredient": "water",
+      "text": "1 cup water",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "also a cup of water",
+      "t": 98.8
+    },
+    {
+      "group": "Date paste",
+      "ingredient": "baking-soda",
+      "text": "1/2 tsp baking soda",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of baking soda",
+      "t": 116.64
+    },
+    {
+      "group": "Cake",
+      "ingredient": "flour-all-purpose",
+      "text": "1 1/2 cups all-purpose flour",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 and 1/2 cups of allpurpose flour",
+      "t": 120.8
+    },
+    {
+      "group": "Cake",
+      "ingredient": "baking-powder",
+      "text": "1/4 tsp baking powder",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/4 teaspoon of baking powder",
+      "t": 125.28
+    },
+    {
+      "group": "Cake",
+      "ingredient": "salt",
+      "text": "3/4 tsp fine sea salt",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "3/4 of a teaspoon of fine sea salt",
+      "t": 125.28
+    },
+    {
+      "group": "Cake",
+      "ingredient": "nutmeg",
+      "text": "1/2 tsp freshly grated nutmeg",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "preparation": "freshly grated",
+      "basis": "stated",
+      "evidence": "half a teaspoon of fresh grated nutmeg",
+      "t": 130.8
+    },
+    {
+      "group": "Cake",
+      "ingredient": "butter-unsalted",
+      "text": "6 Tbsp unsalted butter, very soft",
+      "quantity": 6,
+      "unit": "tbsp",
+      "preparation": "very softened",
+      "basis": "stated",
+      "evidence": "6 tablespoon of unsalted very softened butter",
+      "t": 140.96
+    },
+    {
+      "group": "Cake",
+      "ingredient": "brown-sugar",
+      "text": "3/4 cup light brown sugar",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3/4 of a cup of light brown sugar",
+      "t": 152.08,
+      "qualifier": "packed"
+    },
+    {
+      "group": "Cake",
+      "ingredient": "egg",
+      "text": "2 large eggs",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two whole eggs",
+      "amount_note": "Size from the written recipe (2 large eggs).",
+      "t": 156.48
+    },
+    {
+      "group": "Cake",
+      "ingredient": "egg-yolk",
+      "text": "1 large egg yolk",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one egg yolk",
+      "t": 166.56
+    },
+    {
+      "group": "Cake",
+      "ingredient": "vanilla-extract",
+      "text": "2 tsp vanilla bean paste (or vanilla extract)",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of vanilla bean paste",
+      "t": 166.56
+    },
+    {
+      "group": "Cake",
+      "ingredient": "butter-unsalted",
+      "text": "Softened butter, for greasing the 9 x 9 dish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little bit of softened butter",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 187.44
+    },
+    {
+      "group": "Toffee sauce",
+      "ingredient": "brown-sugar",
+      "text": "1 cup light brown sugar",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 cup of light brown sugar",
+      "t": 252.88,
+      "qualifier": "packed"
+    },
+    {
+      "group": "Toffee sauce",
+      "ingredient": "butter-unsalted",
+      "text": "8 Tbsp unsalted butter",
+      "quantity": 8,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "8 tablespoons of unsalted butter",
+      "t": 252.88
+    },
+    {
+      "group": "Toffee sauce",
+      "ingredient": "golden-syrup",
+      "text": "1/3 cup Lyle's golden syrup (or light corn syrup)",
+      "quantity": "1/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/3 cup of ly's golden syrup",
+      "t": 258.96
+    },
+    {
+      "group": "Toffee sauce",
+      "ingredient": "molasses",
+      "text": "2 Tbsp Lyle's black treacle (or molasses)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tbsps of ly's trial syrup",
+      "amount_note": "Caption reads 'trial syrup' for treacle. Entered under molasses (proxy).",
+      "t": 258.96
+    },
+    {
+      "group": "Toffee sauce",
+      "ingredient": "heavy-cream",
+      "text": "1 cup heavy cream, added first and reduced",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "add one cup of heavy cream",
+      "t": 280.0,
+      "qualifier": "fluid"
+    },
+    {
+      "group": "Toffee sauce",
+      "ingredient": "heavy-cream",
+      "text": "1 cup heavy whipping cream, added after reducing",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one more cup of heavy whipping cream",
+      "t": 294.4,
+      "qualifier": "fluid"
+    },
+    {
+      "group": "Toffee sauce",
+      "ingredient": "vanilla-extract",
+      "text": "About 1 tsp vanilla bean paste, vanilla seeds or extract (optional)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "about a teaspoon of vanilla bean paste",
+      "optional": true,
+      "t": 316.32
+    },
+    {
+      "group": "Toffee sauce",
+      "ingredient": "kosher-salt",
+      "text": "1 generous pinch kosher salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "a generous pinch of kosher salt",
+      "t": 316.32
+    },
+    {
+      "group": "To serve",
+      "ingredient": "vanilla-ice-cream",
+      "text": "Vanilla ice cream, a scoop per square",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "top with a nice sphere of ice cream",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 389.68
+    }
+  ],
+  "steps": [
+    {
+      "t": 43,
+      "text": "Pit the dates if needed (a chopstick pushes the pits out), halve them, then slice and chop them fairly fine. Choose very dark, dry dates."
+    },
+    {
+      "t": 99,
+      "text": "Put the dates and water in a small pot over medium-high heat, breaking them up. Boil 4 minutes until very soft, stir in the baking soda, then blend with a hand blender into a smooth paste. Let it cool."
+    },
+    {
+      "t": 121,
+      "text": "Heat the oven to 350°F. Whisk the flour, baking powder, salt and freshly grated nutmeg together."
+    },
+    {
+      "t": 141,
+      "text": "With a stand mixer or electric beaters, whip the soft butter on high until fluffy, add the brown sugar and beat 30-60 seconds until light."
+    },
+    {
+      "t": 162,
+      "text": "On medium speed, beat in the eggs one at a time, then the yolk and vanilla, then the cooled date paste."
+    },
+    {
+      "t": 180,
+      "text": "Stir in half the flour mix, then fold in the rest just until the batter is smooth."
+    },
+    {
+      "t": 187,
+      "text": "Butter a 9 x 9 baking dish thoroughly, corners and sides included. Spread the batter edge to edge with a level top."
+    },
+    {
+      "t": 241,
+      "text": "Bake 30-40 minutes, until a tester comes out clean."
+    },
+    {
+      "t": 253,
+      "text": "Toffee sauce: in a medium saucepan over medium heat, stir together the brown sugar, butter, golden syrup and treacle. Bring to a boil, add the first cup of cream, then reduce on medium-low 15-20 minutes until thick, dark and almost like dulce de leche."
+    },
+    {
+      "t": 294,
+      "text": "Add the second cup of cream, raise the heat to medium and stir constantly until it comes back together, then reduce 3-4 minutes more, stirring now and then. Stir in the vanilla and a generous pinch of salt; it should taste a little salty. Keep it on low heat."
+    },
+    {
+      "t": 341,
+      "text": "As soon as the cake comes out, prick it all over, right through to the bottom, with a fork or skewer about 1/2 inch apart."
+    },
+    {
+      "t": 362,
+      "text": "Pour half the sauce over the cake, pushing it toward the middle so it soaks in evenly, and save the rest. Bake 3-4 minutes more until absorbed and bubbling."
+    },
+    {
+      "t": 385,
+      "text": "Cut into 3-inch squares, spoon on more sauce, top with a scoop of vanilla ice cream and a final drizzle, and serve right away."
+    }
+  ]
+}

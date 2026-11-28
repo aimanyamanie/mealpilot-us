@@ -1,0 +1,161 @@
+{
+  "slug": "hot-chocolate-joshua-weissman-ultimate",
+  "market": "US",
+  "title": "Ultimate Melted Dark Chocolate Hot Chocolate",
+  "summary": "A thick, Parisian-style hot chocolate made by melting a full pound of finely chopped dark chocolate into steaming sweetened milk and cream, finished with soft vanilla whipped cream.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/kzBOTkQRp0A.json"
+  },
+  "cuisine": "French",
+  "course": "drink",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Hot Chocolate Ever (2 Ways)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://www.joshuaweissman.com/recipes/the-best-hot-chocolate-ever-recipe-2-ways (one page for both ways plus toppings: serves 4, prep 15 min, cook 30 min). Way 2 of 2 (his favorite, the melted-chocolate version, inspired by Carette in Paris); way 1 is hot-chocolate-joshua-weissman-easy. Servings: the page's 4 (stated) is for the whole page and not split by way; it fits this version, which makes about 4 1/2-5 cups. Times are left null because the page's 15 + 30 min cover both ways and the toppings together. The video states every amount. Vanilla bean paste (in the drink and the whipped cream) is entered as vanilla extract, which he names as the swap (proxy). Topping: he serves this version with a generous dollop of the homemade whipped cream; the whipped cream lines are listed so it can be made, but not counted, because the batch (2 cups cream) is far more than the 4 drinks take and no amount per cup is given (garnish with no amount, house rule 8). Optional immersion blending and straining add nothing.",
+  "ingredients": [
+    {
+      "group": "Whipped cream (topping, not counted)",
+      "ingredient": "heavy-cream",
+      "text": "2 cups cold heavy whipping cream",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two cups of cold, heavy whipping cream",
+      "in_nutrition": false,
+      "excluded_reason": "whipped cream topping: batch, amount per cup not stated (garnish, house rule 8)",
+      "t": 51.6,
+      "qualifier": "fluid"
+    },
+    {
+      "group": "Whipped cream (topping, not counted)",
+      "ingredient": "sugar",
+      "text": "3 Tbsp granulated sugar, added a tablespoon at a time",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "3 tablespoons of sugar",
+      "in_nutrition": false,
+      "excluded_reason": "whipped cream topping: batch, amount per cup not stated (garnish, house rule 8)",
+      "t": 73.92
+    },
+    {
+      "group": "Whipped cream (topping, not counted)",
+      "ingredient": "vanilla-extract",
+      "text": "2 tsp vanilla bean paste",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of vanilla bean paste",
+      "in_nutrition": false,
+      "excluded_reason": "whipped cream topping: batch, amount per cup not stated (garnish, house rule 8)",
+      "t": 94.96
+    },
+    {
+      "group": "Hot chocolate",
+      "ingredient": "chocolate-dark",
+      "text": "1 lb 60-70% dark chocolate, very finely chopped",
+      "quantity": 1,
+      "unit": "lb",
+      "preparation": "very finely chopped",
+      "basis": "stated",
+      "evidence": "one lb of 60 to 70% dark chocolate",
+      "t": 351.039
+    },
+    {
+      "group": "Hot chocolate",
+      "ingredient": "milk-whole",
+      "text": "3 1/2 cups whole milk",
+      "quantity": "3 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3 and 1/2 cups of whole milk",
+      "t": 369.68
+    },
+    {
+      "group": "Hot chocolate",
+      "ingredient": "heavy-cream",
+      "text": "1/4 cup heavy whipping cream",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a/4 cup of heavy whipping cream",
+      "t": 373.36,
+      "qualifier": "fluid"
+    },
+    {
+      "group": "Hot chocolate",
+      "ingredient": "sugar",
+      "text": "1/4 cup granulated sugar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of sugar",
+      "t": 375.759
+    },
+    {
+      "group": "Hot chocolate",
+      "ingredient": "salt",
+      "text": "1/2 tsp fine sea salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half teaspoon of salt",
+      "t": 377.44
+    },
+    {
+      "group": "Hot chocolate",
+      "ingredient": "vanilla-extract",
+      "text": "1 tsp vanilla bean paste (or vanilla extract)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 teaspoon of vanilla paste",
+      "t": 377.44
+    }
+  ],
+  "steps": [
+    {
+      "t": 52,
+      "text": "Whipped cream: whisk the cold cream vigorously by hand (or with a hand mixer) until it starts to thicken."
+    },
+    {
+      "t": 74,
+      "text": "Add the sugar a tablespoon at a time, whisking after each, and stop at very soft peaks so it doesn't get stiff. Gently whisk in the vanilla paste, spoon into a piping bag with a star tip if you like, and keep cold."
+    },
+    {
+      "t": 351,
+      "text": "Chop the dark chocolate very thin so it crumbles, then go over it once more in the other direction to make it as fine as possible."
+    },
+    {
+      "t": 370,
+      "text": "Put the milk, cream, sugar, salt and vanilla in a saucepan over medium heat. Whisk to dissolve the sugar and heat until steaming but not boiling, then turn off the heat."
+    },
+    {
+      "t": 393,
+      "text": "Add all the chocolate, shake the pan to spread it out and leave for about 2 minutes. Whisk until smooth; if it isn't fully melted, set it over low heat, stirring often, until melted and hot. Don't let it boil or it will split."
+    },
+    {
+      "t": 414,
+      "text": "For an extra-smooth, glossy texture, blitz briefly with an immersion blender and pass through a very fine strainer."
+    },
+    {
+      "t": 435,
+      "text": "Pour into cups and top each with a generous dollop of whipped cream."
+    }
+  ]
+}

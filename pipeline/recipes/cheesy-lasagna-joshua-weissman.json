@@ -1,0 +1,352 @@
+{
+  "slug": "cheesy-lasagna-joshua-weissman",
+  "market": "US",
+  "title": "Cheesy Lasagna with Bolognese and Béchamel",
+  "summary": "A sausage-and-beef bolognese layered with par-boiled lasagna sheets, a nutmeg béchamel and a three-cheese mix of part-skim and whole-milk mozzarella with Parmigiano, baked until golden.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/mjJQetAQwW4.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 90,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Cheesy Lasagna At Home' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it links this video): https://www.joshuaweissman.com/recipes/lasagna-bolognese (serves 12, prep 30 min, cook 1 hr 30 min, plus 15 min rest). Servings 12 are from the written recipe; he suggests small 2 x 2 1/2 inch squares. The video states every amount for the bolognese, béchamel, noodle count and cheese mixture. From the written recipe: nutmeg 1/4 tsp (video: 'a little touch') and the finishing parsley and basil, 1/2 cup each (video: no amount; counted because the written recipe gives one). Our estimates: lasagna sheet weight, 22 g per dry sheet (16 sheets = 352 g; no weight anywhere); 1 tsp kosher salt for the bolognese ('season it and taste'). Not counted: the 1 cup basil steeped in the sauce and removed; the optional 1/2 cup water (only if the sauce is too thick; the written recipe lists it, but the video gives no sign he adds it; zero calories either way); salt in the pasta water (house rule 4); black pepper to taste; the shower of Parmigiano at the end (no amount anywhere). Italian sausage uses USDA raw pork Italian sausage; 'skim mozzarella' uses low-moisture part-skim mozzarella (he later calls it part-skim). Resting: 10 minutes for the basil steep and 15-20 minutes for the baked lasagna, not in prep_minutes.",
+  "ingredients": [
+    {
+      "group": "Bolognese",
+      "ingredient": "italian-sausage",
+      "text": "1 lb Italian sausage",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "1 lb of a beautiful italian sausage",
+      "t": 47.44
+    },
+    {
+      "group": "Bolognese",
+      "ingredient": "beef-ground-70",
+      "text": "1 lb 70% lean ground beef",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "1 lb of 70% lean ground beef",
+      "t": 113.96
+    },
+    {
+      "group": "Bolognese",
+      "ingredient": "garlic",
+      "text": "3 cloves garlic, finely chopped",
+      "quantity": 3,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "three cloves of finely chopped",
+      "preparation": "finely chopped",
+      "t": 127.52
+    },
+    {
+      "group": "Bolognese",
+      "ingredient": "tomato-paste",
+      "text": "1/4 cup tomato paste",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "quarter cup of a nice tomato paste",
+      "t": 148.88
+    },
+    {
+      "group": "Bolognese",
+      "ingredient": "tomatoes-crushed",
+      "text": "1 (28 oz) can crushed tomatoes",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "28 oz ... can of crushed tomato",
+      "t": 166.08
+    },
+    {
+      "group": "Bolognese",
+      "ingredient": "water",
+      "text": "1/2 cup water, only if the sauce is too thick",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "you can add like a half cup of water",
+      "in_nutrition": false,
+      "excluded_reason": "optional (only if the sauce is too thick); not clear he adds it",
+      "t": 170.56
+    },
+    {
+      "group": "Bolognese",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, to season the sauce",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "such a salt such a pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "'Season it and taste' with no amount (written recipe: to taste); 1 tsp (3 g) is our estimate.",
+      "t": 173.48
+    },
+    {
+      "group": "Bolognese",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "such a salt such a pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 173.48
+    },
+    {
+      "group": "Bolognese",
+      "ingredient": "basil-fresh",
+      "text": "1 cup fresh basil, stems and all, steeped and removed",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup of fresh basil stems and all",
+      "in_nutrition": false,
+      "excluded_reason": "steeped in the sauce for 10 minutes and removed",
+      "t": 204.12
+    },
+    {
+      "group": "Béchamel",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 cup unsalted butter",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half a cup of unsalted butter",
+      "t": 226.88
+    },
+    {
+      "group": "Béchamel",
+      "ingredient": "flour-all-purpose",
+      "text": "1/2 cup all-purpose flour",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a 1/2 cup of all purpose flour",
+      "t": 253.56
+    },
+    {
+      "group": "Béchamel",
+      "ingredient": "white-pepper",
+      "text": "1/2 tsp ground white pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a 1/2 tsp of white pepper",
+      "t": 268.6
+    },
+    {
+      "group": "Béchamel",
+      "ingredient": "kosher-salt",
+      "text": "2 1/2 tsp kosher salt",
+      "quantity": "2 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 and 1/2 tsps of kosher salt",
+      "t": 271.6
+    },
+    {
+      "group": "Béchamel",
+      "ingredient": "nutmeg",
+      "text": "A little freshly grated nutmeg (1/4 tsp)",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "little touch of freshly grated nutmeg",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/lasagna-bolognese",
+      "amount_note": "Video: 'a little touch'; written recipe: 1/4 tsp.",
+      "t": 273.68
+    },
+    {
+      "group": "Béchamel",
+      "ingredient": "milk-whole",
+      "text": "3 1/2 cups whole milk, warmed",
+      "quantity": "3 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3 and 1/2 cups of whole milk",
+      "t": 240.76
+    },
+    {
+      "group": "Béchamel",
+      "ingredient": "heavy-cream",
+      "text": "1/2 cup heavy whipping cream, warmed",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/2 ... a cup of heavy whipping cream",
+      "t": 240.76,
+      "qualifier": "fluid"
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "pasta-dry",
+      "text": "16 regular (boil) lasagna sheets",
+      "quantity": 352,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "16 ... sheets of lasagna",
+      "amount_source": "our_estimate",
+      "amount_note": "16 sheets stated; no weight in the video or the written recipe. 22 g per dry sheet is our estimate (a 1 lb box of standard lasagna holds about 20-21 sheets): 16 x 22 g = 352 g.",
+      "t": 332.68
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "kosher-salt",
+      "text": "Salt for the pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "heavily salted boiling water",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water (house rule)",
+      "t": 337.24
+    },
+    {
+      "group": "Cheese mixture",
+      "ingredient": "mozzarella",
+      "text": "1/2 lb part-skim mozzarella, grated",
+      "quantity": "1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "half a pound of skim mozzarella",
+      "qualifier": "grated",
+      "t": 389.48
+    },
+    {
+      "group": "Cheese mixture",
+      "ingredient": "mozzarella-whole-milk",
+      "text": "3/4 lb whole-milk mozzarella, grated",
+      "quantity": "3/4",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "3/4 of a pound of whole milk mozzarella",
+      "qualifier": "grated",
+      "t": 392.16
+    },
+    {
+      "group": "Cheese mixture",
+      "ingredient": "parmigiano-reggiano",
+      "text": "1/2 lb Parmigiano Reggiano, finely grated",
+      "quantity": "1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "a half pound of finely grated parmigiano reggiano",
+      "t": 394.919
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parmigiano-reggiano",
+      "text": "Freshly grated Parmigiano Reggiano, a generous shower to finish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "shower it with a ton of freshly grated",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, no amount in the video or the written recipe",
+      "t": 479.32
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parsley",
+      "text": "1/2 cup finely chopped parsley, to finish",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "finely chopped fresh parsley",
+      "preparation": "finely chopped",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/lasagna-bolognese",
+      "amount_note": "No amount in the video; the written recipe gives 1/2 cup (~15 g).",
+      "t": 483.48
+    },
+    {
+      "group": "To finish",
+      "ingredient": "basil-fresh",
+      "text": "1/2 cup finely chopped basil, to finish",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "finely chopped basil",
+      "preparation": "finely chopped",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/lasagna-bolognese",
+      "amount_note": "No amount in the video; the written recipe gives 1/2 cup (~15 g).",
+      "t": 485.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 47,
+      "text": "Break the Italian sausage into small pieces in a hot 6-7 quart pot over medium heat, sear 2-3 minutes until browned, then mash it fine with a potato masher and cook through. Tip it out with its fat."
+    },
+    {
+      "t": 101,
+      "text": "Brown and crumble the ground beef the same way, in its own batch so the pot isn't crowded."
+    },
+    {
+      "t": 118,
+      "text": "Return the sausage and its juices to the pot, lower to medium-low and cook the garlic gently for about a minute until fragrant, without letting it color."
+    },
+    {
+      "t": 147,
+      "text": "Raise to medium, stir in the tomato paste and cook about 30 seconds until it starts to stick, then add the crushed tomatoes (and a little water if it is very thick). Season with salt and pepper."
+    },
+    {
+      "t": 177,
+      "text": "Simmer gently about 10 minutes until thick enough to hold together. Turn off the heat, stir in the basil, steep 10 minutes, then remove the basil."
+    },
+    {
+      "t": 226,
+      "text": "Béchamel: melt the butter in a saucepan over medium and warm the milk and cream together. Whisk the flour into the butter and cook 1-2 minutes."
+    },
+    {
+      "t": 267,
+      "text": "Whisk in the white pepper, salt and nutmeg, then add the warm milk mixture a little at a time, letting it thicken between additions. Cook about 5 minutes, stirring, until it clings to the spoon."
+    },
+    {
+      "t": 332,
+      "text": "Par-cook the 16 lasagna sheets in batches in very salty boiling water for 2-3 minutes, just until pliable but still firm; shock in cold water if needed and set aside."
+    },
+    {
+      "t": 386,
+      "text": "Mix the two mozzarellas and the Parmigiano together."
+    },
+    {
+      "t": 404,
+      "text": "In a 9 x 13 inch dish, spread a thin layer of bolognese, then layer noodles, about 3/4 cup béchamel, cheese mixture and dots of bolognese. Repeat to make five layers."
+    },
+    {
+      "t": 445,
+      "text": "Tent loosely with foil and bake at 350°F for about 20 minutes, then uncover, raise the oven to 400°F and bake 25-30 minutes more until golden and crisp."
+    },
+    {
+      "t": 467,
+      "text": "Rest 15-20 minutes, then finish with grated Parmigiano, parsley and basil, and cut into squares."
+    }
+  ]
+}

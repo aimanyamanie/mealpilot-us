@@ -1,0 +1,97 @@
+{
+  "slug": "pickled-watermelon-rind-joshua-weissman",
+  "market": "US",
+  "title": "Quick-Pickled Watermelon Rind",
+  "summary": "Peeled white watermelon rind cut into fingers or cubes and covered with a hot sweet-and-sour cider vinegar brine, giving a crunchy pickle from scraps you would usually throw away.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/cf6pU9azV_g.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 15,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 5,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Watermelon rind hack' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). No written recipe was found on joshuaweissman.com (searched the site for pickled watermelon rind). The captions are auto-generated. The brine amounts are stated; the rind amount is not. Rind: our estimate is 1 lb (454 g) of peeled white rind, about what one medium watermelon leaves and a reasonable fill for the roughly 3 cups of brine. Servings (estimated, house rule 14): 454 g gives 15 servings of about 30 g, the FDA reference amount for pickles. Times are our estimate (about 15 minutes to trim, peel and cut; about 5 minutes to bring the brine to a boil); cooling to room temperature takes longer and is not counted. Exclusion: the brine (sugar, cider vinegar, water) is poured off and is not counted, as instructed; the rind does absorb some sugar and acid, so sugar is likely understated. The 'spices' he adds to the brine are unnamed and unmeasured, sit in the brine that is poured off, and are not entered as a line. Proxy: USDA has no watermelon rind record; the new slug watermelon-rind proposes USDA peeled raw cucumber (pale, low-sugar, mostly water), since watermelon flesh would overstate the sugar (see new_h16.csv).",
+  "ingredients": [
+    {
+      "group": "Rind",
+      "ingredient": "watermelon-rind",
+      "text": "White rind from a watermelon, red flesh trimmed off and green skin peeled, cut into fingers or dice",
+      "quantity": 1,
+      "unit": "lb",
+      "preparation": "red flesh removed, green skin peeled, cut into fingers or diced",
+      "basis": "estimated",
+      "evidence": "every time you cut a watermelon",
+      "amount_source": "our_estimate",
+      "amount_note": "Amount not stated; 1 lb peeled rind is our estimate (about one medium watermelon's worth, enough to fill a jar for about 3 cups of brine).",
+      "t": 0.0
+    },
+    {
+      "group": "Pickling liquid (poured off)",
+      "ingredient": "sugar",
+      "text": "1 cup sugar",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 cup of sugar",
+      "in_nutrition": false,
+      "excluded_reason": "pickling liquid, poured off and not eaten",
+      "t": 12.64
+    },
+    {
+      "group": "Pickling liquid (poured off)",
+      "ingredient": "apple-cider-vinegar",
+      "text": "1 1/2 cups apple cider vinegar",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 and 1/2 cups of apple cider vinegar",
+      "in_nutrition": false,
+      "excluded_reason": "pickling liquid, poured off and not eaten",
+      "t": 12.64
+    },
+    {
+      "group": "Pickling liquid (poured off)",
+      "ingredient": "water",
+      "text": "3/4 cup water",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3/4 cup of water",
+      "in_nutrition": false,
+      "excluded_reason": "pickling liquid, poured off and not eaten",
+      "t": 16.08
+    }
+  ],
+  "steps": [
+    {
+      "t": 3,
+      "text": "Trim any red flesh off the watermelon rind and peel away the green skin with a vegetable peeler."
+    },
+    {
+      "t": 8,
+      "text": "Cut the white rind into fingers or small cubes and pack it into a heatproof jar."
+    },
+    {
+      "t": 11,
+      "text": "In a pot, combine the sugar, apple cider vinegar and water with whatever pickling spices you like, and bring it to a boil."
+    },
+    {
+      "t": 18,
+      "text": "Pour the hot brine over the rind to cover, and let it cool to room temperature. The rind becomes a crunchy sweet-sour pickle; keep it in the fridge."
+    }
+  ]
+}

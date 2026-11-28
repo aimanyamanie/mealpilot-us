@@ -1,0 +1,79 @@
+{
+  "slug": "homemade-butter-joshua-weissman",
+  "market": "US",
+  "title": "Homemade Butter from Heavy Cream",
+  "summary": "Heavy cream whipped past the whipped-cream stage until it breaks into butter and buttermilk; the butter is squeezed, rinsed in ice water until clean, rolled into a log and chilled.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/JGHMf7DvaEY.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 28,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 0,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Proper Homemade Butter' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). No written recipe for homemade butter was found on joshuaweissman.com. The captions are auto-generated. He gives no cream amount; we assume one 1-quart (4-cup) carton of heavy cream (our estimate). The recipe's yield is the butter only: the buttermilk is drained off and saved for something else, and the rinse water is discarded, so neither is counted. To count only what ends up in the butter, the cream line is excluded and one butter line carries the estimated yield (judgment call, same approach as a strained stock). Yield arithmetic (our estimate): 4 cups heavy cream x 238 g = 952 g; at about 36.5% fat (USDA heavy whipping cream) that is about 347 g fat; assuming about 95% of the fat is recovered as butter, about 330 g fat; at about 81% fat (USDA unsalted butter) that is about 407 g, rounded to 400 g. Hand-rinsed homemade butter may hold a little more water than commercial butter, so it may be slightly lower in fat per gram than the USDA record. Servings (estimated, house rule 14): 400 g is about 28 Tbsp (14.2 g each), so 28 servings of 1 Tbsp, the FDA reference amount for butter. Times (estimated): 5-8 minutes of whisking as stated, plus squeezing and rinsing, about 15 minutes hands-on; chilling until sliceable is extra and not counted. The toast and flaky salt at the end are a serving suggestion and not part of the recipe.",
+  "ingredients": [
+    {
+      "group": "Butter",
+      "ingredient": "heavy-cream",
+      "text": "4 cups (1 quart) heavy cream",
+      "quantity": 4,
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "one ingredient, heavy cream",
+      "amount_source": "our_estimate",
+      "amount_note": "Amount not stated; one 1-quart carton is our estimate. Excluded from nutrition: the butter it yields is counted on the next line and the buttermilk is drained off.",
+      "in_nutrition": false,
+      "excluded_reason": "churned into butter (counted on the butter line); buttermilk drained off",
+      "t": 1.6,
+      "qualifier": "fluid"
+    },
+    {
+      "group": "Butter",
+      "ingredient": "butter-unsalted",
+      "text": "Butter churned from the cream (our yield estimate)",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "that's the butter",
+      "amount_source": "our_estimate",
+      "amount_note": "Yield from 4 cups heavy cream: 952 g x ~36.5% fat = ~347 g fat; x ~95% recovered = ~330 g fat; / ~81% fat in butter = ~407 g, rounded to 400 g.",
+      "t": 17.96
+    }
+  ],
+  "steps": [
+    {
+      "t": 1,
+      "text": "Pour the heavy cream into a stand mixer fitted with the whisk and whisk on high."
+    },
+    {
+      "t": 6,
+      "text": "Keep whisking for about 5-8 minutes. It will pass through whipped cream and then suddenly break into yellow butter solids and thin buttermilk. (A food processor, or shaking it in a jar for a long time, also works.)"
+    },
+    {
+      "t": 22,
+      "text": "Pour off the buttermilk and save it for another use. Squeeze the butter hard to press out as much liquid as you can."
+    },
+    {
+      "t": 27,
+      "text": "Rinse the butter in ice water and squeeze again; repeat until the water runs clear and the butter is firm and clean."
+    },
+    {
+      "t": 30,
+      "text": "Roll the butter into a log, wrap it tightly in plastic wrap, and refrigerate until firm enough to slice."
+    }
+  ]
+}

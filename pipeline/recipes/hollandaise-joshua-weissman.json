@@ -1,0 +1,110 @@
+{
+  "slug": "hollandaise-joshua-weissman",
+  "market": "US",
+  "title": "Classic Whisked Hollandaise",
+  "summary": "Hollandaise made the traditional way over a bain-marie: egg yolks whisked with lemon, water and salt until thick and doubled, then emulsified with cold butter added in batches.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/FSFTqzmuzy8.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Sauces Everyone Needs to Know' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this video: https://www.joshuaweissman.com/recipes/homemade-hollandaise-recipe (serves 4, prep 5 min, cook 10 min; one page for the classic and blender hollandaise and the béarnaise). Classic bain-marie version; see hollandaise-joshua-weissman-blender and bearnaise-joshua-weissman. Times are left null because the page's times cover all three. The video states every amount and matches the page (unsalted butter, 3/4 cup = 168 g). Salt: 'a generous pinch' counted as 1 pinch of kosher salt (the page names kosher salt); more salt and extra lemon to taste at the end are not counted. Servings: our estimate of 8 uses of 2 Tbsp (rule 14), from about 1 cup; the page's 4 is not used.",
+  "ingredients": [
+    {
+      "group": "Hollandaise",
+      "ingredient": "egg-yolk",
+      "text": "3 egg yolks, preferably room temperature",
+      "quantity": 3,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "three ... egg yolks, preferably",
+      "t": 867.44
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "kosher-salt",
+      "text": "A generous pinch of kosher salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "a generous pinch of salt",
+      "t": 868.88
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "water",
+      "text": "1 tsp water",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 tsp of water",
+      "t": 870.72
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "lemon-juice",
+      "text": "1 Tbsp lemon juice",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of lemon juice",
+      "t": 872.839
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "butter-unsalted",
+      "text": "3/4 cup unsalted butter, in 2-3 batches",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "of a cup of unsalted butter",
+      "t": 889.079
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "kosher-salt",
+      "text": "More salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a touch more salt to taste",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 900.76
+    }
+  ],
+  "steps": [
+    {
+      "t": 855,
+      "text": "Make a bain-marie: bring about an inch of water to a gentle simmer over medium-low and set a stainless or glass bowl snugly on top, not touching the water."
+    },
+    {
+      "t": 867,
+      "text": "Add the egg yolks, salt, water and lemon juice to the bowl. Whisk hard until pale and slightly frothy, then keep whisking until the yolks thicken and double in volume and leave a ribbon trail, a few minutes."
+    },
+    {
+      "t": 885,
+      "text": "Add the butter in 2-3 batches, letting each one blend in before the next, until the emulsion is thick and smooth."
+    },
+    {
+      "t": 900,
+      "text": "Adjust with salt and a little more lemon juice if you like. Keep warm, ideally in a thermos."
+    }
+  ]
+}

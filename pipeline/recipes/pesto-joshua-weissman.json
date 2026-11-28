@@ -1,0 +1,108 @@
+{
+  "slug": "pesto-joshua-weissman",
+  "market": "US",
+  "title": "Food Processor Basil Pesto",
+  "summary": "A basic basil pesto pulsed in a food processor with pine nuts, Parmigiano-Reggiano and garlic, then streamed with extra-virgin olive oil.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/FSFTqzmuzy8.json"
+  },
+  "cuisine": "Italian",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 16,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 5,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Sauces Everyone Needs to Know' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this video: https://www.joshuaweissman.com/recipes/homemade-pesto-recipe (serves 4, prep 10 min, cook 5 min). The video states every amount and matches the page. The page also weighs them: basil 2 cups = 100 g, pine nuts 3/4 cup = 75 g (toasted), Parmigiano 1 cup = 90 g. We keep the video's cup measures; note that USDA cup weights differ (a loose cup of basil leaves is far lighter than 50 g; 3/4 cup pine nuts by USDA is about 100 g, heavier than the page's 75 g), so the lead may prefer the page's grams. Salt: 'a generous pinch' counted as 1 pinch of kosher salt (the page names kosher salt). Servings: our estimate of 16 uses of 2 Tbsp (rule 14), from about 2 cups; the page's 4 is not used.",
+  "ingredients": [
+    {
+      "group": "Pesto",
+      "ingredient": "basil-fresh",
+      "text": "2 cups fresh basil leaves",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "2 cups of fresh basil",
+      "amount_note": "The written recipe weighs this at 100 g.",
+      "t": 1226.32
+    },
+    {
+      "group": "Pesto",
+      "ingredient": "pine-nuts",
+      "text": "3/4 cup pine nuts, toasted",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3/4 of a cup of pine nuts",
+      "amount_note": "The written recipe weighs this at 75 g (toasted).",
+      "t": 1228.8
+    },
+    {
+      "group": "Pesto",
+      "ingredient": "parmigiano-reggiano",
+      "text": "About 1 cup freshly grated Parmigiano-Reggiano",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "cup of fresh grated parmigiano-reggiano",
+      "qualifier": "grated",
+      "amount_note": "The written recipe weighs this at 90 g.",
+      "t": 1231.08
+    },
+    {
+      "group": "Pesto",
+      "ingredient": "garlic",
+      "text": "3 cloves garlic",
+      "quantity": 3,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "three ... cloves of garlic",
+      "t": 1238.36
+    },
+    {
+      "group": "Pesto",
+      "ingredient": "kosher-salt",
+      "text": "A generous pinch of kosher salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "a generous pinch of salt",
+      "t": 1246.68
+    },
+    {
+      "group": "Pesto",
+      "ingredient": "olive-oil",
+      "text": "1 cup extra-virgin olive oil",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a cup of ... extra virgin olive oil",
+      "t": 1252.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 1226,
+      "text": "Put the basil, pine nuts and Parmigiano in a food processor and pulse a few times."
+    },
+    {
+      "t": 1238,
+      "text": "Add the garlic and keep pulsing until it is a coarse crumble, then add a generous pinch of salt."
+    },
+    {
+      "t": 1250,
+      "text": "With the machine pulsing, pour in the olive oil until it comes together as pesto. (A knife or a mortar and pestle works too, with a different texture.)"
+    }
+  ]
+}

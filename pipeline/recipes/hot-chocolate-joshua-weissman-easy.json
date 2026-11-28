@@ -1,0 +1,250 @@
+{
+  "slug": "hot-chocolate-joshua-weissman-easy",
+  "market": "US",
+  "title": "Easy Homemade Hot Cocoa Mix",
+  "summary": "A make-ahead dry mix of cocoa, powdered sugar, brown sugar and salt, whisked into hot milk at 1/4 cup per cup and topped with homemade mini marshmallows.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/kzBOTkQRp0A.json"
+  },
+  "cuisine": "American",
+  "course": "drink",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 9,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Hot Chocolate Ever (2 Ways)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://www.joshuaweissman.com/recipes/the-best-hot-chocolate-ever-recipe-2-ways (one page for both ways plus toppings: serves 4, prep 15 min, cook 30 min). Way 1 of 2 (the easy cocoa-powder version); way 2 is hot-chocolate-joshua-weissman-ultimate. Servings: the dry mix (1 cup cocoa + 1 cup powdered sugar + 1/4 cup brown sugar + salt, about 2 1/4 cups) makes about 9 drinks at his stated ratio of 1/4 cup mix per 1 cup hot milk, so 9 servings (estimated); the page's 4 servings covers the whole page and is not split by way. Milk: 9 cups is our estimate from that ratio (the amount per drink, 1 cup, is stated). Times are left null: the page's 15 + 30 min cover both ways and the toppings together; the drink itself takes a few minutes once the mix is made. Toppings: he tops this version with homemade mini marshmallows; the marshmallow lines are listed so the recipe can be made, but not counted, because they are a large batch with no amount per cup (garnish with no amount, house rule 8). The marshmallows also need 4 hours to overnight to set. The 1:1 potato starch and powdered sugar dusting has no amount and is excluded. Cinnamon and cayenne are mentioned as optional add-ins but not added (house rule 11). Marshmallow salt follows the page (kosher salt).",
+  "ingredients": [
+    {
+      "group": "Homemade mini marshmallows (topping, not counted)",
+      "ingredient": "water",
+      "text": "1/2 cup water, for blooming the gelatin",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half2 cup of water",
+      "in_nutrition": false,
+      "excluded_reason": "marshmallow topping: large batch, amount per cup not stated (garnish, house rule 8)",
+      "t": 126.399
+    },
+    {
+      "group": "Homemade mini marshmallows (topping, not counted)",
+      "ingredient": "gelatin",
+      "text": "3 envelopes unflavored powdered gelatin",
+      "quantity": 3,
+      "unit": "package",
+      "basis": "stated",
+      "evidence": "three packets of unflavored powdered gelatin",
+      "amount_note": "Page: 3 envelopes (22 g).",
+      "in_nutrition": false,
+      "excluded_reason": "marshmallow topping: large batch, amount per cup not stated (garnish, house rule 8)",
+      "t": 130.959
+    },
+    {
+      "group": "Homemade mini marshmallows (topping, not counted)",
+      "ingredient": "sugar",
+      "text": "1 1/2 cups granulated sugar",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 and 1/2 cups of sugar",
+      "in_nutrition": false,
+      "excluded_reason": "marshmallow topping: large batch, amount per cup not stated (garnish, house rule 8)",
+      "t": 141.68
+    },
+    {
+      "group": "Homemade mini marshmallows (topping, not counted)",
+      "ingredient": "corn-syrup-light",
+      "text": "1 1/4 cups (385 g) light corn syrup",
+      "quantity": 385,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 and 1/4 cup or 385 gram of light corn syrup",
+      "in_nutrition": false,
+      "excluded_reason": "marshmallow topping: large batch, amount per cup not stated (garnish, house rule 8)",
+      "t": 145.2
+    },
+    {
+      "group": "Homemade mini marshmallows (topping, not counted)",
+      "ingredient": "water",
+      "text": "1/2 cup water, for the syrup",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a/2 cup of water",
+      "in_nutrition": false,
+      "excluded_reason": "marshmallow topping: large batch, amount per cup not stated (garnish, house rule 8)",
+      "t": 150.72
+    },
+    {
+      "group": "Homemade mini marshmallows (topping, not counted)",
+      "ingredient": "kosher-salt",
+      "text": "1 small pinch kosher salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "tiny little pinch of salt",
+      "in_nutrition": false,
+      "excluded_reason": "marshmallow topping: large batch, amount per cup not stated (garnish, house rule 8)",
+      "t": 161.36
+    },
+    {
+      "group": "Homemade mini marshmallows (topping, not counted)",
+      "ingredient": "vanilla-extract",
+      "text": "2 tsp vanilla extract",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 tsp of vanilla extract",
+      "in_nutrition": false,
+      "excluded_reason": "marshmallow topping: large batch, amount per cup not stated (garnish, house rule 8)",
+      "t": 208.0
+    },
+    {
+      "group": "Homemade mini marshmallows (topping, not counted)",
+      "ingredient": "potato-starch",
+      "text": "Potato starch, mixed 1:1 with powdered sugar, for dusting",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "one to one potato starch and powdered sugar",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 222.879
+    },
+    {
+      "group": "Homemade mini marshmallows (topping, not counted)",
+      "ingredient": "powdered-sugar",
+      "text": "Powdered sugar, mixed 1:1 with potato starch, for dusting",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "one to one potato starch and powdered sugar",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 222.879
+    },
+    {
+      "group": "Cocoa mix",
+      "ingredient": "cocoa-powder",
+      "text": "1 cup unsweetened cocoa powder",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup of your finest cocoa powder",
+      "t": 297.199
+    },
+    {
+      "group": "Cocoa mix",
+      "ingredient": "powdered-sugar",
+      "text": "1 cup powdered sugar",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 cup of powdered sugar",
+      "t": 299.919
+    },
+    {
+      "group": "Cocoa mix",
+      "ingredient": "brown-sugar",
+      "text": "1/4 cup light brown sugar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of light brown sugar",
+      "t": 299.919,
+      "qualifier": "packed"
+    },
+    {
+      "group": "Cocoa mix",
+      "ingredient": "salt",
+      "text": "1/2 tsp fine sea salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a/2 teaspoon of fine sea salt",
+      "t": 302.479
+    },
+    {
+      "group": "Cocoa mix",
+      "ingredient": "cinnamon",
+      "text": "Cinnamon, optional",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "you can add cinnamon",
+      "optional": true,
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 310.16
+    },
+    {
+      "group": "Cocoa mix",
+      "ingredient": "cayenne",
+      "text": "Cayenne, optional",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "you can add cayenne",
+      "optional": true,
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 312.08
+    },
+    {
+      "group": "To serve",
+      "ingredient": "milk-whole",
+      "text": "Whole milk, hot: 1 cup per 1/4 cup of mix (about 9 cups for the whole batch of mix)",
+      "quantity": 9,
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "1/4 cup of mix for every cup of hot milk",
+      "amount_source": "our_estimate",
+      "amount_note": "Ratio stated: 1/4 cup mix per 1 cup milk. The mix is about 2 1/4 cups (1 + 1 + 1/4 cup plus salt), so about 9 drinks x 1 cup = 9 cups milk (our estimate of the batch volume).",
+      "t": 326.96
+    }
+  ],
+  "steps": [
+    {
+      "t": 126,
+      "text": "Marshmallows (optional; make ahead): pour 1/2 cup water into a stand mixer bowl and sprinkle the gelatin over the top. Leave it to hydrate without stirring."
+    },
+    {
+      "t": 142,
+      "text": "Stir the sugar, corn syrup and the other 1/2 cup water together in a small pot until no dry sugar sits at the bottom. Add a small pinch of salt, bring to a boil over medium heat and cook to 240°F, then take it off the heat."
+    },
+    {
+      "t": 180,
+      "text": "With the whisk running on low, pour the hot syrup slowly down the side of the bowl, raising the speed to medium and then high as the gelatin melts. Whip a few minutes more until thick, white and holding a soft peak, then beat in the vanilla on medium."
+    },
+    {
+      "t": 212,
+      "text": "Spray a baking sheet, lay parchment on it, spray the parchment and dust it generously with the starch and powdered sugar mix. Pipe long lines of marshmallow across the sheet, dust the tops, and leave at room temperature at least 4 hours, ideally overnight."
+    },
+    {
+      "t": 270,
+      "text": "Roll the logs in the dusting to coat the sides, cut into 1/2-inch pieces with a dusted knife, and toss them in the starch mix so they don't stick."
+    },
+    {
+      "t": 297,
+      "text": "Cocoa mix: whisk the cocoa, powdered sugar, brown sugar and salt together until evenly blended. Store it airtight, such as in a mason jar."
+    },
+    {
+      "t": 327,
+      "text": "To serve, gently stir 1/4 cup of mix into each cup of hot milk until dissolved. Top with marshmallows."
+    }
+  ]
+}

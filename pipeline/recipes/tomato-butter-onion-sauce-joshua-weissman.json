@@ -1,0 +1,112 @@
+{
+  "slug": "tomato-butter-onion-sauce-joshua-weissman",
+  "market": "US",
+  "title": "Tomato Sauce with Butter and Onion",
+  "summary": "Marcella Hazan's classic: canned San Marzano tomatoes simmered slowly with butter and a halved onion, crushed as they cook, with the onion removed before serving.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/FSFTqzmuzy8.json"
+  },
+  "cuisine": "Italian",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 55,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Sauces Everyone Needs to Know' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this video: https://www.joshuaweissman.com/recipes/tomato-sauce-recipe (serves 4, prep 5 min, cook 55 min; the page holds both the raw and this cooked version, and since the raw sauce is not cooked we read the 55 min as this sauce's time, which also fits his 45-minute simmer plus heating). He credits the recipe to Marcella Hazan. Servings: our estimate of 4 pasta portions of roughly 2/3 cup (rule 14), from about 2 1/2-3 cups after simmering; it matches the page's 4. The onion is cooked in the sauce and discarded, so it is not counted. The cup of water that rinses the can is counted (it has no nutrients and mostly cooks off). Salt: 'a pinch' counted as 1 pinch of kosher salt (the page names kosher salt); more to taste at the end is not counted. The butter is unsalted on the page; the video says 'butter'.",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "tomatoes-canned-whole",
+      "text": "1 can (28 oz) peeled San Marzano tomatoes, with juice",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "peeled san marzano ... tomatoes, a 28-oz can",
+      "t": 552.04
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "butter-unsalted",
+      "text": "5 Tbsp unsalted butter",
+      "quantity": 5,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "5 tbsp of butter",
+      "t": 557.92
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "onion",
+      "text": "1 large onion, halved, root left on (removed before serving)",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one large onion split in half",
+      "in_nutrition": false,
+      "excluded_reason": "discarded before serving",
+      "t": 560.72
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "A pinch of kosher salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "add a pinch of",
+      "t": 565.8
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "water",
+      "text": "About 1 cup water, swirled in the can",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "around a cup of",
+      "t": 567.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "More kosher salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "season it to taste of salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 595.2
+    }
+  ],
+  "steps": [
+    {
+      "t": 554,
+      "text": "Put the tomatoes in a pot with the butter and the onion halves, root still on. Set over medium heat and add a pinch of salt."
+    },
+    {
+      "t": 567,
+      "text": "Swirl about a cup of water around the empty can to loosen what is left and pour it in. Stir."
+    },
+    {
+      "t": 575,
+      "text": "Bring to a boil, then lower to medium-low or low and simmer uncovered about 45 minutes, stirring now and then and crushing the tomatoes with the back of the spoon, until as thick as you like."
+    },
+    {
+      "t": 595,
+      "text": "Season with salt to taste, take out and discard the onion, and toss with pasta."
+    }
+  ]
+}

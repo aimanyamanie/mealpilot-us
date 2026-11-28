@@ -1,0 +1,100 @@
+{
+  "slug": "mayonnaise-joshua-weissman",
+  "market": "US",
+  "title": "Immersion-Blender Mayonnaise",
+  "summary": "A thick, stable homemade mayonnaise of egg yolks, Dijon, lemon juice and water, force-emulsified with neutral oil using an immersion blender.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/FSFTqzmuzy8.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 9,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Sauces Everyone Needs to Know' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this video: https://www.joshuaweissman.com/recipes/homemade-mayonnaise-recipe (serves 8, prep 5 min, cook 5 min; one page for both the immersion-blender and by-hand versions). Immersion-blender version; the by-hand version is mayonnaise-joshua-weissman-by-hand. The video states every amount and matches the page. Times are left null because the page's times cover both versions together. Servings: our estimate of 9 uses of 2 Tbsp (rule 14), from about 1 1/8 cups; the page's 8 is close. Oil: he says only 'oil'; the page says neutral oil, entered as canola-oil. Salt: 'a little pinch' counted as 1 pinch of kosher salt (the page names kosher salt). He says any smooth mustard works and uses Dijon.",
+  "ingredients": [
+    {
+      "group": "Mayonnaise",
+      "ingredient": "egg-yolk",
+      "text": "2 egg yolks",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "simple. two egg yolks",
+      "t": 81.72
+    },
+    {
+      "group": "Mayonnaise",
+      "ingredient": "dijon-mustard",
+      "text": "1 Tbsp Dijon mustard",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "i like to use dijon mustard ... we've got 1 tbsp going in",
+      "t": 96.6
+    },
+    {
+      "group": "Mayonnaise",
+      "ingredient": "lemon-juice",
+      "text": "1 Tbsp lemon juice",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of lemon juice",
+      "t": 102.08
+    },
+    {
+      "group": "Mayonnaise",
+      "ingredient": "water",
+      "text": "1 Tbsp water",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tbsp of water",
+      "t": 110.04
+    },
+    {
+      "group": "Mayonnaise",
+      "ingredient": "canola-oil",
+      "text": "3/4 cup neutral oil",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3/4 of a cup of oil",
+      "t": 116.76
+    },
+    {
+      "group": "Mayonnaise",
+      "ingredient": "kosher-salt",
+      "text": "A little pinch of kosher salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "a little pinch of",
+      "t": 135.08
+    }
+  ],
+  "steps": [
+    {
+      "t": 81,
+      "text": "Put the egg yolks, Dijon, lemon juice and water in a tall jar, pour the oil on top and add a pinch of salt (salt dissolves better before emulsifying)."
+    },
+    {
+      "t": 140,
+      "text": "Set an immersion blender at the bottom of the jar and run it, slowly drawing it upward (and back down a few times) until the whole thing is thick, creamy and white."
+    }
+  ]
+}

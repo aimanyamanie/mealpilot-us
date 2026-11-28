@@ -1,0 +1,182 @@
+{
+  "slug": "lazy-pasta-joshua-weissman-aglio-e-olio",
+  "market": "US",
+  "title": "Lazy Spaghetti Aglio e Olio",
+  "summary": "Spaghetti tossed in olive oil gently poached with sliced garlic, toasted chili flakes, pasta water and plenty of finely chopped parsley.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/7TIrZDzLnAQ.json"
+  },
+  "cuisine": "Italian",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Lazy Pasta Recipes (15 mins)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this pasta: https://joshuaweissman.com/recipes/quick-easy-aglio-e-olio-recipe (it links this video; serves 4, prep 5 min, cook 10 min). Recipe 1 of 3 in the video (aglio e olio); the gochujang vodka rigatoni and the pesto farfalle are separate files. Servings and times are from the written recipe. The video states the pasta, garlic, oil, chili flakes, parsley and pasta water. Ranges: olive oil 1/3 cup, 'up to a half cup' if you like (1/3 cup is what he uses); chili flakes 1 tsp to 1 Tbsp, the low end counted. Our estimates: kosher salt 1/2 tsp in the garlic oil (two 'touches') and 1 tsp to finish (he says the key is salting well at the end). Not counted: salt in the pasta water (house rule 4); the optional flaky salt and Parmesan at serving. The 2 Tbsp of pasta water is counted as water.",
+  "ingredients": [
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "1 lb spaghetti",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "1 lb of spaghetti",
+      "t": 148.0
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "kosher-salt",
+      "text": "Salt for the pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "generous amount of salt",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water (house rule)",
+      "t": 159.04
+    },
+    {
+      "group": "Garlic oil",
+      "ingredient": "garlic",
+      "text": "7 garlic cloves, thinly sliced",
+      "quantity": 7,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "seven garlic cloves",
+      "preparation": "thinly sliced",
+      "t": 56.28
+    },
+    {
+      "group": "Garlic oil",
+      "ingredient": "olive-oil",
+      "text": "1/3 cup extra-virgin olive oil (up to 1/2 cup)",
+      "quantity": "1/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "third cup of extra virgin olive oil",
+      "t": 190.8
+    },
+    {
+      "group": "Garlic oil",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, a touch in the oil and a touch more off the heat",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "i'm also going to add a touch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Two 'touches' of salt with no amount; 1/2 tsp (1.5 g) in total is our estimate.",
+      "t": 208.84
+    },
+    {
+      "group": "Garlic oil",
+      "ingredient": "chili-flakes",
+      "text": "1 tsp red pepper flakes (up to 1 Tbsp)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "about a teaspoon up to a tablespoon of dried chili flake",
+      "amount_note": "Range stated (1 tsp to 1 Tbsp, also in the written recipe); the low end is counted.",
+      "t": 262.52
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "water",
+      "text": "2 Tbsp pasta cooking water",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "couple tablespoons pasta water",
+      "t": 296.28
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "parsley",
+      "text": "1/2 cup finely chopped flat-leaf parsley",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about a half cup of finely chopped parsley",
+      "preparation": "finely chopped",
+      "t": 140.52
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt to finish, tasting as you go",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season with a ... touch more salt to taste",
+      "amount_source": "our_estimate",
+      "amount_note": "He salts the tossed pasta, tastes and adds more ('mine needed more salt'); no amount. 1 tsp (3 g) is our estimate.",
+      "t": 287.8
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "salt",
+      "text": "Flaky salt, to top (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "top with a little flaky salt",
+      "in_nutrition": false,
+      "excluded_reason": "optional, no amount",
+      "t": 333.76
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "parmigiano-reggiano",
+      "text": "Parmesan, to serve (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "you can also add parmesan if you like",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 335.28
+    }
+  ],
+  "steps": [
+    {
+      "t": 54,
+      "text": "Thinly slice the garlic (no thicker than about 1/2 inch) and finely chop the flat-leaf parsley; you want about 1/2 cup."
+    },
+    {
+      "t": 156,
+      "text": "Cook the spaghetti in well-salted boiling water until al dente, about 8 minutes."
+    },
+    {
+      "t": 184,
+      "text": "With 4 minutes left on the pasta, warm the olive oil in a skillet over medium, add the garlic and a pinch of salt and let it poach gently, then lower to medium-low until fragrant, 30-60 seconds. Turn the heat off and add a little more salt."
+    },
+    {
+      "t": 259,
+      "text": "About a minute before the pasta is done, stir the chili flakes into the hot oil off the heat."
+    },
+    {
+      "t": 279,
+      "text": "Move the pasta straight into the pan with tongs, season, and toss until the oil clings. Add a couple tablespoons of pasta water and the parsley, toss, taste and adjust the salt."
+    },
+    {
+      "t": 331,
+      "text": "Twirl into bowls; top with flaky salt or Parmesan if you like."
+    }
+  ]
+}

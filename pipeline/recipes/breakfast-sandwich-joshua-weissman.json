@@ -1,0 +1,355 @@
+{
+  "slug": "breakfast-sandwich-joshua-weissman",
+  "market": "US",
+  "title": "Steamed Egg, Duck-Fat Hash Brown and Mortadella Breakfast Sandwich",
+  "summary": "Brioche breakfast sandwiches stacked with a silky oven-steamed egg square, a duck-fat-poached then fried hash brown, seared mortadella, American cheese and a gochujang spicy mayo.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/vjIfHr0GOrw.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Breakfast Sandwich At Home' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it links this video): https://www.joshuaweissman.com/recipes/the-best-homemade-breakfast-sandwich-recipe (serves 4, prep 25 min, cook 30 min). Servings: 4 (stated): he cuts the egg into 'four sandwiches worth', makes four hash browns and says the recipe makes four sandwiches. Times stated from the page; the hash brown pucks should chill a couple of hours (or be frozen) before frying, which is not in prep_minutes. The video states the egg, hash brown and sauce amounts. From the written recipe: potato weight 1.5 lb (captions garbled as '1 and 12 lbs'), mortadella 1/2 lb, 4 brioche buns. Our estimates: 2 Tbsp butter for the buns, 1 tsp kosher salt in the potatoes, 1/8 tsp salt in the mayo. Fat: the grated potatoes are poached in 2 cups of duck fat that is strained off and kept, then deep-fried in 2 1/2-3 quarts of oil (low end recorded). Neither pot is counted; absorbed fat is added for each step at 10% of the raw potato weight (house rule 2 for the fryer, by analogy for the poach; arithmetic on each line), 138 g in all, which may overstate since the potatoes lose peel and water first. The spicy mayo is spread on both buns and counted in full (house rule 10: a spread made for the dish). Smoked paprika is optional on the page but he adds it. Black pepper in the mayo has no amount and is not counted. Steamed egg trimmings are not subtracted. Kewpie uses USDA regular mayonnaise; duck fat stands in for the other animal fats he names; the brioche bun is a branded record.",
+  "ingredients": [
+    {
+      "group": "Steamed egg",
+      "ingredient": "egg",
+      "text": "8 large eggs",
+      "quantity": 8,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "eight total medium to large eggs",
+      "amount_note": "He says medium to large; the written recipe says 8 large eggs.",
+      "t": 80.159
+    },
+    {
+      "group": "Steamed egg",
+      "ingredient": "kosher-salt",
+      "text": "1 1/2 tsp kosher salt",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 and 1/2 teasp of salt",
+      "amount_note": "The video says salt; the written recipe says kosher salt (5 g).",
+      "t": 92.4
+    },
+    {
+      "group": "Steamed egg",
+      "ingredient": "heavy-cream",
+      "text": "1/4 cup heavy cream",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of heavy cream",
+      "t": 94.64,
+      "qualifier": "fluid"
+    },
+    {
+      "group": "Steamed egg",
+      "ingredient": "milk-whole",
+      "text": "1/4 cup whole milk",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of whole milk",
+      "t": 97.2
+    },
+    {
+      "group": "Steamed egg",
+      "ingredient": "canola-oil",
+      "text": "Cooking spray, for the 8x8 pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "cooking spray",
+      "in_nutrition": false,
+      "excluded_reason": "greasing the pan; amount not stated",
+      "t": 119.439
+    },
+    {
+      "group": "Hash browns",
+      "ingredient": "potato-russet",
+      "text": "1 1/2 lb russet potatoes, peeled and coarsely grated",
+      "quantity": "1 1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "1 and 12 lbs of rusted potatoes",
+      "preparation": "peeled, coarsely grated, squeezed dry",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-homemade-breakfast-sandwich-recipe",
+      "amount_note": "The captions read '1 and 12 lbs'; the written recipe gives 1.5 lb (680 g). As bought, before peeling.",
+      "t": 245.12
+    },
+    {
+      "group": "Hash browns",
+      "ingredient": "duck-fat",
+      "text": "2 cups duck fat (or another animal fat), for poaching",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about two cups of that",
+      "in_nutrition": false,
+      "excluded_reason": "poaching fat, strained off; absorbed fat counted separately",
+      "t": 337.039
+    },
+    {
+      "group": "Hash browns",
+      "ingredient": "duck-fat",
+      "text": "Absorbed poaching fat (our estimate)",
+      "quantity": 68,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "this is duck fat",
+      "amount_source": "our_estimate",
+      "amount_note": "The potatoes are poached in the fat and drained, and he says the fat saturates them. House rule 2 applied by analogy: 10% of the raw potato weight, 680 g x 0.10 = 68 g. Uses the as-bought weight before peeling and squeezing, so it may overstate.",
+      "t": 339.039
+    },
+    {
+      "group": "Hash browns",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, to taste (season fully here)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "kosher salt to taste",
+      "amount_note": "He salts to taste and says this is the only seasoning the hash browns get; 1 tsp kosher salt for 1 1/2 lb potatoes is our estimate (house rule 4).",
+      "t": 401.039
+    },
+    {
+      "group": "Hash browns",
+      "ingredient": "cornstarch",
+      "text": "2 Tbsp cornstarch (plus 1 tsp at a time if needed)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tablespoons of cornstarch",
+      "t": 416.0
+    },
+    {
+      "group": "Hash browns",
+      "ingredient": "canola-oil",
+      "text": "2 1/2-3 quarts canola or vegetable oil, for frying at 350°F",
+      "quantity": "2 1/2",
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "quarts of canola",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 521.039
+    },
+    {
+      "group": "Hash browns",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 70,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "quarts of canola",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw weight of the fried food with its coating (house rule 2): potatoes 680 g + cornstarch 20 g (written recipe) = 700 g x 0.10 = 70 g. As-bought potato weight, so it may overstate.",
+      "t": 521.039
+    },
+    {
+      "group": "Spicy mayo",
+      "ingredient": "mayonnaise",
+      "text": "1/2 cup Kewpie mayonnaise",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a/2 cup of koopy mayonnaise",
+      "t": 550.16
+    },
+    {
+      "group": "Spicy mayo",
+      "ingredient": "ketchup",
+      "text": "1 Tbsp ketchup",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of ... ketchup",
+      "t": 564.08
+    },
+    {
+      "group": "Spicy mayo",
+      "ingredient": "gochujang",
+      "text": "2 1/2 tsp gochujang",
+      "quantity": "2 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "teaspoons of goji jang",
+      "t": 570.8
+    },
+    {
+      "group": "Spicy mayo",
+      "ingredient": "paprika",
+      "text": "1 tsp smoked paprika",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one teaspoon of smoked paprika",
+      "t": 570.8
+    },
+    {
+      "group": "Spicy mayo",
+      "ingredient": "cayenne",
+      "text": "1 tsp cayenne",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 teaspoon of cayenne",
+      "t": 572.959
+    },
+    {
+      "group": "Spicy mayo",
+      "ingredient": "garlic",
+      "text": "1 clove garlic, grated",
+      "quantity": 1,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "clove of garlic, grated",
+      "preparation": "grated",
+      "t": 575.36
+    },
+    {
+      "group": "Spicy mayo",
+      "ingredient": "kosher-salt",
+      "text": "A touch of salt",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "touch of salt, touch of black pepper",
+      "amount_note": "'Touch of salt' stated; 1/8 tsp kosher salt is our estimate.",
+      "t": 577.12
+    },
+    {
+      "group": "Spicy mayo",
+      "ingredient": "black-pepper",
+      "text": "A touch of black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "touch of salt, touch of black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 577.12
+    },
+    {
+      "group": "Mortadella, buns and assembly",
+      "ingredient": "mortadella",
+      "text": "1/2 lb mortadella, sliced paper-thin",
+      "quantity": "1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "thinly sliced mortadella",
+      "preparation": "sliced paper-thin",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-homemade-breakfast-sandwich-recipe",
+      "amount_note": "The video says three to five (no more than six or seven) slices per sandwich; the written recipe gives 1/2 lb (227 g) for 4.",
+      "t": 594.32
+    },
+    {
+      "group": "Mortadella, buns and assembly",
+      "ingredient": "brioche-bun",
+      "text": "4 brioche buns",
+      "quantity": 4,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "lay in your buns cut side down",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-homemade-breakfast-sandwich-recipe",
+      "amount_note": "One bun per sandwich, four sandwiches; the written recipe lists 4 brioche buns.",
+      "t": 672.0
+    },
+    {
+      "group": "Mortadella, buns and assembly",
+      "ingredient": "butter-unsalted",
+      "text": "Butter, for toasting the buns",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "melt a little bit of butter",
+      "amount_note": "'A little bit of butter' stated (the page says unsalted butter, no amount); 1/2 Tbsp per bun x 4 = 2 Tbsp is our estimate.",
+      "t": 668.0
+    },
+    {
+      "group": "Mortadella, buns and assembly",
+      "ingredient": "american-cheese",
+      "text": "4 slices American cheese",
+      "quantity": 4,
+      "unit": "slice",
+      "basis": "stated",
+      "evidence": "a slice of american cheese",
+      "amount_note": "One slice per sandwich, four sandwiches (the written recipe also lists 4).",
+      "t": 691.92,
+      "qualifier": "3/4 oz"
+    }
+  ],
+  "steps": [
+    {
+      "t": 88,
+      "text": "Steamed egg: crack the eggs into a container with the salt, cream and milk and blend with an immersion blender (or whisk) until fully smooth."
+    },
+    {
+      "t": 117,
+      "text": "Spray an 8x8 pan, strain the egg into it if you want a perfectly even texture, and set it inside a 9x13 pan. Pour boiling water into the outer pan up to the level of the egg, tent with foil and bake at 300°F for 25-30 minutes, until set. Lift out of the water right away."
+    },
+    {
+      "t": 183,
+      "text": "Turn the egg out, trim any dry edges and cut into four squares."
+    },
+    {
+      "t": 245,
+      "text": "Hash browns: peel and coarsely grate the potatoes, wrap in a towel and wring out as much water as you can."
+    },
+    {
+      "t": 310,
+      "text": "Put the potatoes in a cold saucepan with the duck fat, set over medium and stir gently as it melts. Let it bubble gently about 5 minutes (about 10 on low), until the potatoes are about 80% cooked and turn waxy, without browning."
+    },
+    {
+      "t": 383,
+      "text": "Strain off the fat (save it for cooking). Spread the potatoes out, season well with kosher salt, then mix in the cornstarch one tablespoon at a time until the mixture binds, adding a teaspoon more if needed."
+    },
+    {
+      "t": 447,
+      "text": "Divide into four, shape into balls and press into flat rounds, using 4-inch ring molds if you have them. Chill a couple of hours until firm, or freeze."
+    },
+    {
+      "t": 519,
+      "text": "Fry the pucks, up to three at a time, in oil at 350°F for 3-4 minutes, until golden brown. Drain on a rack; do not salt again."
+    },
+    {
+      "t": 550,
+      "text": "Spicy mayo: whisk the Kewpie, ketchup, gochujang, smoked paprika, cayenne, grated garlic and a little salt and pepper until smooth."
+    },
+    {
+      "t": 610,
+      "text": "Lay the paper-thin mortadella into a nonstick skillet over medium heat in folded piles, one per sandwich. Sear about 2 minutes until lightly browned, flip and cook another minute."
+    },
+    {
+      "t": 663,
+      "text": "Toast the buns cut side down in a little melted butter over medium, moving them around, 1-2 minutes."
+    },
+    {
+      "t": 684,
+      "text": "Assemble: mayo on the bottom bun, then the hash brown, mortadella, egg square and a slice of American cheese. Spread mayo on the top bun and close."
+    }
+  ]
+}

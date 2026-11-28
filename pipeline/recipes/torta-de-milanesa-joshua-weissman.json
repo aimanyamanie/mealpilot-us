@@ -1,0 +1,567 @@
+{
+  "slug": "torta-de-milanesa-joshua-weissman",
+  "market": "US",
+  "title": "Torta de Milanesa",
+  "summary": "A buttered, toasted telera roll stacked with a crisp breaded top-round milanesa, smooth serrano refried beans, mayo, avocado, tomato, onion, seared ham, a little smoky chipotle salsa and a melted Oaxaca cheese crust.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/WGVaDl1RRkc.json"
+  },
+  "cuisine": "Mexican",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 60,
+  "cook_minutes": 45,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Mexican Street Food Sandwiches At Home (Torta De Milanesa)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same dish: https://www.joshuaweissman.com/recipes/mexican-sandwich-torta-de-milanesa-recipe (serves 6, prep 1 hour, cook 45 minutes). The video makes six tortas from six cutlets and six rolls, so 6 servings (stated). The page also says to marinate the seasoned cutlets at least 15 minutes; that rest is not in prep_minutes. Salsa: he puts only a little on each sandwich and says there will be a lot left over for serving alongside, so 25% of the batch is counted (our estimate under house rule 10; the rest is on the side). The refried beans are spread on the sandwiches and counted in full. Breading follows house rule 3: seasoned flour and breadcrumbs at 25%, egg wash at 50%. The cutlets are fried in a 1-inch layer of oil that is not kept with the food, so it is treated as frying oil: the oil is excluded and absorbed oil is 10% of the raw breaded weight (arithmetic on that line). From the written recipe: 2 lb top round, 4 garlic cloves in the beans, 2 cups breadcrumbs, 15.5 oz bean cans, 1 large tomato, 1/2 lb ham and 1/2 lb Oaxaca cheese. Our estimates: drained bean weight (512 g), seasoning salt on the beef 2 tsp, half a medium onion for the rings (he says you will not use a whole one), 110 g per telera roll, butter 2 tsp per roll, mayo 2 tsp per torta. Optional ham and Oaxaca cheese are counted because he adds them in the assembly (house rule 11); Spam is an alternative and not counted. Not counted: salt 'to taste' in the salsa, beans and on the tomato and avocado; the chicken bouillon added to the beans by taste; lime juice; the water splash in the egg wash; the frying oil; pickled jalapeños or escabeche on the side; lettuce (he says no lettuce). Serranos use the fresh green chili slug; telera rolls are a new slug with a white-roll proxy (see new_h8.csv). The two outer pieces of the whole top round are set aside for another use.",
+  "ingredients": [
+    {
+      "group": "Chipotle salsa (25% counted)",
+      "ingredient": "tomato",
+      "text": "4 large Roma tomatoes, charred and mostly peeled",
+      "quantity": 1,
+      "unit": "whole",
+      "basis": "estimated",
+      "evidence": "four large roma tomatoes",
+      "qualifier": "plum",
+      "amount_note": "4 stated (full batch). Share: he says he puts only a little salsa on each sandwich and there is a lot left over to serve alongside, so 25% of the batch is counted (house rule 10 by analogy; our estimate). 4 x 25% = 1.",
+      "t": 54.16
+    },
+    {
+      "group": "Chipotle salsa (25% counted)",
+      "ingredient": "chipotle-in-adobo",
+      "text": "1 can (7 oz) chipotle peppers in adobo",
+      "quantity": "1 3/4",
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "one whole can of chipotle peppers in adobo ... 7 oz can",
+      "amount_note": "One 7 oz can stated (full batch). Share: he says he puts only a little salsa on each sandwich and there is a lot left over to serve alongside, so 25% of the batch is counted (house rule 10 by analogy; our estimate). 7 oz x 25% = 1 3/4 oz.",
+      "t": 104.72
+    },
+    {
+      "group": "Chipotle salsa (25% counted)",
+      "ingredient": "water",
+      "text": "A couple Tbsp water, swirled in the can",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "it was like a couple tablespoons",
+      "amount_note": "About 2 Tbsp stated (full batch). Share: he says he puts only a little salsa on each sandwich and there is a lot left over to serve alongside, so 25% of the batch is counted (house rule 10 by analogy; our estimate). 1/2 Tbsp.",
+      "t": 116.159
+    },
+    {
+      "group": "Chipotle salsa (25% counted)",
+      "ingredient": "white-vinegar",
+      "text": "1 Tbsp white distilled vinegar",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "tablespoon of white distilled vinegar",
+      "amount_note": "1 Tbsp stated (full batch). Share: he says he puts only a little salsa on each sandwich and there is a lot left over to serve alongside, so 25% of the batch is counted (house rule 10 by analogy; our estimate). 3 tsp x 25% = 3/4 tsp.",
+      "t": 118.159
+    },
+    {
+      "group": "Chipotle salsa (25% counted)",
+      "ingredient": "sugar",
+      "text": "1 tsp sugar",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "teaspoon of sugar",
+      "amount_note": "1 tsp stated (full batch). Share: he says he puts only a little salsa on each sandwich and there is a lot left over to serve alongside, so 25% of the batch is counted (house rule 10 by analogy; our estimate). 1/4 tsp.",
+      "t": 120.159
+    },
+    {
+      "group": "Chipotle salsa (25% counted)",
+      "ingredient": "garlic",
+      "text": "3 cloves garlic, peeled",
+      "quantity": "3/4",
+      "unit": "clove",
+      "basis": "estimated",
+      "evidence": "three cloves of peeled garlic",
+      "amount_note": "3 cloves stated (full batch). Share: he says he puts only a little salsa on each sandwich and there is a lot left over to serve alongside, so 25% of the batch is counted (house rule 10 by analogy; our estimate). 3/4 clove.",
+      "t": 121.759
+    },
+    {
+      "group": "Chipotle salsa (25% counted)",
+      "ingredient": "kosher-salt",
+      "text": "A touch of salt",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "touch of salt. just a touch",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 139.2
+    },
+    {
+      "group": "Refried beans",
+      "ingredient": "butter-unsalted",
+      "text": "2 Tbsp unsalted butter",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tbsp of unsalted butter",
+      "t": 208.48
+    },
+    {
+      "group": "Refried beans",
+      "ingredient": "lard",
+      "text": "2 Tbsp lard",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tablespoons of lard",
+      "t": 210.56
+    },
+    {
+      "group": "Refried beans",
+      "ingredient": "onion",
+      "text": "1 white onion, ideally medium, roughly diced",
+      "quantity": 1,
+      "unit": "medium",
+      "basis": "stated",
+      "evidence": "one, ideally medium",
+      "preparation": "roughly diced",
+      "t": 159.12
+    },
+    {
+      "group": "Refried beans",
+      "ingredient": "garlic",
+      "text": "4 cloves garlic, thinly sliced",
+      "quantity": 4,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "for the garlic, just going to thinly slice",
+      "preparation": "thinly sliced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/mexican-sandwich-torta-de-milanesa-recipe",
+      "amount_note": "No count in the video; the written recipe gives 4 cloves.",
+      "t": 180.959
+    },
+    {
+      "group": "Refried beans",
+      "ingredient": "green-chili",
+      "text": "2 serrano peppers, thinly sliced, seeds in",
+      "quantity": 2,
+      "unit": "pepper",
+      "basis": "stated",
+      "evidence": "two beautiful serranos",
+      "preparation": "thinly sliced",
+      "t": 189.2
+    },
+    {
+      "group": "Refried beans",
+      "ingredient": "kosher-salt",
+      "text": "Salt and pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "touch of salt and pepper to taste",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 226.64
+    },
+    {
+      "group": "Refried beans",
+      "ingredient": "pinto-beans-canned",
+      "text": "2 cans (15.5 oz each) pinto beans, drained",
+      "quantity": 512,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two cans of drained pinto beans",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/mexican-sandwich-torta-de-milanesa-recipe",
+      "amount_note": "2 cans stated in the video; the written recipe gives 15.5 oz (440 g) cans, rinsed and drained. Drained weight is our estimate: about 1 1/2 cups (256 g) per can at USDA's 171 g per drained cup, x 2 = 512 g. All of it is spread on the sandwiches (spread, counted in full).",
+      "t": 236.08
+    },
+    {
+      "group": "Refried beans",
+      "ingredient": "chicken-bouillon",
+      "text": "A little chicken bouillon powder (Knorr), to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of chicken buan",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 279.199
+    },
+    {
+      "group": "Milanesa",
+      "ingredient": "beef-top-round",
+      "text": "About 2 lb beef top round, cut into six 1/2-inch slices and pounded to 1/4 inch",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "beef top round",
+      "preparation": "six 1/2-inch slices, pounded to 1/4 inch",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/mexican-sandwich-torta-de-milanesa-recipe",
+      "amount_note": "The video gives six 1/2-inch slices but no weight; the written recipe gives about 2 lb (908 g).",
+      "t": 293.84
+    },
+    {
+      "group": "Milanesa",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, both sides, seasoned well",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season this on both sides with kosher salt",
+      "amount_note": "No amount ('don't go light'); 2 tsp kosher salt (6 g, about 0.7% of the beef) is our estimate. House rule 4.",
+      "t": 403.759
+    },
+    {
+      "group": "Breading",
+      "ingredient": "flour-all-purpose",
+      "text": "1 cup all-purpose flour",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "1 cup of allpurpose flour",
+      "amount_note": "1 cup stated; 25% counted as dredge that sticks (house rule): 1/4 cup.",
+      "t": 431.36
+    },
+    {
+      "group": "Breading",
+      "ingredient": "kosher-salt",
+      "text": "1 tsp salt (in the flour)",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "teaspoon of salt",
+      "amount_note": "1 tsp stated; 25% counted as dredge that sticks (house rule): 1/4 tsp.",
+      "t": 434.08
+    },
+    {
+      "group": "Breading",
+      "ingredient": "msg",
+      "text": "1/2 tsp MSG",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "half a teaspoon of msg",
+      "amount_note": "1/2 tsp stated; 25% counted as dredge that sticks (house rule): 1/8 tsp.",
+      "t": 436.0
+    },
+    {
+      "group": "Breading",
+      "ingredient": "garlic-powder",
+      "text": "1 tsp garlic powder",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "1 teaspoon of garlic powder",
+      "amount_note": "1 tsp stated; 25% counted as dredge that sticks (house rule): 1/4 tsp.",
+      "t": 436.0
+    },
+    {
+      "group": "Breading",
+      "ingredient": "onion-powder",
+      "text": "1/2 tsp onion powder",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "half a teaspoon of onion powder",
+      "amount_note": "1/2 tsp stated; 25% counted as dredge that sticks (house rule): 1/8 tsp.",
+      "t": 438.72
+    },
+    {
+      "group": "Breading",
+      "ingredient": "black-pepper",
+      "text": "1 tsp black pepper",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a teaspoon of black pepper",
+      "qualifier": "ground",
+      "amount_note": "1 tsp stated; 25% counted as dredge that sticks (house rule): 1/4 tsp.",
+      "t": 440.4
+    },
+    {
+      "group": "Breading",
+      "ingredient": "chicken-bouillon",
+      "text": "1 tsp Knorr chicken bouillon powder",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "1 teaspoon of nor chicken buan powder",
+      "amount_note": "1 tsp stated; 25% counted as dredge that sticks (house rule): 1/4 tsp.",
+      "t": 442.8
+    },
+    {
+      "group": "Breading",
+      "ingredient": "egg",
+      "text": "3 large eggs, beaten (egg wash)",
+      "quantity": "1 1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "three whole eggs",
+      "amount_note": "3 eggs stated; egg wash counted at 50% (house rule): 1 1/2 eggs.",
+      "t": 458.319
+    },
+    {
+      "group": "Breading",
+      "ingredient": "water",
+      "text": "A small splash of water, in the egg wash",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little splash of water",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 459.919
+    },
+    {
+      "group": "Breading",
+      "ingredient": "breadcrumbs",
+      "text": "2 cups fine breadcrumbs (pan molido)",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "this is pan molito",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/mexican-sandwich-torta-de-milanesa-recipe",
+      "amount_note": "No amount in the video; the written recipe gives 2 cups (200 g). 25% counted as dredge that sticks (house rule): 200 g x 25% = 50 g.",
+      "t": 476.16
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Neutral oil, a 1-inch layer in a large cast-iron skillet, at 350°F",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "heat a 1in layer of neutral oil",
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "in_nutrition": false,
+      "t": 545.2
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 108,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "heat a 1in layer of neutral oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule). Beef 907 g (2 lb) + seasoning salt 6 g + counted coating: dredge 25% of the page's 164 g (150 g flour + 14 g salt and seasonings) = 41 g, egg wash 50% of 3 large eggs (150 g) = 75 g, breadcrumbs 25% of 200 g = 50 g. Total 1,079 g x 10% = 108 g.",
+      "t": 545.2
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "tomato",
+      "text": "1 large ripe tomato, sliced very thin, salted and blotted",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "so, tomato",
+      "preparation": "sliced very thin, salted, drained on paper towel",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/mexican-sandwich-torta-de-milanesa-recipe",
+      "amount_note": "No count in the video; the written recipe gives 1 large tomato.",
+      "t": 590.88
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "kosher-salt",
+      "text": "Salt for the tomato slices and avocado",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "season every single tomato lightly with salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 625.76
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "onion",
+      "text": "White onion, sliced into very thin rings (not the whole onion)",
+      "quantity": "1/2",
+      "unit": "medium",
+      "basis": "estimated",
+      "evidence": "for the onion, i want this sliced very, very thinly",
+      "preparation": "very thin rings",
+      "amount_note": "The written recipe lists 1 white onion, but he says you will probably never use a whole onion for this recipe; we count half a medium onion (our estimate).",
+      "t": 643.12
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "avocado",
+      "text": "About 2 large avocados, thinly sliced",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "two large avocados",
+      "preparation": "thinly sliced",
+      "t": 716.32
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "lime-juice",
+      "text": "Lime juice, drizzled over the avocado",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "drizzle some lime juice",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 751.6
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "telera-roll",
+      "text": "6 telera rolls (or bolillos), split",
+      "quantity": 660,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "so, get that bread ... six of these bad boys",
+      "amount_note": "6 rolls stated ('do that with six of these'). Weight is our estimate: about 110 g per telera roll x 6 = 660 g.",
+      "t": 778.639
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "butter-unsalted",
+      "text": "Butter, for toasting the cut sides of the rolls",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "toast your buns in butter",
+      "amount_note": "No amount in the video or the written recipe. We estimate 2 tsp per roll x 6 = 12 tsp = 4 Tbsp.",
+      "t": 792.399
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "mayonnaise",
+      "text": "A touch of full-fat mayonnaise",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "touch of full fat mayo",
+      "amount_note": "'A touch' per sandwich; we estimate 2 tsp x 6 = 12 tsp = 4 Tbsp.",
+      "t": 799.92
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "ham",
+      "text": "A few slices chipped ham, seared (optional)",
+      "quantity": 8,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "chipped ham or spam",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/mexican-sandwich-torta-de-milanesa-recipe",
+      "amount_note": "Optional; counted because he adds it during the assembly (house rule 11). Spam is the alternative and is not counted. No amount in the video; the written recipe gives 1/2 lb (226 g).",
+      "t": 807.92
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "oaxaca-cheese",
+      "text": "Shredded Oaxaca cheese, melted onto the top bun (optional)",
+      "quantity": 8,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "shredded wajaka cheese",
+      "qualifier": "shredded",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/mexican-sandwich-torta-de-milanesa-recipe",
+      "amount_note": "Optional; counted because he melts it onto the top bun during the assembly (house rule 11). No amount in the video; the written recipe gives 1/2 lb (226 g).",
+      "t": 816.72
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "jalapeno",
+      "text": "Pickled jalapeños, pickled carrots or escabeche, for serving",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "pickled jalapenos, pickle carrots",
+      "excluded_reason": "served on the side; amount not stated",
+      "in_nutrition": false,
+      "t": 835.76
+    }
+  ],
+  "steps": [
+    {
+      "t": 54,
+      "text": "Salsa: char the Roma tomatoes on a rack over an open flame (or with a torch or under the broiler) until blackened in spots. Cover them in a bowl for about 5 minutes to steam, then peel off most of the skin."
+    },
+    {
+      "t": 104,
+      "text": "Blend the tomatoes with the whole can of chipotles in adobo (swirl a couple tablespoons of water in the can to get the rest), the vinegar, sugar and garlic until very smooth. Season with a little salt and refrigerate."
+    },
+    {
+      "t": 159,
+      "text": "Beans: roughly dice the onion, thinly slice the garlic, and slice the serranos thin, seeds in."
+    },
+    {
+      "t": 207,
+      "text": "Melt the butter and lard in a large pot over medium heat. Add the onion, garlic and serranos with a little salt and pepper and cook, stirring often, 3-4 minutes until soft."
+    },
+    {
+      "t": 236,
+      "text": "Add the drained pinto beans and stir for 1-2 minutes until hot. Blend on high until silky smooth, then taste and adjust with salt and a little chicken bouillon powder."
+    },
+    {
+      "t": 316,
+      "text": "Beef: if you start from a whole top round, separate the even center piece, then slice it against the grain into six 1/2-inch slices (or buy pre-cut milanesa)."
+    },
+    {
+      "t": 360,
+      "text": "Pound each slice between parchment with the flat side of a mallet, working evenly, to about 1/4 inch (or thinner if you like). Season both sides well with kosher salt and chill while you set up the breading."
+    },
+    {
+      "t": 428,
+      "text": "Set up three plates: the flour whisked with the salt, MSG, garlic powder, onion powder, black pepper and bouillon; the eggs beaten with a splash of water; and the fine breadcrumbs."
+    },
+    {
+      "t": 486,
+      "text": "Using one wet hand and one dry hand, dredge each cutlet in the flour, shake off the excess, coat completely in egg, then press into the breadcrumbs on both sides and the edges. Rest them on a plate dusted with crumbs."
+    },
+    {
+      "t": 545,
+      "text": "Heat a 1-inch layer of neutral oil in a large cast-iron skillet to 350°F. Lay in a cutlet away from you and fry 1-2 minutes, flip and fry about 2 minutes more until deep golden and at least 145°F inside. Drain on paper towels and repeat."
+    },
+    {
+      "t": 590,
+      "text": "Toppings: slice the tomato as thin as you can, salt each slice lightly on both sides and lay on paper towels to drain."
+    },
+    {
+      "t": 643,
+      "text": "Peel the onion, removing the first layer, and slice it into very thin rings that still hold together."
+    },
+    {
+      "t": 687,
+      "text": "Quarter and peel the avocados, slice them thin, then sprinkle with flaky salt and drizzle with lime juice."
+    },
+    {
+      "t": 778,
+      "text": "Split the telera rolls and toast the cut sides in butter until golden and warm."
+    },
+    {
+      "t": 794,
+      "text": "On each bottom bun spread a generous layer of beans and a little mayo, then add avocado, tomato and onion, followed by a milanesa. Add a few slices of seared ham and a little salsa."
+    },
+    {
+      "t": 813,
+      "text": "Optional: sprinkle shredded Oaxaca cheese on a nonstick pan or griddle over medium heat, let it melt, press the top bun onto it and lift so the cheese sticks. Close the sandwich and serve with pickled jalapeños or carrots and extra salsa."
+    }
+  ]
+}

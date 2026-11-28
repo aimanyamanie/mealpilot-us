@@ -1,0 +1,226 @@
+{
+  "slug": "chili-oil-joshua-weissman",
+  "market": "US",
+  "title": "Sichuan Chili Oil",
+  "summary": "Neutral and toasted rapeseed oils infused with shallot, garlic and warm spices, strained, heated to 350°F and poured over Sichuan chili flakes, ground Sichuan pepper, salt, MSG, sugar and sesame, finished with black vinegar.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/7YyGr5nwDQs.json"
+  },
+  "cuisine": "Chinese (Sichuan)",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 16,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Best Chili Oil Ever' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe (the video points to joshuaweissman.com for it): https://joshuaweissman.com/recipes/the-best-chili-oil-ever-recipe (serves 16, prep 10 min, cook 10 min). Servings: 16 as stated by the written recipe (judgment call: house rule 14 asks for an estimated count of uses, but here the creator gives one). The batch is about 2 1/3 cups, so a serving is about 2 Tbsp of oil and crisp. Cook time: the page lists 10 minutes but its method infuses the aromatics for 20-30 minutes and then reheats the oil, so we use 30 minutes from the method. The video states salt (1 1/2 Tbsp) and MSG (2 tsp); the written recipe agrees and supplies every other amount (neutral oil 1 1/2 cups, toasted rapeseed oil 1/2 cup, chili flakes 2/3 cup (40 g), Sichuan pepper 2 tsp, sugar 1 Tbsp, sesame 1 Tbsp, black vinegar 1 Tbsp, and the aromatics). The page's salt weight (15 g) is heavier than our kosher-salt tablespoon (9 g), and its 10 g for 2 tsp of ground Sichuan pepper looks high for that volume; we enter the volumes. The chili oil is the component itself, so it is counted in full (house rule 1); a dish that uses only part of it applies house rule 10. Exclusions: the shallots, garlic, star anise, black cardamom and cinnamon are strained out and discarded; the little oil they hold is lost with them, which we ignore. The page marks black cardamom optional; he adds it in the video, but it is strained out anyway. Proxies already on file: toasted rapeseed oil uses USDA canola oil, Sichuan peppercorn uses black pepper, Sichuan chili flakes use red pepper flakes.",
+  "ingredients": [
+    {
+      "group": "Infused oil",
+      "ingredient": "canola-oil",
+      "text": "1 1/2 cups neutral oil, such as canola or avocado",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "i have neutral oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/the-best-chili-oil-ever-recipe",
+      "amount_note": "Video names the oil only; written recipe: 1 1/2 cups (300 mL).",
+      "t": 1.48
+    },
+    {
+      "group": "Infused oil",
+      "ingredient": "toasted-rapeseed-oil",
+      "text": "1/2 cup toasted rapeseed oil",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "toasted rapeseed oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/the-best-chili-oil-ever-recipe",
+      "amount_note": "Video names the oil only; written recipe: 1/2 cup (120 mL).",
+      "t": 3.4
+    },
+    {
+      "group": "Infused oil",
+      "ingredient": "shallot",
+      "text": "2 shallots, peeled and halved",
+      "quantity": 2,
+      "unit": null,
+      "preparation": "peeled and halved",
+      "basis": "stated",
+      "evidence": "shallot",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/the-best-chili-oil-ever-recipe",
+      "amount_note": "Written recipe: 2 shallots, peeled and halved.",
+      "in_nutrition": false,
+      "excluded_reason": "strained out and discarded",
+      "t": 3.4
+    },
+    {
+      "group": "Infused oil",
+      "ingredient": "garlic",
+      "text": "10 cloves garlic",
+      "quantity": 10,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "10 cloves of garlic",
+      "in_nutrition": false,
+      "excluded_reason": "strained out and discarded",
+      "t": 3.4
+    },
+    {
+      "group": "Infused oil",
+      "ingredient": "star-anise",
+      "text": "4 star anise",
+      "quantity": 4,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "four star anise",
+      "in_nutrition": false,
+      "excluded_reason": "strained out and discarded",
+      "t": 5.68
+    },
+    {
+      "group": "Infused oil",
+      "ingredient": "cardamom",
+      "text": "3 black cardamom pods",
+      "quantity": 3,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "three black cardamom",
+      "in_nutrition": false,
+      "excluded_reason": "strained out and discarded",
+      "t": 5.68
+    },
+    {
+      "group": "Infused oil",
+      "ingredient": "cinnamon",
+      "text": "1 cinnamon stick",
+      "quantity": 1,
+      "unit": "stick",
+      "basis": "stated",
+      "evidence": "a cinnamon stick",
+      "in_nutrition": false,
+      "excluded_reason": "strained out and discarded",
+      "t": 7.48
+    },
+    {
+      "group": "Chili base",
+      "ingredient": "chili-flakes",
+      "text": "2/3 cup (40 g) Sichuan red chili flakes",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "sichuan chili flakes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/the-best-chili-oil-ever-recipe",
+      "amount_note": "Written recipe: 2/3 cup (40 g); we use the weight.",
+      "t": 14.28
+    },
+    {
+      "group": "Chili base",
+      "ingredient": "sichuan-peppercorn",
+      "text": "2 tsp red Sichuan peppercorns, freshly ground",
+      "quantity": 2,
+      "unit": "tsp",
+      "preparation": "freshly ground",
+      "basis": "stated",
+      "evidence": "ground sichuan peppercorn",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/the-best-chili-oil-ever-recipe",
+      "amount_note": "Written recipe: 2 tsp (10 g). We enter the volume; 10 g looks high for 2 tsp of ground pepper.",
+      "t": 15.92,
+      "qualifier": "ground"
+    },
+    {
+      "group": "Chili base",
+      "ingredient": "kosher-salt",
+      "text": "1 1/2 Tbsp kosher salt",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 and 1/2 tbsp of salt",
+      "amount_note": "Video says 'salt'; the written recipe specifies kosher salt, 1.5 Tbsp (15 g).",
+      "t": 15.92
+    },
+    {
+      "group": "Chili base",
+      "ingredient": "msg",
+      "text": "2 tsp MSG",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 tsp of msg",
+      "t": 17.36
+    },
+    {
+      "group": "Chili base",
+      "ingredient": "sugar",
+      "text": "1 Tbsp granulated sugar",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "granulated sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/the-best-chili-oil-ever-recipe",
+      "amount_note": "Written recipe: 1 Tbsp (13 g).",
+      "t": 19.48
+    },
+    {
+      "group": "Chili base",
+      "ingredient": "sesame-seeds",
+      "text": "1 Tbsp toasted sesame seeds",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "sesame seeds",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/the-best-chili-oil-ever-recipe",
+      "amount_note": "Written recipe: 1 Tbsp (10 g) toasted sesame seeds.",
+      "t": 19.48
+    },
+    {
+      "group": "Finish",
+      "ingredient": "black-vinegar",
+      "text": "A splash (1 Tbsp) Chinese black vinegar",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a splash of chinese black vinegar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/the-best-chili-oil-ever-recipe",
+      "amount_note": "Video says 'a splash'; written recipe: 1 Tbsp (15 mL).",
+      "t": 23.56
+    }
+  ],
+  "steps": [
+    {
+      "t": 1,
+      "text": "Put both oils in a small pot with the shallots, garlic, star anise, black cardamom and cinnamon. Cook over medium heat, stirring now and then, until the aromatics are deeply golden but not burnt."
+    },
+    {
+      "t": 10,
+      "text": "Strain the oil and discard the aromatics. Return the oil to the pot and heat it to 350°F."
+    },
+    {
+      "t": 12,
+      "text": "In a heatproof bowl, mix the chili flakes, ground Sichuan pepper, salt, MSG, sugar and sesame seeds."
+    },
+    {
+      "t": 20,
+      "text": "Pour the hot oil over the chili mixture and stir right away until even, then stir in the black vinegar. Cool and store airtight in the fridge, or use straight away on eggs, rice and more."
+    }
+  ]
+}

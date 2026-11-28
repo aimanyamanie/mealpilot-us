@@ -1,0 +1,183 @@
+{
+  "slug": "honey-bbq-sauce-joshua-weissman",
+  "market": "US",
+  "title": "Smoky Honey Barbecue Sauce",
+  "summary": "A ketchup-based honey barbecue sauce with molasses, Dijon, smoked paprika, lots of black pepper and liquid smoke, simmered briefly to bloom the spices.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Xo-DWTwumI8.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 11,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Fast Food Sauces But Better' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this video: https://www.joshuaweissman.com/recipes/wendys-honey-bbq-sauce-copycat-recipe (serves 16, prep 5 min, cook 10 min). Where they differ the video wins: Worcestershire 1 tsp in the video, 1 Tbsp on the page. Servings: our estimate of 11 uses of 2 Tbsp (rule 14), from about 1 1/2 cups of sauce after a short reduction; the page's 16 is not used. Water: 'a little splash' is our estimate of 2 Tbsp (no calories; the page says 'as needed'). Salt is to taste and not counted. He suggests a dark blackstrap molasses; the new slug molasses notes this. Liquid smoke has no USDA record; see the new-ingredient note.",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "ketchup",
+      "text": "3/4 cup ketchup",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3/4 of a cup of ketchup",
+      "t": 596.48
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "honey",
+      "text": "1/4 cup honey",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of honey",
+      "t": 609.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "molasses",
+      "text": "2 Tbsp molasses (dark or blackstrap)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two tablespoons of molasses",
+      "t": 621.12
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "onion-powder",
+      "text": "1/4 tsp onion powder",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/4 teaspoon of onion powder",
+      "t": 635.68
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic-powder",
+      "text": "1/2 tsp garlic powder",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of garlic powder",
+      "t": 637.92
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "paprika",
+      "text": "2 tsp smoked paprika",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 tsps of smoked paprika",
+      "t": 637.92
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "black-pepper",
+      "text": "2 1/2 tsp freshly ground black pepper",
+      "quantity": "2 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 and 1/2 tesps of fresh ground black",
+      "t": 641.6,
+      "qualifier": "ground"
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "white-vinegar",
+      "text": "2 Tbsp white distilled vinegar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tbsp of white distilled vinegar",
+      "t": 645.76
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "worcestershire-sauce",
+      "text": "1 tsp Worcestershire sauce",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 tspoon of worisher sauce",
+      "t": 648.16
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "dijon-mustard",
+      "text": "2 Tbsp Dijon mustard",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tbsps of dijon",
+      "t": 650.8
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "liquid-smoke",
+      "text": "1 tsp liquid smoke",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a teaspoon of liquid smoke",
+      "t": 671.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "water",
+      "text": "A splash of cold water",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a little splash of cold water",
+      "amount_source": "our_estimate",
+      "amount_note": "'A little splash' (no amount); 2 Tbsp is our estimate. Water adds no nutrients.",
+      "t": 683.6
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "season it with salt to taste",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 721.2
+    }
+  ],
+  "steps": [
+    {
+      "t": 596,
+      "text": "Stir together the ketchup, honey, molasses, onion powder, garlic powder, smoked paprika, black pepper, vinegar, Worcestershire, Dijon and liquid smoke."
+    },
+    {
+      "t": 677,
+      "text": "Warm in a pot over medium heat until it starts to simmer, then stir in a small splash of cold water."
+    },
+    {
+      "t": 711,
+      "text": "Bring to a boil and let it reduce for 3-4 minutes so the sugars dissolve and the spices bloom. Taste and season lightly with salt."
+    },
+    {
+      "t": 724,
+      "text": "Cool it down, either quickly over an ice bath or covered at room temperature, then refrigerate and serve cold."
+    }
+  ]
+}

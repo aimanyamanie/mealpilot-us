@@ -1,0 +1,557 @@
+{
+  "slug": "birria-tacos-joshua-weissman-mulita",
+  "market": "US",
+  "title": "Birria Mulitas",
+  "summary": "Crisp corn tortillas griddled in birria's red fat, each covered in melted cheese and sandwiched around chopped guajillo-braised beef and toasted chile salsa, cut in half and served with consommé.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/i9X04odxzsM.json"
+  },
+  "cuisine": "Mexican",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 45,
+  "cook_minutes": 240,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Quesa Birria Tacos At Home (Authentic)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Version: the mulita (one of three ways in the video). Two crisp tortillas, cheese on both, meat, salsa. The written recipe also lists onion and cilantro for mulitas; the video does not add them, so they are left out. Written recipe for the same video (it links this video): https://www.joshuaweissman.com/recipes/the-best-quesa-birria-tacos-at-home-authentic-recipe (serves 8, prep 45 min, cook 4 hours; one page for all three ways). Servings: 8 (stated, written recipe); the page's times are used because the three ways differ only in the final assembly. Made with the team from Birria Landia (New York). House rule 6: the video shows three ways to serve the same braise (regular taco, quesabirria, mulita), so there is one file for each; the beef, adobo, spice mix and salsa lines are repeated in each. The consommé (the braising liquid) is served on the side for dipping and is excluded, along with the water. The meat is chopped and moistened with a little of it, so 25% of the adobo and spice mix is counted for what clings to the meat (our estimate). The beef is counted in full (it all goes into the tacos), so the beef fat that renders into the consommé is included and fat may be overstated. The red fat skimmed off the braise coats the tortillas: we count the 1/2 cup oil stirred into the braise in full and nothing extra for the beef's own rendered fat (already in the beef weights). Salsa: he drizzles some on each and serves extra on the side, so 25% of the batch is counted (our estimate under house rule 10). The beef shank is entered as bought, bone-in (the bone is discarded after braising); the lead should apply USDA's refuse for crosscut shank. The video says 1 Tbsp apple cider vinegar in the adobo (page: 3 Tbsp); the video wins. From the written recipe: 4 chiles de árbol, 4 large tomatillos (lost in the captions), and the salsa's 'chile pepper' being a chipotle in adobo. Our estimates: 6 g per guajillo, 15 g per chipotle with sauce, 50 g per large tomatillo, the tortilla count (3 tacos per serving, 2 tortillas each, 48 in all, 11.6 g per 4-inch tortilla). Not counted: salt, pepper and oil for searing (amount not stated), bay leaves (removed), lime wedges, chile soaking and blending water. Cheese: no amount anywhere; our estimate is given on the cheese line.",
+  "ingredients": [
+    {
+      "group": "Beef",
+      "ingredient": "beef-brisket",
+      "text": "1 1/2 lb beef brisket, in large chunks",
+      "quantity": "1 1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "1 and 1/2 lbs of beef brisket",
+      "t": 47.28
+    },
+    {
+      "group": "Beef",
+      "ingredient": "beef-top-round",
+      "text": "2 lb beef top round, split into 3 pieces",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "2 lbs of top round",
+      "t": 48.96
+    },
+    {
+      "group": "Beef",
+      "ingredient": "beef-shank",
+      "text": "1 1/2 lb cross-cut beef shanks, bone-in",
+      "quantity": 255,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 and 1/2 lbs of cross-cut beef shanks",
+      "amount_note": "as bought, bone-in As bought: 1 1/2 lb = 680 g with bone. Counted 255 g after USDA 169442 yield: 170 g cooked lean per 1 lb raw shank with bone and fat.",
+      "t": 51.52
+    },
+    {
+      "group": "Beef",
+      "ingredient": "kosher-salt",
+      "text": "Salt and black pepper, for seasoning the meat",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "season out with salt and black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 71.72
+    },
+    {
+      "group": "Beef",
+      "ingredient": "canola-oil",
+      "text": "A little neutral oil, for searing",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 75.84
+    },
+    {
+      "group": "Guajillo adobo (25% counted)",
+      "ingredient": "dried-chili",
+      "text": "9 guajillo chiles, seeded, softened in boiling water",
+      "quantity": "13.5",
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "nine guajillo chilies",
+      "amount_note": "9 stated (full batch). Weight is our estimate at 6 g per seeded guajillo = 54 g. Share: the braising liquid becomes the consommé served on the side for dipping (excluded); the meat is chopped and moistened with a little of it, so 25% of the adobo and spices is counted for what clings to the meat (house rule 10 by analogy; our estimate). 54 g x 25% = 13.5 g.",
+      "t": 103.84
+    },
+    {
+      "group": "Guajillo adobo (25% counted)",
+      "ingredient": "onion",
+      "text": "1/2 white onion",
+      "quantity": "1/8",
+      "unit": "medium",
+      "basis": "estimated",
+      "evidence": "a half of a white onion",
+      "amount_note": "1/2 onion stated (full batch). Share: the braising liquid becomes the consommé served on the side for dipping (excluded); the meat is chopped and moistened with a little of it, so 25% of the adobo and spices is counted for what clings to the meat (house rule 10 by analogy; our estimate). 1/8 onion.",
+      "t": 124.16
+    },
+    {
+      "group": "Guajillo adobo (25% counted)",
+      "ingredient": "garlic",
+      "text": "8 cloves garlic",
+      "quantity": 2,
+      "unit": "clove",
+      "basis": "estimated",
+      "evidence": "eight cloves of garlic",
+      "amount_note": "8 cloves stated (full batch). Share: the braising liquid becomes the consommé served on the side for dipping (excluded); the meat is chopped and moistened with a little of it, so 25% of the adobo and spices is counted for what clings to the meat (house rule 10 by analogy; our estimate). 2 cloves.",
+      "t": 124.16
+    },
+    {
+      "group": "Guajillo adobo (25% counted)",
+      "ingredient": "chipotle-in-adobo",
+      "text": "2 chipotle peppers in adobo, from the can",
+      "quantity": "7.5",
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two chipotle peppers in adobo",
+      "amount_note": "2 stated (full batch). Weight is our estimate at 15 g per pepper with its sauce = 30 g. Share: the braising liquid becomes the consommé served on the side for dipping (excluded); the meat is chopped and moistened with a little of it, so 25% of the adobo and spices is counted for what clings to the meat (house rule 10 by analogy; our estimate). 30 g x 25% = 7.5 g.",
+      "t": 126.479
+    },
+    {
+      "group": "Guajillo adobo (25% counted)",
+      "ingredient": "tomato-paste",
+      "text": "1/4 cup tomato paste",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "quarter cup of tomato paste",
+      "amount_note": "1/4 cup stated (full batch). Share: the braising liquid becomes the consommé served on the side for dipping (excluded); the meat is chopped and moistened with a little of it, so 25% of the adobo and spices is counted for what clings to the meat (house rule 10 by analogy; our estimate). 4 Tbsp x 25% = 1 Tbsp.",
+      "t": 130.92
+    },
+    {
+      "group": "Guajillo adobo (25% counted)",
+      "ingredient": "apple-cider-vinegar",
+      "text": "1 Tbsp apple cider vinegar",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a tablespoon of apple cider vinegar",
+      "amount_note": "1 Tbsp stated in the video (the written recipe says 3 Tbsp; the video wins). Share: the braising liquid becomes the consommé served on the side for dipping (excluded); the meat is chopped and moistened with a little of it, so 25% of the adobo and spices is counted for what clings to the meat (house rule 10 by analogy; our estimate). 3/4 tsp.",
+      "t": 149.76
+    },
+    {
+      "group": "Guajillo adobo (25% counted)",
+      "ingredient": "water",
+      "text": "A little of the chile soaking water, to blend",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of the boiling water",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 152.04
+    },
+    {
+      "group": "Spice mix (25% counted)",
+      "ingredient": "chicken-bouillon",
+      "text": "1 Tbsp chicken bouillon powder",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a tablespoon of chicken bouillon powder",
+      "amount_note": "1 Tbsp stated (full batch). Share: the braising liquid becomes the consommé served on the side for dipping (excluded); the meat is chopped and moistened with a little of it, so 25% of the adobo and spices is counted for what clings to the meat (house rule 10 by analogy; our estimate). 3/4 tsp.",
+      "t": 169.0
+    },
+    {
+      "group": "Spice mix (25% counted)",
+      "ingredient": "black-pepper",
+      "text": "1/2 tsp black pepper",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "half a teaspoon of black pepper",
+      "qualifier": "ground",
+      "amount_note": "1/2 tsp stated (full batch). Share: the braising liquid becomes the consommé served on the side for dipping (excluded); the meat is chopped and moistened with a little of it, so 25% of the adobo and spices is counted for what clings to the meat (house rule 10 by analogy; our estimate). 1/8 tsp.",
+      "t": 172.72
+    },
+    {
+      "group": "Spice mix (25% counted)",
+      "ingredient": "white-pepper",
+      "text": "1/2 tsp white pepper",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "half a teaspoon of white pepper",
+      "amount_note": "1/2 tsp stated (full batch). Share: the braising liquid becomes the consommé served on the side for dipping (excluded); the meat is chopped and moistened with a little of it, so 25% of the adobo and spices is counted for what clings to the meat (house rule 10 by analogy; our estimate). 1/8 tsp.",
+      "t": 174.28
+    },
+    {
+      "group": "Spice mix (25% counted)",
+      "ingredient": "beef-bouillon",
+      "text": "1 Tbsp beef bouillon powder",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "one tablespoon of beef bouillon",
+      "amount_note": "1 Tbsp stated (full batch). Share: the braising liquid becomes the consommé served on the side for dipping (excluded); the meat is chopped and moistened with a little of it, so 25% of the adobo and spices is counted for what clings to the meat (house rule 10 by analogy; our estimate). 3/4 tsp.",
+      "t": 175.56
+    },
+    {
+      "group": "Spice mix (25% counted)",
+      "ingredient": "brown-sugar",
+      "text": "1 Tbsp light brown sugar",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a tablespoon of light brown sugar",
+      "amount_note": "1 Tbsp stated (full batch). Share: the braising liquid becomes the consommé served on the side for dipping (excluded); the meat is chopped and moistened with a little of it, so 25% of the adobo and spices is counted for what clings to the meat (house rule 10 by analogy; our estimate). 3/4 tsp.",
+      "t": 177.44,
+      "qualifier": "packed"
+    },
+    {
+      "group": "Spice mix (25% counted)",
+      "ingredient": "paprika",
+      "text": "2 tsp smoked paprika",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "two teaspoons of smoked paprika",
+      "amount_note": "2 tsp stated (full batch). Share: the braising liquid becomes the consommé served on the side for dipping (excluded); the meat is chopped and moistened with a little of it, so 25% of the adobo and spices is counted for what clings to the meat (house rule 10 by analogy; our estimate). 1/2 tsp.",
+      "t": 179.4
+    },
+    {
+      "group": "Spice mix (25% counted)",
+      "ingredient": "oregano-dried",
+      "text": "2 tsp dried oregano",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "two teaspoons of oregano",
+      "qualifier": "leaves",
+      "amount_note": "2 tsp stated (full batch). Share: the braising liquid becomes the consommé served on the side for dipping (excluded); the meat is chopped and moistened with a little of it, so 25% of the adobo and spices is counted for what clings to the meat (house rule 10 by analogy; our estimate). 1/2 tsp.",
+      "t": 181.92
+    },
+    {
+      "group": "Spice mix (25% counted)",
+      "ingredient": "thyme-dried",
+      "text": "1/2 tsp dried thyme",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "the thyme ... half [music] a teaspoon",
+      "amount_note": "1/2 tsp stated (full batch). Share: the braising liquid becomes the consommé served on the side for dipping (excluded); the meat is chopped and moistened with a little of it, so 25% of the adobo and spices is counted for what clings to the meat (house rule 10 by analogy; our estimate). 1/8 tsp.",
+      "t": 187.76,
+      "qualifier": "leaves"
+    },
+    {
+      "group": "Spice mix (25% counted)",
+      "ingredient": "cloves",
+      "text": "1/4 tsp ground cloves",
+      "quantity": "1/16",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "the clove ... quarter teaspoon",
+      "amount_note": "1/4 tsp stated (full batch). Share: the braising liquid becomes the consommé served on the side for dipping (excluded); the meat is chopped and moistened with a little of it, so 25% of the adobo and spices is counted for what clings to the meat (house rule 10 by analogy; our estimate). 1/16 tsp.",
+      "t": 189.56
+    },
+    {
+      "group": "Spice mix (25% counted)",
+      "ingredient": "cinnamon",
+      "text": "1/4 tsp ground cinnamon",
+      "quantity": "1/16",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "cinnamon ... quarter teaspoon",
+      "amount_note": "1/4 tsp stated (full batch). Share: the braising liquid becomes the consommé served on the side for dipping (excluded); the meat is chopped and moistened with a little of it, so 25% of the adobo and spices is counted for what clings to the meat (house rule 10 by analogy; our estimate). 1/16 tsp.",
+      "t": 191.2
+    },
+    {
+      "group": "Spice mix (25% counted)",
+      "ingredient": "kosher-salt",
+      "text": "1 Tbsp kosher salt",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "that's a full tablespoon",
+      "amount_note": "1 Tbsp stated (full batch). Share: the braising liquid becomes the consommé served on the side for dipping (excluded); the meat is chopped and moistened with a little of it, so 25% of the adobo and spices is counted for what clings to the meat (house rule 10 by analogy; our estimate). 3/4 tsp.",
+      "t": 195.16
+    },
+    {
+      "group": "Spice mix (25% counted)",
+      "ingredient": "cumin",
+      "text": "1/2 tsp ground cumin",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "half a teaspoon of that",
+      "amount_note": "1/2 tsp stated (full batch). Share: the braising liquid becomes the consommé served on the side for dipping (excluded); the meat is chopped and moistened with a little of it, so 25% of the adobo and spices is counted for what clings to the meat (house rule 10 by analogy; our estimate). 1/8 tsp.",
+      "t": 199.28
+    },
+    {
+      "group": "Spice mix (25% counted)",
+      "ingredient": "bay-leaf",
+      "text": "4 bay leaves",
+      "quantity": 4,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "four bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "removed before serving; not eaten",
+      "t": 213.56
+    },
+    {
+      "group": "Braise and consommé",
+      "ingredient": "water",
+      "text": "Water, just enough to cover the meat",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "just enough water to cover",
+      "excluded_reason": "braising liquid; becomes the consommé served on the side",
+      "in_nutrition": false,
+      "t": 233.28
+    },
+    {
+      "group": "Braise and consommé",
+      "ingredient": "canola-oil",
+      "text": "1/2 cup neutral oil (or beef or pork fat), stirred into the braise",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half a cup of a neutral tasting oil",
+      "amount_note": "Counted in full: the red fat (this oil plus the beef's own rendered fat, which is already in the raw beef weights) is skimmed off and used to coat the tortillas. Some is left over, so this may overstate slightly.",
+      "t": 270.0
+    },
+    {
+      "group": "Salsa (25% counted)",
+      "ingredient": "dried-chili",
+      "text": "8 guajillo chiles, toasted",
+      "quantity": 12,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "eight guajillo chilies",
+      "amount_note": "8 stated (full batch). Weight is our estimate at 6 g per guajillo = 48 g. Share: a drizzle goes on each taco and the rest is served on the side, so 25% of the salsa batch is counted (house rule 10 by analogy; our estimate). 12 g.",
+      "t": 307.44
+    },
+    {
+      "group": "Salsa (25% counted)",
+      "ingredient": "dried-chili",
+      "text": "4 chiles de árbol, toasted",
+      "quantity": 1,
+      "unit": "pepper",
+      "basis": "estimated",
+      "evidence": "this is for chile de árbol",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-quesa-birria-tacos-at-home-authentic-recipe",
+      "amount_note": "No count in the video; the written recipe gives 4. Share: a drizzle goes on each taco and the rest is served on the side, so 25% of the salsa batch is counted (house rule 10 by analogy; our estimate). 4 x 25% = 1 chile.",
+      "t": 317.88
+    },
+    {
+      "group": "Salsa (25% counted)",
+      "ingredient": "tomato",
+      "text": "4 Roma tomatoes, charred in a dry skillet",
+      "quantity": 1,
+      "unit": "whole",
+      "basis": "estimated",
+      "evidence": "four roma tomatoes",
+      "qualifier": "plum",
+      "amount_note": "4 stated (full batch). Share: a drizzle goes on each taco and the rest is served on the side, so 25% of the salsa batch is counted (house rule 10 by analogy; our estimate). 1 tomato.",
+      "t": 360.16
+    },
+    {
+      "group": "Salsa (25% counted)",
+      "ingredient": "tomatillo",
+      "text": "4 large tomatillos, husked, charred in a dry skillet",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "four [music] large",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-quesa-birria-tacos-at-home-authentic-recipe",
+      "amount_note": "The captions lose the word ('four [music] large'); the written recipe gives 4 large tomatillos. Weight is our estimate at 50 g per large tomatillo (he calls them huge) = 200 g. Share: a drizzle goes on each taco and the rest is served on the side, so 25% of the salsa batch is counted (house rule 10 by analogy; our estimate). 50 g.",
+      "t": 360.16
+    },
+    {
+      "group": "Salsa (25% counted)",
+      "ingredient": "garlic",
+      "text": "2 garlic cloves",
+      "quantity": "1/2",
+      "unit": "clove",
+      "basis": "estimated",
+      "evidence": "two garlic cloves",
+      "amount_note": "2 stated (full batch). Share: a drizzle goes on each taco and the rest is served on the side, so 25% of the salsa batch is counted (house rule 10 by analogy; our estimate). 1/2 clove.",
+      "t": 410.44
+    },
+    {
+      "group": "Salsa (25% counted)",
+      "ingredient": "chipotle-in-adobo",
+      "text": "1 chipotle pepper in adobo",
+      "quantity": "3.75",
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one chile pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-best-quesa-birria-tacos-at-home-authentic-recipe",
+      "amount_note": "The video says 'one chile pepper'; the written recipe identifies it as 1 chipotle in adobo. 15 g with its sauce is our estimate. Share: a drizzle goes on each taco and the rest is served on the side, so 25% of the salsa batch is counted (house rule 10 by analogy; our estimate). 3.75 g.",
+      "t": 411.44
+    },
+    {
+      "group": "Salsa (25% counted)",
+      "ingredient": "apple-cider-vinegar",
+      "text": "1 Tbsp apple cider vinegar",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "another tablespoon of apple cider vinegar",
+      "amount_note": "1 Tbsp stated (full batch). Share: a drizzle goes on each taco and the rest is served on the side, so 25% of the salsa batch is counted (house rule 10 by analogy; our estimate). 3/4 tsp.",
+      "t": 413.96
+    },
+    {
+      "group": "Salsa (25% counted)",
+      "ingredient": "kosher-salt",
+      "text": "1 Tbsp kosher salt",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "one tablespoon of salt",
+      "amount_note": "1 Tbsp stated (full batch). Share: a drizzle goes on each taco and the rest is served on the side, so 25% of the salsa batch is counted (house rule 10 by analogy; our estimate). 3/4 tsp.",
+      "t": 416.2
+    },
+    {
+      "group": "Salsa (25% counted)",
+      "ingredient": "water",
+      "text": "A touch of water, to start the blender",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "we add a touch of water",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 424.24
+    },
+    {
+      "group": "Tortillas and fat",
+      "ingredient": "corn-tortilla",
+      "text": "48 small (4-inch) yellow corn tortillas, two per taco",
+      "quantity": 557,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "we have yellow corn tortillas",
+      "amount_note": "No count in the video or the written recipe (the page lists 2 tortillas per taco and serves 8). We estimate 3 tacos per serving x 8 servings = 24 tacos x 2 tortillas = 48. Weight: a 4-inch tortilla is about 11.6 g (USDA's 26 g 6-inch tortilla scaled by area, (4/6)^2), x 48 = 557 g.",
+      "t": 546.8
+    },
+    {
+      "group": "Tortillas and fat",
+      "ingredient": "canola-oil",
+      "text": "The red fat skimmed from the braise, for dipping and griddling the tortillas",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "separated fat from earlier",
+      "excluded_reason": "counted via the 1/2 cup oil in the braise and the beef weights",
+      "in_nutrition": false,
+      "t": 550.64
+    },
+    {
+      "group": "To serve",
+      "ingredient": "oaxaca-cheese",
+      "text": "Shredded Oaxaca cheese, on both tortillas of each mulita",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "estimated",
+      "evidence": "then add cheese",
+      "qualifier": "shredded",
+      "amount_note": "No amount in the video or the written recipe. Each mulita has cheese on both tortillas; we estimate about 19 g per tortilla x 48 = 2 lb. The video names Oaxaca cheese for the quesabirria (mozzarella as a substitute) and just 'cheese' here; the written recipe names low-moisture mozzarella for mulitas. We use Oaxaca.",
+      "t": 637.08
+    },
+    {
+      "group": "To serve",
+      "ingredient": "lime-juice",
+      "text": "Lime wedges, for serving",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "serve with lime",
+      "excluded_reason": "served on the side; amount not stated",
+      "in_nutrition": false,
+      "t": 615.52
+    },
+    {
+      "group": "To serve",
+      "ingredient": "water",
+      "text": "A ramekin of consommé (the braising liquid), for dipping",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "ramekin of consommé",
+      "excluded_reason": "served on the side",
+      "in_nutrition": false,
+      "t": 615.52
+    }
+  ],
+  "steps": [
+    {
+      "t": 59,
+      "text": "Cut the top round into three pieces and leave the brisket (with its fat) and the shanks whole. Season all the meat with salt and black pepper."
+    },
+    {
+      "t": 73,
+      "text": "Heat a little oil in a large heavy pot over medium-high heat. Sear the meat in batches, 2-3 minutes per side, until browned all over (the shanks just on both sides)."
+    },
+    {
+      "t": 100,
+      "text": "Adobo: drop the seeded guajillos into boiling water, turn off the heat and let them soften. Blend them with a splash of the soaking water, the onion, garlic, chipotles, tomato paste and vinegar until completely smooth."
+    },
+    {
+      "t": 168,
+      "text": "Spice mix: stir together the chicken and beef bouillon powders, black and white pepper, brown sugar, smoked paprika, oregano, thyme, cloves, cinnamon, salt and cumin. Set the bay leaves alongside."
+    },
+    {
+      "t": 227,
+      "text": "Return all the seared meat to the pot and add just enough water to cover. Bring to a light boil and skim off the scum."
+    },
+    {
+      "t": 264,
+      "text": "Stir in the adobo, spice mix, bay leaves and the oil. Bring to a simmer, partially cover and cook about 3 1/2 hours, until the meat is very tender (give it another 20 minutes if not)."
+    },
+    {
+      "t": 303,
+      "text": "Salsa: toast the guajillos and chiles de árbol in a dry skillet over medium-low heat for a couple of minutes, until fragrant and lightly charred but not burnt; remove them."
+    },
+    {
+      "t": 358,
+      "text": "In the same dry skillet over medium-high heat, char the Roma tomatoes and tomatillos 2-3 minutes per side."
+    },
+    {
+      "t": 402,
+      "text": "Blend the tomatoes, tomatillos and chiles with the garlic, chipotle, vinegar, salt and just a touch of water until smooth. Let it sit so the heat mellows."
+    },
+    {
+      "t": 456,
+      "text": "When the meat is done, skim off nearly all of the red fat from the top and save it for the tortillas. The remaining liquid is the consommé."
+    },
+    {
+      "t": 491,
+      "text": "Pull out the meat, discard the bones and bay leaves, and chop it, keeping as much brisket fat as looks right. Keep it warm in a small pot moistened with a little consommé."
+    },
+    {
+      "t": 546,
+      "text": "Heat a griddle or cast-iron pan over medium. Dip a tortilla in the saved fat (or brush it on, using the tortilla itself to spread the excess) and griddle until it starts to puff."
+    },
+    {
+      "t": 632,
+      "text": "For each mulita, leave two tortillas on the griddle until very crisp but not burnt, then cover each with cheese. When melted, top one with meat and a drizzle of salsa and close with the other, cheese side in. Cut in half and serve with consommé."
+    }
+  ]
+}

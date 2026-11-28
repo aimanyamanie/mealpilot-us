@@ -1,0 +1,304 @@
+{
+  "slug": "new-york-style-pizza-joshua-weissman",
+  "market": "US",
+  "title": "New York-Style Cheese Pizza",
+  "summary": "A cold-fermented bread-flour dough stretched into large thin pies, topped with a raw blended San Marzano sauce and a mix of low-moisture mozzarella, whole-milk mozzarella and Parmigiano, baked on a preheated stone in a home oven.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/j_pNxyr1GM0.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 16,
+  "servings_basis": "estimated",
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best New York Style Pizza At Home' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://www.joshuaweissman.com/post/easy-new-york-style-pizza-at-home-recipe (serves 4 people, prep 30 min, cook 1 hour). The video states every dough and sauce amount; the written recipe matches it. Recipe scope: the whole batch of dough (about 1,556 g), sauce and cheese. He says the dough makes two 19-inch pies, or 4-5 balls of 300-400 g for 14-16-inch pies; he bakes a 14-inch pie and cuts it into about eight slices. We assume the full batch of sauce and cheese covers all the dough balls (the written recipe lists them once, with '1 dough ball' under assembly), so the recipe is four 14-inch pizzas and the stated 4 servings are about one pie each (roughly eight slices). Cheese weights come from the written recipe (2 cups = 200 g for each mozzarella); the video gives cups only. The written recipe calls the low-moisture cheese part-skim and the full-fat one aged whole-milk mozzarella. Yeast: he offers 8 g fresh yeast or 5 g instant and recommends fresh, so the fresh yeast is counted and the instant excluded as the alternative (house rule 9). Not counted: oil to grease the bowl, bread flour and semolina for dusting, and the finishing olive-oil drizzle (no amount; garnish). Times: the dough must rest in the fridge at least overnight (up to 24 hours) and then proof 3-5 hours at room temperature; the stone preheats for 1 hour. These are not in prep_minutes. Servings: the written recipe's 'serves 4' is one whole 14-inch pie each; we use 16 servings of 2 slices (4 pies x 8 slices, our estimate) so a serving is a normal meal portion.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "810 g bread flour",
+      "quantity": 810,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "810 gram of bread flour",
+      "t": 58.079
+    },
+    {
+      "group": "Dough",
+      "ingredient": "whole-wheat-flour",
+      "text": "90 g whole wheat flour, ideally freshly milled",
+      "quantity": 90,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "90 g of the nicest whole wheat flour",
+      "t": 71.04
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "14 g sugar",
+      "quantity": 14,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "14 g of sugar",
+      "t": 83.759
+    },
+    {
+      "group": "Dough",
+      "ingredient": "kosher-salt",
+      "text": "31 g kosher salt",
+      "quantity": 31,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "31 gram of kosher salt",
+      "t": 85.759
+    },
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "576 g water, about 75°F",
+      "quantity": 576,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "576 g of water",
+      "t": 95.28
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-fresh",
+      "text": "8 g fresh yeast",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 g of fresh yeast",
+      "t": 95.28
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "or 5 g instant yeast",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of instant yeast",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 98.96
+    },
+    {
+      "group": "Dough",
+      "ingredient": "olive-oil",
+      "text": "27 g extra-virgin olive oil",
+      "quantity": 27,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "27 g of extra virgin olive oil",
+      "t": 107.68
+    },
+    {
+      "group": "Dough",
+      "ingredient": "olive-oil",
+      "text": "Olive oil, for greasing the bowl",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly grease it",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 145.44
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "Bread flour, for dusting the proofing box and counter",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little bit of bread flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 273.68
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomatoes-crushed",
+      "text": "1 (28 oz) can crushed San Marzano tomatoes",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "28 oz can of crushed san marzano tomatoes",
+      "t": 299.04
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "2 Tbsp extra-virgin olive oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tbsps of extra-virgin olive oil",
+      "t": 305.759
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "3 cloves garlic, whole",
+      "quantity": 3,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "three cloves of whole garlic",
+      "t": 307.52
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sugar",
+      "text": "1/2 tsp sugar",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of sugar",
+      "t": 311.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "2 1/2 tsp kosher salt",
+      "quantity": "2 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 and 1/2 teaspoon of kosher salt",
+      "t": 323.44
+    },
+    {
+      "group": "Cheese",
+      "ingredient": "mozzarella",
+      "text": "2 cups (200 g) low-moisture mozzarella, freshly shredded",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two cups of low moisture mozzarella",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/post/easy-new-york-style-pizza-at-home-recipe",
+      "amount_note": "The video says 2 cups; the written recipe weighs the 2 cups as 200 g (part-skim). Grams used because a cup of freshly shredded cheese varies a lot (USDA's shredded cup is about 112 g).",
+      "t": 355.039
+    },
+    {
+      "group": "Cheese",
+      "ingredient": "mozzarella-whole-milk",
+      "text": "2 cups (200 g) whole-milk mozzarella, freshly shredded",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two cups of full fat mozzarella",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/post/easy-new-york-style-pizza-at-home-recipe",
+      "amount_note": "The video says 2 cups; the written recipe weighs the 2 cups as 200 g. Grams used because a cup of freshly shredded cheese varies a lot.",
+      "t": 358.0
+    },
+    {
+      "group": "Cheese",
+      "ingredient": "parmigiano-reggiano",
+      "text": "3/4 cup (75 g) Parmigiano Reggiano, freshly grated",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3/4 of a cup of parmesano reano",
+      "qualifier": "grated",
+      "t": 371.919
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "semolina",
+      "text": "Semolina, for the pizza peel",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "semolina",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 449.28
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "olive-oil",
+      "text": "Extra-virgin olive oil, to drizzle over the baked crust",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "light drizzle of the nicest extravirgin olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 518.479
+    }
+  ],
+  "steps": [
+    {
+      "t": 58,
+      "text": "Dough: in a stand mixer (or by hand) combine the bread flour, whole wheat flour, sugar and kosher salt."
+    },
+    {
+      "t": 95,
+      "text": "Dissolve the yeast in the water and stir in the olive oil. With the mixer on low, pour in the liquid and mix to a shaggy dough, then knead 3-5 minutes until smooth."
+    },
+    {
+      "t": 141,
+      "text": "Shape into a rough ball, place in a lightly oiled bowl, cover tightly with plastic and refrigerate at least overnight, up to 24 hours."
+    },
+    {
+      "t": 175,
+      "text": "Turn the cold dough out onto a lightly floured surface, degas it, and divide into two large pieces or 4-5 pieces of 300-400 g."
+    },
+    {
+      "t": 214,
+      "text": "Pre-shape each piece: pull the edges into the center to form a pouch, flip it seam side down and drag it on the board with cupped hands until it is a smooth, tight ball."
+    },
+    {
+      "t": 272,
+      "text": "Set the balls in a floured proofing box or on a floured sheet, cover, and proof 3-5 hours at room temperature (or overnight in the fridge)."
+    },
+    {
+      "t": 298,
+      "text": "Sauce: blend the crushed tomatoes, olive oil, garlic, sugar and salt until very smooth. Do not cook it."
+    },
+    {
+      "t": 355,
+      "text": "Toss the three cheeses together."
+    },
+    {
+      "t": 403,
+      "text": "Flour the top of a dough ball, press it out with your fist leaving a border, then stretch it over your knuckles, turning it, until it is about 14 inches across."
+    },
+    {
+      "t": 449,
+      "text": "Move it to a peel dusted with semolina, spread a thin layer of sauce from the center outward, and cover generously with the cheese mix."
+    },
+    {
+      "t": 466,
+      "text": "An hour before baking, put a pizza stone in the cold oven, set it to its highest setting (500-550°F) and let it heat for the full hour."
+    },
+    {
+      "t": 500,
+      "text": "Slide onto the stone and bake at 550°F (convection) 7-8 minutes, turning the pie halfway, then broil on high about 1 minute."
+    },
+    {
+      "t": 515,
+      "text": "Drizzle the crust with a little olive oil and cut into about eight slices. Repeat with the remaining dough."
+    }
+  ]
+}

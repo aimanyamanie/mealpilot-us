@@ -1,0 +1,314 @@
+{
+  "slug": "tater-tots-joshua-weissman",
+  "market": "US",
+  "title": "Beef Tallow Tater Tots",
+  "summary": "Grated russets confited in beef tallow until translucent, seasoned with garlic-onion salt, bound with cornstarch, shaped into tots, frozen and deep-fried in the same tallow; served with a tangy remoulade-style dip.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/GvxeLBWBYZc.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 45,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Tater Tots Ever' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://www.joshuaweissman.com/recipes/the-best-tater-tots-ever-recipe (serves 4, prep 30 min, cook 45 min). The batch makes about 50-52 one-ounce tots. The video states every amount; the written recipe matches it except MSG in the sauce (video 1 tsp, page 1/2 tsp; the video is used, though the sauce is not counted). Frying (house rule 2): the 2 1/2-3 quarts of tallow are excluded; absorbed fat is 10% of the raw weight of the tots (potato, cornstarch and seasoning; arithmetic on that line). The potato is first confited in the same fat and then deep-fried, so absorption may be higher than 10%; the water squeezed from the potato is not subtracted, which works the other way. The cornstarch is a binder kneaded into the potato, not a coating, so it counts in full. The seasoning salt is counted in full (1 1/2 Tbsp kosher salt), although he adds it in layers to taste and may not use it all; extra salt 'if needed' is not counted. Sauce: a remoulade-style dip served on the side, with leftovers on purpose, so it is excluded (house rule 1; about 1,550 kcal for the batch, mostly the cup of mayonnaise). Tabasco uses the generic hot-sauce slug. Not counted: baking spray for the sheet tray. Freezing: at least 2-3 hours, ideally overnight, not included in the times.",
+  "ingredients": [
+    {
+      "group": "Tater tots",
+      "ingredient": "potato-russet",
+      "text": "3 lb russet potatoes, peeled and coarsely grated",
+      "quantity": 3,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "3 lbs of russet potatoes",
+      "preparation": "peeled, coarsely grated, squeezed dry",
+      "amount_note": "Stated weight; he grates three large potatoes to about 3 lb. The water squeezed out is not subtracted (amount unknown).",
+      "t": 65.96
+    },
+    {
+      "group": "Tater tots",
+      "ingredient": "kosher-salt",
+      "text": "1 1/2 Tbsp kosher salt (seasoning salt)",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 and 1/2 tbsp of kosher salt",
+      "amount_note": "Mixed with the onion and garlic powder and added in layers until seasoned; he may not use all of it, but the full amount is counted.",
+      "t": 302.72
+    },
+    {
+      "group": "Tater tots",
+      "ingredient": "onion-powder",
+      "text": "1/2 tsp onion powder",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/2 a tsp of onion powder",
+      "t": 304.96
+    },
+    {
+      "group": "Tater tots",
+      "ingredient": "garlic-powder",
+      "text": "2 tsp garlic powder",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 tsps of garlic powder",
+      "t": 307.8
+    },
+    {
+      "group": "Tater tots",
+      "ingredient": "kosher-salt",
+      "text": "More kosher salt, only if needed",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "you can just add more kosher salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 354.04
+    },
+    {
+      "group": "Tater tots",
+      "ingredient": "cornstarch",
+      "text": "5 1/2 Tbsp (55 g) cornstarch, kneaded into the potato",
+      "quantity": 55,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 and 1/2 tbsp or 55 g of cornstarch",
+      "amount_note": "Mixed into the potato as a binder, not a dredge, so it is counted in full.",
+      "t": 363.4
+    },
+    {
+      "group": "Frying",
+      "ingredient": "beef-tallow",
+      "text": "2 1/2-3 quarts beef tallow (or neutral oil), used to confit the potato and then to fry the tots at 350°F",
+      "quantity": "2 1/2",
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "2 and 1/2 3 quarts of beef tallow",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 178.04
+    },
+    {
+      "group": "Frying",
+      "ingredient": "beef-tallow",
+      "text": "Absorbed frying fat (our estimate)",
+      "quantity": 144,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 and 1/2 3 quarts of beef tallow",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule). Potato 1,360.8 g (3 lb) + cornstarch 55 g + seasoning 20.9 g (1 1/2 Tbsp kosher salt 13.5 g at 9 g/Tbsp, 1/2 tsp onion powder 1.2 g, 2 tsp garlic powder 6.2 g at USDA weights) = 1,436.7 g; x 10% = 143.7 g, rounded to 144 g. One line covers both the confit and the fry in the same fat; the squeezed-out water is not subtracted.",
+      "t": 178.04
+    },
+    {
+      "group": "Remoulade-style sauce (on the side)",
+      "ingredient": "mayonnaise",
+      "text": "1 cup mayonnaise",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 cup of mayonnaise",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 489.56
+    },
+    {
+      "group": "Remoulade-style sauce (on the side)",
+      "ingredient": "dijon-mustard",
+      "text": "1/4 cup Dijon mustard",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of dijon mustard",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 496.68
+    },
+    {
+      "group": "Remoulade-style sauce (on the side)",
+      "ingredient": "lemon-juice",
+      "text": "1 Tbsp lemon juice",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp lemon juice",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 498.4
+    },
+    {
+      "group": "Remoulade-style sauce (on the side)",
+      "ingredient": "hot-sauce",
+      "text": "1 Tbsp Tabasco",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of tabasco",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 500.48
+    },
+    {
+      "group": "Remoulade-style sauce (on the side)",
+      "ingredient": "cajun-seasoning",
+      "text": "1 1/2 tsp Cajun seasoning",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 and 1/2 tsps of cajun seasoning",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 500.48
+    },
+    {
+      "group": "Remoulade-style sauce (on the side)",
+      "ingredient": "msg",
+      "text": "1 tsp MSG",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 tsp of msg",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 503.16
+    },
+    {
+      "group": "Remoulade-style sauce (on the side)",
+      "ingredient": "shallot",
+      "text": "1/4 cup very finely chopped shallot (half a large shallot)",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half of a large shallot ... 1/4 cup very finely chopped",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 513.919
+    },
+    {
+      "group": "Remoulade-style sauce (on the side)",
+      "ingredient": "dill-pickle",
+      "text": "2 Tbsp finely chopped dill pickle (one small pickle)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tbsp of dill pickle",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 543.24
+    },
+    {
+      "group": "Remoulade-style sauce (on the side)",
+      "ingredient": "capers",
+      "text": "2 1/2 Tbsp finely chopped capers",
+      "quantity": "2 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 and 1/2 tbsp of finely chopped capers",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 545.621
+    },
+    {
+      "group": "Remoulade-style sauce (on the side)",
+      "ingredient": "chives",
+      "text": "2 Tbsp thinly sliced chives",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tbsp of thinly sliced chives",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 551.88
+    },
+    {
+      "group": "Remoulade-style sauce (on the side)",
+      "ingredient": "garlic",
+      "text": "2 cloves garlic, freshly grated",
+      "quantity": 2,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "two cloves of freshly grated garlic",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 554.92
+    },
+    {
+      "group": "Remoulade-style sauce (on the side)",
+      "ingredient": "black-pepper",
+      "text": "Freshly cracked black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "fresh cracked black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 556.8
+    }
+  ],
+  "steps": [
+    {
+      "t": 60,
+      "text": "Peel the potatoes (over parchment for easy cleanup)."
+    },
+    {
+      "t": 90,
+      "text": "Coarsely grate them onto a clean kitchen towel, then gather the towel and wring out as much starchy liquid as you can."
+    },
+    {
+      "t": 172,
+      "text": "Put the grated potato into a large pot of beef tallow that is still melting over medium heat and stir to coat. Once the fat has melted, drop to medium-low and cook gently just until the potato turns translucent but is still a little raw inside."
+    },
+    {
+      "t": 225,
+      "text": "Drain through a fine-mesh strainer, saving the tallow for frying, and press out the excess fat. Spread the potato on a sheet tray to cool a little."
+    },
+    {
+      "t": 302,
+      "text": "Mix the kosher salt, onion powder and garlic powder. Sprinkle some over the potato and fold in, taste, and keep adding in layers until seasoned to your liking."
+    },
+    {
+      "t": 360,
+      "text": "Once cool enough to handle, knead in the cornstarch in two additions until the mixture holds together when squeezed but still looks loose."
+    },
+    {
+      "t": 398,
+      "text": "Line a greased sheet tray with parchment. Shape 1 oz portions into small cylinders with flat ends, about 50 in all."
+    },
+    {
+      "t": 452,
+      "text": "Freeze until completely solid, at least 2-3 hours or ideally overnight (they keep frozen for months)."
+    },
+    {
+      "t": 489,
+      "text": "Sauce: whisk the mayonnaise, Dijon, lemon juice, Tabasco, Cajun seasoning and MSG, then stir in the finely chopped shallot, pickle and capers, the chives, grated garlic and black pepper."
+    },
+    {
+      "t": 578,
+      "text": "Heat the saved tallow to 350°F in a Dutch oven and fry the frozen tots in two batches, 3-4 minutes, until deep golden brown. Drain on a wire rack; no more salt is needed."
+    },
+    {
+      "t": 640,
+      "text": "Pile the tots high and serve with the sauce for dipping."
+    }
+  ]
+}

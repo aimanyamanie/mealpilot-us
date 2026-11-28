@@ -1,0 +1,148 @@
+{
+  "slug": "egg-salad-sando-joshua-weissman",
+  "market": "US",
+  "title": "Japanese Egg Salad Sando (Tamago Sando)",
+  "summary": "A konbini-style egg salad sandwich: hand-chopped and fork-mashed eggs with a soft yolk, Kewpie, a pinch of sugar and white pepper and chives, spread thick between crustless milk bread.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/7SixjIlfnIw.json"
+  },
+  "cuisine": "Japanese",
+  "course": "main",
+  "meal_slots": [
+    "breakfast",
+    "lunch",
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Japanese Convenience Store Sandwiches At Home' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it links this video): https://www.joshuaweissman.com/recipes/japanese-convenience-store-sandwiches-at-home-recipe (one page for all three sandos: serves 4, prep 30 min, cook 30 min, 1 loaf of milk bread per sando). Egg salad sando, one of three sandos in the video (each is its own recipe: also strawberry-sando-joshua-weissman and katsu-sando-joshua-weissman). Servings: 4 (stated, written recipe; the video gives no count for this sando). Times left null: the page's 30 + 30 minutes cover all three sandos; the wrapped sandwiches may rest in the fridge 30-60 minutes, which is optional. The video states the eggs, mayo (about 1/2 cup, after starting with 1/3 cup) and chives (1-2 Tbsp, low end used; optional but added, house rule 11). The tiny pinches of sugar and white pepper are entered as 1 pinch each. Our estimates: kosher salt 1/2 tsp for the 'generous pinch' and 1/8 tsp more after tasting. All of the egg salad is assumed to go into the 4 sandwiches ('a thick layer, edge to edge'). Trimmed crusts are not counted. Milk bread: the page lists 1 loaf per sando, cut into 1-inch slices; 4 sandwiches use 8 slices. With the crusts trimmed we estimate 40 g per slice (about 50 g with crust, from a roughly 1 lb loaf of about 9 one-inch slices), 8 x 40 = 320 g. Milk bread uses USDA commercial white bread as a proxy (new_h6.csv). Kewpie uses USDA regular mayonnaise.",
+  "ingredients": [
+    {
+      "group": "Egg salad",
+      "ingredient": "egg",
+      "text": "12 large eggs, boiled 10 minutes, chilled and peeled",
+      "quantity": 12,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "we have 12 eggs",
+      "preparation": "boiled 10 minutes, chilled, peeled",
+      "amount_note": "The video says 12 eggs; the written recipe says large.",
+      "t": 50.0
+    },
+    {
+      "group": "Egg salad",
+      "ingredient": "sugar",
+      "text": "A tiny pinch of sugar",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "tiny pinch of ... sugar to taste",
+      "t": 230.48
+    },
+    {
+      "group": "Egg salad",
+      "ingredient": "white-pepper",
+      "text": "A tiny pinch of white pepper",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "tiny pinch of white",
+      "t": 240.04
+    },
+    {
+      "group": "Egg salad",
+      "ingredient": "kosher-salt",
+      "text": "A generous pinch of kosher salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "generous pinch of kosher salt",
+      "amount_note": "'A generous pinch' stated; 1/2 tsp kosher salt is our estimate.",
+      "t": 242.0
+    },
+    {
+      "group": "Egg salad",
+      "ingredient": "mayonnaise",
+      "text": "About 1/2 cup mayonnaise (Kewpie)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about a half cup of mayo",
+      "amount_note": "He adds about 1/3 cup, then more, about 1/2 cup in all; the written recipe says 1/2 cup Kewpie.",
+      "t": 264.16
+    },
+    {
+      "group": "Egg salad",
+      "ingredient": "kosher-salt",
+      "text": "A little more salt, to taste",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "going to add just a little bit of salt",
+      "amount_note": "'Just a little bit of salt' after tasting; 1/8 tsp kosher salt is our estimate.",
+      "t": 276.0
+    },
+    {
+      "group": "Egg salad",
+      "ingredient": "chives",
+      "text": "1-2 Tbsp very thinly sliced chives (optional)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "tablespoon or two of very thinly sliced chives",
+      "preparation": "very thinly sliced",
+      "amount_note": "He says one to two tablespoons; we use the low end, 1 Tbsp. Optional, but he adds it.",
+      "t": 283.32
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "milk-bread",
+      "text": "8 slices milk bread, 1 inch thick, crusts trimmed",
+      "quantity": 320,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "slice your milk bread into 1-in slices",
+      "amount_note": "Two slices per sandwich, 4 sandwiches (the written recipe: 1 loaf, 1-inch slices). Our estimate: 40 g per crustless 1-inch slice x 8 = 320 g.",
+      "t": 301.88
+    }
+  ],
+  "steps": [
+    {
+      "t": 52,
+      "text": "Lower the eggs into boiling water (a spider helps) and boil 10 minutes, then move them to ice water until cold to the touch."
+    },
+    {
+      "t": 85,
+      "text": "Tap and gently roll each egg to crack the shell all over, then peel it under water in a bowl, starting from the wide end."
+    },
+    {
+      "t": 160,
+      "text": "Halve the eggs, turn them cut side down, bunch them together and chop through them in several directions. Move to a bowl and mash against the side with a fork, stirring now and then, to a medium-fine mix of different-sized pieces."
+    },
+    {
+      "t": 230,
+      "text": "Season with a tiny pinch each of sugar and white pepper and a generous pinch of kosher salt, then fold in about 1/2 cup mayo, adding it in stages until thick and fluffy. Taste, add a little more salt, and stir in the chives."
+    },
+    {
+      "t": 302,
+      "text": "Cut the milk bread into 1-inch slices. Spread a thick layer of egg salad edge to edge on one slice, top with another and trim off the crusts."
+    },
+    {
+      "t": 313,
+      "text": "Wrap in plastic and chill 30-60 minutes if you like, then cut on the diagonal."
+    }
+  ]
+}

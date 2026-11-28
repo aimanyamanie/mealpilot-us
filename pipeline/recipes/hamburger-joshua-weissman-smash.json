@@ -1,0 +1,406 @@
+{
+  "slug": "hamburger-joshua-weissman-smash",
+  "market": "US",
+  "title": "Oklahoma-Style Double Smash Burger",
+  "summary": "Two thin 2 oz patties smashed into paper-thin onion, stacked with American cheese on a soft bun with homemade dill pickles and a mayo-mustard-ketchup burger sauce.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/oFSgLH8AN7w.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Perfect Hamburger at Home (2 Ways)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it links this video): https://www.joshuaweissman.com/recipes/the-perfect-hamburger-recipes-2-ways (one page for both burgers: serves 4, prep 20 min, cook 25 min). Version 1 of 2: the Oklahoma-style double smash burger; the thick burger is the second version, in its own file. Servings: 4, stated in the video ('2 oz per patty, 4 ounces per burger, you got four servings') and on the page. Times are left null: the page's 20 + 25 minutes cover the pickles, sauce and both burgers together and are not split by version. The pickles must also cool to room temperature before use (not timed). Pickles: the homemade quick pickles are made in the video and shared by both burgers, so the batch lines are repeated here (house rule 6) but not counted; instead the pickles eaten are counted as 80 g of USDA dill pickle (our estimate, 20 g per burger). The video says 1 Tbsp coriander seeds and the page says 1 tsp; not counted either way. Sauce: belongs to the smash burger (the thick burger uses plain mayo and mustard). It makes about 1 1/2 cups for 4 small burgers, spread on the bottom bun only, so it is counted at 50% (house rule 10 default; our judgment that the batch is bigger than what goes on). Chives: video 1-2 Tbsp, page 2 Tbsp; we use 2 Tbsp as the batch. MSG: 'a pinch, maybe two', one pinch used. Salt and pepper to taste in the sauce are not counted. Onion: the video says one yellow onion; the page says 1/2 white onion; the video wins. Our estimates: 1 tsp kosher salt for the patties (house rule 4); pickles 80 g. From the written recipe: 4 potato or milk buns. Bun toasting is offered three ways (butter, toaster, or untoasted) with no amount, so the butter is not counted. Buns use a plain white hamburger-bun record as a proxy for potato or milk buns. 75-80% lean beef uses the 80/20 record.",
+  "ingredients": [
+    {
+      "group": "Homemade dill pickles (batch)",
+      "ingredient": "cucumber",
+      "text": "5 pickling cucumbers, sliced about 1/4 inch thick",
+      "quantity": 5,
+      "unit": null,
+      "preparation": "sliced 1/4 inch",
+      "basis": "stated",
+      "evidence": "five pickling cucumbers",
+      "in_nutrition": false,
+      "excluded_reason": "pickle brine and batch ingredients; the pickles eaten are counted on the dill pickle line",
+      "t": 73.68
+    },
+    {
+      "group": "Homemade dill pickles (batch)",
+      "ingredient": "white-vinegar",
+      "text": "1 cup white distilled vinegar",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 cup of white distilled vinegar",
+      "in_nutrition": false,
+      "excluded_reason": "pickle brine and batch ingredients; the pickles eaten are counted on the dill pickle line",
+      "t": 55.76
+    },
+    {
+      "group": "Homemade dill pickles (batch)",
+      "ingredient": "water",
+      "text": "1/2 cup water",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half a cup of water",
+      "in_nutrition": false,
+      "excluded_reason": "pickle brine and batch ingredients; the pickles eaten are counted on the dill pickle line",
+      "t": 57.52
+    },
+    {
+      "group": "Homemade dill pickles (batch)",
+      "ingredient": "sugar",
+      "text": "2 Tbsp sugar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tbsps of sugar",
+      "in_nutrition": false,
+      "excluded_reason": "pickle brine and batch ingredients; the pickles eaten are counted on the dill pickle line",
+      "t": 57.52
+    },
+    {
+      "group": "Homemade dill pickles (batch)",
+      "ingredient": "kosher-salt",
+      "text": "1 1/2 Tbsp kosher salt",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 and 1/2 tbsps of kosher salt",
+      "in_nutrition": false,
+      "excluded_reason": "pickle brine and batch ingredients; the pickles eaten are counted on the dill pickle line",
+      "t": 60.399
+    },
+    {
+      "group": "Homemade dill pickles (batch)",
+      "ingredient": "coriander",
+      "text": "1 Tbsp coriander seeds",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of coriander seeds",
+      "amount_note": "Video says 1 Tbsp; the written recipe says 1 tsp (2 g). Not counted either way.",
+      "in_nutrition": false,
+      "excluded_reason": "pickle brine and batch ingredients; the pickles eaten are counted on the dill pickle line",
+      "t": 62.559
+    },
+    {
+      "group": "Homemade dill pickles (batch)",
+      "ingredient": "black-pepper",
+      "text": "1 tsp black peppercorns",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 tsp of black pepperc corns",
+      "in_nutrition": false,
+      "excluded_reason": "pickle brine and batch ingredients; the pickles eaten are counted on the dill pickle line",
+      "t": 62.559,
+      "qualifier": "ground"
+    },
+    {
+      "group": "Homemade dill pickles (batch)",
+      "ingredient": "garlic",
+      "text": "2 cloves garlic, lightly bruised",
+      "quantity": 2,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "two cloves of garlic. just lightly bruise them",
+      "in_nutrition": false,
+      "excluded_reason": "pickle brine and batch ingredients; the pickles eaten are counted on the dill pickle line",
+      "t": 96.24
+    },
+    {
+      "group": "Homemade dill pickles (batch)",
+      "ingredient": "dill-fresh",
+      "text": "A few generous sprigs of dill",
+      "quantity": 3,
+      "unit": "sprig",
+      "basis": "stated",
+      "evidence": "generous sprigs of dill",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-perfect-hamburger-recipes-2-ways",
+      "amount_note": "Video: 'nice few generous sprigs'; written recipe: 3 large sprigs dill.",
+      "in_nutrition": false,
+      "excluded_reason": "pickle brine and batch ingredients; the pickles eaten are counted on the dill pickle line",
+      "t": 100.479
+    },
+    {
+      "group": "Burger sauce (spread)",
+      "ingredient": "mayonnaise",
+      "text": "3/4 cup mayonnaise",
+      "quantity": "3/8",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "3/4 of a cup of a mayo",
+      "amount_note": "3/4 cup stated. Full batch stated in text. The sauce (about 1 1/2 cups) is spread only on the bottom bun of 4 small burgers and is clearly more than goes on, so 50% is counted (house rule 10 default).",
+      "amount_source": "our_estimate",
+      "t": 106.159
+    },
+    {
+      "group": "Burger sauce (spread)",
+      "ingredient": "mustard-yellow",
+      "text": "1/3 cup yellow mustard",
+      "quantity": "1/6",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "a third cup of yellow mustard",
+      "amount_note": "1/3 cup stated. Full batch stated in text. The sauce (about 1 1/2 cups) is spread only on the bottom bun of 4 small burgers and is clearly more than goes on, so 50% is counted (house rule 10 default).",
+      "amount_source": "our_estimate",
+      "t": 117.04
+    },
+    {
+      "group": "Burger sauce (spread)",
+      "ingredient": "ketchup",
+      "text": "1/3 cup ketchup",
+      "quantity": "1/6",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "a/3 cup of ketchup",
+      "amount_note": "1/3 cup stated (caption reads 'a/3'; the written recipe confirms 1/3 cup). Full batch stated in text. The sauce (about 1 1/2 cups) is spread only on the bottom bun of 4 small burgers and is clearly more than goes on, so 50% is counted (house rule 10 default).",
+      "amount_source": "our_estimate",
+      "t": 118.96
+    },
+    {
+      "group": "Burger sauce (spread)",
+      "ingredient": "chives",
+      "text": "1-2 Tbsp chives, thinly sliced",
+      "quantity": 1,
+      "unit": "tbsp",
+      "preparation": "thinly sliced",
+      "basis": "estimated",
+      "evidence": "about 1 to 2 tablespoons of thinly sliced chives",
+      "amount_note": "Video: 1 to 2 Tbsp; written recipe: 2 Tbsp (6 g), so 2 Tbsp is the batch. Full batch stated in text. The sauce (about 1 1/2 cups) is spread only on the bottom bun of 4 small burgers and is clearly more than goes on, so 50% is counted (house rule 10 default).",
+      "amount_source": "our_estimate",
+      "t": 118.96
+    },
+    {
+      "group": "Burger sauce (spread)",
+      "ingredient": "sugar",
+      "text": "1 tsp granulated sugar",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "1 teaspoon of granulated sugar",
+      "amount_note": "1 tsp stated. Full batch stated in text. The sauce (about 1 1/2 cups) is spread only on the bottom bun of 4 small burgers and is clearly more than goes on, so 50% is counted (house rule 10 default).",
+      "amount_source": "our_estimate",
+      "t": 121.6
+    },
+    {
+      "group": "Burger sauce (spread)",
+      "ingredient": "worcestershire-sauce",
+      "text": "1 Tbsp Worcestershire sauce",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "1 tbsp of worer sauce",
+      "amount_note": "1 Tbsp stated (caption: 'worer sauce'). Full batch stated in text. The sauce (about 1 1/2 cups) is spread only on the bottom bun of 4 small burgers and is clearly more than goes on, so 50% is counted (house rule 10 default).",
+      "amount_source": "our_estimate",
+      "t": 124.399
+    },
+    {
+      "group": "Burger sauce (spread)",
+      "ingredient": "msg",
+      "text": "A pinch of MSG, maybe two",
+      "quantity": "1/2",
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a little pinch of msg, maybe two",
+      "amount_note": "1 pinch stated (we take the first, 'maybe two' not used). Full batch stated in text. The sauce (about 1 1/2 cups) is spread only on the bottom bun of 4 small burgers and is clearly more than goes on, so 50% is counted (house rule 10 default).",
+      "amount_source": "our_estimate",
+      "t": 126.88
+    },
+    {
+      "group": "Burger sauce (spread)",
+      "ingredient": "garlic",
+      "text": "2 cloves garlic, grated",
+      "quantity": 1,
+      "unit": "clove",
+      "preparation": "grated",
+      "basis": "estimated",
+      "evidence": "two cloves of garlic, grated",
+      "amount_note": "2 cloves stated. Full batch stated in text. The sauce (about 1 1/2 cups) is spread only on the bottom bun of 4 small burgers and is clearly more than goes on, so 50% is counted (house rule 10 default).",
+      "amount_source": "our_estimate",
+      "t": 129.92
+    },
+    {
+      "group": "Burger sauce (spread)",
+      "ingredient": "salt",
+      "text": "Salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "salt and pepper to taste. now whisk",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 132.879
+    },
+    {
+      "group": "Burger sauce (spread)",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "salt and pepper to taste. now whisk",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 132.879
+    },
+    {
+      "group": "Burgers",
+      "ingredient": "onion",
+      "text": "1 yellow onion, sliced paper-thin on a mandoline",
+      "quantity": 1,
+      "unit": "whole",
+      "preparation": "sliced paper-thin",
+      "basis": "stated",
+      "evidence": "one yellow onion",
+      "amount_note": "Video: one yellow onion, outer layer removed; the written recipe says 1/2 white onion. The video wins; all of it goes into the smash.",
+      "t": 151.68
+    },
+    {
+      "group": "Burgers",
+      "ingredient": "beef-ground-80",
+      "text": "1 lb 75-80% lean ground beef, in eight 2 oz balls",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "lean ground beef. one lb",
+      "t": 209.519
+    },
+    {
+      "group": "Burgers",
+      "ingredient": "kosher-salt",
+      "text": "Salt, to taste, on both sides of each patty",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season to taste with salt and pepper on both of them",
+      "amount_note": "No amount stated; 1 tsp kosher salt (3 g) across 8 small patties seasoned on both sides is our estimate (house rule 4). The written recipe names kosher salt.",
+      "amount_source": "our_estimate",
+      "t": 261.04
+    },
+    {
+      "group": "Burgers",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "season to taste with salt and pepper on both of them",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 261.04
+    },
+    {
+      "group": "Burgers",
+      "ingredient": "american-cheese",
+      "text": "8 slices American cheese (one per patty)",
+      "quantity": 8,
+      "unit": "slice",
+      "basis": "stated",
+      "evidence": "add a slice of american cheese on both patties",
+      "amount_note": "One slice on each of the 8 patties; the written recipe also says 8 slices.",
+      "t": 266.8,
+      "qualifier": "3/4 oz"
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "hamburger-bun-white",
+      "text": "4 soft potato or milk burger buns",
+      "quantity": 4,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "slice your buns in half",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-perfect-hamburger-recipes-2-ways",
+      "amount_note": "The video does not give a count; the written recipe lists 4 potato or milk burger buns. White-bun record is a proxy.",
+      "t": 238.48
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "butter-unsalted",
+      "text": "Butter, for toasting the buns (or use a toaster, or leave untoasted)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "slice your buns in half and toast them in butter",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 238.48
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "dill-pickle",
+      "text": "Homemade dill pickle slices, as eaten (our estimate)",
+      "quantity": 80,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "followed by your pickles",
+      "amount_note": "No amount stated. About 20 g (3-4 slices) per burger x 4 burgers = 80 g, entered as USDA dill pickle, the closest record to his quick vinegar pickle. The brine and the rest of the 5-cucumber batch are not counted.",
+      "amount_source": "our_estimate",
+      "t": 275.36
+    }
+  ],
+  "steps": [
+    {
+      "t": 55,
+      "text": "Pickles: bring the vinegar, water, sugar, kosher salt, coriander seeds and peppercorns to a boil over medium-high."
+    },
+    {
+      "t": 72,
+      "text": "Slice the pickling cucumbers about 1/4 inch thick on a mandoline and pack them into a heatproof jar."
+    },
+    {
+      "t": 91,
+      "text": "Pour the boiling brine over the cucumbers, add the bruised garlic and dill sprigs, press them under, and cool to room temperature."
+    },
+    {
+      "t": 106,
+      "text": "Sauce: whisk the mayonnaise, yellow mustard, ketchup, chives, sugar, Worcestershire, MSG and grated garlic with salt and pepper until smooth."
+    },
+    {
+      "t": 149,
+      "text": "Trim the yellow onion, remove the outer layer, and slice it as thin as possible, ideally on a mandoline."
+    },
+    {
+      "t": 207,
+      "text": "Divide the ground beef into eight 2 oz portions and roll them into rough balls."
+    },
+    {
+      "t": 237,
+      "text": "Split the buns and toast them in butter or a toaster, or leave them soft."
+    },
+    {
+      "t": 246,
+      "text": "Heat a griddle or skillet to medium-high. Put down two beef balls, pile thin onion on each, and smash to about 1/4 inch. Season with salt and pepper."
+    },
+    {
+      "t": 262,
+      "text": "Cook 1-2 minutes, scrape under the patties and flip so the onion is underneath. Season again, lay a slice of American cheese on each, and cook 30 seconds more."
+    },
+    {
+      "t": 270,
+      "text": "Stack one patty on the other. Build each burger: bottom bun, sauce, pickles, the double cheese patty, and the top bun."
+    }
+  ]
+}

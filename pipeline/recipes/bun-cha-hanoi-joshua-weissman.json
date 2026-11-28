@@ -1,0 +1,576 @@
+{
+  "slug": "bun-cha-hanoi-joshua-weissman",
+  "market": "US",
+  "title": "Bun Cha Hanoi with Crispy Spring Rolls",
+  "summary": "Grilled lemongrass pork patties and caramelized pork belly served in a warm sweet-salty fish sauce broth with quick-pickled carrot and daikon, rice vermicelli, fresh herbs and fried pork-and-shrimp spring rolls.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/-2RjqDwbrZQ.json"
+  },
+  "cuisine": "Vietnamese",
+  "course": "main",
+  "meal_slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 60,
+  "cook_minutes": 60,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Most Underrated Vietnamese Dish (Bun Cha Hanoi)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it links this video): https://joshuaweissman.com/recipes/bun-cha-hanoi-vietnamese-pork-meatballs-recipe (serves 6, prep 1 hour, cook 1 hour). Servings: 6 (stated, written recipe; the video makes 28-30 small patties). Marinating, not in prep_minutes: both porks marinate at least 30 minutes, ideally overnight. The video states the meatball, pork belly, pickle, broth and spring-roll amounts. Discrepancy: the video says 2 1/2 tsp ('tspoon') of sugar in the meatballs and adds 'I know it's a lot'; the written recipe gives 2.5 Tbsp (31 g). The transcript wins under the guide, so 2 1/2 tsp is used; if the page is right, sugar is understated by about 21 g for the batch. From the written recipe: 2 medium shallots (the video shows one shallot without a count), 1/2 lb daikon (video: 'one daikon'), 8-10 rice paper wrappers (low end, 8), and the serving items: 16 oz rice vermicelli (taken as the dry package weight), 10 garlic cloves, 5 bird's eye chilies, and 1 bunch each of Thai basil, cilantro and perilla. Our weight estimates: shallot 35 g each, lemongrass lower half 15 g, wood ear mushrooms 10 g each rehydrated, rice paper about 9 g a sheet, bird's eye chili 1.5 g each, and herb bunches of 40 g (Thai basil, perilla) and 60 g (cilantro). The serving herbs, garlic and chilies are 'as you please' in the video; they are counted at the written recipe's amounts (house rule 8: a garnish with an amount counts), as asked for this batch. The written recipe also lists 1 head of green leaf lettuce for serving; the video never names it, so it has no evidence quote and is left out (about 9 kcal per serving). Broth (dipping broth): it is ladled over the meat and the noodles are dunked in it, but it is not all drunk and no share is stated, so 50% of each broth ingredient is counted (house rule 10 default for a tossed sauce, as asked for this batch); text keeps the full batch. Pork belly marinade: tossed and massaged in and not poured off, so it is counted in full. Pickles: the vegetables are counted in full; the brine (vinegar, water, sugar, salt) is poured over and left behind, so it is excluded (house rule 3; the salt and sugar the vegetables absorb are not counted). Spring rolls (cha gio): optional on the page, but he makes and serves them, so they count (house rule 11); fried in about 3 quarts of oil, which is excluded, with absorbed oil at 10% of the raw rolls' weight (house rule 2; arithmetic on that line). The tiny test patty of filling is ignored. Cooking spray on the grill is not counted (amount not stated). Thai basil uses USDA sweet basil; perilla uses basil as a proxy; pork stock, lemongrass, daikon, rice noodles (dry and cooked), rice paper and wood ear are proposed in new_h11.csv.",
+  "ingredients": [
+    {
+      "group": "Grilled pork patties",
+      "ingredient": "lemongrass",
+      "text": "1 stalk lemongrass, bottom half only, bruised and very finely chopped",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "bottom half, bruised, very finely chopped",
+      "basis": "estimated",
+      "evidence": "one stock of lemongrass",
+      "amount_source": "our_estimate",
+      "amount_note": "1 stalk stated; he uses only the tender bottom half. 15 g for that part is our estimate.",
+      "t": 51.12
+    },
+    {
+      "group": "Grilled pork patties",
+      "ingredient": "shallot",
+      "text": "2 medium shallots, very finely chopped",
+      "quantity": 70,
+      "unit": "g",
+      "preparation": "very finely chopped",
+      "basis": "estimated",
+      "evidence": "shallot. you're going to cut that in half",
+      "amount_source": "our_estimate",
+      "amount_note": "The video shows a shallot without a count; the written recipe gives 2 medium shallots. 35 g per medium shallot is our estimate: 2 x 35 = 70 g.",
+      "t": 110.079
+    },
+    {
+      "group": "Grilled pork patties",
+      "ingredient": "garlic",
+      "text": "4 garlic cloves, finely chopped",
+      "quantity": 4,
+      "unit": "clove",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "four cloves of garlic, also finely chopped",
+      "t": 122.799
+    },
+    {
+      "group": "Grilled pork patties",
+      "ingredient": "basil-fresh",
+      "text": "1/2 cup finely chopped Thai basil",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "chopped",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "we've got thai basil ... about a half cup finely chopped",
+      "amount_note": "The written recipe gives 15 g for the 1/2 cup. USDA sweet basil stands in for Thai basil.",
+      "t": 135.12
+    },
+    {
+      "group": "Grilled pork patties",
+      "ingredient": "pork-ground",
+      "text": "1 1/2 lb fatty ground pork",
+      "quantity": "1 1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "1 and 12 lbs of fatty ground pork",
+      "amount_note": "Captions read '1 and 12 lbs'; he means 1 1/2 lb, as in the written recipe (684 g).",
+      "t": 151.52
+    },
+    {
+      "group": "Grilled pork patties",
+      "ingredient": "black-pepper",
+      "text": "2 tsp ground black pepper",
+      "quantity": 2,
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "2 tsp of ground black pepper",
+      "t": 157.92
+    },
+    {
+      "group": "Grilled pork patties",
+      "ingredient": "sugar",
+      "text": "2 1/2 tsp sugar (written recipe: 2 1/2 Tbsp)",
+      "quantity": "2 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 and 1/2 tspoon of sugar. i know it's a lot",
+      "amount_note": "Video: 2 1/2 tsp; the written recipe gives 2.5 Tbsp (31 g). The transcript wins (guide), so this may understate sugar; see notes.",
+      "t": 160.64
+    },
+    {
+      "group": "Grilled pork patties",
+      "ingredient": "fish-sauce",
+      "text": "3 Tbsp fish sauce",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "3 tablespoons of fish sauce",
+      "t": 163.28
+    },
+    {
+      "group": "Grilled pork patties",
+      "ingredient": "canola-oil",
+      "text": "Cooking spray, for the grill",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "spraying our grill with cooking spray",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 611.12
+    },
+    {
+      "group": "Grilled pork belly",
+      "ingredient": "sugar",
+      "text": "2 Tbsp sugar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "that's going to be 2 tbsps of sugar",
+      "t": 207.84
+    },
+    {
+      "group": "Grilled pork belly",
+      "ingredient": "fish-sauce",
+      "text": "2 1/2 Tbsp fish sauce",
+      "quantity": "2 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 and 1/2 tbsps of fish sauce",
+      "t": 209.04
+    },
+    {
+      "group": "Grilled pork belly",
+      "ingredient": "garlic",
+      "text": "3 garlic cloves, finely chopped",
+      "quantity": 3,
+      "unit": "clove",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "three cloves of garlic, finely chopped",
+      "t": 214.56
+    },
+    {
+      "group": "Grilled pork belly",
+      "ingredient": "green-onion",
+      "text": "2 green onions, whites only, finely chopped",
+      "quantity": 2,
+      "unit": "medium",
+      "preparation": "whites only, finely chopped",
+      "basis": "stated",
+      "evidence": "two green onions, just the whites, finely chopped",
+      "amount_note": "Whole-onion weight is used, so this slightly overstates the whites.",
+      "t": 219.519
+    },
+    {
+      "group": "Grilled pork belly",
+      "ingredient": "pork-belly",
+      "text": "1 1/2 lb skinless pork belly, cut into 2-2 1/2 in pieces 1/4 in thick",
+      "quantity": "1 1/2",
+      "unit": "lb",
+      "preparation": "cut into 2-2 1/2 in lengths, sliced 1/4 in thick",
+      "basis": "stated",
+      "evidence": "12 lbs of a beautiful skinless pork belly",
+      "amount_note": "Captions read '1 and 12 lbs'; he means 1 1/2 lb, as in the written recipe (684 g).",
+      "t": 227.519
+    },
+    {
+      "group": "Quick pickles",
+      "ingredient": "white-vinegar",
+      "text": "2 cups white distilled vinegar (brine)",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "2 cups of white distilled vinegar",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, left behind (house rule 3)",
+      "t": 276.72
+    },
+    {
+      "group": "Quick pickles",
+      "ingredient": "water",
+      "text": "1 1/2 cups water (brine)",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 and 1/2 cups of water",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, left behind (house rule 3)",
+      "t": 278.72
+    },
+    {
+      "group": "Quick pickles",
+      "ingredient": "sugar",
+      "text": "1/4 cup sugar (brine)",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of sugar",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, left behind (house rule 3)",
+      "t": 280.72
+    },
+    {
+      "group": "Quick pickles",
+      "ingredient": "kosher-salt",
+      "text": "1 Tbsp kosher salt (brine)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of kosher salt",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, left behind (house rule 3)",
+      "t": 283.52
+    },
+    {
+      "group": "Quick pickles",
+      "ingredient": "carrot",
+      "text": "2 large carrots, peeled and sliced 1/8 in thick",
+      "quantity": 2,
+      "unit": "large",
+      "preparation": "peeled, halved lengthwise, sliced 1/8 in",
+      "basis": "stated",
+      "evidence": "two largeish carrots",
+      "t": 290.88
+    },
+    {
+      "group": "Quick pickles",
+      "ingredient": "daikon",
+      "text": "1 daikon (about 1/2 lb), peeled and sliced 1/8 in thick",
+      "quantity": "1/2",
+      "unit": "lb",
+      "preparation": "peeled, halved lengthwise, sliced 1/8 in",
+      "basis": "stated",
+      "evidence": "and one daicon",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/bun-cha-hanoi-vietnamese-pork-meatballs-recipe",
+      "amount_note": "The video says one daikon (size not given); the written recipe gives 1/2 lb (227 g).",
+      "t": 293.199
+    },
+    {
+      "group": "Broth (half counted)",
+      "ingredient": "pork-stock",
+      "text": "4 1/2 cups pork stock (or water)",
+      "quantity": "2 1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "4 and 1/2 cups of a nice flavorful pork stock",
+      "amount_source": "our_estimate",
+      "amount_note": "4 1/2 cups stated (full batch). The broth is ladled over the meat and used for dunking; no share stated, so 50% is counted (house rule 10).",
+      "t": 395.039
+    },
+    {
+      "group": "Broth (half counted)",
+      "ingredient": "sugar",
+      "text": "1/2 cup white sugar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "half a cup of white sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 cup stated (full batch); 50% counted (house rule 10).",
+      "t": 403.759
+    },
+    {
+      "group": "Broth (half counted)",
+      "ingredient": "fish-sauce",
+      "text": "1/2 cup fish sauce",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "half a cup of fish sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 cup stated (full batch); 50% counted (house rule 10).",
+      "t": 405.6
+    },
+    {
+      "group": "Broth (half counted)",
+      "ingredient": "white-vinegar",
+      "text": "3 Tbsp white distilled vinegar",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "half a cup of fish sauce, and 3 tablespoon ... of white distilled vinegar",
+      "amount_source": "our_estimate",
+      "amount_note": "3 Tbsp stated (full batch); 50% counted (house rule 10).",
+      "t": 405.6
+    },
+    {
+      "group": "Spring rolls (cha gio)",
+      "ingredient": "wood-ear-mushroom",
+      "text": "5 wood ear mushrooms, finely chopped",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "basis": "estimated",
+      "evidence": "five woodier mushrooms",
+      "amount_source": "our_estimate",
+      "amount_note": "5 mushrooms stated (captions: 'woodier'); 10 g each, rehydrated, is our estimate: 5 x 10 = 50 g. He calls them optional but uses them.",
+      "t": 459.84
+    },
+    {
+      "group": "Spring rolls (cha gio)",
+      "ingredient": "rice-noodles-cooked",
+      "text": "About 1 cup cooked rice vermicelli, cut into 1-inch lengths",
+      "quantity": 1,
+      "unit": "cup",
+      "preparation": "cut into about 1-inch lengths",
+      "basis": "stated",
+      "evidence": "pre-cooked rice noodles. about a cup of those",
+      "amount_note": "The written recipe instead gives 2 oz (57 g) dried vermicelli, rehydrated; the video's cooked cup is used.",
+      "t": 475.599
+    },
+    {
+      "group": "Spring rolls (cha gio)",
+      "ingredient": "shrimp",
+      "text": "1/2 lb peeled, deveined shrimp, finely chopped",
+      "quantity": "1/2",
+      "unit": "lb",
+      "preparation": "finely chopped to a coarse paste",
+      "basis": "stated",
+      "evidence": "a half pound of shrimp",
+      "t": 487.52
+    },
+    {
+      "group": "Spring rolls (cha gio)",
+      "ingredient": "pork-ground",
+      "text": "1/2 lb ground pork",
+      "quantity": "1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "pound of ground pork, 1 teaspoon kosher salt",
+      "t": 512.719
+    },
+    {
+      "group": "Spring rolls (cha gio)",
+      "ingredient": "kosher-salt",
+      "text": "1 tsp kosher salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 teaspoon kosher salt",
+      "t": 512.719
+    },
+    {
+      "group": "Spring rolls (cha gio)",
+      "ingredient": "green-onion",
+      "text": "2 green onions, whites only, finely chopped",
+      "quantity": 2,
+      "unit": "medium",
+      "preparation": "whites only, finely chopped",
+      "basis": "stated",
+      "evidence": "the whites finely chopped, of two green onions",
+      "amount_note": "Whole-onion weight is used, so this slightly overstates the whites.",
+      "t": 515.36
+    },
+    {
+      "group": "Spring rolls (cha gio)",
+      "ingredient": "carrot",
+      "text": "1 medium carrot, julienned",
+      "quantity": 1,
+      "unit": "medium",
+      "preparation": "julienned",
+      "basis": "stated",
+      "evidence": "one medium carrot, julien",
+      "t": 519.42
+    },
+    {
+      "group": "Spring rolls (cha gio)",
+      "ingredient": "egg",
+      "text": "2 large eggs",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two large eggs",
+      "t": 525.04
+    },
+    {
+      "group": "Spring rolls (cha gio)",
+      "ingredient": "rice-paper",
+      "text": "8-10 rice paper wrappers",
+      "quantity": 8,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "soak our rice paper in lukewarm water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/bun-cha-hanoi-vietnamese-pork-meatballs-recipe",
+      "amount_note": "The video gives no count; the written recipe gives 8-10 wrappers. We use the low end, 8.",
+      "t": 569.36
+    },
+    {
+      "group": "Spring rolls (cha gio)",
+      "ingredient": "canola-oil",
+      "text": "About 3 quarts high-smoke-point oil, for frying at 350°F",
+      "quantity": 3,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "so like 3 quarts of oil",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 660.8
+    },
+    {
+      "group": "Spring rolls (cha gio)",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 95,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "so like 3 quarts of oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw weight of the rolls (house rule). Filling: shrimp 227 g + ground pork 227 g + cooked rice noodles 176 g (USDA 1 cup) + wood ear 50 g + kosher salt 3 g + green onion 30 g (2 x 15 g) + carrot 61 g (USDA medium) + eggs 100 g (2 x 50 g) = 874 g; rice paper 8 x 9 g = 72 g; total 946 g x 0.10 = 94.6 g, rounded to 95 g.",
+      "t": 660.8
+    },
+    {
+      "group": "For serving",
+      "ingredient": "rice-noodles",
+      "text": "16 oz rice vermicelli, cooked and cooled",
+      "quantity": 16,
+      "unit": "oz",
+      "preparation": "cooked and cooled",
+      "basis": "stated",
+      "evidence": "take some noodle. dunk that in the broth",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/bun-cha-hanoi-vietnamese-pork-meatballs-recipe",
+      "amount_note": "The video gives no amount; the written recipe gives 16 oz (454 g) rice vermicelli, cooked and cooled. We read 16 oz as the dry package weight.",
+      "t": 736.079
+    },
+    {
+      "group": "For serving",
+      "ingredient": "garlic",
+      "text": "10 garlic cloves, finely chopped, to add to the broth",
+      "quantity": 10,
+      "unit": "clove",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "served with finely chopped garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/bun-cha-hanoi-vietnamese-pork-meatballs-recipe",
+      "amount_note": "The video says to add as much as you like; the written recipe gives 10 cloves.",
+      "t": 720.64
+    },
+    {
+      "group": "For serving",
+      "ingredient": "red-chili",
+      "text": "5 bird's eye chilies, thinly sliced",
+      "quantity": 7.5,
+      "unit": "g",
+      "preparation": "thinly sliced",
+      "basis": "estimated",
+      "evidence": "thinly sliced chilies",
+      "amount_source": "our_estimate",
+      "amount_note": "The written recipe gives 5 bird's eye chilies; 1.5 g each is our estimate: 5 x 1.5 = 7.5 g.",
+      "t": 722.16
+    },
+    {
+      "group": "For serving",
+      "ingredient": "basil-fresh",
+      "text": "1 bunch Thai basil",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "you can use the herbs as you please",
+      "amount_source": "our_estimate",
+      "amount_note": "The video says to use the herbs as you please; the written recipe gives 1 bunch. 40 g per bunch is our estimate.",
+      "t": 750.24
+    },
+    {
+      "group": "For serving",
+      "ingredient": "cilantro",
+      "text": "1 bunch cilantro",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "you can use the herbs as you please",
+      "amount_source": "our_estimate",
+      "amount_note": "The video says to use the herbs as you please; the written recipe gives 1 bunch. 60 g per bunch is our estimate.",
+      "t": 750.24
+    },
+    {
+      "group": "For serving",
+      "ingredient": "perilla-leaf",
+      "text": "1 bunch perilla leaves",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "you can use the herbs as you please",
+      "amount_source": "our_estimate",
+      "amount_note": "The video says to use the herbs as you please; the written recipe gives 1 bunch. 40 g per bunch is our estimate.",
+      "t": 750.24
+    }
+  ],
+  "steps": [
+    {
+      "t": 51,
+      "text": "Patties: bash the lemongrass stalk hard to break it up, discard the dry top, slice the tender bottom half thinly on a steep bias and chop it very fine."
+    },
+    {
+      "t": 110,
+      "text": "Finely chop the shallots, the 4 garlic cloves and the Thai basil (about 1/2 cup) and add them all to the lemongrass."
+    },
+    {
+      "t": 152,
+      "text": "Add the ground pork, black pepper, sugar and fish sauce and work it by hand, folding and pressing, until it turns into one tacky, cohesive mass. Cover and marinate at least 30 minutes, ideally overnight."
+    },
+    {
+      "t": 208,
+      "text": "Pork belly marinade: whisk the sugar, fish sauce, chopped garlic and chopped green onion whites in a bowl."
+    },
+    {
+      "t": 238,
+      "text": "Cut the pork belly into 2-2 1/2 inch lengths, then into 1/4-inch slices. Massage them in the marinade and refrigerate at least 30 minutes, ideally overnight."
+    },
+    {
+      "t": 277,
+      "text": "Pickles: bring the vinegar, water, sugar and kosher salt to a boil. Meanwhile slice the peeled carrots and daikon in half lengthwise, then into 1/8-inch half-moons, by knife or mandoline, and put them in a heatproof container."
+    },
+    {
+      "t": 330,
+      "text": "Pour just enough hot brine over the vegetables to cover. Press a single layer of plastic wrap onto the surface so they stay submerged, and cool to room temperature."
+    },
+    {
+      "t": 394,
+      "text": "Broth: warm the pork stock, sugar, fish sauce and vinegar over medium heat until it just comes to a boil, then turn off the heat and keep it hot."
+    },
+    {
+      "t": 419,
+      "text": "Shape the pork mixture into small 2 oz patties, about 28-30 in all."
+    },
+    {
+      "t": 460,
+      "text": "Spring roll filling: finely chop the wood ear mushrooms, cut the cooked rice noodles into short pieces and chop the shrimp until it holds together like ground meat. Mix with the ground pork, salt, green onion whites and carrot, then mix in the eggs. Fry a little to taste and adjust the seasoning."
+    },
+    {
+      "t": 569,
+      "text": "Dip each rice paper in lukewarm water for 2-5 seconds and lay it on a damp board. Shape some filling along the lower third, roll it over once, fold in the sides and roll up tightly. Repeat with the rest."
+    },
+    {
+      "t": 611,
+      "text": "Spray the grill with cooking spray. Grill the patties over high heat 2-3 minutes per side until charred and cooked through (165°F), then grill the pork belly 2-3 minutes per side, watching for flare-ups. Rest on a sheet tray."
+    },
+    {
+      "t": 655,
+      "text": "Heat about 3 quarts of oil to 350°F and fry the spring rolls, popping any big bubbles, until crisp and 165°F inside. Drain on a wire rack and cut in half."
+    },
+    {
+      "t": 704,
+      "text": "Put the patties and pork belly in shallow bowls, ladle the hot broth over them and top with pickles. Serve with the spring rolls, rice noodles, herbs, chopped garlic and sliced chilies, adding garlic and chilies to the broth to taste and dunking noodles and rolls as you eat."
+    }
+  ]
+}

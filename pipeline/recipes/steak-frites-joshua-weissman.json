@@ -1,0 +1,536 @@
+{
+  "slug": "steak-frites-joshua-weissman",
+  "market": "US",
+  "title": "Steak Frites with Hand-Cut Fries and L'Entrecôte-Style Sauce",
+  "summary": "Butter-basted New York strip with double-fried hand-cut fries and a blended, herb-green butter sauce of anchovy, capers, Dijon, tarragon and parsley in the style of Paris's Le Relais de l'Entrecôte.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/7TSexgaX8SY.json"
+  },
+  "cuisine": "French",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Perfect Steak Frites At Home' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe (serves 2, prep 30 min, cook 30 min, one page for both fry methods and both sauces). This file is the from-scratch version: hand-cut double-fried fries with the L'Entrecôte-style sauce he plates in the video. Servings: 2, stated on the page. Times are left null: the page's 30 + 30 minutes cover both fry methods and both sauces together, are not split by version, and leave out the steaks' 30-minute tempering and (from scratch) the freezing of the fries, ideally overnight. The video shows two fry methods (from scratch and store-bought frozen) and two sauces (a L'Entrecôte-style sauce he calls better, and an easier au poivre); we pair the better and the easier ones as two versions (house rule 6), and the steak lines are repeated in both. Steak: no weight is given anywhere; 14 oz per 1 1/2-inch New York strip is our estimate (28 oz for two). Our estimate of 1 3/4 tsp kosher salt for seasoning the steaks 'very generously' is counted. The searing oil (2-3 Tbsp; page 2 Tbsp) stays in the pan when the steak is lifted out and is not counted; the 1/4 cup basting butter is counted in full because he bastes with it and spoons it over the resting steak, though some is left in the pan. The basting garlic and thyme (counts from the page) are not plated and are not counted. Chives for garnish count at the page's 2 Tbsp (house rule 8); flaky salt and pepper have no amount and are not counted. New York strip uses the USDA top loin steak record. Fries: no potato amount in the video; the page's 1.5 lb (680 g) russets are used, taken as the weight before peeling. The parboiling water with its baking soda, vinegar and salt is drained off and not counted. The potato starch toss is counted at 25% of the page's 1/2 cup as a dry dredge (house rule 3). The fries are deep-fried twice; the pot of oil is not counted, and absorbed oil is 10% of the raw potato weight with the counted starch, 70 g (house rule 2), not doubled for the second fry. Salt on the hot fries, 1 tsp, is our estimate. Sauce: the video states every amount except the shallot and garlic (page: 1 medium shallot, 3 cloves). Of the 1 cup of butter, 1/4 cup sweats the aromatics and he streams in about three-quarters of the remaining melted 3/4 cup, so 13 Tbsp go in. The sauce makes far more than he puts on the plate (half the steak and some fries), with no share stated, so every sauce line counts 50% of the batch (house rule 10); the full batch is about 13 Tbsp butter plus the rest. Shiro dashi is optional but he adds it. The final extra salt or vinegar 'if needed' was not added. Proxies: fresh tarragon and fresh sage use the USDA dried records (a few grams; see new_h9.csv); shiro dashi uses soy sauce; Dijon uses the USDA mustard proxy already in the catalogue. Estimates: shallot 40 g, sage about 0.6 g per leaf, basil and anchovy weights from USDA portions, two pinches of salt at 1/8 tsp each. The optional ketchup he mentions is not included.",
+  "ingredients": [
+    {
+      "group": "Fries",
+      "ingredient": "potato-russet",
+      "text": "Russet potatoes, peeled and cut into 1/4-inch fries",
+      "quantity": "1 1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "rusted potatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "No amount in the video; the written recipe gives 1.5 lb (680 g), taken as the weight before peeling.",
+      "t": 53.96
+    },
+    {
+      "group": "Fries",
+      "ingredient": "water",
+      "text": "3 1/2 quarts water, for parboiling",
+      "quantity": "3 1/2",
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "3 and 1/2 quarts of water",
+      "in_nutrition": false,
+      "excluded_reason": "parboiling water, drained off",
+      "t": 107.479
+    },
+    {
+      "group": "Fries",
+      "ingredient": "baking-soda",
+      "text": "2 tsp baking soda, in the parboiling water",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 tpoon of baking soda",
+      "in_nutrition": false,
+      "excluded_reason": "parboiling water, drained off",
+      "t": 111.719
+    },
+    {
+      "group": "Fries",
+      "ingredient": "white-vinegar",
+      "text": "1 Tbsp white distilled vinegar, in the parboiling water",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of white distilled vinegar",
+      "in_nutrition": false,
+      "excluded_reason": "parboiling water, drained off",
+      "t": 111.719
+    },
+    {
+      "group": "Fries",
+      "ingredient": "kosher-salt",
+      "text": "Salt, to season the parboiling water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "i season my water just a bit with salt",
+      "in_nutrition": false,
+      "excluded_reason": "salt in the parboiling water, drained off (house rule 4)",
+      "t": 126.36
+    },
+    {
+      "group": "Fries",
+      "ingredient": "potato-starch",
+      "text": "Potato starch, for tossing (about 1/2 cup)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a little bit of potato sarch",
+      "amount_source": "our_estimate",
+      "amount_note": "'A little bit' in the video; the written recipe gives 1/2 cup (95 g) for dredging. 25% counted as dry dredge that sticks (house rule 3): 2 Tbsp (24 g).",
+      "t": 232.92
+    },
+    {
+      "group": "Fries",
+      "ingredient": "canola-oil",
+      "text": "Vegetable oil, about 3/4 full in a 7-quart pot (about 3 quarts), for frying at 315°F then 350°F",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "vegetable oil about roughly 34 in a 74 pot",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 252.599
+    },
+    {
+      "group": "Fries",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 70,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "vegetable oil about roughly 34 in a 74 pot",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw weight of the fried food with its counted coating (house rule 2): potatoes 680 g + potato starch 24 g = 704 g; x 10% = 70.4 g, rounded to 70 g. Fried twice in the same oil; not doubled.",
+      "t": 252.599
+    },
+    {
+      "group": "Fries",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, tossed with the hot fries",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "salt them in a bowl while tossing",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('salt them while still hot'); the page says to taste. 1 tsp (3 g) for 1 1/2 lb of potatoes is our estimate.",
+      "t": 897.959
+    },
+    {
+      "group": "Steak",
+      "ingredient": "beef-strip-steak",
+      "text": "2 large New York strip steaks, 1 1/2-2 inches thick, at room temperature",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "we have a beautiful new york strip",
+      "amount_source": "our_estimate",
+      "amount_note": "Neither the video nor the written recipe gives a weight: the video asks for New York strip (or ribeye) at least 1 1/2-2 inches thick, the page says 2 large. 14 oz per steak at 1 1/2 inches is our estimate: 2 x 14 = 28 oz. Boneless cut, no bone adjustment.",
+      "t": 306.32
+    },
+    {
+      "group": "Steak",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt (Diamond Crystal), very generously on both sides",
+      "quantity": "1 3/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season it very generously with kosher salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount stated; he says much of it falls off. Our estimate: about 1 tsp per lb of steak, 1 3/4 tsp for 28 oz.",
+      "t": 376.16
+    },
+    {
+      "group": "Steak",
+      "ingredient": "black-pepper",
+      "text": "A little black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little bit of pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 387.759
+    },
+    {
+      "group": "Steak",
+      "ingredient": "canola-oil",
+      "text": "2-3 Tbsp high-heat oil (vegetable, canola, avocado), for searing",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about two to 3 tablespoons",
+      "in_nutrition": false,
+      "excluded_reason": "searing oil left in the pan; the steak is lifted out",
+      "amount_note": "2-3 Tbsp stated; the written recipe gives 2 Tbsp.",
+      "t": 408.16
+    },
+    {
+      "group": "Steak",
+      "ingredient": "garlic",
+      "text": "4 cloves garlic, lightly crushed, for basting",
+      "quantity": 4,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "lightly crushed garlic to the pan",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "No count in the video; the written recipe gives 4 cloves.",
+      "in_nutrition": false,
+      "excluded_reason": "basting aromatic; not plated",
+      "t": 501.56
+    },
+    {
+      "group": "Steak",
+      "ingredient": "thyme-fresh",
+      "text": "A handful of fresh thyme (about 10 sprigs), for basting",
+      "quantity": 10,
+      "unit": "sprig",
+      "basis": "stated",
+      "evidence": "a handful of fresh thyme",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "'A handful' in the video; the written recipe gives 10 sprigs.",
+      "in_nutrition": false,
+      "excluded_reason": "basting aromatic; not plated",
+      "t": 501.56
+    },
+    {
+      "group": "Steak",
+      "ingredient": "butter-unsalted",
+      "text": "About 1/4 cup unsalted butter, for basting",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "butter probably closer to 1/4 cup",
+      "amount_note": "He says a few tablespoons, closer to 1/4 cup (the page also says 1/4 cup). Counted in full: he bastes the steak with it in the pan and again while it rests, though some stays in the pan.",
+      "t": 507.56
+    },
+    {
+      "group": "To finish",
+      "ingredient": "chives",
+      "text": "Thinly sliced chives, to garnish",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "thinly sliced chives and serve immediately",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "No amount in the video; the written recipe gives 2 Tbsp (6 g) for garnish, so it counts (house rule 8).",
+      "t": 1002.8
+    },
+    {
+      "group": "To finish",
+      "ingredient": "salt",
+      "text": "Flaky salt, on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of flaky salt on top",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1001.639
+    },
+    {
+      "group": "L'Entrecôte-style sauce (50% counted)",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup unsalted butter: 1/4 cup to sweat the shallot and garlic",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "we have one cup of butter",
+      "amount_source": "our_estimate",
+      "amount_note": "1/4 cup (4 Tbsp) of the 1 cup stated goes into the pan. Sauce made in a bigger batch than goes on the plate (he sauces half of each steak and part of the fries, and the share is not stated), so 50% is counted (house rule 10).",
+      "t": 592.16
+    },
+    {
+      "group": "L'Entrecôte-style sauce (50% counted)",
+      "ingredient": "shallot",
+      "text": "1 medium shallot, thinly sliced",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "shallot and garlic both then le sliced",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video; the written recipe gives 1 medium shallot, which we put at 40 g (USDA has no per-shallot weight). Sauce made in a bigger batch than goes on the plate (he sauces half of each steak and part of the fries, and the share is not stated), so 50% is counted (house rule 10).",
+      "t": 589.959
+    },
+    {
+      "group": "L'Entrecôte-style sauce (50% counted)",
+      "ingredient": "garlic",
+      "text": "3 cloves garlic, thinly sliced",
+      "quantity": "1 1/2",
+      "unit": "clove",
+      "basis": "estimated",
+      "evidence": "shallot and garlic both then le sliced",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video; the written recipe gives 3 cloves. Sauce made in a bigger batch than goes on the plate (he sauces half of each steak and part of the fries, and the share is not stated), so 50% is counted (house rule 10).",
+      "t": 589.959
+    },
+    {
+      "group": "L'Entrecôte-style sauce (50% counted)",
+      "ingredient": "kosher-salt",
+      "text": "A tiny bit of salt, to sweat the vegetables",
+      "quantity": "1/16",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "tiny bit of salt to sweat the veg",
+      "amount_source": "our_estimate",
+      "amount_note": "'A tiny bit' stated; one pinch, taken as 1/8 tsp kosher salt, is our estimate. Sauce made in a bigger batch than goes on the plate (he sauces half of each steak and part of the fries, and the share is not stated), so 50% is counted (house rule 10).",
+      "t": 607.76
+    },
+    {
+      "group": "L'Entrecôte-style sauce (50% counted)",
+      "ingredient": "butter-unsalted",
+      "text": "Remaining 3/4 cup butter, melted and streamed in (he used about three-quarters of it)",
+      "quantity": "4 1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "remaining three 1 qu cup of butter",
+      "amount_source": "our_estimate",
+      "amount_note": "3/4 cup (12 Tbsp) melted; he says he left about a quarter of it behind, so 9 Tbsp went in. Sauce made in a bigger batch than goes on the plate (he sauces half of each steak and part of the fries, and the share is not stated), so 50% is counted (house rule 10).",
+      "t": 628.839
+    },
+    {
+      "group": "L'Entrecôte-style sauce (50% counted)",
+      "ingredient": "capers",
+      "text": "2 tsp capers",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "two teaspoons of capers",
+      "amount_source": "our_estimate",
+      "amount_note": "2 tsp stated. Sauce made in a bigger batch than goes on the plate (he sauces half of each steak and part of the fries, and the share is not stated), so 50% is counted (house rule 10).",
+      "t": 644.079
+    },
+    {
+      "group": "L'Entrecôte-style sauce (50% counted)",
+      "ingredient": "dijon-mustard",
+      "text": "2 Tbsp Dijon mustard",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "2 tablespoons of dijon mustard",
+      "amount_source": "our_estimate",
+      "amount_note": "2 Tbsp stated. Sauce made in a bigger batch than goes on the plate (he sauces half of each steak and part of the fries, and the share is not stated), so 50% is counted (house rule 10).",
+      "t": 645.8
+    },
+    {
+      "group": "L'Entrecôte-style sauce (50% counted)",
+      "ingredient": "shiro-dashi",
+      "text": "1 Tbsp shiro dashi (optional)",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "one tbsp of shirashi",
+      "amount_source": "our_estimate",
+      "amount_note": "1 Tbsp stated; optional, but he adds it (house rule 11). Sauce made in a bigger batch than goes on the plate (he sauces half of each steak and part of the fries, and the share is not stated), so 50% is counted (house rule 10).",
+      "optional": true,
+      "t": 651.399
+    },
+    {
+      "group": "L'Entrecôte-style sauce (50% counted)",
+      "ingredient": "worcestershire-sauce",
+      "text": "2 tsp Worcestershire sauce",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "2 tasp of wor stre sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "2 tsp stated. Sauce made in a bigger batch than goes on the plate (he sauces half of each steak and part of the fries, and the share is not stated), so 50% is counted (house rule 10).",
+      "t": 658.639
+    },
+    {
+      "group": "L'Entrecôte-style sauce (50% counted)",
+      "ingredient": "white-vinegar",
+      "text": "1 tsp white distilled vinegar",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "1 teaspoon white distilled vinegar",
+      "amount_source": "our_estimate",
+      "amount_note": "1 tsp stated. Sauce made in a bigger batch than goes on the plate (he sauces half of each steak and part of the fries, and the share is not stated), so 50% is counted (house rule 10).",
+      "t": 658.639
+    },
+    {
+      "group": "L'Entrecôte-style sauce (50% counted)",
+      "ingredient": "kosher-salt",
+      "text": "A pinch of salt",
+      "quantity": "1/16",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "pinch of salt 5 leaves of sage",
+      "amount_source": "our_estimate",
+      "amount_note": "1 pinch stated, converted at 1/8 tsp kosher salt (our conversion; no pinch weight in USDA). Sauce made in a bigger batch than goes on the plate (he sauces half of each steak and part of the fries, and the share is not stated), so 50% is counted (house rule 10).",
+      "t": 662.279
+    },
+    {
+      "group": "L'Entrecôte-style sauce (50% counted)",
+      "ingredient": "sage-fresh",
+      "text": "5 fresh sage leaves",
+      "quantity": "1 1/2",
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 leaves of sage",
+      "amount_source": "our_estimate",
+      "amount_note": "5 leaves stated; about 3 g at our estimate of 0.6 g per leaf. Sauce made in a bigger batch than goes on the plate (he sauces half of each steak and part of the fries, and the share is not stated), so 50% is counted (house rule 10).",
+      "t": 662.279
+    },
+    {
+      "group": "L'Entrecôte-style sauce (50% counted)",
+      "ingredient": "basil-fresh",
+      "text": "7 fresh basil leaves",
+      "quantity": "1 3/4",
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "seven leaves of basil",
+      "amount_source": "our_estimate",
+      "amount_note": "7 leaves stated; 3.5 g at USDA's 5 leaves = 2.5 g. Sauce made in a bigger batch than goes on the plate (he sauces half of each steak and part of the fries, and the share is not stated), so 50% is counted (house rule 10).",
+      "t": 664.44
+    },
+    {
+      "group": "L'Entrecôte-style sauce (50% counted)",
+      "ingredient": "egg-yolk",
+      "text": "1 fresh egg yolk",
+      "quantity": "1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "one fresh egg yolk",
+      "amount_source": "our_estimate",
+      "amount_note": "1 yolk stated. Sauce made in a bigger batch than goes on the plate (he sauces half of each steak and part of the fries, and the share is not stated), so 50% is counted (house rule 10).",
+      "t": 669.2
+    },
+    {
+      "group": "L'Entrecôte-style sauce (50% counted)",
+      "ingredient": "anchovy",
+      "text": "6 anchovy fillets",
+      "quantity": 12,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "six enovy filets",
+      "amount_source": "our_estimate",
+      "amount_note": "6 fillets stated; 24 g at USDA's 4 g per anchovy. Sauce made in a bigger batch than goes on the plate (he sauces half of each steak and part of the fries, and the share is not stated), so 50% is counted (house rule 10).",
+      "t": 671.959
+    },
+    {
+      "group": "L'Entrecôte-style sauce (50% counted)",
+      "ingredient": "parsley",
+      "text": "About 1/4 cup finely chopped parsley (2/3 blended, 1/3 stirred in)",
+      "quantity": "1/8",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "you're going to thinly slice that about 1/4 cup",
+      "amount_source": "our_estimate",
+      "amount_note": "About 1/4 cup stated. Sauce made in a bigger batch than goes on the plate (he sauces half of each steak and part of the fries, and the share is not stated), so 50% is counted (house rule 10).",
+      "t": 574.0
+    },
+    {
+      "group": "L'Entrecôte-style sauce (50% counted)",
+      "ingredient": "tarragon-fresh",
+      "text": "About 1/4 cup finely chopped fresh tarragon (2/3 blended, 1/3 stirred in)",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "same exact amount finally chopped teragon",
+      "amount_source": "our_estimate",
+      "amount_note": "The same amount as the parsley, 1/4 cup, stated; weighed at the written recipe's 10 g for 1/4 cup, because the USDA proxy is dried tarragon. Sauce made in a bigger batch than goes on the plate (he sauces half of each steak and part of the fries, and the share is not stated), so 50% is counted (house rule 10).",
+      "t": 584.72
+    },
+    {
+      "group": "L'Entrecôte-style sauce (50% counted)",
+      "ingredient": "chives",
+      "text": "About 1 Tbsp very thinly sliced chives",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a tablespoon of very thinly sliced chives",
+      "amount_source": "our_estimate",
+      "amount_note": "About 1 Tbsp stated. Sauce made in a bigger batch than goes on the plate (he sauces half of each steak and part of the fries, and the share is not stated), so 50% is counted (house rule 10).",
+      "t": 706.839
+    }
+  ],
+  "steps": [
+    {
+      "t": 53,
+      "text": "Peel the russet potatoes and cut them into 1/4-inch planks, then 1/4-inch fries."
+    },
+    {
+      "t": 107,
+      "text": "Bring 3 1/2 quarts water to a boil with the baking soda, vinegar and a little salt. Parboil the fries 1-3 minutes, just until they bend and crack rather than snap; pull them early rather than late."
+    },
+    {
+      "t": 188,
+      "text": "Drain on a wire rack, spread across two trays so steam does not keep cooking them, and cool completely. Pat dry."
+    },
+    {
+      "t": 231,
+      "text": "Toss the fries with a little potato starch, shake off the excess, spread on a clean tray and freeze until solid."
+    },
+    {
+      "t": 252,
+      "text": "Fill a 7-quart pot about 3/4 full with vegetable oil and heat to 315°F. Fry the frozen fries in batches just until the bubbling slows and the outsides are dry but not colored. Drain."
+    },
+    {
+      "t": 306,
+      "text": "Use thick New York strip (or ribeye) steaks, 1 1/2-2 inches thick, brought to room temperature. Score the fat cap in a 1/4-inch crosshatch without cutting into the meat."
+    },
+    {
+      "t": 364,
+      "text": "Pat the steaks very dry. Season heavily with kosher salt and a little pepper on both sides, from high up, then drag them through the fallen seasoning. Let them sit on paper towels to soak up moisture."
+    },
+    {
+      "t": 402,
+      "text": "Heat 2-3 Tbsp high-heat oil in a 12-inch stainless skillet over medium-high until barely smoking. Lay the steaks in away from you and press for full contact. Sear 2-3 minutes until a crust forms, flip, and sear about 1 minute more."
+    },
+    {
+      "t": 485,
+      "text": "Lower to medium, tilt the steak onto its fat cap at the edge of the pan to render and crisp it. Add the crushed garlic, thyme and about 1/4 cup butter."
+    },
+    {
+      "t": 516,
+      "text": "When the butter has melted, tilt the pan and baste the steak continuously for 1-2 minutes, until it reads 135°F inside for medium rare. Rest it 5 minutes with the garlic on top, spooning over a little more of the brown butter."
+    },
+    {
+      "t": 566,
+      "text": "Sauce: finely chop the parsley and an equal amount of tarragon; thinly slice the shallot and garlic. Melt 1/4 cup of the butter over medium, add the shallot, garlic and a little salt, and sweat 2-4 minutes without browning."
+    },
+    {
+      "t": 627,
+      "text": "Melt the remaining 3/4 cup butter. Put the sweated shallot mixture in a blender with the capers, Dijon, shiro dashi, Worcestershire, vinegar, a pinch of salt, the sage and basil, egg yolk, anchovies and two-thirds of the chopped herbs."
+    },
+    {
+      "t": 682,
+      "text": "Blend on high until smooth, then on medium stream in the melted butter until thick and light green; you may not need all of it. Stir in the remaining herbs and the chives, and adjust with salt or vinegar."
+    },
+    {
+      "t": 873,
+      "text": "Heat the oil to 350°F and fry the fries again until crisp and lightly golden, watching closely. Drain and toss in a bowl with salt while hot."
+    },
+    {
+      "t": 968,
+      "text": "Pile fries on two-thirds of a large plate. Slice the rested steak a little under 1/4 inch thick, fan it beside the fries, spoon the sauce down one side so it covers half the steak and some fries, and finish with flaky salt and chives."
+    }
+  ]
+}

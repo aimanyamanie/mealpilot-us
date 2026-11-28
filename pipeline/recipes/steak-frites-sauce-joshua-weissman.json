@@ -1,0 +1,262 @@
+{
+  "slug": "steak-frites-sauce-joshua-weissman",
+  "market": "US",
+  "title": "Green Herb Butter Sauce for Steak Frites",
+  "summary": "A blender sauce in the style of L'Entrecôte: softened shallot and garlic, sage, tarragon, basil and parsley with mustard, capers and anchovy, emulsified with warm melted butter until creamy and pale green.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/wFh7WwL9wLM.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 7,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Steak Sauce' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe: https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe, 'L'Entrecote Steak Sauce (Sauce Option 1)'. It matches the video (1 cup butter, 5 sage leaves, 7 basil leaves, shallot and garlic softened in butter, blended and emulsified until light green). The page does not link this Short, so the match is by content (judgment call). Its serves 2 and 30 + 30 minutes are for the whole steak-frites meal, so times are left null. Servings (estimated, house rule 14): the batch weighs about 405 g (about 1 3/4 cups), so 7 servings of 1/4 cup, the FDA reference amount for sauces used as toppings; the page says you may not need all the butter, but we count all of it. The video names only the butter, shallot, garlic, herbs and salt; the other ingredients appear as 'here is the rest of your stuff' and their identities and amounts come from the written recipe (capers, Dijon, shirodashi, Worcestershire, white vinegar, egg yolk, anchovies); that caption is the only evidence we can quote for them. From the written recipe: 1 medium shallot and 3 garlic cloves (shallot entered as 40 g, our weight for a medium shallot, since USDA gives no per-shallot weight); tarragon and parsley 1/4 cup (10 g) each, of which the page blends two-thirds and stirs in the rest with 1 Tbsp chives at the end. He says the stir-in of extra herbs is 'if desired' and we cannot see whether he does it, so only the blended two-thirds (6.7 g each) is counted and the chives are excluded as optional (house rule 11). Sage (5 leaves) and basil (7 leaves) are converted to grams by us. Salt: 'some salt' is estimated at 1/2 tsp kosher salt and counted (house rule 4); the page's pepper to taste is not in the video and not entered. Proxies (slugs already proposed by other helpers): shiro-dashi uses USDA soy sauce; sage-fresh and tarragon-fresh are proposed with USDA dried sage and dried tarragon, which overstate calories per gram several-fold for fresh leaves; a fresh-leaf proxy (fresh basil or parsley) would be closer. The effect here is small (under 10 g of each).",
+  "ingredients": [
+    {
+      "group": "Butter and aromatics",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup unsalted butter, melted (some used to soften the shallot and garlic)",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup unsalted butter, melted",
+      "amount_note": "Counted in full; the written recipe says you may not need all of it.",
+      "t": 1.88
+    },
+    {
+      "group": "Butter and aromatics",
+      "ingredient": "shallot",
+      "text": "1 medium shallot, thinly sliced",
+      "quantity": 40,
+      "unit": "g",
+      "preparation": "thinly sliced",
+      "basis": "estimated",
+      "evidence": "remove the shallot and garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "Written recipe: 1 medium shallot. Grams are our conversion (about 40 g for a medium shallot; USDA gives no per-shallot weight).",
+      "t": 3.96
+    },
+    {
+      "group": "Butter and aromatics",
+      "ingredient": "garlic",
+      "text": "3 cloves garlic, thinly sliced",
+      "quantity": 3,
+      "unit": "clove",
+      "preparation": "thinly sliced",
+      "basis": "stated",
+      "evidence": "remove the shallot and garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "Written recipe: 3 cloves garlic, thinly sliced. The video names the garlic but not the count.",
+      "t": 3.96
+    },
+    {
+      "group": "Herbs",
+      "ingredient": "sage-fresh",
+      "text": "5 fresh sage leaves",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "five sage leaves",
+      "amount_source": "our_estimate",
+      "amount_note": "5 leaves stated; entered as 3 g, our conversion at about 0.6 g per fresh sage leaf.",
+      "t": 6.56
+    },
+    {
+      "group": "Herbs",
+      "ingredient": "tarragon-fresh",
+      "text": "Handful of fresh tarragon (written recipe: 1/4 cup, 10 g, finely chopped; two-thirds blended)",
+      "quantity": 6.7,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "handful of tarragon",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "Written recipe: 1/4 cup (10 g) tarragon; two-thirds is blended (6.7 g counted) and the rest is stirred in at the end, which the video makes optional ('extra herbs if desired'), so that third is not counted.",
+      "t": 8.2
+    },
+    {
+      "group": "Herbs",
+      "ingredient": "basil-fresh",
+      "text": "7 fresh basil leaves",
+      "quantity": 3.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "seven basil leaves",
+      "amount_source": "our_estimate",
+      "amount_note": "7 leaves stated; entered as 3.5 g, our conversion at USDA fresh basil's 0.5 g per leaf.",
+      "t": 8.2
+    },
+    {
+      "group": "Herbs",
+      "ingredient": "parsley",
+      "text": "Handful of fresh parsley (written recipe: 1/4 cup, 10 g, finely chopped; two-thirds blended)",
+      "quantity": 6.7,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "handful of parsley",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "Written recipe: 1/4 cup (10 g) parsley or chervil; two-thirds is blended (6.7 g counted) and the rest is stirred in at the end, which the video makes optional, so that third is not counted.",
+      "t": 9.76
+    },
+    {
+      "group": "Rest of the sauce",
+      "ingredient": "capers",
+      "text": "2 tsp (6 g) capers",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "here is the rest of your stuff",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "Not named in the video ('the rest of your stuff'); identity and amount from the written recipe: 2 tsp (6 g).",
+      "t": 9.76
+    },
+    {
+      "group": "Rest of the sauce",
+      "ingredient": "dijon-mustard",
+      "text": "2 Tbsp (30 g) Dijon mustard",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "here is the rest of your stuff",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "Not named in the video; identity and amount from the written recipe: 2 Tbsp (30 g).",
+      "t": 9.76
+    },
+    {
+      "group": "Rest of the sauce",
+      "ingredient": "shiro-dashi",
+      "text": "1 Tbsp shirodashi",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "here is the rest of your stuff",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "Not named in the video; identity and amount from the written recipe: 1 Tbsp (15 mL). Proxy: USDA soy sauce.",
+      "t": 9.76
+    },
+    {
+      "group": "Rest of the sauce",
+      "ingredient": "worcestershire-sauce",
+      "text": "2 tsp Worcestershire sauce",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "here is the rest of your stuff",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "Not named in the video; identity and amount from the written recipe: 2 tsp (10 mL).",
+      "t": 9.76
+    },
+    {
+      "group": "Rest of the sauce",
+      "ingredient": "white-vinegar",
+      "text": "1 tsp white vinegar",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "here is the rest of your stuff",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "Not named in the video; identity and amount from the written recipe: 1 tsp (5 mL).",
+      "t": 9.76
+    },
+    {
+      "group": "Rest of the sauce",
+      "ingredient": "egg-yolk",
+      "text": "1 egg yolk",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "here is the rest of your stuff",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "Not named in the video; identity and amount from the written recipe: 1 egg yolk (size not given; large assumed).",
+      "t": 9.76
+    },
+    {
+      "group": "Rest of the sauce",
+      "ingredient": "anchovy",
+      "text": "6 anchovy fillets",
+      "quantity": 24,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "here is the rest of your stuff",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "Not named in the video; the written recipe gives 6 anchovy filets. Grams are our conversion at USDA's 4 g per canned anchovy.",
+      "t": 9.76
+    },
+    {
+      "group": "Rest of the sauce",
+      "ingredient": "kosher-salt",
+      "text": "Some kosher salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "along with some salt",
+      "amount_source": "our_estimate",
+      "amount_note": "He adds 'some salt' and the written recipe says to taste; 1/2 tsp kosher salt is our estimate, counted under house rule 4.",
+      "t": 13.0
+    },
+    {
+      "group": "Finish",
+      "ingredient": "chives",
+      "text": "1 Tbsp (3 g) chives, thinly sliced, stirred in with the reserved herbs (optional)",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "stir in extra herbs if desired",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfect-steak-frites-recipe",
+      "amount_note": "Written recipe: 1 Tbsp (3 g) chives, stirred in at the end with the reserved tarragon and parsley. The video makes this optional.",
+      "optional": true,
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 17.4
+    }
+  ],
+  "steps": [
+    {
+      "t": 2,
+      "text": "Melt a quarter of the butter over medium heat, add the sliced shallot and garlic with a little salt, and sweat them gently until soft without browning. Melt the rest of the butter and keep it warm."
+    },
+    {
+      "t": 4,
+      "text": "Lift the shallot and garlic out of the butter and into a blender; set the warm butter aside."
+    },
+    {
+      "t": 6,
+      "text": "Add the sage, basil, two-thirds of the tarragon and parsley, the capers, Dijon, shirodashi, Worcestershire, vinegar, egg yolk, anchovies and some salt. Blend on high until completely smooth."
+    },
+    {
+      "t": 14,
+      "text": "With the blender running, pour in the warm melted butter in a slow stream until the sauce is creamy, thick and light green."
+    },
+    {
+      "t": 17,
+      "text": "If you like, stir in the reserved chopped herbs and chives, then adjust the salt and vinegar. Spoon over steak frites or any steak."
+    }
+  ]
+}

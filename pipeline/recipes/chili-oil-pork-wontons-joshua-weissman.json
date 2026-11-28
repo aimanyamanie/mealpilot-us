@@ -73,7 +73,8 @@
       "evidence": "two teaspoons of sichuan peppercorn",
       "in_nutrition": false,
       "excluded_reason": "strained out of the oil",
-      "t": 72.4
+      "t": 72.4,
+      "qualifier": "ground"
     },
     {
       "group": "Chili oil aromatics (strained out)",

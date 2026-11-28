@@ -1,0 +1,351 @@
+{
+  "slug": "new-york-bagels-joshua-weissman",
+  "market": "US",
+  "title": "Homemade New York-Style Bagels with Lox and Cream Cheese",
+  "summary": "Hand-kneaded, malty bread-flour bagels cold-proofed overnight, boiled in a lye bath and baked hot, some coated in homemade everything seasoning and served with cream cheese, nova lox, tomato, red onion, capers and dill.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/6bk4a4_ORfI.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 60,
+  "cook_minutes": 45,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Homemade New York Bagels' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://joshuaweissman.com/recipes/the-best-homemade-new-york-bagels-recipe (no servings listed; prep 1 hr, cook 45 min). Servings: 8 bagels (stated: he divides the dough into about eight 128 g pieces; the page says 8 pieces). Times are the page's; the page's hour of prep includes the 30-45 minute bench rest, and the shaped bagels also proof overnight in the fridge (not in prep). The video states all dough amounts in grams; salt is kosher salt as he says (the page says fine sea salt, same 16 g). Barley malt syrup is first-named; sugar is his alternative and is not counted. Boiling water (3 quarts water, a pinch of salt, 1 1/2 Tbsp barley malt syrup and optional food-grade lye) is discarded and not counted. Everything seasoning: he makes a 9 1/2 Tbsp batch and presses it onto some bagels straight from the pot; much more is made than sticks, so we count 25% of each seasoning ingredient (our estimate, by analogy with the dry-coating rule), assuming all 8 bagels are coated, and use the page's gram weights for that share; plain bagels would carry less. Dried garlic flakes use garlic powder as a proxy. Toppings: the video shows the lox bagel but gives no amounts; the written recipe's amounts for 8 bagels are used (8 oz whipped cream cheese, 1/2 red onion, 3 oz capers, 2 large tomatoes, 3-4 oz nova lox, of which we use the midpoint 3 1/2 oz). Dill: the page says 1 bunch, fronds picked; we estimate 3 sprigs per bagel from the video's 'a few sprigs', 24 in all. Not counted: the cornmeal dusting on the tray, cooking spray, and flaky salt on the tomato (no amounts). He also mentions butter or plain cream cheese as simpler toppings. Not listed as ingredients: 1/2 tsp food-grade lye (optional; wear gloves) (not food; discarded or used in trace amounts).",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "360 g (1 1/2 cups) water, 85-90°F",
+      "quantity": 360,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "360 gram of water",
+      "t": 63.68
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "3 g instant yeast",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of instant yeast",
+      "t": 68.72
+    },
+    {
+      "group": "Dough",
+      "ingredient": "barley-malt-syrup",
+      "text": "2 1/2 tsp (18 g) barley malt syrup",
+      "quantity": 18,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "around 18 g of barley malt syrup",
+      "t": 79.2
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "1 Tbsp (13 g) granulated sugar, instead of the malt syrup",
+      "quantity": 13,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "replace with sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/the-best-homemade-new-york-bagels-recipe",
+      "amount_note": "Page: '2.5 tsp (18g) barley malt syrup, or 1 Tbsp (13g) granulated sugar'.",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 83.28
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "600 g (4 cups) bread flour",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "four cups or 600 g of bread flour",
+      "t": 103.2
+    },
+    {
+      "group": "Dough",
+      "ingredient": "kosher-salt",
+      "text": "16 g (1 Tbsp) kosher salt",
+      "quantity": 16,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one tablespoon or around 16 grams of kosher salt",
+      "t": 111.119
+    },
+    {
+      "group": "Dough",
+      "ingredient": "cornmeal",
+      "text": "Fine cornmeal, for dusting the tray",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "generously fine cornmeal it",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 282.16
+    },
+    {
+      "group": "Everything seasoning (25% counted)",
+      "ingredient": "sesame-seeds",
+      "text": "3 Tbsp sesame seeds",
+      "quantity": "6 3/4",
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "3 tablespoons of sesame seeds",
+      "amount_source": "our_estimate",
+      "amount_note": "3 Tbsp stated (page: 27 g). 25% counted as the share that sticks to the bagels (our estimate): 27 g x 25% = 6.75 g.",
+      "t": 231.04
+    },
+    {
+      "group": "Everything seasoning (25% counted)",
+      "ingredient": "poppy-seeds",
+      "text": "2 Tbsp poppy seeds",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 tbsps of poppy seeds",
+      "amount_source": "our_estimate",
+      "amount_note": "2 Tbsp stated (page: 20 g). 25% counted as the share that sticks to the bagels (our estimate): 20 g x 25% = 5 g.",
+      "t": 233.04
+    },
+    {
+      "group": "Everything seasoning (25% counted)",
+      "ingredient": "onion-flakes",
+      "text": "1 Tbsp dried onion flakes",
+      "quantity": "2 1/4",
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "1 tbsp of onion flakes",
+      "amount_source": "our_estimate",
+      "amount_note": "1 Tbsp stated (page: 9 g). 25% counted as the share that sticks to the bagels (our estimate): 9 g x 25% = 2.25 g.",
+      "t": 235.44
+    },
+    {
+      "group": "Everything seasoning (25% counted)",
+      "ingredient": "garlic-powder",
+      "text": "1/2 Tbsp dried garlic flakes",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "half a tablespoon of dried garlic flakes",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 Tbsp stated (page: 4 g minced dried garlic). 25% counted as the share that sticks to the bagels (our estimate): 4 g x 25% = 1 g. Garlic powder is the proxy for dried garlic flakes.",
+      "t": 235.44
+    },
+    {
+      "group": "Everything seasoning (25% counted)",
+      "ingredient": "salt",
+      "text": "1 Tbsp flaky salt",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "1 tbsp of flaky salt",
+      "amount_source": "our_estimate",
+      "amount_note": "1 Tbsp stated (page: 12 g; flaky salt is much lighter than table salt). 25% counted as the share that sticks to the bagels (our estimate): 12 g x 25% = 3 g.",
+      "t": 238.159
+    },
+    {
+      "group": "Boiling water (discarded)",
+      "ingredient": "water",
+      "text": "3 quarts water",
+      "quantity": 3,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "exactly 3 quarts of water",
+      "in_nutrition": false,
+      "excluded_reason": "boiling water, discarded",
+      "t": 448.56
+    },
+    {
+      "group": "Boiling water (discarded)",
+      "ingredient": "kosher-salt",
+      "text": "1 pinch kosher salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "a pinch of kosher salt",
+      "in_nutrition": false,
+      "excluded_reason": "boiling water, discarded",
+      "t": 454.88
+    },
+    {
+      "group": "Boiling water (discarded)",
+      "ingredient": "barley-malt-syrup",
+      "text": "1 1/2 Tbsp barley malt syrup",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 and 1/2 tablespoons of barley malt syrup",
+      "in_nutrition": false,
+      "excluded_reason": "boiling water, discarded",
+      "t": 457.12
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cream-cheese",
+      "text": "8 oz whipped cream cheese",
+      "quantity": 8,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "whipped cream cheese",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/the-best-homemade-new-york-bagels-recipe",
+      "amount_note": "No amount in the video; page: 8 oz (227 g) whipped cream cheese for the batch.",
+      "t": 647.92
+    },
+    {
+      "group": "To serve",
+      "ingredient": "tomato",
+      "text": "2 large tomatoes, sliced about 1/8 inch thick",
+      "quantity": 2,
+      "unit": "large",
+      "preparation": "very thinly sliced",
+      "basis": "stated",
+      "evidence": "a very thinly sliced tomato",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/the-best-homemade-new-york-bagels-recipe",
+      "amount_note": "No amount in the video; page: 2 large tomatoes, very thinly sliced.",
+      "t": 580.24
+    },
+    {
+      "group": "To serve",
+      "ingredient": "smoked-salmon",
+      "text": "3-4 oz sliced nova lox",
+      "quantity": "3 1/2",
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "a little bit of nova locks",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/the-best-homemade-new-york-bagels-recipe",
+      "amount_note": "No amount in the video; page: 3-4 oz (85-113 g) sliced nova lox. We use the midpoint, 3 1/2 oz.",
+      "t": 659.68
+    },
+    {
+      "group": "To serve",
+      "ingredient": "onion-red",
+      "text": "1/2 red onion, sliced paper thin (mandoline)",
+      "quantity": "1/2",
+      "unit": "whole",
+      "preparation": "sliced paper thin",
+      "basis": "stated",
+      "evidence": "for your red onion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/the-best-homemade-new-york-bagels-recipe",
+      "amount_note": "No amount in the video; page: 1/2 red onion, very thinly sliced.",
+      "t": 592.8
+    },
+    {
+      "group": "To serve",
+      "ingredient": "capers",
+      "text": "3 oz capers, drained",
+      "quantity": 3,
+      "unit": "oz",
+      "preparation": "drained",
+      "basis": "stated",
+      "evidence": "we have capers",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://joshuaweissman.com/recipes/the-best-homemade-new-york-bagels-recipe",
+      "amount_note": "No amount in the video; page: 3 oz (85 g) capers, drained.",
+      "t": 646.56
+    },
+    {
+      "group": "To serve",
+      "ingredient": "dill-fresh",
+      "text": "Fresh dill, a few sprigs per bagel",
+      "quantity": 24,
+      "unit": "sprig",
+      "basis": "estimated",
+      "evidence": "a few sprigs of dill",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a few sprigs' per bagel; page: 1 bunch, fronds picked. Our estimate: 3 sprigs x 8 bagels = 24 sprigs.",
+      "t": 660.88
+    },
+    {
+      "group": "To serve",
+      "ingredient": "salt",
+      "text": "Flaky salt, for the tomato",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a touch of flaky salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 655.76
+    }
+  ],
+  "steps": [
+    {
+      "t": 60,
+      "text": "Whisk the yeast into the 85-90°F water until fully dissolved, then whisk in the barley malt syrup (or sugar) until dissolved."
+    },
+    {
+      "t": 103,
+      "text": "In a large bowl, whisk the bread flour and salt. Pour in all the liquid, scraping in any malt syrup, and mix by hand into a stiff dough, working in the dry bits quickly so no lumps form (a stand mixer also works)."
+    },
+    {
+      "t": 155,
+      "text": "Knead in the bowl until it smooths a little, then on a clean counter for 3-5 minutes, until smooth, stretchy and able to pass the windowpane test."
+    },
+    {
+      "t": 196,
+      "text": "Shape into a loose ball, place in a lightly sprayed bowl, flatten slightly, cover with plastic and leave at room temperature 30-45 minutes. It only needs a little gas, not to double."
+    },
+    {
+      "t": 223,
+      "text": "Everything seasoning: stir together the sesame seeds, poppy seeds, onion flakes, garlic flakes and flaky salt."
+    },
+    {
+      "t": 263,
+      "text": "Press out any gas, turn the dough out, and cut it into 8 pieces of about 128 g. Spray a baking sheet and dust it generously with fine cornmeal."
+    },
+    {
+      "t": 290,
+      "text": "Shape the bagels one of three ways: roll a 7-inch rope and join the ends around your hand; roll an 8-inch rope, flatten one end with a rolling pin and wrap it around the other end, pinching it closed; or (easiest) roll each piece into a ball, rest 10 minutes under a damp towel, then poke your thumb and finger through the middle and stretch the ring evenly."
+    },
+    {
+      "t": 424,
+      "text": "Set the bagels on the tray, spray lightly, wrap tightly in plastic, leave 5-10 minutes at room temperature, then refrigerate overnight."
+    },
+    {
+      "t": 449,
+      "text": "Heat the oven to 450°F. Bring 3 quarts of water to a boil over medium-high with a pinch of salt and the malt syrup. If using lye, put on gloves and whisk it in carefully until dissolved; keep it off bare skin."
+    },
+    {
+      "t": 512,
+      "text": "Boil the bagels top side down for about 30 seconds, flip and boil 30 seconds more. Lift out with a spider, drain well and set four to a parchment-lined sheet. Coat any you want seasoned right away, while they are still wet."
+    },
+    {
+      "t": 555,
+      "text": "Bake about 15-18 minutes until crisp and deep golden. Cool a few minutes on the sheet, then on a wire rack."
+    },
+    {
+      "t": 580,
+      "text": "Slice the tomato about 1/8 inch thick. Trim the top of the red onion, peel off the papery skin and the waxy first layer, and slice it paper thin on a mandoline; rinse in ice water if you want it crisper."
+    },
+    {
+      "t": 652,
+      "text": "Split a bagel, spread cream cheese on both halves, add tomato seasoned with flaky salt, lox, red onion, dill sprigs and capers, and close."
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "slug": "tiramisu-joshua-weissman",
+  "market": "US",
+  "title": "10-Minute No-Egg Tiramisu",
+  "summary": "A fast tiramisu with no custard to cook: whipped cream, mascarpone, vanilla and sweetened condensed milk beaten to stiff peaks, layered with coffee-dipped store-bought ladyfingers and dusted with cocoa.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/TR6wp5pB1CQ.json"
+  },
+  "cuisine": "Italian",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 9,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 0,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '10 Minute Creamy Tiramisu' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). No written recipe found on joshuaweissman.com for this video (searched; only his older homemade-ladyfinger tiramisu, a different recipe, came up). Servings: not stated; 9 is our estimate for an 8x8-inch dish cut 3 x 3. Times: prep 10 min comes from the video title; there is no cooking. Chill 2-3 hours or overnight (optional but recommended) is not in the times. All cream amounts are stated in the video. Ladyfingers: no count or weight is given; we estimate one 7 oz (200 g) package, which is about what two layers in an 8x8 dish take. Coffee: he uses 2 cups of very strong coffee or espresso for dipping; we count all 2 cups although some is left over (brewed coffee has almost no calories, so this changes little). Vanilla bean paste ('two heaped teaspoons') is entered as 2 tsp and uses the vanilla extract record as a proxy. Not counted: the optional bourbon (optional alcohol, house rule 11) and the cocoa dusting (garnish with no amount, house rule 8; a light dusting over an 8x8 dish is roughly 1-2 Tbsp).",
+  "ingredients": [
+    {
+      "group": "Mascarpone cream",
+      "ingredient": "heavy-cream",
+      "text": "1 1/2 cups cold heavy whipping cream",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a cold 1 and 1/2 cups of heavy whipping cream",
+      "t": 57.48,
+      "qualifier": "fluid"
+    },
+    {
+      "group": "Mascarpone cream",
+      "ingredient": "sugar",
+      "text": "3 Tbsp white sugar",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "3 tbsp of white sugar",
+      "t": 82.92
+    },
+    {
+      "group": "Mascarpone cream",
+      "ingredient": "vanilla-extract",
+      "text": "2 heaped tsp vanilla bean paste",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two heaped teaspoons of vanilla bean paste",
+      "amount_note": "Stated as 2 heaped tsp; entered as 2 tsp. Vanilla extract record used as a proxy for the paste.",
+      "t": 163.6
+    },
+    {
+      "group": "Mascarpone cream",
+      "ingredient": "salt",
+      "text": "1/2 tsp fine sea salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of fine sea salt",
+      "t": 168.24
+    },
+    {
+      "group": "Mascarpone cream",
+      "ingredient": "mascarpone",
+      "text": "1 1/2 cups mascarpone, at room temperature",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 and 1/2 cups of mascarpone",
+      "preparation": "room temperature",
+      "t": 169.8
+    },
+    {
+      "group": "Mascarpone cream",
+      "ingredient": "sweetened-condensed-milk",
+      "text": "1/3 cup sweetened condensed milk",
+      "quantity": "1/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a third cup of sweetened condensed milk",
+      "t": 186.92
+    },
+    {
+      "group": "Coffee and ladyfingers",
+      "ingredient": "espresso",
+      "text": "2 cups very strong coffee or espresso, for dipping",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two cups of a very strong coffee",
+      "amount_note": "Counted in full although some is left over after dipping; brewed coffee is nearly calorie-free.",
+      "t": 271.04
+    },
+    {
+      "group": "Coffee and ladyfingers",
+      "ingredient": "bourbon",
+      "text": "1-2 Tbsp bourbon, optional",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "optionally you can add a tablespoon or two of a nice bourbon",
+      "optional": true,
+      "in_nutrition": false,
+      "excluded_reason": "optional alcohol",
+      "t": 278.4
+    },
+    {
+      "group": "Coffee and ladyfingers",
+      "ingredient": "ladyfingers",
+      "text": "1 package (about 7 oz) store-bought ladyfingers",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "your bag of ladyfingers",
+      "amount_source": "our_estimate",
+      "amount_note": "No count or weight given. He fills two layers of an 8x8-inch dish from one bag; 200 g (one standard 7 oz package, about 24 ladyfingers) is our estimate.",
+      "t": 291.96
+    },
+    {
+      "group": "Topping",
+      "ingredient": "cocoa-powder",
+      "text": "Cocoa powder, for a light dusting",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "cocoa powder or cacao powder",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 441.56
+    }
+  ],
+  "steps": [
+    {
+      "t": 57,
+      "text": "Put the cold cream and sugar in a large bowl and whisk by hand until it reaches soft peaks (it holds a peak that flops over). Stop slightly early rather than late."
+    },
+    {
+      "t": 161,
+      "text": "Add the vanilla bean paste, salt, room-temperature mascarpone and sweetened condensed milk. Whisk slowly at first, then harder, until smooth, thick and at stiff peaks."
+    },
+    {
+      "t": 271,
+      "text": "Pour the strong coffee or espresso into a shallow dish (stir in the bourbon if using). Dunk each ladyfinger fully for a second, lift it straight out and lay it in an 8x8-inch dish; do not let them soak. Break pieces to fill the gaps."
+    },
+    {
+      "t": 373,
+      "text": "Spread half the cream over the ladyfingers evenly, edge to edge."
+    },
+    {
+      "t": 391,
+      "text": "Make a second layer of quickly dipped ladyfingers, then gently spread the rest of the cream over the top without pressing down."
+    },
+    {
+      "t": 440,
+      "text": "Sift a light, even coat of cocoa powder over the top through a fine strainer, just enough to hide the cream. Wipe the edges of the dish if you like."
+    },
+    {
+      "t": 483,
+      "text": "Cover and refrigerate 2-3 hours or overnight so the ladyfingers soften and it slices cleanly; it can also be eaten right away, softer and looser. Cut into squares or spoon onto plates."
+    }
+  ]
+}

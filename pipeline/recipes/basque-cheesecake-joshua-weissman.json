@@ -1,0 +1,188 @@
+{
+  "slug": "basque-cheesecake-joshua-weissman",
+  "market": "US",
+  "title": "Basque Burnt Cheesecake",
+  "summary": "A crustless Basque-style cheesecake of cream cheese, mascarpone, vanilla bean, eggs and cream, baked very hot until deeply browned outside and left soft and creamy in the middle.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/TnIO6qYh3sY.json"
+  },
+  "cuisine": "Spanish (Basque)",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 60,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Creamiest Cheesecake At Home (Super Easy)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe with the same title and the same amounts: https://www.joshuaweissman.com/recipes/creamy-cheesecake-at-home-super-easy-recipe (serves 8, prep 15 min, cook 1 hour; the page does not link a video, but every amount matches). Servings: 8, stated in the video (cut into 'eight total slices') and on the page. Times are the page's; the video's bake adds up to 44-49 min (450°F 12 min, rotate, 12 min, then 325°F 20-25 min to 140°F inside). Not in the times: cooling to room temperature, at least 4 hours (ideally overnight) in the fridge, and coming back to room temperature before serving. Every amount is stated in the video. Vanilla: two pods, seeds only; the 1 Tbsp vanilla bean paste or extract swap is not counted (house rule 9). Not counted: cooking spray for sticking the parchment (greasing, no amount).",
+  "ingredients": [
+    {
+      "group": "Cheesecake",
+      "ingredient": "egg",
+      "text": "8 large eggs, cracked into a bowl ahead",
+      "quantity": 8,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "1 2 3 4 5 6 7 8 eggs",
+      "t": 51.52
+    },
+    {
+      "group": "Cheesecake",
+      "ingredient": "egg-yolk",
+      "text": "1 large egg yolk",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "eight whole eggs plus one egg yolk",
+      "t": 98.16
+    },
+    {
+      "group": "Cheesecake",
+      "ingredient": "vanilla-bean",
+      "text": "2 vanilla bean pods, split and scraped (seeds only)",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "we have two beautiful vanilla beans",
+      "preparation": "split lengthwise, seeds scraped; pods not used",
+      "t": 102.96
+    },
+    {
+      "group": "Cheesecake",
+      "ingredient": "vanilla-extract",
+      "text": "Or 1 Tbsp (15 g) vanilla bean paste or vanilla extract, instead of the beans",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp or 15 g of vanilla bean paste or vanilla extract",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 160.8
+    },
+    {
+      "group": "Cheesecake",
+      "ingredient": "cream-cheese",
+      "text": "2 lb full-fat cream cheese (not whipped), at room temperature",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "2 lb of full-fat cream cheese",
+      "preparation": "room temperature",
+      "t": 167.0
+    },
+    {
+      "group": "Cheesecake",
+      "ingredient": "mascarpone",
+      "text": "8 oz mascarpone, at room temperature",
+      "quantity": 8,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "8 oz of room ... temp mascarpone cheese",
+      "preparation": "room temperature",
+      "t": 176.56
+    },
+    {
+      "group": "Cheesecake",
+      "ingredient": "sugar",
+      "text": "1 1/2 cups (300 g) white sugar",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 and 1/2 cups or 300 g of white sugar",
+      "t": 189.36
+    },
+    {
+      "group": "Cheesecake",
+      "ingredient": "salt",
+      "text": "2 tsp fine sea salt",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 tsp of fine sea salt",
+      "t": 207.16
+    },
+    {
+      "group": "Cheesecake",
+      "ingredient": "heavy-cream",
+      "text": "2 cups heavy cream",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two cups of heavy cream",
+      "t": 269.76,
+      "qualifier": "fluid"
+    },
+    {
+      "group": "Cheesecake",
+      "ingredient": "cornstarch",
+      "text": "3 Tbsp cornstarch",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "3 tbsp of just plain old cornstarch",
+      "t": 277.68
+    },
+    {
+      "group": "Pan",
+      "ingredient": "canola-oil",
+      "text": "Cooking spray, to stick the parchment",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "give this a little spritz so it adheres",
+      "in_nutrition": false,
+      "excluded_reason": "pan greasing, amount not stated",
+      "t": 318.88
+    }
+  ],
+  "steps": [
+    {
+      "t": 44,
+      "text": "Crack the 8 eggs into a bowl ahead of time, and separate one more egg to add just its yolk."
+    },
+    {
+      "t": 109,
+      "text": "Split the vanilla beans lengthwise and scrape out the seeds; keep the seeds (the pods can go into vodka for homemade extract)."
+    },
+    {
+      "t": 167,
+      "text": "Beat the room-temperature cream cheese and mascarpone with an electric mixer on high until lighter and creamier."
+    },
+    {
+      "t": 189,
+      "text": "Beat in the sugar in four additions, letting each one incorporate, then the salt. Add the eggs one at a time, beating each in and scraping the bowl often."
+    },
+    {
+      "t": 257,
+      "text": "Beat in the vanilla seeds, then stream in the heavy cream, then the cornstarch a little at a time. Mix about a minute more so the cornstarch is fully hydrated."
+    },
+    {
+      "t": 306,
+      "text": "Line a 9-inch springform pan with parchment: a sheet clamped across the base and two long strips around the sides, stuck on with a light spritz of spray and trimmed about 1/2 inch above the rim."
+    },
+    {
+      "t": 398,
+      "text": "Optionally, pour the batter through a fine-mesh strainer into the pan, pushing it through with a spatula, for a smoother texture. Shake the pan side to side and tap it on the counter to bring bubbles to the surface."
+    },
+    {
+      "t": 478,
+      "text": "Bake at 450°F for 12 minutes, rotate the pan, and bake 12 minutes more. Lower the oven to 325°F and bake 20-25 minutes, until the center reads 140°F; it will still be very jiggly and carries over to about 160°F as it cools."
+    },
+    {
+      "t": 505,
+      "text": "Cool to room temperature, then refrigerate at least 4 hours, ideally overnight. Let it come back to room temperature before serving for the creamiest texture, and cut into 8 slices."
+    }
+  ]
+}

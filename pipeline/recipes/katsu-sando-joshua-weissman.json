@@ -1,0 +1,263 @@
+{
+  "slug": "katsu-sando-joshua-weissman",
+  "market": "US",
+  "title": "Japanese Pork Katsu Sando",
+  "summary": "Thin panko-crusted fried pork cutlets on crustless milk bread with paper-thin cabbage, homemade tonkatsu sauce and a hot mustard Kewpie mayo.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/7SixjIlfnIw.json"
+  },
+  "cuisine": "Japanese",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Japanese Convenience Store Sandwiches At Home' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it links this video): https://www.joshuaweissman.com/recipes/japanese-convenience-store-sandwiches-at-home-recipe (one page for all three sandos: serves 4, prep 30 min, cook 30 min, 1 loaf of milk bread per sando). Katsu sando, one of three sandos in the video (each is its own recipe: also egg-salad-sando-joshua-weissman and strawberry-sando-joshua-weissman). Servings: 4 (stated: two chops split into four cutlets, and he says the cabbage is enough for four sandwiches; the page also says 4). Times left null: the page's times cover all three sandos. Our estimates: pork weight 12 oz (two 1-inch boneless chops at 6 oz each; neither source gives a weight); kosher salt on the pork (1 tsp), in the mayo (1/8 tsp) and flaky salt on the cabbage (1/4 tsp). House rules applied: breading counted at 25% of the flour and panko and 50% of the egg wash, using the low end of his ranges (1 1/2 cups flour, 3 eggs); the 3 quarts of frying oil are not counted and absorbed oil is 10% of the raw pork plus counted coating (50 g; arithmetic on the line). Tonkatsu sauce: the video states the full batch (about 1 1/8 cups); he spoons a generous spoonful onto each sandwich without saying how much is used, so 50% is counted (house rule 10; about 2 Tbsp per sandwich). The hot mustard mayo is spread on both slices of each sandwich and counted in full. Trimmed crusts are not counted. Milk bread: the page lists 1 loaf per sando, cut into 1-inch slices; 4 sandwiches use 8 slices. With the crusts trimmed we estimate 40 g per slice (about 50 g with crust, from a roughly 1 lb loaf of about 9 one-inch slices), 8 x 40 = 320 g. Milk bread uses USDA commercial white bread as a proxy (new_h6.csv). Kewpie uses USDA regular mayonnaise; dry hot mustard uses ground mustard seed.",
+  "ingredients": [
+    {
+      "group": "Pork cutlets",
+      "ingredient": "pork-loin-chop-boneless",
+      "text": "2 boneless pork chops, 1 inch thick, butterflied and pounded to 1/4 inch",
+      "quantity": 12,
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "two 1-in pork chops",
+      "preparation": "split in half, pounded 1/4 inch thick",
+      "amount_note": "Two 1-inch chops, each split into two cutlets (the written recipe: 4 boneless chops about 1/2 inch thick). No weight is given; 6 oz per 1-inch boneless chop is our estimate: 2 x 6 = 12 oz.",
+      "t": 374.08
+    },
+    {
+      "group": "Pork cutlets",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, to season both sides generously",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season them generously with salt",
+      "amount_note": "'Generously with salt' on both sides; 1 tsp kosher salt for 12 oz pork is our estimate (house rule 4).",
+      "t": 401.16
+    },
+    {
+      "group": "Breading",
+      "ingredient": "flour-all-purpose",
+      "text": "1 1/2-2 cups all-purpose flour, for dredging",
+      "quantity": "3/8",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "a cup and a half to two cups of flour",
+      "amount_source": "our_estimate",
+      "amount_note": "1 1/2-2 cups stated (low end used; the page says 2 cups); 25% counted as dredge that sticks (house rule 3): 1 1/2 x 0.25 = 3/8 cup.",
+      "t": 527.44
+    },
+    {
+      "group": "Breading",
+      "ingredient": "egg",
+      "text": "3-4 large eggs, beaten",
+      "quantity": 1.5,
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "three to four eggs beaten",
+      "amount_source": "our_estimate",
+      "amount_note": "3-4 eggs stated (low end used; the page says 3 large); egg wash counted at 50% (house rule 3): 3 x 0.5 = 1.5 eggs.",
+      "t": 528.96
+    },
+    {
+      "group": "Breading",
+      "ingredient": "panko",
+      "text": "About 2 cups panko breadcrumbs",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "two cups of panko",
+      "amount_source": "our_estimate",
+      "amount_note": "2 cups stated; 25% counted as dry coating that sticks (house rule 3): 2 x 0.25 = 1/2 cup.",
+      "t": 531.16
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "About 3 quarts vegetable oil (half a 6-7 quart pot), for frying at 350°F",
+      "quantity": 3,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "three quarts of vegetable oil",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 551.6
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "three quarts of vegetable oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw weight of the fried food with its counted coating (house rule 2): pork 340 g (12 oz, our estimate) + flour 47 g (3/8 cup at 125 g per cup) + egg 75 g (1.5 large at 50 g) + panko 42 g (1/2 cup at 84 g per cup) = 504 g x 0.10 = 50 g.",
+      "t": 551.6
+    },
+    {
+      "group": "Tonkatsu sauce (half counted)",
+      "ingredient": "ketchup",
+      "text": "1/2 cup ketchup",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "half a cup of ... ketchup",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 cup stated (full batch). No share is stated; he spoons a generous spoonful onto each of 4 sandwiches, so 50% of the batch is counted (house rule 10).",
+      "t": 423.64
+    },
+    {
+      "group": "Tonkatsu sauce (half counted)",
+      "ingredient": "oyster-sauce",
+      "text": "3 Tbsp oyster sauce",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "three tablespoons of oyster",
+      "amount_source": "our_estimate",
+      "amount_note": "3 Tbsp stated (full batch). No share is stated; he spoons a generous spoonful onto each of 4 sandwiches, so 50% of the batch is counted (house rule 10).",
+      "t": 425.08
+    },
+    {
+      "group": "Tonkatsu sauce (half counted)",
+      "ingredient": "worcestershire-sauce",
+      "text": "1/4 cup Worcestershire sauce",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a quarter cup of worcestershire",
+      "amount_source": "our_estimate",
+      "amount_note": "1/4 cup (4 Tbsp) stated (full batch). No share is stated; he spoons a generous spoonful onto each of 4 sandwiches, so 50% of the batch is counted (house rule 10).",
+      "t": 426.72
+    },
+    {
+      "group": "Tonkatsu sauce (half counted)",
+      "ingredient": "sugar",
+      "text": "3 Tbsp granulated sugar",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "tablespoons of granulated sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "3 Tbsp stated (full batch). No share is stated; he spoons a generous spoonful onto each of 4 sandwiches, so 50% of the batch is counted (house rule 10).",
+      "t": 432.44
+    },
+    {
+      "group": "Hot mustard mayo",
+      "ingredient": "mayonnaise",
+      "text": "1/2 cup Kewpie mayonnaise",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half cup of kewpie mayo",
+      "t": 449.08
+    },
+    {
+      "group": "Hot mustard mayo",
+      "ingredient": "kosher-salt",
+      "text": "A little salt, to taste",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "little bit of salt to taste",
+      "amount_note": "'A little bit of salt to taste'; 1/8 tsp kosher salt is our estimate.",
+      "t": 450.48
+    },
+    {
+      "group": "Hot mustard mayo",
+      "ingredient": "mustard-powder",
+      "text": "About 1/2 tsp dry hot mustard (more for spicier)",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "dry hot mustard ... half teaspoon",
+      "t": 452.72
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "cabbage-green",
+      "text": "1/4 head green cabbage, cored and sliced paper-thin",
+      "quantity": "1/4",
+      "unit": "head",
+      "basis": "stated",
+      "evidence": "quarter head of very thinly",
+      "preparation": "cored, sliced paper-thin",
+      "t": 466.6,
+      "qualifier": "medium"
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "salt",
+      "text": "Flaky salt, to season the cabbage lightly",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season lightly with flaky salt",
+      "amount_note": "'Season lightly with flaky salt' on each sandwich's cabbage; 1/4 tsp for four sandwiches is our estimate.",
+      "t": 576.52
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "milk-bread",
+      "text": "8 slices milk bread, 1 inch thick, crusts trimmed",
+      "quantity": 320,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "spread your hot mustard mayo on both sides of your bread",
+      "amount_note": "Two slices per sandwich, 4 sandwiches (the written recipe: 1 loaf, 1-inch slices). Our estimate: 40 g per crustless 1-inch slice x 8 = 320 g.",
+      "t": 571.16
+    }
+  ],
+  "steps": [
+    {
+      "t": 380,
+      "text": "Butterfly each 1-inch pork chop into two thin cutlets. Pound each between sheets of plastic wrap to an even 1/4 inch, then season both sides generously with salt."
+    },
+    {
+      "t": 422,
+      "text": "Tonkatsu sauce: warm the ketchup, oyster sauce, Worcestershire and sugar in a small pot over medium-low, stirring just until the sugar dissolves. Take off the heat."
+    },
+    {
+      "t": 446,
+      "text": "Hot mustard mayo: stir the Kewpie with a little salt and about 1/2 tsp dry hot mustard, more if you want it spicier."
+    },
+    {
+      "t": 470,
+      "text": "Core a quarter head of cabbage and slice it paper-thin with a knife or mandoline. It is not dressed."
+    },
+    {
+      "t": 501,
+      "text": "Bread the cutlets, keeping one hand wet and one dry: flour, shake off the excess, beaten egg, then panko, pressed on well."
+    },
+    {
+      "t": 538,
+      "text": "Fry one cutlet at a time in about 3 quarts of oil at 350°F, about 5 minutes, until golden brown and 165°F inside. Drain on a wire rack."
+    },
+    {
+      "t": 571,
+      "text": "Spread the mustard mayo on both slices of bread. Layer cabbage on the bottom slice, sprinkle lightly with flaky salt, add a cutlet and a generous spoonful of tonkatsu sauce, and top with the second slice."
+    },
+    {
+      "t": 584,
+      "text": "Trim off all the crusts and cut on the diagonal to serve."
+    }
+  ]
+}

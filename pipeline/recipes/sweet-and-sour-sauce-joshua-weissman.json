@@ -1,0 +1,135 @@
+{
+  "slug": "sweet-and-sour-sauce-joshua-weissman",
+  "market": "US",
+  "title": "Apricot-Peach Sweet and Sour Sauce",
+  "summary": "A glossy dipping sauce of apricot and peach jam sharpened with sherry vinegar, lemon and yellow mustard, seasoned with shiro dashi and thickened with a cornstarch slurry.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Xo-DWTwumI8.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 7,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 5,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Fast Food Sauces But Better' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this video: https://www.joshuaweissman.com/recipes/mcdonalds-sweet-and-sour-sauce-copycat-recipe (serves 12, prep 5 min, cook 5 min). The video states every amount and matches the page. The captions say 'cherry vinegar'; the page lists sherry vinegar, which we use (new slug sherry-vinegar, proxied to red wine vinegar). Servings: our estimate of 7 uses of 2 Tbsp (rule 14), from about 15 Tbsp of sauce; the page's 12 is not used. Shiro dashi has no USDA record; the new slug proposes soy sauce as the proxy. Peach jam uses a generic jam record (see the new-ingredient note). The page lists salt to taste; the video does not add salt, so there is no salt line.",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "apricot-jam",
+      "text": "1/4 cup apricot jam",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of apricot",
+      "t": 1290.24
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "peach-jam",
+      "text": "1/4 cup peach jam",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of peach jam",
+      "t": 1294.72
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "brown-sugar",
+      "text": "1 Tbsp brown sugar",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of brown",
+      "t": 1298.559,
+      "qualifier": "packed"
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "lemon-juice",
+      "text": "1 tsp lemon juice",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 teaspoon of lemon juice",
+      "t": 1300.64
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sherry-vinegar",
+      "text": "2 Tbsp sherry vinegar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tablespoons of ... cherry vinegar",
+      "t": 1302.559
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "shiro-dashi",
+      "text": "1 Tbsp shiro dashi",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "tbsp of shiradashi",
+      "t": 1306.96
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "mustard-yellow",
+      "text": "2 tsp yellow mustard",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 tsp of yellow mustard",
+      "t": 1310.159
+    },
+    {
+      "group": "Slurry",
+      "ingredient": "cornstarch",
+      "text": "2 tsp cornstarch",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "teaspoon of cornstarch",
+      "t": 1324.48
+    },
+    {
+      "group": "Slurry",
+      "ingredient": "water",
+      "text": "2 Tbsp water",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two tablespoons of water",
+      "t": 1326.799
+    }
+  ],
+  "steps": [
+    {
+      "t": 1290,
+      "text": "Combine the apricot jam, peach jam, brown sugar, lemon juice, sherry vinegar, shiro dashi and yellow mustard in a small saucepan."
+    },
+    {
+      "t": 1310,
+      "text": "Heat over medium, stirring or whisking often so the jams melt in, until it comes to a boil after a couple of minutes."
+    },
+    {
+      "t": 1322,
+      "text": "Stir the cornstarch into the water to make a thin slurry. Whisk it into the boiling sauce and cook 20-30 seconds, just until thick and glossy. Serve in a small dish."
+    }
+  ]
+}

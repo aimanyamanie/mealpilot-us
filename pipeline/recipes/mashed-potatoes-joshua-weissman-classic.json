@@ -1,0 +1,166 @@
+{
+  "slug": "mashed-potatoes-joshua-weissman-classic",
+  "market": "US",
+  "title": "Classic Buttery Mashed Potatoes",
+  "summary": "His mom's old-fashioned mash: boiled peeled russets mashed with butter first, then loosened with half-and-half and seasoned well.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/kSspDhrvNok.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Mashed Potatoes 2 Ways' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://www.joshuaweissman.com/recipes/the-best-mashed-potatoes-2-ways (one page for both versions: serves 8, prep 20 min, cook 40 min). Version 1 of 2 (his mom's classic mashed potatoes); the other version is mashed-potatoes-joshua-weissman-robuchon-style. Servings: the page gives 8 for the whole page; each version is a full batch for about 8 (4 lb of potatoes), so 8 is used here (stated, written recipe). Times are left null: the page's 20 + 40 minutes are given once for both versions together. The potatoes boil at least 20 minutes. The video states the potatoes, butter, half-and-half and the first 1 tsp of salt. Our estimate: 1 tsp more kosher salt for 'a lot more salt'. The full 3/4 cup half-and-half is counted although she did not use it all on camera (the rest is held back to loosen the potatoes later). Not counted: salt in the cooking water (drained off, house rule 4), black pepper with no amount, and the pat of butter or gravy on each serving (no amount for the batch).",
+  "ingredients": [
+    {
+      "group": "Potatoes",
+      "ingredient": "potato-russet",
+      "text": "4 lb russet potatoes, peeled and cut into 1-inch cubes",
+      "quantity": 4,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "4 lbs of rust",
+      "preparation": "peeled, 1-inch cubes",
+      "amount_note": "He says '4 lbs of russet potatoes peeled'; the written recipe gives 4 lb (1.8 kg), peeled. Entered as 4 lb of potato.",
+      "t": 100.88
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, for the cooking water (lightly salted)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "boiling salted water",
+      "in_nutrition": false,
+      "excluded_reason": "salt in the cooking water, drained off (house rule 4)",
+      "t": 132.319
+    },
+    {
+      "group": "Mash",
+      "ingredient": "butter-unsalted",
+      "text": "1 stick (1/2 cup, 112 g) unsalted butter",
+      "quantity": 112,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one stick or half a cup or 112 g of unsalted butter",
+      "t": 208.64
+    },
+    {
+      "group": "Mash",
+      "ingredient": "half-and-half",
+      "text": "3/4 cup half-and-half, added a little at a time",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3/4 of a cup of half and half",
+      "amount_note": "She adds it gradually and had some left at the end, keeping it to loosen the potatoes before serving; the full 3/4 cup is counted, as in the written recipe, so this may overstate slightly.",
+      "t": 206.959
+    },
+    {
+      "group": "Mash",
+      "ingredient": "kosher-salt",
+      "text": "1 tsp kosher salt, to start",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "i start with about a teaspoon",
+      "t": 233.44
+    },
+    {
+      "group": "Mash",
+      "ingredient": "kosher-salt",
+      "text": "More kosher salt, to taste ('a lot more salt')",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a lot more salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount stated; 1 tsp more kosher salt is our estimate (2 tsp in all for 4 lb of potatoes).",
+      "t": 322.08
+    },
+    {
+      "group": "Mash",
+      "ingredient": "black-pepper",
+      "text": "A little black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little bit of pepper into the mashed potatoes",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 261.12
+    },
+    {
+      "group": "To serve",
+      "ingredient": "butter-unsalted",
+      "text": "A pat of butter in the dimple of each serving (or gravy)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "nice powdered butter",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated for the batch",
+      "t": 655.279
+    },
+    {
+      "group": "To serve",
+      "ingredient": "black-pepper",
+      "text": "Freshly cracked black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "touch of fresh cracked black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 656.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 62,
+      "text": "Peel the russets over a sheet of parchment to catch the peels, then cut them into roughly 1-inch cubes of even size."
+    },
+    {
+      "t": 132,
+      "text": "Add the potatoes to a pot of lightly salted boiling water over medium-high heat and cook at least 20 minutes, until a fork slides in with no resistance."
+    },
+    {
+      "t": 186,
+      "text": "Drain in a colander and return the potatoes to the same warm pot."
+    },
+    {
+      "t": 207,
+      "text": "Add the butter first and mash it in to coat the potatoes, then season with about 1 tsp salt and a little pepper."
+    },
+    {
+      "t": 275,
+      "text": "Mix in the half-and-half a little at a time until creamy, without overmixing. Taste and add more salt as needed."
+    },
+    {
+      "t": 358,
+      "text": "Keep warm. Hold back any leftover half-and-half to loosen the potatoes if they thicken before serving."
+    },
+    {
+      "t": 645,
+      "text": "Serve in generous mounds with a dimple in the center for gravy or a pat of butter, and a little cracked pepper."
+    }
+  ]
+}

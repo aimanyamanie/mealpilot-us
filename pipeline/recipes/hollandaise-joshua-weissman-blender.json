@@ -1,0 +1,118 @@
+{
+  "slug": "hollandaise-joshua-weissman-blender",
+  "market": "US",
+  "title": "Blender Hollandaise",
+  "summary": "The easy hollandaise: egg yolks, lemon, water, a little sugar and salt blended until light, with about a cup of warm melted butter streamed in.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/FSFTqzmuzy8.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 11,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Sauces Everyone Needs to Know' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this video: https://www.joshuaweissman.com/recipes/homemade-hollandaise-recipe (serves 4, prep 5 min, cook 10 min; one page for the classic and blender hollandaise and the béarnaise). Blender version; times are left null because the page's times cover all three. The captions skip from 922 s to 944 s, where he puts the yolk base in the blender, so the yolks, lemon juice, water, sugar and salt come from the written recipe (4 egg yolks, 1 Tbsp lemon juice, 1 tsp water, 1/2 tsp sugar, kosher salt to taste); their evidence quote is the first caption after the gap. Where they differ the video wins: 'about 1 cup' of melted butter (the page says 3/4 cup plus 1 Tbsp, 182 g). Servings: our estimate of 11 uses of 2 Tbsp (rule 14), from about 1 1/3 cups; the page's 4 is not used.",
+  "ingredients": [
+    {
+      "group": "Hollandaise",
+      "ingredient": "egg-yolk",
+      "text": "4 egg yolks",
+      "quantity": 4,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "sort of light yellow color",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/homemade-hollandaise-recipe",
+      "amount_note": "Not in the captions (gap 922-944 s); the written recipe's blender hollandaise uses 4 egg yolks. The captions skip from 922 s to 944 s, exactly where he adds these ingredients, so the quote is the first caption after the gap (the blended yolk base turning light yellow).",
+      "t": 944.44
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "lemon-juice",
+      "text": "1 Tbsp lemon juice",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "sort of light yellow color",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/homemade-hollandaise-recipe",
+      "amount_note": "Not in the captions (gap 922-944 s); written recipe: 1 Tbsp (15 mL) lemon juice. The captions skip from 922 s to 944 s, exactly where he adds these ingredients, so the quote is the first caption after the gap (the blended yolk base turning light yellow).",
+      "t": 944.44
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "water",
+      "text": "1 tsp water",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "sort of light yellow color",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/homemade-hollandaise-recipe",
+      "amount_note": "Not in the captions (gap 922-944 s); written recipe: 1 tsp (5 mL) water. The captions skip from 922 s to 944 s, exactly where he adds these ingredients, so the quote is the first caption after the gap (the blended yolk base turning light yellow).",
+      "t": 944.44
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "sugar",
+      "text": "1/2 tsp sugar",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "sort of light yellow color",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/homemade-hollandaise-recipe",
+      "amount_note": "Not in the captions (gap 922-944 s); written recipe: 1/2 tsp granulated sugar. The captions skip from 922 s to 944 s, exactly where he adds these ingredients, so the quote is the first caption after the gap (the blended yolk base turning light yellow).",
+      "t": 944.44
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sort of light yellow color",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 944.44
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "butter-unsalted",
+      "text": "About 1 cup unsalted butter, melted and warm (not hot)",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about 1 ... cup of melted butter",
+      "t": 946.28
+    }
+  ],
+  "steps": [
+    {
+      "t": 913,
+      "text": "Put the egg yolks, lemon juice, water, sugar and a pinch of salt in a high-powered blender or food processor and blend until frothy and light yellow."
+    },
+    {
+      "t": 946,
+      "text": "With the blender running, slowly stream in the melted butter, warm rather than hot; no need to clarify it. It emulsifies into a thick sauce."
+    },
+    {
+      "t": 959,
+      "text": "Keep it warm, for example in a thermos, because it firms up and can break as it cools."
+    }
+  ]
+}

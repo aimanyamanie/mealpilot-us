@@ -1,0 +1,93 @@
+{
+  "slug": "blender-hollandaise-joshua-weissman",
+  "market": "US",
+  "title": "Instant Blender Hollandaise",
+  "summary": "A quick hollandaise made with plain melted butter rather than clarified: egg yolks, lemon juice and salt are blended pale, then the warm butter is streamed in until thick and creamy.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/gymeXnsDsSM.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 5,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Instant Hollandaise' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). joshuaweissman.com has two hollandaise recipes, neither matching this Short: https://www.joshuaweissman.com/recipes/homemade-hollandaise-recipe (blender version with 4 yolks, 182 g butter, lemon, water and sugar; serves 4; linked to a different video) and https://www.joshuaweissman.com/recipes/perfect-hollandaise-sauce-recipe (double boiler). So every amount here is from the video: 2 sticks butter, 2 egg yolks, about 2 Tbsp lemon juice. The 'generous pinch of salt' is entered as 1/4 tsp kosher salt (our conversion; counted under house rule 4; kosher salt because his written recipes use it). Servings (estimated, house rule 14): the batch is about 290 g (about 1 1/4 cups), so 5 servings of 1/4 cup, the FDA reference amount for sauces used as toppings; the blender page's ratio (182 g butter for 4 servings) gives a similar portion. Times are left null: he says only that it is done in a couple of minutes.",
+  "ingredients": [
+    {
+      "group": "Hollandaise",
+      "ingredient": "butter-unsalted",
+      "text": "2 sticks butter, melted over medium-low and kept warm",
+      "quantity": 2,
+      "unit": "stick",
+      "preparation": "melted, warm",
+      "basis": "stated",
+      "evidence": "two whole sticks of butter",
+      "amount_note": "He says 'butter'; unsalted assumed, as in his written hollandaise recipes.",
+      "t": 4.04
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "egg-yolk",
+      "text": "2 egg yolks",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two egg yolks",
+      "amount_note": "Size not stated; large assumed.",
+      "t": 8.36
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "lemon-juice",
+      "text": "About 2 Tbsp lemon juice",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about two tablespoons of lemon juice",
+      "t": 8.36
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "kosher-salt",
+      "text": "A generous pinch of salt",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a generous pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "'Generous pinch' stated; entered as 1/4 tsp kosher salt (our conversion).",
+      "t": 10.08
+    }
+  ],
+  "steps": [
+    {
+      "t": 4,
+      "text": "Melt the butter in a pot over medium-low heat just until liquid; no need to clarify it."
+    },
+    {
+      "t": 8,
+      "text": "In a blender, combine the egg yolks, lemon juice and salt, and blend on high until pale yellow."
+    },
+    {
+      "t": 13,
+      "text": "With the blender running, pour in the warm butter in a thin stream until it is all added and the sauce is thick, smooth and emulsified."
+    },
+    {
+      "t": 19,
+      "text": "Serve right away, or hold it warm in a thermos."
+    }
+  ]
+}

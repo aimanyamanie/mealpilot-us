@@ -1,0 +1,112 @@
+{
+  "slug": "canes-sauce-joshua-weissman",
+  "market": "US",
+  "title": "Peppery Cane's-Style Dipping Sauce",
+  "summary": "A Cane's-style ketchup-mayo dipping sauce built up with Worcestershire, shiro dashi, plenty of black pepper and fresh garlic.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Xo-DWTwumI8.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 10,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 5,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Fast Food Sauces But Better' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this video: https://www.joshuaweissman.com/recipes/raising-canes-cane-sauce-copycat-recipe (serves 16, prep 5 min, cook 5 min; the page also says to chill at least 1 hour, ideally overnight, which is not in the times). The video states every amount and matches the page. Servings: our estimate of 10 uses of 2 Tbsp (rule 14), from about 1 1/4 cups of sauce; the page's 16 is not used. Mayonnaise: he uses the homemade mayo made at the start of the video (see easy-mayonnaise-joshua-weissman); we enter it as the existing mayonnaise slug (USDA regular mayonnaise), which is close in fat and calories. Garlic: he adds three cloves, then says two to three depending on size (the page says 2-3); we count the 3 he adds. Shiro dashi is optional in his words but he adds it, so it is counted (rule 11); it has no USDA record, so the new slug shiro-dashi proposes soy sauce as the proxy. Salt: 'a pinch of salt to taste' is counted as 1 pinch of kosher salt (the page names kosher salt).",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "mayonnaise",
+      "text": "3/4 cup mayonnaise (homemade)",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3/4 of a cup of mayonnaise",
+      "t": 202.08
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "ketchup",
+      "text": "5 Tbsp ketchup",
+      "quantity": 5,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "5 tablespoons of ketchup",
+      "t": 208.56
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "worcestershire-sauce",
+      "text": "1 1/2 Tbsp Worcestershire sauce",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 and 1/2 tbsps of worer sauce",
+      "t": 210.879
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "shiro-dashi",
+      "text": "2 tsp shiro dashi (optional)",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 tsp of something called shiro dashi",
+      "t": 213.28
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "black-pepper",
+      "text": "1/2 tsp freshly ground black pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a/2 teaspoon of fresh ground black pepperc corn",
+      "t": 222.64,
+      "qualifier": "ground"
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "A pinch of kosher salt, to taste",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "a pinch of ... salt to taste",
+      "t": 224.799
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "3 cloves garlic, finely grated (2 if the cloves are large)",
+      "quantity": 3,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "three cloves finely grated",
+      "preparation": "finely grated",
+      "t": 226.48
+    }
+  ],
+  "steps": [
+    {
+      "t": 202,
+      "text": "In a bowl, combine the mayonnaise, ketchup, Worcestershire and shiro dashi."
+    },
+    {
+      "t": 222,
+      "text": "Add the black pepper, a pinch of salt and the grated garlic (two cloves if they are very large, since too much garlic takes over), and mix until smooth and evenly orange. Chill before serving if you have time."
+    }
+  ]
+}

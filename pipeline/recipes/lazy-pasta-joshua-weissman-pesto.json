@@ -1,0 +1,180 @@
+{
+  "slug": "lazy-pasta-joshua-weissman-pesto",
+  "market": "US",
+  "title": "Lazy Pesto Farfalle",
+  "summary": "Farfalle tossed in a bright blender pesto of blanched basil and spinach, garlic, toasted pine nuts, Pecorino and Parmigiano, emulsified with olive oil.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/7TIrZDzLnAQ.json"
+  },
+  "cuisine": "Italian",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Lazy Pasta Recipes (15 mins)' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for this pasta: https://joshuaweissman.com/recipes/quick-easy-pesto-pasta-recipe (serves 4, prep 5 min, cook 10 min; the page does not link a video, but its ingredients match this segment). Recipe 3 of 3 in the video (pesto farfalle); aglio e olio and the gochujang vodka rigatoni are separate files. Servings and times are from the written recipe. He shows two ways to make the pesto: in a blender (first, with blanched spinach and basil and 1 cup cheese) and hand-chopped (2 cups raw basil, 1/3 cup pine nuts, 5 garlic cloves, 1/2 cup cheese, olive oil, no spinach). This file follows the blender version, which is shown first and matches the written recipe; the hand-chopped version is an alternative method and is not entered. Pesto share: he pours in about half, adds more to coat and tops off with a little more, saying there may be leftover pesto. The share is not stated and the written recipe tosses the whole batch, so the pesto is counted in full (house rule 10, 'made for the dish'); this may overstate the oil, nuts and cheese a little if pesto is left over. Our estimate: kosher salt 1/2 tsp ('add salt to taste'). Not counted: the water used to loosen the blender (no amount, zero calories); salt in the pasta and blanching water (house rule 4; he says the pasta water is always heavily salted); cheese at serving (no amount).",
+  "ingredients": [
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "1 lb farfalle, cooked",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "our farfalle a pound",
+      "t": 898.52
+    },
+    {
+      "group": "Pesto (blender version)",
+      "ingredient": "spinach",
+      "text": "1/2 cup spinach leaves, blanched",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half a cup of spinach",
+      "preparation": "blanched, shocked and wrung out",
+      "t": 707.56
+    },
+    {
+      "group": "Pesto (blender version)",
+      "ingredient": "basil-fresh",
+      "text": "2 cups fresh basil, blanched",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two cups of fresh basil",
+      "preparation": "blanched, shocked and wrung out",
+      "t": 707.56
+    },
+    {
+      "group": "Pesto (blender version)",
+      "ingredient": "garlic",
+      "text": "5 garlic cloves",
+      "quantity": 5,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "five cloves of garlic",
+      "t": 747.16
+    },
+    {
+      "group": "Pesto (blender version)",
+      "ingredient": "pine-nuts",
+      "text": "1/3 cup toasted pine nuts",
+      "quantity": "1/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a third cup of toasted pine nuts",
+      "preparation": "toasted",
+      "t": 749.24
+    },
+    {
+      "group": "Pesto (blender version)",
+      "ingredient": "pecorino-romano",
+      "text": "1/2 cup grated Pecorino Romano",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a half cup of each so total of a cup pecorino",
+      "qualifier": "grated",
+      "t": 751.4
+    },
+    {
+      "group": "Pesto (blender version)",
+      "ingredient": "parmigiano-reggiano",
+      "text": "1/2 cup grated Parmigiano Reggiano",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "pecorino and parmigiano reggiano",
+      "qualifier": "grated",
+      "t": 753.52
+    },
+    {
+      "group": "Pesto (blender version)",
+      "ingredient": "water",
+      "text": "A little water, to loosen the blend",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a touch of water",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated (zero calories)",
+      "t": 764.8
+    },
+    {
+      "group": "Pesto (blender version)",
+      "ingredient": "olive-oil",
+      "text": "1/2 cup extra-virgin olive oil, streamed in",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a half cup of extra virgin olive oil",
+      "t": 779.16
+    },
+    {
+      "group": "Pesto (blender version)",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, to taste",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "add salt to taste",
+      "amount_source": "our_estimate",
+      "amount_note": "'Add salt to taste', no amount; 1/2 tsp (1.5 g) is our estimate.",
+      "t": 784.6
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pecorino-romano",
+      "text": "Pecorino or Parmigiano, to serve",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add a little pecorino or parmigiano or",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, no amount",
+      "t": 923.44
+    }
+  ],
+  "steps": [
+    {
+      "t": 705,
+      "text": "Blanch the spinach and basil in boiling water for just a moment, then plunge into ice water, drain and gently wring out as much water as you can."
+    },
+    {
+      "t": 745,
+      "text": "Blend the greens with the garlic, toasted pine nuts, pecorino and Parmigiano on low, adding a little water only as needed to get it moving."
+    },
+    {
+      "t": 777,
+      "text": "With the blender on high, stream in the olive oil to emulsify, then season with salt."
+    },
+    {
+      "t": 796,
+      "text": "No blender: chop the basil, crush the pine nuts under a heavy pan and chop them together, then mince smashed garlic with a little salt, add the cheese and chop again; stir in the olive oil in two additions."
+    },
+    {
+      "t": 896,
+      "text": "Pour about half the pesto into a large skillet, add the cooked farfalle and toss, adding more pesto until every piece is coated."
+    },
+    {
+      "t": 921,
+      "text": "Serve in bowls with a little pecorino or Parmigiano."
+    }
+  ]
+}

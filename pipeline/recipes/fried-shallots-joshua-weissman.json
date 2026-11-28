@@ -1,0 +1,98 @@
+{
+  "slug": "fried-shallots-joshua-weissman",
+  "market": "US",
+  "title": "Crispy Fried Shallots",
+  "summary": "Paper-thin mandoline-sliced shallots cooked in oil from cold, stirred constantly until the bubbling dies down and they turn light gold, then salted while hot.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/CBiPvvkmOZ4.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Best Fried Onions' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). The video is about shallots, despite the title. Written recipe, which embeds this Short: https://www.joshuaweissman.com/recipes/perfectly-crispy-fried-shallots-recipe (serves 4, prep 5 min, cook 10 min; 4 medium shallots, oil to submerge, kosher salt to taste). Servings: 4 as stated by the written recipe (judgment call: house rule 14 asks for an estimated count of uses, but here the creator gives one). Shallots: 4 medium from the written recipe; the grams (40 g each, 160 g) are our conversion, since USDA gives no per-shallot weight. Oil: the shallots are covered in neutral oil, so the pan of oil is excluded and absorbed oil is added at 10% of the raw shallot weight, 16 g (house rule 2). Thin fried shallots often hold more oil than 10%, so fat may be understated. Salt: he seasons them while hot without an amount; 1/4 tsp kosher salt is our estimate and is counted (house rule 4; not part of the absorbed-oil base because it goes on after frying).",
+  "ingredients": [
+    {
+      "group": "Shallots",
+      "ingredient": "shallot",
+      "text": "4 medium shallots, sliced very thin on a mandoline",
+      "quantity": 160,
+      "unit": "g",
+      "preparation": "sliced very thin on a mandoline",
+      "basis": "estimated",
+      "evidence": "how to make fried shallots properly",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/perfectly-crispy-fried-shallots-recipe",
+      "amount_note": "Written recipe: 4 medium shallots (no weight). Grams are our conversion at about 40 g per medium shallot = 160 g.",
+      "t": 0.0
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Neutral oil, enough to cover the shallots",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add enough neutral oil to cover",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 8.559
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 16,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "add enough neutral oil to cover",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule). Shallots 160 g (4 medium at our 40 g each); no coating. x 10% = 16 g.",
+      "t": 8.559
+    },
+    {
+      "group": "Finish",
+      "ingredient": "kosher-salt",
+      "text": "Salt, sprinkled on while hot",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season them with salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount said (written recipe: kosher salt to taste); 1/4 tsp kosher salt is our estimate, counted under house rule 4.",
+      "t": 19.76
+    }
+  ],
+  "steps": [
+    {
+      "t": 1,
+      "text": "Slice the shallots very thin and even on a mandoline (carefully, with the guard)."
+    },
+    {
+      "t": 6,
+      "text": "Put them in a large pan and pour in neutral oil just to cover. Set over medium heat and cook, stirring constantly."
+    },
+    {
+      "t": 13,
+      "text": "As soon as the bubbling calms down and the shallots are light golden, lift them out at once; they keep browning from the heat they hold."
+    },
+    {
+      "t": 19,
+      "text": "Spread them on paper towels in a single layer and salt them while still hot. Let cool completely so they crisp."
+    }
+  ]
+}

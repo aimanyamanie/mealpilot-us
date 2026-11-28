@@ -1,0 +1,412 @@
+{
+  "slug": "biang-biang-noodles-joshua-weissman",
+  "market": "US",
+  "title": "Biang Biang Noodles with Braised Pork and Spinach",
+  "summary": "Wide hand-pulled wheat noodles served over a soy-vinegar base with soy-braised pork belly and shoulder and garlicky wilted spinach, finished with hot lard poured over chili flakes, doubanjiang and raw garlic.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/DGb5Vn0PkcQ.json"
+  },
+  "cuisine": "Chinese",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 60,
+  "cook_minutes": 240,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Hand Ripped Noodles That Everyone Can Make' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it links this video): https://www.joshuaweissman.com/recipes/the-easiest-hand-pulled-noodles-biang-biang-recipe (serves 6, prep 1 hour, cook 4 hours). Servings: he sets up six bowls and says the bowl base 'makes enough for six total bowls' (later 'four to six bowls'); the page says 6, so 6 (stated). Resting, not in prep_minutes: the dough rests 20 minutes, then 5-10 minutes, then at least 1 hour (or up to 3 days in the fridge) before stretching; the pork braises 3-3 1/2 hours in the oven. Per-bowl amounts from the video are multiplied by 6 bowls: 1 Tbsp soy sauce, 1 Tbsp black vinegar, a small pinch of sugar, a generous pinch of MSG and a generous tablespoon of ground sesame seeds per bowl (the page gives 1/2 cup sesame seeds in total; the video wins, 6 Tbsp). From the written recipe: braise aromatics (4 star anise, 1-1 1/2 in ginger, 5 garlic cloves), 4 garlic cloves for the spinach, 6 Tbsp doubanjiang and 6 Tbsp Sichuan chili flakes in total (the video says only 'a small spoonful' and 'a generous spoonful' per bowl). Braising liquid: he lifts the pork out and ladles some of the strained, reduced liquid back over the chopped meat to season it, and keeps the rest; no share is stated, so 50% of the stock, Shaoxing wine and soy sauce is counted (our estimate, by analogy with house rule 10's default for a tossed sauce). The braise aromatics are strained out and not counted. Shaoxing wine: he says you could use more stock instead, but he uses it and the written recipe lists it without 'optional', so it is counted (the lead may prefer to treat it as optional alcohol under house rule 11). The 1/2 cup of hot lard is poured over the six bowls and stirred in, so all of it is counted. Not counted: oil for greasing the dough and tray (amount not stated; most stays on the tray or in the cooking water), water added to the braise if it runs low, and salt for the spinach (he does not add any). Pork stock is proposed as a new slug (see new_h11.csv); doubanjiang has no USDA record and is proposed as a new slug with a proxy. Sichuan chili flakes use the red pepper flakes slug.",
+  "ingredients": [
+    {
+      "group": "Hand-pulled noodles",
+      "ingredient": "flour-all-purpose",
+      "text": "550 g (3 2/3 cups) all-purpose flour",
+      "quantity": 550,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "we have 550 g, which is 3 and 2/3 of a cup of allpurpose flour",
+      "t": 53.36
+    },
+    {
+      "group": "Hand-pulled noodles",
+      "ingredient": "kosher-salt",
+      "text": "8 g (2 1/4 tsp) kosher salt",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 and 1/4 teaspoon or 8 g of salt",
+      "t": 59.84
+    },
+    {
+      "group": "Hand-pulled noodles",
+      "ingredient": "water",
+      "text": "275 g (about 1 cup + 2 1/2 Tbsp) water",
+      "quantity": 275,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "275 gram of water",
+      "t": 81.6
+    },
+    {
+      "group": "Hand-pulled noodles",
+      "ingredient": "canola-oil",
+      "text": "Neutral oil, for brushing the dough and oiling the tray",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "oil it very, very lightly with neutral tasting oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 413.6
+    },
+    {
+      "group": "Braised pork",
+      "ingredient": "pork-shoulder",
+      "text": "2 lb boneless pork shoulder (Boston butt), cut into 2-inch chunks",
+      "quantity": 2,
+      "unit": "lb",
+      "preparation": "cut into 2-inch chunks",
+      "basis": "stated",
+      "evidence": "we have 2 lbs of boneless pork shoulder",
+      "t": 181.2
+    },
+    {
+      "group": "Braised pork",
+      "ingredient": "pork-belly",
+      "text": "2 lb skinless pork belly, cut into 2-inch chunks",
+      "quantity": 2,
+      "unit": "lb",
+      "preparation": "cut into 2-inch chunks",
+      "basis": "stated",
+      "evidence": "two lbs of skinless, obviously boneless, pork belly",
+      "t": 197.12
+    },
+    {
+      "group": "Braised pork",
+      "ingredient": "pork-stock",
+      "text": "1 1/2 cups unsalted pork stock",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "1 and 1/2 cups of a pork stock",
+      "amount_source": "our_estimate",
+      "amount_note": "1 1/2 cups stated (whole braise). The pork is lifted out and only some of the reduced liquid is ladled back over it; no share is stated, so 50% is counted (our estimate, after house rule 10).",
+      "t": 221.84
+    },
+    {
+      "group": "Braised pork",
+      "ingredient": "shaoxing-wine",
+      "text": "3/4 cup Shaoxing wine (or more stock)",
+      "quantity": "3/8",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "3/4 of a cup of shaing wine",
+      "amount_source": "our_estimate",
+      "amount_note": "3/4 cup stated (whole braise). 50% counted as the share of braising liquid eaten (our estimate, after house rule 10).",
+      "t": 224.08
+    },
+    {
+      "group": "Braised pork",
+      "ingredient": "soy-sauce",
+      "text": "3/4 cup soy sauce",
+      "quantity": "3/8",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "and 3/4 of a cup soy sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "3/4 cup stated (whole braise). 50% counted as the share of braising liquid eaten (our estimate, after house rule 10).",
+      "t": 231.04
+    },
+    {
+      "group": "Braised pork",
+      "ingredient": "star-anise",
+      "text": "4 star anise",
+      "quantity": 4,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "all your aromatics, the star",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-easiest-hand-pulled-noodles-biang-biang-recipe",
+      "amount_note": "The video names the aromatics without amounts; the written recipe gives 4 star anise.",
+      "in_nutrition": false,
+      "excluded_reason": "braise aromatic, strained out",
+      "t": 240.4
+    },
+    {
+      "group": "Braised pork",
+      "ingredient": "garlic",
+      "text": "5 garlic cloves, lightly bruised",
+      "quantity": 5,
+      "unit": "clove",
+      "preparation": "lightly bruised",
+      "basis": "stated",
+      "evidence": "all your aromatics, the star, the garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-easiest-hand-pulled-noodles-biang-biang-recipe",
+      "amount_note": "The video names the aromatics without amounts; the written recipe gives 5 cloves.",
+      "in_nutrition": false,
+      "excluded_reason": "braise aromatic, strained out",
+      "t": 240.4
+    },
+    {
+      "group": "Braised pork",
+      "ingredient": "ginger",
+      "text": "1-1 1/2 in fresh ginger, thinly sliced",
+      "quantity": 1,
+      "unit": "piece",
+      "qualifier": "1-inch",
+      "preparation": "thinly sliced",
+      "basis": "stated",
+      "evidence": "the garlic, the ginger",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-easiest-hand-pulled-noodles-biang-biang-recipe",
+      "amount_note": "The video names the aromatics without amounts; the written recipe gives 1-1 1/2 in of ginger (low end used).",
+      "in_nutrition": false,
+      "excluded_reason": "braise aromatic, strained out",
+      "t": 240.4
+    },
+    {
+      "group": "Spinach",
+      "ingredient": "lard",
+      "text": "2 Tbsp lard",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "we have 2 tablespoons of lard, not butter",
+      "t": 719.6
+    },
+    {
+      "group": "Spinach",
+      "ingredient": "garlic",
+      "text": "4 garlic cloves, thinly sliced",
+      "quantity": 4,
+      "unit": "clove",
+      "preparation": "thinly sliced",
+      "basis": "stated",
+      "evidence": "you're going to add in your garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-easiest-hand-pulled-noodles-biang-biang-recipe",
+      "amount_note": "The video gives no amount; the written recipe gives 4 cloves, thinly sliced.",
+      "t": 740.24
+    },
+    {
+      "group": "Spinach",
+      "ingredient": "spinach",
+      "text": "1/2 lb spinach",
+      "quantity": "1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "half a pound of spinach going in",
+      "t": 746.959
+    },
+    {
+      "group": "Spinach",
+      "ingredient": "white-pepper",
+      "text": "1/2 tsp ground white pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of ground white pepper",
+      "t": 761.839
+    },
+    {
+      "group": "Spinach",
+      "ingredient": "soy-sauce",
+      "text": "1 Tbsp soy sauce",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of soy sauce",
+      "t": 763.76
+    },
+    {
+      "group": "Spinach",
+      "ingredient": "kosher-salt",
+      "text": "Salt, only if needed",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "if you feel like it needs more salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 800.48
+    },
+    {
+      "group": "Bowl base (per bowl x 6)",
+      "ingredient": "soy-sauce",
+      "text": "6 Tbsp soy sauce (usukuchi), 1 Tbsp per bowl",
+      "quantity": 6,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "to each bowl, you're going to add a tablespoon of any soy sauce you like",
+      "amount_note": "1 Tbsp per bowl x 6 bowls; the written recipe also gives 6 Tbsp.",
+      "t": 887.44
+    },
+    {
+      "group": "Bowl base (per bowl x 6)",
+      "ingredient": "black-vinegar",
+      "text": "6 Tbsp Chinese black vinegar, 1 Tbsp per bowl",
+      "quantity": 6,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of a chinese black vinegar",
+      "amount_note": "1 Tbsp per bowl x 6 bowls; the written recipe also gives 6 Tbsp.",
+      "t": 893.92
+    },
+    {
+      "group": "Bowl base (per bowl x 6)",
+      "ingredient": "sugar",
+      "text": "A small pinch of sugar per bowl",
+      "quantity": 6,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "small pinch of sugar",
+      "amount_note": "1 small pinch per bowl x 6 bowls (the written recipe says 'to taste').",
+      "t": 899.36
+    },
+    {
+      "group": "Bowl base (per bowl x 6)",
+      "ingredient": "msg",
+      "text": "A generous pinch of MSG per bowl",
+      "quantity": 6,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "a generous pinch of msg",
+      "amount_note": "1 generous pinch per bowl x 6 bowls (the written recipe says 'to taste').",
+      "t": 899.36
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "sesame-seeds",
+      "text": "6 generous Tbsp toasted sesame seeds, crushed (1 per bowl)",
+      "quantity": 6,
+      "unit": "tbsp",
+      "preparation": "toasted, roughly ground",
+      "basis": "stated",
+      "evidence": "a generous tablespoon of crushed toasted sesame seeds",
+      "amount_note": "1 generous Tbsp per bowl x 6 bowls. The written recipe gives 1/2 cup (70 g) in total; the video wins.",
+      "t": 1045.6
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "doubanjiang",
+      "text": "6 Tbsp doubanjiang, 1 spoonful per bowl",
+      "quantity": 6,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a small spoonful of dobanjang",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-easiest-hand-pulled-noodles-biang-biang-recipe",
+      "amount_note": "The video says 'a small spoonful' per bowl; the written recipe gives 90 g (6 Tbsp) in total, 1 Tbsp per bowl.",
+      "t": 1050.64
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "garlic",
+      "text": "5 garlic cloves, very finely and evenly chopped",
+      "quantity": 5,
+      "unit": "clove",
+      "preparation": "very finely chopped",
+      "basis": "stated",
+      "evidence": "got five cloves of garlic here",
+      "t": 830.56
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "chili-flakes",
+      "text": "6 Tbsp Sichuan chili flakes, 1 generous spoonful per bowl",
+      "quantity": 6,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a generous spoonful of sichuan chili flake",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.joshuaweissman.com/recipes/the-easiest-hand-pulled-noodles-biang-biang-recipe",
+      "amount_note": "The video says 'a generous spoonful' per bowl; the written recipe gives 60 g (6 Tbsp) in total, 1 Tbsp per bowl.",
+      "t": 1055.679
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "lard",
+      "text": "1/2 cup lard, heated to 350°F and poured over the bowls",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half a cup of lard to a medium sauce pot",
+      "t": 847.44
+    }
+  ],
+  "steps": [
+    {
+      "t": 53,
+      "text": "Noodle dough: mix the flour and salt by hand in a large bowl, add the water and work it into a shaggy dough. Knead in the bowl or on the counter until no dry flour is left; it will be firm and a little rough."
+    },
+    {
+      "t": 131,
+      "text": "Wrap the dough tightly in plastic so no air can reach it, and rest it for 20 minutes."
+    },
+    {
+      "t": 181,
+      "text": "Cut the pork shoulder and pork belly into roughly 2-inch chunks."
+    },
+    {
+      "t": 220,
+      "text": "In a 6-7 quart Dutch oven, combine the stock, Shaoxing wine, soy sauce, star anise, garlic and ginger. Bring to a boil over medium-high heat, then lower to a steady simmer and nestle in all the pork. Return to a simmer."
+    },
+    {
+      "t": 282,
+      "text": "Fold a sheet of parchment into a cartouche sized to the pot, lay it on the surface of the braise and cover with the lid. Braise in a 300°F oven for 3-3 1/2 hours, until very tender, checking every 45-60 minutes and adding about 1/2 cup water if the liquid gets low."
+    },
+    {
+      "t": 377,
+      "text": "Knead the rested dough 3-4 minutes until very smooth, rewrap and rest 5-10 minutes more."
+    },
+    {
+      "t": 409,
+      "text": "Roll the dough into an 8-inch log, brush it thinly with oil and cut it into eight 1-inch pieces. Set them on a well-oiled small sheet tray and oil the cut sides, shaping each into a round."
+    },
+    {
+      "t": 482,
+      "text": "Roll each piece into a rough 6-inch oval, oil both sides, shingle on the tray and wrap airtight. Rest at least 1 hour at room temperature, or refrigerate up to 3 days and bring back to room temperature before stretching."
+    },
+    {
+      "t": 547,
+      "text": "Lift the braised pork out of the pot with a spider; strain and keep the liquid. Chop or shred the meat, keeping all the fat, and mix the belly and shoulder together. Season it by ladling in some of the salty braising liquid, then keep it covered and warm."
+    },
+    {
+      "t": 731,
+      "text": "Spinach: melt the lard in a wok over medium heat, cook the garlic 20-30 seconds until fragrant, then add the spinach and toss. Lower to medium, add the white pepper and soy sauce, and cook 2-3 minutes until just wilted with a little bite left in the stems. Move it to a plate."
+    },
+    {
+      "t": 814,
+      "text": "Chop the garlic for the topping as finely and evenly as you can. Heat the lard in a small pot over medium heat to 350°F and keep it hot."
+    },
+    {
+      "t": 886,
+      "text": "Set out six bowls. In each, stir together 1 Tbsp soy sauce, 1 Tbsp black vinegar, a small pinch of sugar and a generous pinch of MSG until dissolved."
+    },
+    {
+      "t": 929,
+      "text": "For each noodle, press a chopstick lengthwise down the center of a dough piece. Hold the ends, stretch to shoulder width, then keep stretching while bouncing the middle against the counter until it is about 4 feet long. Tear it in two along the pressed line and drop it straight into boiling water."
+    },
+    {
+      "t": 1017,
+      "text": "Boil the noodles 60-90 seconds, until they float, and divide them among the bowls."
+    },
+    {
+      "t": 1039,
+      "text": "Top each bowl with braised pork, spinach and a generous tablespoon of crushed sesame seeds. Make a small mound of doubanjiang, chopped garlic and Sichuan chili flakes, pour the hot lard right over the mound, stir everything together and serve."
+    }
+  ]
+}

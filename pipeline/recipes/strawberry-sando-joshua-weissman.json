@@ -1,0 +1,99 @@
+{
+  "slug": "strawberry-sando-joshua-weissman",
+  "market": "US",
+  "title": "Japanese Strawberry Cream Sando",
+  "summary": "A Japanese fruit sando: whole strawberries set diagonally in lightly sweetened whipped cream between crustless slices of milk bread, chilled and cut to show the fruit.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/7SixjIlfnIw.json"
+  },
+  "cuisine": "Japanese",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Japanese Convenience Store Sandwiches At Home' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it links this video): https://www.joshuaweissman.com/recipes/japanese-convenience-store-sandwiches-at-home-recipe (one page for all three sandos: serves 4, prep 30 min, cook 30 min, 1 loaf of milk bread per sando). Strawberry (fruit) sando, one of three sandos in the video (each is its own recipe: also egg-salad-sando-joshua-weissman and katsu-sando-joshua-weissman). Servings: 4 (stated: he says to repeat for up to four sandwiches; the page also says 4). Times left null: the page's times cover all three sandos; each sandwich chills about 30 minutes to set, which he recommends. Ranges: cream 2-2 1/2 cups, low end used (matches the page); strawberries 2-3 per sandwich, low end used (8 in all; the page's 1 quart is a shopping amount). All of the whipped cream is assumed to go into the 4 sandwiches (a generous layer under and over the fruit). He says kiwi or other fruit can replace the strawberries; not counted (alternative). Trimmed crusts are not counted. Milk bread: the page lists 1 loaf per sando, cut into 1-inch slices; 4 sandwiches use 8 slices. With the crusts trimmed we estimate 40 g per slice (about 50 g with crust, from a roughly 1 lb loaf of about 9 one-inch slices), 8 x 40 = 320 g. Milk bread uses USDA commercial white bread as a proxy (new_h6.csv).",
+  "ingredients": [
+    {
+      "group": "Whipped cream",
+      "ingredient": "heavy-cream",
+      "text": "2-2 1/2 cups heavy whipping cream",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two to two and a half ... cups of heavy whipping cream",
+      "amount_note": "He says two to two and a half cups; we use the low end, 2 cups (the written recipe also says 2 cups). Fluid measure, before whipping.",
+      "t": 327.2,
+      "qualifier": "fluid"
+    },
+    {
+      "group": "Whipped cream",
+      "ingredient": "powdered-sugar",
+      "text": "2 Tbsp powdered sugar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two tablespoons of powdered sugar",
+      "t": 335.6
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "strawberry",
+      "text": "8 strawberries (2-3 per sandwich), hulled",
+      "quantity": 8,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "two to three strawberries",
+      "preparation": "hulled",
+      "amount_note": "He lays two to three strawberries per sandwich and makes up to four sandwiches; we use the low end, 2 x 4 = 8. The written recipe lists 1 quart, which is more than goes in.",
+      "t": 346.88
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "milk-bread",
+      "text": "8 slices milk bread, 1 inch thick, crusts removed",
+      "quantity": 320,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two slices of ... milk bread",
+      "amount_note": "Two slices per sandwich, 4 sandwiches (the written recipe: 1 loaf, 1-inch slices). Our estimate: 40 g per crustless 1-inch slice x 8 = 320 g.",
+      "t": 340.64
+    }
+  ],
+  "steps": [
+    {
+      "t": 329,
+      "text": "Beat the cream on high with electric beaters until it starts to thicken, then add the powdered sugar and keep beating to a firm whipped cream."
+    },
+    {
+      "t": 341,
+      "text": "Cut the crusts off two slices of milk bread. Set one on a sheet of plastic wrap and spread it generously with whipped cream."
+    },
+    {
+      "t": 347,
+      "text": "Lay 2-3 strawberries diagonally across the cream, cover them completely with more cream and top with the second slice."
+    },
+    {
+      "t": 356,
+      "text": "Wrap tightly and refrigerate about 30 minutes to set. Mark the fruit line on the wrap so you know where to cut."
+    },
+    {
+      "t": 366,
+      "text": "Cut along the diagonal through the fruit. Repeat for up to four sandwiches."
+    }
+  ]
+}

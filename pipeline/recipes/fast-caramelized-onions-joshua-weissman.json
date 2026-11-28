@@ -1,0 +1,121 @@
+{
+  "slug": "fast-caramelized-onions-joshua-weissman",
+  "market": "US",
+  "title": "Fast Caramelized Onions",
+  "summary": "Onions caramelized in about 10-15 minutes over medium-high heat with a little oil, salt and a pinch of sugar, letting them catch and then deglazing with a spoonful of water again and again.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/bO0bf6aI8CY.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Fast Caramelized Onions' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). No written recipe for this fast method was found on joshuaweissman.com; his French onion soup page caramelizes onions slowly (45-60 minutes) and is not used. The video gives no amounts, so all amounts are our estimates: 3 medium onions (330 g at USDA 110 g each), 1 Tbsp oil, 1/2 tsp kosher salt (house rule 4), a pinch of sugar entered as 1/8 tsp, and about 6 Tbsp water in total for the repeated deglazing (water adds no nutrients). Oil or butter: he offers either; oil is named first and counted, butter is excluded as the alternative (house rule 9). Servings (estimated, house rule 14): 330 g of onion cooks down to roughly 3/4 cup, so 4 servings of about 3 Tbsp (a topping for a burger or sandwich). Cook time 15 minutes, as stated ('10 to 15 minutes'); prep is not stated.",
+  "ingredients": [
+    {
+      "group": "Onions",
+      "ingredient": "canola-oil",
+      "text": "A touch of oil",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "add just a touch of oil or butter",
+      "amount_source": "our_estimate",
+      "amount_note": "'A touch' read as 1 Tbsp (our estimate). Unnamed oil, so the neutral-oil slug.",
+      "t": 2.96
+    },
+    {
+      "group": "Onions",
+      "ingredient": "butter-unsalted",
+      "text": "Or butter, instead of the oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add just a touch of oil or butter",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 2.96
+    },
+    {
+      "group": "Onions",
+      "ingredient": "onion",
+      "text": "3 medium onions, sliced",
+      "quantity": 3,
+      "unit": "medium",
+      "preparation": "sliced",
+      "basis": "estimated",
+      "evidence": "add in your onions",
+      "amount_source": "our_estimate",
+      "amount_note": "Amount not stated; 3 medium onions (330 g) is our estimate.",
+      "t": 4.319
+    },
+    {
+      "group": "Onions",
+      "ingredient": "kosher-salt",
+      "text": "A touch of salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "touch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "'A touch' read as 1/2 tsp kosher salt (our estimate), counted under house rule 4.",
+      "t": 5.839
+    },
+    {
+      "group": "Onions",
+      "ingredient": "sugar",
+      "text": "A pinch of sugar",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "pinch of sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "'Pinch' stated; entered as 1/8 tsp (our conversion).",
+      "t": 7.359
+    },
+    {
+      "group": "Onions",
+      "ingredient": "water",
+      "text": "Water, about 1 Tbsp at a time for deglazing (about 6 Tbsp in all)",
+      "quantity": 6,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a splash of a tablespoon of water",
+      "amount_source": "our_estimate",
+      "amount_note": "About 1 Tbsp per deglaze as stated; about 6 rounds over 10 minutes is our estimate. Mostly evaporates; no nutrients.",
+      "t": 11.519
+    }
+  ],
+  "steps": [
+    {
+      "t": 1,
+      "text": "Heat a clean pot over medium-high heat and add a little oil (or butter)."
+    },
+    {
+      "t": 4,
+      "text": "Add the sliced onions with a little salt and a pinch of sugar, and cook, stirring often."
+    },
+    {
+      "t": 11,
+      "text": "When the onions start to catch and darken on the bottom, add about a tablespoon of water and stir to lift the browned bits. Let it cook off and start to catch again."
+    },
+    {
+      "t": 18,
+      "text": "Keep repeating the catch-and-deglaze cycle for about 10-15 minutes, until the onions are soft and deep brown."
+    }
+  ]
+}

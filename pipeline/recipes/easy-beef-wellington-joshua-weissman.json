@@ -1,0 +1,483 @@
+{
+  "slug": "easy-beef-wellington-joshua-weissman",
+  "market": "US",
+  "title": "Easy Beef Wellington for Two with Sauce au Poivre",
+  "summary": "A quick, no-chill Wellington for two: a seared, mustard-brushed tenderloin wrapped in prosciutto and food-processor duxelles, baked in store-bought puff pastry, with a peppercorn cream sauce and charred broccolini.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/5BzvDJ9I4jg.json"
+  },
+  "cuisine": "British",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Easiest Beef Wellington' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://www.joshuaweissman.com/recipes/the-easiest-beef-wellington-recipe (serves 2, prep 30 min, cook 1 hr). Servings: 2, stated in the video ('enough for two people') and on the page. The optional 20-minute rest at room temperature and the short chills are not in prep_minutes; the page's method still mentions chilling, but the video skips the long chill. The sauce au poivre and broccolini are optional sides, but he makes both and plates the Wellington on them, so they count in full (house rule 11); the sauce goes on the plate under the slice, not on the side. Mashed potatoes are only suggested and are not included. The egg wash (2 yolks, 1-2 Tbsp water) is counted at 50% (house rule 3). Our estimates: 1 tsp kosher salt on the beef, 1/2 tsp in the duxelles, 1/4 tsp each in the sauce and on the broccolini; 1 Tbsp Dijon for brushing (no amount anywhere); shallots at 25 g (small) and 40 g (medium), as USDA gives no per-shallot weight; prosciutto 85 g (one 3 oz pre-sliced package; page: 6 slices); puff pastry 14 oz (one Dufour box; page: 1 sheet), counted in full with trimmings not deducted, which may overstate it; broccolini 6 oz for the page's 1 bunch; 1 Tbsp oil for the broccolini. Ranges, low end used: searing oil 1 1/2-2 Tbsp (1 1/2; page 2-3 Tbsp), egg-wash water 1-2 Tbsp (1). The searing oil is counted because the pan is not cleaned and the sauce is made in it. The duxelles oil is counted as neutral oil, the first option he names (house rule 9; the page says olive oil). Thyme is optional, but he stirs it in, so it counts. Not counted: black pepper on the beef and duxelles, dusting flour, optional flaky salt, lemon zest in the sauce ('a little touch'; the page says 1 lemon, zested) and lemon juice on the broccolini (no amounts in the video). Puff pastry uses the USDA frozen ready-to-bake record (shortening-based, while Dufour is all-butter); broccolini uses raw broccoli as a proxy; Dijon uses the USDA mustard proxy already in the catalogue. Puff pastry: 75% of the sheet counted, since he trims the sides (our estimate).",
+  "ingredients": [
+    {
+      "group": "Beef",
+      "ingredient": "beef-tenderloin",
+      "text": "1 lb (16 oz) center-cut beef tenderloin",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "this is a 16 ounce or one lb",
+      "preparation": "center cut, untrimmed",
+      "t": 55.92
+    },
+    {
+      "group": "Beef",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, generously on all sides",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "kosher salt generously on all sides",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount stated ('generously'; he says most falls off). 1 tsp (3 g) for the 1 lb roast is our estimate.",
+      "t": 71.52
+    },
+    {
+      "group": "Beef",
+      "ingredient": "black-pepper",
+      "text": "Freshly cracked black pepper, all sides",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "fresh cracked black pepper, all sides",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 81.2
+    },
+    {
+      "group": "Beef",
+      "ingredient": "canola-oil",
+      "text": "1 1/2-2 Tbsp vegetable oil, for searing",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one and a half, two tablespoons",
+      "amount_note": "He says 1 1/2-2 Tbsp; we use the low end. The pan is not cleaned and the au poivre is made in it, so the oil is counted.",
+      "t": 104.4
+    },
+    {
+      "group": "Beef",
+      "ingredient": "dijon-mustard",
+      "text": "Dijon mustard, brushed over the seared beef",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "brushing with some dijon mustard on all sides",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the page ('for brushing'). 1 Tbsp to coat a 1 lb tenderloin is our estimate.",
+      "t": 172.959
+    },
+    {
+      "group": "Duxelles",
+      "ingredient": "mushroom-cremini",
+      "text": "1 lb cremini mushrooms",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one lb of creini mushrooms",
+      "t": 195.76
+    },
+    {
+      "group": "Duxelles",
+      "ingredient": "shallot",
+      "text": "2 small shallots, peeled",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two small shallots that have been peeled",
+      "amount_source": "our_estimate",
+      "amount_note": "2 small shallots stated. USDA gives no per-shallot weight; 25 g per small shallot is our estimate: 2 x 25 = 50 g.",
+      "t": 200.319
+    },
+    {
+      "group": "Duxelles",
+      "ingredient": "garlic",
+      "text": "3 cloves garlic",
+      "quantity": 3,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "three cloves of garlic",
+      "t": 204.319
+    },
+    {
+      "group": "Duxelles",
+      "ingredient": "canola-oil",
+      "text": "2 Tbsp oil (neutral or olive oil, or butter)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tablebspoon of really any oil",
+      "amount_note": "He names neutral oil first, then olive oil or butter as alternatives; the first-named option is counted (house rule 9). The written recipe says olive oil.",
+      "t": 223.519
+    },
+    {
+      "group": "Duxelles",
+      "ingredient": "kosher-salt",
+      "text": "A touch of kosher salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season with a touch of kosher salt to taste",
+      "amount_source": "our_estimate",
+      "amount_note": "'A touch ... to taste' stated; 1/2 tsp for 1 lb of mushrooms is our estimate.",
+      "t": 233.599
+    },
+    {
+      "group": "Duxelles",
+      "ingredient": "black-pepper",
+      "text": "A little cracked black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little crack of fresh black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 235.76
+    },
+    {
+      "group": "Duxelles",
+      "ingredient": "thyme-fresh",
+      "text": "A pinch of chopped fresh thyme leaves (optional)",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "little pinch of freshly chopped thyme leaves",
+      "optional": true,
+      "amount_source": "our_estimate",
+      "amount_note": "Optional, but he stirs it in, so it counts (house rule 11). The video says a little pinch; the written recipe says the leaves of 2 sprigs. About 1/2 tsp of leaves is our conversion.",
+      "t": 251.519
+    },
+    {
+      "group": "Wrap",
+      "ingredient": "prosciutto",
+      "text": "1 package pre-sliced prosciutto (about 6 slices)",
+      "quantity": 85,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one package of pre-sliced pushuta",
+      "amount_source": "our_estimate",
+      "amount_note": "The video says one package of pre-sliced prosciutto; the written recipe says 6 slices. 85 g (a standard 3 oz package of about 6 slices) is our estimate.",
+      "t": 285.44
+    },
+    {
+      "group": "Egg wash",
+      "ingredient": "egg-yolk",
+      "text": "2 egg yolks, for the egg wash",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "i got two eggs",
+      "amount_source": "our_estimate",
+      "amount_note": "2 yolks stated; egg wash counted at 50% (house rule 3): 1 yolk.",
+      "t": 366.08
+    },
+    {
+      "group": "Egg wash",
+      "ingredient": "water",
+      "text": "1-2 Tbsp water, for the egg wash",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "tablespoon or two of water",
+      "amount_source": "our_estimate",
+      "amount_note": "1-2 Tbsp stated; low end 1 Tbsp (the written recipe also gives 1 Tbsp), counted at 50% as egg wash (house rule 3).",
+      "t": 376.479
+    },
+    {
+      "group": "Wrap",
+      "ingredient": "puff-pastry",
+      "text": "1 box (1 sheet) store-bought all-butter puff pastry, such as Dufour",
+      "quantity": 298,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one box of puff pastry",
+      "amount_source": "our_estimate",
+      "amount_note": "The video says one box (he uses Dufour); the written recipe says 1 sheet. 14 oz (397 g), the usual Dufour box, is our estimate. Counted in full: the edge trimmings are not deducted (he says the leftover can make an optional lattice), so this may overstate the pastry eaten. He crimps and trims the sides; 75% of the sheet is counted as eaten (our estimate of 25% trimmings), so 14 oz as bought becomes the counted amount below.",
+      "t": 380.88
+    },
+    {
+      "group": "Wrap",
+      "ingredient": "flour-all-purpose",
+      "text": "All-purpose flour, for rolling",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of allpurpose flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 401.759
+    },
+    {
+      "group": "Wrap",
+      "ingredient": "salt",
+      "text": "Flaky salt, for the top (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of flaky salt on top",
+      "optional": true,
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 541.519
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "butter-unsalted",
+      "text": "2 1/2 Tbsp unsalted butter",
+      "quantity": "2 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 and 1/2 tablespoons unsalted butter",
+      "t": 574.24
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "shallot",
+      "text": "1 medium shallot, diced",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one medium shallot diced",
+      "amount_source": "our_estimate",
+      "amount_note": "1 medium shallot stated; USDA gives no per-shallot weight, so 40 g is our estimate.",
+      "t": 578.399
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "garlic",
+      "text": "2 cloves garlic, thinly sliced",
+      "quantity": 2,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "two cloves of thinly sliced garlic",
+      "preparation": "thinly sliced",
+      "t": 580.72
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "black-pepper",
+      "text": "1 Tbsp black peppercorns, lightly crushed",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of very coarsely ground",
+      "preparation": "coarsely cracked",
+      "qualifier": "whole",
+      "t": 582.72
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "beef-broth",
+      "text": "1/2 cup beef stock",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half a cup of beeftock",
+      "t": 598.08
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "heavy-cream",
+      "text": "1/2 cup heavy whipping cream",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half a cup of heavy whipping cream",
+      "qualifier": "fluid",
+      "t": 602.8
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "worcestershire-sauce",
+      "text": "1 1/2 tsp Worcestershire sauce",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 and 1/2 teaspoons of worsture sauce",
+      "t": 610.8
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "lemon-zest",
+      "text": "A little freshly grated lemon zest",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little touch of freshly grated lemon zest",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 612.399
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "butter-unsalted",
+      "text": "1 Tbsp cold unsalted butter, to finish",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of unsalted butter",
+      "t": 619.6
+    },
+    {
+      "group": "Sauce au poivre",
+      "ingredient": "kosher-salt",
+      "text": "Salt, to taste",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season it taste with salt and it's ready",
+      "amount_source": "our_estimate",
+      "amount_note": "'Season to taste' stated; 1/4 tsp kosher salt for the small batch is our estimate.",
+      "t": 627.2
+    },
+    {
+      "group": "Broccolini",
+      "ingredient": "canola-oil",
+      "text": "Vegetable or other high-heat oil, to coat a 12-inch skillet",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "enough oil to coat the bottom",
+      "amount_source": "our_estimate",
+      "amount_note": "'Enough oil to coat the bottom' of a 12-inch skillet; 1 Tbsp is our estimate. It stays with the broccolini.",
+      "t": 660.079
+    },
+    {
+      "group": "Broccolini",
+      "ingredient": "broccolini",
+      "text": "1 bunch broccolini",
+      "quantity": 170,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "lay in your broccolini",
+      "amount_source": "our_estimate",
+      "amount_note": "The video shows a small two-person portion with no amount; the written recipe says 1 bunch. 6 oz (170 g), a typical bunch, is our estimate.",
+      "t": 667.92
+    },
+    {
+      "group": "Broccolini",
+      "ingredient": "kosher-salt",
+      "text": "Salt, to taste",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "you season it taste with salt",
+      "amount_source": "our_estimate",
+      "amount_note": "'Season to taste' stated; 1/4 tsp kosher salt is our estimate.",
+      "t": 701.519
+    },
+    {
+      "group": "Broccolini",
+      "ingredient": "lemon-juice",
+      "text": "Fresh lemon juice, to finish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "finish with fresh squeezed lemon juice",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 705.36
+    }
+  ],
+  "steps": [
+    {
+      "t": 55,
+      "text": "Season a 1 lb center-cut tenderloin generously on all sides with kosher salt and cracked pepper, rolling it through the fallen seasoning. If you have time, let it sit out about 20 minutes."
+    },
+    {
+      "t": 100,
+      "text": "Heat 1 1/2-2 Tbsp oil in a large skillet over medium-high. Pat the beef dry again, then sear 1-2 minutes on each of two sides, about 30 seconds on the rest, rolling it to keep it round, and briefly touch the cut ends. Keep the pan for the sauce."
+    },
+    {
+      "t": 170,
+      "text": "Brush the beef all over with Dijon mustard and put it in the fridge to cool while you make the duxelles."
+    },
+    {
+      "t": 195,
+      "text": "Pulse the mushrooms, shallots and garlic in a food processor until finely chopped."
+    },
+    {
+      "t": 222,
+      "text": "Heat 2 Tbsp oil in a pan over medium, add the mushroom mixture with a little salt and pepper, and cook, stirring, 3-5 minutes until the liquid has cooked off and it is a thick paste. Stir in a little chopped thyme if using."
+    },
+    {
+      "t": 262,
+      "text": "Spread the duxelles very thin on a plate or sheet tray and chill about 5 minutes."
+    },
+    {
+      "t": 277,
+      "text": "On a large sheet of plastic wrap, shingle the prosciutto slices into a rectangle with no gaps. Spread the cooled duxelles over two-thirds of it, leaving a 1/2-inch border."
+    },
+    {
+      "t": 336,
+      "text": "Set the beef across the lower third and roll it up tightly using the plastic wrap, then twist the ends shut. No need to chill it."
+    },
+    {
+      "t": 362,
+      "text": "Separate the yolks from two eggs and beat them with 1-2 Tbsp water for the egg wash."
+    },
+    {
+      "t": 380,
+      "text": "Lightly flour the puff pastry and roll it a little under 1/4 inch thick, about 16 x 6 inches, enough to leave about 2 1/2 inches of overhang."
+    },
+    {
+      "t": 448,
+      "text": "Unwrap the beef parcel and set it on the lower third of the pastry. Brush egg wash around the edges, roll the pastry over, trim just past the seam, brush the seam and seal, then crimp and trim the ends."
+    },
+    {
+      "t": 492,
+      "text": "Roll the Wellington in fresh plastic wrap to firm up its shape and refrigerate while the oven heats to 400°F convection or 425°F conventional."
+    },
+    {
+      "t": 506,
+      "text": "Unwrap, brush the whole surface with egg wash, add a lattice from the leftover pastry if you like (and brush again), and sprinkle with flaky salt."
+    },
+    {
+      "t": 547,
+      "text": "Bake 20-30 minutes until golden, ideally with a probe inserted from underneath; pull it at about 115°F internal for medium rare, as this small roast carries over a lot."
+    },
+    {
+      "t": 567,
+      "text": "Sauce: in the beef pan over medium, melt 2 1/2 Tbsp butter and cook the shallot, garlic and crushed peppercorns 2-3 minutes, stirring."
+    },
+    {
+      "t": 596,
+      "text": "Add the beef stock, turn the heat to high and boil about 2 minutes. Add the cream and boil 2-3 minutes more until thickened."
+    },
+    {
+      "t": 610,
+      "text": "Add the Worcestershire and a little lemon zest, turn off the heat and swirl in 1 Tbsp butter until emulsified. Season with salt."
+    },
+    {
+      "t": 648,
+      "text": "Broccolini: heat oil in a 12-inch skillet over medium-high until nearly smoking. Add the broccolini, toss to coat, and sear undisturbed 1-2 minutes until charred."
+    },
+    {
+      "t": 685,
+      "text": "Turn or toss, lower to medium and cook 2-3 minutes more, keeping it mostly crisp. Season with salt and finish with lemon juice."
+    },
+    {
+      "t": 718,
+      "text": "Move the Wellington to a wire rack and rest at least 5 minutes. Plate the broccolini, spoon on the sauce and top with a thick slice of Wellington."
+    }
+  ]
+}

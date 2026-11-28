@@ -1,0 +1,310 @@
+{
+  "slug": "blended-vegetable-soup-joshua-weissman",
+  "market": "US",
+  "title": "Blended Vegetable Soup (Any-Vegetable Method)",
+  "summary": "A sweated mirepoix and a mix of squash, leeks, Yukon Golds, red pepper and shiitakes, deepened with garlic, gochujang and tomato paste, simmered in chicken stock and shiro dashi, then blended smooth.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/aPqG4RkvyMw.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Turn Anything to Soup' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://joshuaweissman.com/recipes/how-to-turn-anything-to-soup (vegetable soup; serves 4, prep 15 min, cook 30 min). The video is a method; this file is the measured vegetable soup he makes. The broccoli and mushroom soups shown at the end have no amounts, so they are not written up. From the written recipe: the sizes of the carrots (medium), onion (large yellow) and potatoes (medium), and 3 ribs of celery (the video says only 'three' of celery). Our estimates: celery weight (3 ribs at USDA's 40 g medium stalk); 1/4 tsp kosher salt for the 'touch' on the mirepoix and 1/2 tsp for the 'generous pinch, maybe two' on the vegetables. Ranges: first oil 'around 2 Tbsp, maybe 3', 2 used; second oil 'another tablespoon or two', 1 used (not in the written recipe). Not counted: the splash of water to top up the liquid, salt to taste at the end, and the toppings with no amount (a drizzle of heavy cream, croutons, chives). If the soup is pushed through a sieve instead of blended, some solids are left behind; the blender version keeps everything, which is what is counted. Proxy: shiro dashi has no USDA record; it uses the shiro-dashi slug proposed in new_h10.csv (soy sauce proxy).",
+  "ingredients": [
+    {
+      "group": "Mirepoix",
+      "ingredient": "olive-oil",
+      "text": "2 Tbsp extra-virgin olive oil (just enough to coat the pot)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "around 2 tablespoons",
+      "amount_note": "He says about 2 Tbsp, maybe 3; 2 is used (the written recipe also gives 2 Tbsp).",
+      "t": 152.56
+    },
+    {
+      "group": "Mirepoix",
+      "ingredient": "celery",
+      "text": "3 ribs celery, diced",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "three two one",
+      "amount_source": "our_estimate",
+      "amount_note": "3 ribs stated (written recipe: 3 ribs). Weight is our conversion at USDA's 40 g per medium stalk.",
+      "t": 61.52
+    },
+    {
+      "group": "Mirepoix",
+      "ingredient": "carrot",
+      "text": "2 medium carrots, diced",
+      "quantity": 2,
+      "unit": "medium",
+      "basis": "stated",
+      "evidence": "three two one",
+      "amount_note": "Count from the video (he says his are fairly small); size 'medium' from the written recipe.",
+      "t": 61.52
+    },
+    {
+      "group": "Mirepoix",
+      "ingredient": "onion",
+      "text": "1 large yellow onion, diced",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "three two one",
+      "amount_note": "Count from the video; 'large yellow' from the written recipe.",
+      "t": 61.52
+    },
+    {
+      "group": "Mirepoix",
+      "ingredient": "kosher-salt",
+      "text": "A touch of kosher salt, to help the mirepoix sweat",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "touch of salt to taste",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount stated; 1/4 tsp kosher salt is our estimate for 'a touch'.",
+      "t": 179.12
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "bell-pepper-red",
+      "text": "1 red bell pepper, seeded and roughly chopped",
+      "quantity": 1,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "one red bell pepper",
+      "t": 230.08
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "potato-yukon",
+      "text": "2 medium Yukon Gold potatoes, roughly chopped",
+      "quantity": 2,
+      "unit": "medium",
+      "basis": "stated",
+      "evidence": "two yukon gold potatoes",
+      "amount_note": "Count from the video; size 'medium' from the written recipe.",
+      "t": 230.08
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "yellow-squash",
+      "text": "2 yellow squash, roughly chopped",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "two yellow squash",
+      "t": 232.239
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "leek",
+      "text": "3 leeks, dark green tops removed, washed and chopped",
+      "quantity": 3,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "three leaks",
+      "amount_note": "He trims off the hard dark-green tops (saved for stock); USDA's leek record is the bulb and lower leaf.",
+      "t": 232.239
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "mushroom-shiitake",
+      "text": "1/2 lb fresh shiitake mushrooms, stems removed, roughly chopped",
+      "quantity": "1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "half pound of shiake mushrooms",
+      "amount_note": "Whether the 1/2 lb is weighed before or after stemming is not said; the written recipe lists 1/2 lb, destemmed.",
+      "t": 234.239
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "olive-oil",
+      "text": "1 Tbsp more olive oil, added with the vegetables",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "another tablespoon or two",
+      "amount_note": "He says another 1-2 Tbsp; the lower end is used. The written recipe does not list this second addition.",
+      "t": 323.919
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "kosher-salt",
+      "text": "A generous pinch or two of kosher salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "generous pinch of salt maybe two",
+      "amount_source": "our_estimate",
+      "amount_note": "No measured amount; 1/2 tsp kosher salt is our estimate for one or two generous pinches.",
+      "t": 330.16
+    },
+    {
+      "group": "Flavor enhancers",
+      "ingredient": "garlic",
+      "text": "3 cloves garlic, thinly sliced",
+      "quantity": 3,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "about three cloves of sliced garlic",
+      "t": 420.96
+    },
+    {
+      "group": "Flavor enhancers",
+      "ingredient": "gochujang",
+      "text": "1 Tbsp gochujang",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon each of gouij jang",
+      "t": 424.72
+    },
+    {
+      "group": "Flavor enhancers",
+      "ingredient": "tomato-paste",
+      "text": "1 Tbsp tomato paste",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon each of gouij jang ... tomato paste",
+      "t": 424.72
+    },
+    {
+      "group": "Liquid",
+      "ingredient": "chicken-broth",
+      "text": "2 cups chicken stock",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two cups of chicken stock",
+      "t": 489.44
+    },
+    {
+      "group": "Liquid",
+      "ingredient": "shiro-dashi",
+      "text": "1/2 cup shiro dashi",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a/2 cup of shirashi",
+      "t": 491.199
+    },
+    {
+      "group": "Liquid",
+      "ingredient": "water",
+      "text": "A splash of water, to barely cover the vegetables",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "splash of water",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 501.52
+    },
+    {
+      "group": "To serve",
+      "ingredient": "kosher-salt",
+      "text": "Salt, to taste after blending",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "does it need a little bit of salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 657.2
+    },
+    {
+      "group": "To serve",
+      "ingredient": "heavy-cream",
+      "text": "Heavy cream, a drizzle on each bowl",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little drizzle of",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 675.2
+    },
+    {
+      "group": "To serve",
+      "ingredient": "croutons",
+      "text": "Croutons",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "croutons",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 678.24
+    },
+    {
+      "group": "To serve",
+      "ingredient": "chives",
+      "text": "Chives, thinly sliced",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "thinly sliced chives",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 678.24
+    }
+  ],
+  "steps": [
+    {
+      "t": 62,
+      "text": "Dice the celery, carrots and onion into rough, even cubes."
+    },
+    {
+      "t": 145,
+      "text": "Coat the bottom of a large pot with olive oil over medium heat, add the mirepoix straight away, and sweat 2-4 minutes, stirring now and then, with a little salt, until softened but not browned."
+    },
+    {
+      "t": 230,
+      "text": "Roughly chop the vegetables: seed the bell pepper, cut the squash and potatoes, stem the shiitakes, and split and wash the leeks well between the layers after trimming the dark tops."
+    },
+    {
+      "t": 323,
+      "text": "Add a little more oil and all the vegetables with a pinch or two of salt, stir to coat, then cover and sweat on medium-low about 5 minutes, stirring occasionally."
+    },
+    {
+      "t": 419,
+      "text": "Stir in the garlic, gochujang and tomato paste, raise the heat to high and cook 1-2 minutes, stirring, so the pastes coat the vegetables without burning."
+    },
+    {
+      "t": 489,
+      "text": "Add the chicken stock and shiro dashi, plus a splash of water if needed, so the liquid just reaches the top of the vegetables. Boil, then cover and simmer on low 15-20 minutes until very soft."
+    },
+    {
+      "t": 612,
+      "text": "Blend in batches until completely smooth (or press through a mesh sieve), thinning with a little stock or water if you like. Taste and adjust the salt."
+    },
+    {
+      "t": 665,
+      "text": "Ladle into bowls and finish with a drizzle of cream, croutons and sliced chives."
+    }
+  ]
+}

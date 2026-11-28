@@ -1,0 +1,419 @@
+{
+  "slug": "short-rib-ragu-joshua-weissman",
+  "market": "US",
+  "title": "Short Rib and Chuck Ragu with Pappardelle",
+  "summary": "Seared short ribs and chuck braised for hours with a fine soffritto, charred grape tomatoes, harissa, red wine and balsamic, shredded into a thick ragu and tossed with pappardelle, pecorino and torn basil.",
+  "chef": {
+    "slug": "joshua-weissman",
+    "name": "Joshua Weissman",
+    "youtube_channel_id": "UChBEbMKI1eCcejTtmI32UEw",
+    "youtube_url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
+    "website_url": "https://www.joshuaweissman.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/BIueul4H8B0.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 240,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Short Rib Ragu At Home' on the Joshua Weissman Recipes channel (UCUAg71CJEvFdOnujmep1Svw). Written recipe for the same video (it embeds this video): https://www.joshuaweissman.com/recipes/best-short-rib-ragu-pasta-recipe (serves 8 with 1-2 lb pasta, prep 30 min, cook 4 hours). Servings: he says 1 lb of pasta serves about four people generously, and that the ragu makes enough for eight, so you use half per pound of pasta and freeze the rest (or double the pasta to 2 lb for eight). This recipe follows what he cooks: 1 lb pasta, half the ragu, 4 servings (stated, video). The ragu lines keep the full batch in text and count 50% (stated share, house rule 10), shown in each amount_note; the pasta, pecorino and basil are his amounts for the 1 lb of pasta and count in full. The times are the page's and do not change with the split. The braising liquid reduces into the sauce and the vegetables stay in, so all of it counts; only the thyme and bay bundle is removed. The short ribs are entered as bought with bone (house rule 12 applied to beef); bones and the membrane are discarded after braising. Our estimates: 2 1/2 tsp kosher salt for seasoning the 2 1/2 lb of beef 'generously' and 1/2 tsp on the vegetables (full batch); celery 4 ribs = 160 g at USDA's 40 g per stalk. Ranges, low end used: oil 2-3 Tbsp (2), carrots 3-4 large (3), basil 1-2 cups (1). He adds about another tablespoon of oil before the vegetables; it is counted. Harissa is marked optional on the written recipe but he calls it his secret ingredient and adds it, so it counts. Red wine is counted as stated; the USDA record includes alcohol calories, most of which cook off in the 3-hour braise. Not counted: salt in the pasta water, the reserved pasta water, black pepper, the final salt adjustment and the balsamic drizzle (no amounts), and the optional extra beef broth or tomato for loosening (he says his did not need it). Grape tomatoes use the USDA red ripe tomato record.",
+  "ingredients": [
+    {
+      "group": "Ragu (half the batch counted)",
+      "ingredient": "tomato",
+      "text": "1 lb grape tomatoes, charred and skins rubbed off",
+      "quantity": "1/2",
+      "unit": "lb",
+      "basis": "estimated",
+      "evidence": "one pound of fresh grape tomatoes",
+      "amount_source": "our_estimate",
+      "amount_note": "1 lb stated (full batch). Stated share: he says the ragu makes enough for eight and uses half of it per pound of pasta (four servings), so 50% is counted (house rule 10).",
+      "preparation": "charred with a torch or broiler, skins rubbed off",
+      "t": 40.8
+    },
+    {
+      "group": "Ragu (half the batch counted)",
+      "ingredient": "beef-short-rib-bone-in",
+      "text": "1 1/2 lb bone-in beef short ribs",
+      "quantity": 228,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "1 and2 lbs of short rib",
+      "amount_source": "our_estimate",
+      "amount_note": "as bought, bone-in. 1 1/2 lb stated (full batch; the written recipe says about 3 ribs). Stated share: he says the ragu makes enough for eight and uses half of it per pound of pasta (four servings), so 50% is counted (house rule 10). As bought: 3/4 lb = 340 g with bone. Counted 228 g after 33% bone (our estimate; USDA gives no short-rib bone yield).",
+      "t": 218.2
+    },
+    {
+      "group": "Ragu (half the batch counted)",
+      "ingredient": "beef-chuck",
+      "text": "1 lb beef chuck roast",
+      "quantity": "1/2",
+      "unit": "lb",
+      "basis": "estimated",
+      "evidence": "one pb of chuck roast",
+      "amount_source": "our_estimate",
+      "amount_note": "1 lb stated (full batch; captions read 'one PB'; the written recipe gives 1 lb chuck roast). Stated share: he says the ragu makes enough for eight and uses half of it per pound of pasta (four servings), so 50% is counted (house rule 10).",
+      "t": 218.2
+    },
+    {
+      "group": "Ragu (half the batch counted)",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, generously on all sides of the beef",
+      "quantity": "1 1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "kosher salt generously all over",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount stated ('generously'). Our estimate for the full batch: 2 1/2 tsp (about 1 tsp per lb of meat as bought). Stated share: he says the ragu makes enough for eight and uses half of it per pound of pasta (four servings), so 50% is counted (house rule 10).",
+      "t": 228.76
+    },
+    {
+      "group": "Ragu (half the batch counted)",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, on all sides of the beef",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little pepper okay we'll get the other",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 234.799
+    },
+    {
+      "group": "Ragu (half the batch counted)",
+      "ingredient": "canola-oil",
+      "text": "2-3 Tbsp vegetable or other high-heat oil, to coat the pot",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "coat the bottom 2 to 3 tablespoons",
+      "amount_source": "our_estimate",
+      "amount_note": "2-3 Tbsp stated (full batch); we use the low end, 2 Tbsp (the written recipe gives 2.5 Tbsp in all). The oil stays in the ragu. Stated share: he says the ragu makes enough for eight and uses half of it per pound of pasta (four servings), so 50% is counted (house rule 10).",
+      "t": 240.4
+    },
+    {
+      "group": "Ragu (half the batch counted)",
+      "ingredient": "canola-oil",
+      "text": "About 1 Tbsp more oil, for the vegetables",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "i'm just going to add like another tablespoon",
+      "amount_source": "our_estimate",
+      "amount_note": "About 1 Tbsp stated (full batch). Stated share: he says the ragu makes enough for eight and uses half of it per pound of pasta (four servings), so 50% is counted (house rule 10).",
+      "t": 322.199
+    },
+    {
+      "group": "Ragu (half the batch counted)",
+      "ingredient": "onion",
+      "text": "1 large onion (or 2 small), finely diced",
+      "quantity": "1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "one large onion or two onions if it's small",
+      "amount_source": "our_estimate",
+      "amount_note": "1 large stated (full batch). Stated share: he says the ragu makes enough for eight and uses half of it per pound of pasta (four servings), so 50% is counted (house rule 10).",
+      "preparation": "finely diced",
+      "t": 146.44
+    },
+    {
+      "group": "Ragu (half the batch counted)",
+      "ingredient": "carrot",
+      "text": "3-4 large carrots, peeled and very finely diced",
+      "quantity": "1 1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "three to four large carrots",
+      "amount_source": "our_estimate",
+      "amount_note": "3-4 large stated (full batch); we use the low end, 3. Stated share: he says the ragu makes enough for eight and uses half of it per pound of pasta (four servings), so 50% is counted (house rule 10).",
+      "t": 131.72
+    },
+    {
+      "group": "Ragu (half the batch counted)",
+      "ingredient": "celery",
+      "text": "About 4 ribs celery, very finely diced",
+      "quantity": 80,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about four ribs of celery",
+      "amount_source": "our_estimate",
+      "amount_note": "About 4 ribs stated (full batch), converted at USDA's 40 g per medium stalk = 160 g (no 'rib' unit). Stated share: he says the ragu makes enough for eight and uses half of it per pound of pasta (four servings), so 50% is counted (house rule 10).",
+      "t": 144.28
+    },
+    {
+      "group": "Ragu (half the batch counted)",
+      "ingredient": "garlic",
+      "text": "3 cloves garlic, finely chopped",
+      "quantity": "1 1/2",
+      "unit": "clove",
+      "basis": "estimated",
+      "evidence": "garlic three cloves",
+      "amount_source": "our_estimate",
+      "amount_note": "3 cloves stated (full batch). Stated share: he says the ragu makes enough for eight and uses half of it per pound of pasta (four servings), so 50% is counted (house rule 10).",
+      "preparation": "finely chopped",
+      "t": 181.92
+    },
+    {
+      "group": "Ragu (half the batch counted)",
+      "ingredient": "kosher-salt",
+      "text": "A little salt, on the vegetables",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "immediately season it taste with a little bit of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "'A little bit of salt' stated; our estimate for the full batch is 1/2 tsp kosher salt. Stated share: he says the ragu makes enough for eight and uses half of it per pound of pasta (four servings), so 50% is counted (house rule 10).",
+      "t": 329.96
+    },
+    {
+      "group": "Ragu (half the batch counted)",
+      "ingredient": "tomato-paste",
+      "text": "2 Tbsp tomato paste",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "tomato paste 2 tablespoons",
+      "amount_source": "our_estimate",
+      "amount_note": "2 Tbsp stated (full batch). Stated share: he says the ragu makes enough for eight and uses half of it per pound of pasta (four servings), so 50% is counted (house rule 10).",
+      "t": 366.52
+    },
+    {
+      "group": "Ragu (half the batch counted)",
+      "ingredient": "harissa",
+      "text": "2 Tbsp harissa paste",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "2 tablespoons of a really nice harissa",
+      "amount_source": "our_estimate",
+      "amount_note": "2 Tbsp stated (full batch). Stated share: he says the ragu makes enough for eight and uses half of it per pound of pasta (four servings), so 50% is counted (house rule 10).",
+      "t": 369.28
+    },
+    {
+      "group": "Ragu (half the batch counted)",
+      "ingredient": "red-wine",
+      "text": "2 cups dry red wine",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "2 cups of a red wine",
+      "amount_source": "our_estimate",
+      "amount_note": "2 cups stated (full batch). Stated share: he says the ragu makes enough for eight and uses half of it per pound of pasta (four servings), so 50% is counted (house rule 10).",
+      "t": 414.0
+    },
+    {
+      "group": "Ragu (half the batch counted)",
+      "ingredient": "beef-broth",
+      "text": "2 1/2 cups beef stock",
+      "quantity": "1 1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "2 and 1/2 cups of beef stock",
+      "amount_source": "our_estimate",
+      "amount_note": "2 1/2 cups stated (full batch). Stated share: he says the ragu makes enough for eight and uses half of it per pound of pasta (four servings), so 50% is counted (house rule 10).",
+      "t": 430.28
+    },
+    {
+      "group": "Ragu (half the batch counted)",
+      "ingredient": "balsamic-vinegar",
+      "text": "2 Tbsp balsamic vinegar",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "two tablespoons i know this is weird of balsamic",
+      "amount_source": "our_estimate",
+      "amount_note": "2 Tbsp stated (full batch). Stated share: he says the ragu makes enough for eight and uses half of it per pound of pasta (four servings), so 50% is counted (house rule 10).",
+      "t": 433.319
+    },
+    {
+      "group": "Bouquet garni (removed)",
+      "ingredient": "thyme-fresh",
+      "text": "About 15 sprigs fresh thyme, tied",
+      "quantity": 15,
+      "unit": "sprig",
+      "basis": "stated",
+      "evidence": "this is like 15 sprigs",
+      "in_nutrition": false,
+      "excluded_reason": "tied in a bundle and removed before serving",
+      "t": 465.759
+    },
+    {
+      "group": "Bouquet garni (removed)",
+      "ingredient": "bay-leaf",
+      "text": "2 bay leaves",
+      "quantity": 2,
+      "unit": null,
+      "basis": "stated",
+      "evidence": "two bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "tied in a bundle and removed before serving",
+      "t": 470.12
+    },
+    {
+      "group": "Ragu (half the batch counted)",
+      "ingredient": "kosher-salt",
+      "text": "Salt and pepper, to adjust the finished ragu",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little salt little peppe",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 697.12
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "kosher-salt",
+      "text": "Salt, for the pasta water (almost as salty as the sea)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "salt that very generously",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water (house rule)",
+      "t": 723.32
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "1 lb pappardelle (or spaghetti, linguine)",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "about one pound of pasta",
+      "t": 747.12
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "water",
+      "text": "About 1/2-1 cup reserved pasta water, added a little at a time",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "reserve probably about a half cup to a cup",
+      "in_nutrition": false,
+      "excluded_reason": "salted pasta water; how much goes in is not stated",
+      "t": 799.639
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pecorino-romano",
+      "text": "Close to 1 cup finely grated Pecorino Romano, for tossing and topping",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "grated",
+      "basis": "stated",
+      "evidence": "close to a cup if i'm serving like 4ish people",
+      "t": 788.959
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "basil-fresh",
+      "text": "1-2 cups fresh basil leaves, lightly torn",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about a cup to two cups of fresh basil leaves",
+      "preparation": "lightly torn",
+      "amount_note": "He says 1-2 cups; we use the low end, 1 cup.",
+      "t": 815.56
+    },
+    {
+      "group": "To finish",
+      "ingredient": "black-pepper",
+      "text": "Freshly cracked black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add fresh cracked black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 847.16
+    },
+    {
+      "group": "To finish",
+      "ingredient": "balsamic-vinegar",
+      "text": "A small drizzle of balsamic reduction or balsamic vinegar",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little drizzle of a balsamic reduction",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 848.8
+    }
+  ],
+  "steps": [
+    {
+      "t": 48,
+      "text": "Char the grape tomatoes all over with a blowtorch or under the broiler. Rub them in a paper towel or peel by hand to remove most of the skins; a few charred bits are fine."
+    },
+    {
+      "t": 100,
+      "text": "Cut the carrots, celery and onion into a very fine dice, close to brunoise, and finely chop the garlic."
+    },
+    {
+      "t": 218,
+      "text": "Season the short ribs and chuck very generously with kosher salt and pepper on all sides, sprinkling from high up for even coverage."
+    },
+    {
+      "t": 238,
+      "text": "Heat 2-3 Tbsp oil in a heavy pot over medium-high until nearly smoking. Sear the beef in batches, about 2 minutes per side, until well browned on at least two sides. Set aside."
+    },
+    {
+      "t": 316,
+      "text": "Drop the heat to medium, add a little more oil if the pot is dry, then the onion, carrot, celery and garlic with a pinch of salt. Sweat about 2 minutes until slightly softened."
+    },
+    {
+      "t": 366,
+      "text": "Stir in the tomato paste and harissa and cook on medium 1-2 minutes until they darken and start to stick. Add the tomatoes, lightly crushed by hand, and stir."
+    },
+    {
+      "t": 414,
+      "text": "Turn the heat to high, add the red wine and bring to a boil, then add the beef stock and balsamic. Scrape up the browned bits and return to a boil."
+    },
+    {
+      "t": 452,
+      "text": "Lower to a simmer and nestle the beef back in, short ribs bone side down. Tie the thyme and bay leaves into a bundle and tuck it in."
+    },
+    {
+      "t": 485,
+      "text": "Return to a simmer, cover and braise in a 350°F oven for 3-3 1/2 hours, until the meat falls apart at a touch."
+    },
+    {
+      "t": 532,
+      "text": "Lift out the meat, leaving the vegetables behind, and discard the herb bundle. Stir the sauce so the softened vegetables break down; mash it if you want it smoother."
+    },
+    {
+      "t": 586,
+      "text": "Discard the bones and the gelatinous membrane under the short ribs. Shred the beef finely with gloved hands or press and twist it apart with a spoon."
+    },
+    {
+      "t": 652,
+      "text": "Return the shredded meat to the sauce and mix well. Loosen with a few tablespoons of beef broth if it is too thick, then season to taste. The ragu serves eight: use half now and refrigerate or freeze the rest."
+    },
+    {
+      "t": 721,
+      "text": "Bring a large pot of water to a boil and salt it heavily. Cook 1 lb of pappardelle until al dente. Meanwhile, grate the pecorino very fine."
+    },
+    {
+      "t": 796,
+      "text": "Reserve 1/2-1 cup of pasta water, then drain the pasta and return it to the pot. Add half of the ragu with its juices, some pecorino and the torn basil, and toss with splashes of pasta water and more cheese until glossy and saucy."
+    },
+    {
+      "t": 843,
+      "text": "Plate, spoon a little extra ragu on top, and finish with more pecorino, cracked black pepper and a light drizzle of balsamic."
+    }
+  ]
+}
