@@ -1,0 +1,422 @@
+{
+  "slug": "pork-meatball-banh-mi-brian-lagerstrom",
+  "market": "US",
+  "title": "Weeknight Pork Meatball Banh Mi",
+  "summary": "Soft banh mi rolls filled with roasted fish-sauce, ginger and basil pork meatballs, quick-pickled daikon and carrot, cucumber, jalapeño and cilantro, then soaked with nuoc cham.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/I4ycWq9v1SM.json"
+  },
+  "cuisine": "Vietnamese",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '20 Minute Banh Mi Sandwich | Weeknighting' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/weeknight-banh-mi/ (serves 4; prep 25 min, cook 15 min). Servings: 4 sandwiches, from the card; the video agrees (one jalapeño, 4-5 slices per sandwich, 'for feeding four people'). The video says 20-25 minutes start to finish; we use the card's times. The pickle sits about 20 minutes while the rest is made (not in the times). Auto captions: 'daon' is daikon, 'noac Cham' is nuoc cham, 'Bon me' is banh mi. Every amount is stated in grams in the video except where noted. Meatballs (judgment call): the 2 lb pork mix makes 16 meatballs of about 2 oz, and he puts two meatballs (four halves) in each sandwich (the card says 4-5 halves), so the four sandwiches use 8 of the 16; he says the rest are good in rice bowls or with eggs. We count 50% of every meatball line, in the spirit of house rule 10 (share used); text keeps the full batch. Fish sauce in the meatballs: video '50 to 60 g' (30 g if salt-sensitive); the card says 60 g, which we use before the 50% share. Basil: video '15 to 20 g'; card 20 g, used before the share. Pickle: the brine (200 g water, 100 g each white and rice vinegar, 40 g sugar, 4 g salt) is boiled, the vegetables wilt and cool in it and are lifted out for the sandwich, so the brine is excluded as a liquid that is poured off (house rule 3); the small amount of sugar, salt and vinegar the vegetables absorb is therefore not counted. The 300 g of daikon and carrot is counted in full for the four sandwiches (no share stated; the card says the slaw makes about 1 quart and keeps 90 days, so some may be left over). Nuoc cham: about 1 cup made; he spoons about three spoonfuls on each sandwich and calls it a versatile table sauce, so no share is stated; we count 50% (house rule 10 default for a sauce made in a bigger batch); three tablespoon-sized spoonfuls on four sandwiches would be closer to 75%. Sambal: 'about 10 g ... or a teaspoon worth' (card 10 g). Mayonnaise: about 1 tsp on the bottom and 1/2 to 1 tsp on the top of each roll; we use 1 3/4 tsp per sandwich x 4 = 7 tsp. Cucumber: the video's yield, 'about a cup or a cup and a half' of matchsticks from one English cucumber (card: 1 English cucumber); we use 1 1/4 cups, partly peeled. Bread: he uses soft banh mi baguettes (a soft hoagie roll also works; avoid crusty artisan baguettes); no weight is given in the video or on the card; we estimate 85 g per roll x 4 = 340 g, using the French bread record. Cilantro: chopped and scattered on top with no amount; excluded as a garnish (house rule 8). He suggests ground chicken thigh instead of pork and cabbage instead of daikon; not used.",
+  "ingredients": [
+    {
+      "group": "Pickled daikon and carrot",
+      "ingredient": "daikon",
+      "text": "150 g daikon, peeled and julienned into 2-3 inch strips",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "peeled, julienned into 2-3 inch strips",
+      "basis": "stated",
+      "evidence": "once i've got about uh 150 g shredded",
+      "t": 58.8
+    },
+    {
+      "group": "Pickled daikon and carrot",
+      "ingredient": "carrot",
+      "text": "150 g carrot, julienned into 2-3 inch strips",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "peeled, julienned into 2-3 inch strips",
+      "basis": "stated",
+      "evidence": "150 gam of carrot",
+      "t": 74.96
+    },
+    {
+      "group": "Pickled daikon and carrot",
+      "ingredient": "water",
+      "text": "200 g water, for the brine",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of water",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off",
+      "t": 101.04
+    },
+    {
+      "group": "Pickled daikon and carrot",
+      "ingredient": "white-vinegar",
+      "text": "100 g white distilled vinegar, for the brine",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g each of white distilled vinegar and rice vinegar",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off",
+      "t": 105.6
+    },
+    {
+      "group": "Pickled daikon and carrot",
+      "ingredient": "rice-vinegar",
+      "text": "100 g rice vinegar, for the brine",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g each of white distilled vinegar and rice vinegar",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off",
+      "t": 105.6
+    },
+    {
+      "group": "Pickled daikon and carrot",
+      "ingredient": "sugar",
+      "text": "40 g sugar, for the brine",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 g of sugar",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off",
+      "t": 110.96
+    },
+    {
+      "group": "Pickled daikon and carrot",
+      "ingredient": "kosher-salt",
+      "text": "4 g kosher salt, for the brine",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "4 g of salt",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off",
+      "t": 113.64
+    },
+    {
+      "group": "Pork meatballs",
+      "ingredient": "pork-ground",
+      "text": "2 lb ground pork (about 80/20)",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "2 lb stated (full batch; card 900 g). The batch makes 16 meatballs; each of the 4 sandwiches gets 2, so 8 of 16 = 50% is counted: 2 x 0.5 = 1 lb.",
+      "evidence": "2 lbs of ground pork",
+      "t": 170.4
+    },
+    {
+      "group": "Pork meatballs",
+      "ingredient": "kosher-salt",
+      "text": "10 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (full batch). 8 of 16 meatballs used (50%): 5 g.",
+      "evidence": "10 g of salt",
+      "t": 177.159
+    },
+    {
+      "group": "Pork meatballs",
+      "ingredient": "sugar",
+      "text": "25 g sugar",
+      "quantity": 12.5,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (full batch). 8 of 16 meatballs used (50%): 12.5 g.",
+      "evidence": "25 gram of sugar",
+      "t": 178.959
+    },
+    {
+      "group": "Pork meatballs",
+      "ingredient": "black-pepper",
+      "text": "5 g black pepper",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated (full batch). 8 of 16 meatballs used (50%): 2.5 g.",
+      "evidence": "5 gram of black pepper",
+      "t": 178.959
+    },
+    {
+      "group": "Pork meatballs",
+      "ingredient": "cornstarch",
+      "text": "10 g cornstarch",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (full batch). 8 of 16 meatballs used (50%): 5 g.",
+      "evidence": "10 gram of corn starch",
+      "t": 182.04
+    },
+    {
+      "group": "Pork meatballs",
+      "ingredient": "fish-sauce",
+      "text": "50-60 g fish sauce (60 g on the card)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: '50 to 60 g' (30 g if salt-sensitive); card (https://brianlagerstrom.com/recipes/weeknight-banh-mi/) 60 g, used as the full batch. 8 of 16 meatballs used (50%): 30 g.",
+      "evidence": "50 to 60 gram of fish sauce",
+      "t": 193.239
+    },
+    {
+      "group": "Pork meatballs",
+      "ingredient": "garlic",
+      "text": "30 g garlic (5-6 large cloves), grated",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "grated on a microplane",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "30 g stated (full batch). 8 of 16 meatballs used (50%): 15 g.",
+      "evidence": "in total we need about 30 g of garlic",
+      "t": 204.599
+    },
+    {
+      "group": "Pork meatballs",
+      "ingredient": "ginger",
+      "text": "30 g fresh ginger, grated unpeeled",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "grated, unpeeled",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "30 g stated (full batch). 8 of 16 meatballs used (50%): 15 g.",
+      "evidence": "30 g of ginger goes into the bowl",
+      "t": 232.36
+    },
+    {
+      "group": "Pork meatballs",
+      "ingredient": "shallot",
+      "text": "60 g shallot (1 large), finely minced",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "finely minced",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "60 g stated (full batch). 8 of 16 meatballs used (50%): 30 g.",
+      "evidence": "that's 60 g of shallots",
+      "t": 250.92
+    },
+    {
+      "group": "Pork meatballs",
+      "ingredient": "basil-fresh",
+      "text": "15-20 g fresh basil, finely minced (20 g on the card)",
+      "quantity": 10,
+      "unit": "g",
+      "preparation": "finely minced",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: '15 to 20 g'; card (https://brianlagerstrom.com/recipes/weeknight-banh-mi/) 20 g, used as the full batch. 8 of 16 meatballs used (50%): 10 g.",
+      "evidence": "15 to 20 g of fresh basil",
+      "t": 258.32
+    },
+    {
+      "group": "Nuoc cham",
+      "ingredient": "water",
+      "text": "120 g water",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "120 g stated (full batch, about 1 cup of sauce). No share stated; 50% counted (house rule 10): 60 g.",
+      "evidence": "120 g of water",
+      "t": 543.12
+    },
+    {
+      "group": "Nuoc cham",
+      "ingredient": "fish-sauce",
+      "text": "45 g fish sauce",
+      "quantity": 22.5,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "45 g stated (full batch). No share stated; 50% counted (house rule 10): 22.5 g.",
+      "evidence": "45 g of fish sauce",
+      "t": 545.92
+    },
+    {
+      "group": "Nuoc cham",
+      "ingredient": "sugar",
+      "text": "25 g sugar",
+      "quantity": 12.5,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (full batch). No share stated; 50% counted (house rule 10): 12.5 g.",
+      "evidence": "25 g of sugar",
+      "t": 545.92
+    },
+    {
+      "group": "Nuoc cham",
+      "ingredient": "sambal-oelek",
+      "text": "About 10 g sambal (about 1 tsp)",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "About 10 g stated (full batch; card 10 g). No share stated; 50% counted (house rule 10): 5 g.",
+      "evidence": "about 10 g of sambal paste or a teaspoon worth",
+      "t": 549.36
+    },
+    {
+      "group": "Nuoc cham",
+      "ingredient": "lime-juice",
+      "text": "25 g lime juice (1 lime)",
+      "quantity": 12.5,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "One lime, about 25 g of juice, stated (full batch). No share stated; 50% counted (house rule 10): 12.5 g.",
+      "evidence": "one whole lime which is roughly 25 g worth of lime",
+      "t": 553.64
+    },
+    {
+      "group": "Nuoc cham",
+      "ingredient": "garlic",
+      "text": "10 g garlic (about 3 cloves), pressed or grated",
+      "quantity": 5,
+      "unit": "g",
+      "preparation": "pressed or grated",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "About 10 g stated (full batch). No share stated; 50% counted (house rule 10): 5 g.",
+      "evidence": "to be about 10 g of garlic",
+      "t": 569.6
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "french-bread",
+      "text": "4 soft banh mi baguettes (or soft hoagie rolls)",
+      "quantity": 340,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "One roll per sandwich, 4 sandwiches; no weight in the video or on the card. 85 g per soft banh mi roll is our estimate: 4 x 85 = 340 g.",
+      "evidence": "squishy little bon me baguette",
+      "t": 654.8
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "mayonnaise",
+      "text": "Mayonnaise, about 1 tsp on the bottom and 1/2-1 tsp on the top of each roll",
+      "quantity": 7,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little mayonnaise on the bottom side maybe about a teaspoon ... another teaspoon or maybe a half teaspoon up on the top side",
+      "amount_note": "Stated per sandwich: 1 tsp + 1/2-1 tsp (midpoint 3/4) = 1 3/4 tsp, x 4 sandwiches = 7 tsp.",
+      "t": 694.839
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "cucumber",
+      "text": "About 1-1 1/2 cups English cucumber matchsticks (1 cucumber, partly peeled)",
+      "quantity": "1 1/4",
+      "unit": "cup",
+      "qualifier": "slice",
+      "preparation": "partly peeled, cut into planks, then julienned",
+      "basis": "stated",
+      "evidence": "about a cup or a cup and a half's worth of little cucumber strips",
+      "amount_note": "Video: 'about a cup or a cup and a half' of strips; we use the midpoint, 1 1/4 cups (card: 1 English cucumber). USDA has no julienne cup; the sliced-cucumber cup is the nearest.",
+      "t": 469.639
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "jalapeno",
+      "text": "1 jalapeño, sliced as thin as possible (4-5 slices per sandwich)",
+      "quantity": 1,
+      "unit": "pepper",
+      "preparation": "sliced paper-thin",
+      "basis": "stated",
+      "evidence": "grab one jalapeno",
+      "t": 473.56
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "cilantro",
+      "text": "Cilantro, roughly chopped, on top",
+      "quantity": null,
+      "unit": null,
+      "preparation": "roughly chopped",
+      "basis": "to_taste",
+      "evidence": "some cilantro right on top of everything",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 755.32
+    }
+  ],
+  "steps": [
+    {
+      "t": 26,
+      "text": "Peel the daikon and run it over a julienne peeler into strips 2-3 inches long; do the same with the carrot. Keep the strips short so they don't pull out of the sandwich."
+    },
+    {
+      "t": 99,
+      "text": "For the pickle, bring the water, both vinegars, the sugar and the salt to a hard boil in a small saucepan, about 2 minutes."
+    },
+    {
+      "t": 121,
+      "text": "Turn off the heat, add the shredded daikon and carrot and fold them into the hot brine so they wilt slightly. Leave to cool and pickle while you make everything else."
+    },
+    {
+      "t": 169,
+      "text": "Heat the oven to 475°F. In a large bowl combine the ground pork, salt, sugar, pepper, cornstarch and fish sauce, then grate in the garlic and unpeeled ginger and add the minced shallot and basil."
+    },
+    {
+      "t": 280,
+      "text": "Mix by hand, working the meat until everything is evenly spread and the mixture turns tacky and paste-like, so the meatballs hold together."
+    },
+    {
+      "t": 310,
+      "text": "Portion with a 2 oz scoop (or two heaped tablespoons), roll each portion between your palms and set the 16 balls on a sheet tray."
+    },
+    {
+      "t": 348,
+      "text": "Bake 12-15 minutes, until browned with caramelized bottoms and 155-165°F inside (closer to 165°F is better)."
+    },
+    {
+      "t": 435,
+      "text": "Meanwhile, partly peel the cucumber, cut it into thin planks and then into matchsticks. Slice the jalapeño as thinly as you can and roughly chop the cilantro; wash your hands after the chili."
+    },
+    {
+      "t": 543,
+      "text": "For the nuoc cham, stir together the water, fish sauce, sugar, sambal, lime juice and grated garlic until the sugar dissolves."
+    },
+    {
+      "t": 655,
+      "text": "Warm the rolls in the hot oven for about 2 minutes so the outside crisps."
+    },
+    {
+      "t": 693,
+      "text": "Split each roll, spread mayonnaise on both sides and line it with two meatballs cut in half. Add a little of the pickled daikon and carrot, about ten cucumber sticks, four or so jalapeño slices and cilantro."
+    },
+    {
+      "t": 760,
+      "text": "Spoon about three spoonfuls of nuoc cham over each sandwich and serve."
+    }
+  ]
+}

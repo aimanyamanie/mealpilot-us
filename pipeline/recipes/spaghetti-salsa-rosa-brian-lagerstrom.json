@@ -1,0 +1,199 @@
+{
+  "slug": "spaghetti-salsa-rosa-brian-lagerstrom",
+  "market": "US",
+  "title": "Spaghetti Salsa Rosa with Calabrian Chili (Meal Prep)",
+  "summary": "A vegetarian five-minute meal-prep pasta: chopped sautéed peppers and onions, Calabrian chili and tomato paste emulsified with butter and water into a creamy tomato sauce, tossed with cooked spaghetti and Parmesan.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/dH0WAYgWAOE.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 1,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": 5,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How I Cook 20 CRAVEABLE Meals in 1 HOUR' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/craveable-meals ('20 Craveable Meals, 1 Hour': 20 meals from one prep session; prep 30 min, cook 45 min; the card's note calls it 'more of a method than a recipe' and its ingredient list a shopping list). This file is the 'spaghetti salsa rosa' dish built from the prepped components (one bowl). Servings: he makes one bowl; 1 serving is our estimate. Times: under 5 minutes from the prepped components (stated for every dish); the prep session is not included. Pepper and onion mix: a prep batch of 4 large red bell peppers and 1 sliced white onion, blistered in olive oil with a strong pinch of salt, then steamed under foil. He uses 'about a half a cup' of it, chopped finely. We list that in raw terms: the batch is about 770 g raw (4 x 164 g large peppers, 110 g medium onion, USDA weights) and cooks down to roughly 600 g; half a cup (about 75 g cooked) is about 1/8 of it, so 80 g bell pepper, 14 g onion and 0.2 g salt (1/8 of an estimated 1.5 g pinch). The olive oil in the pepper batch, the olive oil in the pan ('some olive oil') and the oil tossed on the spaghetti have no amounts and are not counted (house rule 24); this understates fat. Calabrian chilies: 'some chopped Calabrian chilies or chili flakes' (card: 1-2 Tbsp chopped Calabrian chiles); midpoint 1 1/2 Tbsp of the first-named option counted, flakes are the alternative. Tomato paste: 'a tablespoon', stated. Water: 'three to four tablespoons'; midpoint 3 1/2 Tbsp. Butter: 'a couple big pats' (card: 2-3 Tbsp); midpoint 2 1/2 Tbsp. Spaghetti: 'a handful' of the pre-cooked spaghetti; our estimate is 75 g dry (about 170 g cooked); pasta-water salt excluded. Parmesan: 'a few handfuls' stirred in off the heat (card: 'a generous amount'); our estimate is 30 g grated. The extra Parmesan and cracked black pepper on top have no amount and are excluded (house rule 8).",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "Some olive oil, for the pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "olive oil into my nonstick pan",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 887.68
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "calabrian-chili",
+      "text": "1-2 Tbsp chopped Calabrian chilies (or chili flakes)",
+      "quantity": 1.5,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "chopped calabrian chilies or chili flakes",
+      "preparation": "chopped",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/craveable-meals",
+      "amount_note": "Video: 'some chopped Calabrian chilies or chili flakes'; card SPAGHETTI SALSA ROSA line: 1-2 Tbsp chopped Calabrian chiles. Midpoint counted.",
+      "t": 889.48
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomato-paste",
+      "text": "1 Tbsp tomato paste",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of tomato paste",
+      "t": 891.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "bell-pepper-red",
+      "text": "Red bell pepper from 1/2 cup of the prepped pepper and onion mix, finely chopped",
+      "quantity": 80,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about a half a cup of my onion and pepper mix",
+      "amount_source": "our_estimate",
+      "amount_note": "Half a cup of the cooked pepper and onion mix is about 1/8 of the batch (4 large red bell peppers, 656 g, plus one medium white onion, 110 g); 1/8 of the peppers is 80 g raw (our estimate, see notes).",
+      "t": 893.639
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "onion",
+      "text": "White onion from 1/2 cup of the prepped pepper and onion mix",
+      "quantity": 14,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about a half a cup of my onion and pepper mix",
+      "amount_source": "our_estimate",
+      "amount_note": "1/8 of one medium white onion (110 g) in the pepper batch, 14 g (our estimate, see notes).",
+      "t": 893.639
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "Salt from the prepped pepper and onion mix",
+      "quantity": 0.2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about a half a cup of my onion and pepper mix",
+      "amount_source": "our_estimate",
+      "amount_note": "The pepper batch gets 'a strong pinch of salt', about 1.5 g (our estimate, house rule 4); 1/8 of that is 0.2 g.",
+      "t": 893.639
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "water",
+      "text": "3-4 Tbsp water",
+      "quantity": 3.5,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "four tablespoons of water",
+      "amount_note": "Video: 'three to four tablespoons'; midpoint counted.",
+      "t": 899.199
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "butter-unsalted",
+      "text": "A couple big pats of butter (2-3 Tbsp)",
+      "quantity": 2.5,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a couple big pads of butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/craveable-meals",
+      "amount_note": "Video: 'a couple big pats'; card line: 2-3 tbsp of butter. Midpoint counted.",
+      "t": 899.199
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "A handful of cooked spaghetti (about 75 g dry)",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a handful of my spaghetti",
+      "amount_source": "our_estimate",
+      "amount_note": "'A handful' of the pre-cooked spaghetti (card: 'a large handful'); about 170 g cooked, entered as 75 g dry (our estimate).",
+      "t": 906.36
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "parmigiano-reggiano",
+      "text": "A few handfuls of grated Parmesan (about 30 g)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a few handfuls of Parmesan cheese",
+      "amount_source": "our_estimate",
+      "amount_note": "'A few handfuls' (card: 'generous amount of parm'); 30 g grated is our estimate.",
+      "t": 912.6
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "More grated Parmesan, to top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a bunch more parm",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 920.6
+    },
+    {
+      "group": "To serve",
+      "ingredient": "black-pepper",
+      "text": "Cracked black pepper, to top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "cracked black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 922.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 887,
+      "text": "Heat a little olive oil in a nonstick pan and add the Calabrian chilies, the tomato paste and the finely chopped prepped peppers and onions."
+    },
+    {
+      "t": 897,
+      "text": "Add the water and the butter and swirl until the butter melts into a creamy, emulsified sauce."
+    },
+    {
+      "t": 906,
+      "text": "Add a handful of the cooked spaghetti and toss until hot and coated in the creamy tomato-pepper sauce."
+    },
+    {
+      "t": 912,
+      "text": "Off the heat, toss in a few handfuls of grated Parmesan to melt it gently."
+    },
+    {
+      "t": 919,
+      "text": "Serve in a low bowl topped with more Parmesan and cracked black pepper."
+    }
+  ]
+}

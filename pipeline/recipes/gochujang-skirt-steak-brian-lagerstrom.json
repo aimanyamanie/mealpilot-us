@@ -1,0 +1,186 @@
+{
+  "slug": "gochujang-skirt-steak-brian-lagerstrom",
+  "market": "US",
+  "title": "Grilled Gochujang Skirt Steak",
+  "summary": "Skirt steak salted, marinated in a spicy-sweet gochujang, sesame and rice vinegar paste, grilled hard and hot to medium, then brushed with more marinade and sliced against the grain.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/a34svWWhVUk.json"
+  },
+  "cuisine": "Korean-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Easy Marinades to INSTANTLY UPGRADE Your Cooking' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The steak dish made with the second (spicy) marinade; the marinade is also its own component (spicy-gochujang-marinade-brian-lagerstrom). Written recipe: https://brianlagerstrom.com/recipes/spicy-marinade/ (2 lb skirt steak; prep 45 min, cook 15 min). Times: cook 15 min from the card (the video grills about 7 minutes and rests 10); prep is left null because the card's 45 minutes include the 10-minute salt rest and the 20-30 minute marinade (house rule 13). Servings: not stated. He cuts 2 lb of skirt into six pieces ('six 6 o pieces' in the captions, which would be 36 oz; we keep the stated 2 lb), so we count 6 servings of one piece each. Salt: 10 g for the 2 lb, 'about 1 teaspoon per pound' (stated). Marinade: a blended paste that stays on the steak, so it counts (house rule 3). He tosses the steaks with 'four tablespoons or about half' of the marinade (the card says half; four level tablespoons would be only about a quarter of a 1-cup batch, so we follow 'about half') and sauces them again after grilling 'just like the shrimp'. Each marinade line counts 62.5% of the batch: the half plus 25% of the reserved half for the brushing (house rule 10's brushed share; our estimate). Grill oil ('very hot well oiled grill') has no amount and is not counted.",
+  "ingredients": [
+    {
+      "group": "Steak",
+      "ingredient": "beef-skirt-steak",
+      "text": "2 lb skirt steak, cut into 6 pieces",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "2 lbs of skirt steak",
+      "preparation": "cut into 6 pieces",
+      "t": 449.879
+    },
+    {
+      "group": "Steak",
+      "ingredient": "kosher-salt",
+      "text": "10 g salt (about 1 tsp per lb)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of salt or about 1 teaspoon per pound",
+      "t": 466.24
+    },
+    {
+      "group": "Spicy gochujang marinade (about half to marinate, a little brushed on)",
+      "ingredient": "gochujang",
+      "text": "50 g Korean gochujang",
+      "quantity": 31.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 g of Korean goou jum",
+      "amount_source": "our_estimate",
+      "amount_note": "50 g stated (full batch, about 260 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 50 x 0.625 = 31.25 g.",
+      "t": 386.0
+    },
+    {
+      "group": "Spicy gochujang marinade (about half to marinate, a little brushed on)",
+      "ingredient": "soy-sauce",
+      "text": "20 g soy sauce",
+      "quantity": 12.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 G of soy sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g stated (full batch, about 260 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 20 x 0.625 = 12.5 g.",
+      "t": 394.759
+    },
+    {
+      "group": "Spicy gochujang marinade (about half to marinate, a little brushed on)",
+      "ingredient": "paprika",
+      "text": "5 g paprika",
+      "quantity": 3.125,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 G paprika",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated (full batch, about 260 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 5 x 0.625 = 3.125 g.",
+      "t": 394.759
+    },
+    {
+      "group": "Spicy gochujang marinade (about half to marinate, a little brushed on)",
+      "ingredient": "onion",
+      "text": "50 g white onion, roughly chopped",
+      "quantity": 31.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 g onion",
+      "preparation": "roughly chopped (or grated by hand)",
+      "amount_source": "our_estimate",
+      "amount_note": "50 g stated (full batch, about 260 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 50 x 0.625 = 31.25 g.",
+      "t": 396.919
+    },
+    {
+      "group": "Spicy gochujang marinade (about half to marinate, a little brushed on)",
+      "ingredient": "garlic",
+      "text": "3 large garlic cloves (15 g)",
+      "quantity": 9.375,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "three large garlic cloves",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/spicy-marinade/",
+      "amount_note": "Video: 'three large garlic cloves'; card: 15 g garlic cloves (3 large). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 15 x 0.625 = 9.375 g.",
+      "t": 396.919
+    },
+    {
+      "group": "Spicy gochujang marinade (about half to marinate, a little brushed on)",
+      "ingredient": "sesame-oil",
+      "text": "20 g sesame oil",
+      "quantity": 12.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 G sesame oil",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g stated (full batch, about 260 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 20 x 0.625 = 12.5 g.",
+      "t": 399.36
+    },
+    {
+      "group": "Spicy gochujang marinade (about half to marinate, a little brushed on)",
+      "ingredient": "honey",
+      "text": "50 g honey",
+      "quantity": 31.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "squeezer of Honey or 50 g worth",
+      "amount_source": "our_estimate",
+      "amount_note": "50 g stated (full batch, about 260 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 50 x 0.625 = 31.25 g.",
+      "t": 401.599
+    },
+    {
+      "group": "Spicy gochujang marinade (about half to marinate, a little brushed on)",
+      "ingredient": "rice-vinegar",
+      "text": "50 g rice vinegar",
+      "quantity": 31.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 g of rice vinegar",
+      "amount_source": "our_estimate",
+      "amount_note": "50 g stated (full batch, about 260 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 50 x 0.625 = 31.25 g.",
+      "t": 404.039
+    },
+    {
+      "group": "Grill",
+      "ingredient": "canola-oil",
+      "text": "Oil, for the grill grates",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "very hot well oiled Grill",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 491.68
+    }
+  ],
+  "steps": [
+    {
+      "t": 450,
+      "text": "Cut the skirt steak into six pieces, salt both sides (about 5 g per pound) and let it sit 10 minutes."
+    },
+    {
+      "t": 475,
+      "text": "Toss the steaks with about half the marinade until coated, keeping the rest, and refrigerate 20-30 minutes."
+    },
+    {
+      "t": 490,
+      "text": "Grill on a very hot, well-oiled grill about 4 minutes, flip, and cook about 3 minutes more, to about 130°F for medium."
+    },
+    {
+      "t": 520,
+      "text": "Brush the steaks with some of the reserved marinade and rest them about 10 minutes."
+    },
+    {
+      "t": 529,
+      "text": "Slice across the grain, which runs along the length of the skirt."
+    }
+  ]
+}

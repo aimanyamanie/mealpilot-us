@@ -1,0 +1,170 @@
+{
+  "slug": "burnt-basque-cheesecake-brian-lagerstrom",
+  "market": "US",
+  "title": "Burnt Basque Cheesecake with Goat Cheese",
+  "summary": "A crustless cheesecake of cream cheese, goat cheese, sugar, eggs and plenty of cream, baked very hot in a parchment-lined springform until deeply caramelized outside and silky and barely set inside.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/eW-nF1xEFSA.json"
+  },
+  "cuisine": "Spanish",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 10,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 40,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Burnt Basque Cheesecake- Easier and Better Than New York Style' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe (embeds this video): https://brianlagerstrom.com/recipes/basque-cheesecake/ (10 slices; prep 20 min, cook 40 min, cooling 2 hours, total 3 hours). Not the same recipe as the catalogue's Burnt Basque Pumpkin Cheesecake (a different written recipe, /recipes/pumpkin-cheesecake). Every amount is stated in the video and matches the card. Not in the times: bringing the ingredients to room temperature, and cooling (2 hours on the card, 2-4 hours in the video). Goat cheese: he says extra cream cheese can replace it; that alternative is excluded (house rule 9). Salt: '5 g of salt' in the video, coarse kosher salt on the card; entered by weight. Pan spray for the springform and parchment has no amount and is excluded; we use the neutral-oil slug for it. The video also bakes the same batter in a sprayed 9x13 metal pan (425°F for 35 minutes, then 3-5 minutes under the broiler); it is the same recipe in a different pan, so it is a step here, not a separate recipe.",
+  "ingredients": [
+    {
+      "group": "Batter",
+      "ingredient": "cream-cheese",
+      "text": "800 g cream cheese, room temperature",
+      "quantity": 800,
+      "unit": "g",
+      "basis": "stated",
+      "preparation": "room temperature",
+      "evidence": "800 G of cream cheese",
+      "t": 69.24
+    },
+    {
+      "group": "Batter",
+      "ingredient": "goat-cheese-soft",
+      "text": "225 g soft goat cheese, room temperature",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "preparation": "room temperature",
+      "evidence": "225 g of goat cheese",
+      "t": 69.24
+    },
+    {
+      "group": "Batter",
+      "ingredient": "cream-cheese",
+      "text": "Extra cream cheese, instead of the goat cheese",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "Sub in extra cream ... cheese",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 81.56
+    },
+    {
+      "group": "Batter",
+      "ingredient": "sugar",
+      "text": "350 g granulated sugar",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 g of sugar",
+      "t": 85.96
+    },
+    {
+      "group": "Batter",
+      "ingredient": "egg",
+      "text": "5 large eggs, room temperature",
+      "quantity": 5,
+      "unit": "large",
+      "basis": "stated",
+      "preparation": "room temperature",
+      "evidence": "five large eggs",
+      "t": 109.32
+    },
+    {
+      "group": "Batter",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of salt",
+      "amount_note": "Video: '5 g of salt'; the card names coarse kosher salt.",
+      "t": 211.239
+    },
+    {
+      "group": "Batter",
+      "ingredient": "heavy-cream",
+      "text": "500 g heavy cream, room temperature",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "preparation": "room temperature",
+      "evidence": "500 G of heavy cream",
+      "t": 211.239
+    },
+    {
+      "group": "Batter",
+      "ingredient": "flour-all-purpose",
+      "text": "50 g all-purpose flour (or cup-for-cup gluten-free flour), sifted",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "preparation": "sifted",
+      "evidence": "50 g of allpurpose flour",
+      "t": 240.159
+    },
+    {
+      "group": "Pan",
+      "ingredient": "canola-oil",
+      "text": "Pan spray, for the pan and parchment",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "spray the spring form liberally with pan spray",
+      "in_nutrition": false,
+      "excluded_reason": "greasing the pan, amount not stated",
+      "t": 321.68
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "Let every ingredient come to room temperature first; cold batter leaves the middle raw by the time the outside has burnt. Heat the oven to 475°F."
+    },
+    {
+      "t": 67,
+      "text": "In a stand mixer with the paddle, mix the cream cheese, goat cheese and sugar on low for 3-4 minutes, scraping the bowl after the first minute, until they are one smooth mass."
+    },
+    {
+      "t": 109,
+      "text": "With the mixer still on low, add the eggs one at a time, letting each disappear before the next. Keep the speed low so you don't beat in air."
+    },
+    {
+      "t": 203,
+      "text": "Scrape the bowl, add the salt, then pour in the cream in a slow stream on low speed and scrape again."
+    },
+    {
+      "t": 238,
+      "text": "Sift in the flour and mix on low about 2 minutes until it is fully hydrated; scrape once more. The batter should be smooth, creamy and slightly thick."
+    },
+    {
+      "t": 283,
+      "text": "Line a 9-inch springform: cut a parchment circle for the base, and fold a strip about 30 inches long into a band 6-8 inches tall, sized to the pan's circumference and stapled into a collar. Spray the pan, fit in the paper, then spray the paper well."
+    },
+    {
+      "t": 333,
+      "text": "Set the pan on a sheet tray, pour in the batter and bake 40 minutes, turning the tray halfway. It is done when it is very dark on top and jiggles without looking wet."
+    },
+    {
+      "t": 376,
+      "text": "Cool 2-4 hours before releasing the springform and slicing."
+    },
+    {
+      "t": 382,
+      "text": "No springform? Spray a 9x13 metal pan well, bake the batter at 425°F for 35 minutes, then broil 3-5 minutes to darken the top."
+    }
+  ]
+}

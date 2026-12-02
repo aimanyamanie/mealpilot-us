@@ -1,0 +1,188 @@
+{
+  "slug": "sourdough-boule-brian-lagerstrom",
+  "market": "US",
+  "title": "Easy No-Mixer Sourdough Boule",
+  "summary": "A beginner sourdough loaf: an overnight leaven, a hand-mixed dough of bread and whole wheat flour strengthened with two sets of folds, shaped into a boule and baked under a lid for a crackly, deeply browned crust.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/dtWFkODWxBg.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "servings": 16,
+  "servings_basis": "estimated",
+  "prep_minutes": 20,
+  "cook_minutes": 40,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Easiest Actually Good Sourdough Bread (No Mixer)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/easiest-sourdough/ (its schema names this video). The card yields 1 loaf; prep 20 min, cook 40 min, total 18 h. Every dough amount is stated in the video and matches the card. Not in the times (house rule 13): leaven ferment 12-24 h in the video (card 12-14 h), bulk fermentation 3 h (two folds 30 min apart, then 2 h in a warm place, about 95°F in an oven that was switched on for 5 minutes), proof 60-90 min. Servings: the card gives 1 loaf, not portions. We set 16 slices (estimated): about 962 g of dough bakes to roughly 820 g, which is about 16 x 50 g (the usual US bread serving). Course: a crusty loaf eaten as bread, so side with breakfast, lunch and dinner slots rather than a component (our call). Sourdough starter: no USDA record; proposed as the new slug sourdough-starter. It is a 1:1 flour:water starter, so a flour proxy would overstate it by about 12.5 g of flour per loaf (~45 kcal per loaf, ~3 kcal per slice). Salt: the video says '12 G of salt'; the card says kosher salt, so kosher-salt. Excluded: flour for the board and the proofing basket, semolina on the parchment (dusting flour, house rule 15), and the water spritz (steam). Bake: he shows two methods. Sheet tray: 450°F, covered with a foil pan lid 15 min, then uncovered on a wire rack 20 min in the video (card: 30 min). Dutch oven: preheated 30 min at 475°F, covered 15 min, uncovered 25 min more in the video (card 20-25). He prefers the Dutch oven; the ingredients are the same either way. Starter upkeep (feed 50 g water + 50 g flour once or twice a day, or weekly from the fridge) is maintenance advice, not part of the loaf, so not counted.",
+  "ingredients": [
+    {
+      "group": "Leaven",
+      "ingredient": "water",
+      "text": "100 g water, about 90°F",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 G of water that's about 90° f",
+      "t": 118.32
+    },
+    {
+      "group": "Leaven",
+      "ingredient": "sourdough-starter",
+      "text": "25 g ripe sourdough starter (fed 10-12 hours earlier)",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of ripe sourdough starter",
+      "amount_note": "Ripe 100%-hydration starter (fed equal weights of flour and water); no USDA record, proposed as a new slug with a proxy (see notes).",
+      "t": 121.079
+    },
+    {
+      "group": "Leaven",
+      "ingredient": "bread-flour",
+      "text": "100 g bread flour",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 G of bread flour",
+      "t": 137.959
+    },
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "275 g water, about 92°F",
+      "quantity": 275,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "275 G of 92F water",
+      "t": 241.28
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "400 g bread flour",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 G of bread flour",
+      "t": 260.12
+    },
+    {
+      "group": "Dough",
+      "ingredient": "whole-wheat-flour",
+      "text": "50 g whole wheat flour",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of whole wheat flour",
+      "t": 262.24
+    },
+    {
+      "group": "Dough",
+      "ingredient": "kosher-salt",
+      "text": "12 g kosher salt",
+      "quantity": 12,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "12 G of salt",
+      "amount_note": "Video: '12 G of salt'; the card names kosher salt.",
+      "t": 264.56
+    },
+    {
+      "group": "Shaping and baking",
+      "ingredient": "bread-flour",
+      "text": "Flour for the board and the proofing basket",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly flowered cutting board",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 518.8
+    },
+    {
+      "group": "Shaping and baking",
+      "ingredient": "semolina",
+      "text": "Semolina flour for the parchment (Dutch oven method)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "semolina flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 705.04
+    },
+    {
+      "group": "Shaping and baking",
+      "ingredient": "water",
+      "text": "Water to spritz the loaf (sheet tray method)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "Spritz this loaf about 10 times",
+      "in_nutrition": false,
+      "excluded_reason": "steam only, not eaten",
+      "t": 634.16
+    }
+  ],
+  "steps": [
+    {
+      "t": 113,
+      "text": "About 12 hours before mixing, stir 100 g of 90°F water with 25 g of ripe starter (fed 10-12 hours earlier), add 100 g bread flour and mix until no lumps remain. Cover and leave at room temperature 12-24 hours."
+    },
+    {
+      "t": 217,
+      "text": "Check the leaven: it should be three to four times its size, bubbly and sweet-sour smelling; a spoonful should float in water."
+    },
+    {
+      "t": 236,
+      "text": "Stir all of the leaven into 275 g of 92°F water until mostly dissolved, then add the bread flour, whole wheat flour and salt."
+    },
+    {
+      "t": 264,
+      "text": "Mix with a sturdy spoon for about 2 minutes until a dry clump forms, then finish with a wet hand, squeezing and folding until no dry spots remain (or mix 5-7 minutes on medium in a stand mixer). Cover and rest 30 minutes."
+    },
+    {
+      "t": 375,
+      "text": "Do a set of folds: stretch one side of the dough up and over itself 6-7 times around the bowl, flip it and round it into a tight ball. Cover and rest 30 minutes."
+    },
+    {
+      "t": 421,
+      "text": "Repeat the folds once more, then cover and leave the dough somewhere warm (around 80-95°F, for example an oven switched on for 5 minutes and then off) for 2 more hours, until about doubled."
+    },
+    {
+      "t": 513,
+      "text": "Turn the dough onto a lightly floured board, fold opposite sides over each other a few times, flip it onto the seam and round it into a tight boule."
+    },
+    {
+      "t": 541,
+      "text": "Place it seam side up in a floured proofing basket (or a towel-lined bowl), give the back a few more folds, cover and proof somewhere warm for 60-90 minutes, until it has grown about 60-70% and a gentle poke springs back slowly."
+    },
+    {
+      "t": 615,
+      "text": "Sheet tray method: turn the loaf onto a parchment-lined tray, snip the top 5-6 times with scissors, spritz with water, cover with a foil pan and bake at 450°F for 15 minutes; uncover, move it onto a wire rack on the tray and bake about 20 minutes more."
+    },
+    {
+      "t": 685,
+      "text": "Dutch oven method (preferred): preheat the pot at 475°F for 30 minutes. Turn the loaf onto semolina-dusted parchment, snip the top, lower it into the pot, cover and bake 15 minutes."
+    },
+    {
+      "t": 743,
+      "text": "Remove the lid and bake about 25 minutes more, until deeply browned. Cool on a rack before slicing."
+    }
+  ]
+}

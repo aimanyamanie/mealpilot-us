@@ -82,7 +82,11 @@ python usda.py show 172385                   # nutrients and household portions
 python load_ingredients.py                   # units + ingredients.csv + USDA -> db
 python apply_sql.py views.sql                # after any view change
 python load_recipe.py recipes/<slug>.json
+python db_summary.py                         # totals for the summary doc (read-only)
 ```
+
+After every batch, refresh the Claude doc "MealPilot US – Recipe Database Summary"
+(https://claude.ai/artifact/HADNLHCybr5oSYGEUWPthQ) from `db_summary.py`.
 
 `schema.sql` runs once on an empty schema. Schema changes to the live database
 go in `pipeline/migrations/` (dated) and in `schema.sql`; apply one with

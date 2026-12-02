@@ -1,0 +1,258 @@
+{
+  "slug": "mac-and-cheese-best-brian-lagerstrom",
+  "market": "US",
+  "title": "Mornay Mac and Cheese with Taleggio, Gruyère and Crispy Panko",
+  "summary": "Large shells tossed in a béchamel-based mornay of Gruyère, Taleggio, Parmesan and mascarpone, seasoned with nutmeg and black pepper and topped with olive-oil-fried panko.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Hvel0_s4xcY.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 3,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Mac & Cheese 3 Ways' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://www.brianlagerstrom.com/recipes/mac-n-cheese-3-ways (one page with all three versions; it gives no servings, yield or times). That page no longer loads on the redesigned brianlagerstrom.com (curl returns 'Page not found' as of 2026-12-01); we read it through WebFetch, which still returned the card's ingredient lines. Servings: none stated in the video or on the card; 3 is our estimate for 225 g (1/2 lb) of dry pasta served as a main (75 g dry pasta each). Times: not given on the card or in the video (shells boil 10 minutes, sauce about 10 minutes), so left null. Taleggio: no USDA record exists, so we propose a new slug with brie as the proxy (he describes the inside as mild and buttery 'almost like brie'); traditional Taleggio uses animal rennet. He suggests fontina, fontal or brie if Taleggio is unavailable; not counted. Gruyère substitute (6-month white cheddar) and mascarpone substitute (30 g sour cream + 45 g milk) are not counted. Panko: the caption garbles the amount ('/ cup'); the card says 1/2 cup, which we use. Frying oil for the panko: 'about 20 to 30 g' olive oil; the crumbs soak up most of it and are only blotted on paper towels, so we count the midpoint, 25 g, in full (this may overstate fat slightly). Salt in the sauce: video '4 to 5 g', card 5 g; we use the card's 5 g. Black pepper in the sauce: 1-2 g in both; midpoint 1.5 g. Nutmeg ('a little whisper'; card: a pinch): not counted. Milk: the card says 'preferably whole'; whole milk used. The pasta water is salted but no amount is given; excluded (house rule 4). Garnishes without amounts are excluded (house rule 8): extra grated Parmesan and Gruyère, a strong pinch of black pepper and a long drizzle of olive oil (truffle oil is the optional alternative). All the fried panko is assumed to go on top ('a copious amount').",
+  "ingredients": [
+    {
+      "group": "Cheeses",
+      "ingredient": "taleggio",
+      "text": "75 g Taleggio, washed rind removed, chopped small",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 G of toio",
+      "preparation": "rind removed, chopped into tiny pieces",
+      "t": 465.159
+    },
+    {
+      "group": "Cheeses",
+      "ingredient": "gruyere",
+      "text": "75 g Gruyère, grated",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 G of guer and 50 g of parm",
+      "preparation": "grated",
+      "t": 472.28
+    },
+    {
+      "group": "Cheeses",
+      "ingredient": "parmigiano-reggiano",
+      "text": "50 g Parmigiano-Reggiano, grated",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 G of guer and 50 g of parm",
+      "preparation": "grated",
+      "t": 472.28
+    },
+    {
+      "group": "Fried panko",
+      "ingredient": "olive-oil",
+      "text": "20-30 g olive oil, for frying the panko",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 to 30 G of olive oil",
+      "amount_note": "Range 20-30 g in the video; midpoint counted in full, since the crumbs absorb most of it and are only blotted.",
+      "t": 484.159
+    },
+    {
+      "group": "Fried panko",
+      "ingredient": "panko",
+      "text": "1/2 cup panko breadcrumbs",
+      "quantity": 0.5,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "cup of chunky PCO breadcrumbs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/mac-n-cheese-3-ways",
+      "amount_note": "The caption garbles the amount ('/ cup'); card BEST line: 1/2 cup panko breadcrumbs, toasted.",
+      "t": 486.44
+    },
+    {
+      "group": "Mornay sauce",
+      "ingredient": "butter-unsalted",
+      "text": "30 g unsalted butter",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of butter",
+      "t": 511.159
+    },
+    {
+      "group": "Mornay sauce",
+      "ingredient": "flour-all-purpose",
+      "text": "20 g all-purpose flour",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of AP flour",
+      "t": 513.959
+    },
+    {
+      "group": "Mornay sauce",
+      "ingredient": "milk-whole",
+      "text": "400 g milk, preferably whole",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 G of milk",
+      "t": 525.839
+    },
+    {
+      "group": "Mornay sauce",
+      "ingredient": "kosher-salt",
+      "text": "5 g salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "4 to5 G of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/mac-n-cheese-3-ways",
+      "amount_note": "Video: '4 to 5 g'; card BEST line: 5 g (1 tsp) salt.",
+      "t": 546.16
+    },
+    {
+      "group": "Mornay sauce",
+      "ingredient": "mascarpone",
+      "text": "75 g mascarpone",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 G of masarone cheese",
+      "t": 570.399
+    },
+    {
+      "group": "Mornay sauce",
+      "ingredient": "nutmeg",
+      "text": "A whisper of freshly grated nutmeg",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "Whisper of nutmeg",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 588.36
+    },
+    {
+      "group": "Mornay sauce",
+      "ingredient": "black-pepper",
+      "text": "1-2 g black pepper",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "strong pinch of black pepper about 1",
+      "amount_note": "Video and card: 1-2 g; midpoint counted.",
+      "t": 592.519
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "225 g large shell pasta",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 25 G of large shells",
+      "t": 609.16
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "kosher-salt",
+      "text": "Salt, for the pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "salted water",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water (house rule 4)",
+      "t": 607.16
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "Extra grated Parmesan, to top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "grated Parmesan and some grated guer",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 647.36
+    },
+    {
+      "group": "To serve",
+      "ingredient": "gruyere",
+      "text": "Extra grated Gruyère, to top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "grated Parmesan and some grated guer",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 647.36
+    },
+    {
+      "group": "To serve",
+      "ingredient": "olive-oil",
+      "text": "A long drizzle of good olive oil (or truffle oil)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "long drizzle of nice tasting olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 651.04
+    }
+  ],
+  "steps": [
+    {
+      "t": 450,
+      "text": "Cut the rind off the Taleggio and chop the inside into tiny pieces. Grate the Gruyère and Parmesan."
+    },
+    {
+      "t": 482,
+      "text": "Heat the olive oil in a nonstick pan over medium-high, add the panko and keep it moving for 2-3 minutes until deep golden. Drain on paper towels."
+    },
+    {
+      "t": 507,
+      "text": "Melt the butter in a saucepan, whisk in the flour until smooth and cook it about 30 seconds over medium heat."
+    },
+    {
+      "t": 522,
+      "text": "Whisk in the milk a little at a time, then the rest, and keep whisking until it thickens into a béchamel."
+    },
+    {
+      "t": 542,
+      "text": "Turn the heat to very low, add the Gruyère, Taleggio, Parmesan and salt, and whisk until melted into a thick sauce."
+    },
+    {
+      "t": 568,
+      "text": "Whisk in the mascarpone, a little grated nutmeg and the black pepper. Cover and hold over the lowest heat."
+    },
+    {
+      "t": 603,
+      "text": "Boil the large shells in salted water for 10 minutes until soft, drain, and toss them in the sauce until evenly coated."
+    },
+    {
+      "t": 640,
+      "text": "Serve in deep bowls topped with the fried panko, more grated Parmesan and Gruyère, black pepper and a drizzle of olive oil."
+    }
+  ]
+}

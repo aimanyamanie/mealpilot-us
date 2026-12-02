@@ -1,0 +1,361 @@
+{
+  "slug": "crispy-chicken-caesar-salad-brian-lagerstrom",
+  "market": "US",
+  "title": "Crispy Parmesan Chicken Cutlet Caesar Salad",
+  "summary": "Thin chicken breast cutlets in a half-panko, half-parmesan crust, shallow-fried until golden and topped with little gem, lacinato kale and shaved fennel tossed in a quick stir-together mayo Caesar dressing.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/I5V4up2YQfo.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '20 Minute Crispy Chicken Caesar Salad' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/crispy-chicken-ceasar/ (serves 4; prep 25 min, cook 10 min). Chicken: the video uses four 6 oz breast fillets (24 oz, 680 g); the card's '680 g, 2 filets, 6 oz each' is internally inconsistent, but its 680 g matches the video's four fillets. Dry-brine salt: 'a modest amount' on both sides, no amount on the card; we count 3 g kosher salt for four cutlets (house rule 4). Greens: the video names the greens without amounts; the card gives 4-5 heads little gem (or 2 heads romaine), 1 bunch lacinato kale (stems removed) and 1 medium fennel bulb. The weights are our estimates: little gem 4.5 heads x about 115 g = 520 g; one bunch of lacinato kale about 225 g, about 160 g after removing the stems; one medium fennel bulb 150 g (Brian's own chicken-and-dumplings card weighs 1 medium bulb at 150 g). The whole salad mix and the whole dressing are counted across the 4 servings: the card assigns them to this dish and the video plates a few handfuls of greens and two to three large dollops plus a little more dressing per cutlet, with no leftovers mentioned (judgment call; house rule 10 is not applied). Dressing: the video's gram amounts match the card. The captions cut off the Worcestershire ('15 G of w'); the card confirms 15 g Worcestershire. Lemon juice (video: juice of half a lemon) and garlic (video: one clove) use the card's grams, 15 g and 5 g. Anchovy paste is proposed as a new ingredient (anchovy-paste). Breading (house rule 3): flour 'a couple of cups' (card 250 g) counted at 25% = 62.5 g; four whisked eggs as an egg wash counted at 50% = 2 large eggs; the panko-parmesan crumb mix (150 g panko, 150 g grated parmesan, 3 g salt, 3 g pepper) counted at 25% as a dry coating. Frying oil: about 1/2 cup (100 g) avocado oil for a shallow fry, two cutlets at a time, then drained on a rack; treated like frying oil as in the chicken piccata file: the pan oil is excluded and absorbed oil is counted at 10% of the raw chicken plus counted coating (91.9 g; see the line). He names peanut or canola as alternatives. Garnish: the generous sprinkle of parmesan tossed with the greens, the extra parmesan on top and the cracked black pepper have no amounts and are not counted (rule 8). Parmigiano uses animal rennet, so the dish is not vegetarian. The sponsor segment (Element) is ignored.",
+  "ingredients": [
+    {
+      "group": "Chicken cutlets",
+      "ingredient": "chicken-breast-boneless",
+      "text": "Four 6 oz chicken breast fillets (thin, horizontally sliced breasts)",
+      "quantity": 24,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "four 6 oz chicken breast fillets",
+      "preparation": "pounded to an even 1/2-inch cutlet",
+      "amount_note": "Video: four 6 oz fillets = 24 oz (680 g, the card's chicken weight).",
+      "t": 18.68
+    },
+    {
+      "group": "Chicken cutlets",
+      "ingredient": "kosher-salt",
+      "text": "A modest amount of kosher salt on both sides, as a dry brine",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "sprinkle on a modest amount of salt on both sides",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video; the card says kosher salt for brining. 3 g for four cutlets, both sides, is our estimate (house rule 4).",
+      "t": 28.32
+    },
+    {
+      "group": "Chicken cutlets",
+      "ingredient": "flour-all-purpose",
+      "text": "A couple of cups all-purpose flour (card: 250 g), for dredging",
+      "quantity": 62.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a couple of cups of allpurpose flour",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a couple of cups'; card: 250 g. 250 x 25% = 62.5 g counted as dredge that sticks (house rule 3).",
+      "t": 187.879
+    },
+    {
+      "group": "Chicken cutlets",
+      "ingredient": "egg",
+      "text": "4 large eggs, whisked, for the egg wash",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "whisk up four eggs",
+      "amount_source": "our_estimate",
+      "amount_note": "4 eggs stated (card: 4 large); egg wash counted at 50% = 2 large eggs (house rule 3).",
+      "t": 194.04
+    },
+    {
+      "group": "Chicken cutlets",
+      "ingredient": "panko",
+      "text": "150 g chunky panko breadcrumbs, for the crumb mix",
+      "quantity": 37.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "150 g of chunky panko breadcrumbs",
+      "amount_source": "our_estimate",
+      "amount_note": "150 g stated; 25% = 37.5 g counted as dry coating that sticks (house rule 3).",
+      "t": 203.92
+    },
+    {
+      "group": "Chicken cutlets",
+      "ingredient": "parmigiano-reggiano",
+      "text": "150 g finely grated parmesan, for the crumb mix",
+      "quantity": 37.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "150 g of parmesan cheese",
+      "amount_source": "our_estimate",
+      "amount_note": "150 g stated (the finely grated kind, not shredded); 25% = 37.5 g counted as dry coating that sticks (house rule 3).",
+      "t": 206.28
+    },
+    {
+      "group": "Chicken cutlets",
+      "ingredient": "kosher-salt",
+      "text": "3 g kosher salt, for the crumb mix",
+      "quantity": 0.75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "add in 3 g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "3 g stated (card: kosher salt); 25% = 0.75 g counted with the crumb coating (house rule 3).",
+      "t": 212.799
+    },
+    {
+      "group": "Chicken cutlets",
+      "ingredient": "black-pepper",
+      "text": "3 g black pepper, for the crumb mix",
+      "quantity": 0.75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "3 g of black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "3 g stated; 25% = 0.75 g counted with the crumb coating (house rule 3).",
+      "t": 212.799
+    },
+    {
+      "group": "Chicken cutlets",
+      "ingredient": "avocado-oil",
+      "text": "About 1/2 cup (100 g) avocado oil, for shallow frying",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 1/2 cup or 100 g worth i'm using avocado oil",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 287.36
+    },
+    {
+      "group": "Chicken cutlets",
+      "ingredient": "avocado-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 91.9,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about 1/2 cup or 100 g worth i'm using avocado oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule 2, applied to this shallow fry as in the chicken piccata file): chicken 24 oz (680.4 g) + counted coating (flour 62.5 g + 2 large eggs 100 g + panko 37.5 g + parmesan 37.5 g + salt 0.75 g + pepper 0.75 g = 239.0 g) = 919.4 g x 10% = 91.9 g. Less than the 100 g in the pan.",
+      "t": 287.36
+    },
+    {
+      "group": "Salad",
+      "ingredient": "lettuce-romaine",
+      "text": "4-5 heads little gem lettuce (or 2 heads romaine), cut into 1-inch pieces",
+      "quantity": 520,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "little gem head lettuce",
+      "preparation": "halved, then cut into 1-inch pieces, rinsed in cold water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/crispy-chicken-ceasar/",
+      "amount_note": "No amount in the video; card salad line: 4-5 heads little gem, or 2 heads romaine. 4.5 heads x about 115 g per head = 520 g is our conversion.",
+      "t": 71.439
+    },
+    {
+      "group": "Salad",
+      "ingredient": "kale",
+      "text": "1 bunch lacinato (dino) kale, stems removed, very thinly sliced",
+      "quantity": 160,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one bunch of kale",
+      "preparation": "stems removed, very thinly sliced",
+      "amount_note": "Video: one bunch; card: 1 bunch dino kale, stems removed. A bunch is about 225 g; about 160 g after removing the stems is our estimate.",
+      "t": 80.72
+    },
+    {
+      "group": "Salad",
+      "ingredient": "fennel-bulb",
+      "text": "1 medium fennel bulb, shaved thin",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one medium bulb of fennel",
+      "preparation": "sliced as thin as possible on a mandoline",
+      "amount_note": "Video and card: 1 medium bulb. 150 g follows Brian's chicken-and-dumplings card, which weighs 1 medium fennel bulb at 150 g (our conversion).",
+      "t": 93.399
+    },
+    {
+      "group": "Quick Caesar dressing",
+      "ingredient": "mayonnaise",
+      "text": "200 g mayonnaise (Duke's)",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of nice tasting mayo",
+      "t": 126.28
+    },
+    {
+      "group": "Quick Caesar dressing",
+      "ingredient": "worcestershire-sauce",
+      "text": "15 g Worcestershire sauce",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of w",
+      "amount_note": "Captions cut off after 'w'; the card's dressing line confirms 15 g Worcestershire sauce.",
+      "t": 131.92
+    },
+    {
+      "group": "Quick Caesar dressing",
+      "ingredient": "parmigiano-reggiano",
+      "text": "30 g grated parmesan",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of grated parmesan",
+      "t": 135.08
+    },
+    {
+      "group": "Quick Caesar dressing",
+      "ingredient": "anchovy-paste",
+      "text": "15 g anchovy paste",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of anchovie paste",
+      "t": 135.08
+    },
+    {
+      "group": "Quick Caesar dressing",
+      "ingredient": "dijon-mustard",
+      "text": "5 g Dijon mustard",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of dejon mustard",
+      "t": 152.72
+    },
+    {
+      "group": "Quick Caesar dressing",
+      "ingredient": "olive-oil",
+      "text": "20 g olive oil",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of olive oil",
+      "t": 155.0
+    },
+    {
+      "group": "Quick Caesar dressing",
+      "ingredient": "black-pepper",
+      "text": "2 g black pepper",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g black pepper",
+      "t": 155.0
+    },
+    {
+      "group": "Quick Caesar dressing",
+      "ingredient": "kosher-salt",
+      "text": "3 g kosher salt",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g salt then the juice of",
+      "t": 157.319
+    },
+    {
+      "group": "Quick Caesar dressing",
+      "ingredient": "lemon-juice",
+      "text": "Juice of 1/2 lemon (15 g)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "the juice of half of a lemon",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/crispy-chicken-ceasar/",
+      "amount_note": "Video: the juice of half a lemon; card dressing line: 15 g lemon juice (juice of 1/2 lemon).",
+      "t": 157.319
+    },
+    {
+      "group": "Quick Caesar dressing",
+      "ingredient": "garlic",
+      "text": "1 garlic clove (5 g), pressed",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one garlic clove",
+      "preparation": "pressed",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/crispy-chicken-ceasar/",
+      "amount_note": "Video: one garlic clove; card dressing line: 5 g garlic, minced.",
+      "t": 159.72
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "Grated parmesan, a generous sprinkle for tossing and more on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a generous sprinkle of grated parmesan",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 428.12
+    },
+    {
+      "group": "To serve",
+      "ingredient": "black-pepper",
+      "text": "A few cranks of fresh black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a few cranks of fresh cracked black",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 444.44
+    }
+  ],
+  "steps": [
+    {
+      "t": 18,
+      "text": "Start with four thin 6 oz chicken breast fillets and sprinkle both sides lightly with salt as a quick dry brine."
+    },
+    {
+      "t": 41,
+      "text": "Put one fillet at a time in a freezer bag and hit the thickest part 10-12 times with a heavy saucepan until it is an even 1/2-inch cutlet. Set the cutlets aside while you prep the salad."
+    },
+    {
+      "t": 69,
+      "text": "Halve the little gem and cut it into 1-inch pieces, slice the kale very thinly, and shave the fennel as thin as you can. Rinse the greens in cold water to crisp them, then drain well."
+    },
+    {
+      "t": 124,
+      "text": "For the dressing, stir together the mayonnaise, Worcestershire, parmesan, anchovy paste, Dijon, olive oil, pepper, salt, lemon juice and pressed garlic. A slightly rustic texture is fine."
+    },
+    {
+      "t": 186,
+      "text": "Set up three trays: flour, the four whisked eggs, and a crumb mix of panko, finely grated parmesan, salt and pepper."
+    },
+    {
+      "t": 224,
+      "text": "Press each cutlet into the flour and shake off the excess, coat it in egg and let the excess drip away, then press crumbs firmly onto both sides so no bare spots remain. Move the breaded cutlets to a tray."
+    },
+    {
+      "t": 281,
+      "text": "Heat a large nonstick pan over medium heat, add about 1/2 cup (100 g) of oil and bring it to about 350°F."
+    },
+    {
+      "t": 302,
+      "text": "Lay in two cutlets, away from you, and fry about 2 1/2 minutes until golden underneath. Flip and fry 2 1/2 minutes more, then drain on a rack or paper towels. Repeat with the other two."
+    },
+    {
+      "t": 424,
+      "text": "Toss a few handfuls of greens with grated parmesan and two to three large dollops of dressing. Pile the salad onto a warm cutlet and finish with a little more dressing, parmesan and black pepper."
+    }
+  ]
+}

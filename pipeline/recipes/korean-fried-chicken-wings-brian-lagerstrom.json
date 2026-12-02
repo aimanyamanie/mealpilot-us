@@ -1,0 +1,338 @@
+{
+  "slug": "korean-fried-chicken-wings-brian-lagerstrom",
+  "market": "US",
+  "title": "Extra-Crispy Korean Fried Wings with Gochujang Glaze",
+  "summary": "Wings dusted in flour, dipped in a thin batter and pressed into craggy potato-starch breading, fried for 12 minutes, then tossed in a sticky, sweet-spicy gochujang, honey and ginger glaze.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/wRGV6NlmRLg.json"
+  },
+  "cuisine": "Korean",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": 25,
+  "cook_minutes": 30,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Ways to Make the Best Chicken Wings of Your Life' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe for the same video (same title): https://www.brianlagerstrom.com/recipes/fried-chicken-wings-3-ways (one page for all three styles; it gives no servings and no prep or cook times). Style 2 of 3 (Korean fried chicken wings, battered and deep-fried). Wings: he starts each of the three styles with 4 lb of whole wings (about 12 wings; card: 1.8 kg), cut into 24 drumettes and flats; the tips are cut off and saved for stock, so they are not eaten. Entered as bought, bone-in, tips included, at 4 lb (house rule 12); the lead converts it to edible weight. Servings: not stated in the video or on the card; we estimate 4 servings of about 1 lb as bought (6 pieces) each. Times are our estimates: prep 25 min (sauce, salting and dusting, mixing the breading and batter, coating 24 pieces); cook 30 min (two 11-12 minute fry batches; the sauce reduces meanwhile). Unlike the buffalo wings, these are not oven-dried first. Salt on the wings: no amount anywhere; 9 g is our estimate. Coating: all amounts are stated in the video and match the card. The first cup of flour is a dry dusting, counted at 25%. For the breading, a third of the dry mix is whisked with the water into a thin batter, a third of that batter is drizzled into the remaining dry mix to make craggy bits, and each wing is dipped in the rest of the batter and pressed into the crags; we count each dry ingredient at 11/36 (wet batter at 50%, dry crags at 25%; arithmetic on each line) and the water at 5/12. He says cornstarch can replace the potato starch; that alternative is excluded (house rule 9). Frying oil: no type or amount is given for this style; the card's list for the buffalo wings ('light olive, canola, etc') is used, first-named light olive oil (house rule 9). The pot of oil is excluded and absorbed oil is counted at 10% of the as-bought wing weight plus salt and the counted coating (house rules 2 and 12). Gochujang sauce: amounts stated in the video and on the card; it is reduced 5-10 minutes until sticky and the wings are tossed in it ('slather'), with no share stated, so 50% of each ingredient is counted (house rule 10). Water in the sauce is counted at its raw amount; much of it boils off.",
+  "ingredients": [
+    {
+      "group": "Wings",
+      "ingredient": "chicken-wing",
+      "text": "4 lb whole chicken wings (about 12), cut into drumettes and flats, tips removed",
+      "quantity": 1125,
+      "unit": "g",
+      "basis": "stated",
+      "preparation": "split at the joints; tips saved for stock",
+      "evidence": "for this recipe and the other two in ... four pounds of whole wings",
+      "amount_note": "As bought, bone-in: 4 lb of whole wings (card: 1.8 kg), stated once for all three styles. The tips are cut off and not eaten; not subtracted here. As bought: 4 lb = 1814 g. Counted 1125 g after 38% bone and connective tissue, USDA SR28 refuse for NDB 05100 (tips included in the as-bought weight).",
+      "t": 19.92
+    },
+    {
+      "group": "Wings",
+      "ingredient": "salt",
+      "text": "Salt, on both sides",
+      "quantity": 9,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "salting both sides of 24 Winks",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card ('Salt for seasoning'). 9 g, about 0.5% of the as-bought wing weight, is our estimate (house rule 4), as for the buffalo wings.",
+      "t": 273.36
+    },
+    {
+      "group": "Wings",
+      "ingredient": "flour-all-purpose",
+      "text": "1 cup (125 g) all-purpose flour, to dust the wings",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "one cup of all-purpose flour",
+      "amount_source": "our_estimate",
+      "amount_note": "1 cup stated (card: 125 g); 25% counted as dry dredge that sticks (house rule 3).",
+      "t": 277.8
+    },
+    {
+      "group": "Breading",
+      "ingredient": "flour-all-purpose",
+      "text": "350 g (2 cups) all-purpose flour, for the breading",
+      "quantity": 106.9,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "350 grams of all-purpose flour",
+      "amount_source": "our_estimate",
+      "amount_note": "350 g stated; 11/36 (30.6%) counted = 106.9 g. A third of the dry mix goes into the batter; two thirds of that batter is the dip (wet batter, 50%) and one third is drizzled into the dry crags; the dry crags (dredge, 25%) are the other two thirds of the dry mix plus that drizzle: (2/9 x 50%) + (7/9 x 25%) = 11/36 (house rule 3).",
+      "t": 297.06
+    },
+    {
+      "group": "Breading",
+      "ingredient": "potato-starch",
+      "text": "350 g (1 3/4 cups) potato starch, for the breading",
+      "quantity": 106.9,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "350 grams of potato starch",
+      "amount_source": "our_estimate",
+      "amount_note": "350 g stated; 11/36 (30.6%) counted = 106.9 g. A third of the dry mix goes into the batter; two thirds of that batter is the dip (wet batter, 50%) and one third is drizzled into the dry crags; the dry crags (dredge, 25%) are the other two thirds of the dry mix plus that drizzle: (2/9 x 50%) + (7/9 x 25%) = 11/36 (house rule 3).",
+      "t": 299.34
+    },
+    {
+      "group": "Breading",
+      "ingredient": "cornstarch",
+      "text": "Cornstarch, instead of the potato starch",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "cornstarch would be a totally fine substitute",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 306.06
+    },
+    {
+      "group": "Breading",
+      "ingredient": "salt",
+      "text": "15 g (1 Tbsp) salt, for the breading",
+      "quantity": 4.58,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "15 grams of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "15 g stated; 11/36 (30.6%) counted = 4.58 g. A third of the dry mix goes into the batter; two thirds of that batter is the dip (wet batter, 50%) and one third is drizzled into the dry crags; the dry crags (dredge, 25%) are the other two thirds of the dry mix plus that drizzle: (2/9 x 50%) + (7/9 x 25%) = 11/36 (house rule 3).",
+      "t": 307.74
+    },
+    {
+      "group": "Breading",
+      "ingredient": "baking-powder",
+      "text": "10 g (2 tsp) baking powder",
+      "quantity": 3.06,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 grams of baking powder",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated; 11/36 (30.6%) counted = 3.06 g. A third of the dry mix goes into the batter; two thirds of that batter is the dip (wet batter, 50%) and one third is drizzled into the dry crags; the dry crags (dredge, 25%) are the other two thirds of the dry mix plus that drizzle: (2/9 x 50%) + (7/9 x 25%) = 11/36 (house rule 3).",
+      "t": 310.44
+    },
+    {
+      "group": "Breading",
+      "ingredient": "garlic-powder",
+      "text": "8 g garlic powder",
+      "quantity": 2.44,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "8 grams of garlic powder",
+      "amount_source": "our_estimate",
+      "amount_note": "8 g stated; 11/36 (30.6%) counted = 2.44 g. A third of the dry mix goes into the batter; two thirds of that batter is the dip (wet batter, 50%) and one third is drizzled into the dry crags; the dry crags (dredge, 25%) are the other two thirds of the dry mix plus that drizzle: (2/9 x 50%) + (7/9 x 25%) = 11/36 (house rule 3).",
+      "t": 310.44
+    },
+    {
+      "group": "Breading",
+      "ingredient": "onion-powder",
+      "text": "8 g onion powder",
+      "quantity": 2.44,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "8 grams of onion powder",
+      "amount_source": "our_estimate",
+      "amount_note": "8 g stated; 11/36 (30.6%) counted = 2.44 g. A third of the dry mix goes into the batter; two thirds of that batter is the dip (wet batter, 50%) and one third is drizzled into the dry crags; the dry crags (dredge, 25%) are the other two thirds of the dry mix plus that drizzle: (2/9 x 50%) + (7/9 x 25%) = 11/36 (house rule 3).",
+      "t": 312.419
+    },
+    {
+      "group": "Breading",
+      "ingredient": "water",
+      "text": "About 250 g water, whisked into a third of the dry mix for the batter",
+      "quantity": 104.2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "some water I'm using about 250 grams",
+      "amount_source": "our_estimate",
+      "amount_note": "About 250 g stated (card: 250 g). Two thirds of the batter is the dip (50%) and one third goes into the dry crags (25%): 250 x (2/3 x 50% + 1/3 x 25%) = 250 x 5/12 = 104.2 g (house rule 3).",
+      "t": 327.06
+    },
+    {
+      "group": "Frying",
+      "ingredient": "olive-oil",
+      "text": "Frying oil (light olive or canola), heated to 350°F",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "drop 12 at a time time into 350f oil",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 378.18
+    },
+    {
+      "group": "Frying",
+      "ingredient": "olive-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 218.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "drop 12 at a time time into 350f oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight with coating (house rule 2): wings 4 lb as bought (1814.4 g) + salt 9 g + counted flour dusting 31.25 g (1/4 cup) + counted breading 330.5 g (106.9 + 106.9 + 4.58 + 3.06 + 2.44 + 2.44 + 104.2 water) = 2185.1 g x 10% = 218.5 g.",
+      "t": 378.18
+    },
+    {
+      "group": "Gochujang sauce (tossed)",
+      "ingredient": "gochujang",
+      "text": "100 g (1/3 cup) gochujang",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "100 grams of gochujang",
+      "amount_source": "our_estimate",
+      "amount_note": "100 g stated (full batch); 50% counted: he tosses the wings in the sauce and neither source says how much is used (house rule 10, tossed sauce default).",
+      "t": 241.98
+    },
+    {
+      "group": "Gochujang sauce (tossed)",
+      "ingredient": "garlic",
+      "text": "20 g garlic (4-5 cloves), grated",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 grams of grated garlic",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g stated (full batch); 50% counted: he tosses the wings in the sauce and neither source says how much is used (house rule 10, tossed sauce default).",
+      "preparation": "grated",
+      "t": 241.98
+    },
+    {
+      "group": "Gochujang sauce (tossed)",
+      "ingredient": "ginger",
+      "text": "20 g fresh ginger, grated",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 grams of grated Ginger",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g stated (full batch); 50% counted: he tosses the wings in the sauce and neither source says how much is used (house rule 10, tossed sauce default).",
+      "preparation": "grated",
+      "t": 244.2
+    },
+    {
+      "group": "Gochujang sauce (tossed)",
+      "ingredient": "hot-sauce",
+      "text": "30 g (2 Tbsp) hot sauce",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "30 grams of hot sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "30 g stated (full batch); 50% counted: he tosses the wings in the sauce and neither source says how much is used (house rule 10, tossed sauce default).",
+      "t": 246.36
+    },
+    {
+      "group": "Gochujang sauce (tossed)",
+      "ingredient": "sugar",
+      "text": "40 g (3 Tbsp) sugar",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "40 grams of sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "40 g stated (full batch); 50% counted: he tosses the wings in the sauce and neither source says how much is used (house rule 10, tossed sauce default).",
+      "t": 246.36
+    },
+    {
+      "group": "Gochujang sauce (tossed)",
+      "ingredient": "honey",
+      "text": "110 g honey",
+      "quantity": 55,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "110 grams of Honey",
+      "amount_source": "our_estimate",
+      "amount_note": "110 g stated (full batch); 50% counted: he tosses the wings in the sauce and neither source says how much is used (house rule 10, tossed sauce default).",
+      "t": 248.879
+    },
+    {
+      "group": "Gochujang sauce (tossed)",
+      "ingredient": "mirin",
+      "text": "60 g (1/4 cup) mirin",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "60 grams of mirin",
+      "amount_source": "our_estimate",
+      "amount_note": "60 g stated (full batch); 50% counted: he tosses the wings in the sauce and neither source says how much is used (house rule 10, tossed sauce default).",
+      "t": 248.879
+    },
+    {
+      "group": "Gochujang sauce (tossed)",
+      "ingredient": "soy-sauce",
+      "text": "60 g (1/4 cup) soy sauce",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "60 grams of soy sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "60 g stated (full batch); 50% counted: he tosses the wings in the sauce and neither source says how much is used (house rule 10, tossed sauce default).",
+      "t": 251.58
+    },
+    {
+      "group": "Gochujang sauce (tossed)",
+      "ingredient": "water",
+      "text": "200 g (3/4 cup) water",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "200 grams of water",
+      "amount_source": "our_estimate",
+      "amount_note": "200 g stated (full batch); 50% counted: he tosses the wings in the sauce and neither source says how much is used (house rule 10, tossed sauce default).",
+      "t": 253.98
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "Cut each whole wing through both joints into a drumette and a flat; save the tips for stock."
+    },
+    {
+      "t": 239,
+      "text": "For the sauce, combine the gochujang, garlic, ginger, hot sauce, sugar, honey, mirin, soy sauce and water in a saucepan, bring to a simmer and reduce 5-10 minutes, until the bubbles get bigger and it just turns sticky and coats a spoon."
+    },
+    {
+      "t": 271,
+      "text": "Salt the wings on both sides, then toss them in a bowl with the cup of flour to dust them evenly."
+    },
+    {
+      "t": 295,
+      "text": "Whisk the breading: flour, potato starch, salt, baking powder, garlic powder and onion powder."
+    },
+    {
+      "t": 320,
+      "text": "Move about a third of the dry mix to a second bowl and whisk in about 250 g water, enough for a thin batter like a melted milkshake."
+    },
+    {
+      "t": 339,
+      "text": "Drizzle about a third of the batter into the remaining dry mix and toss it with your fingers into shaggy, craggy bits."
+    },
+    {
+      "t": 352,
+      "text": "A few at a time, dip the wings in the batter, let the excess drip off, then roll them in the craggy mix; keep stray batter out of the dry bowl so it doesn't clump."
+    },
+    {
+      "t": 376,
+      "text": "Fry 12 pieces at a time in 350°F oil, stirring right away with a spider so they don't stick, for 11-12 minutes until deep golden and very crisp."
+    },
+    {
+      "t": 477,
+      "text": "Toss the hot wings in the gochujang sauce and serve."
+    }
+  ]
+}

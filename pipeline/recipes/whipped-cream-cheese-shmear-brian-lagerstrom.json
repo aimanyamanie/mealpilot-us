@@ -1,0 +1,73 @@
+{
+  "slug": "whipped-cream-cheese-shmear-brian-lagerstrom",
+  "market": "US",
+  "title": "Whipped Cream Cheese Shmear",
+  "summary": "A pound of cream cheese thinned with a little milk and a pinch of salt, then whipped hard in a stand mixer so it spreads like a bagel-shop shmear instead of tearing the bagel.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/fTEOs9BkF2c.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 12,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 0,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Secret to Authentic New York Style Bagels at Home' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/new-york-bagels/ (the shmear is a sub-recipe on the bagel card: 450 g cream cheese, 50 g milk, a pinch of salt; no separate servings or times). Servings: 12, our estimate (house rule 14): he makes it to go with the 12-bagel batch, so one serving is about 42 g (about 1.5 oz), a typical bagel-shop shmear. Times: our estimate; the whip itself is 2 minutes. Milk: neither the video nor the card says which milk; we use whole milk. Salt: 'a pinch' in both; we count 0.5 g kosher salt (our estimate, house rule 4). Cream cheese: the video gives '450 g or one pound'; we use the grams.",
+  "ingredients": [
+    {
+      "group": "Shmear",
+      "ingredient": "cream-cheese",
+      "text": "450 g (1 lb) cream cheese",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 G or one pound of cream cheese",
+      "t": 729.48
+    },
+    {
+      "group": "Shmear",
+      "ingredient": "milk-whole",
+      "text": "50 g milk",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of milk",
+      "amount_note": "Amount from the video; the type of milk is not stated, whole milk assumed.",
+      "t": 731.88
+    },
+    {
+      "group": "Shmear",
+      "ingredient": "kosher-salt",
+      "text": "A pinch of salt",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video and card: 'a pinch'. 0.5 g kosher salt is our estimate (house rule 4).",
+      "t": 734.199
+    }
+  ],
+  "steps": [
+    {
+      "t": 728,
+      "text": "Put the cream cheese in a stand mixer, drizzle in the milk and add a pinch of salt."
+    },
+    {
+      "t": 734,
+      "text": "Whip hard for about 2 minutes until smooth, loose and spreadable; thinning it keeps it from tearing the bagel."
+    }
+  ]
+}

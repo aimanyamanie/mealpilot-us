@@ -1,0 +1,163 @@
+{
+  "slug": "grilled-lemon-herb-chicken-thighs-brian-lagerstrom",
+  "market": "US",
+  "title": "Grilled Lemon-Zest Herb Chicken Thighs",
+  "summary": "Boneless chicken thighs tossed in a garlicky olive oil, parsley, oregano and lemon zest marinade, then grilled hot until the fat sizzles and the outside is deeply marked.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/aMRw-v7tO7I.json"
+  },
+  "cuisine": "Mediterranean",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 5,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": 8,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Easy Mediterranean Recipes for Summer Hosting' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). First of the three dishes in the menu; the pasta salad and citrus salad have their own files. Written recipe: https://brianlagerstrom.com/recipes/mediterranean-summer-menu (one page for the three-dish menu; it states no servings or times. The page now answers 404 to direct requests; we read it through the web fetch tool.) Servings: he uses 8-12 boneless skinless thighs and plans two per person without snacks (one with a cheese board first). We count the midpoint, 10 thighs, as 5 servings of two thighs (estimated). Cook time: about 4 minutes per side on a 550°F grill (card), so 8 minutes; prep is left null (the marinade needs at least 30 minutes, up to 3-5 hours in the fridge per the card; house rule 13). He keeps the grilled thighs warm in a low oven about 20 minutes before serving. Marinade: every amount is stated in the video and matches the card. It is an oil, herb and garlic coating that stays on the chicken with nothing poured off, so it counts in full (house rule 3); some oil drips off on the grill, so fat is slightly overstated. Lemon zest: 'two lemons' zested; we estimate 10 g (5 g per lemon; in his marinades video he weighs the zest of 1-2 lemons at about 10 g). He uses zest, not juice, on purpose. Salt type is not named; generic salt (weighed). The olive-oil pan spray on the grates has no amount and is not counted.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "8-12 boneless skinless chicken thighs (10 counted)",
+      "quantity": 10,
+      "unit": "thigh",
+      "basis": "estimated",
+      "evidence": "i need 8 to 12 boneless skinless chicken thighs",
+      "amount_source": "our_estimate",
+      "amount_note": "8-12 thighs stated (two per person); we count the midpoint, 10.",
+      "t": 21.24
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "salt",
+      "text": "20 g salt",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of salt",
+      "t": 38.079
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "sugar",
+      "text": "10 g sugar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of sugar",
+      "t": 38.079
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "black-pepper",
+      "text": "5 g black pepper",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G black pepper",
+      "t": 38.079
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "oregano-dried",
+      "text": "3 g dried oregano",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 G dried oregano",
+      "t": 40.32
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "olive-oil",
+      "text": "50 g olive oil",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of olive oil",
+      "t": 40.32
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "parsley",
+      "text": "30 g parsley, chopped",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of chopped parsley",
+      "preparation": "chopped",
+      "t": 42.92
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "garlic",
+      "text": "40 g garlic (8-10 cloves), pressed",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 G of minced garlic",
+      "preparation": "pressed or minced",
+      "t": 42.92
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 2 lemons (about 10 g)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two lemons in my microp plane",
+      "amount_source": "our_estimate",
+      "amount_note": "'Two lemons' zested on a microplane; no weight in the video or on the card. About 5 g per lemon is our estimate (he weighs the zest of 1-2 lemons at about 10 g in his marinades video).",
+      "t": 49.64
+    },
+    {
+      "group": "Grill",
+      "ingredient": "olive-oil",
+      "text": "Olive-oil pan spray, for the grates",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "olive oil pan spray",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 159.4
+    }
+  ],
+  "steps": [
+    {
+      "t": 33,
+      "text": "Put the thighs in a bowl with the salt, sugar, pepper, oregano, olive oil, parsley and pressed garlic, and zest the lemons over the top."
+    },
+    {
+      "t": 63,
+      "text": "Toss by hand until the marinade is evenly mixed and the chicken is coated, then refrigerate at least 30 minutes."
+    },
+    {
+      "t": 155,
+      "text": "Heat the grill to about 550°F and spray the grates with olive-oil spray."
+    },
+    {
+      "t": 165,
+      "text": "Lay on the thighs, letting excess oil drip off first to avoid flare-ups, and grill about 4 minutes until deeply marked before flipping."
+    },
+    {
+      "t": 206,
+      "text": "Grill the second side about 4 minutes, until the fat sizzles on the surface, then keep the thighs warm in a low oven until serving."
+    }
+  ]
+}

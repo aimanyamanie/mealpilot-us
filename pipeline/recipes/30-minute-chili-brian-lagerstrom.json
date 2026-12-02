@@ -1,0 +1,404 @@
+{
+  "slug": "30-minute-chili-brian-lagerstrom",
+  "market": "US",
+  "title": "30-Minute Beef and Kidney Bean Chili",
+  "summary": "A big-batch beef and bean chili built fast: the ground beef is browned as a sheet under the broiler, then simmered briefly with a chipotle-fire-roasted tomato base, chili powder, paprika, cumin and savory boosters like beef base and Worcestershire.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/MxMMpmmuW4M.json"
+  },
+  "cuisine": "American (Tex-Mex)",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '30 Minute Chili With Slow Cooked Flavor' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/30-minute-chili/ (embeds this video; serves 8; prep 20 min, cook 30 min). Servings: 8 from the card; the video says the recipe makes 6 quarts, so a serving is large (about 3 cups). Ground beef: 1,200 g 80/20 (video and card), broiled as a sheet; he scrapes all the fat and juices from the tray into the pot, so it is counted in full. Onion: 'one large white onion' in the video; the card weighs it at 250 g, which we use. Fire-roasted tomatoes: the video says one 28 oz can (card 800 g); the transcript wins, 28 oz (794 g), pureed with the chipotles and not drained. Diced tomatoes: two cans, drained; the card lists '800 g canned, diced tomatoes, drained', which is the weight of two cans before draining. We count an estimated drained weight of 60% (480 g), using the canned-in-juice record as the proxy for the drained solids. Kidney beans: four cans, drained (Bush's preferred); the card lists 1800 g canned kidney beans, again the can weight. A 15-16 oz can drains to about 1 1/2 cups (roughly 60% of its net weight), so we count 60% of 1800 g = 1,080 g of drained beans (our estimate; new slug kidney-beans-canned). Chili flakes: 'a few strong pinches' in the video; the card says 1-3 g, midpoint 2 g. Salt: 10 g kosher salt (video and card) plus 'a strong pinch' with the onions, estimated at 1 g (house rule 4). Not counted: the 'long squiggle' of olive oil for sweating the onion (no amount in the video or on the card; house rule 24), the water added to thin the chili (amount not stated, no nutrition), and the end-of-cooking adjustments he makes by taste (a little more salt, a little more brown sugar, a couple of squirts of Frank's hot sauce), which the card also leaves to taste. Toppings (sour cream, small-diced white onion, medium-sharp shredded cheddar, crushed oyster crackers) have no amounts in the video or on the card, so they are not counted (house rules 8 and 24). Bean taste test segment (five brands) is commentary only. Beef base: 30 g Better Than Bouillon; he says to double the Worcestershire if you have none (alternative, not used).",
+  "ingredients": [
+    {
+      "group": "Beef",
+      "ingredient": "beef-ground-80",
+      "text": "1,200 g (2 1/2 lb) 80/20 ground beef",
+      "quantity": 1200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1,200 G of 8020 ground beef",
+      "preparation": "pressed into a flat sheet and broiled",
+      "t": 18.08
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "onion",
+      "text": "1 large white onion (about 250 g), diced very small",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one large white onion",
+      "preparation": "very finely diced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/30-minute-chili/",
+      "amount_note": "Video: 'one large white onion'; card: 250 g white onion, small diced.",
+      "t": 71.119
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "garlic",
+      "text": "20 g garlic (5-6 cloves), pressed",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "in total I'm looking for 20 G here",
+      "preparation": "pressed",
+      "t": 80.159
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "olive-oil",
+      "text": "A long squiggle of olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a long squiggle of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 161.72
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, with the onions",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video (card: a pinch). 1 g is our estimate (house rule 4).",
+      "t": 166.44
+    },
+    {
+      "group": "Tomatoes",
+      "ingredient": "tomatoes-canned-diced",
+      "text": "2 cans diced tomatoes (800 g before draining), drained",
+      "quantity": 480,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two cans of diced tomatoes that I've drained the liquid out of",
+      "preparation": "drained",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/30-minute-chili/",
+      "amount_note": "Card: 800 g canned diced tomatoes, drained (two cans, weight before draining). We count 60% as the drained weight: 800 x 0.6 = 480 g (our estimate).",
+      "t": 96.88
+    },
+    {
+      "group": "Tomatoes",
+      "ingredient": "tomato-sauce",
+      "text": "1 can (425 g) tomato sauce",
+      "quantity": 425,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one 425 G can of tomato sauce",
+      "t": 104.32
+    },
+    {
+      "group": "Tomatoes",
+      "ingredient": "tomatoes-canned-diced",
+      "text": "1 can (28 oz) fire-roasted tomatoes, pureed",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "one 28 Oz can of fire roasted tomatoes",
+      "preparation": "blended with the chipotles",
+      "amount_note": "Video: one 28 oz can (794 g); card: 800 g. The transcript wins.",
+      "t": 109.32
+    },
+    {
+      "group": "Tomatoes",
+      "ingredient": "chipotle-in-adobo",
+      "text": "2 chipotle peppers in adobo",
+      "quantity": 2,
+      "unit": "pepper",
+      "basis": "stated",
+      "evidence": "two smoked Chipotle peppers in Adobo sauce",
+      "t": 120.6
+    },
+    {
+      "group": "Tomatoes",
+      "ingredient": "tomato-paste",
+      "text": "50 g tomato paste",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of tomato paste",
+      "t": 210.519
+    },
+    {
+      "group": "Spices",
+      "ingredient": "chili-powder",
+      "text": "60 g chili powder",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 G of chili powder",
+      "t": 184.76
+    },
+    {
+      "group": "Spices",
+      "ingredient": "paprika",
+      "text": "30 g paprika",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of pepra",
+      "t": 184.76
+    },
+    {
+      "group": "Spices",
+      "ingredient": "cumin",
+      "text": "10 g ground cumin",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of ground cumin",
+      "t": 187.12
+    },
+    {
+      "group": "Spices",
+      "ingredient": "chili-flakes",
+      "text": "1-3 g chili flakes (a few strong pinches)",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a few strong pinches of chili flake",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/30-minute-chili/",
+      "amount_note": "Video: 'a few strong pinches'; card: 1-3 g chili flakes, midpoint 2 g used.",
+      "t": 189.519
+    },
+    {
+      "group": "Seasonings",
+      "ingredient": "hot-sauce",
+      "text": "20 g hot sauce (Frank's)",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of hot sauce",
+      "t": 221.92
+    },
+    {
+      "group": "Seasonings",
+      "ingredient": "brown-sugar",
+      "text": "30 g brown sugar",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of brown sugar",
+      "t": 223.959
+    },
+    {
+      "group": "Seasonings",
+      "ingredient": "worcestershire-sauce",
+      "text": "30 g Worcestershire sauce",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of worch",
+      "t": 223.959
+    },
+    {
+      "group": "Seasonings",
+      "ingredient": "apple-cider-vinegar",
+      "text": "15 g apple cider vinegar",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of cider vinegar",
+      "t": 226.72
+    },
+    {
+      "group": "Seasonings",
+      "ingredient": "beef-base-paste",
+      "text": "30 g beef bouillon paste (Better Than Bouillon)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of beef buan paste",
+      "t": 226.72
+    },
+    {
+      "group": "Seasonings",
+      "ingredient": "kosher-salt",
+      "text": "10 g kosher salt",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 10 G of salt",
+      "t": 243.799
+    },
+    {
+      "group": "Beans",
+      "ingredient": "kidney-beans-canned",
+      "text": "4 cans kidney beans (1800 g before draining), drained",
+      "quantity": 1080,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "four cans of firm creamy kidney beans",
+      "preparation": "drained",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/30-minute-chili/",
+      "amount_note": "Card: 1800 g canned kidney beans (four cans, weight before draining); he drains them. A 15-16 oz can drains to about 1 1/2 cups, roughly 60% of its net weight: 1800 x 0.6 = 1,080 g (our estimate).",
+      "t": 353.52
+    },
+    {
+      "group": "To finish",
+      "ingredient": "water",
+      "text": "A little water, to thin",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "adjust it with a little bit of water",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 503.12
+    },
+    {
+      "group": "To finish",
+      "ingredient": "kosher-salt",
+      "text": "More salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit more Sparkle",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 533.68
+    },
+    {
+      "group": "To finish",
+      "ingredient": "brown-sugar",
+      "text": "A little more brown sugar, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit more brown sugar",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 570.519
+    },
+    {
+      "group": "To finish",
+      "ingredient": "hot-sauce",
+      "text": "A couple of squirts of Frank's hot sauce, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a couple of ziggies of that",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 589.0
+    },
+    {
+      "group": "To serve",
+      "ingredient": "sour-cream",
+      "text": "Sour cream",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a big dog dup of sour cream",
+      "in_nutrition": false,
+      "excluded_reason": "topping, amount not stated",
+      "t": 613.0
+    },
+    {
+      "group": "To serve",
+      "ingredient": "onion",
+      "text": "Small-diced white onion",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "small diced white onion",
+      "in_nutrition": false,
+      "excluded_reason": "topping, amount not stated",
+      "t": 615.839
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cheddar",
+      "text": "Medium-sharp cheddar, shredded",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "medium sharp shredded cheddar",
+      "in_nutrition": false,
+      "excluded_reason": "topping, amount not stated",
+      "t": 617.839
+    },
+    {
+      "group": "To serve",
+      "ingredient": "oyster-crackers",
+      "text": "Crushed oyster crackers",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "crushed oyster crackers",
+      "in_nutrition": false,
+      "excluded_reason": "topping, amount not stated",
+      "t": 628.24
+    }
+  ],
+  "steps": [
+    {
+      "t": 27,
+      "text": "Press the ground beef into a thin, even sheet on a sheet tray. Put it about 8 inches under a cold broiler, turn the broiler to high and cook 8-10 minutes, until browned on top and nearly cooked through. Let it cool."
+    },
+    {
+      "t": 69,
+      "text": "Meanwhile dice the onion very small and press the garlic. Drain the diced tomatoes. Blend the fire-roasted tomatoes with the chipotles until smooth."
+    },
+    {
+      "t": 151,
+      "text": "Heat a large heavy pot (it makes about 6 quarts) over medium heat. Add a good drizzle of olive oil, the onion, garlic and a pinch of salt and sweat 5-6 minutes until soft."
+    },
+    {
+      "t": 184,
+      "text": "Add the chili powder, paprika, cumin and chili flakes and stir 20-30 seconds over no more than medium heat so they toast without burning."
+    },
+    {
+      "t": 204,
+      "text": "Add the chipotle tomato puree, tomato sauce, drained diced tomatoes and tomato paste, scraping the bottom of the pot."
+    },
+    {
+      "t": 219,
+      "text": "Stir in the hot sauce, brown sugar, Worcestershire, cider vinegar, beef base and salt, and bring to a low simmer."
+    },
+    {
+      "t": 317,
+      "text": "Crumble the broiled beef into small pieces in its juices, then scrape it and all the fat from the tray into the pot."
+    },
+    {
+      "t": 479,
+      "text": "Stir in the drained kidney beans and simmer at least 10 minutes. Thin with a little water if it is too thick and simmer 2 minutes more."
+    },
+    {
+      "t": 528,
+      "text": "Taste and adjust: salt first, then balance sweet and acid with a little brown sugar or vinegar, then add hot sauce for heat."
+    },
+    {
+      "t": 608,
+      "text": "Serve in bowls topped with sour cream, diced white onion, shredded cheddar and crushed oyster crackers."
+    }
+  ]
+}

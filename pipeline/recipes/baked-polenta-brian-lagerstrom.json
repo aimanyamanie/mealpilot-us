@@ -1,0 +1,239 @@
+{
+  "slug": "baked-polenta-brian-lagerstrom",
+  "market": "US",
+  "title": "Cheesy Baked Polenta with Garlicky Tomato Sauce",
+  "summary": "Toasted polenta simmered in chicken stock, enriched with butter and Parmesan and baked until golden, then cut into squares and served under a thick, garlicky two-texture tomato sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/3klNRVxgnM4.json"
+  },
+  "cuisine": "Italian",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 45,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '4 Simple Italian Dishes Anyone Can Master' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes four dishes; each is its own file. Written recipe: https://brianlagerstrom.com/recipes/baked-polenta/ ('Baked Polenta and Tomato Sauce'; it gives no servings or times). Servings: 6 is our estimate (300 g dry polenta with two cans of tomatoes, served in squares as a main; he also offers it as a side for the cacciatore). Times are our estimates: 10 minutes hands-on prep; about 45 minutes cooking (toast 4, simmer 15, bake 25; the sauce cooks while the polenta bakes). Not in the times: the setting rest (video 25 minutes, card 20). Stock: the captions garble it ('1,00 G'); the card gives 1200 g, which we use. Polenta: he says to use real polenta, not ordinary cornmeal; the cornmeal slug (degermed yellow cornmeal) also stands in for polenta. Butter: unsalted assumed (the card just says butter). Salt is 'salt' in both video and card. Sauce salt: 'a strong pinch' in the video; the card lists 7 g, which we use. Olive oil: 'maybe like 1/4 cup' in the video (card: about 1/4 c). Judgment call: the extra Parmesan scattered over the polenta before baking has no amount; it bakes into the crust, so we count 20 g (our estimate). Not counted: butter for the dish, and the Parmesan and olive oil garnishes at serving (no amounts). Parmigiano uses animal rennet, so not vegetarian.",
+  "ingredients": [
+    {
+      "group": "Polenta",
+      "ingredient": "cornmeal",
+      "text": "300 g polenta (true polenta, not regular cornmeal)",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of penta",
+      "t": 31.679
+    },
+    {
+      "group": "Polenta",
+      "ingredient": "chicken-broth",
+      "text": "1200 g chicken stock",
+      "quantity": 1200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1,00 g of chicken stock",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/baked-polenta/",
+      "amount_note": "The captions read '1,00 G' (garbled). Card polenta line: 1200 g (4 1/4 c) chicken stock, which we use.",
+      "t": 48.239
+    },
+    {
+      "group": "Polenta",
+      "ingredient": "salt",
+      "text": "7 g salt",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 g of salt",
+      "t": 50.36
+    },
+    {
+      "group": "Polenta",
+      "ingredient": "butter-unsalted",
+      "text": "115 g (1 stick) butter",
+      "quantity": 115,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "115 g or one whole stick of butter",
+      "t": 71.08
+    },
+    {
+      "group": "Polenta",
+      "ingredient": "parmigiano-reggiano",
+      "text": "100 g grated Parmesan",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of grated parm",
+      "preparation": "grated",
+      "t": 77.0
+    },
+    {
+      "group": "Polenta",
+      "ingredient": "parmigiano-reggiano",
+      "text": "A couple more handfuls of grated Parmesan, on top before baking",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a couple more grips of grated parm",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a couple more grips'); the card says 'plus extra for topping'. It bakes into the crust, so we count it (house rule 24): 20 g is our estimate.",
+      "t": 88.799
+    },
+    {
+      "group": "Polenta",
+      "ingredient": "butter-unsalted",
+      "text": "Butter, for the baking dish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a buttered baking dish",
+      "in_nutrition": false,
+      "excluded_reason": "for greasing the dish; amount not stated",
+      "t": 86.88
+    },
+    {
+      "group": "Tomato sauce",
+      "ingredient": "olive-oil",
+      "text": "About 1/4 cup olive oil",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a very generous squiggy of olive oil maybe like 1/4 cup",
+      "t": 99.24
+    },
+    {
+      "group": "Tomato sauce",
+      "ingredient": "garlic",
+      "text": "40 g garlic (10-12 large cloves), sliced",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 40 g or 10 to 12 large cloves",
+      "preparation": "sliced",
+      "t": 105.92
+    },
+    {
+      "group": "Tomato sauce",
+      "ingredient": "tomatoes-canned-whole",
+      "text": "One 28 oz can whole peeled tomatoes, pureed in the can",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "one 28 oz can of whole peeled tomatoes that i've pureed",
+      "preparation": "pureed with an immersion blender",
+      "t": 116.079
+    },
+    {
+      "group": "Tomato sauce",
+      "ingredient": "tomatoes-canned-whole",
+      "text": "One 28 oz can whole peeled tomatoes, medium diced",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "one more 28 oz can of whole peeled tomatoes",
+      "preparation": "medium dice, with the can juices",
+      "t": 124.88
+    },
+    {
+      "group": "Tomato sauce",
+      "ingredient": "salt",
+      "text": "A strong pinch of salt (7 g)",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a strong pinch of salt to season things up",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/baked-polenta/",
+      "amount_note": "Video: 'a strong pinch of salt'; card sauce line: 7 g salt.",
+      "t": 159.48
+    },
+    {
+      "group": "Tomato sauce",
+      "ingredient": "sugar",
+      "text": "10 g sugar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of sugar",
+      "t": 161.12
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "More grated Parmesan, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sprinkle with a lot more parmesan cheese",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 183.239
+    },
+    {
+      "group": "To serve",
+      "ingredient": "olive-oil",
+      "text": "A drizzle of fresh olive oil, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little fresh tasting olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 187.239
+    }
+  ],
+  "steps": [
+    {
+      "t": 31,
+      "text": "Toast the polenta in a high-sided nonstick saucepan over high heat, stirring often, 3-4 minutes, until it smells like popcorn."
+    },
+    {
+      "t": 48,
+      "text": "Whisk in the chicken stock and salt, bring to a simmer and cook 10-15 minutes, until the grains are swollen and tender."
+    },
+    {
+      "t": 71,
+      "text": "Stir in the butter until melted, then the grated Parmesan."
+    },
+    {
+      "t": 85,
+      "text": "Pour into a buttered baking dish, scatter more Parmesan on top and bake at 400°F (200°C) for 25 minutes, until browned."
+    },
+    {
+      "t": 97,
+      "text": "Meanwhile, warm the olive oil in a saucepan over medium heat, add the sliced garlic and cook about 2 minutes, until fragrant and soft."
+    },
+    {
+      "t": 114,
+      "text": "Add one can of tomatoes pureed in the can and one can of whole tomatoes cut into a medium dice. Bring to a simmer, lower the heat and reduce 20 minutes, until about 40-50% smaller and thick enough to leave a trail."
+    },
+    {
+      "t": 157,
+      "text": "Season the sauce with salt and the sugar."
+    },
+    {
+      "t": 171,
+      "text": "Let the baked polenta set about 25 minutes so it slices cleanly."
+    },
+    {
+      "t": 177,
+      "text": "Cut a square into a shallow bowl, spoon over plenty of sauce and finish with more Parmesan and a drizzle of good olive oil."
+    }
+  ]
+}

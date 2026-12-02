@@ -1,0 +1,174 @@
+{
+  "slug": "buffalo-chicken-wings-brian-lagerstrom",
+  "market": "US",
+  "title": "Oven-Dried, Deep-Fried Buffalo Wings",
+  "summary": "Salted wings dried in a low oven, deep-fried until the skin is fully rendered and crisp, then tossed in a garlicky buttery Frank's buffalo sauce thickened with a little cornstarch.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/wRGV6NlmRLg.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 35,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Ways to Make the Best Chicken Wings of Your Life' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe for the same video (same title): https://www.brianlagerstrom.com/recipes/fried-chicken-wings-3-ways (one page for all three styles; it gives no servings and no prep or cook times). Style 1 of 3 (buffalo, deep-fried). Wings: he starts each of the three styles with 4 lb of whole wings (about 12 wings; card: 1.8 kg), cut into 24 drumettes and flats; the tips are cut off and saved for stock, so they are not eaten. Entered as bought, bone-in, tips included, at 4 lb (house rule 12); the lead converts it to edible weight. Servings: not stated in the video or on the card; we estimate 4 servings of about 1 lb as bought (6 pieces) each. Times are our estimates: prep 10 min (cutting, salting, mixing the sauce); cook 35 min (about 15 minutes drying the wings in a 250°F oven, then two 10-minute fry batches); he says the wings take about 25 minutes. Salt on the wings: 'liberally', no amount anywhere; 9 g is our estimate. Buffalo sauce: every amount is stated in the video and matches the card; he tosses the wings with about half of it, so 50% of each sauce ingredient is counted (house rule 10). The butter type is not named; the unsalted butter slug is used. Frying oil: the video says only 'oil', about half a gallon; the card lists 'light olive, canola, etc', so the first-named, light olive oil, is used (house rule 9; nutritionally close to canola). The pot of oil is excluded and absorbed oil is counted at 10% of the as-bought wing weight plus salt (house rules 2 and 12). The extra Worcestershire and hot sauce he suggests for thinning an over-thick sauce are only mentioned and not counted.",
+  "ingredients": [
+    {
+      "group": "Wings",
+      "ingredient": "chicken-wing",
+      "text": "4 lb whole chicken wings (about 12), cut into drumettes and flats, tips removed",
+      "quantity": 1125,
+      "unit": "g",
+      "basis": "stated",
+      "preparation": "split at the joints; tips saved for stock",
+      "evidence": "for this recipe and the other two in ... four pounds of whole wings",
+      "amount_note": "As bought, bone-in: 4 lb of whole wings (card: 1.8 kg), stated once for all three styles. The tips are cut off and not eaten; not subtracted here. As bought: 4 lb = 1814 g. Counted 1125 g after 38% bone and connective tissue, USDA SR28 refuse for NDB 05100 (tips included in the as-bought weight).",
+      "t": 19.92
+    },
+    {
+      "group": "Wings",
+      "ingredient": "salt",
+      "text": "Salt, liberally on both sides",
+      "quantity": 9,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "salt both sides liberally",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card ('Salt'). 9 g, about 0.5% of the as-bought wing weight, is our estimate (house rule 4).",
+      "t": 42.36
+    },
+    {
+      "group": "Buffalo sauce (tossed)",
+      "ingredient": "butter-unsalted",
+      "text": "1 stick (115 g) butter",
+      "quantity": "1/2",
+      "unit": "stick",
+      "basis": "estimated",
+      "evidence": "one stick of butter",
+      "amount_source": "our_estimate",
+      "amount_note": "1 stick (card: 115 g) stated (full batch); he tosses the wings with 'about half' of the sauce, so 50% is counted (house rule 10, stated share).",
+      "t": 74.82
+    },
+    {
+      "group": "Buffalo sauce (tossed)",
+      "ingredient": "garlic",
+      "text": "15 g garlic (3-4 cloves), minced",
+      "quantity": 7.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "15 grams of minced garlic",
+      "amount_source": "our_estimate",
+      "amount_note": "15 g stated (full batch); he tosses the wings with 'about half' of the sauce, so 50% is counted (house rule 10, stated share).",
+      "preparation": "minced",
+      "t": 74.82
+    },
+    {
+      "group": "Buffalo sauce (tossed)",
+      "ingredient": "hot-sauce",
+      "text": "250 g (1 cup) hot sauce, such as Frank's RedHot",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "250 grams of hot sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "250 g stated (full batch); he tosses the wings with 'about half' of the sauce, so 50% is counted (house rule 10, stated share).",
+      "t": 84.479
+    },
+    {
+      "group": "Buffalo sauce (tossed)",
+      "ingredient": "worcestershire-sauce",
+      "text": "40 g (3 Tbsp) Worcestershire sauce",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "40 grams of watch",
+      "amount_source": "our_estimate",
+      "amount_note": "40 g stated (full batch); he tosses the wings with 'about half' of the sauce, so 50% is counted (house rule 10, stated share).",
+      "t": 89.4
+    },
+    {
+      "group": "Buffalo sauce (tossed)",
+      "ingredient": "cornstarch",
+      "text": "8 g (3 tsp) cornstarch",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "8 grams of cornstarch",
+      "amount_source": "our_estimate",
+      "amount_note": "8 g stated (full batch); he tosses the wings with 'about half' of the sauce, so 50% is counted (house rule 10, stated share).",
+      "t": 89.4
+    },
+    {
+      "group": "Frying",
+      "ingredient": "olive-oil",
+      "text": "About 1/2 gallon (2 L) frying oil (light olive or canola), heated to 350-360°F",
+      "quantity": 2,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "about a half gallons worth",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "amount_note": "Video: about half a gallon (2 quarts); card: 1/2 gallon (2 L) 'frying oil (light olive, canola, etc)'.",
+      "t": 145.319
+    },
+    {
+      "group": "Frying",
+      "ingredient": "olive-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 182.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about a half gallons worth",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule 2): wings 4 lb as bought (1814.4 g) + salt 9 g = 1823.4 g; no coating. x 10% = 182.3 g.",
+      "t": 145.319
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "Cut each whole wing through both joints into a drumette and a flat; save the tips for stock."
+    },
+    {
+      "t": 42,
+      "text": "Salt both sides of the pieces generously, set them on a rack and dry them in a 250°F oven for 15-25 minutes, until the skin looks dry and taut."
+    },
+    {
+      "t": 72,
+      "text": "For the sauce, cook the butter and minced garlic in a small saucepan for about 5 minutes, until fragrant and starting to soften."
+    },
+    {
+      "t": 84,
+      "text": "Whisk the hot sauce, Worcestershire and cornstarch together, add them to the garlic butter and bring to a simmer. Take it off the heat and whisk until smooth and medium-thick; loosen with a little more hot sauce and Worcestershire if it is too thick."
+    },
+    {
+      "t": 143,
+      "text": "Heat about half a gallon of oil in a heavy pot, never more than 60% full, to 350-360°F."
+    },
+    {
+      "t": 164,
+      "text": "Fry the wings in two batches of 12 pieces, about 10 minutes each, until golden and fully rendered. Drain off the oil."
+    },
+    {
+      "t": 207,
+      "text": "Put the hot wings in a bowl, add about half the buffalo sauce and toss to coat."
+    }
+  ]
+}

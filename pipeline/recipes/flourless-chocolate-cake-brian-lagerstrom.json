@@ -1,0 +1,221 @@
+{
+  "slug": "flourless-chocolate-cake-brian-lagerstrom",
+  "market": "US",
+  "title": "Easy Flourless Chocolate Espresso Cake",
+  "summary": "A rich, fudgy, gluten-free chocolate cake made without a mixer: melted butter and dark chocolate stirred into sweetened yolks with coffee and buttermilk, lightened with hand-whipped egg whites and baked low and slow.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/PeX5PkRNHSA.json"
+  },
+  "cuisine": "French",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "estimated",
+  "prep_minutes": 20,
+  "cook_minutes": 70,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'THE EASIEST Chocolate Desserts (3 Ways)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This file is the first of the three desserts (flourless chocolate cake). Written recipe: https://brianlagerstrom.com/recipes/flourless-chocolate-cake/ (its schema names this video): yields 1 large cake (9-inch springform); prep 20 min, cook 2 h 15 min (that includes the 60-75 min bake and the 1 h cool). All amounts are stated in the video and match this card. Servings: this card gives no portion count. An older card for the same cake with the same amounts (https://brianlagerstrom.com/recipes/easy-flourless-chocolate-cake/, 9-inch springform, served with whipped sour cream) says 12 servings, so we use 12, marked estimated because it is a different page. Times: prep 20 min from the card; cook 70 min is the bake he shows ('roughly 70 minutes'; card 60-75). Not in the times: cooling at least 1 h, preferably 2 (house rule 13). Hand-whipping the whites takes about 8 minutes, inside the prep. Coffee: 'one whole espresso pod or about 4 to 5 g of instant coffee'. We count the first-named pod (house rule 9) as one brewed espresso of about 40 g (our reading and estimate; it could also mean the pod's grounds). The instant coffee is excluded as the alternative. Dairy: 60 g buttermilk is counted; the 30 g sour cream + 30 g milk substitute is excluded as the alternative (milk type not stated; whole milk assumed on that excluded line). Salt: '4 G of salt' in the video; kosher per the card. Excluded: pan spray (amount not stated; mostly stays on the pan) and the light cocoa dusting on top (garnish with no amount, house rule 8). Gluten-free by design (no flour), as he says.",
+  "ingredients": [
+    {
+      "group": "Cake",
+      "ingredient": "butter-unsalted",
+      "text": "230 g unsalted butter (2 sticks)",
+      "quantity": 230,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two sticks or 230 G ... of unsalted butter",
+      "t": 33.44
+    },
+    {
+      "group": "Cake",
+      "ingredient": "chocolate-dark",
+      "text": "330 g 70% bittersweet dark chocolate",
+      "quantity": 330,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "330 GS of 70% Bittersweet dark chocolate",
+      "t": 35.719
+    },
+    {
+      "group": "Cake",
+      "ingredient": "egg",
+      "text": "6 large eggs, separated",
+      "quantity": 6,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "six large eggs",
+      "preparation": "separated; whites whipped to soft peaks",
+      "t": 47.48
+    },
+    {
+      "group": "Cake",
+      "ingredient": "sugar",
+      "text": "185 g granulated sugar",
+      "quantity": 185,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "185 g of sugar",
+      "t": 104.6
+    },
+    {
+      "group": "Cake",
+      "ingredient": "vanilla-extract",
+      "text": "10 g vanilla extract",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G vanilla extract",
+      "t": 107.52
+    },
+    {
+      "group": "Cake",
+      "ingredient": "kosher-salt",
+      "text": "4 g kosher salt",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "4 G of salt",
+      "amount_note": "Video: '4 G of salt'; the card names kosher salt.",
+      "t": 107.52
+    },
+    {
+      "group": "Cake",
+      "ingredient": "cornstarch",
+      "text": "10 g cornstarch",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of cornstarch",
+      "t": 109.759
+    },
+    {
+      "group": "Cake",
+      "ingredient": "espresso",
+      "text": "1 espresso pod (or 4-5 g instant coffee)",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one whole espresso pod",
+      "amount_source": "our_estimate",
+      "amount_note": "Video and card: 1 espresso (Nespresso) pod or 4-5 g instant coffee. We count the first-named pod, read as one brewed espresso shot of about 40 g (a Nespresso espresso is about 40 mL); our estimate. Either reading adds only a few kcal.",
+      "t": 109.759
+    },
+    {
+      "group": "Cake",
+      "ingredient": "coffee-instant",
+      "text": "4-5 g instant coffee (instead of the espresso pod)",
+      "quantity": 4.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 4 to 5 G of instant coffee",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 112.0
+    },
+    {
+      "group": "Cake",
+      "ingredient": "buttermilk",
+      "text": "60 g buttermilk",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 G of Buttermilk",
+      "t": 114.719
+    },
+    {
+      "group": "Cake",
+      "ingredient": "sour-cream",
+      "text": "30 g sour cream (with 30 g milk, instead of the buttermilk)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of sour cream",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 114.719
+    },
+    {
+      "group": "Cake",
+      "ingredient": "milk-whole",
+      "text": "30 g milk (with the sour cream, instead of the buttermilk)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of milk",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "amount_note": "He says only 'milk'; whole milk assumed. Excluded anyway as part of the alternative.",
+      "t": 117.36
+    },
+    {
+      "group": "Pan",
+      "ingredient": "canola-oil",
+      "text": "Pan spray for the springform",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "liberally spray the whole thing with pan spray",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 179.84
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cocoa-powder",
+      "text": "A light dusting of cocoa powder",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of cocoa powder",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 214.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 27,
+      "text": "Melt the butter and dark chocolate together in a nonstick pan over the lowest heat, about 5 minutes, stirring now and then until smooth. Let it cool slightly."
+    },
+    {
+      "t": 45,
+      "text": "Separate the eggs, passing each yolk between your hands so no yolk gets into the whites."
+    },
+    {
+      "t": 79,
+      "text": "Whisk the whites by hand (or in a mixer) to soft peaks, about 8 minutes."
+    },
+    {
+      "t": 101,
+      "text": "Into the yolks add the sugar, vanilla, salt, cornstarch, coffee and buttermilk, then whisk in the warm (not hot) melted chocolate until smooth."
+    },
+    {
+      "t": 139,
+      "text": "Gently fold the whipped whites into the chocolate mixture with a spatula; the whites are the only leavening."
+    },
+    {
+      "t": 166,
+      "text": "Line a 9-inch springform pan with a parchment round and spray it well. Pour in the batter, tap to level, and set the pan on a sheet tray."
+    },
+    {
+      "t": 194,
+      "text": "Bake at 275°F for 60-70 minutes, until set throughout."
+    },
+    {
+      "t": 203,
+      "text": "Cool at least 1 hour, preferably 2, then remove the springform ring and dust the top very lightly with cocoa powder through a fine strainer."
+    }
+  ]
+}

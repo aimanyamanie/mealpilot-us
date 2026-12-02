@@ -1,0 +1,323 @@
+{
+  "slug": "pot-roast-brian-lagerstrom",
+  "market": "US",
+  "title": "Oven-Braised Pot Roast with Baked Mashed Potatoes",
+  "summary": "A heavily salted, hard-seared chuck roast braised low and slow at 275°F with shallots, carrots, celery, tomato paste, red wine and beef stock until shreddable, served over steakhouse-style mashed baked potatoes.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/eVuXwv1yxo0.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 40,
+  "cook_minutes": 300,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'THIS Pot Roast is Better Than Beef Bourguignon' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/pot-roast (6 portions; prep 1 hr, cook 5 hrs, total 6 hrs). The card's 1-hour prep includes the 20-minute salt rest, which we move to notes (house rule 13), so prep_minutes is 40; cook 300 is the card's 5 hours (the video braises about 4 1/2 hours, plus about 30 minutes of searing and sauce building, and a 30-minute rest). Rest: the salted roast sits at least 20 minutes before searing, and the cooked roast rests 30 minutes in its liquid. Beef: the video uses a 3 1/2 lb chuck roast (he says 3-5 lb works); the card says 2 kg. The transcript amount wins. Salt on the roast: 'at least a full tablespoon or about 20 g per side'; we count 40 g (20 g on each of the two broad sides; the narrow edges get what is left). This is a dry brine and some salt stays in the pot, so sodium may be a little high; he tastes the finished sauce and adds no more salt. Searing oil: 'a long squeeze' of high-smoke-point oil with no amount (card: 'neutral high smoke point oil'); it stays in the pot but is excluded under house rule 24 (oil with no stated amount); 2 Tbsp would add about 40 kcal per portion. Shallots: 225 g (onions work too). Carrots: 'three chunky carrots' in the video; we use the card's 225 g (about 3 large carrots). Celery: 225 g. Garlic: video '15 to 20 g', card 20 g; card value used. Flour: he uses a gluten-free flour blend for his partner and says regular flour thickens the same; the card says AP flour, which we use. Red wine (150 g) is cooking alcohol, reduced in the braise, counted (house rule 17). Better Than Bouillon beef base 15 g and beef stock 750 g are stated. Bay leaves are not eaten and are excluded. Thyme: 'a few sprigs' (card 3-4 sprigs); we count about 1 g of leaves, our conversion. Mashed potatoes (part of the card and served under the roast): 6 large russets, peeled and baked in foil; a whole stick of butter ('at least'; card 115 g); salt is 'a generous grip' (card: a few large pinches), our estimate 6 g; sour cream is 'a country dollop' (card: a large dollop, or more), our estimate 120 g. The whole braising liquid and vegetables are counted; it is served as the sauce.",
+  "ingredients": [
+    {
+      "group": "Pot roast",
+      "ingredient": "beef-chuck",
+      "text": "One 3 1/2 lb beef chuck roast",
+      "quantity": 3.5,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "this is a 3 and 1/2 lb roast",
+      "amount_note": "Video: a 3 1/2 lb roast (3-5 lb works); card: 2 kg. The transcript amount is used.",
+      "t": 37.64
+    },
+    {
+      "group": "Pot roast",
+      "ingredient": "kosher-salt",
+      "text": "About 20 g kosher salt per side (40 g total)",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a full tablespoon or about 20 G ... per side",
+      "amount_note": "20 g per side, counted on the two broad sides (2 x 20 g); a dry brine, so some may stay in the pot.",
+      "t": 46.719
+    },
+    {
+      "group": "Pot roast",
+      "ingredient": "canola-oil",
+      "text": "A long squeeze of high-smoke-point oil, for searing",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "high smoke point oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 149.56
+    },
+    {
+      "group": "Braise",
+      "ingredient": "butter-unsalted",
+      "text": "50 g unsalted butter",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of butter",
+      "t": 191.92
+    },
+    {
+      "group": "Braise",
+      "ingredient": "shallot",
+      "text": "225 g peeled shallots (or onion), cut into 1-2 inch pieces",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of peeled shallots",
+      "preparation": "rough-chopped into 1-2 inch pieces",
+      "t": 64.119
+    },
+    {
+      "group": "Braise",
+      "ingredient": "celery",
+      "text": "225 g celery (4-6 stalks), cut into chunks",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "four to six stocks of celery ... in total I'll need 225 g",
+      "preparation": "cut into Lego-brick-size pieces",
+      "t": 78.0
+    },
+    {
+      "group": "Braise",
+      "ingredient": "carrot",
+      "text": "225 g carrots (3 chunky carrots), cut into obliques",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three chunky carrots",
+      "preparation": "oblique cut",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/pot-roast",
+      "amount_note": "Video: 'three chunky carrots' (size unclear); card line: 225 g carrots, cut into obliques.",
+      "t": 85.96
+    },
+    {
+      "group": "Braise",
+      "ingredient": "garlic",
+      "text": "20 g garlic (4-5 cloves), pressed",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "four to five garlics ... in total I need 15 to 20 G",
+      "preparation": "pressed",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/pot-roast",
+      "amount_note": "Video: 4-5 cloves, 15-20 g; card line: 20 g garlic, 4-5 cloves minced.",
+      "t": 115.2
+    },
+    {
+      "group": "Braise",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the vegetables",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a strong pinch') or on the card ('a large pinch'); 1.5 g is our estimate (house rule 4).",
+      "t": 199.28
+    },
+    {
+      "group": "Braise",
+      "ingredient": "tomato-paste",
+      "text": "25 g tomato paste",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of tomato paste",
+      "t": 212.08
+    },
+    {
+      "group": "Braise",
+      "ingredient": "flour-all-purpose",
+      "text": "25 g all-purpose flour (he used a gluten-free blend)",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of allpurpose flour",
+      "t": 227.68
+    },
+    {
+      "group": "Braise",
+      "ingredient": "red-wine",
+      "text": "150 g red wine",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of red wine",
+      "t": 245.0
+    },
+    {
+      "group": "Braise",
+      "ingredient": "worcestershire-sauce",
+      "text": "25 g Worcestershire sauce",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of wch",
+      "t": 245.0
+    },
+    {
+      "group": "Braise",
+      "ingredient": "beef-base-paste",
+      "text": "15 g Better Than Bouillon beef base",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of better than buan beef Base",
+      "t": 259.359
+    },
+    {
+      "group": "Braise",
+      "ingredient": "beef-broth",
+      "text": "750 g beef stock",
+      "quantity": 750,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "750 G of beef stock",
+      "t": 266.919
+    },
+    {
+      "group": "Braise",
+      "ingredient": "bay-leaf",
+      "text": "2 bay leaves",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "two bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "not eaten (bay leaf)",
+      "t": 285.88
+    },
+    {
+      "group": "Braise",
+      "ingredient": "thyme-fresh",
+      "text": "A few sprigs fresh thyme (about 1 g leaves)",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a few sprigs of fresh thyme",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/pot-roast",
+      "amount_note": "Video: 'a few sprigs'; card: 3-4 sprigs. About 1 g of leaves is our conversion of 3-4 sprigs; the stems are not counted.",
+      "t": 287.919
+    },
+    {
+      "group": "Baked mashed potatoes",
+      "ingredient": "potato-russet",
+      "text": "6 large russet potatoes, peeled",
+      "quantity": 6,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "six large rusted potatoes",
+      "preparation": "peeled, wrapped in foil and baked",
+      "t": 486.68
+    },
+    {
+      "group": "Baked mashed potatoes",
+      "ingredient": "kosher-salt",
+      "text": "A generous grip of salt",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "generous grip of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a generous grip') or on the card ('a few large pinches'); 6 g for six large potatoes is our estimate (house rule 4).",
+      "t": 548.959
+    },
+    {
+      "group": "Baked mashed potatoes",
+      "ingredient": "butter-unsalted",
+      "text": "A whole stick of unsalted butter (at least)",
+      "quantity": 1,
+      "unit": "stick",
+      "basis": "stated",
+      "evidence": "a whole stick of butter at least",
+      "amount_note": "Video: a whole stick, 'at least'; card: 115 g. One stick is counted.",
+      "t": 548.959
+    },
+    {
+      "group": "Baked mashed potatoes",
+      "ingredient": "sour-cream",
+      "text": "A big dollop of sour cream",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "country doop ... of sour cream",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a country dollop') or on the card ('a large dollop, or more'); 120 g (about 1/2 cup) for six potatoes is our estimate.",
+      "t": 550.959
+    }
+  ],
+  "steps": [
+    {
+      "t": 26,
+      "text": "Salt the chuck roast heavily on all sides, about 20 g per broad side, and let it sit at least 20 minutes."
+    },
+    {
+      "t": 56,
+      "text": "Cut the shallots into 1-2 inch pieces, the celery into chunks and the carrots into obliques (diagonal cut, quarter turn, diagonal cut). Press the garlic."
+    },
+    {
+      "t": 119,
+      "text": "Heat a heavy Dutch oven over medium-high heat and preheat the oven to 275°F. Pat the roast completely dry."
+    },
+    {
+      "t": 147,
+      "text": "Add a long squeeze of high-smoke-point oil, lay in the roast and press it flat. Sear 6-7 minutes undisturbed, flip and sear the other side 5-6 minutes, then move it to a plate."
+    },
+    {
+      "t": 190,
+      "text": "Melt the butter in the pot, add the vegetables, garlic and a strong pinch of salt, and cook until lightly caramelized and fragrant."
+    },
+    {
+      "t": 210,
+      "text": "Stir in the tomato paste and fry about 2 minutes until rusty red, then stir in the flour and cook it briefly."
+    },
+    {
+      "t": 243,
+      "text": "Add the red wine and Worcestershire and scrape up the browned bits until the liquid thickens, then add the beef base and stock and bring to a simmer."
+    },
+    {
+      "t": 277,
+      "text": "Nestle the roast on the bottom of the pot with the vegetables pushed aside, add the bay leaves and thyme, and insert a probe thermometer if you have one."
+    },
+    {
+      "t": 300,
+      "text": "Braise in the oven with the lid slightly ajar. After about 2 hours the inside should reach 190-195°F; keep it there 2-3 more hours until fork-tender but still holding together, about 4 1/2 hours in all."
+    },
+    {
+      "t": 481,
+      "text": "About 2 hours before the beef is done, peel the russets, wrap each in foil and bake them on a sheet tray alongside the roast until fully tender."
+    },
+    {
+      "t": 513,
+      "text": "Taste the braising liquid for salt and let the roast rest in it for about 30 minutes."
+    },
+    {
+      "t": 540,
+      "text": "Mash the baked potatoes in a pot with salt, a stick of butter and a big dollop of sour cream until chunky but creamy."
+    },
+    {
+      "t": 594,
+      "text": "Pull off a chunk of beef onto a pile of potatoes, add some of the braised vegetables and spoon sauce over the top."
+    }
+  ]
+}

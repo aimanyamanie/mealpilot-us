@@ -1,0 +1,213 @@
+{
+  "slug": "green-goddess-egg-salad-brian-lagerstrom",
+  "market": "US",
+  "title": "Avocado Green Goddess Egg Salad",
+  "summary": "Rack-diced hard-boiled eggs folded with a blended green goddess dressing of mayo, spinach, parsley, dill, tarragon, garlic and honey, plus chunky avocado, chives and lemon; lighter and herbier than the classic.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/76b7LuwueWo.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Ways to Make the Best Egg Salad of Your Life' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Second of three versions; the others are classic-deli-egg-salad-brian-lagerstrom and tamago-egg-salad-brian-lagerstrom. Written recipe: https://brianlagerstrom.com/recipes/green-goddess-egg-salad/ (8 servings; prep 25 min, cook 15 min). Servings: 8; the video says all three salads use the same eggs and make the same amount, enough for eight people, and the card says 8. Dressing share (house rule 10): the food processor batch (450 g mayo, 60 g spinach, 15 g dill, 5 g tarragon, 50 g parsley, 3 garlic cloves, 12 g salt, 20 g honey; about 620 g) makes more than the salad needs. He moves 300 g into the salad bowl and keeps 'the other half' for dipping or salads; the card says 'half (about 300g)'. We count 50% of every dressing line, so the full batch amounts are in each line's text. Garlic: three cloves in the video (card: 10 g); the transcript wins, so 1.5 cloves are counted. Chives: '15 to 20 g' in the video and on the card; midpoint 17.5 g. Avocado: two medium avocados, 'roughly 300 g' of flesh (video and card). Lemon: the juice of one lemon, about 25 g (video). Salt: the video gives grams; the card specifies kosher salt. Tarragon is proxied by fresh parsley in ingredients.csv (no fresh tarragon record). Not counted: the boiling water and ice for the eggs. Serving: he spreads 3-4 spoonfuls on a flaky croissant and tops it with arugula dressed with a little olive oil and lemon juice; no amounts, and not part of the 8 servings of salad, so not listed.",
+  "ingredients": [
+    {
+      "group": "Green goddess dressing (half used)",
+      "ingredient": "mayonnaise",
+      "text": "450 g mayonnaise (half of the dressing goes in the salad)",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "450 G of nice tasting Mayo",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch 450 g; he moves 300 g of the ~620 g dressing, 'the other half' kept for later (card: half, about 300 g). 50% counted = 225 g (house rule 10).",
+      "t": 349.36
+    },
+    {
+      "group": "Green goddess dressing (half used)",
+      "ingredient": "spinach",
+      "text": "60 g spinach",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "60 G of spinach",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch 60 g; 50% counted = 30 g (half the dressing used; house rule 10).",
+      "t": 352.039
+    },
+    {
+      "group": "Green goddess dressing (half used)",
+      "ingredient": "dill-fresh",
+      "text": "15 g fresh dill",
+      "quantity": 7.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "15 G of fresh dill",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch 15 g; 50% counted = 7.5 g (half the dressing used; house rule 10).",
+      "t": 357.12
+    },
+    {
+      "group": "Green goddess dressing (half used)",
+      "ingredient": "tarragon-fresh",
+      "text": "5 g fresh tarragon",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 G of fresh ter gone",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch 5 g; 50% counted = 2.5 g (half the dressing used; house rule 10).",
+      "t": 357.12
+    },
+    {
+      "group": "Green goddess dressing (half used)",
+      "ingredient": "parsley",
+      "text": "50 g fresh parsley (about 1 large bunch)",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 g of fresh parsley",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch 50 g; 50% counted = 25 g (half the dressing used; house rule 10).",
+      "t": 359.72
+    },
+    {
+      "group": "Green goddess dressing (half used)",
+      "ingredient": "garlic",
+      "text": "3 cloves garlic",
+      "quantity": 1.5,
+      "unit": "clove",
+      "basis": "estimated",
+      "evidence": "three cloves of garlic",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch 3 cloves (card: 10 g; the transcript wins); 50% counted = 1.5 cloves (half the dressing used; house rule 10).",
+      "t": 361.88
+    },
+    {
+      "group": "Green goddess dressing (half used)",
+      "ingredient": "kosher-salt",
+      "text": "12 g kosher salt",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "12 G of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch 12 g (card: kosher salt); 50% counted = 6 g (half the dressing used; house rule 10).",
+      "t": 363.919
+    },
+    {
+      "group": "Green goddess dressing (half used)",
+      "ingredient": "honey",
+      "text": "About 20 g honey (a 3-second squeeze)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 G of Honey",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch about 20 g; 50% counted = 10 g (half the dressing used; house rule 10).",
+      "t": 366.039
+    },
+    {
+      "group": "Salad",
+      "ingredient": "egg",
+      "text": "24 large eggs, hard-boiled 13 minutes, peeled and pressed through a wire rack",
+      "quantity": 24,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two dozen 13-minute eggs",
+      "preparation": "hard-boiled 13 minutes, peeled, dried, pressed through a wire rack",
+      "t": 392.16
+    },
+    {
+      "group": "Salad",
+      "ingredient": "chives",
+      "text": "15-20 g chives, finely minced",
+      "quantity": 17.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 to 20 gam worth",
+      "preparation": "finely minced",
+      "amount_note": "Video and card: 15-20 g; midpoint used.",
+      "t": 399.88
+    },
+    {
+      "group": "Salad",
+      "ingredient": "avocado",
+      "text": "2 medium avocados, ripe but still firm, rustic medium dice (about 300 g)",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "roughly 300 G of avocados",
+      "preparation": "flesh only, medium dice",
+      "t": 431.759
+    },
+    {
+      "group": "Salad",
+      "ingredient": "kosher-salt",
+      "text": "8 g kosher salt",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 G of salt",
+      "amount_note": "Video: '8 g of salt'; the card specifies kosher salt.",
+      "t": 434.12
+    },
+    {
+      "group": "Salad",
+      "ingredient": "lemon-juice",
+      "text": "Juice of 1 lemon (about 25 g)",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "the juice of one lemon or about 25 G worth",
+      "t": 434.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 16,
+      "text": "Hard-boil 24 large eggs for 13 minutes, chill them in iced water, peel under warm water and dry them well (same method as the classic salad)."
+    },
+    {
+      "t": 347,
+      "text": "In a food processor, combine the mayonnaise, spinach, dill, tarragon, parsley, garlic, salt and honey and blend about 30 seconds until mostly smooth."
+    },
+    {
+      "t": 376,
+      "text": "Put 300 g of the dressing, about half, in a large bowl; refrigerate the rest for dipping vegetables or dressing salads."
+    },
+    {
+      "t": 392,
+      "text": "Press the eggs through a wire rack into the bowl, and add the finely minced chives."
+    },
+    {
+      "t": 411,
+      "text": "Scoop out the avocados, cut them into a rough medium dice and add them, then add the salt and lemon juice."
+    },
+    {
+      "t": 441,
+      "text": "Fold gently until the eggs are evenly dressed, without overmixing."
+    },
+    {
+      "t": 450,
+      "text": "To serve, spread 3-4 spoonfuls on a split croissant and top with arugula tossed with a little olive oil and lemon juice."
+    }
+  ]
+}

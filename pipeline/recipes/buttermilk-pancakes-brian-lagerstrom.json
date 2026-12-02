@@ -1,0 +1,189 @@
+{
+  "slug": "buttermilk-pancakes-brian-lagerstrom",
+  "market": "US",
+  "title": "Thick and Fluffy Buttermilk Pancakes",
+  "summary": "Thick buttermilk pancakes with double the usual leavening and plenty of melted butter, folded only until lumpy and cooked without fat on a dry griddle or nonstick pan, then stacked with salted butter.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/4QcK3MXl9sg.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 6,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Greatest Pancake Recipe of All Time (The GOAT)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/the-greatest-pancake/ (yield 12 pancakes, 12-14 in the instructions; prep 10 min, cook 15 min). Servings: 6, our estimate: the card's 12 pancakes at two per plate, as he serves a stack of two in the video (a judgment call; the card's yield alone would give 12 servings of one large pancake, about 4 oz / 1/2 cup of batter each). All batter amounts are stated in the video in grams and match the card. Butter in the batter: the video just says 'butter'; the card says unsalted, which we use. Salt: 12 g; the card prefers coarse kosher salt, so we use kosher salt. Buttermilk substitute (500 g sour cream + 400 g water) is an alternative and not counted. No fat is used to cook the pancakes (he says it makes them greasy). Serving butter: room-temperature salted grass-fed butter, 'a little' between the two pancakes and 'one more pat' on top; the card lists it 'for serving' without an amount. We count it as core to how the dish is served (rule 24 judgment call): 2 pats (about 10 g) per stack, 12 pats for 6 servings, our estimate. No syrup is put on the pancake stack in the video. The leftover 'McGriddle' breakfast sandwich at the end (pancake rounds, sausage patty, two slices of American cheese, fried egg, maple syrup) has no real amounts and is not written up.",
+  "ingredients": [
+    {
+      "group": "Batter",
+      "ingredient": "butter-unsalted",
+      "text": "140 g unsalted butter, melted",
+      "quantity": 140,
+      "unit": "g",
+      "preparation": "melted over low heat",
+      "basis": "stated",
+      "evidence": "drop 140 G of butter into a pan",
+      "t": 25.84
+    },
+    {
+      "group": "Batter",
+      "ingredient": "flour-all-purpose",
+      "text": "600 g all-purpose flour",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "600 G of allpurpose flour",
+      "t": 34.64
+    },
+    {
+      "group": "Batter",
+      "ingredient": "kosher-salt",
+      "text": "12 g salt (kosher preferred)",
+      "quantity": 12,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "12 G of salt",
+      "amount_note": "Amount from the video; the card prefers coarse kosher salt, so we use the kosher-salt record.",
+      "t": 36.84
+    },
+    {
+      "group": "Batter",
+      "ingredient": "sugar",
+      "text": "60 g granulated sugar",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 g of sugar",
+      "t": 36.84
+    },
+    {
+      "group": "Batter",
+      "ingredient": "baking-soda",
+      "text": "2 g baking soda",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 G of baking soda",
+      "t": 36.84
+    },
+    {
+      "group": "Batter",
+      "ingredient": "baking-powder",
+      "text": "25 g baking powder",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of baking powder",
+      "t": 39.559
+    },
+    {
+      "group": "Batter",
+      "ingredient": "buttermilk",
+      "text": "900 g buttermilk",
+      "quantity": 900,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "900 G of Buttermilk",
+      "t": 76.6
+    },
+    {
+      "group": "Batter",
+      "ingredient": "egg",
+      "text": "4 large eggs",
+      "quantity": 4,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "four large eggs",
+      "t": 78.64
+    },
+    {
+      "group": "Batter",
+      "ingredient": "sour-cream",
+      "text": "Or, instead of buttermilk: 500 g sour cream",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "500 G of sour cream",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 85.159
+    },
+    {
+      "group": "Batter",
+      "ingredient": "water",
+      "text": "...plus 400 g water",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 G ... of water",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 85.159
+    },
+    {
+      "group": "To serve",
+      "ingredient": "butter-salted",
+      "text": "Room-temperature salted butter: a little between the pancakes and a pat on top",
+      "quantity": 12,
+      "unit": "pat",
+      "preparation": "softened",
+      "basis": "estimated",
+      "evidence": "room temperature salted grass-fed butter",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a little' between the two pancakes and 'one more pad of softened butter' on top; card: 'for serving', no amount. We count 2 pats per stack x 6 stacks = 12 pats (about 5 g each).",
+      "t": 350.919
+    }
+  ],
+  "steps": [
+    {
+      "t": 25,
+      "text": "Melt the butter in a small pan over low heat and set it aside."
+    },
+    {
+      "t": 32,
+      "text": "In a medium bowl, whisk the flour, salt, sugar, baking soda and baking powder until the salt and leaveners are evenly spread through."
+    },
+    {
+      "t": 74,
+      "text": "In a second bowl, whisk the buttermilk and eggs together."
+    },
+    {
+      "t": 89,
+      "text": "Pour the wet mixture into the dry and fold gently, about 10 turns, just to get it started."
+    },
+    {
+      "t": 97,
+      "text": "Stream in half the melted butter and fold 6-7 more times, then add the rest and fold 20-30 seconds more. Stop while the batter is still thick and lumpy; overmixing makes the pancakes chewy."
+    },
+    {
+      "t": 238,
+      "text": "Preheat an electric griddle or nonstick pans (medium-low) to 350-375°F. Use no fat."
+    },
+    {
+      "t": 244,
+      "text": "Drop about 1/2 cup (a 4 oz scoop) of batter per pancake and swirl it out into a round."
+    },
+    {
+      "t": 280,
+      "text": "Cook about 2 1/2-3 minutes until golden underneath, flip and cook 2 1/2-3 minutes more, until the center feels firm when pressed. Keep finished pancakes warm on a rack in a low oven if needed."
+    },
+    {
+      "t": 345,
+      "text": "Serve stacks of two on warm plates, with soft salted butter between the pancakes and a pat on top."
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "slug": "mac-and-cheese-good-brian-lagerstrom",
+  "market": "US",
+  "title": "Easy Stovetop Mac and Cheese with American Cheese",
+  "summary": "The simplest of three versions: small elbows cooked soft, then stirred over low heat with milk, American singles and shredded mild cheddar into a gooey, Kraft-style sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Hvel0_s4xcY.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 3,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Mac & Cheese 3 Ways' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://www.brianlagerstrom.com/recipes/mac-n-cheese-3-ways (one page with all three versions; it gives no servings, yield or times). That page no longer loads on the redesigned brianlagerstrom.com (curl returns 'Page not found' as of 2026-12-01); we read it through WebFetch, which still returned the card's ingredient lines. Servings: none stated in the video or on the card; 3 is our estimate for 225 g (1/2 lb) of dry pasta served as a main (75 g dry pasta each). Times: neither the video nor the card gives prep or total times, so they are left null (the pasta boils about 10 minutes). Pasta: 'just about a 1/2 lb' (caption garbled as 'a/ PB'); 225 g is stated in the video and on the card. Pasta-cooking water (3-4 quarts) and its 10 g salt are excluded (house rule 4). He saves 5-10% of the pasta water in the pot to keep the sauce loose; not listed separately (water, no nutrients). Milk: the video and card just say 'milk'; we use whole milk as the proxy (the 'best' version on the same card asks for whole milk). Shredded cheese: he says any shredded cheese works and prefers mild cheddar; our cheddar ingredient is a sharp-cheddar record, a close proxy for mild. Extra milk: 'about 50 to 75 g' (card: 50-75 g, if needed); he does add it in the video, so we count the midpoint, 62.5 g. Final salt: 'about 3 g' in the video (card: 2-3 g); the transcript amount wins.",
+  "ingredients": [
+    {
+      "group": "Pasta",
+      "ingredient": "water",
+      "text": "3-4 quarts water, for boiling the pasta",
+      "quantity": "3 1/2",
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "3 to four quarts of boiling water",
+      "in_nutrition": false,
+      "excluded_reason": "pasta-cooking water, drained",
+      "amount_note": "Range 3-4 quarts; midpoint listed.",
+      "t": 27.08
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "kosher-salt",
+      "text": "10 g salt, for the pasta water",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a generous pinch of salt or 10 G worth",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water (house rule 4)",
+      "t": 28.24
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "225 g (1/2 lb) small elbow macaroni",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g or just about a/ PB of elbow macaroni",
+      "preparation": "cooked about 1 minute past package time",
+      "t": 32.719
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "milk-whole",
+      "text": "250 g (1 cup) milk",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 g of milk",
+      "t": 69.439
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "american-cheese",
+      "text": "150 g American cheese (about 6 singles)",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of American cheese which is about six American singles",
+      "t": 74.4
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "cheddar",
+      "text": "150 g shredded mild cheddar (or any shredded cheese)",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of any kind of shredded cheese ... mild cheddar",
+      "t": 100.36
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "milk-whole",
+      "text": "50-75 g more milk, to loosen",
+      "quantity": 62.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "just a splash more milk or about 50 to 75 G",
+      "amount_note": "Range 50-75 g in the video and on the card; midpoint counted.",
+      "t": 131.4
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "kosher-salt",
+      "text": "About 3 g salt, to finish",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "small pinch of salt here about 3 G",
+      "amount_note": "Video: about 3 g; card: 2-3 g. The transcript amount is used.",
+      "t": 137.8
+    }
+  ],
+  "steps": [
+    {
+      "t": 23,
+      "text": "Bring 3-4 quarts of water to a boil and salt it. Cook the small elbows until fully soft, about a minute past the package time (about 10 minutes)."
+    },
+    {
+      "t": 57,
+      "text": "Drain the pasta, leaving a little of the cooking water with it, and return it to the pot over low heat."
+    },
+    {
+      "t": 68,
+      "text": "Pour in the milk and bring it to a boil."
+    },
+    {
+      "t": 74,
+      "text": "Add the American cheese and the shredded cheddar and stir until everything has melted into a smooth sauce."
+    },
+    {
+      "t": 128,
+      "text": "If the sauce is thick, stir in a splash more milk until gooey, then season with a small pinch of salt and serve."
+    }
+  ]
+}

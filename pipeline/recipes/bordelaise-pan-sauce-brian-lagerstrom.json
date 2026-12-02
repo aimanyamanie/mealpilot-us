@@ -1,0 +1,158 @@
+{
+  "slug": "bordelaise-pan-sauce-brian-lagerstrom",
+  "market": "US",
+  "title": "Quick Bordelaise Pan Sauce",
+  "summary": "A steakhouse pan sauce of shallot and garlic deglazed with fruity red wine and a tub of store-bought demi-glace, reduced, then finished with thyme, plenty of black pepper and cold butter.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/yQa-1VQ0dGI.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 2,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Easy Pan Sauces To INSTANTLY UPGRADE Your Cooking' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Third of three pan sauces; he serves it over two seared 6 oz New York strips. Written recipe: https://www.brianlagerstrom.com/recipes/easy-pan-sauces (one page for all three sauces; no servings or yield, two pieces of meat per sauce. The page now answers 404 to direct requests and is not in the site's recipe API; we read it through the web fetch tool). Not a duplicate: none of the written recipes in used_recipe_urls.txt is this page (the earlier marsala, beurre rouge, lemon butter and meunière cards are different recipes). Component only (house rule 7): the meat it is made for, its salt and its searing oil are not part of this file; the fond and any searing fat left in the pan are not counted. Servings: one batch sauces two portions of meat, so 2 servings (house rule 14; estimated). Times: about 15 minutes in the pan after the meat comes out (video), left null as the card gives none. The video shows no prep for this sauce: the shallot and garlic amounts come from the card (50 g and 10 g, the same as the other two sauces), as do the first butter (2 Tbsp or 30 g) and the thyme (1 g). Salt: 'some salt', 0.5 g our estimate (house rule 4). Pepper: 12-20 grinder cranks, 0.5 g our estimate. Wine: 'a full bodied fruity red wine' (card: dry red), reduced; counted as cooking alcohol (house rule 17). Demi-glace: one 42.5 g (1.5 oz) package of store-bought demi-glace (he shows More Than Gourmet Demi-Glace Gold); new slug demi-glace.",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "butter-unsalted",
+      "text": "About 2 Tbsp (30 g) butter",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a little bit more butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/easy-pan-sauces",
+      "amount_note": "Video: 'a little bit more butter'; card: unsalted butter, 2 Tbsp or 30 g.",
+      "t": 657.72
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "shallot",
+      "text": "50 g shallot, minced",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "than my shallot",
+      "preparation": "minced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/easy-pan-sauces",
+      "amount_note": "Video: 'my shallot', no amount for this sauce; card: shallot, 50 g or 1, minced.",
+      "t": 659.339
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "10 g garlic (3 cloves), minced",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "my garlic and some salt",
+      "preparation": "minced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/easy-pan-sauces",
+      "amount_note": "Video: 'my garlic', no amount for this sauce; card: garlic, 10 g or 3 cloves, minced.",
+      "t": 659.339
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "Some salt",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "and some salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('some salt'); a pinch of salt; 0.5 g is our estimate (house rule 4).",
+      "t": 661.5
+    },
+    {
+      "group": "Cooking liquid",
+      "ingredient": "red-wine",
+      "text": "250 g full-bodied, fruity red wine",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 grams of a full bodied fruity red wine",
+      "t": 669.3
+    },
+    {
+      "group": "Cooking liquid",
+      "ingredient": "demi-glace",
+      "text": "42.5 g (one 1.5 oz package) store-bought demi-glace",
+      "quantity": 42.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "42.5 grams or just a whole package of store-bought Deming gloss",
+      "t": 672.06
+    },
+    {
+      "group": "Finish",
+      "ingredient": "thyme-fresh",
+      "text": "A little chopped fresh thyme (1 g)",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a little bit of chopped fresh thyme",
+      "preparation": "leaves chopped",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/easy-pan-sauces",
+      "amount_note": "Video: 'a little bit of chopped fresh thyme'; card: thyme leaves, 1 g or 1 tsp, chopped.",
+      "t": 717.36
+    },
+    {
+      "group": "Finish",
+      "ingredient": "black-pepper",
+      "text": "12-20 cranks of cracked black pepper",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "12 to 20 cranks of cracked black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No weight (12-20 grinder cranks; card: a pinch). 0.5 g is our estimate.",
+      "t": 718.8
+    },
+    {
+      "group": "Finish",
+      "ingredient": "butter-unsalted",
+      "text": "50 g cold butter, cubed",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 grams of cubed cold butter",
+      "preparation": "cubed",
+      "t": 721.44
+    }
+  ],
+  "steps": [
+    {
+      "t": 656,
+      "text": "After searing the steaks and setting them aside, add the butter, shallot, garlic and some salt to the pan and cook 2-3 minutes, scraping up the fond, until golden."
+    },
+    {
+      "t": 669,
+      "text": "Add the red wine and the demi-glace, stir until the demi-glace dissolves and scrape up the rest of the fond."
+    },
+    {
+      "t": 710,
+      "text": "Boil until the bubbles are large and a spoon leaves a trail."
+    },
+    {
+      "t": 716,
+      "text": "Over low heat stir in the thyme, plenty of cracked black pepper and the cold cubed butter until glossy. Spoon over the rested steak."
+    }
+  ]
+}

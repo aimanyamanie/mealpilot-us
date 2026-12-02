@@ -1,0 +1,212 @@
+{
+  "slug": "challah-french-toast-brian-lagerstrom",
+  "market": "US",
+  "title": "Thick-Cut Challah French Toast with Whipped Salted Butter",
+  "summary": "Thick slices of oven-dried challah soaked in a brown sugar, cinnamon and vanilla custard made with half-and-half, then browned slowly in butter and oil and topped with diner-style whipped salted butter.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/yaiReysXdCQ.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 25,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Greatest French Toast Recipe of All Time (The GOAT)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/goat-french-toast/ (4 portions; prep 40 min, cook 25 min). Servings: 4, from the card (8 slices, two per plate as he stacks them). Times: the card's 40-minute prep includes 30 minutes of passive oven-drying of the bread (or overnight air-drying), so we give 10 minutes hands-on prep (our estimate) and the card's 25 minutes of cooking; four batches of two slices at about 8 minutes each would take longer in a single pan. Bread: 8 slices of challah, 1 to 1 1/4 in thick; neither the video nor the card gives a weight. USDA's challah slice (40 g) is only 1/2 in thick, so we estimate 70 g per thick slice, 560 g in all (about one large loaf). Brioche and Texas toast are alternatives he also tested; not counted. Custard: every amount is stated in the video in grams except the nutmeg, which he grates fresh, 'maybe an eighth of a teaspoon'; the card lists 2 g ground nutmeg, but the transcript wins. All of the custard is counted: he soaks the eight slices in two halves of it, and some may be left in the dish. Salt in the custard: 6 g, kosher per the card. Pan fat: he cooks two slices at a time with 'a generous squiggy' of neutral oil and a tablespoon of butter; with eight slices that is four batches. We count 1 Tbsp butter per batch (4 Tbsp in all, stated per batch, multiplied by us) and estimate the squiggy of oil at 1 Tbsp per batch (4 Tbsp); all pan fat is counted as staying with the toast (shallow pan fat). Whipped salted butter: 230 g butter whipped with 2 g salt, more than is dolloped on the toast; no share is stated, so 50% is counted (house rule 10, as in our other whipped-butter toppings). Maple syrup: 'a significant amount', no amount in the video or on the card; excluded as amount not stated (same treatment as our pancake recipes). The card's optional powdered sugar is not in the video; not included.",
+  "ingredients": [
+    {
+      "group": "Bread",
+      "ingredient": "challah",
+      "text": "8 slices challah, 1 to 1 1/4 in thick",
+      "quantity": 560,
+      "unit": "g",
+      "preparation": "dried on a rack at 180°F for 30 minutes, flipped halfway",
+      "basis": "estimated",
+      "evidence": "to prep this holla I'll slice it down into eight slices that are between 1 and 1 and a/4 in thick",
+      "amount_source": "our_estimate",
+      "amount_note": "No weight in the video or on the card. USDA's challah slice is 40 g at 1/2 in thick; at 1 to 1 1/4 in we estimate about 70 g per slice x 8 = 560 g.",
+      "t": 82.64
+    },
+    {
+      "group": "Custard",
+      "ingredient": "egg",
+      "text": "6 large eggs",
+      "quantity": 6,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "six large eggs",
+      "t": 151.84
+    },
+    {
+      "group": "Custard",
+      "ingredient": "brown-sugar",
+      "text": "120 g brown sugar",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "120 g of brown sugar",
+      "t": 151.84
+    },
+    {
+      "group": "Custard",
+      "ingredient": "vanilla-extract",
+      "text": "5 g vanilla extract",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G vanilla extract",
+      "t": 154.319
+    },
+    {
+      "group": "Custard",
+      "ingredient": "cinnamon",
+      "text": "2 g ground cinnamon",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 G cinnamon",
+      "t": 154.319
+    },
+    {
+      "group": "Custard",
+      "ingredient": "kosher-salt",
+      "text": "6 g kosher salt",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "6 G salt",
+      "amount_note": "Amount from the video; the card specifies kosher salt.",
+      "t": 156.76
+    },
+    {
+      "group": "Custard",
+      "ingredient": "nutmeg",
+      "text": "About 1/8 tsp freshly grated nutmeg",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "zest in a little bit of nutmeg ... maybe an eighth of a teaspoon",
+      "amount_note": "Video: 'maybe an eighth of a teaspoon', grated fresh. The card lists 2 g ground nutmeg (about 1 tsp); the transcript wins.",
+      "t": 158.64
+    },
+    {
+      "group": "Custard",
+      "ingredient": "half-and-half",
+      "text": "450 g half-and-half",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 G of half and half",
+      "t": 183.159
+    },
+    {
+      "group": "Cooking",
+      "ingredient": "canola-oil",
+      "text": "A generous squiggy of neutral oil per batch",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "generous Ziggy of neutral oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. We estimate 1 Tbsp per batch of two slices x 4 batches = 4 Tbsp, all counted as staying with the toast.",
+      "t": 338.96
+    },
+    {
+      "group": "Cooking",
+      "ingredient": "butter-unsalted",
+      "text": "1 Tbsp butter per batch of two slices",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a tablespoon of butter",
+      "amount_source": "our_estimate",
+      "amount_note": "Video and card: 1 Tbsp per batch of two slices; 8 slices = 4 batches, so 4 Tbsp (the multiplication is ours).",
+      "t": 341.199
+    },
+    {
+      "group": "Whipped salted butter",
+      "ingredient": "butter-unsalted",
+      "text": "230 g (2 sticks) softened butter",
+      "quantity": 115,
+      "unit": "g",
+      "preparation": "softened, whipped with the salt",
+      "basis": "estimated",
+      "evidence": "230 G or two sticks of softened butter",
+      "amount_source": "our_estimate",
+      "amount_note": "230 g stated (full batch). More is whipped than goes on the toast and no share is stated, so 50% = 115 g is counted (house rule 10).",
+      "t": 417.44
+    },
+    {
+      "group": "Whipped salted butter",
+      "ingredient": "kosher-salt",
+      "text": "2 g salt",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 G of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated (full batch of whipped butter); 50% = 1 g counted with the butter (house rule 10).",
+      "t": 419.8
+    },
+    {
+      "group": "To serve",
+      "ingredient": "maple-syrup",
+      "text": "Dark 100% maple syrup, drizzled generously",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "dark 100% maple syrup",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 438.28
+    }
+  ],
+  "steps": [
+    {
+      "t": 82,
+      "text": "Cut the challah into 8 slices, 1 to 1 1/4 inches thick, and lay them in one layer on a wire rack set in a sheet pan."
+    },
+    {
+      "t": 105,
+      "text": "Dry the slices in a 180°F oven for 30 minutes, turning them after 15, until crusty and hollow-sounding (or leave them out uncovered overnight)."
+    },
+    {
+      "t": 146,
+      "text": "Whisk the eggs, brown sugar, vanilla, cinnamon, salt and a little freshly grated nutmeg until smooth, then whisk in the half-and-half."
+    },
+    {
+      "t": 222,
+      "text": "Pour about half the custard into a shallow dish. Soak two slices for about 2 minutes per side, until the custard has soaked in about 1/4 inch, and move them to a plate."
+    },
+    {
+      "t": 333,
+      "text": "Heat a 12-inch nonstick pan over medium-low, add a squiggle of neutral oil and 1 tablespoon of butter, and add the two soaked slices."
+    },
+    {
+      "t": 350,
+      "text": "Cook about 4 minutes per side, moving the slices and turning the pan often for even browning, until deep golden and set in the middle. Soak and cook the remaining slices the same way, adding fresh fat each batch."
+    },
+    {
+      "t": 410,
+      "text": "For the whipped butter, beat the softened butter and salt with the paddle until white and fluffy."
+    },
+    {
+      "t": 436,
+      "text": "Stack the French toast, top with a spoonful of whipped butter and drizzle with dark maple syrup."
+    }
+  ]
+}

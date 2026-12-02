@@ -1,0 +1,282 @@
+{
+  "slug": "arroz-con-pollo-brian-lagerstrom",
+  "market": "US",
+  "title": "Weeknight Arroz con Pollo with Salsa Rice",
+  "summary": "Spice-rubbed bone-in chicken thighs roasted until the skin is crisp, served with oven-baked jasmine rice cooked in jarred salsa with peas and finished with cilantro.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/EtDVHUoStXU.json"
+  },
+  "cuisine": "Mexican",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 60,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Ingredient Mexican Meals - Epic Flavor, Minimal Effort.' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This file is dish 5 of 5, the arroz con pollo (roast chicken thighs with salsa rice). His 'five ingredients' count only fresh items; spices, salt, oil, vinegar, hot sauce and pantry items are extra. Written recipe: https://brianlagerstrom.com/recipes/5-ingredient-mexican-arroz-con-pollo/ (its schema names this video): 6 servings; prep 20 min, cook 60 min. Servings: 6 (card); the video makes 9 thigh pieces. Chicken: 5 lb bone-in, skin-on thighs as bought (card 2.5 kg, about 5.5 lb; the transcript wins); entered with bone per house rule 12. Oven: he says he preheats to 450°F, then roasts the chicken in a '475 F oven' for 30-35 minutes; the card says 450°F. The rice bakes 15 minutes on the rack above, then rests 10 minutes covered. Estimates: olive oil for toasting the rice 15 g ('a long hit'); cilantro 10 g. All spice, salt, rice, salsa, water and pea amounts are stated in the video and match the card. Salsa: a standard mild, chunky jarred chip salsa (he warns against thin or very spicy ones); salsa slug. Salt is kosher per the card. Excluded: pan spray on the rack (amount not stated). He mentions breasts can be used with the marinade but would need a different cooking method; not covered.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-bone-in",
+      "text": "5 lb bone-in, skin-on chicken thighs (9 pieces)",
+      "quantity": 1837,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 lbs of bone in it skin on chicken thighs",
+      "amount_note": "as bought, bone-in. Video: 5 lb (card: 2.5 kg; the transcript wins). As bought: 5 lb = 2268 g. Counted 1837 g after 19% bone, USDA SR28 refuse for NDB 05092 (thigh, fried, batter).",
+      "t": 817.639
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "olive-oil",
+      "text": "25 g olive oil",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "combine 25 G ... of olive oil",
+      "t": 823.04
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "kosher-salt",
+      "text": "20 g kosher salt",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of salt",
+      "amount_note": "Video: '20 G of salt'; the card names kosher salt.",
+      "t": 824.959
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "black-pepper",
+      "text": "5 g black pepper",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of black pepper",
+      "t": 824.959
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "paprika",
+      "text": "5 g paprika",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G paprika",
+      "t": 827.24
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "cumin",
+      "text": "5 g ground cumin",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G cumin",
+      "t": 827.24
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "turmeric",
+      "text": "5 g ground turmeric",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G turmeric",
+      "t": 827.24
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "onion-powder",
+      "text": "10 g onion powder",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G onion powder",
+      "t": 830.16
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "garlic-powder",
+      "text": "5 g garlic powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G garlic powder",
+      "t": 830.16
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "canola-oil",
+      "text": "Pan spray for the rack",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a liberal amount of pan spray",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 843.279
+    },
+    {
+      "group": "Rice",
+      "ingredient": "olive-oil",
+      "text": "A long hit of olive oil, for toasting the rice",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a long hit of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount (card: 'olive oil'). About 1 Tbsp, 15 g, is our estimate.",
+      "t": 874.12
+    },
+    {
+      "group": "Rice",
+      "ingredient": "rice-long-grain-dry",
+      "text": "400 g jasmine rice, rinsed",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 G of rinsed jasmine rice",
+      "preparation": "rinsed",
+      "t": 876.519
+    },
+    {
+      "group": "Rice",
+      "ingredient": "cumin",
+      "text": "5 g ground cumin",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of cumin",
+      "t": 886.56
+    },
+    {
+      "group": "Rice",
+      "ingredient": "garlic-powder",
+      "text": "5 g garlic powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of garlic powder",
+      "t": 886.56
+    },
+    {
+      "group": "Rice",
+      "ingredient": "turmeric",
+      "text": "2 g ground turmeric",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 G turmeric",
+      "t": 889.32
+    },
+    {
+      "group": "Rice",
+      "ingredient": "onion-powder",
+      "text": "2 g onion powder",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 G onion powder",
+      "t": 889.32
+    },
+    {
+      "group": "Rice",
+      "ingredient": "kosher-salt",
+      "text": "7 g kosher salt",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 G of salt",
+      "amount_note": "Video: '7 G of salt'; the card names kosher salt.",
+      "t": 891.68
+    },
+    {
+      "group": "Rice",
+      "ingredient": "salsa",
+      "text": "500 g chunky jarred salsa (mild, chip-style)",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "500 G of standard issue chip friendly salsa",
+      "t": 899.36
+    },
+    {
+      "group": "Rice",
+      "ingredient": "water",
+      "text": "650 g water",
+      "quantity": 650,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "650 g of water",
+      "t": 924.92
+    },
+    {
+      "group": "Rice",
+      "ingredient": "peas-frozen",
+      "text": "150 g frozen peas",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of frozen peas",
+      "t": 929.16
+    },
+    {
+      "group": "Rice",
+      "ingredient": "cilantro",
+      "text": "Chopped fresh cilantro, folded in",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "chopped fresh cilantro",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; it is the dish's fifth ingredient, folded into the rice. 10 g is our estimate.",
+      "t": 949.6
+    }
+  ],
+  "steps": [
+    {
+      "t": 815,
+      "text": "Heat the oven to 450-475°F. Toss the chicken thighs with the olive oil, salt, pepper, paprika, cumin, turmeric, onion powder and garlic powder until evenly coated."
+    },
+    {
+      "t": 838,
+      "text": "Set a wire rack on a foil-lined sheet tray, spray it with pan spray and lay out the chicken skin side up. Roast 30-35 minutes until the skin is rendered and crisp."
+    },
+    {
+      "t": 870,
+      "text": "Meanwhile, heat a large deep ovenproof pot over medium-high with a long pour of olive oil. Add the rinsed rice and fry, stirring, 3-4 minutes until translucent and toasty-smelling."
+    },
+    {
+      "t": 886,
+      "text": "Stir in the cumin, garlic powder, turmeric, onion powder and salt and fry about a minute."
+    },
+    {
+      "t": 897,
+      "text": "Add the salsa and cook it down a minute or two until it looks darker and rusty."
+    },
+    {
+      "t": 921,
+      "text": "Add the water and bring to a low simmer, then stir in the peas. Cover and bake on the top rack above the chicken for 15 minutes."
+    },
+    {
+      "t": 938,
+      "text": "Rest the rice, still covered, on the stove for 10 minutes, then fold in chopped cilantro and serve with the chicken."
+    }
+  ]
+}

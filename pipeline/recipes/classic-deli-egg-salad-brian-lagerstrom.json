@@ -1,0 +1,214 @@
+{
+  "slug": "classic-deli-egg-salad-brian-lagerstrom",
+  "market": "US",
+  "title": "Classic Deli-Style Egg Salad",
+  "summary": "Two dozen hard-boiled eggs diced evenly through a wire rack and folded into a tangy dressing of mashed yolks, mayo, Dijon, dill, chives, vinegar, paprika and finely minced celery, with extra crumbled yolk for richness.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/76b7LuwueWo.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Ways to Make the Best Egg Salad of Your Life' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This is the first of three versions in the video; the others are green-goddess-egg-salad-brian-lagerstrom and tamago-egg-salad-brian-lagerstrom. Written recipe: https://brianlagerstrom.com/recipes/classic-egg-salad/ (8 servings; prep 30 min, cook 15 min). Servings: 8, stated in the video ('enough for eight people') and on the card. Eggs: of the 24 large eggs, 16 are pressed through the rack whole; 8 are set aside and only their yolks go in (6 mashed into the dressing, 2 crumbled in at the end). Neither the video nor the card puts the whites of those 8 eggs into the salad, so they are listed but not counted. Eggs are counted with the raw whole-egg, yolk and white records (hard-boiling does not change them meaningfully). Celery: '15 to 20 g' in the video (card: 20 g); we use the midpoint, 17.5 g. Salt: the video says '10 g of salt'; the card says kosher salt. Mayonnaise: he uses Duke's; regular mayonnaise record. Not counted: the 6-7 quarts of boiling water and the ice bath. Serving: he builds a sandwich on two slices of sourdough spread with Durkee's Famous Sauce, with green-leaf lettuce and 3-4 large spoonfuls of salad; these are serving suggestions without amounts beyond the bread slices and are not part of the card's 8 servings of salad, so they are not listed.",
+  "ingredients": [
+    {
+      "group": "Eggs",
+      "ingredient": "egg",
+      "text": "16 large eggs, hard-boiled, peeled and pressed through a wire rack (of 24)",
+      "quantity": 16,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two dozen large eggs",
+      "preparation": "hard-boiled 13 minutes, peeled, dried, pressed through a wire rack",
+      "amount_note": "Video and card: 24 large eggs; 8 are set aside for their yolks, so 16 go in whole.",
+      "t": 7.839
+    },
+    {
+      "group": "Eggs",
+      "ingredient": "egg-yolk",
+      "text": "8 hard-boiled egg yolks (from the 8 reserved eggs)",
+      "quantity": 8,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "separate eight of them",
+      "preparation": "6 mashed into the dressing, 2 crumbled in at the end",
+      "t": 111.759
+    },
+    {
+      "group": "Eggs",
+      "ingredient": "egg-white",
+      "text": "Whites of the 8 reserved eggs",
+      "quantity": 8,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "pop out the cooked yolk",
+      "in_nutrition": false,
+      "excluded_reason": "not added to the salad in the video or on the card",
+      "t": 155.36
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "mayonnaise",
+      "text": "250 g mayonnaise (Duke's)",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 g of mayonnaise",
+      "t": 166.879
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "dijon-mustard",
+      "text": "45 g Dijon mustard",
+      "quantity": 45,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "45 G of Deon mustard",
+      "t": 169.68
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "chives",
+      "text": "15 g minced chives",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of minced chives",
+      "preparation": "minced",
+      "t": 169.68
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "dill-fresh",
+      "text": "15 g chopped fresh dill",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of chopped Dill",
+      "preparation": "chopped",
+      "t": 172.879
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "white-vinegar",
+      "text": "25 g distilled white vinegar",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of white distilled vinegar",
+      "t": 175.08
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "sugar",
+      "text": "15 g sugar",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of sugar",
+      "t": 175.08
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "kosher-salt",
+      "text": "10 g kosher salt",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of salt",
+      "amount_note": "Video: '10 g of salt'; the card specifies kosher salt.",
+      "t": 177.239
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "black-pepper",
+      "text": "5 g black pepper",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of black pepper",
+      "t": 177.239
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "paprika",
+      "text": "5 g paprika",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of of paprika",
+      "t": 177.239
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "celery",
+      "text": "15-20 g very finely chopped celery",
+      "quantity": 17.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 to 20 G of chopped celery",
+      "preparation": "very finely chopped",
+      "amount_note": "Video: '15 to 20 g'; midpoint used (card: 20 g).",
+      "t": 179.56
+    }
+  ],
+  "steps": [
+    {
+      "t": 16,
+      "text": "Bring 6-7 quarts of water to a strong boil and lower in 24 large eggs gently with a spider so they don't crack."
+    },
+    {
+      "t": 33,
+      "text": "Boil 13 minutes (a minute less for medium eggs, a minute more for jumbo), then kill the heat and pack the pot with ice."
+    },
+    {
+      "t": 45,
+      "text": "Pour off some of the warm water, add more ice and run cold water through the pot for 2-3 minutes until the eggs are fully chilled, 5-10 minutes in all."
+    },
+    {
+      "t": 63,
+      "text": "Crack each egg in several places and peel it under warm running water. Dry the eggs well on paper towels on all sides so no water dilutes the salad."
+    },
+    {
+      "t": 109,
+      "text": "Set aside 8 eggs. Press the other 16 through a wire cooling rack set over a bowl to dice them evenly."
+    },
+    {
+      "t": 153,
+      "text": "Pop the yolks out of the 8 reserved eggs; put 6 yolks in a bowl and keep 2 aside."
+    },
+    {
+      "t": 166,
+      "text": "Add the mayonnaise, Dijon, chives, dill, vinegar, sugar, salt, pepper, paprika and very finely chopped celery, then mash the yolks in and stir into a creamy dressing."
+    },
+    {
+      "t": 198,
+      "text": "Scrape the dressing onto the diced eggs and fold gently so the eggs don't turn mealy."
+    },
+    {
+      "t": 213,
+      "text": "Crumble in the last 2 yolks to tighten the salad and add some chunky yolk texture."
+    },
+    {
+      "t": 237,
+      "text": "To serve, spread two slices of sourdough with Durkee's Famous Sauce, add green-leaf lettuce and 3-4 large spoonfuls of egg salad."
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "slug": "chicken-cabbage-rice-soup-brian-lagerstrom",
+  "market": "US",
+  "title": "Budget Chicken, Cabbage and Rice Soup",
+  "summary": "A veg-heavy weeknight soup of onion, garlic, carrots and cabbage simmered in bouillon broth with oregano, turmeric and black pepper, finished with peas and chopped leftover roast chicken legs and ladled over rice.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/-4PZHHCUJZc.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How I Make 20 Healthy Meals for $30' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Night 3 of a five-night meal plan; the other files from this video are sofrito-rice-brian-lagerstrom, refried-black-beans-brian-lagerstrom, garlicky-kale-brian-lagerstrom and mushroom-cabbage-fried-rice-brian-lagerstrom. Written recipe: https://brianlagerstrom.com/recipes/20-healthy-meals/ (one card for the whole plan, with no servings or times). Servings: 4, stated: he ladles about a quarter of the soup into each bowl, and each night covers dinner and the next day's lunch for two. Times: our estimate; he says the soup is made in about 25 minutes (about 10 minutes of sweating, about 10 minutes of simmering, plus finishing), with the rice cooking in a rice cooker meanwhile. Not in the times: roasting the chicken legs the night before (450°F, 45 minutes). Rice: he cooks 400 g rinsed rice with 550 g water and 8 g salt in a rice cooker, reserves 2 cups (half a cup per bowl, tonight and tomorrow's lunch) and keeps the rest for the night-5 fried rice. We count the 2 cups as cooked white rice (stated) plus a share of the cooking salt: the batch yields about 900 g cooked (400 g rice + 550 g water, less a little steam, our estimate), 2 cups is about 316 g (USDA 158 g per cup), so 316/900 x 8 g = 2.8 g salt (our estimate). Chicken: the meat and skin of two of the four 'huge' bone-in chicken legs roasted on night 2; no weight is given anywhere. We enter an as-bought estimate of 12 oz per leg, 1.5 lb for two, bone-in (house rule 12; the lead converts to edible weight). Their seasoning ('liberally' salted and peppered on both sides) is counted as 2 g kosher salt for two legs (our estimate); the pepper is not counted. Onion 100 g and garlic 10 g are from the video (card: 1 onion, 2 cloves garlic; the transcript wins). Carrots: half a bag of carrot sticks, 250 g diced. Cabbage: half of a 3-lb head; he says half a head yields about 350 g. Salt for the vegetables: 'a strong pinch' (card: large pinch); 1.5 g is our estimate (house rule 4); he adds no more because the bouillon is salty. Not counted: the olive oil ('a bunch'), with no amount in the video or on the card (house rule 24), and the 'little bit' of garlicky kale he adds to each bowl (no amount; see garlicky-kale-brian-lagerstrom).",
+  "ingredients": [
+    {
+      "group": "Rice",
+      "ingredient": "rice-white-cooked",
+      "text": "2 cups cooked white rice (1/2 cup per bowl), from a 400 g rice-cooker batch",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "reserve two cups for dinner tonight and lunch tomorrow",
+      "amount_note": "Video: 400 g rice cooked with 550 g water and 8 g salt; 2 cups reserved, 'half a cup's worth' per bowl.",
+      "t": 573.0
+    },
+    {
+      "group": "Rice",
+      "ingredient": "salt",
+      "text": "8 g salt in the rice-cooker water (share for 2 cups of rice)",
+      "quantity": 2.8,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "8 grams of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "8 g salt for the whole batch of about 900 g cooked rice (our estimate); 2 cups = about 316 g; 316/900 x 8 g = 2.8 g.",
+      "t": 519.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "olive-oil",
+      "text": "A good amount of olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a bunch of olive oil then my onions",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 579.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "onion",
+      "text": "100 g onion, medium dice",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 grams of onion",
+      "preparation": "medium dice",
+      "t": 533.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "garlic",
+      "text": "10 g garlic, minced",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams of garlic",
+      "preparation": "minced",
+      "t": 535.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "carrot",
+      "text": "250 g carrot sticks, medium dice (half a bag)",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 grams of diced carrots",
+      "preparation": "medium dice",
+      "t": 546.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "cabbage-green",
+      "text": "1/2 head green cabbage (about 350 g), cored and thinly sliced into spoon-size pieces",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "half a head of cabbage should yield about 350 grams",
+      "preparation": "cored, cut into 2-inch strips, then thinly sliced",
+      "t": 562.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the vegetables",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "strong pinch of salt from here I'll sweat",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a strong pinch'; card: large pinch). 1.5 g kosher salt is our estimate (house rule 4); the bouillon is salty.",
+      "t": 585.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "oregano-dried",
+      "text": "1 g dried oregano",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one gram of dried oregano",
+      "t": 591.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "black-pepper",
+      "text": "2 g black pepper",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 grams black pepper",
+      "t": 594.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "turmeric",
+      "text": "1 g turmeric",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 gram turmeric",
+      "t": 594.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-base-paste",
+      "text": "75 g Better Than Bouillon chicken base",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 grams of better than bouillon chicken base",
+      "t": 596.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "water",
+      "text": "1,600 g (about 8 cups) water",
+      "quantity": 1600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1600 grams or about eight cups of water",
+      "t": 616.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "peas-frozen",
+      "text": "100 g frozen peas",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 grams of frozen peas then all of my chopped chicken",
+      "t": 723.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-leg-quarter",
+      "text": "Meat and skin from 2 roasted bone-in chicken legs, chopped",
+      "quantity": 497,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two legs left from yesterday's dinner",
+      "preparation": "roasted (night 2), meat and skin pulled off the bone and chopped",
+      "amount_source": "our_estimate",
+      "amount_note": "As bought, bone-in. No weight given ('four huge bone-in chicken legs'); 12 oz each x 2 = 1.5 lb is our estimate. As bought: 1.5 lb = 680 g. Counted 497 g after 27% bone, USDA SR28 refuse for NDB 05075.",
+      "t": 697.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "kosher-salt",
+      "text": "Salt on the roasted chicken legs",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "season them liberally with salt and pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "The legs are salted 'liberally' on both sides before roasting; 2 g kosher salt for the two legs in the soup is our estimate (house rule 4).",
+      "t": 444.0
+    },
+    {
+      "group": "To serve",
+      "ingredient": "kale",
+      "text": "A little garlicky kale in each bowl",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of my garlicky kale",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 739.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 444,
+      "text": "The night before, season the chicken legs with salt and pepper on both sides and roast on a parchment-lined tray at 450°F for 45 minutes; keep two legs for this soup."
+    },
+    {
+      "t": 515,
+      "text": "Cook the rinsed rice with the water and salt in a rice cooker; reserve 2 cups for the soup and refrigerate the rest."
+    },
+    {
+      "t": 526,
+      "text": "Dice the onion, mince the garlic, dice the carrots, and core the half cabbage and slice it into spoon-sized pieces."
+    },
+    {
+      "t": 576,
+      "text": "In a Dutch oven over medium heat, warm a generous amount of olive oil and add the onion, garlic, carrot, cabbage and a strong pinch of salt. Sweat about 10 minutes, stirring often, until softened."
+    },
+    {
+      "t": 591,
+      "text": "Stir in the oregano, black pepper, turmeric and chicken base, add the water and bring to a hard simmer, then turn the heat to low and cook about 10 minutes until the vegetables are tender."
+    },
+    {
+      "t": 695,
+      "text": "Pull the meat and skin off the two roasted legs and chop it into bite-sized pieces."
+    },
+    {
+      "t": 723,
+      "text": "Stir in the frozen peas and the chicken, then taste; the bouillon usually makes more salt unnecessary."
+    },
+    {
+      "t": 736,
+      "text": "Put half a cup of rice in each bowl, add a little garlicky kale if you have it, and ladle in a quarter of the soup."
+    }
+  ]
+}

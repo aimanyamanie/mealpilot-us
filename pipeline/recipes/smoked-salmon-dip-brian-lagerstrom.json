@@ -1,0 +1,236 @@
+{
+  "slug": "smoked-salmon-dip-brian-lagerstrom",
+  "market": "US",
+  "title": "Smoked Salmon Dip with Everything Bagel Crackers",
+  "summary": "A chunky, creamy hot-smoked salmon dip with shallot, capers, dill and lemon, pulsed in a food processor and served with thin homemade whole-wheat crackers flavored with everything bagel seasoning.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/S9xoWiVhyb8.json"
+  },
+  "cuisine": "American",
+  "course": "snack",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 25,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Epic Last Minute Party Appetizers' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video shows five appetizers; each has its own file. This is the third, the smoked salmon dip with everything bagel crackers (one dish: the crackers are made to serve with the dip). Written recipe: https://brianlagerstrom.com/recipes/smoked-salmon-dip (serves 6; prep 30 min, cook 25 min). Servings: 6, from the card. All amounts are stated in the video in grams and match the card, except the lemon: he zests a whole lemon and adds the juice of half of it 'or maybe a little bit more' (the card lists 1 lemon with no split). We count 1/2 lemon of juice and estimate the zest of a whole lemon at 3 g. Salt is kosher per the card; the dill is fresh (chopped). Salmon: hot-smoked (he says cold-smoked also works but is milder; not counted). The whole batch of crackers is counted with the dip. No dusting flour is used for the crackers.",
+  "ingredients": [
+    {
+      "group": "Dip",
+      "ingredient": "smoked-salmon-hot",
+      "text": "250 g hot-smoked salmon",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 Gams of hot smoked salmon",
+      "t": 395.44
+    },
+    {
+      "group": "Dip",
+      "ingredient": "shallot",
+      "text": "50 g minced shallot",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of minced shallot",
+      "preparation": "minced",
+      "t": 407.639
+    },
+    {
+      "group": "Dip",
+      "ingredient": "capers",
+      "text": "20 g drained capers",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of drained Capers",
+      "preparation": "drained",
+      "t": 409.96
+    },
+    {
+      "group": "Dip",
+      "ingredient": "dill-fresh",
+      "text": "3 g chopped fresh dill",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 G of chopped Dill",
+      "preparation": "chopped",
+      "t": 412.28
+    },
+    {
+      "group": "Dip",
+      "ingredient": "kosher-salt",
+      "text": "2 g kosher salt",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 G of salt",
+      "amount_note": "Amount from the video; the card specifies kosher salt.",
+      "t": 412.28
+    },
+    {
+      "group": "Dip",
+      "ingredient": "sour-cream",
+      "text": "50 g sour cream",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of sour cream",
+      "t": 412.28
+    },
+    {
+      "group": "Dip",
+      "ingredient": "mayonnaise",
+      "text": "50 g mayonnaise",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of mayo",
+      "t": 415.4
+    },
+    {
+      "group": "Dip",
+      "ingredient": "cream-cheese",
+      "text": "150 g cream cheese",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of cream cheese",
+      "t": 415.4
+    },
+    {
+      "group": "Dip",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 1 lemon",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "zest a whole lemon",
+      "amount_source": "our_estimate",
+      "amount_note": "Zest of one whole lemon (microplaned); no weight in the video or on the card. 3 g is our estimate.",
+      "t": 418.479
+    },
+    {
+      "group": "Dip",
+      "ingredient": "lemon-juice",
+      "text": "Juice of 1/2 lemon (or a little more)",
+      "quantity": "1/2",
+      "unit": "lemon",
+      "basis": "stated",
+      "evidence": "juice of half of that lemon",
+      "amount_note": "Video: the juice of half the lemon 'or maybe a little bit more if you like things tart'; we count 1/2 lemon.",
+      "t": 422.96
+    },
+    {
+      "group": "Everything bagel crackers",
+      "ingredient": "flour-all-purpose",
+      "text": "150 g all-purpose flour",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of allpurpose flour",
+      "t": 449.84
+    },
+    {
+      "group": "Everything bagel crackers",
+      "ingredient": "whole-wheat-flour",
+      "text": "150 g whole wheat flour",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of whole wheat flour",
+      "t": 451.84
+    },
+    {
+      "group": "Everything bagel crackers",
+      "ingredient": "kosher-salt",
+      "text": "6 g kosher salt",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "6 G of salt",
+      "amount_note": "Amount from the video; the card specifies kosher salt.",
+      "t": 454.039
+    },
+    {
+      "group": "Everything bagel crackers",
+      "ingredient": "baking-soda",
+      "text": "4 g baking soda",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "4 G of baking soda",
+      "t": 454.039
+    },
+    {
+      "group": "Everything bagel crackers",
+      "ingredient": "everything-bagel-seasoning",
+      "text": "50 g everything bagel seasoning",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of everything bagel seed mix",
+      "t": 454.039
+    },
+    {
+      "group": "Everything bagel crackers",
+      "ingredient": "olive-oil",
+      "text": "20 g olive oil",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of olive oil",
+      "t": 459.12
+    },
+    {
+      "group": "Everything bagel crackers",
+      "ingredient": "water",
+      "text": "150 g room-temperature water",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of room temperature water",
+      "t": 462.8
+    }
+  ],
+  "steps": [
+    {
+      "t": 393,
+      "text": "Put the smoked salmon, shallot, capers, dill, salt, sour cream, mayonnaise and cream cheese in a food processor. Zest in a whole lemon and add the juice of half of it."
+    },
+    {
+      "t": 428,
+      "text": "Pulse 10-12 times, just until combined and still chunky; over-processing makes it loose and watery."
+    },
+    {
+      "t": 447,
+      "text": "For the crackers, pulse the all-purpose and whole wheat flours, salt, baking soda, everything bagel seasoning and olive oil in a food processor, drizzling in the water until a dough forms (or stir it together in a bowl)."
+    },
+    {
+      "t": 470,
+      "text": "Turn the dough out, knead it just 3-4 times and cut it into 4 pieces."
+    },
+    {
+      "t": 485,
+      "text": "Roll each piece through a pasta roller, folding and re-rolling, down to setting 4 (or roll with a pin until about five sheets of paper thick)."
+    },
+    {
+      "t": 518,
+      "text": "Lay the sheets on parchment-lined trays, cut them into long rectangles and bake at 350°F for 20-25 minutes, until golden and fully crisp. Serve with the dip."
+    }
+  ]
+}

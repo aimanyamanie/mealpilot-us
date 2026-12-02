@@ -1,0 +1,264 @@
+{
+  "slug": "smoked-bbq-chicken-wings-brian-lagerstrom",
+  "market": "US",
+  "title": "Smoked and Grilled BBQ Wings with Onion BBQ Sauce",
+  "summary": "Dry-rubbed wings smoked over apple wood on a gas grill, charred over high heat, then tossed in a tangy homemade onion and molasses BBQ sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/wRGV6NlmRLg.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 50,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Ways to Make the Best Chicken Wings of Your Life' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe for the same video (same title): https://www.brianlagerstrom.com/recipes/fried-chicken-wings-3-ways (one page for all three styles; it gives no servings and no prep or cook times). Style 3 of 3 (smoked, then grilled BBQ wings). Wings: he starts each of the three styles with 4 lb of whole wings (about 12 wings; card: 1.8 kg), cut into 24 drumettes and flats; the tips are cut off and saved for stock, so they are not eaten. Entered as bought, bone-in, tips included, at 4 lb (house rule 12); the lead converts it to edible weight. Servings: not stated in the video or on the card; we estimate 4 servings of about 1 lb as bought (6 pieces) each. Times are our estimates: prep 15 min (rub, grill setup, sauce); cook 50 min (two 20-25 minute rounds of smoking, about 45 minutes, then 5-6 minutes over high heat). Not in the times: the 15-minute cure in the fridge after rubbing, and soaking the wood chips (card: at least 30 minutes). Dry rub: all amounts stated in the video and on the card; it stays on the wings and counts in full. Onion BBQ sauce: all amounts stated in the video and on the card (the card's '30g (2 1/4tsp)' Worcestershire volume looks like a typo; grams are used). It is simmered about 15 minutes and reduced by about half; the wings are sauced 'liberally' with no share stated, so 50% of each ingredient is counted at its raw weight (house rule 10). Molasses is first-named; brown sugar is the alternative and is excluded (house rule 9). No frying oil: the wings are smoked and grilled without added fat; fat rendered out on the grill is not modelled. Soaked apple wood chips are equipment, not an ingredient. He suggests potato salad and grilled corn on the side; not included.",
+  "ingredients": [
+    {
+      "group": "Wings",
+      "ingredient": "chicken-wing",
+      "text": "4 lb whole chicken wings (about 12), cut into drumettes and flats, tips removed",
+      "quantity": 1125,
+      "unit": "g",
+      "basis": "stated",
+      "preparation": "split at the joints; tips saved for stock",
+      "evidence": "for this recipe and the other two in ... four pounds of whole wings",
+      "amount_note": "As bought, bone-in: 4 lb of whole wings (card: 1.8 kg), stated once for all three styles. The tips are cut off and not eaten; not subtracted here. As bought: 4 lb = 1814 g. Counted 1125 g after 38% bone and connective tissue, USDA SR28 refuse for NDB 05100 (tips included in the as-bought weight).",
+      "t": 19.92
+    },
+    {
+      "group": "Dry rub",
+      "ingredient": "salt",
+      "text": "20 g (4 tsp) salt",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 grams of salt",
+      "t": 509.16
+    },
+    {
+      "group": "Dry rub",
+      "ingredient": "black-pepper",
+      "text": "3 g (1 tsp) black pepper",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 grams of black pepper",
+      "t": 509.16
+    },
+    {
+      "group": "Dry rub",
+      "ingredient": "onion-powder",
+      "text": "3 g (1 tsp) onion powder",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three grams of onion powder",
+      "t": 511.62
+    },
+    {
+      "group": "Dry rub",
+      "ingredient": "garlic-powder",
+      "text": "3 g garlic powder",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 grams of garlic powder",
+      "t": 513.12
+    },
+    {
+      "group": "Dry rub",
+      "ingredient": "chili-powder",
+      "text": "5 g chili powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 grams of chili powder",
+      "t": 513.12
+    },
+    {
+      "group": "Onion BBQ sauce (tossed)",
+      "ingredient": "ketchup",
+      "text": "250 g (1 cup) ketchup",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "250 grams of ketchup",
+      "amount_source": "our_estimate",
+      "amount_note": "250 g stated (full batch); 50% counted: he sauces the wings 'liberally' and neither source says how much is used (house rule 10, tossed sauce default).",
+      "t": 573.959
+    },
+    {
+      "group": "Onion BBQ sauce (tossed)",
+      "ingredient": "hot-sauce",
+      "text": "25 g hot sauce",
+      "quantity": 12.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 grams of hot sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (full batch); 50% counted: he sauces the wings 'liberally' and neither source says how much is used (house rule 10, tossed sauce default).",
+      "t": 575.82
+    },
+    {
+      "group": "Onion BBQ sauce (tossed)",
+      "ingredient": "molasses",
+      "text": "100 g (1/3 cup) molasses (or brown sugar)",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "100 grams of molasses",
+      "amount_source": "our_estimate",
+      "amount_note": "100 g stated (full batch); 50% counted: he sauces the wings 'liberally' and neither source says how much is used (house rule 10, tossed sauce default).",
+      "t": 575.82
+    },
+    {
+      "group": "Onion BBQ sauce (tossed)",
+      "ingredient": "brown-sugar",
+      "text": "Brown sugar, instead of the molasses",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "molasses or brown sugar",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 578.22
+    },
+    {
+      "group": "Onion BBQ sauce (tossed)",
+      "ingredient": "worcestershire-sauce",
+      "text": "30 g Worcestershire sauce",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "30 grams of Forge",
+      "amount_source": "our_estimate",
+      "amount_note": "30 g stated (full batch); 50% counted: he sauces the wings 'liberally' and neither source says how much is used (house rule 10, tossed sauce default).",
+      "t": 578.22
+    },
+    {
+      "group": "Onion BBQ sauce (tossed)",
+      "ingredient": "apple-cider-vinegar",
+      "text": "25 g cider vinegar",
+      "quantity": 12.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 grams of cider vinegar",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (full batch); 50% counted: he sauces the wings 'liberally' and neither source says how much is used (house rule 10, tossed sauce default).",
+      "t": 580.5
+    },
+    {
+      "group": "Onion BBQ sauce (tossed)",
+      "ingredient": "mustard-yellow",
+      "text": "25 g yellow mustard",
+      "quantity": 12.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 grams of yellow mustard",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (full batch); 50% counted: he sauces the wings 'liberally' and neither source says how much is used (house rule 10, tossed sauce default).",
+      "t": 582.72
+    },
+    {
+      "group": "Onion BBQ sauce (tossed)",
+      "ingredient": "garlic",
+      "text": "20 g garlic (4-5 cloves), minced",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 grams of minced garlic",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g stated (full batch); 50% counted: he sauces the wings 'liberally' and neither source says how much is used (house rule 10, tossed sauce default).",
+      "preparation": "minced",
+      "t": 582.72
+    },
+    {
+      "group": "Onion BBQ sauce (tossed)",
+      "ingredient": "onion-red",
+      "text": "100 g red onion (about 1/2), grated",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "100 grams of grated Red Onion",
+      "amount_source": "our_estimate",
+      "amount_note": "100 g stated (full batch); 50% counted: he sauces the wings 'liberally' and neither source says how much is used (house rule 10, tossed sauce default).",
+      "preparation": "grated",
+      "t": 585.06
+    },
+    {
+      "group": "Onion BBQ sauce (tossed)",
+      "ingredient": "chili-flakes",
+      "text": "2 g (1 heaping tsp) chili flakes",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 grams of chili flakes",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated (full batch); 50% counted: he sauces the wings 'liberally' and neither source says how much is used (house rule 10, tossed sauce default).",
+      "t": 587.82
+    },
+    {
+      "group": "Onion BBQ sauce (tossed)",
+      "ingredient": "chili-powder",
+      "text": "5 g chili powder",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 grams of chili powder",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated (full batch); 50% counted: he sauces the wings 'liberally' and neither source says how much is used (house rule 10, tossed sauce default).",
+      "t": 587.82
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "Cut each whole wing through both joints into a drumette and a flat; save the tips for stock."
+    },
+    {
+      "t": 503,
+      "text": "Toss the wings with the salt, pepper, onion powder, garlic powder and chili powder, then refrigerate 15 minutes."
+    },
+    {
+      "t": 522,
+      "text": "Turn a three-burner gas grill into a smoker: lift off one grate, set a smoker box of soaked apple wood chips over that burner on high, and leave the other burners off."
+    },
+    {
+      "t": 552,
+      "text": "When the chips smoke, spread the wings on the unlit side, close the lid and smoke 20-25 minutes at about 250-300°F."
+    },
+    {
+      "t": 571,
+      "text": "Meanwhile, simmer all the BBQ sauce ingredients over low heat for about 15 minutes, stirring constantly, until the onion and garlic are soft and the sauce has reduced by about half and turned sticky."
+    },
+    {
+      "t": 623,
+      "text": "Refill the box with chips, flip the wings and smoke 20-25 minutes more, until nearly cooked through and honey-colored."
+    },
+    {
+      "t": 637,
+      "text": "Take the wings off, turn every burner to high, and once the grill is very hot, grill the wings with the lid closed for 5-6 minutes to char and crisp the skin."
+    },
+    {
+      "t": 668,
+      "text": "Toss the hot wings with plenty of the onion BBQ sauce and serve."
+    }
+  ]
+}

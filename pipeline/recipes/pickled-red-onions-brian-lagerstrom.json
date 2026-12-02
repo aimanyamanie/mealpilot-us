@@ -1,0 +1,107 @@
+{
+  "slug": "pickled-red-onions-brian-lagerstrom",
+  "market": "US",
+  "title": "Quick Pickled Red Onions",
+  "summary": "Thinly sliced red onion dropped into a boiling sweet-sour brine of equal parts water and white vinegar with sugar and salt, then left to cool until pink and crunchy.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/dH0WAYgWAOE.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 5,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How I Cook 20 CRAVEABLE Meals in 1 HOUR' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/craveable-meals ('20 Craveable Meals, 1 Hour': 20 meals from one prep session; prep 30 min, cook 45 min; the card's note calls it 'more of a method than a recipe' and its ingredient list a shopping list). This file is the pickled red onion component from the prep session; the card gives the brine in grams (200 g water, 200 g white distilled vinegar, 40 g sugar, 4 g kosher salt) and 'red onions, thinly sliced' without a count; the video uses one red onion, sliced into 1/4 inch strips. Brine share: most of the brine stays in the jar. There is no house rule for pickling brine (poured-off marinades are excluded under rule 3, but quick-pickled onions take up brine). We count 25% of the water, vinegar, sugar and salt as taken up by the onion: our estimate from the onion's water (about 134 g in a 150 g onion) against the roughly 534 g of total water once the slices equilibrate in the fridge. Servings: one onion makes about 8 topping portions of 15-20 g (our estimate; component, house rule 14). Times: our estimate (slicing about 5 minutes, bringing the brine to a boil about 5 minutes); the onions then cool in the brine for about 1 hour (not counted).",
+  "ingredients": [
+    {
+      "group": "Pickled onions",
+      "ingredient": "onion-red",
+      "text": "1 red onion, sliced into 1/4 inch strips",
+      "quantity": 1,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "one red onion",
+      "preparation": "sliced 1/4 inch thick",
+      "t": 140.04
+    },
+    {
+      "group": "Brine",
+      "ingredient": "water",
+      "text": "200 g water (25% counted)",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "200 g of water with 200 g of white distilled vinegar",
+      "amount_source": "our_estimate",
+      "amount_note": "200 g stated; 25% counted as the share the onions take up (see notes).",
+      "t": 195.239
+    },
+    {
+      "group": "Brine",
+      "ingredient": "white-vinegar",
+      "text": "200 g white distilled vinegar (25% counted)",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "200 g of water with 200 g of white distilled vinegar",
+      "amount_source": "our_estimate",
+      "amount_note": "200 g stated; 25% counted as the share the onions take up (see notes).",
+      "t": 195.239
+    },
+    {
+      "group": "Brine",
+      "ingredient": "sugar",
+      "text": "40 g sugar (25% counted)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "40 g of sugar and 4 G of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "40 g stated; 25% counted as the share the onions take up (see notes).",
+      "t": 197.64
+    },
+    {
+      "group": "Brine",
+      "ingredient": "kosher-salt",
+      "text": "4 g kosher salt (25% counted)",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "40 g of sugar and 4 G of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "4 g stated; 25% counted as the share the onions take up (see notes).",
+      "t": 197.64
+    }
+  ],
+  "steps": [
+    {
+      "t": 140,
+      "text": "Slice the red onion into 1/4 inch strips."
+    },
+    {
+      "t": 193,
+      "text": "In a small pot combine the water, vinegar, sugar and salt and bring to a boil."
+    },
+    {
+      "t": 205,
+      "text": "Add the onions, push them under the brine and take the pot off the heat."
+    },
+    {
+      "t": 211,
+      "text": "Let the onions cool in the brine for about an hour, until pink, then refrigerate them in the liquid."
+    }
+  ]
+}

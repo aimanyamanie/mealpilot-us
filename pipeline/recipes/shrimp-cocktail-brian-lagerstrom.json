@@ -1,0 +1,226 @@
+{
+  "slug": "shrimp-cocktail-brian-lagerstrom",
+  "market": "US",
+  "title": "Poached Shrimp Cocktail with Horseradish Cocktail Sauce",
+  "summary": "Large easy-peel shrimp gently poached in a lemon, garlic and bay-scented brine, chilled on ice and served with a peppery, horseradish-heavy cocktail sauce made from chili sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/S9xoWiVhyb8.json"
+  },
+  "cuisine": "American",
+  "course": "snack",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 9,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Epic Last Minute Party Appetizers' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video shows five appetizers; each has its own file. This is the second, the shrimp cocktail. Written recipe: https://brianlagerstrom.com/recipes/shrimp-cocktail/ (serves 6; prep 20 min, cook 9 min). Servings: 6, from the card. Shrimp: 2 lb of U8-12 easy-peel raw shrimp in the video (the card says 1 kg; the transcript wins). Easy-peel shrimp are sold shell-on (headless, shell split and deveined) and are served with the tail segment left on, so the 2 lb is entered as bought, in the shell (house rule 20), for the lead to convert. For 26-30 count shrimp he poaches 2 1/2 minutes instead of 4. Poaching liquid: 3,000 g water with two squeezed lemon halves dropped in, two halved heads of garlic, salt, 75 g sugar and two bay leaves; it is drained off, so none of it is counted. Its salt is '15 G' in the captions but 150 g kosher salt on the card; it does not affect the counts. Cocktail sauce (judgment call, flagged): he serves it in a dish for dunking the shrimp, so under house rule 1 it is excluded as a sauce served on the side, even though it is a defining part of shrimp cocktail. All its amounts are stated: 350 g (one jar) Heinz chili sauce (ketchup is his alternative), the zest and juice of 1 lemon, 50 g prepared horseradish, 10 g hot sauce (Frank's per the card) and at least 40 cranks of black pepper. If the lead prefers to count it, a 50% share (house rule 10 default) or the full batch spread over 6 servings would be the options. Lemon wedges and crushed ice for serving are not counted.",
+  "ingredients": [
+    {
+      "group": "Shrimp",
+      "ingredient": "shrimp-shell-on",
+      "text": "2 lb U8-12 easy-peel raw shrimp, shell on",
+      "quantity": 771,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 lbs of these easy peel shrimps",
+      "preparation": "poached, chilled, peeled leaving the tail segment",
+      "amount_note": "In the shell (easy-peel, headless, shell-on), as bought; the lead converts to edible weight. The card says 1 kg; the transcript's 2 lb wins. As bought: 2 lb = 907 g. Counted 771 g as peeled meat: 85% of the shell-on weight (our estimate of peeled yield).",
+      "t": 213.36
+    },
+    {
+      "group": "Poaching liquid",
+      "ingredient": "water",
+      "text": "3,000 g water",
+      "quantity": 3000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3,000 G of water",
+      "in_nutrition": false,
+      "excluded_reason": "poaching liquid, drained",
+      "t": 181.159
+    },
+    {
+      "group": "Poaching liquid",
+      "ingredient": "lemon-juice",
+      "text": "2 lemons, halved, squeezed in and dropped in",
+      "quantity": 2,
+      "unit": "lemon",
+      "basis": "stated",
+      "evidence": "squeeze two haved lemons",
+      "in_nutrition": false,
+      "excluded_reason": "poaching liquid, drained",
+      "t": 181.159
+    },
+    {
+      "group": "Poaching liquid",
+      "ingredient": "garlic",
+      "text": "2 heads garlic, halved",
+      "quantity": 2,
+      "unit": "head",
+      "basis": "stated",
+      "evidence": "two haved heads of garlic",
+      "in_nutrition": false,
+      "excluded_reason": "poaching liquid, drained",
+      "t": 183.799
+    },
+    {
+      "group": "Poaching liquid",
+      "ingredient": "kosher-salt",
+      "text": "15 g salt (captions; the card says 150 g kosher salt)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of salt",
+      "in_nutrition": false,
+      "excluded_reason": "poaching liquid, drained",
+      "t": 186.12
+    },
+    {
+      "group": "Poaching liquid",
+      "ingredient": "sugar",
+      "text": "75 g sugar",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of sugar",
+      "in_nutrition": false,
+      "excluded_reason": "poaching liquid, drained",
+      "t": 186.12
+    },
+    {
+      "group": "Poaching liquid",
+      "ingredient": "bay-leaf",
+      "text": "2 bay leaves",
+      "quantity": 2,
+      "unit": null,
+      "basis": "stated",
+      "evidence": "two bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "poaching liquid, drained",
+      "t": 192.92
+    },
+    {
+      "group": "Cocktail sauce",
+      "ingredient": "chili-sauce",
+      "text": "350 g (one jar) Heinz chili sauce",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 G or one whole jar of Hines chili sauce",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 230.439
+    },
+    {
+      "group": "Cocktail sauce",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 1 lemon",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "zest of one",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "amount_source": "our_estimate",
+      "amount_note": "Zest of one whole lemon; no weight given. 3 g is our estimate.",
+      "t": 250.519
+    },
+    {
+      "group": "Cocktail sauce",
+      "ingredient": "lemon-juice",
+      "text": "Juice of that lemon",
+      "quantity": 1,
+      "unit": "lemon",
+      "basis": "stated",
+      "evidence": "juice that whole lemon",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 252.879
+    },
+    {
+      "group": "Cocktail sauce",
+      "ingredient": "horseradish-prepared",
+      "text": "50 g prepared horseradish",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of prepared horseradish",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 256.04
+    },
+    {
+      "group": "Cocktail sauce",
+      "ingredient": "hot-sauce",
+      "text": "10 g hot sauce (Frank's)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of your favorite hot sauce",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 258.359
+    },
+    {
+      "group": "Cocktail sauce",
+      "ingredient": "black-pepper",
+      "text": "At least 40 cranks of black pepper",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "40 cranks of black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "amount_source": "our_estimate",
+      "amount_note": "About 40 grinds; roughly 1 g is our estimate.",
+      "t": 263.199
+    },
+    {
+      "group": "To serve",
+      "ingredient": "lemon-juice",
+      "text": "Lemon wedges, for serving",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lemon wedges",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 306.16
+    }
+  ],
+  "steps": [
+    {
+      "t": 181,
+      "text": "In a large pot combine the water, the juice of two halved lemons plus the squeezed halves, the halved garlic heads, salt, sugar and bay leaves. Bring to a boil and simmer 5 minutes."
+    },
+    {
+      "t": 213,
+      "text": "Add the shrimp, turn off the heat right away and let them poach 4 minutes (2 1/2 minutes for 26-30 count shrimp), until about 90% cooked."
+    },
+    {
+      "t": 230,
+      "text": "Meanwhile, stir together the chili sauce, the zest and juice of a lemon, horseradish, hot sauce and plenty of freshly ground black pepper."
+    },
+    {
+      "t": 274,
+      "text": "Fill the pot with as much ice as it will hold so the shrimp cool fast and finish cooking."
+    },
+    {
+      "t": 287,
+      "text": "Peel the shrimp, leaving the last shell segment and tail on as a handle, and serve on crushed ice with lemon wedges and the cocktail sauce for dipping."
+    }
+  ]
+}

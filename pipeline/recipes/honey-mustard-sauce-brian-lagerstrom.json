@@ -1,0 +1,93 @@
+{
+  "slug": "honey-mustard-sauce-brian-lagerstrom",
+  "market": "US",
+  "title": "Four-Ingredient Honey Mustard Dipping Sauce",
+  "summary": "A quick, creamy honey mustard of Dijon, honey and mayonnaise with a pinch of salt, stirred or blended smooth for dipping.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/oXN06_cEihc.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 9,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 0,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Grown Up Chicken Nuggets' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/grown-up-chicken-nuggets/ (the nugget recipe card, which lists the three dipping sauces; no servings or times for the sauces). Shown as a dipping sauce for the Grown-Up Chicken Nuggets (grown-up-chicken-nuggets-brian-lagerstrom), where it is served on the side and not counted. Servings: the batch is about 277 g (about 1 cup); 9 servings of 2 tablespoons (about 30 g) is our estimate (house rule 14). Time: he says each dipping sauce takes about 5 minutes. He suggests prepared horseradish to make it stronger but does not add it (house rule 11). An immersion blender makes it creamier (optional technique).",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "dijon-mustard",
+      "text": "100 g Dijon mustard",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of deon mustard",
+      "t": 304.039
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "honey",
+      "text": "75 g honey (about a 4-second squeeze)",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of honey",
+      "t": 305.84
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "mayonnaise",
+      "text": "100 g mayonnaise",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of mayonnaise",
+      "t": 308.96
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "2 g kosher salt",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of salt",
+      "t": 308.96
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "horseradish-prepared",
+      "text": "Prepared horseradish, optional",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add in some prepared horseradish",
+      "optional": true,
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 324.639
+    }
+  ],
+  "steps": [
+    {
+      "t": 302,
+      "text": "Combine the Dijon mustard, honey, mayonnaise and salt."
+    },
+    {
+      "t": 312,
+      "text": "Stir until no lumps of mayonnaise remain, or blend with an immersion blender for a creamier sauce."
+    }
+  ]
+}

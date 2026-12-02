@@ -1,0 +1,289 @@
+{
+  "slug": "enchiladas-verdes-brian-lagerstrom",
+  "market": "US",
+  "title": "Restaurant-Style Chicken Enchiladas Verdes (Baked in Pairs)",
+  "summary": "Chicken thighs braised in stock, shredded and mixed with Monterey Jack and a charred tomatillo-poblano sauce, rolled in corn tortillas and baked in pairs on a sheet tray under more sauce and cheese, then topped with lettuce, thinned sour cream, queso fresco and cilantro.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/cWHdPwPMwAU.json"
+  },
+  "cuisine": "Mexican-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 35,
+  "cook_minutes": 35,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'No More Casserole Dish, Make Enchiladas THIS Way Instead' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/enchiladas-verdes/ (embeds this video; serves 8; prep 35 min, cook 35 min). The card's times are short for what the video shows (25 min braise, 20 min sauce reduction, 10-12 min bake, partly overlapping); we keep the card's figures. The 10-minute salting rest is not in the times. Servings: 8 from the card; 16 enchiladas, so two (one baked pair) per serving. Not a duplicate of rotisserie-chicken-enchiladas-brian-lagerstrom (a different written recipe: rotisserie-chicken-meals, store-bought chicken). Chicken: the video says '2 lbs or about 1 kilo' of boneless, skinless thighs; the card says 1 kg; we use the video's first-stated 2 lb (907 g). Salt for the chicken: 'generously salt' on both sides, no amount in the video or on the card; we estimate 8 g kosher salt (about 0.9% of the meat, a typical dry-brine level). It all ends up in the dish, since the braising liquid becomes the sauce. Stock: 375 g chicken stock (card: stock or water; stock is first-named and is what he uses). Tomatillos: about 700 g bought, about 625 g after husking; we count the husked 625 g. Poblanos: 'three to four large' in the video; we use the card's 375 g. The sauce (braising liquid, charred vegetables, cilantro and chicken base, reduced 30-40%) is made for this dish and used in it: 200 g goes into the filling, some is brushed on every tortilla and 'a few large spoonfuls' go over each pair. No leftover is mentioned, so the whole batch is counted (house rule 10, sauce fully used); the 200 g for the filling is part of that batch and has no line of its own. Monterey Jack: about 650 g grated in total; 300 g goes into the filling and the rest on top. On top he says 40-50 g (1/4 cup) per pair, 8 pairs = 320-400 g; the card says use the remaining cheese, so we count 650 - 300 = 350 g. Tortillas: 16 corn tortillas (card), counted at USDA's 24 g each; no size given. Crema: sour cream thinned with water; the video gives no amount, so we use the card's 100 g sour cream and 20-25 g water (midpoint 22.5 g). Queso fresco: no amount in the video; the card's 100 g, counted. Not counted: shredded lettuce and the cilantro garnish (no amount in the video or on the card; house rules 8 and 24). Spicier option (swap one poblano for about four jalapeños) and the store-bought salsa shortcut (three jars) are only mentioned, not used.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "2 lb (about 1 kg) boneless, skinless chicken thighs",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "generously salt 2 lbs or about 1 kilo's worth of boneless skinless chicken thighs",
+      "amount_note": "Video: '2 lbs or about 1 kilo'; card: 1 kg. We use the first-stated 2 lb (907 g).",
+      "t": 16.56
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, generously, on both sides",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "generously salt 2 lbs",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 8 g kosher salt for 907 g of thighs (about 0.9%) is our estimate (house rule 4).",
+      "t": 16.56
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-broth",
+      "text": "375 g (1 1/2 cups) chicken stock",
+      "quantity": 375,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "375 G of chicken stock",
+      "t": 40.76
+    },
+    {
+      "group": "Tomatillo sauce",
+      "ingredient": "onion",
+      "text": "1 white onion (about 275 g), cut in 1-inch chunks",
+      "quantity": 275,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one onion or about 275 G worth",
+      "preparation": "cut in roughly 1-inch chunks",
+      "t": 77.159
+    },
+    {
+      "group": "Tomatillo sauce",
+      "ingredient": "tomatillo",
+      "text": "About 700 g soft tomatillos (about 625 g husked), halved",
+      "quantity": 625,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "the peeled tomatillos leaving me with about 625 G worth",
+      "preparation": "husked, halved",
+      "amount_note": "Video: about 700 g bought, about 625 g after husking; we count the husked weight.",
+      "t": 107.719
+    },
+    {
+      "group": "Tomatillo sauce",
+      "ingredient": "poblano",
+      "text": "375 g poblano peppers (3-4 large), stemmed and halved",
+      "quantity": 375,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three to four large pablano Peppers",
+      "preparation": "stemmed, halved",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/enchiladas-verdes/",
+      "amount_note": "Video: 'three to four large' poblanos, no weight; card sauce line: 375 g poblano peppers (3-4).",
+      "t": 113.24
+    },
+    {
+      "group": "Tomatillo sauce",
+      "ingredient": "garlic",
+      "text": "25 g garlic cloves",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 25 G of garlic cloves",
+      "t": 122.719
+    },
+    {
+      "group": "Tomatillo sauce",
+      "ingredient": "cilantro",
+      "text": "25 g (1/2 cup) cilantro, stems and all",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of cilantro stems and all",
+      "t": 186.76
+    },
+    {
+      "group": "Tomatillo sauce",
+      "ingredient": "chicken-base-paste",
+      "text": "25 g (1 3/4 Tbsp) Better Than Bouillon chicken base",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of better than buan chicken base",
+      "t": 234.0
+    },
+    {
+      "group": "Filling",
+      "ingredient": "monterey-jack",
+      "text": "300 g Monterey Jack, grated (half the cheese)",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add 300 G of my white and melty Monterey Jack cheese",
+      "preparation": "grated on the large holes",
+      "t": 390.56
+    },
+    {
+      "group": "Filling",
+      "ingredient": "corn-tortilla",
+      "text": "16 corn tortillas, warmed",
+      "quantity": 16,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "heat 16 tortillas",
+      "preparation": "warmed through in a nonstick pan",
+      "t": 403.16
+    },
+    {
+      "group": "Topping",
+      "ingredient": "monterey-jack",
+      "text": "Remaining Monterey Jack (about 350 g; 40-50 g per pair)",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 to 50 g or 1/4 cup",
+      "preparation": "grated",
+      "amount_note": "About 650 g grated in total (video), 300 g into the filling, so 350 g on top; consistent with 40-50 g x 8 pairs = 320-400 g. The card also says to top with the remaining cheese.",
+      "t": 467.479
+    },
+    {
+      "group": "To serve",
+      "ingredient": "lettuce-romaine",
+      "text": "Shredded little gem or romaine lettuce",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "fresh crunchy lettuce",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 521.399
+    },
+    {
+      "group": "To serve",
+      "ingredient": "sour-cream",
+      "text": "100 g sour cream, thinned into crema",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "sour cream mixed with a little bit of water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/enchiladas-verdes/",
+      "amount_note": "Video: 'a generous Ziggy of Crema', no amount; card: 100 g sour cream mixed with 20-25 g water.",
+      "t": 527.6
+    },
+    {
+      "group": "To serve",
+      "ingredient": "water",
+      "text": "20-25 g water, to thin the sour cream",
+      "quantity": 22.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "sour cream mixed with a little bit of water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/enchiladas-verdes/",
+      "amount_note": "Video: 'a little bit of water'; card: 20-25 g, midpoint 22.5 g used.",
+      "t": 527.6
+    },
+    {
+      "group": "To serve",
+      "ingredient": "queso-fresco",
+      "text": "100 g queso fresco, finely grated or crumbled",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "salty crumbly queso fresco",
+      "preparation": "grated on the smallest holes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/enchiladas-verdes/",
+      "amount_note": "Video: no amount; card: 100 g queso fresco, crumbled.",
+      "t": 532.48
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cilantro",
+      "text": "Fresh cilantro, for garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "one last hit of freshness with some cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 535.44
+    }
+  ],
+  "steps": [
+    {
+      "t": 16,
+      "text": "Salt the chicken thighs well on both sides and let them sit about 10 minutes."
+    },
+    {
+      "t": 36,
+      "text": "Bring the chicken stock to heat in a 3-4 quart saucepan over medium-high, add the thighs, push them down into the liquid as far as they go, cover, turn the heat to low and braise about 25 minutes until shreddable but not falling apart. (Breasts: cook only to 155°F.)"
+    },
+    {
+      "t": 77,
+      "text": "Meanwhile cut the onion into 1-inch chunks, husk and halve the tomatillos, and stem and halve the poblanos."
+    },
+    {
+      "t": 120,
+      "text": "Spread the onion, tomatillos, poblanos and garlic on a parchment-lined sheet tray and broil on high (or roast at the oven's hottest setting) about 15 minutes, until charred at the edges."
+    },
+    {
+      "t": 156,
+      "text": "Tip the charred vegetables into a blender with the cilantro and blend on high until mostly smooth."
+    },
+    {
+      "t": 205,
+      "text": "Lift the chicken into a bowl. Return the braising liquid to the heat, add the blended sauce and the chicken base, and simmer about 20 minutes until reduced by about a third and the vegetables are fully soft."
+    },
+    {
+      "t": 248,
+      "text": "While it reduces, shred the chicken into chunky strands about 1/4-1/2 inch wide and 2-3 inches long, grate the Monterey Jack on the large holes, and grate the queso fresco finely."
+    },
+    {
+      "t": 365,
+      "text": "Taste the sauce and adjust the salt if needed."
+    },
+    {
+      "t": 386,
+      "text": "Mix the shredded chicken with 300 g of the Monterey Jack and 200 g of the sauce."
+    },
+    {
+      "t": 403,
+      "text": "Warm the tortillas in a nonstick pan over medium heat until fully pliable."
+    },
+    {
+      "t": 415,
+      "text": "Brush each tortilla lightly with sauce on both sides, add about 65 g of filling, roll tightly and set seam-side down on a parchment-lined sheet tray in pairs."
+    },
+    {
+      "t": 452,
+      "text": "Spoon a few large spoonfuls of sauce over each pair, leaving some tortilla showing, and top each pair with 40-50 g of the remaining Monterey Jack."
+    },
+    {
+      "t": 471,
+      "text": "Bake at 450°F for 10-12 minutes, until the cheese is melted and starting to brown."
+    },
+    {
+      "t": 519,
+      "text": "Stir the sour cream with the water until smooth. Serve each pair topped with shredded lettuce, a zigzag of the thinned sour cream, queso fresco and cilantro."
+    }
+  ]
+}

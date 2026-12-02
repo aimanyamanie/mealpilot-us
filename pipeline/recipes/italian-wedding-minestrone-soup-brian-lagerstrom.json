@@ -1,0 +1,245 @@
+{
+  "slug": "italian-wedding-minestrone-soup-brian-lagerstrom",
+  "market": "US",
+  "title": "Italian Wedding-Minestrone Soup with Sausage Meatballs",
+  "summary": "A hearty mash-up of Italian wedding soup and minestrone: marble-sized hot Italian sausage meatballs, elbow macaroni, carrots, kale and white beans simmered in a bouillon-boosted chicken broth.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Y9cDASIzN00.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Cheap and Healthy Dinners in 30 Mins or Less!' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Third of three dinners in the video (the keema curry is already in the catalogue as keema-curry-brian-lagerstrom; the noodles are pad-woon-sen-brian-lagerstrom). Written recipe: https://brianlagerstrom.com/recipes/italian-wedding-amp-minestrone-mashup-soup/ (6 servings; prep 20 min, cook 20 min). Servings: 4, from the video, which sets every dish to yield four portions and prices the soup at $11.75, '$2.93 per portion' (11.75 / 4); he serves 3-4 large ladles per bowl. The card says 6; the transcript wins. Times are the card's. Stock: the video says '2,000 to 2,200 g' of store-bought chicken stock (the caption reads '2,00'), adding that water would also work; we count the midpoint, 2,100 g of stock. The card splits the liquid into 1,400 g stock and 600 g water; the transcript wins. Kale: the video says one bunch of lacinato kale, stems removed, cut into 1-inch pieces; the card gives 75 g for the bunch, which we use (a stemmed bunch can weigh more). Sausage: two links of hot Italian pork sausage, rolled into 25-30 marble-sized balls of about 10 g; the card gives 225 g. The ingredient record is mild Italian pork sausage (proxy for hot); he says chicken sausage also works (not counted). White beans: two cans, semi-drained (the liquid on top poured off, the rest kept); the card gives 850 g, which we use. Salt (house rule 4, our estimates): a strong pinch on the vegetables, 2 g; a touch more at the end, 0.5 g (the bouillon is already salty). Not counted: the 'very generous squiggle' of olive oil for sweating the vegetables, which has no amount in the video or on the card (house rule 24), and the garnishes of grated Parmesan, cracked black pepper and finishing olive oil, which have no amounts.",
+  "ingredients": [
+    {
+      "group": "Soup",
+      "ingredient": "onion",
+      "text": "1 large white onion (about 250 g), small dice",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one large white onion ... about 250 g",
+      "preparation": "small dice",
+      "t": 653.639
+    },
+    {
+      "group": "Soup",
+      "ingredient": "carrot",
+      "text": "4-5 medium carrots (250 g), peeled, medium dice",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "four to five medium carrots ... I need 250 g",
+      "preparation": "peeled, medium dice",
+      "t": 660.079
+    },
+    {
+      "group": "Soup",
+      "ingredient": "kale",
+      "text": "1 bunch lacinato kale (75 g), stems removed, cut in 1-inch pieces",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "bunch of lado kale",
+      "preparation": "stems removed, cut into 1-inch squares",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/italian-wedding-amp-minestrone-mashup-soup/",
+      "amount_note": "Video: one bunch of lacinato kale, no weight; card: 75 g kale (1 bunch).",
+      "t": 669.72
+    },
+    {
+      "group": "Soup",
+      "ingredient": "garlic",
+      "text": "20 g garlic (5-6 cloves), pressed",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 more gam of garlic",
+      "preparation": "pressed",
+      "t": 688.48
+    },
+    {
+      "group": "Soup",
+      "ingredient": "italian-sausage",
+      "text": "2 links hot Italian pork sausage (225 g), rolled into 25-30 small balls",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two links of hot italian sausage",
+      "preparation": "casings removed, rolled into marble-sized balls of about 10 g",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/italian-wedding-amp-minestrone-mashup-soup/",
+      "amount_note": "Video: two links of hot Italian sausage; card: 225 g hot Italian sausage (25-30 balls).",
+      "t": 694.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "olive-oil",
+      "text": "A very generous squiggle of olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "very generous squiggle of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 736.399
+    },
+    {
+      "group": "Soup",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the vegetables",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt to help draw",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a strong pinch'). 2 g kosher salt on about 520 g of vegetables is our estimate (house rule 4).",
+      "t": 740.959
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-base-paste",
+      "text": "75 g Better Than Bouillon chicken base",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 G of better than buan chicken",
+      "t": 751.48
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-broth",
+      "text": "2,000-2,200 g store-bought chicken stock (or water)",
+      "quantity": 2100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2,00 to 2200 G of store-bought chicken stock",
+      "amount_note": "Video: '2,000 to 2,200 g' (caption '2,00'); midpoint 2,100 g. Card: 1,400 g stock + 600 g water; the transcript wins.",
+      "t": 759.8
+    },
+    {
+      "group": "Soup",
+      "ingredient": "pasta-dry",
+      "text": "100 g elbow macaroni",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 G of elbow macaroni",
+      "t": 771.279
+    },
+    {
+      "group": "Soup",
+      "ingredient": "white-beans-canned",
+      "text": "2 cans white beans (850 g), semi-drained",
+      "quantity": 850,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two cans of white beans",
+      "preparation": "semi-drained: liquid on top poured off, the rest kept",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/italian-wedding-amp-minestrone-mashup-soup/",
+      "amount_note": "Video: two cans of white beans, semi-drained; card: 850 g canned white beans (semi-drained).",
+      "t": 811.04
+    },
+    {
+      "group": "Soup",
+      "ingredient": "kosher-salt",
+      "text": "A touch more salt, to finish",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a touch more salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('just a touch more salt'). 0.5 g is our estimate (house rule 4).",
+      "t": 826.8
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "Grated Parmesan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "grated Parmesan cheese",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 835.16
+    },
+    {
+      "group": "To serve",
+      "ingredient": "black-pepper",
+      "text": "Cracked black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "cracked black black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 837.24
+    },
+    {
+      "group": "To serve",
+      "ingredient": "olive-oil",
+      "text": "A drizzle of fresh-tasting olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "bright fresh tasting olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 839.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 653,
+      "text": "Small-dice the onion, peel and medium-dice the carrots (about twice the size of the onion), strip the kale from its stems and cut it into 1-inch squares, and press the garlic."
+    },
+    {
+      "t": 694,
+      "text": "Squeeze the sausage out of its casings and roll it into marble-sized balls of about 10 g, 25-30 in all."
+    },
+    {
+      "t": 730,
+      "text": "Heat a large pot over medium heat, add a generous squiggle of olive oil, the onion, carrots, garlic and a strong pinch of salt, and sweat 5-6 minutes until slightly softened."
+    },
+    {
+      "t": 749,
+      "text": "Stir in the chicken base and the chicken stock and bring to a simmer."
+    },
+    {
+      "t": 768,
+      "text": "Add the macaroni, scraping the bottom so it doesn't stick, then the kale, then drop the meatballs in a few at a time across the surface so they don't clump."
+    },
+    {
+      "t": 790,
+      "text": "Simmer 5-6 minutes, until the pasta is tender and the meatballs are cooked through."
+    },
+    {
+      "t": 809,
+      "text": "Add the semi-drained white beans, then taste and add a touch more salt if needed."
+    },
+    {
+      "t": 830,
+      "text": "Ladle 3-4 large ladles into each bowl and finish with grated Parmesan, cracked black pepper and a drizzle of olive oil."
+    }
+  ]
+}

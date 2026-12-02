@@ -1,0 +1,146 @@
+{
+  "slug": "poppy-seed-dressing-brian-lagerstrom",
+  "market": "US",
+  "title": "Sweet-Tangy Poppy Seed Dressing",
+  "summary": "A sweet and tangy blended vinaigrette of champagne and white vinegars, grainy mustard and a spoonful of mayonnaise, emulsified with neutral oil and finished with poppy seeds.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Xv5xbJLw--Q.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 14,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Never Buy Salad Dressing Again (Make These Instead)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://www.brianlagerstrom.com/recipes/classic-salad-dressings ('Classic Salad Dressings', six dressings on one page; no servings or times). On 2026-12-01 a direct download of that address returned 'Page not found', but WebFetch returned the recipe text the same day (probably a cached copy); amounts taken from it are marked creator_recipe. The card says vinaigrettes keep about 2 weeks in the fridge and creamy dressings 7-10 days. The video makes six dressings; each is its own component file. Servings (house rule 14, our estimate): the batch weighs about 429 g; at about 2 Tbsp (30 g) per salad that is 14 servings. Times are left empty: neither the video nor the card gives any (it is a few minutes of whisking or blending). Oil: the captions garble the amount ('200 135 G'); the card gives 235 g (1 cup), which we use. He uses avocado oil as his neutral oil. Champagne vinegar has no slug; white wine vinegar is the proxy. Salt: 'salt' in both video and card (same USDA record as kosher salt, by weight). All other amounts are stated in grams in the video and match the card. The mayonnaise brings a little egg yolk, which he calls a 'hybrid' creamy vinaigrette. The salad (frisée, blue cheese or feta, apple, walnuts, fennel) is not included.",
+  "ingredients": [
+    {
+      "group": "Dressing",
+      "ingredient": "white-wine-vinegar",
+      "text": "25 g champagne vinegar",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of champagne vinegar",
+      "amount_note": "Proxy: white wine vinegar stands in for champagne vinegar (no slug of its own).",
+      "t": 370.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "white-vinegar",
+      "text": "55 g white distilled vinegar",
+      "quantity": 55,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "55 g of white distilled vinegar",
+      "t": 372.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "mustard-whole-grain",
+      "text": "40 g grainy mustard",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 g of grainy mustard",
+      "t": 374.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "mayonnaise",
+      "text": "15 g mayonnaise",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of mayonnaise",
+      "t": 377.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "sugar",
+      "text": "40 g sugar",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 g of sugar",
+      "t": 377.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "salt",
+      "text": "3 g salt",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of salt",
+      "t": 377.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "black-pepper",
+      "text": "1 g black pepper",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 g of black pepper",
+      "t": 379.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "avocado-oil",
+      "text": "235 g neutral oil",
+      "quantity": 235,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 135 g of neutral oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/classic-salad-dressings",
+      "amount_note": "The captions read '200 135 G' (garbled). Card poppy seed line: 235 g (1 cup) neutral oil, which we use. He uses avocado oil as his neutral oil ('canola or sunflower would also work'), so avocado-oil.",
+      "t": 388.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "poppy-seeds",
+      "text": "15 g poppy seeds",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of poppy seeds",
+      "t": 415.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 368,
+      "text": "In a tall container, combine both vinegars, the grainy mustard, mayonnaise, sugar, salt and black pepper."
+    },
+    {
+      "t": 382,
+      "text": "Blend with an immersion blender until the mustard is broken down and everything is smooth."
+    },
+    {
+      "t": 388,
+      "text": "Keep blending while streaming in the oil."
+    },
+    {
+      "t": 415,
+      "text": "Stir in the poppy seeds by hand."
+    },
+    {
+      "t": 436,
+      "text": "Use it on bitter greens such as frisée, radicchio or Belgian endive, for example with blue cheese, shaved apple, toasted walnuts and shaved fennel."
+    }
+  ]
+}

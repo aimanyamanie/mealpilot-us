@@ -1,0 +1,185 @@
+{
+  "slug": "mediterranean-chicken-salad-meal-prep-brian-lagerstrom",
+  "market": "US",
+  "title": "Mediterranean Chicken Salad with Quick Balsamic Vinaigrette (Meal Prep)",
+  "summary": "A weekday lunch salad of arugula, roasted red peppers, pepperoncini, marinated olives, sheep's milk feta and pickled red onion, topped with batch-baked chicken breast and a shaken grainy-mustard balsamic vinaigrette.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/LzWb_P4lYgA.json"
+  },
+  "cuisine": "Mediterranean",
+  "course": "main",
+  "meal_slots": [
+    "lunch"
+  ],
+  "servings": 1,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": null,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How I Cook 20 Healthy Meals in 1 HOUR' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/healthy-meals-in-1-hour/ (a week of meal-prep blocks for two people; the 'Simple Mediterranean Salad' section lists the components and 4 oz (100-120 g) chicken, with no other amounts and no times). He says he eats this salad for lunch almost every weekday. Servings: 1 salad, as built in the video. Times: 5 minutes of assembly is our estimate; the chicken comes from the weekly batch (baked on parchment at 425°F for about 20-25 minutes). Only the chicken has a stated amount (about 4 oz, cooked weight; proposed cooked-breast record). Our estimates for one salad: arugula 40 g (about 2 cups), chopped roasted red peppers 40 g, pepperoncini rings 15 g, marinated olives 20 g (about 6; Kalamata record as the proxy for his mixed marinated olives), sheep's milk feta 28 g (1 oz; USDA feta), pickled red onions 15 g ('a few'; raw red onion is the proxy, the pickling liquid is not counted), salt on the chicken 0.7 g. Vinaigrette: 'a scoop of grainy mustard', 'a few tablespoons' of aged balsamic and 'a couple tablespoons' of olive oil, shaken together; we read these as 1 Tbsp, 3 Tbsp and 2 Tbsp. That is more than one lunch salad takes and he does not say how much he uses, so we count 50% (house rule 10 for a tossed dressing): 1/2 Tbsp mustard, 1 1/2 Tbsp balsamic and 1 Tbsp olive oil.",
+  "ingredients": [
+    {
+      "group": "Salad",
+      "ingredient": "arugula",
+      "text": "Arugula",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "throw down some arugula",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; 40 g (about 2 cups) for one salad is our estimate.",
+      "t": 555.24
+    },
+    {
+      "group": "Salad",
+      "ingredient": "roasted-red-peppers-jarred",
+      "text": "Chopped roasted red bell peppers",
+      "quantity": 40,
+      "unit": "g",
+      "preparation": "chopped",
+      "basis": "estimated",
+      "evidence": "chopped roasted red bell peppers",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; 40 g is our estimate.",
+      "t": 557.36
+    },
+    {
+      "group": "Salad",
+      "ingredient": "pepperoncini",
+      "text": "Pepperoncini rings",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "sliced into rings",
+      "basis": "estimated",
+      "evidence": "rings of pepper and Chen doggies",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; 15 g (about 3 peppers) is our estimate.",
+      "t": 558.959
+    },
+    {
+      "group": "Salad",
+      "ingredient": "kalamata-olives",
+      "text": "A mix of marinated olives",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a mix of marinated olives",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; 20 g (about 6 olives) is our estimate. Kalamata stands in for the mixed marinated olives.",
+      "t": 561.12
+    },
+    {
+      "group": "Salad",
+      "ingredient": "feta",
+      "text": "Crumbled sheep's milk feta",
+      "quantity": 28,
+      "unit": "g",
+      "preparation": "crumbled",
+      "basis": "estimated",
+      "evidence": "sheep's milk feta cheese",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; 1 oz (28 g) is our estimate.",
+      "t": 563.48
+    },
+    {
+      "group": "Salad",
+      "ingredient": "onion-red",
+      "text": "A few pickled red onions",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a few pickled red onions",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a few'); 15 g is our estimate. Raw red onion is the proxy for pickled red onion.",
+      "t": 565.839
+    },
+    {
+      "group": "Salad",
+      "ingredient": "chicken-breast-cooked",
+      "text": "About 4 oz oven-baked chicken breast, chopped (cooked weight)",
+      "quantity": 4,
+      "unit": "oz",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "about 4 oz of ch chicken breast",
+      "amount_note": "Cooked weight from the batch-baked breasts (card: 4 oz, 100-120 g).",
+      "t": 567.839
+    },
+    {
+      "group": "Salad",
+      "ingredient": "kosher-salt",
+      "text": "Salt, on the chicken before baking",
+      "quantity": 0.7,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "hit the top side with salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; about 0.7 g kosher salt for the roughly 5.5 oz raw breast behind 4 oz cooked, seasoned on one side; our estimate (house rule 4).",
+      "t": 81.68
+    },
+    {
+      "group": "Vinaigrette (half counted)",
+      "ingredient": "mustard-whole-grain",
+      "text": "A scoop of grainy mustard (about 1 Tbsp)",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a scoop of grainy mustard",
+      "amount_source": "our_estimate",
+      "amount_note": "'A scoop', read as 1 Tbsp; 50% counted (house rule 10, tossed dressing, share not stated) = 1/2 Tbsp.",
+      "t": 573.959
+    },
+    {
+      "group": "Vinaigrette (half counted)",
+      "ingredient": "balsamic-vinegar",
+      "text": "A few tablespoons of aged balsamic vinegar (about 3 Tbsp)",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a few tablespoons of semisweet aged balsamic",
+      "amount_source": "our_estimate",
+      "amount_note": "'A few tablespoons', read as 3 Tbsp; 50% counted (house rule 10) = 1 1/2 Tbsp.",
+      "t": 573.959
+    },
+    {
+      "group": "Vinaigrette (half counted)",
+      "ingredient": "olive-oil",
+      "text": "A couple tablespoons of olive oil (about 2 Tbsp)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a couple tablespoons of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "'A couple tablespoons', read as 2 Tbsp; 50% counted (house rule 10) = 1 Tbsp.",
+      "t": 578.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 78,
+      "text": "Batch cook: bake salted and peppered boneless, skinless chicken breasts on a parchment-lined tray at 425°F about 20-25 minutes, to 150-160°F inside. Cool and refrigerate."
+    },
+    {
+      "t": 553,
+      "text": "Put arugula in a bowl and top with chopped roasted red peppers, pepperoncini rings, marinated olives, crumbled feta and a few pickled red onions."
+    },
+    {
+      "t": 565,
+      "text": "Add about 4 oz of chopped chicken."
+    },
+    {
+      "t": 570,
+      "text": "Shake a spoonful of grainy mustard with a few tablespoons of aged balsamic and a couple tablespoons of olive oil in a jar, and dress the salad."
+    }
+  ]
+}

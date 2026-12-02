@@ -1,0 +1,169 @@
+{
+  "slug": "chili-crisp-beef-spaghetti-brian-lagerstrom",
+  "market": "US",
+  "title": "Chili Crisp Peanut Beef Spaghetti (Meal Prep)",
+  "summary": "A five-minute meal-prep bowl: prepped garlicky ground beef and blanched broccoli rabe sizzled in chili crisp, then tossed with cooked spaghetti, peanut butter, soy sauce and a splash of water into a creamy, spicy sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/dH0WAYgWAOE.json"
+  },
+  "cuisine": "Asian fusion",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 1,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": 5,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How I Cook 20 CRAVEABLE Meals in 1 HOUR' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/craveable-meals ('20 Craveable Meals, 1 Hour': 20 meals from one prep session; prep 30 min, cook 45 min; the card's note calls it 'more of a method than a recipe' and its ingredient list a shopping list). This file is the 'chili crisp beef noodles' dish built from the prepped components (one bowl). It is a different recipe from chili-crisp-peanut-noodles-brian-lagerstrom (the separate chili-crisp-noodles card with broccolini): here the beef, spaghetti and broccoli rabe are cooked ahead in the prep session. Servings: he makes one bowl; the card gives 20 meals for the whole session, not per dish, so 1 serving is our estimate. Times: he says each dish takes under 5 minutes from the prepped components; the 62-minute prep session is not included. The ground beef mix is a prep batch of 2 lb 85/15 ground beef (the card says 1 kg; the video's 2 lb wins) browned in olive oil, then cooked with one diced white onion, 4-5 pressed garlic cloves, salt and pepper. It cooks down to roughly 5 cups (our estimate: about 650 g browned undrained beef plus about 95 g onion and garlic, at about 140 g per cup), so 1 cup is about 1/5 of the batch. We list this bowl's share of the beef batch in raw terms: 1/5 of 2 lb beef (181 g), 1/5 of a medium white onion (22 g, from USDA's 110 g medium onion), about 1 clove of garlic, and 1/5 of an estimated 6 g of salt across the batch's three salt additions (1.2 g). The olive oil used to brown the beef ('a long squiggle' plus 'a touch more') and to toss the spaghetti ('a long ziggy') has no amount and is not counted (house rule 24); black pepper in the beef is not counted. Spaghetti: 'a big handful' of cooked spaghetti; our estimate is 75 g dry (about 170 g cooked, 1/12 of the 2 lb batch); pasta-water salt excluded (house rule 4). Broccoli rabe: 'some', blanched 60 seconds in the prep session; our estimate is 60 g raw. Chili crisp: 'two to three big spoons' (card: 2-3 Tbsp); midpoint 2 1/2 Tbsp counted. Peanut butter: 'a big spoonful' of unsweetened, unsalted peanut butter (card: 1 Tbsp). Soy sauce: 'a few splashes' (card: 1 Tbsp). He uses Lao Gan Ma chili crisp.",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "chili-crisp",
+      "text": "2-3 Tbsp chili crisp",
+      "quantity": 2.5,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two to three big spoons of chili crisp",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/craveable-meals",
+      "amount_note": "Video: 'two to three big spoons'; card CHILI CRISP BEEF NOODLES line: 2-3 Tbsp. Midpoint counted.",
+      "t": 831.88
+    },
+    {
+      "group": "Prepped components",
+      "ingredient": "broccoli-rabe",
+      "text": "Blanched broccoli rabe, chopped",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "chopped up broccoli Rob",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('some') or on the card; 60 g raw weight is our estimate for one bowl.",
+      "t": 841.36
+    },
+    {
+      "group": "Prepped components",
+      "ingredient": "beef-ground-85",
+      "text": "Ground beef from about 1 cup of the prepped beef mix (1/5 of 2 lb)",
+      "quantity": 181,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a big spoonful of my ground beef",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/craveable-meals",
+      "amount_note": "Card: 1 cup of ground beef mix (video: 'a big spoonful'). 1 cup is about 1/5 of the 2 lb (907 g) batch, so 181 g raw 85/15 beef; batch yield is our estimate (see notes).",
+      "t": 841.36
+    },
+    {
+      "group": "Prepped components",
+      "ingredient": "onion",
+      "text": "Diced white onion from the prepped beef mix (1/5 of one onion)",
+      "quantity": 22,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "diced white onion and minced garlic",
+      "amount_source": "our_estimate",
+      "amount_note": "1/5 of one diced white onion in the beef batch; one medium onion taken as 110 g (USDA), so 22 g.",
+      "t": 347.52
+    },
+    {
+      "group": "Prepped components",
+      "ingredient": "garlic",
+      "text": "Garlic from the prepped beef mix (about 1 clove)",
+      "quantity": 1,
+      "unit": "clove",
+      "basis": "estimated",
+      "evidence": "diced white onion and minced garlic",
+      "amount_source": "our_estimate",
+      "amount_note": "1/5 of the 4-5 garlic cloves in the beef batch, about 1 clove.",
+      "t": 347.52
+    },
+    {
+      "group": "Prepped components",
+      "ingredient": "kosher-salt",
+      "text": "Salt from the prepped beef mix",
+      "quantity": 1.2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "The beef batch gets 'some salt' and two strong pinches, about 6 g in all (our estimate, house rule 4); 1/5 of that is 1.2 g.",
+      "t": 349.52
+    },
+    {
+      "group": "Prepped components",
+      "ingredient": "pasta-dry",
+      "text": "A big handful of cooked spaghetti (about 75 g dry)",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a big handful of my noodles",
+      "amount_source": "our_estimate",
+      "amount_note": "'A big handful' of the pre-cooked spaghetti (card: 'a handful'); about 170 g cooked, entered as 75 g dry, 1/12 of the 2 lb batch (our estimate).",
+      "t": 849.6
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "water",
+      "text": "1/4 cup water",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of water",
+      "t": 855.16
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "peanut-butter-unsalted",
+      "text": "A big spoonful (1 Tbsp) unsweetened, unsalted peanut butter",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a big spoonful of unsweetened unsalted peanut butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/craveable-meals",
+      "amount_note": "Video: 'a big spoonful'; card line: 1 tbsp of peanut butter.",
+      "t": 857.0
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "soy-sauce",
+      "text": "A few splashes (1 Tbsp) soy sauce",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a few splashes of soy sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/craveable-meals",
+      "amount_note": "Video: 'a few splashes'; card line: 1 tbsp of soy sauce.",
+      "t": 859.24
+    }
+  ],
+  "steps": [
+    {
+      "t": 832,
+      "text": "Spoon the chili crisp into a large nonstick pan, add the chopped broccoli rabe and a big spoonful of the prepped ground beef, broken up well."
+    },
+    {
+      "t": 845,
+      "text": "Toss and sizzle for about a minute, then add a big handful of the cooked spaghetti and toss to coat."
+    },
+    {
+      "t": 855,
+      "text": "Add the water, the peanut butter and the soy sauce, bring to a simmer to soften the noodles, and toss with tongs until creamy."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "slug": "braised-short-ribs-brian-lagerstrom",
+  "market": "US",
+  "title": "Guinness and Onion Braised Beef Short Ribs",
+  "summary": "Bone-in short ribs seared in a hot oven, then braised low and slow in a French-onion-style liquid of deeply browned sweet onions, Guinness, beef stock, demi-glace and gelatin, chilled overnight, defatted and glazed in the reduced sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/rAQQMiQYq3Q.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 120,
+  "cook_minutes": 240,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'BETTER Braised Beef Short Ribs (w. Creamy Polenta)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/beef-short-ribs/ (serves 6; prep 2 hours, cook 4 hours). The card's times appear to include the 90-minute cool-down; not in the times: the 20-minute salt cure and the overnight chill in the fridge. Servings: 6, from the card; the video braises 12 short ribs and serves two per plate. The creamy Parmesan polenta served underneath is its own file (creamy-parmesan-polenta-brian-lagerstrom). Short ribs: '5 to 6 lb' bone-in in the video; we use the midpoint, 5.5 lb as bought, bone-in (the card's 2.5 kg is the same weight). Note for the lead: the beef-short-rib-bone-in pick note in ingredients.csv says recipes enter edible weight (less 33% bone); per house rule 20 and the batch instructions we enter the as-bought weight, so please convert. Rendered fat is skimmed twice (after chilling and before reducing); USDA's raw short rib record counts all of it, so fat is likely overstated. The alternative of 12 chunks of beef chuck (3-4 oz each) is not counted. Neutral oil rubbed on the ribs ('a little ziggy') and the 'long squiggle' of olive oil for the onions have no amounts in the video or on the card; both are excluded (rule 24 judgment call; the braise is also skimmed of fat). Salt (house rule 4, our estimates): a strong three-finger pinch on each of 12 ribs, 1.25 g each = 15 g kosher salt; a very strong pinch with the onions, 2 g. Onions: 1,000 g; he uses yellow sweet onions in the video (the card says yellow onions), so we use the sweet onion record. Garlic: '20 to 25 g' in the video; the card's 25 g settles the range. The couple of tablespoons of water used 4-5 times to deglaze the onions is not listed. Demi-glace: one 42.5 g tub (card: 42 g; the transcript wins); proposed as a new ingredient (a proxy may be needed). The substitute of 25 g beef bouillon paste is an alternative and not counted. Stout: two beers of Guinness, about 900 g, reduced in the braise, counted as cooking alcohol (house rule 17); the suggested swaps (red wine for gluten-free, a can of cola plus beef stock for alcohol-free) are alternatives with no separate amounts and are not counted. Beef stock: the captions read '1,00 g'; the card lists 1100 mL, which we use. Thyme: 'a few sprigs' in the video, 4-5 on the card; we use 4.5 sprigs, converted to about 1.5 g (our conversion). Bay leaves: 3 per the card, excluded as not eaten. The whole braising liquid is reduced by about 75% and spooned over the ribs, so it counts in full.",
+  "ingredients": [
+    {
+      "group": "Short ribs",
+      "ingredient": "beef-short-rib-bone-in",
+      "text": "5-6 lb bone-in beef short ribs (12 pieces)",
+      "quantity": 1671,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 to 6 lbs of short ribs",
+      "amount_note": "As bought, bone-in. Video: 5 to 6 lb, midpoint 5.5 lb; card: 2.5 kg (5.5 lb). As bought: 5.5 lb = 2495 g. Counted 1671 g after 33% bone (our estimate; USDA gives no short-rib bone yield).",
+      "t": 5.12
+    },
+    {
+      "group": "Short ribs",
+      "ingredient": "beef-chuck",
+      "text": "Or, without short ribs: 12 chunks of beef chuck, 3-4 oz each",
+      "quantity": 12,
+      "unit": "piece",
+      "basis": "stated",
+      "evidence": "12 3 to 4 oz chunks of beef chuck",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 18.48
+    },
+    {
+      "group": "Short ribs",
+      "ingredient": "canola-oil",
+      "text": "A little neutral oil, to coat the ribs",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little Ziggy of neutral oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 23.519
+    },
+    {
+      "group": "Short ribs",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, a strong three-finger pinch per rib",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "strong three finger pinch per piece",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card ('liberally'). 12 ribs x about 1.25 g per strong three-finger pinch = 15 g, our estimate (house rule 4).",
+      "t": 33.399
+    },
+    {
+      "group": "Braise",
+      "ingredient": "olive-oil",
+      "text": "A long squiggle of olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "long squiggle of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 85.24
+    },
+    {
+      "group": "Braise",
+      "ingredient": "onion-sweet",
+      "text": "1,000 g yellow sweet onions (3-4 large), medium diced",
+      "quantity": 1000,
+      "unit": "g",
+      "preparation": "medium diced",
+      "basis": "stated",
+      "evidence": "1,000 G of medium diced yellow onions",
+      "t": 62.719
+    },
+    {
+      "group": "Braise",
+      "ingredient": "garlic",
+      "text": "25 g garlic (6-7 large cloves), pressed",
+      "quantity": 25,
+      "unit": "g",
+      "preparation": "pressed",
+      "basis": "stated",
+      "evidence": "garlic in total I need 20 to 25 G",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/beef-short-ribs/",
+      "amount_note": "Video: 20 to 25 g; card line: 25 g garlic (6-7 cloves). The card settles the range.",
+      "t": 69.0
+    },
+    {
+      "group": "Braise",
+      "ingredient": "kosher-salt",
+      "text": "A very strong pinch of salt, with the onions",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "very strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; 2 g kosher salt for a very strong pinch is our estimate (house rule 4).",
+      "t": 87.84
+    },
+    {
+      "group": "Braise",
+      "ingredient": "worcestershire-sauce",
+      "text": "50 g Worcestershire sauce",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of worch",
+      "t": 160.519
+    },
+    {
+      "group": "Braise",
+      "ingredient": "tomato-paste",
+      "text": "50 g tomato paste",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of tomato paste",
+      "t": 166.56
+    },
+    {
+      "group": "Braise",
+      "ingredient": "demi-glace",
+      "text": "1 tub (42.5 g) store-bought demi-glace",
+      "quantity": 42.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "42 1/2 G of pre-made demi gloss",
+      "amount_note": "Video: one container, 42 1/2 g; card: 42 g. The transcript wins.",
+      "t": 172.4
+    },
+    {
+      "group": "Braise",
+      "ingredient": "beef-base-paste",
+      "text": "Or, instead of demi-glace: 25 g beef bouillon paste",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "just use 25 G",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 207.36
+    },
+    {
+      "group": "Braise",
+      "ingredient": "stout-beer",
+      "text": "About 900 g Guinness stout (two beers)",
+      "quantity": 900,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two beers worth of Guinness Stout that's about 900 G",
+      "t": 212.92
+    },
+    {
+      "group": "Braise",
+      "ingredient": "beef-broth",
+      "text": "1100 mL store-bought beef stock",
+      "quantity": 1100,
+      "unit": "ml",
+      "basis": "stated",
+      "evidence": "1,00 G of store-bought beef stock",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/beef-short-ribs/",
+      "amount_note": "The captions read '1,00 G' (garbled); card line: 1100 mL store-bought beef stock.",
+      "t": 231.879
+    },
+    {
+      "group": "Braise",
+      "ingredient": "gelatin",
+      "text": "28 g powdered gelatin (4 envelopes)",
+      "quantity": 28,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "four envelopes or 28 G of powdered gelatin",
+      "t": 236.56
+    },
+    {
+      "group": "Braise",
+      "ingredient": "thyme-fresh",
+      "text": "A few sprigs fresh thyme (4-5)",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a few sprigs of thyme",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/beef-short-ribs/",
+      "amount_note": "Video: 'a few sprigs'; card line: 4 to 5 fresh thyme sprigs; we use 4.5 sprigs and convert at about 1/3 g per sprig (USDA has no sprig weight; earlier batches used about 3 sprigs = 1 g) = 1.5 g.",
+      "t": 247.4
+    },
+    {
+      "group": "Braise",
+      "ingredient": "bay-leaf",
+      "text": "A few bay leaves (3)",
+      "quantity": 3,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "a few bay leaves",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/beef-short-ribs/",
+      "amount_note": "Video: 'a few bay leaves'; card line: 3 bay leaves.",
+      "in_nutrition": false,
+      "excluded_reason": "not eaten (bay leaves)",
+      "t": 247.4
+    }
+  ],
+  "steps": [
+    {
+      "t": 21,
+      "text": "Rub each short rib with a little neutral oil and season heavily with salt, a big three-finger pinch per piece. Leave on the counter 20 minutes."
+    },
+    {
+      "t": 44,
+      "text": "Sear the ribs on a sheet tray in a 500°F oven for 10-15 minutes until well browned and the outside fat has rendered; set aside."
+    },
+    {
+      "t": 51,
+      "text": "Medium-dice the onions and press the garlic."
+    },
+    {
+      "t": 77,
+      "text": "In a heavy pot that holds at least 6 quarts, warm a long drizzle of olive oil over medium heat. Add the onions, garlic and a big pinch of salt and stir."
+    },
+    {
+      "t": 100,
+      "text": "Cook about 20 minutes, stirring every couple of minutes; each time a brown layer builds on the bottom, add a couple tablespoons of water and scrape it up. Stop at a medium caramel."
+    },
+    {
+      "t": 156,
+      "text": "Deglaze with the Worcestershire and cook 30 seconds, then add the tomato paste and fry about a minute."
+    },
+    {
+      "t": 170,
+      "text": "Add the demi-glace (or bouillon paste), the Guinness, beef stock, gelatin, thyme and bay leaves and bring to a simmer."
+    },
+    {
+      "t": 249,
+      "text": "Nestle in the seared ribs, set the lid slightly ajar and braise in a 275°F oven for 3-3 1/2 hours, until the meat pulls apart easily but isn't falling apart."
+    },
+    {
+      "t": 349,
+      "text": "Cool 90 minutes, then refrigerate the pot overnight."
+    },
+    {
+      "t": 366,
+      "text": "About 45 minutes before dinner, spoon off the solid fat, then warm the pot over medium heat to melt the gel. Lift the ribs out onto a plate."
+    },
+    {
+      "t": 395,
+      "text": "Over medium-high heat, skim the remaining fat by swirling it to the edge with a ladle, then reduce the liquid by about 75%, 20-30 minutes, until the bubbles are about 1/2 inch wide."
+    },
+    {
+      "t": 541,
+      "text": "Return the ribs to the pot and warm over low heat about 5 minutes, basting with the sauce."
+    },
+    {
+      "t": 556,
+      "text": "Serve two ribs per plate over polenta with plenty of the onion and stout sauce spooned on top."
+    }
+  ]
+}

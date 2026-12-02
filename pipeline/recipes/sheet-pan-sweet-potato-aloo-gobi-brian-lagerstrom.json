@@ -1,0 +1,272 @@
+{
+  "slug": "sheet-pan-sweet-potato-aloo-gobi-brian-lagerstrom",
+  "market": "US",
+  "title": "Sheet Pan Sweet Potato Aloo Gobi with Rice",
+  "summary": "A vegetarian, Indian-inspired sheet pan bake of sweet potato, cauliflower, onion, poblano and chickpeas roasted in a curry-spiced coconut cream sauce, finished with cilantro and lime and served over rice.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/LvDBFMN3E6k.json"
+  },
+  "cuisine": "Indian-inspired",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 45,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Easy (and Healthy) Sheet Pan Meals' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/sheet-pan-sweet-potato-alloo-gobi/ (servings: 6; prep 20 min, cook 45 min). The video says all three recipes make six adult-sized portions. Rice: he serves it over steamed rice and gives the rice-cooker amounts (450 g rice, 600 g water, 8 g salt), so the rice is included; the card only says 'serve over rice'. The rice type is not named (long-grain entered). Cauliflower: 'a big head', entered as USDA's large head; he cuts out the woody core, so this may run high. Chickpeas: one drained can; about 250 g drained is our estimate (the card's 430 g is the can's net weight). Coconut cream: 'one small can', 125 g from the card. Finishing coconut cream: 3-4 dollops with no weight; 52.5 g (3.5 Tbsp) is our estimate. Garlic: 5-6 cloves in the video (card: 25 g). Not counted: cilantro and lime juice, added to taste with no amounts (house rules 8 and 24).",
+  "ingredients": [
+    {
+      "group": "Vegetables",
+      "ingredient": "sweet-potato",
+      "text": "About 750 g (1 1/2 lb) sweet potatoes (2 chunky), peeled and cut into large cubes",
+      "quantity": 750,
+      "unit": "g",
+      "preparation": "peeled, cut into large cubes",
+      "basis": "stated",
+      "evidence": "about 750 g or a pound and a half of chunked up sweet potato",
+      "t": 321.08
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "cauliflower",
+      "text": "1 big head cauliflower, cut into 1-inch pieces",
+      "quantity": 1,
+      "unit": "head",
+      "qualifier": "large",
+      "preparation": "cored, cut into 1-inch pieces",
+      "basis": "stated",
+      "evidence": "grab a big head of cauliflower",
+      "amount_note": "Video: 'a big head'; card: 1 head. Entered as USDA's large head (6-7 in); he cuts out the woody core.",
+      "t": 327.199
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "onion",
+      "text": "250 g onion (1 large), roughly chopped",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "roughly chopped small",
+      "basis": "stated",
+      "evidence": "250 grams of onions go into the bowl",
+      "t": 363.16
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "poblano",
+      "text": "125 g poblano (1 large), diced small",
+      "quantity": 125,
+      "unit": "g",
+      "preparation": "diced small",
+      "basis": "stated",
+      "evidence": "need roughly 125 g of pablano",
+      "t": 371.039
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "garlic",
+      "text": "5-6 garlic cloves, pressed",
+      "quantity": 5.5,
+      "unit": "clove",
+      "preparation": "pressed",
+      "basis": "stated",
+      "evidence": "5 to six garlic cloves",
+      "amount_note": "Video: 5-6 cloves, midpoint 5.5. Card: 25 g.",
+      "t": 375.599
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "tomato-paste",
+      "text": "15 g tomato paste",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of tomato paste",
+      "t": 378.319
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "cumin",
+      "text": "5 g ground cumin",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of cumin",
+      "t": 378.319
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "garam-masala",
+      "text": "5 g garam masala",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of garam masala",
+      "t": 381.039
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "curry-powder",
+      "text": "15 g curry powder",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of curry powder",
+      "t": 381.039
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "kosher-salt",
+      "text": "15 g kosher salt",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of salt",
+      "t": 383.8
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "olive-oil",
+      "text": "20 g olive oil",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of olive oil",
+      "t": 383.8
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "chickpeas-canned",
+      "text": "1 can (15 oz) garbanzo beans, drained",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one can of drained garbanzo beans",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: one can, drained. Card: '430g oz canned garbanzo beans, drained', which is the can's net weight, not the drained beans. About 250 g of drained beans per 15 oz can is our estimate.",
+      "t": 386.52
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "coconut-cream",
+      "text": "1 small can (125 g) coconut cream",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one small can of coconut cream",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/sheet-pan-sweet-potato-alloo-gobi/",
+      "amount_note": "Video: one small can, no weight. Card line: 125 g coconut cream. (Regular coconut milk works too, with about 100 g less water.)",
+      "t": 388.68
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "water",
+      "text": "About 250 g water (the coconut cream can, filled twice)",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two of that same can full of water maybe about 250 g",
+      "t": 391.52
+    },
+    {
+      "group": "To finish",
+      "ingredient": "coconut-cream",
+      "text": "3-4 dollops of coconut cream",
+      "quantity": 52.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "four dups of coconut cream",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 3-4 dollops ('dups' in the captions); card: 3-4 dollops of additional coconut cream, no weight. 3.5 dollops x about 1 Tbsp (15 g) = 52.5 g, our estimate.",
+      "t": 532.24
+    },
+    {
+      "group": "To finish",
+      "ingredient": "cilantro",
+      "text": "A big handful of chopped fresh cilantro",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "huge grip of chopped fresh sal cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 536.12
+    },
+    {
+      "group": "To finish",
+      "ingredient": "lime-juice",
+      "text": "A little lime juice",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little lime juice",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 538.36
+    },
+    {
+      "group": "Rice",
+      "ingredient": "rice-long-grain-dry",
+      "text": "450 g white rice",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 g of rice 600 g of water and 8 g of salt",
+      "amount_note": "Rice type not named; entered as long-grain (jasmine-style) white rice, dry.",
+      "t": 550.079
+    },
+    {
+      "group": "Rice",
+      "ingredient": "water",
+      "text": "600 g water",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 g of rice 600 g of water and 8 g of salt",
+      "t": 550.079
+    },
+    {
+      "group": "Rice",
+      "ingredient": "kosher-salt",
+      "text": "8 g kosher salt",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 g of rice 600 g of water and 8 g of salt",
+      "amount_note": "Cooked into the rice in a rice cooker and absorbed, so counted.",
+      "t": 550.079
+    }
+  ],
+  "steps": [
+    {
+      "t": 305,
+      "text": "Peel the sweet potatoes, cut them into 1-inch planks, then strips, then large cubes. Core the cauliflower and cut it into 1-inch pieces. Chop the onion and dice the poblano small."
+    },
+    {
+      "t": 374,
+      "text": "In a big bowl, combine the vegetables with the pressed garlic, tomato paste, cumin, garam masala, curry powder, salt, olive oil, drained chickpeas, coconut cream and water, and toss well."
+    },
+    {
+      "t": 404,
+      "text": "Pour onto a sheet tray preheated in a 450F oven, spread edge to edge and roast 35-40 minutes, checking at 35, until tender but not mushy. As soon as the tray goes in, start the rice with the water and salt in a rice cooker."
+    },
+    {
+      "t": 530,
+      "text": "Finish with a few dollops of coconut cream, plenty of chopped cilantro and a squeeze of lime, and serve over the rice."
+    }
+  ]
+}

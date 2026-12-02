@@ -1,0 +1,105 @@
+{
+  "slug": "garlicky-kale-brian-lagerstrom",
+  "market": "US",
+  "title": "Steam-Sautéed Garlicky Kale",
+  "summary": "A whole 2-pound bag of chopped kale wilted with garlic and olive oil, steamed under a lid and then sautéed until the stems are snappy-tender; a cheap batch of greens for the week.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/-4PZHHCUJZc.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 3,
+  "cook_minutes": 10,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How I Make 20 Healthy Meals for $30' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). One of the night-1 components of a five-night meal plan; the other files from this video are sofrito-rice-brian-lagerstrom, refried-black-beans-brian-lagerstrom, chicken-cabbage-rice-soup-brian-lagerstrom and mushroom-cabbage-fried-rice-brian-lagerstrom. Written recipe: https://brianlagerstrom.com/recipes/20-healthy-meals/ (one card for the whole plan, with no servings or times). Servings: 8, our estimate: he says the batch gives 'three to four days' worth of green vegetables' for two people (served on nights 1-3 and their lunches); 2 lb of raw kale is about 113 g per serving. Times: he says it takes about 10 minutes (4-5 minutes covered, about 5 minutes more uncovered); prep is our estimate, since the kale is bought chopped. Garlic: 'three to four cloves' (card: 4 cloves); midpoint 3.5 cloves. Salt: 'a few strong pinches' (card: a large pinch); 4 g kosher salt for 2 lb of kale is our estimate (house rule 4). Not counted: the olive oil ('a bunch'), which has no amount in the video or on the card (house rule 24), and the splash of water used to start the steam.",
+  "ingredients": [
+    {
+      "group": "Kale",
+      "ingredient": "garlic",
+      "text": "3-4 cloves garlic, minced",
+      "quantity": 3.5,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "three to four cloves of minced garlic",
+      "preparation": "minced",
+      "amount_note": "Video: 'three to four cloves'; midpoint used (card: 4 cloves).",
+      "t": 244.0
+    },
+    {
+      "group": "Kale",
+      "ingredient": "olive-oil",
+      "text": "A good amount of olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a bunch of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 247.0
+    },
+    {
+      "group": "Kale",
+      "ingredient": "kale",
+      "text": "2 lb bag chopped kale",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "two pound bag of kale",
+      "t": 237.0
+    },
+    {
+      "group": "Kale",
+      "ingredient": "water",
+      "text": "A splash of water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a splash of water",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 260.0
+    },
+    {
+      "group": "Kale",
+      "ingredient": "kosher-salt",
+      "text": "A few strong pinches of salt",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a few strong pinches of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a few strong pinches') or on the card ('large pinch'). 4 g kosher salt for 2 lb of kale is our estimate (house rule 4).",
+      "t": 279.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 243,
+      "text": "Fry the minced garlic in a generous amount of olive oil in a 12-inch pan over medium heat for 20-30 seconds."
+    },
+    {
+      "t": 251,
+      "text": "Pack in the whole bag of kale, add a splash of water so the garlic doesn't burn, cover and steam 4-5 minutes over medium heat."
+    },
+    {
+      "t": 271,
+      "text": "Uncover, add a few strong pinches of salt and sauté about 5 minutes more, until the stems are snappy-tender like blanched broccoli."
+    }
+  ]
+}

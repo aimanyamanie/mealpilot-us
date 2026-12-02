@@ -1,0 +1,126 @@
+{
+  "slug": "caesar-dressing-brian-lagerstrom",
+  "market": "US",
+  "title": "Anchovy Caesar Dressing",
+  "summary": "A thick, savory blender Caesar: egg, garlic, lemon, a whole can of anchovies and Parmesan, emulsified with neutral oil.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Xv5xbJLw--Q.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 16,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Never Buy Salad Dressing Again (Make These Instead)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://www.brianlagerstrom.com/recipes/classic-salad-dressings ('Classic Salad Dressings', six dressings on one page; no servings or times). On 2026-12-01 a direct download of that address returned 'Page not found', but WebFetch returned the recipe text the same day (probably a cached copy); amounts taken from it are marked creator_recipe. The card says vinaigrettes keep about 2 weeks in the fridge and creamy dressings 7-10 days. The video makes six dressings; each is its own component file. Servings (house rule 14, our estimate): the batch weighs about 483 g; at about 2 Tbsp (30 g) per salad that is 16 servings. Times are left empty: neither the video nor the card gives any (it is a few minutes of whisking or blending). Egg: the video says 'one whole egg' while the card lists 1 egg yolk; the transcript wins, so a whole raw large egg is counted (with the yolk only, the batch would be about 33 g lighter). The egg is raw; pasteurized eggs are an option he mentions for the ranch. Anchovies: 'one whole can', drained of their oil and rinsed; the card gives 1 can = 50 g, which we use. Parmesan is Parmigiano (animal rennet), so not vegetarian. Oil: avocado, his neutral oil. All other amounts are stated in grams in the video and match the card. The salad (little gem, fried breadcrumbs or croutons, Parmesan) is not included.",
+  "ingredients": [
+    {
+      "group": "Dressing",
+      "ingredient": "egg",
+      "text": "1 whole large egg (raw)",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one whole egg",
+      "amount_note": "Video: 'one whole egg'; the card lists 1 egg yolk. The transcript wins.",
+      "t": 215.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "garlic",
+      "text": "1 garlic clove, slivered",
+      "quantity": 1,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "one slivered garlic clove",
+      "preparation": "slivered",
+      "t": 215.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "lemon-juice",
+      "text": "50 g lemon juice",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of lemon juice",
+      "t": 217.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "water",
+      "text": "10 g water",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of water",
+      "t": 217.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "parmigiano-reggiano",
+      "text": "45 g grated Parmesan",
+      "quantity": 45,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "45 g of grated parmesan",
+      "preparation": "grated",
+      "t": 220.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "anchovy",
+      "text": "1 can anchovies (50 g), drained and rinsed",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one whole can of anchovies",
+      "preparation": "oil drained off, rinsed briefly under cold water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/classic-salad-dressings",
+      "amount_note": "Video: 'one whole can of anchovies', drained and rinsed; card Caesar line: 1 can (50 g) anchovies, drained and rinsed.",
+      "t": 220.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "avocado-oil",
+      "text": "275 g neutral oil",
+      "quantity": 275,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "275 g of neutral oil",
+      "amount_note": "He uses avocado oil as his neutral oil ('canola or sunflower would also work'), so avocado-oil.",
+      "t": 236.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 212,
+      "text": "In a tall container, combine the egg, slivered garlic, lemon juice, water, grated Parmesan and the drained, rinsed anchovies."
+    },
+    {
+      "t": 229,
+      "text": "Blend with a stick blender until the anchovies and Parmesan are completely broken down."
+    },
+    {
+      "t": 236,
+      "text": "With the blender running, stream in the oil, then blend 10-15 seconds more. (A countertop blender works too, but push the oil around if it stalls.)"
+    },
+    {
+      "t": 271,
+      "text": "Use it on sturdy greens such as little gem, romaine or raw kale, topped with fried breadcrumbs or croutons and lots of Parmesan."
+    }
+  ]
+}

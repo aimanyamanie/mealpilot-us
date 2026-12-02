@@ -1,0 +1,266 @@
+{
+  "slug": "sheet-pan-greek-chicken-vegetable-bake-brian-lagerstrom",
+  "market": "US",
+  "title": "Sheet Pan Greek Chicken and Potatoes with Feta Vegetable Bake",
+  "summary": "Oregano-seasoned bone-in chicken thighs roasted with chunky russet potatoes that crisp in the chicken fat, served with a second tray of zucchini, tomatoes, olives and feta baked until jammy.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/LvDBFMN3E6k.json"
+  },
+  "cuisine": "Greek-inspired",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 40,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Easy (and Healthy) Sheet Pan Meals' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/sheet-pan-chicken-and-vegetables/ (servings: 6 portions; prep 25 min, cook 40 min). The video says all three recipes make six adult-sized portions, one 5 oz thigh each, and suggests adding two or three thighs for big eaters (not counted). The video also claims about 15 minutes of active prep; we use the card's times. Not a duplicate: the catalogue's greek-chicken-and-potatoes-brian-lagerstrom uses a different written recipe (/recipes/greek-chicken-and-potatoes); this version roasts the chicken and potatoes on one tray and a zucchini, tomato, olive and feta bake on a second. Chicken: entered as bought, bone-in (house rule 12): 6 thighs x 5 oz = 30 oz. Potatoes: 3 large russets with no weight; 1050 g is our estimate (USDA large russet 369 g each, less about 5% for peeling half the skin). Chili flakes: 2 g in the video, 1-2 g on the card. Garlic is in the video's vegetable bake but not on the card. Olives: 'Greek olives', entered as Kalamata (proxy). The chicken fat that renders onto the tray is not added; it is part of the thigh record.",
+  "ingredients": [
+    {
+      "group": "Chicken and potatoes",
+      "ingredient": "chicken-thigh-bone-in",
+      "text": "6 skin-on, bone-in chicken thighs (about 5 oz each)",
+      "quantity": 689,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "six skin on bone in chicken thighs ... one 5 oz chicken thigh",
+      "amount_note": "As bought, bone-in: 6 thighs at about 5 oz each (he calls one '5 oz chicken thigh' a portion) = 30 oz. The card gives the count only. As bought: 30 oz = 850 g. Counted 689 g after 19% bone, USDA SR28 refuse for NDB 05092 (thigh, fried, batter).",
+      "t": 32.2
+    },
+    {
+      "group": "Chicken and potatoes",
+      "ingredient": "potato-russet",
+      "text": "3 large russet potatoes, about half peeled, cut into chunky eighths",
+      "quantity": 1050,
+      "unit": "g",
+      "preparation": "half the skin peeled off, each cut into 8 chunks",
+      "basis": "estimated",
+      "evidence": "three large rusted potatoes",
+      "amount_source": "our_estimate",
+      "amount_note": "Video and card: 3 large russets, no weight. USDA large russet (3 to 4 1/4 in) = 369 g; 3 x 369 = 1107 g, less about 5% for peeling off half the skin = about 1050 g (our estimate).",
+      "t": 47.8
+    },
+    {
+      "group": "Chicken and potatoes",
+      "ingredient": "olive-oil",
+      "text": "40 g olive oil",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 g of olive oil",
+      "t": 77.88
+    },
+    {
+      "group": "Chicken and potatoes",
+      "ingredient": "kosher-salt",
+      "text": "20 g kosher salt",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of salt",
+      "t": 79.96
+    },
+    {
+      "group": "Chicken and potatoes",
+      "ingredient": "black-pepper",
+      "text": "2 g black pepper",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of black pepper",
+      "t": 79.96
+    },
+    {
+      "group": "Chicken and potatoes",
+      "ingredient": "chili-flakes",
+      "text": "2 g chili flakes",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of chili flake",
+      "amount_note": "Video: 2 g. Card: 1-2 g; the transcript wins.",
+      "t": 79.96
+    },
+    {
+      "group": "Chicken and potatoes",
+      "ingredient": "garlic-powder",
+      "text": "5 g garlic powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of garlic powder",
+      "t": 82.439
+    },
+    {
+      "group": "Chicken and potatoes",
+      "ingredient": "thyme-dried",
+      "text": "2 g dried thyme",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of dried thyme",
+      "t": 82.439
+    },
+    {
+      "group": "Chicken and potatoes",
+      "ingredient": "oregano-dried",
+      "text": "2 g dried oregano",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of dried oregano",
+      "t": 84.6
+    },
+    {
+      "group": "Greek vegetable bake",
+      "ingredient": "zucchini",
+      "text": "450 g zucchini (3 medium), quartered, seeded and cut into 1-inch pieces",
+      "quantity": 450,
+      "unit": "g",
+      "preparation": "quartered, seeded, cut into 1-inch pieces",
+      "basis": "stated",
+      "evidence": "450 g or about one pound of chopped zucchini",
+      "t": 131.16
+    },
+    {
+      "group": "Greek vegetable bake",
+      "ingredient": "onion",
+      "text": "250 g onion (1 medium), roughly chopped",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "roughly chopped small",
+      "basis": "stated",
+      "evidence": "in total i want about 250 g",
+      "t": 138.08
+    },
+    {
+      "group": "Greek vegetable bake",
+      "ingredient": "garlic",
+      "text": "5-6 cloves garlic, pressed",
+      "quantity": 5.5,
+      "unit": "clove",
+      "preparation": "pressed",
+      "basis": "stated",
+      "evidence": "5 to six cloves of fresh garlic",
+      "amount_note": "Video: 5-6 cloves, midpoint 5.5. The card leaves the garlic out of the vegetable bake; the transcript wins.",
+      "t": 148.239
+    },
+    {
+      "group": "Greek vegetable bake",
+      "ingredient": "tomatoes-canned-whole",
+      "text": "1 can (28 oz) whole peeled tomatoes, roughly chopped",
+      "quantity": 28,
+      "unit": "oz",
+      "preparation": "roughly chopped, with juice",
+      "basis": "stated",
+      "evidence": "one 28 oz can of nice tasting whole peeled tomatoes",
+      "amount_note": "Video: one 28 oz can. Card: 800 g.",
+      "t": 154.44
+    },
+    {
+      "group": "Greek vegetable bake",
+      "ingredient": "olive-oil",
+      "text": "20 g olive oil",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of olive oil",
+      "t": 172.08
+    },
+    {
+      "group": "Greek vegetable bake",
+      "ingredient": "kalamata-olives",
+      "text": "100 g Greek olives",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of greek olives",
+      "amount_note": "He says 'Greek olives' without a variety; entered as Kalamata, the most common Greek olive (proxy).",
+      "t": 174.48
+    },
+    {
+      "group": "Greek vegetable bake",
+      "ingredient": "oregano-dried",
+      "text": "2 g dried oregano",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of oregano",
+      "t": 174.48
+    },
+    {
+      "group": "Greek vegetable bake",
+      "ingredient": "black-pepper",
+      "text": "2 g black pepper",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of black pepper",
+      "t": 177.239
+    },
+    {
+      "group": "Greek vegetable bake",
+      "ingredient": "kosher-salt",
+      "text": "10 g kosher salt",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of salt",
+      "t": 177.239
+    },
+    {
+      "group": "Greek vegetable bake",
+      "ingredient": "feta",
+      "text": "1 block (200 g) feta, crumbled into chunks",
+      "quantity": 200,
+      "unit": "g",
+      "preparation": "crumbled into large chunks",
+      "basis": "stated",
+      "evidence": "one 200 g block of feta cheese",
+      "t": 179.519
+    }
+  ],
+  "steps": [
+    {
+      "t": 32,
+      "text": "Put the chicken thighs in a bowl. Peel about half the skin off the russets and cut each into eight chunky wedges."
+    },
+    {
+      "t": 76,
+      "text": "Toss the chicken and potatoes with the olive oil, salt, black pepper, chili flakes, garlic powder, thyme and oregano."
+    },
+    {
+      "t": 92,
+      "text": "Lay the thighs on a sheet tray and nestle the potatoes alongside, cut side down, with space around everything. Roast at 450F about 40-45 minutes until the skin is crisp and the potatoes are deep golden underneath."
+    },
+    {
+      "t": 118,
+      "text": "Meanwhile, quarter the zucchini, scoop out the seeds and cut into 1-inch pieces. Roughly chop the onion and press in the garlic."
+    },
+    {
+      "t": 154,
+      "text": "Roughly chop the canned whole tomatoes and add them with the olive oil, olives, oregano, pepper, salt and the feta in big crumbles. Toss gently so the feta stays chunky."
+    },
+    {
+      "t": 213,
+      "text": "Spread on a second sheet tray and roast above the chicken about 30 minutes until the zucchini is tender and the feta takes on color."
+    },
+    {
+      "t": 266,
+      "text": "Serve the chicken and potatoes with a scoop of the vegetable bake."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "baguettes-brian-lagerstrom-good",
+  "market": "US",
+  "title": "Same-Hour Utility Baguettes",
+  "summary": "The quickest of three baguette methods: a lean yeasted dough stirred and hand-kneaded for two minutes, shaped straight away, proofed under a foil pan and baked with steam for crusty, if rustic, loaves in about an hour.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/RL9UfafFZgo.json"
+  },
+  "cuisine": "French",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 25,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '1 Dough 3 Baguettes - Easiest to Pro-Level' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/1-dough-3-baguettes (no servings or times on the card; it has separate GOOD, BETTER and BEST ingredient lists). The video makes three versions, each its own file (house rule 6): baguettes-brian-lagerstrom-better and baguettes-brian-lagerstrom-best. This is a different written recipe from no-knead-baguettes-brian-lagerstrom (everything-dough), so rule 23 does not apply. This is the GOOD version: no bulk fermentation, 2 minutes of hand kneading, shaped immediately. Its ingredients match the BETTER version except that BETTER dissolves the yeast in an extra 30 g of water; the methods differ. Servings: the dough makes 2 baguettes (about 590 g of dough, about 295 g each); following house rule 15 we count one baguette as a serving, which is a large portion, so servings are marked estimated. Times are our estimates: about 15 minutes hands-on and a 25-minute bake (12 minutes covered, then about 14 uncovered); not in the times: the 45-60 minute proof. He says it is ready in just over an hour including the bake. Salt: the card and video say 'salt', so table salt. The flour for dusting the counter is excluded (house rule 15); the water sprayed on the loaves for steam is not an ingredient. He serves it as a bread to wipe up sauce or soak up soup, so it is a side, not a component. The sponsor segment (Fable) is ignored. Lead change: 8 servings (a quarter baguette each) instead of one per loaf, matching the no-knead baguettes.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "225 g warm water (90°F)",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of warm water",
+      "t": 27.039
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "8 g instant yeast",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 g of instant yeast",
+      "t": 29.64
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "9 g salt",
+      "quantity": 9,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "9 g of salt",
+      "t": 29.64
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "350 g bread flour",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 g of bread flour",
+      "t": 32.16
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "Flour for dusting the work surface",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "dust it with some flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 56.399
+    }
+  ],
+  "steps": [
+    {
+      "t": 23,
+      "text": "In a medium bowl, stir the warm water, instant yeast, salt and bread flour with a sturdy spoon for 30-45 seconds, then squeeze it together with a wet hand until no longer shaggy."
+    },
+    {
+      "t": 54,
+      "text": "Turn the dough onto a lightly floured surface and knead by hand for about 2 minutes, until it holds a firm tug without tearing."
+    },
+    {
+      "t": 77,
+      "text": "Cut it into two equal pieces. Flatten each, roll the top third to the middle, then the middle to the bottom, and roll it into a fat cigar; roll it back and forth under your palms to stretch it into a baguette."
+    },
+    {
+      "t": 107,
+      "text": "Set both on parchment on an upside-down sheet tray, cover with a large foil pan, heat the oven to 465°F and let them rise 45-60 minutes."
+    },
+    {
+      "t": 133,
+      "text": "Spray the loaves generously with water, cover with the foil pan and bake. After about 12 minutes remove the cover and bake about 14 minutes more, until deep golden brown."
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "slug": "pad-woon-sen-brian-lagerstrom",
+  "market": "US",
+  "title": "Budget Pad Woon Sen with Rice Noodles",
+  "summary": "A quick, veg-heavy take on Thai pad woon sen: soaked thin rice noodles tossed in a sweet-salty oyster, soy and fish sauce glaze with scrambled eggs, snow peas, red bell pepper, onion and garlic.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Y9cDASIzN00.json"
+  },
+  "cuisine": "Thai",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Cheap and Healthy Dinners in 30 Mins or Less!' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Second of three dinners in the video (the keema curry is already in the catalogue as keema-curry-brian-lagerstrom; the soup is italian-wedding-minestrone-soup-brian-lagerstrom). Written recipe: https://brianlagerstrom.com/recipes/pad-woon-sen/ (4 servings; prep 20 min, cook 10 min). Servings: 4, stated in the video (every dish in the video yields four portions; $12.10 total, about $3.03 a portion) and on the card. The 15-minute noodle soak happens during prep. He uses thin rice noodles instead of the traditional bean-thread (glass) noodles to keep the shopping easy. Noodles: the video says 'a box' of thin rice noodles; the card gives 400 g (dry), which we use. Every other amount is stated in grams in the video and matches the card. Salt (house rule 4, our estimates): 'a strong pinch' on the eggs, 1 g; 'a strong grip' on the vegetables, 1.5 g (the sauce is already salty). Not counted: the neutral oil, 'a long squiggle' for the eggs and another for each vegetable batch, with no amount in the video or on the card (house rule 24); the soaking water, drained. Serving: hot sauce or Sriracha, or a squeeze of lime, are optional garnishes without amounts.",
+  "ingredients": [
+    {
+      "group": "Noodles",
+      "ingredient": "rice-noodles",
+      "text": "1 box (400 g) thin dried rice noodles",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a box of rice noodles specifically the thin ones",
+      "preparation": "soaked 15 minutes in hot tap water, cut in half, drained",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/pad-woon-sen/",
+      "amount_note": "Video: 'a box of rice noodles, specifically the thin ones'; card: 400 g thin rice noodles.",
+      "t": 282.0
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "water",
+      "text": "150 g water",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of water",
+      "t": 320.0
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "soy-sauce",
+      "text": "50 g soy sauce",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of soy sauce",
+      "t": 322.199
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "fish-sauce",
+      "text": "25 g fish sauce",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 gam of fish sauce",
+      "t": 322.199
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "brown-sugar",
+      "text": "40 g brown sugar",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 gram of brown sugar",
+      "t": 324.56
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "oyster-sauce",
+      "text": "125 g oyster sauce",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 gam of oyster sauce",
+      "t": 324.56
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "onion",
+      "text": "1 medium white onion (about 150 g), thinly sliced pole to pole",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one medium white onion ... about 150 g",
+      "preparation": "thinly sliced pole to pole",
+      "t": 331.919
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "snow-peas",
+      "text": "225 g (1/2 lb) snow peas, thinly sliced",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a half pound or about 225 g of snow peas",
+      "preparation": "thinly sliced",
+      "t": 339.08
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "bell-pepper-red",
+      "text": "2 large red bell peppers (225 g), cut in thin strips",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "red bell pepper ... we'll need 225 g",
+      "preparation": "cut into strips slightly wider than julienne",
+      "t": 349.36
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "garlic",
+      "text": "20 g garlic, pressed",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "smash 20 more G of garlic",
+      "preparation": "pressed",
+      "t": 357.039
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "kosher-salt",
+      "text": "A strong grip of salt, for the vegetables",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong grip of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a strong grip') or on the card ('a pinch'). 1.5 g kosher salt for about 600 g of vegetables is our estimate (house rule 4); the sauce is already salty.",
+      "t": 500.08
+    },
+    {
+      "group": "Eggs",
+      "ingredient": "egg",
+      "text": "4 large eggs",
+      "quantity": 4,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "four large eggs",
+      "t": 469.639
+    },
+    {
+      "group": "Eggs",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the eggs",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt on top of the eggs",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a strong pinch'). 1 g kosher salt on 4 eggs is our estimate (house rule 4).",
+      "t": 472.28
+    },
+    {
+      "group": "Cooking",
+      "ingredient": "canola-oil",
+      "text": "High smoke point neutral oil, a long squiggle per batch",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "long squiggle of high smoke point neutral oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 463.72
+    },
+    {
+      "group": "To serve",
+      "ingredient": "sriracha",
+      "text": "A little hot sauce or Sriracha",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little hot sauce Sriracha",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 611.079
+    },
+    {
+      "group": "To serve",
+      "ingredient": "lime-juice",
+      "text": "Or a squeeze of lime juice",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "maybe a squeeze of lime juice",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 613.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 299,
+      "text": "Cover the thin rice noodles with hot tap water and soak 15 minutes (don't boil them; they turn sticky and mushy)."
+    },
+    {
+      "t": 317,
+      "text": "Stir together the water, soy sauce, fish sauce, brown sugar and oyster sauce for the stir-fry sauce."
+    },
+    {
+      "t": 331,
+      "text": "Thinly slice the onion pole to pole and the snow peas, cut the red peppers into thin strips, and press the garlic."
+    },
+    {
+      "t": 364,
+      "text": "Snip the soaked noodles in half with scissors where they loop, then drain them."
+    },
+    {
+      "t": 461,
+      "text": "Heat a 12-inch nonstick pan over medium-high, add a long squiggle of neutral oil and crack in the eggs. Salt them, break the yolks and scramble until cooked through, then move them to a bowl."
+    },
+    {
+      "t": 494,
+      "text": "Add more oil and stir-fry the vegetables with a strong pinch of salt in two batches so the pan stays hot, adding the garlic to the second batch for its last 90 seconds. Cook until the vegetables are lightly colored but still snappy, and add each batch to the egg bowl."
+    },
+    {
+      "t": 550,
+      "text": "Wipe out the pan, pour in the sauce and bring it to a hard boil."
+    },
+    {
+      "t": 560,
+      "text": "Add the noodles, push them under the sauce and cook only 30 seconds, until pliable with about half the sauce absorbed."
+    },
+    {
+      "t": 580,
+      "text": "Return the eggs and vegetables to the pan and toss everything together, first with tongs and then by tossing the pan, until the noodles are tender but springy."
+    },
+    {
+      "t": 604,
+      "text": "Pile into low bowls and serve with a little hot sauce or Sriracha, or a squeeze of lime."
+    }
+  ]
+}

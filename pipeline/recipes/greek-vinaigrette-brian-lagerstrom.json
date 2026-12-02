@@ -1,0 +1,102 @@
+{
+  "slug": "greek-vinaigrette-brian-lagerstrom",
+  "market": "US",
+  "title": "Simple Greek Vinaigrette",
+  "summary": "A quick mustardy dressing of white balsamic vinegar, olive oil and grainy mustard seasoned with salt, pepper and dried oregano, for chopped salads.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/dH0WAYgWAOE.json"
+  },
+  "cuisine": "Greek",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 7,
+  "servings_basis": "estimated",
+  "prep_minutes": 2,
+  "cook_minutes": 0,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How I Cook 20 CRAVEABLE Meals in 1 HOUR' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/craveable-meals ('20 Craveable Meals, 1 Hour': 20 meals from one prep session; prep 30 min, cook 45 min; the card's note calls it 'more of a method than a recipe' and its ingredient list a shopping list). This file is the Greek vinaigrette he stirs up for the Greek chopped salad. Amounts for vinegar, oil and mustard are stated in the video and match the card's 'Greek Vinaigrette' lines. White balsamic or champagne vinegar: we count the first-named, white balsamic (house rule 9). Salt, pepper and dried oregano are 'to taste' in the video and on the card; we count an estimated 2 g kosher salt (about 1% of the dressing, house rule 4) and leave out pepper and oregano (no amount). The card also lists 1 clove garlic, which the video does not mention; not counted. Servings: about 200 g of dressing, about 7 servings of 2 Tbsp (our estimate; component, house rule 14). Times: our estimate (just stirring).",
+  "ingredients": [
+    {
+      "group": "Vinaigrette",
+      "ingredient": "white-balsamic-vinegar",
+      "text": "50 g white balsamic (or champagne) vinegar",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of white balsamic or champagne vinegar",
+      "t": 677.519
+    },
+    {
+      "group": "Vinaigrette",
+      "ingredient": "olive-oil",
+      "text": "125 g olive oil",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 G of olive oil",
+      "t": 681.92
+    },
+    {
+      "group": "Vinaigrette",
+      "ingredient": "mustard-whole-grain",
+      "text": "25 g grainy mustard",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of Granny mustard",
+      "t": 681.92
+    },
+    {
+      "group": "Vinaigrette",
+      "ingredient": "kosher-salt",
+      "text": "Salt, to taste (about 2 g)",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "salt pepper and dried",
+      "amount_source": "our_estimate",
+      "amount_note": "'To taste' in the video and on the card; 2 g (about 1% of the dressing) is our estimate (house rule 4).",
+      "t": 684.56
+    },
+    {
+      "group": "Vinaigrette",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "salt pepper and dried",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 684.56
+    },
+    {
+      "group": "Vinaigrette",
+      "ingredient": "oregano-dried",
+      "text": "Dried oregano, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "salt pepper and dried",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 684.56
+    }
+  ],
+  "steps": [
+    {
+      "t": 677,
+      "text": "Stir the white balsamic vinegar, olive oil and grainy mustard together and season with salt, black pepper and dried oregano to taste."
+    }
+  ]
+}

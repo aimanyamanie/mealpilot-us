@@ -1,0 +1,174 @@
+{
+  "slug": "mushroom-marsala-pan-sauce-brian-lagerstrom",
+  "market": "US",
+  "title": "Mushroom Marsala Pan Sauce",
+  "summary": "A glossy restaurant-style pan sauce of baby bellas, shallot and garlic deglazed with Marsala, chicken stock, tomato paste and Worcestershire, given body with powdered gelatin and finished with cold butter.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/yQa-1VQ0dGI.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 2,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Easy Pan Sauces To INSTANTLY UPGRADE Your Cooking' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). First of three pan sauces; each is its own component. He serves this one over seared skin-on chicken breasts. Written recipe: https://www.brianlagerstrom.com/recipes/easy-pan-sauces (one page for all three sauces; no servings or yield, two pieces of meat per sauce. The page now answers 404 to direct requests and is not in the site's recipe API; we read it through the web fetch tool). Not a duplicate: none of the written recipes in used_recipe_urls.txt is this page (the earlier marsala, beurre rouge, lemon butter and meunière cards are different recipes). Component only (house rule 7): the meat it is made for, its salt and its searing oil are not part of this file; the fond and any searing fat left in the pan are not counted. Servings: one batch sauces two portions of meat, so 2 servings (house rule 14; estimated). Times: about 15 minutes in the pan after the meat comes out (video), left null as the card gives none. Every amount is stated in the video except the butter for the mushrooms ('a couple pats'; card: about 2 Tbsp or 30 g) and the salt ('a small pinch'). Gelatin: two packets (card: 14 g), entered as 2 packages. Marsala is reduced 7-10 minutes; counted as cooking alcohol (house rule 17). Without Marsala he suggests white wine with a touch of honey; not counted (alternative). He suggests red onion if there are no shallots.",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "butter-unsalted",
+      "text": "About 2 Tbsp (30 g) butter, for the mushrooms",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a couple pads of butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/easy-pan-sauces",
+      "amount_note": "Video: 'a couple pats of butter'; card: unsalted butter, about 2 Tbsp or 30 g.",
+      "t": 244.62
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "mushroom-cremini",
+      "text": "100 g baby bella mushrooms (about 7 large), medium dice",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "seven large baby Bellas ... I'll need 100 grams",
+      "preparation": "medium dice",
+      "t": 61.02
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "A small pinch of salt",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a small pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; a pinch of salt; 0.5 g is our estimate (house rule 4).",
+      "t": 248.519
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "shallot",
+      "text": "50 g shallot, finely diced",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 grams of Shallot",
+      "preparation": "finely diced",
+      "t": 86.22
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "10 g garlic (3 cloves), pressed",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams of garlic",
+      "preparation": "pressed",
+      "t": 88.14
+    },
+    {
+      "group": "Cooking liquid",
+      "ingredient": "marsala-wine",
+      "text": "250 g Marsala cooking wine",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 grams of Marsala",
+      "t": 94.2
+    },
+    {
+      "group": "Cooking liquid",
+      "ingredient": "chicken-broth",
+      "text": "100 g chicken stock",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 grams of chicken stock",
+      "t": 111.54
+    },
+    {
+      "group": "Cooking liquid",
+      "ingredient": "tomato-paste",
+      "text": "10 g tomato paste",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams of tomato paste",
+      "t": 111.54
+    },
+    {
+      "group": "Cooking liquid",
+      "ingredient": "worcestershire-sauce",
+      "text": "40 g Worcestershire sauce",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 grams of worch",
+      "t": 113.52
+    },
+    {
+      "group": "Cooking liquid",
+      "ingredient": "gelatin",
+      "text": "2 packets powdered gelatin (14 g)",
+      "quantity": 2,
+      "unit": "package",
+      "basis": "stated",
+      "evidence": "two packets of powdered gelatin",
+      "t": 115.799
+    },
+    {
+      "group": "Finish",
+      "ingredient": "butter-unsalted",
+      "text": "50 g cold butter",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 grams of cold butter",
+      "t": 317.759
+    }
+  ],
+  "steps": [
+    {
+      "t": 59,
+      "text": "Dice the mushrooms medium, finely dice the shallot and press the garlic."
+    },
+    {
+      "t": 90,
+      "text": "Whisk the Marsala, chicken stock, tomato paste, Worcestershire and gelatin together in a bowl."
+    },
+    {
+      "t": 242,
+      "text": "After searing the meat and setting it aside, add the butter, mushrooms and a small pinch of salt to the pan and cook, scraping the fond with a wooden spoon, until softened and lightly colored."
+    },
+    {
+      "t": 276,
+      "text": "Add the shallot and garlic and cook, scraping, until the shallots soften."
+    },
+    {
+      "t": 287,
+      "text": "Deglaze with the Marsala mixture, scrape up the rest of the fond and boil hard 7-10 minutes, until the bubbles are large and a spoon leaves a lazy trail."
+    },
+    {
+      "t": 316,
+      "text": "Turn the heat to low and stir in the cold butter until silky. Spoon over the rested meat."
+    }
+  ]
+}

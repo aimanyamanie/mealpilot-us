@@ -1,0 +1,217 @@
+{
+  "slug": "black-bean-tostadas-brian-lagerstrom",
+  "market": "US",
+  "title": "Refried Black Bean Tostadas with Avocado and Feta",
+  "summary": "Quick weeknight tostadas: canned black beans blended with spices and fried in olive oil into creamy refried beans, spread on warm corn tostadas and topped with avocado, cherry tomatoes and feta.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/EtDVHUoStXU.json"
+  },
+  "cuisine": "Mexican",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Ingredient Mexican Meals - Epic Flavor, Minimal Effort.' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This file is dish 1 of 5, the black bean tostadas. His 'five ingredients' count only fresh items; spices, salt, oil, vinegar, hot sauce and pantry items are extra. Written recipe: https://brianlagerstrom.com/recipes/5-ingredient-mexican-tostada/ (its schema names this video): 4 tostadas; prep 10 min, cook 15 min. It lists the bean amounts in grams and the toppings without amounts. Servings: 8, stated in the video ('we made enough refried beans for eight tostadas in total'); the card's 4 tostadas use the same full bean batch, so we follow the video and scale the shells and toppings to 8. Beans: two 15-oz cans, one drained and one with its liquid (850 g on the card, 425 g per can). The drained can is our estimate of 255 g of beans; the undrained can is 425 g, proposed as a new slug (beans with liquid). Estimates: olive oil for frying the beans 30 g ('a bunch'); 2 avocados (1/4 per tostada); cherry tomatoes 4-5 per tostada as he says, 36 x 17 g = 612 g; feta 15 g per tostada = 120 g; half a lime = 22 g of juice. Excluded: cider vinegar (the pantry alternative to lime) and the taco or hot sauce on top (no amount, house rule 24). Salt is kosher per the card.",
+  "ingredients": [
+    {
+      "group": "Refried black beans",
+      "ingredient": "black-beans-canned",
+      "text": "1 can (15 oz) black beans, drained",
+      "quantity": 255,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one can of black beans",
+      "amount_source": "our_estimate",
+      "amount_note": "Card: 850 g for two 15-oz cans (425 g each, with liquid). This can is drained; a 15-oz can drains to about 1 1/2 cups of beans, 255 g (our estimate).",
+      "t": 44.2
+    },
+    {
+      "group": "Refried black beans",
+      "ingredient": "black-beans-canned-with-liquid",
+      "text": "1 can (15 oz) black beans, not drained",
+      "quantity": 425,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a second can of black beans that's not drained",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/5-ingredient-mexican-tostada/",
+      "amount_note": "Card: '850 g canned black beans (2 15oz cans)'; one can with its liquid = 425 g.",
+      "t": 44.2
+    },
+    {
+      "group": "Refried black beans",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of salt",
+      "amount_note": "Video: '5 G of salt'; the card names kosher salt.",
+      "t": 49.92
+    },
+    {
+      "group": "Refried black beans",
+      "ingredient": "onion-powder",
+      "text": "10 g onion powder",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of onion powder",
+      "t": 52.12
+    },
+    {
+      "group": "Refried black beans",
+      "ingredient": "cumin",
+      "text": "10 g ground cumin",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of ground cumin",
+      "t": 52.12
+    },
+    {
+      "group": "Refried black beans",
+      "ingredient": "garlic-powder",
+      "text": "5 g garlic powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of garlic powder",
+      "t": 54.359
+    },
+    {
+      "group": "Refried black beans",
+      "ingredient": "olive-oil",
+      "text": "A good amount of olive oil, for frying the beans",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a bunch of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a bunch of olive oil'; card: 'olive oil', no amount. 30 g (about 2 Tbsp) is our estimate; it stays in the beans.",
+      "t": 70.479
+    },
+    {
+      "group": "Refried black beans",
+      "ingredient": "lime-juice",
+      "text": "Juice of 1/2 lime",
+      "quantity": 22,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "half of a lime",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: half a lime for acidity at serving. Converted by us: 1/2 x 44 g juice per lime = 22 g.",
+      "t": 151.0
+    },
+    {
+      "group": "Refried black beans",
+      "ingredient": "apple-cider-vinegar",
+      "text": "Cider vinegar (pantry-only option instead of lime)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "cider vinegar",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 106.079
+    },
+    {
+      "group": "To serve",
+      "ingredient": "tostada-shell",
+      "text": "8 corn tostada shells",
+      "quantity": 8,
+      "unit": "piece",
+      "basis": "estimated",
+      "evidence": "corn toasta",
+      "amount_source": "our_estimate",
+      "amount_note": "He reheats 4 shells for the plates shown and says the beans make 8 tostadas; we scale to 8 to match the 8 servings.",
+      "t": 107.68
+    },
+    {
+      "group": "To serve",
+      "ingredient": "avocado",
+      "text": "Diced fresh avocado",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "estimated",
+      "evidence": "Diced Fresh avocado",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount. About 1/4 avocado per tostada x 8 = 2 avocados (our estimate).",
+      "t": 124.64
+    },
+    {
+      "group": "To serve",
+      "ingredient": "tomato",
+      "text": "4-5 cherry tomatoes per tostada, sliced",
+      "quantity": 612,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "four to five sliced cherry tomatoes",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 4-5 cherry tomatoes per tostada. 4.5 x 8 = 36 tomatoes x 17 g (USDA cherry tomato) = 612 g; our conversion.",
+      "t": 127.479
+    },
+    {
+      "group": "To serve",
+      "ingredient": "feta",
+      "text": "Crumbled feta",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "crumbly salty feta cheese",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('the fifth ingredient'). About 15 g per tostada x 8 = 120 g (our estimate).",
+      "t": 137.239
+    },
+    {
+      "group": "To serve",
+      "ingredient": "hot-sauce",
+      "text": "Taco sauce or hot sauce",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "taco sauce or some hot sauce",
+      "in_nutrition": false,
+      "excluded_reason": "topping, amount not stated",
+      "t": 139.959
+    }
+  ],
+  "steps": [
+    {
+      "t": 40,
+      "text": "In a food processor combine one drained can of black beans, one undrained can, the salt, onion powder, cumin and garlic powder. Blend about 30 seconds until fairly smooth (or mash the beans in the pan)."
+    },
+    {
+      "t": 63,
+      "text": "Heat a large nonstick pan over medium-high, add a good amount of olive oil, then the bean puree. Fry about 10 minutes, stirring often, until slightly reduced and fragrant; keep it a little looser than you want, as it thickens on standing."
+    },
+    {
+      "t": 95,
+      "text": "Off the heat, brighten the beans with the juice of half a lime (or a splash of cider vinegar)."
+    },
+    {
+      "t": 106,
+      "text": "Warm the tostada shells in a 350°F oven for about 5 minutes."
+    },
+    {
+      "t": 113,
+      "text": "Spread each shell generously with beans, then top with diced avocado, 4-5 sliced cherry tomatoes and crumbled feta. Finish with taco sauce or hot sauce."
+    }
+  ]
+}

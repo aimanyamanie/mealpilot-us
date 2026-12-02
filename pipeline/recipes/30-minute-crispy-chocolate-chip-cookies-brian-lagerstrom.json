@@ -1,0 +1,221 @@
+{
+  "slug": "30-minute-crispy-chocolate-chip-cookies-brian-lagerstrom",
+  "market": "US",
+  "title": "30-Minute Thin and Crispy Chocolate Chip Cookies",
+  "summary": "A no-chill, melted-butter chocolate chip cookie with corn syrup, a single egg yolk, chopped 70% chocolate and toasted walnuts, baked straight away so it spreads thin, crisp and butterscotchy.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/uKXTgu0Irpc.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 26,
+  "servings_basis": "estimated",
+  "prep_minutes": 11,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The 30-Minute Thin and Crispy Chocolate Chip Cookie' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/crispy-chocolate-chip-cookie/ (embeds this video; amounts match the video; no yield or prep/cook times listed, bake 14-16 min). House rule 23: this is not a duplicate of crispy-chocolate-chip-cookies-brian-lagerstrom, which used a different written recipe (https://brianlagerstrom.com/recipes/crispy-cookies/, video 5oR29gOLyPU). That version uses 275 g butter, 125 g each of white and brown sugar and 285 g flour, scoops 45 g balls and chills them 10 minutes; this one uses 230 g butter, 100 g of each sugar and 270 g flour, mixes the melted butter and sugars 3-4 minutes on medium until lightly golden, and bakes the dough at room temperature with no chill. Servings: no yield in the video or on the card. The dough weighs about 1,070 g (230 + 100 + 100 + 30 + 17 yolk + 10 + 30 + 270 + 10 + 8 + 165 + 100); scooped 'slightly smaller than a golf ball' (about 40 g, our estimate) that gives about 26 cookies, so 26 servings of one cookie (estimated; house rule 15). Times: from his own breakdown in the video, 5 min to gather ingredients, 1 min to melt the butter and 5 min to mix (prep 11 min, not counting scooping), and a 15-minute bake (14-16 min); then 5 minutes on the tray and cooling on a rack, not in the times. For crunchier cookies he suggests baking 4-5 minutes longer (card: about 19 minutes). Milk: 'milk' in the video and on the card; whole milk assumed. Salt in the dough: 10 g 'salt' (video and card; not specified as kosher), so table salt. Not counted: the 1-2 extra chunks of chopped chocolate pressed on top of each cookie (no amount in the video or on the card; house rule 24, a judgment call since it adds chocolate). Flaky salt: 'a strong pinch' on each cookie, no amount; we count 0.2 g per cookie x 26 = 5.2 g (our estimate, house rule 4). Toasted macadamias are mentioned as a substitute for the walnuts (alternative, not used).",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "230 g (2 sticks) unsalted butter, melted and cooled",
+      "quantity": 230,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two sticks of butter or about 230 grams",
+      "preparation": "melted over very low heat, cooled",
+      "t": 25.5
+    },
+    {
+      "group": "Dough",
+      "ingredient": "brown-sugar",
+      "text": "100 g (1/2 cup) light brown sugar",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 grams of light brown sugar",
+      "t": 51.719
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "100 g (1/2 cup) granulated white sugar",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 grams of regular white sugar",
+      "t": 54.059
+    },
+    {
+      "group": "Dough",
+      "ingredient": "corn-syrup-light",
+      "text": "30 g (1 1/2 Tbsp) corn syrup",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 grams of corn syrup",
+      "t": 56.34
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg-yolk",
+      "text": "1 large egg yolk",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "add in one egg yolk",
+      "t": 101.4
+    },
+    {
+      "group": "Dough",
+      "ingredient": "vanilla-extract",
+      "text": "10 g (2 tsp) vanilla extract",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams of vanilla extract",
+      "t": 110.52
+    },
+    {
+      "group": "Dough",
+      "ingredient": "milk-whole",
+      "text": "30 g (2 Tbsp) milk",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 grams of milk",
+      "t": 112.5
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "270 g (2 cups) all-purpose flour",
+      "quantity": 270,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "270 grams of all-purpose flour",
+      "t": 128.64
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "10 g (2 tsp) salt",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams of salt",
+      "t": 130.619
+    },
+    {
+      "group": "Dough",
+      "ingredient": "baking-soda",
+      "text": "8 g (1/2 Tbsp) baking soda",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 grams of baking soda",
+      "t": 130.619
+    },
+    {
+      "group": "Dough",
+      "ingredient": "chocolate-dark",
+      "text": "165 g (6 oz) 70% cacao baking chocolate, chopped",
+      "quantity": 165,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "165 grams of chopped chocolate",
+      "preparation": "chopped into small squares",
+      "t": 191.159
+    },
+    {
+      "group": "Dough",
+      "ingredient": "walnuts",
+      "text": "100 g (1 cup) toasted walnuts, chopped",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 grams of chopped toasted walnuts",
+      "preparation": "toasted, chopped",
+      "t": 237.42
+    },
+    {
+      "group": "Topping",
+      "ingredient": "chocolate-dark",
+      "text": "1-2 extra chunks of chopped chocolate on each cookie",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "one to two chunks of chopped chocolate right on top of each cookie",
+      "in_nutrition": false,
+      "excluded_reason": "topping, amount not stated",
+      "t": 370.44
+    },
+    {
+      "group": "Topping",
+      "ingredient": "salt",
+      "text": "A strong pinch of flaky salt on each cookie",
+      "quantity": 5.2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "strong pinch of flaky salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 0.2 g per cookie x 26 cookies = 5.2 g is our estimate (house rule 4).",
+      "t": 374.34
+    }
+  ],
+  "steps": [
+    {
+      "t": 23,
+      "text": "Melt the butter in a pan over the lowest heat possible, then set it aside so it is melted but not hot."
+    },
+    {
+      "t": 49,
+      "text": "In a stand mixer bowl, weigh the brown sugar, white sugar and corn syrup."
+    },
+    {
+      "t": 71,
+      "text": "With the paddle on medium speed, stream in the melted butter and mix 3-4 minutes, just until smooth and lightly golden; you are not trying to whip in air."
+    },
+    {
+      "t": 99,
+      "text": "Add the egg yolk, vanilla and milk and mix on low 30-45 seconds until combined."
+    },
+    {
+      "t": 124,
+      "text": "Add the flour, salt and baking soda and mix on low about 30 seconds, only until combined, so the cookies stay brittle rather than chewy."
+    },
+    {
+      "t": 186,
+      "text": "Add the chopped chocolate and walnuts and mix briefly on low to distribute."
+    },
+    {
+      "t": 328,
+      "text": "Without chilling, scoop pieces a little smaller than a golf ball and set six at a time on a parchment-lined sheet tray; they will spread."
+    },
+    {
+      "t": 368,
+      "text": "Press one or two chunks of chocolate on top of each and sprinkle with a strong pinch of flaky salt."
+    },
+    {
+      "t": 382,
+      "text": "Bake at 325°F for 14-16 minutes (about 15), or 4-5 minutes longer for extra crunch."
+    },
+    {
+      "t": 395,
+      "text": "Let the cookies sit on the tray about 5 minutes, then move them to a wire rack to cool and crisp."
+    }
+  ]
+}

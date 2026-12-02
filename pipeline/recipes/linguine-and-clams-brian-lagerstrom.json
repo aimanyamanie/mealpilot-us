@@ -1,0 +1,184 @@
+{
+  "slug": "linguine-and-clams-brian-lagerstrom",
+  "market": "US",
+  "title": "Linguine and Clams in White Wine Butter Sauce",
+  "summary": "Linguine tossed in a garlicky, chili-flecked white wine and clam juice reduction, finished with canned clams, parsley and a stick of butter for a glossy sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/3klNRVxgnM4.json"
+  },
+  "cuisine": "Italian",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '4 Simple Italian Dishes Anyone Can Master' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes four dishes; each is its own file. Written recipe: https://brianlagerstrom.com/recipes/linguine-and-clams/ (serves 2; prep 5 min, cook 15 min). All amounts are stated in grams in the video and match the card, except the olive oil ('a few tablespoons'; no card amount; 3 Tbsp is our estimate). Clams: two 185 g cans of cooked clams (card: 370 g). The juice is reduced in the sauce and the meat is added at the end, so all of it counts, but the meat and juice need different records. Neither the video nor the card gives the split; we use a Bar Harbor 6.5 oz chopped clam label (1 can drained = 65 g): 130 g meat (new slug clams-canned, drained solids) and 240 g juice (clam-juice). Both lines are estimates. Wine: dry white, reduced by half; counted as cooking alcohol (house rule 17). Butter: unsalted per the card. Not counted: the salt in the pasta water (house rule 4) and the parsley and olive oil garnish (no amounts). The card's 'kosher salt to taste' is not used in the video.",
+  "ingredients": [
+    {
+      "group": "Pasta",
+      "ingredient": "kosher-salt",
+      "text": "Salt, for the pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "salty pasta water",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water",
+      "t": 211.68
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "300 g dried linguine",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of linguine",
+      "t": 209.799
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "A few tablespoons of olive oil",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a few tablespoons of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a few tablespoons'; the card gives no amount. 3 Tbsp is our estimate.",
+      "t": 228.239
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "30 g garlic (6-8 cloves), sliced",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of sliced garlic",
+      "preparation": "sliced",
+      "t": 230.48
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chili-flakes",
+      "text": "2 g chili flakes",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of chili flakes",
+      "t": 238.079
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "white-wine",
+      "text": "300 g dry white wine",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of dry white wine",
+      "t": 252.519
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "clam-juice",
+      "text": "Juice from two 185 g cans of cooked clams",
+      "quantity": 240,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two 185 g cans of cooked clams",
+      "amount_source": "our_estimate",
+      "amount_note": "Two 185 g (6.5 oz) cans of cooked clams = 370 g can contents (card: 370 g). The juice goes into the sauce and the meat goes in at the end, so both count. Split by a Bar Harbor 6.5 oz chopped-clam label (1 can drained = 65 g, about 35%): 370 - 130 g meat = 240 g juice.",
+      "t": 260.16
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "clams-canned",
+      "text": "Meat from two 185 g cans of cooked clams",
+      "quantity": 130,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two 185 g cans of cooked clams",
+      "amount_source": "our_estimate",
+      "amount_note": "Two 185 g (6.5 oz) cans of cooked clams = 370 g can contents (card: 370 g). The juice goes into the sauce and the meat goes in at the end, so both count. Split by a Bar Harbor 6.5 oz chopped-clam label (1 can drained = 65 g, about 35%): 2 x 65 g = 130 g drained meat.",
+      "t": 260.16
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "parsley",
+      "text": "About 20 g fresh parsley, chopped",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a bunch of chopped parsley maybe 20 g",
+      "preparation": "chopped",
+      "t": 348.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "butter-unsalted",
+      "text": "115 g (1 stick) unsalted butter",
+      "quantity": 115,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "115 g or one stick of butter",
+      "t": 350.759
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parsley",
+      "text": "More chopped parsley and a drizzle of olive oil, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "hit it with some chopped parsley and a little bit of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 387.599
+    }
+  ],
+  "steps": [
+    {
+      "t": 209,
+      "text": "Drop the linguine into a large pot of well-salted boiling water, stir so it doesn't stick and cook about 8 minutes, to al dente."
+    },
+    {
+      "t": 226,
+      "text": "Meanwhile, heat a few tablespoons of olive oil in a large nonstick pan over medium heat and cook the sliced garlic about 2 minutes, until soft and fragrant."
+    },
+    {
+      "t": 238,
+      "text": "Add the chili flakes and fry about 2 minutes more to flavor the oil."
+    },
+    {
+      "t": 252,
+      "text": "Pour in the wine and simmer until the alcohol smell is gone and it has reduced by half, about 2 minutes."
+    },
+    {
+      "t": 260,
+      "text": "Strain the canned clams, pouring their juice into the pan and setting the meat aside. Reduce the liquid by half again, to about a cup."
+    },
+    {
+      "t": 341,
+      "text": "Lift the pasta into the pan with tongs. Add the clam meat, parsley and butter and toss constantly about 30 seconds, until the sauce turns silky and creamy."
+    },
+    {
+      "t": 379,
+      "text": "Twirl into shallow bowls, spoon the clams and sauce left in the pan on top, and finish with more parsley and a little olive oil."
+    }
+  ]
+}

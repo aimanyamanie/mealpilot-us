@@ -1,0 +1,559 @@
+{
+  "slug": "tonkotsu-ramen-brian-lagerstrom",
+  "market": "US",
+  "title": "Creamy Tonkotsu Ramen with Homemade Noodles",
+  "summary": "A two-day tonkotsu: pressure-cooked pork-bone broth boiled hard and blended until milky, a soy-kombu-bonito tare, braised pork shoulder chashu, alkaline homemade noodles, soy-marinated jammy eggs and a gochujang aroma oil.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Pln23pOMNlU.json"
+  },
+  "cuisine": "Japanese",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": 270,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Rich and Creamy Tonkotsu Ramen (with Noodle Recipe)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/tonkotsu-ramen/ (serves 4; prep 360 min, cook 270 min). Servings: 4, from the card and the four 5 oz noodle portions. Times: cook 270 min from the card; prep is left null because the card's 6 hours include the 30-minute dough rest, cooling the chashu and the 4-24 hour egg marinade (house rule 13). It is a two-day project. Broth: the 5 lb of neck bones, the fist-sized trotter and the fist-sized piece of fatback are strained out (not counted), as are the blanching water. Each bowl takes 350 g of broth, so 1,400 g is counted, as the pork-stock row (an unsalted home-prepared stock proxy). That proxy has far less fat than an emulsified tonkotsu, so we add the fat rendered from the fatback as an estimated lard line: fatback about 200 g (fist-sized; our estimate) x about 88% fat (USDA raw backfat) = about 176 g fat; about half renders into the broth over 80 minutes under pressure plus 30 minutes at a hard boil = about 88 g; the broth is about 3,600 g (5,000 g water reduced 25-30%), and the four bowls take 1,400 g, 39%, so 88 x 0.39 = 34 g. Fat from the neck-bone marrow and meat is not estimated, so fat is probably still understated (a judgment call). Tare: every amount stated except the water, which the captions garble ('and5 100 G'); the card says 1,500 g. The dried kombu, bonito, anchovies and shiitake are strained out (not counted; they still flag fish). Soy sauce, sugar and water count at 50% (see the share note on each line). 'Light soy sauce' uses the regular soy-sauce row. Chashu: he braises a 3-4 lb boneless shoulder (card 1,500 g / 3 lb) but each bowl gets only two slices and the rest is left over; we count 400 g raw (two slices about 70 g cooked per bowl, about 100 g raw at a ~70% braise yield; our estimate). The searing olive oil, ginger, water and 500 g soy sauce stay in the braising liquid, which is not served; the meat absorbs some of its salt, not counted. Noodles: all four portions are eaten, so the whole dough counts (house rule 15); the trimmed edges (small) are included, the dusting flour is not. 'Baked soda' is baking soda baked at 225°F for an hour into sodium carbonate; 8 g of sodium carbonate is entered as the 12.68 g of baking soda it is made from (2 NaHCO3 -> Na2CO3 + H2O + CO2; 168.02 / 105.99 g), which keeps the sodium right. The 'itty bitty' amount of egg-yellow food coloring is not counted. Noodle-cooking water salt is excluded (house rule 4). Eggs: he cooks six, but each bowl gets 'one half' of an egg in the video (the card says 'a halved egg', which may mean a whole egg in two halves); the transcript wins, so 2 eggs for 4 bowls (judgment call). The egg marinade (water, mirin, soy sauce) is poured off (house rule 3). Aroma oil: the video says gochujang 'chili bean paste'; the card says gochujang. 25% of the batch is counted (house rule 10). Scallions: 'a full grip' per bowl, no amount; garnish not counted (house rule 8).",
+  "ingredients": [
+    {
+      "group": "Pork broth",
+      "ingredient": "pork-neck-bones",
+      "text": "5 lb pork neck bones",
+      "quantity": 5,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "five lounds of pork neck bones",
+      "in_nutrition": false,
+      "excluded_reason": "strained out; the broth is counted below",
+      "amount_note": "as bought, bone-in",
+      "t": 36.28
+    },
+    {
+      "group": "Pork broth",
+      "ingredient": "pork-trotter",
+      "text": "1 fist-sized piece of pork trotter",
+      "quantity": 1,
+      "unit": "piece",
+      "basis": "stated",
+      "evidence": "a chunk of pork troter",
+      "in_nutrition": false,
+      "excluded_reason": "strained out; the broth is counted below",
+      "t": 55.199
+    },
+    {
+      "group": "Pork broth",
+      "ingredient": "pork-fatback",
+      "text": "1 fist-sized piece of pork fatback (or pork belly)",
+      "quantity": 1,
+      "unit": "piece",
+      "basis": "stated",
+      "evidence": "a chunk of pork fatback",
+      "in_nutrition": false,
+      "excluded_reason": "strained out; its rendered fat is counted on the lard line",
+      "t": 63.64
+    },
+    {
+      "group": "Pork broth",
+      "ingredient": "water",
+      "text": "Water to cover, for blanching (poured off)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "cover these bones with water",
+      "in_nutrition": false,
+      "excluded_reason": "blanching water, poured off",
+      "t": 68.4
+    },
+    {
+      "group": "Pork broth",
+      "ingredient": "water",
+      "text": "5,000 g (5 L) water, for pressure-cooking the broth",
+      "quantity": 5000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5,000 G or about 5 L of water",
+      "in_nutrition": false,
+      "excluded_reason": "becomes the broth, which is counted as pork stock",
+      "t": 93.28
+    },
+    {
+      "group": "Pork broth",
+      "ingredient": "pork-stock",
+      "text": "350 g emulsified pork broth per bowl (1,400 g for 4 bowls)",
+      "quantity": 1400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 G of the pork broth",
+      "amount_note": "350 g per bowl stated, x 4 bowls. Pork-stock row is an unsalted home-prepared stock proxy (see recipe notes).",
+      "t": 813.0
+    },
+    {
+      "group": "Pork broth",
+      "ingredient": "lard",
+      "text": "Rendered pork fat in the broth (our estimate)",
+      "quantity": 34,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "with a good amount of that pork fat on top",
+      "amount_source": "our_estimate",
+      "amount_note": "Fatback ~200 g (fist-sized, our estimate) x ~88% fat = ~176 g; about half renders = ~88 g into ~3,600 g of broth (5,000 g reduced 25-30%); 4 bowls take 1,400 g = 39%: 88 x 0.39 = 34 g.",
+      "t": 816.56
+    },
+    {
+      "group": "Tare",
+      "ingredient": "kombu",
+      "text": "30 g kombu",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of kbu",
+      "in_nutrition": false,
+      "excluded_reason": "strained out of the tare",
+      "t": 114.92
+    },
+    {
+      "group": "Tare",
+      "ingredient": "bonito-flakes",
+      "text": "30 g bonito flakes",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of Bonito flakes",
+      "in_nutrition": false,
+      "excluded_reason": "strained out of the tare",
+      "t": 117.439
+    },
+    {
+      "group": "Tare",
+      "ingredient": "anchovy-dried",
+      "text": "30 g salted dried anchovies",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of salted and dried Anchovies",
+      "in_nutrition": false,
+      "excluded_reason": "strained out of the tare",
+      "t": 121.28
+    },
+    {
+      "group": "Tare",
+      "ingredient": "mushroom-shiitake-dried",
+      "text": "30 g dried shiitake",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of dried shitake",
+      "in_nutrition": false,
+      "excluded_reason": "strained out of the tare",
+      "t": 123.64
+    },
+    {
+      "group": "Tare (200 g per bowl)",
+      "ingredient": "soy-sauce",
+      "text": "500 g light soy sauce",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "500 G of light soy sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "500 g stated (full batch). Share: 4 bowls x 200 g = 800 g of tare. The batch is 2,005 g of liquid; the 120 g of dried kombu, bonito, anchovy and shiitake soak some up and some steams off during the hour at ~200°F, so we estimate about 1,600 g strains out, and 800 g is 50% (our estimate). 500 x 0.5 = 250 g.",
+      "t": 139.28
+    },
+    {
+      "group": "Tare (200 g per bowl)",
+      "ingredient": "sugar",
+      "text": "5 g sugar",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 g of sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated (full batch). Share: 4 bowls x 200 g = 800 g of tare. The batch is 2,005 g of liquid; the 120 g of dried kombu, bonito, anchovy and shiitake soak some up and some steams off during the hour at ~200°F, so we estimate about 1,600 g strains out, and 800 g is 50% (our estimate). 5 x 0.5 = 2.5 g.",
+      "t": 147.72
+    },
+    {
+      "group": "Tare (200 g per bowl)",
+      "ingredient": "water",
+      "text": "1,500 g water",
+      "quantity": 750,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "and5 100 G of water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/tonkotsu-ramen/",
+      "amount_note": "Captions garbled ('and5 100 G of water'); card tare line: 1500 g water. Share: 4 bowls x 200 g = 800 g of tare. The batch is 2,005 g of liquid; the 120 g of dried kombu, bonito, anchovy and shiitake soak some up and some steams off during the hour at ~200°F, so we estimate about 1,600 g strains out, and 800 g is 50% (our estimate). 1,500 x 0.5 = 750 g.",
+      "t": 147.72
+    },
+    {
+      "group": "Chashu",
+      "ingredient": "pork-shoulder",
+      "text": "3-4 lb boneless pork shoulder, tied (two slices per bowl)",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "3 to 4 lounds of boneless pork shoulder",
+      "preparation": "tied into a roast, seared, braised 90-100 minutes, chilled and sliced",
+      "amount_source": "our_estimate",
+      "amount_note": "3-4 lb stated (card 1,500 g), but each bowl gets two slices and the rest is left over. Two slices ~70 g cooked per bowl ~ 100 g raw at a ~70% braise yield; x 4 bowls = 400 g raw (our estimate).",
+      "t": 171.159
+    },
+    {
+      "group": "Chashu",
+      "ingredient": "olive-oil",
+      "text": "A generous squeeze of olive oil, for searing",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "generous squeezer of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "searing oil left in the braising liquid, which is not served",
+      "t": 212.959
+    },
+    {
+      "group": "Chashu",
+      "ingredient": "water",
+      "text": "3,000 g water",
+      "quantity": 3000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3,000 G of water",
+      "in_nutrition": false,
+      "excluded_reason": "braising liquid, not served",
+      "t": 236.879
+    },
+    {
+      "group": "Chashu",
+      "ingredient": "ginger",
+      "text": "1 knob ginger (2 in), sliced",
+      "quantity": 1,
+      "unit": "piece",
+      "basis": "stated",
+      "evidence": "sliced knob of Ginger",
+      "in_nutrition": false,
+      "excluded_reason": "braising liquid aromatics, not served",
+      "t": 239.64
+    },
+    {
+      "group": "Chashu",
+      "ingredient": "soy-sauce",
+      "text": "500 g soy sauce",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "500 G of soy sauce",
+      "in_nutrition": false,
+      "excluded_reason": "braising liquid, not served",
+      "t": 239.64
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "bread-flour",
+      "text": "450 g bread flour",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 G of bread flour",
+      "t": 440.96
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "kosher-salt",
+      "text": "5 g salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of salt",
+      "t": 440.96
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "baking-soda",
+      "text": "8 g baked soda (baking soda baked into sodium carbonate)",
+      "quantity": 12.68,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "8 G of baked soda",
+      "amount_source": "our_estimate",
+      "amount_note": "8 g of baked soda (sodium carbonate) stated; entered as the baking soda it is made from: 8 x 168.02 / 105.99 = 12.68 g, which keeps the sodium the same.",
+      "t": 440.96
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "food-coloring-yellow",
+      "text": "A tiny bit of egg-yellow food coloring",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "egg yellow food coloring",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 485.759
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "water",
+      "text": "160 g water",
+      "quantity": 160,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "160 G of water",
+      "t": 509.0
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "bread-flour",
+      "text": "Flour, for dusting the sheets",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "flower each side liberally",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 643.6
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "salt",
+      "text": "Lightly salted water, for boiling the noodles",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly salted boiling water",
+      "in_nutrition": false,
+      "excluded_reason": "salt in noodle-cooking water",
+      "t": 853.32
+    },
+    {
+      "group": "Soy eggs",
+      "ingredient": "egg",
+      "text": "6 eggs, boiled 7 minutes (half an egg per bowl)",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "drop six eggs",
+      "amount_source": "our_estimate",
+      "amount_note": "He cooks 6 eggs, and each bowl gets 'one half of my soy marinated eggs' (transcript); 4 bowls x 1/2 = 2 eggs. The card's 'a halved egg' could mean a whole egg, 4 eggs.",
+      "t": 705.36
+    },
+    {
+      "group": "Soy eggs",
+      "ingredient": "water",
+      "text": "50 g water, for the egg marinade",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "cover with 50 g of water",
+      "in_nutrition": false,
+      "excluded_reason": "egg marinade, poured off",
+      "t": 728.8
+    },
+    {
+      "group": "Soy eggs",
+      "ingredient": "mirin",
+      "text": "50 g mirin, for the egg marinade",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of mirin",
+      "in_nutrition": false,
+      "excluded_reason": "egg marinade, poured off",
+      "t": 728.8
+    },
+    {
+      "group": "Soy eggs",
+      "ingredient": "soy-sauce",
+      "text": "50 g soy sauce, for the egg marinade",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of soy sauce",
+      "in_nutrition": false,
+      "excluded_reason": "egg marinade, poured off",
+      "t": 731.48
+    },
+    {
+      "group": "Aroma oil (a dab per bowl)",
+      "ingredient": "canola-oil",
+      "text": "75 g canola oil",
+      "quantity": 18.75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "75 G of canola oil",
+      "amount_source": "our_estimate",
+      "amount_note": "75 g stated (full batch). 25% of the batch counted (house rule 10: a chili oil spooned on as a topping, no share stated); he adds 'a tidy dab' per bowl. Batch about 200 g, so about 12 g per bowl. 75 x 0.25 = 18.75 g.",
+      "t": 749.16
+    },
+    {
+      "group": "Aroma oil (a dab per bowl)",
+      "ingredient": "sesame-oil",
+      "text": "10 g sesame oil",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 G of sesame oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (full batch). 25% of the batch counted (house rule 10: a chili oil spooned on as a topping, no share stated); he adds 'a tidy dab' per bowl. Batch about 200 g, so about 12 g per bowl. 10 x 0.25 = 2.5 g.",
+      "t": 749.16
+    },
+    {
+      "group": "Aroma oil (a dab per bowl)",
+      "ingredient": "garlic",
+      "text": "10 g garlic, minced",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 G of minced garlic",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (full batch). 25% of the batch counted (house rule 10: a chili oil spooned on as a topping, no share stated); he adds 'a tidy dab' per bowl. Batch about 200 g, so about 12 g per bowl. 10 x 0.25 = 2.5 g.",
+      "t": 751.92
+    },
+    {
+      "group": "Aroma oil (a dab per bowl)",
+      "ingredient": "ginger",
+      "text": "10 g ginger, grated",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 G of Ginger",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (full batch). 25% of the batch counted (house rule 10: a chili oil spooned on as a topping, no share stated); he adds 'a tidy dab' per bowl. Batch about 200 g, so about 12 g per bowl. 10 x 0.25 = 2.5 g.",
+      "t": 751.92
+    },
+    {
+      "group": "Aroma oil (a dab per bowl)",
+      "ingredient": "gochujang",
+      "text": "30 g gochujang",
+      "quantity": 7.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "30 G of Goa Jang chili bean paste",
+      "amount_source": "our_estimate",
+      "amount_note": "30 g stated (full batch). 25% of the batch counted (house rule 10: a chili oil spooned on as a topping, no share stated); he adds 'a tidy dab' per bowl. Batch about 200 g, so about 12 g per bowl. 30 x 0.25 = 7.5 g.",
+      "t": 764.24
+    },
+    {
+      "group": "Aroma oil (a dab per bowl)",
+      "ingredient": "paprika",
+      "text": "5 g paprika",
+      "quantity": 1.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 G of paprika",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated (full batch). 25% of the batch counted (house rule 10: a chili oil spooned on as a topping, no share stated); he adds 'a tidy dab' per bowl. Batch about 200 g, so about 12 g per bowl. 5 x 0.25 = 1.25 g.",
+      "t": 767.0
+    },
+    {
+      "group": "Aroma oil (a dab per bowl)",
+      "ingredient": "mirin",
+      "text": "50 g mirin",
+      "quantity": 12.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 g of mirin and 10 G of honey",
+      "amount_source": "our_estimate",
+      "amount_note": "50 g stated (full batch). 25% of the batch counted (house rule 10: a chili oil spooned on as a topping, no share stated); he adds 'a tidy dab' per bowl. Batch about 200 g, so about 12 g per bowl. 50 x 0.25 = 12.5 g.",
+      "t": 771.959
+    },
+    {
+      "group": "Aroma oil (a dab per bowl)",
+      "ingredient": "honey",
+      "text": "10 g honey",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 G of honey",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (full batch). 25% of the batch counted (house rule 10: a chili oil spooned on as a topping, no share stated); he adds 'a tidy dab' per bowl. Batch about 200 g, so about 12 g per bowl. 10 x 0.25 = 2.5 g.",
+      "t": 771.959
+    },
+    {
+      "group": "To serve",
+      "ingredient": "green-onion",
+      "text": "A big pinch of very thinly sliced scallions per bowl",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "very thinly sliced scallions",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 875.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 36,
+      "text": "Day 1, broth: put the pork neck bones, trotter and fatback in a stockpot, cover with water and bring to a hard boil. Pour off the water and rinse the bones."
+    },
+    {
+      "t": 91,
+      "text": "Pressure-cook the bones with 5 L of water on high for 1 hour 20 minutes (or simmer 4-5 hours)."
+    },
+    {
+      "t": 106,
+      "text": "Tare: combine the kombu, bonito, anchovies, shiitake, light soy sauce, sugar and water, bring to just below a simmer and steep 1 hour, then strain."
+    },
+    {
+      "t": 166,
+      "text": "Chashu: tie the pork shoulder into a tight roast, sear it on all sides in olive oil in a Dutch oven, then add the water, sliced ginger and soy sauce."
+    },
+    {
+      "t": 242,
+      "text": "Simmer covered on low about 90-100 minutes, until soft but not shreddable. Cool in the liquid about an hour, then wrap and refrigerate."
+    },
+    {
+      "t": 261,
+      "text": "Return the broth and bones to a stockpot and boil hard for 30 minutes, until milky and reduced by a quarter to a third, then strain out the solids."
+    },
+    {
+      "t": 436,
+      "text": "Day 2, noodles: in a food processor mix the bread flour, salt and baked soda, then stream in the water tinted with a little yellow food coloring until pebbly. Rest 30 minutes."
+    },
+    {
+      "t": 530,
+      "text": "Press the crumbs into a mass, cut into four strips, join them into one long belt and roll it flatter. Run it through a pasta roller on the widest setting, fold and repeat, then thin it gradually; fold and repeat until a smooth, chewy sheet on setting 6."
+    },
+    {
+      "t": 638,
+      "text": "Cut the sheet into 12-inch lengths, flour both sides, trim the edges and corners, cut through a spaghetti cutter and portion into four 5 oz nests."
+    },
+    {
+      "t": 703,
+      "text": "Boil six eggs exactly 7 minutes, chill in ice water, peel and marinate in water, mirin and soy sauce for 4-24 hours."
+    },
+    {
+      "t": 741,
+      "text": "Aroma oil: warm the canola and sesame oils with the garlic and ginger until fragrant, stir in the gochujang and paprika for 30 seconds, add the mirin and honey, then blend smooth."
+    },
+    {
+      "t": 798,
+      "text": "Slice the chilled chashu. For each bowl, bring 200 g tare and 350 g broth with its fat to a hard boil and warm a bowl in the oven."
+    },
+    {
+      "t": 832,
+      "text": "Blend the broth with an immersion blender for about 10 seconds until creamy, and warm two slices of chashu in it."
+    },
+    {
+      "t": 849,
+      "text": "Boil a portion of noodles in lightly salted water for 90 seconds and put them in the hot bowl of broth."
+    },
+    {
+      "t": 868,
+      "text": "Top with the chashu, half a marinated egg, thinly sliced scallions and a dab of aroma oil."
+    }
+  ]
+}

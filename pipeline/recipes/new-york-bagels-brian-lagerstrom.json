@@ -1,0 +1,170 @@
+{
+  "slug": "new-york-bagels-brian-lagerstrom",
+  "market": "US",
+  "title": "Cold-Fermented New York-Style Bagels",
+  "summary": "Stiff, hand-kneaded bread-flour dough with diastatic malt, shaped into 12 rings and cold-fermented for up to 24 hours, then boiled in molasses water and baked on wet bagel boards for a thin, blistered crust and a chewy crumb.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/fTEOs9BkF2c.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 35,
+  "cook_minutes": 30,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Secret to Authentic New York Style Bagels at Home' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/new-york-bagels/ (yield 12 bagels; prep time listed as 1 day because it includes the cold ferment; cook 30 min). Servings: 12 bagels of about 120 g dough each, stated in the video and on the card; one bagel = one serving. Times: cook 30 min is the card's; prep 35 min is our estimate of hands-on work (mixing, 8-10 min of kneading in the video or 10-12 min on the card, shaping 12 rings). Not in the times: the 1-hour bulk ferment and the cold ferment of at least 4 hours, preferably 24 hours. The video bakes six bagels at a time on two bagel boards, so a full batch may take longer than the card's 30 minutes. Every dough amount is stated in grams in the video and matches the card. Salt: the video says '20 g of salt'; the card says kosher salt, so we use kosher salt (same USDA record). Diastatic malt powder is a new ingredient proxied by barley malt flour (see the new-ingredient CSV); he says 10 g sugar can stand in, which we list as an excluded alternative. Boiling liquid: about 4 quarts of water (card: 3-4 L) with 50 g molasses; the bagels are only dipped for 30 seconds a side and the liquid is discarded, so the molasses is not counted (like pasta-water salt). The pan spray on the trays has no amount and is not listed. Seeded bagels: he shows rolling boiled bagels in a tray of seeds of your choice; the card lists an optional everything-seasoning batch (50 g each of flaky salt, black and white sesame, poppy seeds, dried garlic and dried onion) but no amount per bagel, so seeds are excluded. The whipped cream cheese shmear he makes at the end is a separate component file (whipped-cream-cheese-shmear-brian-lagerstrom). The New York tap-water blind test is commentary only.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "530 g tap water at 86°F (30°C)",
+      "quantity": 530,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "530 G of 86f tap water",
+      "t": 37.16
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "3 g instant yeast",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 G of instant yeast",
+      "t": 49.84
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "940 g bread flour",
+      "quantity": 940,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "940 G of bread flour",
+      "t": 60.64
+    },
+    {
+      "group": "Dough",
+      "ingredient": "diastatic-malt-powder",
+      "text": "10 g diastatic malt powder",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of diastatic malt powder",
+      "t": 60.64
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "Or 10 g sugar in place of the malt powder",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "Sub in 10 g of sugar",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 77.84
+    },
+    {
+      "group": "Dough",
+      "ingredient": "kosher-salt",
+      "text": "20 g kosher salt",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of salt",
+      "amount_note": "Video: '20 g of salt'; the card specifies kosher salt.",
+      "t": 81.24
+    },
+    {
+      "group": "Boiling",
+      "ingredient": "molasses",
+      "text": "50 g molasses, stirred into about 4 quarts of boiling water",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of molasses",
+      "in_nutrition": false,
+      "excluded_reason": "in the boiling water, which is discarded",
+      "t": 464.08
+    },
+    {
+      "group": "Topping (optional)",
+      "ingredient": "sesame-seeds",
+      "text": "Seeds of your choice, for seeded bagels",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "full of the seeds of your choice",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 644.36
+    }
+  ],
+  "steps": [
+    {
+      "t": 35,
+      "text": "In a medium bowl, stir the instant yeast into the 86°F water until it dissolves; the dough is very dry, so the yeast needs to be dissolved first."
+    },
+    {
+      "t": 59,
+      "text": "Add the bread flour, malt powder and salt. Stir with a sturdy spoon until a shaggy mass forms, then switch to a wet hand and squeeze and fold until no dry flour is left."
+    },
+    {
+      "t": 140,
+      "text": "Turn the dough out and knead by pushing it away with the heel of one palm, then the other, for about 8-10 minutes, until it feels strong and a tug stretches it without tearing."
+    },
+    {
+      "t": 230,
+      "text": "Put the dough in a lidded bowl and let it bulk ferment for 1 hour at room temperature, until it has grown by about half."
+    },
+    {
+      "t": 309,
+      "text": "Cut the dough into 12 pieces of about 120 g. Press each into a rectangle, roll it up into a 4-5 inch log, then roll it out to about 10 inches without tapering the ends."
+    },
+    {
+      "t": 336,
+      "text": "Wrap each rope around your hand with a 3-inch overlap, squeeze the ends together and roll the seam on the board to seal it into a ring."
+    },
+    {
+      "t": 368,
+      "text": "Set the bagels on two parchment-lined trays lightly sprayed with pan spray, cover, and refrigerate for at least 4 hours and preferably 24."
+    },
+    {
+      "t": 460,
+      "text": "Bring about 4 quarts of water to a boil and stir in the molasses. Heat the oven to 475°F with a pizza steel or stone inside, and soak the bagel boards until the burlap and cedar are saturated."
+    },
+    {
+      "t": 528,
+      "text": "Cut the parchment so each bagel sits on its own piece. Lower three bagels at a time into the water top side first, boil 30 seconds, flip and boil 30 seconds more, then set them on a tray bottom side down."
+    },
+    {
+      "t": 581,
+      "text": "Place the boiled bagels top side down on the wet burlap and bake on the steel for 5 minutes."
+    },
+    {
+      "t": 603,
+      "text": "Flip the bagels off the boards so the top faces up and bake 12-15 minutes more, about 20 minutes in total, until deeply browned and blistered."
+    },
+    {
+      "t": 632,
+      "text": "For seeded bagels, press each one top side down into a tray of seeds right after boiling, then bake seed side down on the boards for 5 minutes, flip and finish as above."
+    }
+  ]
+}

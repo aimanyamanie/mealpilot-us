@@ -1,0 +1,162 @@
+{
+  "slug": "herby-marinade-brian-lagerstrom",
+  "market": "US",
+  "title": "Herby Basil, Parsley and Lemon Zest Marinade",
+  "summary": "A bright green blender marinade of basil, parsley, rosemary, garlic, Dijon and lemon zest emulsified with avocado oil, for shrimp, thin cutlets or salmon.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/a34svWWhVUk.json"
+  },
+  "cuisine": "Mediterranean",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 0,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Easy Marinades to INSTANTLY UPGRADE Your Cooking' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). First of three marinades in the video; each has its own component file, and the grilled dish he makes with it has its own recipe (grilled-herby-shrimp-skewers-brian-lagerstrom). Written recipe: https://brianlagerstrom.com/recipes/herby-marinade/ (yield '1 cup of marinade'; its prep 30 min and cook 10 min cover salting, marinating and grilling the shrimp). Time: he says each marinade comes together in under 5 minutes, so prep 5 min, no cooking. Servings: the batch weighs about 227 g (about 1 cup), counted as 8 servings of about 2 Tbsp (house rule 14; our estimate). Every amount is stated in grams in the video except the garlic ('three to four garlic cloves'), for which we use the card's 15 g. Salt: the card says kosher salt. Oil: he uses avocado oil and says not to use olive oil, which turns bitter in a blender. He deliberately uses lemon zest, not juice. The hand-chopped version uses the same ingredients. How he uses it: salt the meat separately (about 5 g per lb), toss with about half the marinade, chill 20-30 minutes, and brush a little of the reserved half on after cooking; the rest keeps frozen.",
+  "ingredients": [
+    {
+      "group": "Herby marinade",
+      "ingredient": "basil-fresh",
+      "text": "15 g fresh basil leaves",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add 15 G of Basil",
+      "t": 24.88
+    },
+    {
+      "group": "Herby marinade",
+      "ingredient": "rosemary-fresh",
+      "text": "5 g fresh rosemary leaves",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of Rosemary",
+      "t": 24.88
+    },
+    {
+      "group": "Herby marinade",
+      "ingredient": "parsley",
+      "text": "25 g fresh parsley leaves (no stems)",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of parsley leaves only",
+      "preparation": "leaves only",
+      "t": 27.48
+    },
+    {
+      "group": "Herby marinade",
+      "ingredient": "garlic",
+      "text": "3-4 garlic cloves (15 g)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three to four garlic cloves",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/herby-marinade/",
+      "amount_note": "Video: 'three to four garlic cloves'; card: 15 g garlic (3-4 cloves).",
+      "t": 36.879
+    },
+    {
+      "group": "Herby marinade",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of salt",
+      "t": 36.879
+    },
+    {
+      "group": "Herby marinade",
+      "ingredient": "sugar",
+      "text": "10 g sugar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of sugar",
+      "t": 38.8
+    },
+    {
+      "group": "Herby marinade",
+      "ingredient": "oregano-dried",
+      "text": "2 g dried oregano",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 G of oregano",
+      "t": 38.8
+    },
+    {
+      "group": "Herby marinade",
+      "ingredient": "water",
+      "text": "40 g water",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 G of water",
+      "t": 38.8
+    },
+    {
+      "group": "Herby marinade",
+      "ingredient": "avocado-oil",
+      "text": "75 g avocado oil (neutral oil; not olive oil)",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 G of neutral oil I'm using avocado",
+      "t": 41.64
+    },
+    {
+      "group": "Herby marinade",
+      "ingredient": "dijon-mustard",
+      "text": "25 g Dijon mustard",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of Deon mustard",
+      "t": 49.48
+    },
+    {
+      "group": "Herby marinade",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 1-2 lemons (about 10 g)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "the zest of 1 to two lemons are about 10 G worth",
+      "t": 51.879
+    }
+  ],
+  "steps": [
+    {
+      "t": 23,
+      "text": "Put the basil, rosemary, parsley leaves, garlic, salt, sugar, oregano, water, avocado oil, Dijon and lemon zest in a blender."
+    },
+    {
+      "t": 64,
+      "text": "Blend on high for no more than about 20 seconds, until a smooth, bright green paste forms; blending longer heats it and turns it brown."
+    },
+    {
+      "t": 85,
+      "text": "No blender: chop the herbs with the salt until very fine, grate in the lemon zest and garlic and chop them in, then stir in the mustard, oil, water, sugar and oregano."
+    },
+    {
+      "t": 190,
+      "text": "To use, salt the meat on its own first, then toss it with about half the marinade; keep the rest for brushing on after cooking or freeze it."
+    }
+  ]
+}

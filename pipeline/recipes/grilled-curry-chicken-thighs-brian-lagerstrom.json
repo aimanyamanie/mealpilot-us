@@ -1,0 +1,210 @@
+{
+  "slug": "grilled-curry-chicken-thighs-brian-lagerstrom",
+  "market": "US",
+  "title": "Grilled Peanut Curry Chicken Thighs",
+  "summary": "Boneless chicken thighs salted, marinated in a peanut, ginger, turmeric and fish sauce paste, grilled until charred, then brushed with more fresh marinade.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/a34svWWhVUk.json"
+  },
+  "cuisine": "Southeast Asian",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Easy Marinades to INSTANTLY UPGRADE Your Cooking' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The chicken dish made with the third (aromatic) marinade; the marinade is also its own component (aromatic-curry-marinade-brian-lagerstrom). Written recipe: https://brianlagerstrom.com/recipes/aromatic-marinade/ (1 kg / 2 lb boneless skinless thighs; prep 45 min, cook 20 min). Times: cook 20 min from the card (the video grills 5-6 minutes per side); prep is left null because the card's 45 minutes include the 10-minute salt rest and the 20-30 minute marinade (house rule 13). Servings: not stated; 2 lb of boneless thighs counted as 4 servings of about 8 oz raw (our estimate). Salt: 10 g on the thighs (stated). Marinade: a thick paste that stays on the meat, so it counts (house rule 3). He adds 'four tablespoons of sauce, or three if you like it mild, five if you want it peanut buttery'; the card says half the batch. Four level tablespoons would be only about a quarter of a 1-cup batch, but in the same video he calls 'four tablespoons' 'about half' of the spicy marinade, so we follow the card's half (judgment call). He then brushes on 'some fresh aromatic marinade' after grilling. Each marinade line counts 62.5% of the batch: the half plus 25% of the reserved half for the brushing (house rule 10's brushed share; our estimate). Grill oil ('very hot oiled grates') has no amount and is not counted. Broiler option: high broiler, 5-6 minutes per side. He also likes this marinade on shrimp.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "2 lb boneless skinless chicken thighs",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "2 lounds of high surface area meat ... boneless skinless chicken thighs",
+      "t": 614.64
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "kosher-salt",
+      "text": "10 g salt",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "sprinkle the thighs with 10 G of salt",
+      "t": 620.079
+    },
+    {
+      "group": "Aromatic curry marinade (about half to marinate, a little brushed on)",
+      "ingredient": "peanut-butter-unsalted",
+      "text": "25 g unsalted peanut butter",
+      "quantity": 15.625,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 G of unsalted peanut butter",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (full batch, about 240 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 25 x 0.625 = 15.625 g.",
+      "t": 563.56
+    },
+    {
+      "group": "Aromatic curry marinade (about half to marinate, a little brushed on)",
+      "ingredient": "onion-red",
+      "text": "40 g red onion, roughly chopped",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "40 G Red Onion",
+      "preparation": "roughly chopped (or grated by hand)",
+      "amount_source": "our_estimate",
+      "amount_note": "40 g stated (full batch, about 240 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 40 x 0.625 = 25 g.",
+      "t": 567.0
+    },
+    {
+      "group": "Aromatic curry marinade (about half to marinate, a little brushed on)",
+      "ingredient": "garlic",
+      "text": "15 g garlic",
+      "quantity": 9.375,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "15 G garlic",
+      "amount_source": "our_estimate",
+      "amount_note": "15 g stated (full batch, about 240 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 15 x 0.625 = 9.375 g.",
+      "t": 567.0
+    },
+    {
+      "group": "Aromatic curry marinade (about half to marinate, a little brushed on)",
+      "ingredient": "turmeric",
+      "text": "2 g ground turmeric",
+      "quantity": 1.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 G turmeric",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated (full batch, about 240 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 2 x 0.625 = 1.25 g.",
+      "t": 569.68
+    },
+    {
+      "group": "Aromatic curry marinade (about half to marinate, a little brushed on)",
+      "ingredient": "curry-powder",
+      "text": "5 g curry powder",
+      "quantity": 3.125,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 G curry powder",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated (full batch, about 240 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 5 x 0.625 = 3.125 g.",
+      "t": 569.68
+    },
+    {
+      "group": "Aromatic curry marinade (about half to marinate, a little brushed on)",
+      "ingredient": "fish-sauce",
+      "text": "40 g fish sauce",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "40 G fish sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "40 g stated (full batch, about 240 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 40 x 0.625 = 25 g.",
+      "t": 569.68
+    },
+    {
+      "group": "Aromatic curry marinade (about half to marinate, a little brushed on)",
+      "ingredient": "lime-juice",
+      "text": "Juice of 1 lime (about 25 g)",
+      "quantity": 15.625,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "the juice of a whole lime or about 25 G",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (full batch, about 240 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 25 x 0.625 = 15.625 g.",
+      "t": 572.48
+    },
+    {
+      "group": "Aromatic curry marinade (about half to marinate, a little brushed on)",
+      "ingredient": "ginger",
+      "text": "15-20 g fresh ginger, grated unpeeled (17.5 g)",
+      "quantity": 10.9375,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "unpeeled knob of Ginger",
+      "preparation": "grated on a microplane, unpeeled",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/aromatic-marinade/",
+      "amount_note": "Video: 'an unpeeled knob of ginger', no weight; card: 15-20 g fresh ginger, grated. We use the midpoint, 17.5 g. Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 17.5 x 0.625 = 10.9375 g.",
+      "t": 574.56
+    },
+    {
+      "group": "Aromatic curry marinade (about half to marinate, a little brushed on)",
+      "ingredient": "brown-sugar",
+      "text": "40 g brown sugar",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "40 G of brown sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "40 g stated (full batch, about 240 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 40 x 0.625 = 25 g.",
+      "t": 583.16
+    },
+    {
+      "group": "Aromatic curry marinade (about half to marinate, a little brushed on)",
+      "ingredient": "canola-oil",
+      "text": "30 g neutral oil",
+      "quantity": 18.75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "30 G of neutral oil",
+      "amount_source": "our_estimate",
+      "amount_note": "30 g stated (full batch, about 240 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 30 x 0.625 = 18.75 g.",
+      "t": 585.32
+    },
+    {
+      "group": "Grill",
+      "ingredient": "canola-oil",
+      "text": "Oil, for the grill grates",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "very hot oiled grates",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 640.04
+    }
+  ],
+  "steps": [
+    {
+      "t": 619,
+      "text": "Sprinkle the chicken thighs with the salt and let them sit about 10 minutes."
+    },
+    {
+      "t": 625,
+      "text": "Toss the thighs with about half the aromatic marinade until well coated, keeping the rest, and refrigerate 20-30 minutes."
+    },
+    {
+      "t": 639,
+      "text": "Grill on very hot, oiled grates 5-6 minutes, flip, and cook 5-6 minutes more until charred and cooked through."
+    },
+    {
+      "t": 667,
+      "text": "Rest briefly, then brush on some of the fresh reserved marinade."
+    },
+    {
+      "t": 691,
+      "text": "No grill: cook under a high broiler about 5-6 minutes per side."
+    }
+  ]
+}

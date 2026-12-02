@@ -1,0 +1,411 @@
+{
+  "slug": "corned-beef-and-cabbage-brian-lagerstrom",
+  "market": "US",
+  "title": "Home-Cured Braised Corned Beef and Cabbage",
+  "summary": "Brisket point wet-cured for 5-7 days, seared, then braised low and slow until tender; cabbage wedges, red potatoes and carrots are poached in the braising liquid and served with a horseradish cream.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/AwFFqdyQf20.json"
+  },
+  "cuisine": "Irish-American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": 360,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Secrets to Perfect Corned Beef & Cabbage' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/corned-beef/ (8 portions; prep listed as 7,200 min, i.e. the 5-day cure; cook 360 min). Times: cook 360 min from the card (braise 5-7 hours at 275°F, then the vegetables poach about 15 minutes while the beef rests ~20 minutes at 200°F). Prep is left null: the card's prep is the 5-7 day cure (house rule 13), and hands-on time is not given. Beef: he cures 5-6 lb of brisket point (the card: 2 1/2 kg), so we count the card's 2.5 kg, which sits inside the video's range. The brine (water, salt, sugar, pink curing salt, spices, garlic, ice) is a liquid brine that is poured off, so it is excluded (house rule 3); to capture the cure the beef is entered as USDA raw corned beef brisket rather than fresh brisket. He says store-bought corned beef works with the same method. The point is fattier than an average brisket, so fat may be understated. Searing oil: 'a long squiggle' in the video; the card says about 2 Tbsp, which we count (it stays in the pot with the beef and the poaching liquid; a judgment call, since most of that liquid is not served). The braising water and the cooking liquid ladled over the beef and drizzled on the plate have no amount and are not counted; the vegetables also pick up some salt from it (not counted). Sachet: garlic, bay leaves, coriander, peppercorns and mustard seed in cheesecloth (amounts from the card), removed; not counted. Carrot: one giant ('horse') carrot; card 200-250 g, midpoint 225 g. Cabbage: 'a small head' with the outer 8-9 leaves removed, then 7-8 inches across; no weight anywhere. We estimate 900 g after trimming (about USDA's medium head, 908 g), between 'small' and the stated size. Potatoes: 'about a dozen small red ones', halved; no weight. We estimate 70 g each, 840 g (USDA's 'small' red potato is much larger than the small creamer-type potatoes shown). Horseradish cream: every amount stated except the pepper ('a dozen or so cranks', 0.4 g our estimate). It is drizzled on the beef and the card says to top each plate with it, so the whole batch (about 293 g, ~37 g per portion) is counted (house rule 1; a judgment call, since he calls it 'a little' on his plate). Salt: the card specifies kosher salt in the brine and the sauce.",
+  "ingredients": [
+    {
+      "group": "Brine",
+      "ingredient": "water",
+      "text": "1,000 g water",
+      "quantity": 1000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "pour 1,000 gram of water",
+      "in_nutrition": false,
+      "excluded_reason": "liquid brine, discarded (house rule 3); the cure is carried by the corned beef record",
+      "t": 21.48
+    },
+    {
+      "group": "Brine",
+      "ingredient": "kosher-salt",
+      "text": "250 g kosher salt",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 g of salt",
+      "in_nutrition": false,
+      "excluded_reason": "liquid brine, discarded (house rule 3); the cure is carried by the corned beef record",
+      "t": 23.76
+    },
+    {
+      "group": "Brine",
+      "ingredient": "sugar",
+      "text": "100 g sugar",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of sugar",
+      "in_nutrition": false,
+      "excluded_reason": "liquid brine, discarded (house rule 3); the cure is carried by the corned beef record",
+      "t": 23.76
+    },
+    {
+      "group": "Brine",
+      "ingredient": "curing-salt",
+      "text": "15 g pink curing salt #1",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of pink salt",
+      "in_nutrition": false,
+      "excluded_reason": "liquid brine, discarded (house rule 3); the cure is carried by the corned beef record",
+      "t": 26.84
+    },
+    {
+      "group": "Brine",
+      "ingredient": "bay-leaf",
+      "text": "4-5 bay leaves",
+      "quantity": 5,
+      "unit": null,
+      "basis": "stated",
+      "evidence": "four to five bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "liquid brine, discarded (house rule 3); the cure is carried by the corned beef record",
+      "t": 40.76
+    },
+    {
+      "group": "Brine",
+      "ingredient": "mustard-seed",
+      "text": "15 g mustard seeds",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of mustard seeds",
+      "in_nutrition": false,
+      "excluded_reason": "liquid brine, discarded (house rule 3); the cure is carried by the corned beef record",
+      "t": 42.76
+    },
+    {
+      "group": "Brine",
+      "ingredient": "coriander",
+      "text": "15 g coriander seed",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of coriander seed",
+      "in_nutrition": false,
+      "excluded_reason": "liquid brine, discarded (house rule 3); the cure is carried by the corned beef record",
+      "t": 42.76
+    },
+    {
+      "group": "Brine",
+      "ingredient": "black-pepper",
+      "text": "15 g whole black peppercorns",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of whole black peppercorns",
+      "in_nutrition": false,
+      "excluded_reason": "liquid brine, discarded (house rule 3); the cure is carried by the corned beef record",
+      "t": 45.28
+    },
+    {
+      "group": "Brine",
+      "ingredient": "garlic",
+      "text": "5-6 garlic cloves, smashed",
+      "quantity": 6,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "5 to six smashed garlic cloves",
+      "in_nutrition": false,
+      "excluded_reason": "liquid brine, discarded (house rule 3); the cure is carried by the corned beef record",
+      "t": 47.92
+    },
+    {
+      "group": "Brine",
+      "ingredient": "water",
+      "text": "1,000 g ice",
+      "quantity": 1000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1,000 G of ice",
+      "in_nutrition": false,
+      "excluded_reason": "liquid brine, discarded (house rule 3); the cure is carried by the corned beef record",
+      "t": 78.52
+    },
+    {
+      "group": "Beef",
+      "ingredient": "corned-beef-brisket",
+      "text": "5-6 lb brisket point (2.5 kg), wet-cured 5-7 days",
+      "quantity": 2.5,
+      "unit": "kg",
+      "basis": "stated",
+      "evidence": "5 to six lbs of Brisket point",
+      "preparation": "cured in the brine 5-7 days, rinsed and patted dry",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/corned-beef/",
+      "amount_note": "Video: 5-6 lb of brisket point; card: 2 1/2 kg brisket point, within the video's range. Entered as raw corned beef brisket to carry the cure.",
+      "t": 131.64
+    },
+    {
+      "group": "Braise",
+      "ingredient": "canola-oil",
+      "text": "About 2 Tbsp high-smoke-point oil, for searing",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "long squiggle of high smoke point oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/corned-beef/",
+      "amount_note": "Video: 'a long squiggle'; card cooking step: a generous amount of high smoke point oil (2 Tbsp or so).",
+      "t": 239.04
+    },
+    {
+      "group": "Braise",
+      "ingredient": "water",
+      "text": "Water to cover about 90% of the beef",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "as much water as it takes to cover about 90%",
+      "in_nutrition": false,
+      "excluded_reason": "braising liquid, not served apart from a drizzle",
+      "t": 262.12
+    },
+    {
+      "group": "Sachet",
+      "ingredient": "garlic",
+      "text": "4-5 garlic cloves, smashed",
+      "quantity": 5,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "smash garlic",
+      "in_nutrition": false,
+      "excluded_reason": "aromatics tied in a sachet and removed",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/corned-beef/",
+      "amount_note": "Video: smashed garlic, no count; card sachet: 4-5 cloves.",
+      "t": 271.199
+    },
+    {
+      "group": "Sachet",
+      "ingredient": "bay-leaf",
+      "text": "A couple of bay leaves",
+      "quantity": 2,
+      "unit": null,
+      "basis": "stated",
+      "evidence": "a couple bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "aromatics tied in a sachet and removed",
+      "t": 271.199
+    },
+    {
+      "group": "Sachet",
+      "ingredient": "coriander",
+      "text": "5 g coriander seeds",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "some coriander seeds",
+      "in_nutrition": false,
+      "excluded_reason": "aromatics tied in a sachet and removed",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/corned-beef/",
+      "amount_note": "Video: some coriander seeds; card sachet: 5 g.",
+      "t": 271.199
+    },
+    {
+      "group": "Sachet",
+      "ingredient": "black-pepper",
+      "text": "5 g black peppercorns",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a shake of black peppercorns",
+      "in_nutrition": false,
+      "excluded_reason": "aromatics tied in a sachet and removed",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/corned-beef/",
+      "amount_note": "Video: a shake of black peppercorns; card sachet: 5 g.",
+      "t": 273.16
+    },
+    {
+      "group": "Sachet",
+      "ingredient": "mustard-seed",
+      "text": "5 g mustard seeds",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "some mustard seeds",
+      "in_nutrition": false,
+      "excluded_reason": "aromatics tied in a sachet and removed",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/corned-beef/",
+      "amount_note": "Video: some mustard seeds; card sachet: 5 g.",
+      "t": 274.8
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "carrot",
+      "text": "1 giant carrot (200-250 g), large oblique cuts",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a giant carrot",
+      "preparation": "cut into large obliques",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/corned-beef/",
+      "amount_note": "Video: one giant ('horse') carrot, no weight; card: 1 giant carrot, 200-250 g. Midpoint 225 g.",
+      "t": 409.639
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "cabbage-green",
+      "text": "1 small head green cabbage, outer leaves removed, cut into 10 wedges",
+      "quantity": 900,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a small head of green cabbage",
+      "preparation": "outer 8-9 leaves removed, cut into 10 wedges through the core",
+      "amount_source": "our_estimate",
+      "amount_note": "No weight in the video or on the card. After peeling it is 7-8 in across; 900 g (about USDA's 908 g medium head) is our estimate.",
+      "t": 445.12
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "potato-red",
+      "text": "About 12 small red potatoes, halved",
+      "quantity": 840,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about a dozen small red ones",
+      "preparation": "halved",
+      "amount_source": "our_estimate",
+      "amount_note": "About 12 small red potatoes stated, no weight. 12 x 70 g = 840 g is our estimate.",
+      "t": 487.759
+    },
+    {
+      "group": "Horseradish cream",
+      "ingredient": "sour-cream",
+      "text": "125 g sour cream",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 G of sour cream",
+      "t": 583.04
+    },
+    {
+      "group": "Horseradish cream",
+      "ingredient": "mayonnaise",
+      "text": "75 g mayonnaise",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 G of mayo",
+      "t": 583.04
+    },
+    {
+      "group": "Horseradish cream",
+      "ingredient": "kosher-salt",
+      "text": "3 g kosher salt",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 G of salt",
+      "t": 586.04
+    },
+    {
+      "group": "Horseradish cream",
+      "ingredient": "water",
+      "text": "15 g water",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of water",
+      "t": 586.04
+    },
+    {
+      "group": "Horseradish cream",
+      "ingredient": "black-pepper",
+      "text": "A dozen or so cranks of black pepper",
+      "quantity": 0.4,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a dozen or so cranks of black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No weight ('a dozen or so cranks'; card: large pinch of 12 cranks). 0.4 g is our estimate.",
+      "t": 586.04
+    },
+    {
+      "group": "Horseradish cream",
+      "ingredient": "horseradish-prepared",
+      "text": "75 g prepared horseradish",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 G of prepared horseradish",
+      "t": 590.44
+    }
+  ],
+  "steps": [
+    {
+      "t": 19,
+      "text": "5-7 days ahead, boil the water with the salt, sugar, pink salt, bay leaves, mustard seed, coriander, peppercorns and smashed garlic for 5 minutes."
+    },
+    {
+      "t": 76,
+      "text": "Pour the hot brine over the ice to dilute and chill it."
+    },
+    {
+      "t": 152,
+      "text": "Submerge the brisket point in the cold brine and refrigerate 5-7 days."
+    },
+    {
+      "t": 170,
+      "text": "Rinse the cured beef under water and pat it completely dry."
+    },
+    {
+      "t": 233,
+      "text": "Heat oil in a large heavy pot over medium-high and sear the beef 4-5 minutes per side, pressing it down for contact."
+    },
+    {
+      "t": 260,
+      "text": "Add water to cover about 90% of the beef and tuck in a cheesecloth sachet of garlic, bay leaves, coriander, peppercorns and mustard seed. Bring to a boil, cover and braise in a 275°F oven 5-7 hours."
+    },
+    {
+      "t": 354,
+      "text": "When the meat has some give but still holds together, move it to a baking dish with a couple of ladles of cooking liquid, cover with foil and hold in a 200°F oven about 20 minutes."
+    },
+    {
+      "t": 402,
+      "text": "Bring the cooking liquid back to a simmer. Cut the carrot into large obliques, trim the cabbage and cut it into 10 wedges through the core, and halve the potatoes."
+    },
+    {
+      "t": 506,
+      "text": "Add the vegetables to the liquid and poach at a bare simmer (about 200°F) for about 15 minutes, until the potatoes and carrots are tender."
+    },
+    {
+      "t": 581,
+      "text": "Stir together the sour cream, mayo, salt, water, pepper and horseradish."
+    },
+    {
+      "t": 572,
+      "text": "Slice the beef, plate it with the vegetables, spoon over a little cooking liquid and drizzle the horseradish cream on the beef."
+    }
+  ]
+}

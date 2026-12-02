@@ -1,0 +1,234 @@
+{
+  "slug": "miso-glazed-salmon-succotash-brian-lagerstrom",
+  "market": "US",
+  "title": "Sheet Pan Miso-Glazed Salmon with Corn and Asparagus Succotash",
+  "summary": "Salmon brushed with a honey-miso glaze and roasted over a sheet pan succotash of corn, asparagus, scallions and broccolini, finished with a drizzle of the reserved glaze.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/LvDBFMN3E6k.json"
+  },
+  "cuisine": "Asian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Easy (and Healthy) Sheet Pan Meals' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/miso-glazed-salmon-with-corn-amp-asparagus-succotash/ (servings: 6; prep 20 min, cook 20 min). The video says all three recipes make six adult-sized portions. He calls this his favorite of the three. Cod, halibut or chicken thighs are suggested substitutes (not counted). Salmon: six portions plated as six-ouncers, 36 oz (card: 1 kg). Glaze: he brushes about half of the 210 g batch on the fish ('don't be shy'; it is the fish's only seasoning) and reserves the rest 'for saucing later on or another week night'. At plating he drizzles 'some of' the reserved glaze, thinned with 1 Tbsp each of olive oil and rice vinegar; the card says to drizzle with the reserved glaze. We count the brushed half in full and half of the reserved half (house rule 10 default share): 75% of each glaze ingredient, and 50% of the thinning oil and vinegar. Succotash: the video's bowl weights are used (400 g corn, 250 g asparagus, 125 g scallions, 150 g broccolini); the card says 450 g asparagus, which matches the 1 lb he starts with before trimming. Roasting oil ('a long squeezer'): 2 Tbsp is our estimate, counted (house rule 24 judgment call). Pepper: 20-25 grinds, 1.4 g estimated. Fresh corn kernels are a new ingredient slug (corn-kernels-fresh).",
+  "ingredients": [
+    {
+      "group": "Salmon",
+      "ingredient": "salmon",
+      "text": "6 farmed salmon portions (about 6 oz each)",
+      "quantity": 36,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "six six portions of farmed salmon",
+      "amount_note": "Video: six portions, plated as 'a six-ouncer' (6 x 6 oz = 36 oz). Card: 1 kg portioned into 170 g / 6 oz pieces.",
+      "t": 592.2
+    },
+    {
+      "group": "Miso glaze",
+      "ingredient": "soy-sauce",
+      "text": "25 g soy sauce",
+      "quantity": 18.75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 g of soy sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (whole batch). Glaze batch stated; 75% counted: half the batch is brushed onto the salmon and stays on it (counted in full), and he drizzles 'some of' the reserved half, counted at 50% (house rule 10 default): 18.75 g.",
+      "t": 604.24
+    },
+    {
+      "group": "Miso glaze",
+      "ingredient": "sesame-oil",
+      "text": "25 g toasted sesame oil",
+      "quantity": 18.75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 g of sesame oil",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (whole batch). Glaze batch stated; 75% counted: half the batch is brushed onto the salmon and stays on it (counted in full), and he drizzles 'some of' the reserved half, counted at 50% (house rule 10 default): 18.75 g.",
+      "t": 604.24
+    },
+    {
+      "group": "Miso glaze",
+      "ingredient": "rice-vinegar",
+      "text": "10 g rice vinegar",
+      "quantity": 7.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 g of rice vinegar",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (whole batch). Glaze batch stated; 75% counted: half the batch is brushed onto the salmon and stays on it (counted in full), and he drizzles 'some of' the reserved half, counted at 50% (house rule 10 default): 7.5 g.",
+      "t": 606.88
+    },
+    {
+      "group": "Miso glaze",
+      "ingredient": "honey",
+      "text": "50 g honey",
+      "quantity": 37.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 g of honey",
+      "amount_source": "our_estimate",
+      "amount_note": "50 g stated (whole batch). Glaze batch stated; 75% counted: half the batch is brushed onto the salmon and stays on it (counted in full), and he drizzles 'some of' the reserved half, counted at 50% (house rule 10 default): 37.5 g.",
+      "t": 606.88
+    },
+    {
+      "group": "Miso glaze",
+      "ingredient": "miso",
+      "text": "100 g white miso",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "100 g of white miso",
+      "amount_source": "our_estimate",
+      "amount_note": "100 g stated (whole batch). Glaze batch stated; 75% counted: half the batch is brushed onto the salmon and stays on it (counted in full), and he drizzles 'some of' the reserved half, counted at 50% (house rule 10 default): 75 g.",
+      "t": 609.36
+    },
+    {
+      "group": "Miso glaze",
+      "ingredient": "olive-oil",
+      "text": "1 Tbsp olive oil, to thin the reserved glaze",
+      "quantity": 0.5,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "tablespoon each of olive oil and rice vinegar",
+      "amount_source": "our_estimate",
+      "amount_note": "1 Tbsp stated, stirred into the reserved half of the glaze; 50% counted like the drizzle it thins (house rule 10).",
+      "t": 782.72
+    },
+    {
+      "group": "Miso glaze",
+      "ingredient": "rice-vinegar",
+      "text": "1 Tbsp rice vinegar, to thin the reserved glaze",
+      "quantity": 0.5,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "tablespoon each of olive oil and rice vinegar",
+      "amount_source": "our_estimate",
+      "amount_note": "1 Tbsp stated, stirred into the reserved half of the glaze; 50% counted like the drizzle it thins (house rule 10).",
+      "t": 782.72
+    },
+    {
+      "group": "Succotash",
+      "ingredient": "corn-kernels-fresh",
+      "text": "400 g corn kernels (from 4 fresh ears)",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 g of corn 250 asparagus 125 scaling and 150 broccolini",
+      "amount_note": "Video: kernels cut from four fresh ears, 400 g in the bowl (card: 400 g). Thawed, blotted frozen corn also works.",
+      "t": 701.6
+    },
+    {
+      "group": "Succotash",
+      "ingredient": "asparagus",
+      "text": "250 g asparagus, woody ends trimmed, cut into 3/4-inch coins",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "trimmed, cut into 3/4-inch coins",
+      "basis": "stated",
+      "evidence": "400 g of corn 250 asparagus 125 scaling and 150 broccolini",
+      "amount_note": "Video: he starts from 1 lb of asparagus and has 250 g in the bowl after trimming; the card says 450 g. We use the 250 g in the bowl (transcript wins).",
+      "t": 701.6
+    },
+    {
+      "group": "Succotash",
+      "ingredient": "green-onion",
+      "text": "125 g scallions (2 bunches, white and light green parts), cut into coins",
+      "quantity": 125,
+      "unit": "g",
+      "preparation": "green tops removed, cut into coins",
+      "basis": "stated",
+      "evidence": "400 g of corn 250 asparagus 125 scaling and 150 broccolini",
+      "amount_note": "Video: two bunches, green ends saved for another use; 125 g in the bowl (card: 125 g, 3-4 bunches).",
+      "t": 701.6
+    },
+    {
+      "group": "Succotash",
+      "ingredient": "broccolini",
+      "text": "150 g broccolini (1 bunch), cut into small coins",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "cut into small coins",
+      "basis": "stated",
+      "evidence": "400 g of corn 250 asparagus 125 scaling and 150 broccolini",
+      "t": 701.6
+    },
+    {
+      "group": "Succotash",
+      "ingredient": "olive-oil",
+      "text": "A long squeeze of olive oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "add in a long squeezer of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a long squeezer') or on the card ('olive oil'). 2 Tbsp for about 925 g of vegetables is our estimate; it roasts onto the vegetables, so it is counted.",
+      "t": 707.24
+    },
+    {
+      "group": "Succotash",
+      "ingredient": "kosher-salt",
+      "text": "About 10 g kosher salt (two big pinches)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two big grips of salt maybe 10 g worth",
+      "t": 709.0
+    },
+    {
+      "group": "Succotash",
+      "ingredient": "black-pepper",
+      "text": "20-25 cranks of black pepper",
+      "quantity": 1.4,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 to 25 cranks of black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No weight in the video or on the card. 22.5 grinds at about 0.06 g per grind = 1.4 g, our estimate.",
+      "t": 711.56
+    }
+  ],
+  "steps": [
+    {
+      "t": 604,
+      "text": "Blend the soy sauce, sesame oil, rice vinegar, honey and white miso until smooth. Set aside about half for serving."
+    },
+    {
+      "t": 626,
+      "text": "Brush the salmon portions generously with the rest of the glaze and let them sit on a sheet tray while you prep the vegetables."
+    },
+    {
+      "t": 643,
+      "text": "Cut the kernels off the corn. Trim the asparagus and cut it into 3/4-inch coins. Slice the white and light green parts of the scallions and the broccolini into small coins."
+    },
+    {
+      "t": 707,
+      "text": "Toss the vegetables with olive oil, about 10 g of salt and plenty of black pepper. Spread them on a sheet tray preheated in a 450F oven and roast 15-20 minutes."
+    },
+    {
+      "t": 737,
+      "text": "Add the salmon on the top rack and roast both about 8-10 minutes more, until the salmon is about 135F (medium) and the vegetables are tender and lightly charred."
+    },
+    {
+      "t": 769,
+      "text": "Thin the reserved glaze with a tablespoon each of olive oil and rice vinegar. Plate the succotash, top with the salmon and drizzle with the glaze."
+    }
+  ]
+}

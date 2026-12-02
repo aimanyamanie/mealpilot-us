@@ -1,0 +1,207 @@
+{
+  "slug": "hash-brown-quesadilla-tacos-brian-lagerstrom",
+  "market": "US",
+  "title": "Hash Brown Quesadilla Breakfast Tacos",
+  "summary": "Crispy shredded-russet hash browns and a hard-fried egg in corn tortillas griddled with melted Chihuahua cheese, topped with pico de gallo, hot sauce and cilantro; a 15-minute breakfast taco.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/tjrjrQ-mRdg.json"
+  },
+  "cuisine": "Tex-Mex",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'These SUPERFAST Tacos Redefine Breakfast.' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). First of three tacos in the video; the second is bean-and-bacon-breakfast-tacos-brian-lagerstrom, and the third (chorizo and egg) is already in the catalogue as chorizo-egg-tacos-brian-lagerstrom. Written recipe: https://brianlagerstrom.com/recipes/hashbrown-quesadilla-taco/ (4 tacos; prep 5 min, cook 10 min). Servings: 4 tacos, one per serving; he says one medium-to-large russet makes enough hash browns for four medium tacos, and the card yields 4. The video builds one taco; amounts for four come from the card where the video gives none. Potato: one medium russet; the card gives 200 g. Cheese: 'about a cup' grated for four tacos; the card gives 100 g, which we use. Eggs: one per taco (card: 4 eggs). Tortillas: white corn (he notes flour tortillas work too); 4 tortillas at 26 g each (a standard 6-inch corn tortilla) = 104 g is our conversion. Salt and pepper (house rule 4, our estimates): a strong pinch of salt on the potatoes, 1 g; 'a bunch' of black pepper, 0.3 g; a generous pinch of salt per egg, 1.5 g for four. Not counted: the olive oil for the hash browns ('slightly above average') and the bit more for the eggs, with no amount in the video or on the card (house rule 24), and the pico de gallo (store-bought in the video), hot or taco sauce and chopped cilantro toppings, which have no amounts.",
+  "ingredients": [
+    {
+      "group": "Hash browns",
+      "ingredient": "potato-russet",
+      "text": "1 medium russet potato (200 g), peeled and coarsely grated, squeezed dry",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "medium sized Russet potato",
+      "preparation": "peeled, grated on the large holes, squeezed dry",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/hashbrown-quesadilla-taco/",
+      "amount_note": "Video: one medium russet, no weight; card: 200 g medium russet potato.",
+      "t": 10.14
+    },
+    {
+      "group": "Hash browns",
+      "ingredient": "olive-oil",
+      "text": "A slightly above average amount of olive oil, plus a little for the eggs",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "slightly above average amount of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 65.1
+    },
+    {
+      "group": "Hash browns",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt and then a bunch of black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a strong pinch'; card: 1 pinch kosher salt. 1 g for 200 g of potato is our estimate (house rule 4).",
+      "t": 69.72
+    },
+    {
+      "group": "Hash browns",
+      "ingredient": "black-pepper",
+      "text": "A good amount of black pepper",
+      "quantity": 0.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a bunch of black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a bunch'; card: 1 pinch. 0.3 g is our estimate.",
+      "t": 69.72
+    },
+    {
+      "group": "Tacos",
+      "ingredient": "chihuahua-cheese",
+      "text": "About 1 cup (100 g) Chihuahua cheese, coarsely grated",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about a Cup's worth of this cheese",
+      "preparation": "grated on the large holes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/hashbrown-quesadilla-taco/",
+      "amount_note": "Video: 'about a cup's worth' for four tacos; card: 100 g shredded chihuahua cheese.",
+      "t": 104.1
+    },
+    {
+      "group": "Tacos",
+      "ingredient": "egg",
+      "text": "4 large eggs (1 per taco)",
+      "quantity": 4,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "drop in an egg",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/hashbrown-quesadilla-taco/",
+      "amount_note": "Video: one egg per taco, shown for one taco; card: 4 eggs (1 per taco).",
+      "t": 137.16
+    },
+    {
+      "group": "Tacos",
+      "ingredient": "kosher-salt",
+      "text": "A generous pinch of salt per egg",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a generous pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a generous pinch' per egg; card: salt lightly). 1.5 g for four eggs is our estimate (house rule 4).",
+      "t": 137.16
+    },
+    {
+      "group": "Tacos",
+      "ingredient": "corn-tortilla",
+      "text": "4 white corn tortillas",
+      "quantity": 104,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "white corn tortilla",
+      "amount_source": "our_estimate",
+      "amount_note": "Card: 4 corn tortillas (the video shows one per taco). 4 x 26 g (a standard 6-inch corn tortilla) = 104 g is our conversion.",
+      "t": 142.2
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "salsa",
+      "text": "Pico de gallo (store-bought or homemade)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "pre-made pico de gallo",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 215.46
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "hot-sauce",
+      "text": "Hot sauce or taco sauce",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some sort of hot sauce or taco sauce",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 233.04
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "cilantro",
+      "text": "A strong pinch of chopped cilantro",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a strong pinch of chopped cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 238.92
+    }
+  ],
+  "steps": [
+    {
+      "t": 10,
+      "text": "Peel a medium russet potato and grate it on the largest holes of a box grater, then squeeze the shreds hard over the sink to get the water out."
+    },
+    {
+      "t": 40,
+      "text": "Heat a 12-inch nonstick pan over medium-high, and set a second pan over low heat to warm the tortillas."
+    },
+    {
+      "t": 65,
+      "text": "Add a generous amount of olive oil and the potato, season with a strong pinch of salt and plenty of black pepper, spread it out and press it flat with a spatula."
+    },
+    {
+      "t": 88,
+      "text": "While it browns, coarsely grate the Chihuahua cheese."
+    },
+    {
+      "t": 108,
+      "text": "When the bottom is browned, flip the potatoes and cook 2-3 minutes, then break them up and keep frying and breaking them apart for 8-10 minutes in all, until crisp and cooked through."
+    },
+    {
+      "t": 132,
+      "text": "Push the hash browns to the back of the pan, add a little more oil in front and crack in an egg per taco. Salt generously and fry hard until the edges are crisp and brown."
+    },
+    {
+      "t": 142,
+      "text": "Warm a corn tortilla in the second pan, flip it, scatter a few pinches of cheese on top and cover with a lid to melt."
+    },
+    {
+      "t": 185,
+      "text": "Flip the egg and fry 1-2 minutes more, until the yolk is set around the outside but still slightly runny in the middle."
+    },
+    {
+      "t": 204,
+      "text": "Build each taco: cheesy tortilla, a quarter of the hash browns, a fried egg, pico de gallo, hot or taco sauce and chopped cilantro."
+    }
+  ]
+}

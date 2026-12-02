@@ -1,0 +1,120 @@
+{
+  "slug": "tamago-egg-salad-brian-lagerstrom",
+  "market": "US",
+  "title": "Japanese Tamago Egg Salad",
+  "summary": "Konbini-style egg salad: all 24 yolks blended with Kewpie mayo, sugar, salt and dashi-seasoned rice vinegar into a thick, bright-yellow sauce, then folded with rack-diced egg whites for a silky, sweet-savory filling.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/76b7LuwueWo.json"
+  },
+  "cuisine": "Japanese",
+  "course": "main",
+  "meal_slots": [
+    "lunch"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Ways to Make the Best Egg Salad of Your Life' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Third of three versions; the others are classic-deli-egg-salad-brian-lagerstrom and green-goddess-egg-salad-brian-lagerstrom. Written recipe: https://brianlagerstrom.com/recipes/japanese-tamago-egg-salad/ (8 servings; prep 30 min, cook 15 min). Servings: 8; the video says all three salads make the same amount, enough for eight people, and the card says 8. All amounts are stated in grams in the video and match the card. Eggs: all 24 are used (yolks blended into the sauce, whites diced), so they are one whole-egg line. Mayonnaise: Kewpie; the regular mayonnaise record stands in (noted in ingredients.csv). Regular mayo is his stated substitute. The card also has a DIY Kewpie sub-recipe (1 egg, 75 g rice vinegar, 5 g salt, 5 g sugar, 1-2 g MSG, 325 g neutral oil); the video only mentions it, so it is not used. Dashi powder: he calls it optional but adds it in the video, so it is counted (house rule 11). Salt: the video gives grams; the card specifies kosher salt. Not counted: the boiling water and ice for the eggs. Serving: he spreads 4-6 oz of salad on thick-sliced shokupan (Japanese milk bread; thick white bread as a substitute); bread is a serving suggestion and not part of the 8 servings of salad, so it is not listed.",
+  "ingredients": [
+    {
+      "group": "Salad",
+      "ingredient": "egg",
+      "text": "24 large eggs, hard-boiled 13 minutes and peeled, yolks and whites separated",
+      "quantity": 24,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "24 hard-boiled eggs",
+      "preparation": "hard-boiled, yolks and whites separated",
+      "t": 488.8
+    },
+    {
+      "group": "Yolk sauce",
+      "ingredient": "mayonnaise",
+      "text": "225 g Kewpie mayonnaise (or regular mayo)",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of cupy mayo",
+      "t": 498.319
+    },
+    {
+      "group": "Yolk sauce",
+      "ingredient": "kosher-salt",
+      "text": "15 g kosher salt",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of salt",
+      "amount_note": "Video: '15 g of salt'; the card specifies kosher salt.",
+      "t": 515.919
+    },
+    {
+      "group": "Yolk sauce",
+      "ingredient": "sugar",
+      "text": "25 g sugar",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of sugar",
+      "t": 518.36
+    },
+    {
+      "group": "Yolk sauce",
+      "ingredient": "rice-vinegar",
+      "text": "50 g rice vinegar",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of rice vinegar",
+      "t": 521.12
+    },
+    {
+      "group": "Yolk sauce",
+      "ingredient": "dashi-powder",
+      "text": "15 g dashi powder (optional; he uses it)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of Dashi powder",
+      "t": 521.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 16,
+      "text": "Hard-boil 24 large eggs for 13 minutes, chill them in iced water, peel and pat dry (same method as the classic salad)."
+    },
+    {
+      "t": 488,
+      "text": "Halve the eggs and pop the yolks into a food processor; keep the whites for later."
+    },
+    {
+      "t": 496,
+      "text": "Add the Kewpie mayonnaise, salt and sugar to the yolks."
+    },
+    {
+      "t": 521,
+      "text": "Stir the dashi powder into the rice vinegar, add it to the processor and blend until the yolk mixture is a smooth, thick, bright-yellow purée."
+    },
+    {
+      "t": 547,
+      "text": "Scrape the yolk sauce into a medium bowl, press the egg whites through a wire rack into it, and fold until the diced whites are suspended in the sauce."
+    },
+    {
+      "t": 578,
+      "text": "To serve, spread 4-6 oz on thick-sliced Japanese milk bread (or thick white bread), close the sandwich and trim it for neat slicing."
+    }
+  ]
+}

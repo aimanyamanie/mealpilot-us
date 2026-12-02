@@ -1,0 +1,189 @@
+{
+  "slug": "chocolate-mousse-brian-lagerstrom",
+  "market": "US",
+  "title": "No-Cook Chocolate Mousse",
+  "summary": "A light, classic French-style chocolate mousse with no cooking beyond melting the chocolate: whipped cream and a sugar meringue folded into raw yolks and 60% chocolate, piped into jars and chilled to set.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/PeX5PkRNHSA.json"
+  },
+  "cuisine": "French",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 9,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": null,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'THE EASIEST Chocolate Desserts (3 Ways)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This file is the third of the three desserts, the no-cook chocolate mousse. Written recipe: https://brianlagerstrom.com/recipes/chocolate-mousse/ (its schema names this video): 9 servings in 7-oz containers; prep 20 min, total 2 h 20 min, no cook time. All mousse amounts are stated in the video and match the card. Servings: 9, stated: he says he grabbed eight 6-oz jars but filled nine, about 5 oz each; the card says nine. Times: prep 20 min (card); cook left null (only the chocolate is melted, at 100-110°F). Not in the times (house rule 13): at least 2 h in the fridge to set. Eggs: six, size not stated; large assumed. The yolks and whites are raw; he discusses the salmonella risk and suggests pasteurized eggs for pregnant people and small children. Chocolate: the caption reads '2 60 g'; the card confirms 260 g of 60% cacao. Excluded: the shaved dark chocolate on top (garnish with no amount, house rule 8) and the whipped sour cream (a dollop per jar from a separate card sub-recipe of 200 g cream + 10 g powdered sugar + 50 g sour cream; the video only says 'recipe in description' and gives no per-jar amount, so it stays excluded as a garnish, house rule 24). If it were counted in full it would add roughly 85 kcal per jar.",
+  "ingredients": [
+    {
+      "group": "Mousse",
+      "ingredient": "egg-yolk",
+      "text": "6 egg yolks",
+      "quantity": 6,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "separate six yolks from six whites",
+      "amount_note": "Six eggs; size not stated (large assumed, as in the cake).",
+      "t": 535.36
+    },
+    {
+      "group": "Mousse",
+      "ingredient": "butter-unsalted",
+      "text": "20 g unsalted butter",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of unsalted butter",
+      "t": 549.68
+    },
+    {
+      "group": "Mousse",
+      "ingredient": "chocolate-dark-60",
+      "text": "260 g 60% cacao chocolate",
+      "quantity": 260,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 60 g of chocolate 60% cacao",
+      "amount_note": "Caption reads '2 60 g'; the card says 260 g of 60% cacao chocolate.",
+      "t": 551.92
+    },
+    {
+      "group": "Mousse",
+      "ingredient": "egg-white",
+      "text": "6 egg whites",
+      "quantity": 6,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "separate six yolks from six whites",
+      "t": 535.36
+    },
+    {
+      "group": "Mousse",
+      "ingredient": "sugar",
+      "text": "70 g granulated sugar",
+      "quantity": 70,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "70 G of granulated sugar",
+      "t": 577.48
+    },
+    {
+      "group": "Mousse",
+      "ingredient": "heavy-cream",
+      "text": "290 g heavy whipping cream",
+      "quantity": 290,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "290 G of heavy whipping cream",
+      "t": 606.36
+    },
+    {
+      "group": "To serve",
+      "ingredient": "chocolate-dark",
+      "text": "Shaved dark chocolate",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a chunky piece of dark chocolate",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 802.199
+    },
+    {
+      "group": "To serve",
+      "ingredient": "heavy-cream",
+      "text": "Whipped sour cream: 200 g heavy cream (card), a dollop per jar",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a single doop of whipped sour cream",
+      "in_nutrition": false,
+      "excluded_reason": "garnish; batch made for dolloping, per-serving share not stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chocolate-mousse/",
+      "amount_note": "Card 'whipped sour cream' sub-recipe: 200 g heavy cream; the video only says 'recipe in description'.",
+      "t": 813.72
+    },
+    {
+      "group": "To serve",
+      "ingredient": "powdered-sugar",
+      "text": "Whipped sour cream: 10 g powdered sugar (card)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a single doop of whipped sour cream",
+      "in_nutrition": false,
+      "excluded_reason": "garnish; batch made for dolloping, per-serving share not stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chocolate-mousse/",
+      "amount_note": "Card 'whipped sour cream' sub-recipe: 10 g powdered sugar.",
+      "t": 813.72
+    },
+    {
+      "group": "To serve",
+      "ingredient": "sour-cream",
+      "text": "Whipped sour cream: 50 g sour cream (card)",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a single doop of whipped sour cream",
+      "in_nutrition": false,
+      "excluded_reason": "garnish; batch made for dolloping, per-serving share not stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chocolate-mousse/",
+      "amount_note": "Card 'whipped sour cream' sub-recipe: 50 g sour cream.",
+      "t": 813.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 536,
+      "text": "Separate six eggs. Stir the yolks just until smooth; keep the whites for the meringue."
+    },
+    {
+      "t": 549,
+      "text": "Melt the butter and chocolate together in a nonstick pan over very low heat, stirring, to about 100-110°F. Let it cool slightly."
+    },
+    {
+      "t": 563,
+      "text": "Whip the egg whites 2-3 minutes until they just reach loose soft peaks, add the sugar and whip on high 2-3 minutes more to a stable meringue. Move the meringue to another bowl."
+    },
+    {
+      "t": 603,
+      "text": "Whip the heavy cream about 90 seconds on medium-high to firm peaks, without going further (by hand, the meringue and cream take 8-10 minutes each)."
+    },
+    {
+      "t": 630,
+      "text": "Fold the whipped cream into the yolks, then fold in the melted chocolate."
+    },
+    {
+      "t": 723,
+      "text": "Add the meringue and fold very gently until the mousse is even and fluffy."
+    },
+    {
+      "t": 743,
+      "text": "Spoon the mousse into a freezer bag, snip off a corner and pipe about 5 oz into each of nine small jars. Tap to level."
+    },
+    {
+      "t": 779,
+      "text": "Cover with plastic wrap and chill at least 2 hours until set."
+    },
+    {
+      "t": 796,
+      "text": "To serve, top with a dollop of whipped sour cream and some dark chocolate shaved on the coarse side of a box grater."
+    }
+  ]
+}

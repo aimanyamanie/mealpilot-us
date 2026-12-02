@@ -1,0 +1,375 @@
+{
+  "slug": "smoked-brisket-enchiladas-rojas-brian-lagerstrom",
+  "market": "US",
+  "title": "Smoked Brisket Enchiladas Rojas with Lime Crema",
+  "summary": "Suburban-mom-style baked enchiladas filled with shredded smoked brisket, onion, poblano and garlic, rolled in corn tortillas dipped in a quick chili-powder-and-paprika red sauce, smothered in cheddar and pepper jack and finished with lime crema.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/V-ZdpaGXuf8.json"
+  },
+  "cuisine": "Tex-Mex",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "estimated",
+  "prep_minutes": 30,
+  "cook_minutes": 45,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'I Cooked Ethan Chlebowski's Last Meal (Mom's Enchiladas)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/shredded-beef-enchiladas ('Shredded Beef Enchiladas', 12 enchiladas; prep 1 hr 15 min, cook 2 hr 15 min). That card is his original version with chuck roast pressure-cooked in stock; in this video he and Ethan Chlebowski make a different version with ready-cooked smoked brisket from La Barbecue and a sauce built on broth plus bouillon instead of the braising liquid. The video gives few amounts, so most come from the card: where the component is the same (aromatics, cheeses, tomato sauce, sugar, salt, lime crema) they are 'stated' with creator_recipe; where the video's version differs they are 'estimated' with creator_recipe or our estimate. Servings: 12 enchiladas (8 plus 4 in one pan, as on the card), one enchilada per serving. Times: the card's times include the 2-hour chuck braise, which this version skips; our estimate is 30 minutes prep and about 45 minutes cooking (filling 10, sauce reduction about 15, bake 20). Brisket: no amount in the video; our estimate is 900 g cooked smoked brisket, close to the cooked yield of the card's 1.5-2 kg raw chuck and to its 3-4 oz of filling per enchilada. We propose a cooked-brisket ingredient (braised brisket record as the proxy; smoked bark seasoning not included). Filling oil ('squizzle in some olive oil') has no amount and is excluded (house rule 24); the card says 'a few glugs'. The card seasons the filling with chili powder, cumin, black pepper, oregano and lime juice; the video does not, so those filling lines are left out, but the video adds cumin and oregano to the sauce, where we use the card's filling amounts (5 g cumin, 2 g oregano) as estimates. Sauce oil: 'a quarter cup's worth or so' in the video; the card says olive oil. Chili powder and paprika: '50 to 75 g' each in the video; we use the card's 75 g chili powder and 50 g paprika (smoked on the card; sweet works too). Sauce liquid: 'some broth' plus a squeeze bouillon; we use the card's 1 L of cooking liquid as beef broth (estimated), and 2 Tbsp (about 36 g) of bouillon concentrate, Brian's own guess ('maybe two tablespoons'), with Better Than Bouillon beef base as the proxy (about 6 g per tsp, our conversion). The card's 25 g cider vinegar is not mentioned in the video and is left out. The sauce reduces by about half; all of it is counted, since it coats the tortillas and the pan. Cheese: 'two bricks' (mild cheddar and pepper jack) in the video; the card gives 350 g of each (two 8 oz bricks would be about 450 g in total). Our cheddar ingredient is a sharp-cheddar record (proxy for mild). Tortillas: a dozen, counted in the video; corn tortillas per the card and the tearing discussion. Lime crema: the card's 200 g sour cream, 50 g milk, juice of 1/2 lime; the video zests half a lime (card: zest of 1 lime), our estimate 1.5 g of zest; the pinch of salt is our estimate. The crema is drizzled on top, so it counts in full. Ethan's pickled red onions are mentioned but not shown being added; not counted. Lead change: 6 servings of 2 enchiladas instead of 12 single enchiladas, matching the other enchilada recipes.",
+  "ingredients": [
+    {
+      "group": "Filling",
+      "ingredient": "beef-brisket-cooked",
+      "text": "About 900 g smoked brisket, cut into chunky cubes",
+      "quantity": 900,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "grab some brisket",
+      "preparation": "cubed, then shredded in the pan",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video. 900 g cooked is our estimate: about the cooked yield of the card's 1.5-2 kg raw chuck, and about 3 oz of meat per enchilada for 12.",
+      "t": 20.76
+    },
+    {
+      "group": "Filling",
+      "ingredient": "olive-oil",
+      "text": "A squizzle of olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "squizzle in some olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 86.1
+    },
+    {
+      "group": "Filling",
+      "ingredient": "onion",
+      "text": "150 g white onion, diced",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "some diced onions some poblano peppers and a little bit of garlic",
+      "preparation": "small dice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shredded-beef-enchiladas",
+      "amount_note": "No amount in the video; card BEEF FILLING line: 150 g white onion, small diced.",
+      "t": 137.099
+    },
+    {
+      "group": "Filling",
+      "ingredient": "poblano",
+      "text": "150 g poblano pepper, diced",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "some diced onions some poblano peppers and a little bit of garlic",
+      "preparation": "diced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shredded-beef-enchiladas",
+      "amount_note": "No amount in the video; card BEEF FILLING line: 150 g poblano pepper.",
+      "t": 137.099
+    },
+    {
+      "group": "Filling",
+      "ingredient": "garlic",
+      "text": "20 g garlic, minced",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "some diced onions some poblano peppers and a little bit of garlic",
+      "preparation": "minced or pressed",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shredded-beef-enchiladas",
+      "amount_note": "No amount in the video ('a little bit'); card BEEF FILLING line: 20 g garlic, minced or pressed.",
+      "t": 137.099
+    },
+    {
+      "group": "Roja sauce",
+      "ingredient": "olive-oil",
+      "text": "About 1/4 cup oil",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a quarter cups worth",
+      "amount_note": "Video: 'a lot of oil, like a quarter cup's worth or so' (type not named); the card's sauce uses olive oil.",
+      "t": 678.36
+    },
+    {
+      "group": "Roja sauce",
+      "ingredient": "chili-powder",
+      "text": "75 g chili powder",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 to 75 grams of chili powder",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shredded-beef-enchiladas",
+      "amount_note": "Video: 50-75 g; card ENCHILADA ROJA line: 75 g chili powder.",
+      "t": 711.6
+    },
+    {
+      "group": "Roja sauce",
+      "ingredient": "paprika",
+      "text": "50 g paprika (smoked or sweet)",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 to 75 grams of paprika",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shredded-beef-enchiladas",
+      "amount_note": "Video: 50-75 g; card ENCHILADA ROJA line: 50 g smoked paprika (sweet works too).",
+      "t": 714.66
+    },
+    {
+      "group": "Roja sauce",
+      "ingredient": "cumin",
+      "text": "Ground cumin (about 5 g)",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "some cumin",
+      "preparation": "ground",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shredded-beef-enchiladas",
+      "amount_note": "Video: 'some cumin' in the sauce. The card has no cumin in the sauce but 5 g ground cumin in the filling; we use that amount.",
+      "t": 717.3
+    },
+    {
+      "group": "Roja sauce",
+      "ingredient": "oregano-dried",
+      "text": "Dried oregano (about 2 g)",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "some oregano",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shredded-beef-enchiladas",
+      "amount_note": "Video: 'some oregano' in the sauce. The card has no oregano in the sauce but 2 g dried oregano in the filling; we use that amount.",
+      "t": 724.079
+    },
+    {
+      "group": "Roja sauce",
+      "ingredient": "beef-broth",
+      "text": "About 1 L broth",
+      "quantity": 1,
+      "unit": "l",
+      "basis": "estimated",
+      "evidence": "some broth",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shredded-beef-enchiladas",
+      "amount_note": "Video: 'some cooking liquid... some broth', amount not given. Card ENCHILADA ROJA line: 1 L beef cooking liquid from the braise (not made in this version); we count 1 L of beef broth.",
+      "t": 733.98
+    },
+    {
+      "group": "Roja sauce",
+      "ingredient": "beef-base-paste",
+      "text": "About 2 Tbsp beef bouillon concentrate (about 36 g)",
+      "quantity": 36,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "maybe like uh two tablespoons",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'maybe like two tablespoons', squeezed from an unfamiliar bottle, actual amount unclear; not on the card. 2 Tbsp at about 6 g per tsp (Better Than Bouillon label) = 36 g, our conversion; beef base used as the proxy.",
+      "t": 743.82
+    },
+    {
+      "group": "Roja sauce",
+      "ingredient": "tomato-sauce",
+      "text": "Two cans (about 450 g) tomato sauce",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two cans of tomato sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shredded-beef-enchiladas",
+      "amount_note": "Video: two cans, size not given; card ENCHILADA ROJA line: 450 g canned tomato sauce (two 8 oz cans).",
+      "t": 846.12
+    },
+    {
+      "group": "Roja sauce",
+      "ingredient": "brown-sugar",
+      "text": "15 g brown sugar",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "some brown sugar and some salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shredded-beef-enchiladas",
+      "amount_note": "Video: 'some brown sugar'; card ENCHILADA ROJA line: 15 g brown sugar.",
+      "t": 855.54
+    },
+    {
+      "group": "Roja sauce",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "some brown sugar and some salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shredded-beef-enchiladas",
+      "amount_note": "Video: 'some salt'; card ENCHILADA ROJA line: 5 g kosher salt.",
+      "t": 855.54
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "cheddar",
+      "text": "350 g mild cheddar, grated",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "mild cheddar and a pepper jack",
+      "preparation": "grated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shredded-beef-enchiladas",
+      "amount_note": "Video: two bricks (one of each cheese), size not given; card line: 350 g medium-sharp cheddar, grated. Video uses mild cheddar.",
+      "t": 1189.86
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "pepper-jack",
+      "text": "350 g pepper jack, grated",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "mild cheddar and a pepper jack",
+      "preparation": "grated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shredded-beef-enchiladas",
+      "amount_note": "Video: one brick, size not given; card line: 350 g pepperjack, grated.",
+      "t": 1189.86
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "corn-tortilla",
+      "text": "12 corn tortillas",
+      "quantity": 12,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "so it's like a dozen",
+      "amount_note": "Count from the video (eight in a row plus four); 'corn' from the card line '12 corn tortillas'.",
+      "t": 1314.84
+    },
+    {
+      "group": "Lime crema",
+      "ingredient": "sour-cream",
+      "text": "200 g sour cream",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "sour cream",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shredded-beef-enchiladas",
+      "amount_note": "Video: no amount; card LIME CREMA line: 200 g sour cream.",
+      "t": 1401.059
+    },
+    {
+      "group": "Lime crema",
+      "ingredient": "lime-zest",
+      "text": "Zest of 1/2 lime",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "zesting a half lime",
+      "amount_source": "our_estimate",
+      "amount_note": "Video zests half a lime (card: zest of 1 lime); 1.5 g is our estimate of half a lime's zest.",
+      "t": 1407.96
+    },
+    {
+      "group": "Lime crema",
+      "ingredient": "lime-juice",
+      "text": "Juice of 1/2 lime",
+      "quantity": "1/2",
+      "unit": "lime",
+      "basis": "stated",
+      "evidence": "I'll just juice this out",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shredded-beef-enchiladas",
+      "amount_note": "Video juices the cut half lime; card LIME CREMA line: juice of 1/2 lime.",
+      "t": 1447.98
+    },
+    {
+      "group": "Lime crema",
+      "ingredient": "kosher-salt",
+      "text": "A pinch of salt",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "hit a little salt in here",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little salt'; card: a pinch); 0.5 g is our estimate (house rule 4).",
+      "t": 1452.659
+    },
+    {
+      "group": "Lime crema",
+      "ingredient": "milk-whole",
+      "text": "50 g milk, to thin",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "milk to kind of thin this out",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shredded-beef-enchiladas",
+      "amount_note": "Video: 'enough milk to thin it'; card LIME CREMA line: 50 g milk (whole milk assumed).",
+      "t": 1459.26
+    }
+  ],
+  "steps": [
+    {
+      "t": 56,
+      "text": "Cut the smoked brisket into chunky cubes."
+    },
+    {
+      "t": 86,
+      "text": "Warm a little olive oil in a pan over medium heat and sweat the diced onion, poblano and garlic until soft."
+    },
+    {
+      "t": 395,
+      "text": "Add the brisket and smash it down so it shreds into the vegetables, leaving some chunks. Set the filling aside."
+    },
+    {
+      "t": 601,
+      "text": "Grate the cheddar and pepper jack and mix them together."
+    },
+    {
+      "t": 675,
+      "text": "For the sauce, heat about 1/4 cup oil in a second pan, add the chili powder, paprika, cumin and oregano and fry briefly to bloom them."
+    },
+    {
+      "t": 729,
+      "text": "Stir in the broth and a couple of tablespoons of beef bouillon concentrate."
+    },
+    {
+      "t": 844,
+      "text": "Add the tomato sauce, brown sugar and salt and simmer about 15 minutes, until reduced by about half and thick enough to cling to a tortilla."
+    },
+    {
+      "t": 1101,
+      "text": "Dip the tortillas in the sauce, spread a little sauce in a large baking dish, then fill each tortilla with brisket and a pinch of cheese and roll it up seam-side down, eight in one row and four across the end."
+    },
+    {
+      "t": 1324,
+      "text": "Spoon over more sauce, cover everything with the remaining cheese and bake about 20 minutes, until melted with crisp edges."
+    },
+    {
+      "t": 1385,
+      "text": "While they cool, stir the sour cream with the lime zest, lime juice, a pinch of salt and enough milk to make it drizzle."
+    },
+    {
+      "t": 1505,
+      "text": "Serve the enchiladas with a drizzle of lime crema."
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "slug": "chipotle-chicken-enchiladas-brian-lagerstrom",
+  "market": "US",
+  "title": "Broiled Rotisserie Chicken Enchiladas with Chipotle Sauce",
+  "summary": "Weeknight enchiladas: rotisserie chicken and cheese bound with a blended chipotle-chili tomato sauce, rolled in sauce-brushed corn tortillas and broiled in the pan under a blanket of melted cheese.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/EtDVHUoStXU.json"
+  },
+  "cuisine": "Mexican",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Ingredient Mexican Meals - Epic Flavor, Minimal Effort.' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This file is dish 3 of 5, the chicken enchiladas in chipotle sauce. His 'five ingredients' count only fresh items; spices, salt, oil, vinegar, hot sauce and pantry items are extra. Written recipe: https://brianlagerstrom.com/recipes/5-ingredient-mexican-enchiladas/ (its schema names this video): 8 servings; prep 20 min, cook 15 min. Sauce and filling amounts are stated in the video and match the card. Servings: 8 (card). Sauce: about 1,310 g of blended sauce, used for the filling (about 200 g), brushed on both sides of each tortilla (1-2 Tbsp per side), about a cup poured over before the first broil and a little more before the cheese. Our tally of those uses is roughly 1,000-1,300 g, so we count the whole batch as a sauce made for the dish and used up (house rule 10, last bullet); a judgment call. Tortillas: no count anywhere; he says the filling makes 12-16 enchiladas at about 1/2 cup each, and 800 g of filling (400 g chicken + 200 g cheese + 200 g sauce) gives about 12; we count 12 x 26 g. Topping cheese: 'a couple liberal grips', estimated at 100 g and counted because the melted top is part of the dish (house rule 24). Chicken: picked rotisserie meat (cooked weight), 400 g stated; store rotisserie chickens are often brined, so sodium may be understated. Salt is kosher per the card. The card's optional cilantro is not used in the video, so not listed. Method: rolled enchiladas are lined up in an ovenproof pan (his goes to 500°F) and broiled about 8 inches from the element instead of baked like a casserole.",
+  "ingredients": [
+    {
+      "group": "Chipotle enchilada sauce",
+      "ingredient": "tomato-sauce",
+      "text": "1 can (400 g) tomato sauce",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 400 G can of tomato sauce",
+      "t": 425.44
+    },
+    {
+      "group": "Chipotle enchilada sauce",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of salt",
+      "amount_note": "Video: '5 G of salt'; the card names kosher salt.",
+      "t": 427.68
+    },
+    {
+      "group": "Chipotle enchilada sauce",
+      "ingredient": "sugar",
+      "text": "5 g sugar",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of sugar",
+      "t": 427.68
+    },
+    {
+      "group": "Chipotle enchilada sauce",
+      "ingredient": "white-vinegar",
+      "text": "10 g white distilled vinegar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of white distilled vinegar",
+      "t": 430.24
+    },
+    {
+      "group": "Chipotle enchilada sauce",
+      "ingredient": "chipotle-in-adobo",
+      "text": "40 g chipotle in adobo",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 G of Chipotle in Adobo",
+      "t": 430.24
+    },
+    {
+      "group": "Chipotle enchilada sauce",
+      "ingredient": "chili-powder",
+      "text": "50 g chili powder",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of chili powder",
+      "t": 436.56
+    },
+    {
+      "group": "Chipotle enchilada sauce",
+      "ingredient": "water",
+      "text": "400 g water",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 G of water",
+      "t": 441.599
+    },
+    {
+      "group": "Filling",
+      "ingredient": "chicken-rotisserie-meat",
+      "text": "400 g picked rotisserie chicken meat, chopped",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 G of picked and chopped chicken meat",
+      "preparation": "picked and chopped small",
+      "amount_note": "Video: one large rotisserie chicken gives 400-450 g of meat; he uses 400 g.",
+      "t": 476.199
+    },
+    {
+      "group": "Filling",
+      "ingredient": "mexican-blend-cheese",
+      "text": "200 g shredded Mexican blend cheese",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of shredded Mexi Blended cheese",
+      "t": 478.52
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "corn-tortilla",
+      "text": "Corn tortillas, warmed",
+      "quantity": 312,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "corn tortillas",
+      "amount_source": "our_estimate",
+      "amount_note": "No count in the video or on the card. He says the filling makes 12-16 enchiladas at about 1/2 cup each; 800 g of filling gives about 12. 12 x 26 g (6-inch tortilla) = 312 g (our estimate).",
+      "t": 498.96
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "mexican-blend-cheese",
+      "text": "A couple of generous handfuls of shredded Mexican blend cheese, for the top",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "couple liberal grips of standard issue shredded Mexi cheese",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount (card: 'plus more for topping'). About 1 cup, 100 g, is our estimate; the melted top layer is core to the dish, so it is counted.",
+      "t": 558.959
+    }
+  ],
+  "steps": [
+    {
+      "t": 421,
+      "text": "Blend the tomato sauce, salt, sugar, vinegar, chipotle in adobo, chili powder and water until smooth."
+    },
+    {
+      "t": 455,
+      "text": "Pick the meat from a rotisserie chicken (about 400 g) and chop it into small, crumbly pieces."
+    },
+    {
+      "t": 474,
+      "text": "Mix the chicken with 200 g shredded cheese and about 200 g of the sauce."
+    },
+    {
+      "t": 496,
+      "text": "Warm the corn tortillas in a large ovenproof pan until pliable and stack them on a plate."
+    },
+    {
+      "t": 507,
+      "text": "Brush each tortilla on both sides with 1-2 tablespoons of sauce, lay about 1/2 cup of filling in a line and roll it up. Line the enchiladas up seam side down in the pan."
+    },
+    {
+      "t": 526,
+      "text": "Pour about a cup of sauce over the top and brush it evenly."
+    },
+    {
+      "t": 536,
+      "text": "Broil about 8 inches from the element for 2-3 minutes, until the sauce is baked on."
+    },
+    {
+      "t": 553,
+      "text": "Brush on a little more sauce, cover with a couple of handfuls of shredded cheese and broil about 2 minutes more until melted."
+    }
+  ]
+}

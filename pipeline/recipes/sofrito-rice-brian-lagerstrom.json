@@ -1,0 +1,183 @@
+{
+  "slug": "sofrito-rice-brian-lagerstrom",
+  "market": "US",
+  "title": "Oven-Baked Sofrito Rice",
+  "summary": "Budget long-grain rice toasted in olive oil, then cooked with a chopped sofrito of onion, poblano, garlic and cilantro, cumin, tomato paste and tomato sauce, and finished in the oven for separate, flavorful grains.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/-4PZHHCUJZc.json"
+  },
+  "cuisine": "Latin American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 40,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How I Make 20 Healthy Meals for $30' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). One of the night-1 components of a five-night meal plan; the other files from this video are refried-black-beans-brian-lagerstrom, garlicky-kale-brian-lagerstrom, chicken-cabbage-rice-soup-brian-lagerstrom and mushroom-cabbage-fried-rice-brian-lagerstrom. Written recipe: https://brianlagerstrom.com/recipes/20-healthy-meals/ (one card for the whole plan, with no servings or times). Servings: 8, our estimate: the rice is served on night 1, the next day's lunch and night 2 for two people, and 400 g of dry rice makes about 8 portions of roughly a cup cooked. Times: our estimate; about 10 minutes of frying on the stove, 20 minutes in a 350°F oven and 10 minutes resting covered, plus about 10 minutes of chopping. Rice: he uses a cheap bag of rice of unstated type; we use the long-grain white rice record. Olive oil: '30 to 40 g' in the video (card: 2-3 Tbsp); midpoint 35 g. Onion: one of his two onions, size and weight not stated (card: 1 onion); a medium onion is our estimate. Garlic: 'three to four cloves' (card: 4 cloves); midpoint 3.5 cloves. Cilantro: 'most of my bunch' (card: a handful); 40 g is our estimate. Tomato sauce: 'one small can' in the video; the card gives an 8 oz can (220 g). Salt: '12 grams of salt' (card: 12 g, 2 1/2 tsp), counted with the table-salt record since the type is not named.",
+  "ingredients": [
+    {
+      "group": "Sofrito",
+      "ingredient": "onion",
+      "text": "1 onion, finely chopped",
+      "quantity": 1,
+      "unit": "medium",
+      "basis": "estimated",
+      "evidence": "one of my two onions",
+      "preparation": "finely chopped",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: one of his two onions; card: 1 onion. Size not stated; a medium onion is our estimate.",
+      "t": 168.0
+    },
+    {
+      "group": "Sofrito",
+      "ingredient": "poblano",
+      "text": "1 poblano pepper, finely chopped",
+      "quantity": 1,
+      "unit": "pepper",
+      "basis": "stated",
+      "evidence": "my poblano pepper",
+      "preparation": "finely chopped",
+      "t": 170.0
+    },
+    {
+      "group": "Sofrito",
+      "ingredient": "garlic",
+      "text": "3-4 cloves garlic, finely chopped",
+      "quantity": 3.5,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "three to four cloves of garlic",
+      "preparation": "finely chopped",
+      "amount_note": "Video: 'three to four cloves'; midpoint used (card: 4 cloves).",
+      "t": 170.0
+    },
+    {
+      "group": "Sofrito",
+      "ingredient": "cilantro",
+      "text": "Most of a bunch of fresh cilantro, finely chopped",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "most of my bunch of fresh cilantro",
+      "preparation": "finely chopped",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'most of my bunch'; card: a handful. 40 g is our estimate.",
+      "t": 172.0
+    },
+    {
+      "group": "Rice",
+      "ingredient": "olive-oil",
+      "text": "30-40 g olive oil",
+      "quantity": 35,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "long Squiggy of olive oil 30 to 40 grams worth",
+      "amount_note": "Video: '30 to 40 g'; midpoint used (card: 2-3 Tbsp).",
+      "t": 186.0
+    },
+    {
+      "group": "Rice",
+      "ingredient": "rice-long-grain-dry",
+      "text": "400 g white rice, rinsed",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 grams of rice that I've rinsed",
+      "preparation": "rinsed",
+      "t": 188.0
+    },
+    {
+      "group": "Rice",
+      "ingredient": "salt",
+      "text": "12 g salt",
+      "quantity": 12,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "12 grams of salt",
+      "t": 202.0
+    },
+    {
+      "group": "Rice",
+      "ingredient": "cumin",
+      "text": "5 g ground cumin",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "five grams of cumin",
+      "t": 212.0
+    },
+    {
+      "group": "Rice",
+      "ingredient": "tomato-paste",
+      "text": "30 g tomato paste",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 grams of tomato paste",
+      "t": 215.0
+    },
+    {
+      "group": "Rice",
+      "ingredient": "water",
+      "text": "650 g water",
+      "quantity": 650,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "650 grams of water",
+      "t": 226.0
+    },
+    {
+      "group": "Rice",
+      "ingredient": "tomato-sauce",
+      "text": "1 small (8 oz) can tomato sauce (220 g)",
+      "quantity": 220,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one small can of tomato sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/20-healthy-meals/",
+      "amount_note": "Video: 'one small can of tomato sauce'; card (sofrito rice): 8 oz can tomato sauce (220 g).",
+      "t": 226.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 165,
+      "text": "Finely chop the onion, poblano, garlic and most of the cilantro together by hand (or in a food processor)."
+    },
+    {
+      "t": 183,
+      "text": "Heat the olive oil in a Dutch oven over medium heat, add the rinsed rice and stir-fry 3-4 minutes until the grains look toasty and translucent."
+    },
+    {
+      "t": 198,
+      "text": "Add the chopped aromatics and the salt and cook about 5 minutes, stirring, until the onion and pepper soften and start to color."
+    },
+    {
+      "t": 210,
+      "text": "Stir in the cumin and tomato paste and cook until the mixture turns from red to rusty orange and starts to glaze the bottom of the pot."
+    },
+    {
+      "t": 224,
+      "text": "Add the water and tomato sauce, bring to a simmer, cover and bake in a 350°F oven for 20 minutes."
+    },
+    {
+      "t": 302,
+      "text": "Take the pot out and let the rice finish cooking, still covered, for 10 more minutes before fluffing."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "melted-pork-shoulder-brian-lagerstrom",
+  "market": "US",
+  "title": "Smoked 'Melted' Pork Shoulder (Pulled Pork)",
+  "summary": "A bone-in pork butt cured overnight in a garlic-thyme 'green salt', smoked over apple wood on a gas grill, then slow-roasted covered until it melts off the bone and is pulled into large chunks in its own juices.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/jiSph7wCWQM.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 12,
+  "servings_basis": "estimated",
+  "prep_minutes": 20,
+  "cook_minutes": 390,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Restaurant Secrets For Perfect Pulled Pork' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://www.brianlagerstrom.com/recipes/melted-pork-shoulder ('Melted Pork Shoulder'; it gives no servings and no times). Green salt: the video states 200 g salt, 200 g sugar, 50 g garlic and 5-8 g thyme, and he rubs 'pretty much all of it' into the pork; the written recipe gives exactly half (100 g salt, 100 g sugar, 25 g garlic, 3-5 g thyme) for the same 7-8 lb butt. The transcript wins (house rule 16), so the full video batch is counted; the cure stays on the meat and the pork is pulled back into its own juices, so none of it is poured off. This is a judgment call worth review: on the card's amounts the salt and sugar would be halved. Thyme: 5-8 g stated, midpoint 6.5 g. Salt type is not named in the video or on the card ('salt'); entered by weight. Pork: 7-8 lb bone-in pork butt (card: 7-8 lb, 3.5 kg), entered as bought at the midpoint, 7.5 lb (house rule 20); the lead converts it to edible weight. Servings: not stated anywhere; he serves 5-6 oz of pulled pork per sandwich and 4 oz per taco. We estimate about 60% of the as-bought weight ends up as pulled meat with its juices and fat (bone and rendered water lost), about 4.5 lb or 72 oz, so 12 servings of about 6 oz. Times (our estimates from the video): prep 20 min hands-on (stripping thyme, mixing the green salt, rubbing the pork); cook 390 min = two 45-minute rounds of smoking (he does a second round; the card says to) + about 5 hours of covered roasting ('after roughly 5 hours'; range 4-6 hours). Not in the times: the cure (at least 2 hours, preferably 24), about 15-20 minutes for the wood chips to start smoking, and the 30-minute rest. Oven temperature: 315°F in the video, 300°F on the card. The soaked apple wood chips (2-3 heaping handfuls per round), parchment and foil are equipment, not ingredients. The video ends with three serving ideas (a brioche sandwich with mayo and coleslaw, a pork banh mi with pickled daikon and carrot, and corn-tortilla tacos with onion, cilantro, tomatillo salsa and cheese); their side recipes are elsewhere and most toppings have no amounts, so they are not written as separate recipes and are not included here.",
+  "ingredients": [
+    {
+      "group": "Pork",
+      "ingredient": "pork-shoulder-bone-in",
+      "text": "7-8 lb bone-in pork butt (upper shoulder)",
+      "quantity": 2585,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 to8 lbs of bone in ... pork butt",
+      "amount_note": "As bought, bone-in. Video and card: 7 to 8 lb (card: 3.5 kg); we use the midpoint, 7.5 lb. As bought: 7.5 lb = 3402 g. Counted 2585 g after 24% bone (refuse for USDA's Boston blade roast, as reported by CalorieKing).",
+      "t": 25.96
+    },
+    {
+      "group": "Green salt (dry cure)",
+      "ingredient": "salt",
+      "text": "200 g salt",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of salt",
+      "amount_note": "Video: 200 g, rubbed 'pretty much all' onto the pork. The card halves it to 100 g; the transcript wins (see notes).",
+      "t": 41.48
+    },
+    {
+      "group": "Green salt (dry cure)",
+      "ingredient": "sugar",
+      "text": "200 g sugar",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of sugar",
+      "amount_note": "Video: 200 g. The card halves it to 100 g; the transcript wins (see notes).",
+      "t": 41.48
+    },
+    {
+      "group": "Green salt (dry cure)",
+      "ingredient": "garlic",
+      "text": "50 g garlic, pressed",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "preparation": "put through a garlic press",
+      "evidence": "50 g of garlic",
+      "amount_note": "Video: 50 g. The card says 25 g (about 5 cloves); the transcript wins.",
+      "t": 43.92
+    },
+    {
+      "group": "Green salt (dry cure)",
+      "ingredient": "thyme-fresh",
+      "text": "5-8 g fresh thyme leaves, chopped",
+      "quantity": 6.5,
+      "unit": "g",
+      "basis": "stated",
+      "preparation": "leaves stripped and chopped",
+      "evidence": "5 to 8 G of chopped thyme",
+      "amount_note": "Video: 5 to 8 g; we use the midpoint, 6.5 g. The card says 3-5 g; the transcript wins.",
+      "t": 50.36
+    }
+  ],
+  "steps": [
+    {
+      "t": 39,
+      "text": "Make the green salt: strip the thyme leaves and chop them fine, press the garlic, then stir both into the salt and sugar until evenly spread through."
+    },
+    {
+      "t": 82,
+      "text": "Rub almost all of the green salt over the pork, a little at a time on every side, massaging it in until it starts to dissolve and cling."
+    },
+    {
+      "t": 112,
+      "text": "Refrigerate the pork uncovered for at least 2 hours and ideally 24, until the surface looks dry and matte."
+    },
+    {
+      "t": 157,
+      "text": "Set up a gas grill as a smoker: take off one grate, set a smoker box filled with 2-3 big handfuls of soaked apple wood chips right over that burner and turn it to high, and leave the other burners off or very low."
+    },
+    {
+      "t": 194,
+      "text": "Once the chips are smoldering (15-20 minutes), put the pork on the unlit side, close the lid and turn the box burner down to medium-high, keeping the grill between 275 and 325°F. Smoke 45 minutes."
+    },
+    {
+      "t": 217,
+      "text": "For more smoke, refill the box with chips and smoke another 45 minutes."
+    },
+    {
+      "t": 249,
+      "text": "Move the pork to a roasting pan, cover it with parchment and seal the pan with two layers of foil. Roast at 315°F (the written recipe says 300°F)."
+    },
+    {
+      "t": 326,
+      "text": "After 3 hours, turn the pork over so the top sits in the rendered fat, rewrap and roast 1-2 hours more."
+    },
+    {
+      "t": 341,
+      "text": "It is done when the blade bone slides out cleanly and tongs push easily into the center, about 5 hours in total."
+    },
+    {
+      "t": 357,
+      "text": "Rest 30 minutes, then pull the meat into large, chunky pieces right in the pan, tossing them through the rendered fat and juices."
+    }
+  ]
+}

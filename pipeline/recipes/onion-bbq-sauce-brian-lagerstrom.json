@@ -1,0 +1,177 @@
+{
+  "slug": "onion-bbq-sauce-brian-lagerstrom",
+  "market": "US",
+  "title": "Uncle B-Man's Onion BBQ Dipping Sauce",
+  "summary": "A sweet, tangy and lightly spicy ketchup-and-molasses barbecue sauce built on grated red onion and garlic softened in oil, then simmered down by a quarter.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/oXN06_cEihc.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 12,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Grown Up Chicken Nuggets' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/grown-up-chicken-nuggets/ (the nugget recipe card, which lists the three dipping sauces; no servings or times for the sauces). Shown as a dipping sauce for the Grown-Up Chicken Nuggets (grown-up-chicken-nuggets-brian-lagerstrom), where it is served on the side and not counted. He calls it his go-to barbecue sauce. Servings: about 565 g of ingredients reduced by about 25% gives roughly 420 g (about 1 3/4 cups); 12 servings of 2 tablespoons (about 35 g) is our estimate (house rule 14). Times: about 5 minutes of prep; 5 minutes softening the onion plus 10 minutes of simmering. Onion: 75-100 g, midpoint 87.5 g. Garlic: five cloves in the video, 15 g on the card; the transcript wins. Sautéing oil: no amount ('a long hit' of neutral oil); 1 Tbsp is our estimate and is counted because it stays in the sauce (house rule 24 judgment call). Chili flakes: offered for extra heat but added in sequence, so counted. Brown sugar is an alternative to molasses and is not counted (house rule 9).",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "onion-red",
+      "text": "1/2 red onion (75-100 g), grated on the large holes of a box grater",
+      "quantity": 87.5,
+      "unit": "g",
+      "preparation": "grated, then chopped further",
+      "basis": "stated",
+      "evidence": "half a red onion or about 75 to 100 g",
+      "amount_note": "Video: half a red onion, about 75-100 g; midpoint 87.5 g. Card: 1/2 red onion.",
+      "t": 335.84
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "5 garlic cloves, pressed",
+      "quantity": 5,
+      "unit": "clove",
+      "preparation": "pressed",
+      "basis": "stated",
+      "evidence": "five garlic cloves",
+      "amount_note": "Video: five cloves. Card: 15 g; the transcript wins.",
+      "t": 355.72
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "canola-oil",
+      "text": "A long drizzle of neutral oil, for softening the onion",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "drizzle a long hit of neutral oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a long hit') or on the card ('neutral oil for sautéing'). 1 Tbsp is our estimate; the oil stays in the sauce, so it is counted.",
+      "t": 361.68
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "ketchup",
+      "text": "250 g ketchup",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "ketchup 250 g worth",
+      "t": 377.039
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "worcestershire-sauce",
+      "text": "30 g Worcestershire sauce",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of forch",
+      "t": 380.28
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "hot-sauce",
+      "text": "20 g hot sauce",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of hot sauce",
+      "t": 380.28
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "apple-cider-vinegar",
+      "text": "20 g cider vinegar",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of cider vinegar",
+      "t": 380.28
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "mustard-yellow",
+      "text": "20 g yellow mustard",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of yellow mustard",
+      "t": 382.72
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chili-flakes",
+      "text": "1 g chili flakes, for a bit more heat",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 g of chili flakes if you want",
+      "amount_note": "He adds it in sequence with the other ingredients ('if you want this thing a little bit spicier'); the card lists it as a regular ingredient, so it is counted.",
+      "t": 384.639
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chili-powder",
+      "text": "5 g chili powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of chili powder",
+      "t": 386.84
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "molasses",
+      "text": "About 100 g molasses (or brown sugar)",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "drizzle of molasses or about 100 g worth",
+      "t": 388.919
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "brown-sugar",
+      "text": "Brown sugar, instead of molasses",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sub in brown sugar if you don't have molasses",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 392.08
+    }
+  ],
+  "steps": [
+    {
+      "t": 336,
+      "text": "Grate half a red onion on the large holes of a box grater, then run a knife through the pulp. Press five garlic cloves."
+    },
+    {
+      "t": 362,
+      "text": "Heat a long drizzle of neutral oil in a small saucepan and cook the onion and garlic about 5 minutes, until soft and most of their moisture has cooked off."
+    },
+    {
+      "t": 377,
+      "text": "Add the ketchup, Worcestershire, hot sauce, cider vinegar, yellow mustard, chili flakes, chili powder and molasses."
+    },
+    {
+      "t": 396,
+      "text": "Bring to a simmer, then cook on low about 10 minutes until reduced by about a quarter."
+    }
+  ]
+}

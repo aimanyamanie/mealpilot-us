@@ -1,0 +1,172 @@
+{
+  "slug": "oven-wings-brian-lagerstrom-hoisin",
+  "market": "US",
+  "title": "Crispy Broiler Wings with Hoisin Barbecue Sauce",
+  "summary": "Wings dry-brined overnight with salt and baking powder, broiled and flipped until crackly and golden without a fryer, then tossed in a sticky Chinese-style hoisin, soy, honey, garlic and ginger glaze.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/SW19kMda9RQ.json"
+  },
+  "cuisine": "Chinese-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": 25,
+  "cook_minutes": 25,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'SUPER CRISPY Chicken Wings (No Deep Fryer)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/oven-wings/ (servings: 24 wings; prep 25 min, cook 25 min). Servings: 4, our estimate (6 pieces each, about 1 lb of wings as bought per person); the card counts 24 wing pieces as servings. Wings: entered as bought, bone-in (house rule 12): about 4 lb of whole wings. The wing tips are part of that weight but are cut off and frozen for stock, not eaten; the lead's bone-in yield conversion should account for them. The dry brine (15 g salt, 15 g baking powder) stays on the wings and is counted in full. Not in the times: drying uncovered in the fridge at least 4 hours, preferably 24. The wings are broiled, not fried, so there is no oil. The video makes two sauces for one batch of wings and tosses the wings in 'a little' sauce; the card says to toss them in your preferred sauce. Each sauce is its own recipe file with the full batch of wings (house rule 6): oven-wings-brian-lagerstrom-mango-habanero and oven-wings-brian-lagerstrom-hoisin. Neither the video nor the card says how much of a sauce batch goes on the wings, so 50% of each sauce ingredient is counted (house rule 10); the text keeps the full batch. He also points to his earlier 'chicken wings three ways' video for a buffalo sauce (not included). This file is the hoisin version: hoisin, soy sauce, sesame oil, honey, garlic and grated ginger simmered about 10 minutes until thick enough to coat a wing, then cooled 5 minutes to thicken further.",
+  "ingredients": [
+    {
+      "group": "Wings",
+      "ingredient": "chicken-wing",
+      "text": "About 4 lb whole chicken wings (about 12), split into 12 flats and 12 drumettes",
+      "quantity": 1125,
+      "unit": "g",
+      "preparation": "split at both joints; tips removed and frozen for stock",
+      "basis": "stated",
+      "evidence": "about 4 lb of whole chicken wings",
+      "amount_note": "As bought, bone-in: about 4 lb of whole wings (card: 4 lb, about 12 wings), including the tips, which he cuts off and freezes for stock (not eaten). As bought: 4 lb = 1814 g. Counted 1125 g after 38% bone and connective tissue, USDA SR28 refuse for NDB 05100 (tips included in the as-bought weight).",
+      "t": 10.0
+    },
+    {
+      "group": "Wings",
+      "ingredient": "kosher-salt",
+      "text": "15 g kosher salt",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "dry brine them with 15 g of salt",
+      "t": 42.8
+    },
+    {
+      "group": "Wings",
+      "ingredient": "baking-powder",
+      "text": "15 g baking powder",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "then 15 g of baking powder",
+      "t": 45.36
+    },
+    {
+      "group": "Hoisin barbecue sauce",
+      "ingredient": "hoisin-sauce",
+      "text": "125 g hoisin sauce",
+      "quantity": 62.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "125 gram of hoicin sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "125 g stated (whole batch); share not stated, so 50% of a tossed sauce is counted (house rule 10): 62.5 g.",
+      "t": 334.88
+    },
+    {
+      "group": "Hoisin barbecue sauce",
+      "ingredient": "soy-sauce",
+      "text": "100 g soy sauce",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "100 g of soy sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "100 g stated (whole batch); share not stated, so 50% of a tossed sauce is counted (house rule 10): 50 g.",
+      "t": 336.96
+    },
+    {
+      "group": "Hoisin barbecue sauce",
+      "ingredient": "sesame-oil",
+      "text": "15 g toasted sesame oil",
+      "quantity": 7.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "15 g of sesame oil",
+      "amount_source": "our_estimate",
+      "amount_note": "15 g stated (whole batch); share not stated, so 50% of a tossed sauce is counted (house rule 10): 7.5 g.",
+      "t": 336.96
+    },
+    {
+      "group": "Hoisin barbecue sauce",
+      "ingredient": "honey",
+      "text": "125 g honey",
+      "quantity": 62.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "125 gram of honey",
+      "amount_source": "our_estimate",
+      "amount_note": "125 g stated (whole batch); share not stated, so 50% of a tossed sauce is counted (house rule 10): 62.5 g.",
+      "t": 339.84
+    },
+    {
+      "group": "Hoisin barbecue sauce",
+      "ingredient": "garlic",
+      "text": "20 g garlic (4-5 cloves), minced",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 g of minced garlic",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g stated (whole batch); share not stated, so 50% of a tossed sauce is counted (house rule 10): 10 g.",
+      "t": 339.84
+    },
+    {
+      "group": "Hoisin barbecue sauce",
+      "ingredient": "ginger",
+      "text": "20 g fresh ginger, grated",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 g of fresh ginger",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g stated (whole batch); share not stated, so 50% of a tossed sauce is counted (house rule 10): 10 g.",
+      "t": 342.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 22,
+      "text": "Cut the whole wings at both joints into flats and drumettes; save the tips for stock."
+    },
+    {
+      "t": 41,
+      "text": "Toss the wings in a large bowl with the salt and baking powder until evenly coated."
+    },
+    {
+      "t": 70,
+      "text": "Arrange on a wire rack over a half sheet tray in groups of six by type and refrigerate uncovered at least 4 hours, ideally 24."
+    },
+    {
+      "t": 106,
+      "text": "Slip foil under the rack. Heat the broiler on high with the rack about 8 inches below it, and load the tray parallel to the burner."
+    },
+    {
+      "t": 155,
+      "text": "Broil 5 minutes, flip the wings and broil 5 minutes more; repeat for about 25 minutes in all (four flips), rotating the tray or turning dark wings in the last 5 minutes so they brown evenly."
+    },
+    {
+      "t": 335,
+      "text": "For the sauce, combine the hoisin, soy sauce, sesame oil, honey, minced garlic and grated ginger in a small pot."
+    },
+    {
+      "t": 356,
+      "text": "Bring to a boil; when it foams up like caramel, turn the heat to low and reduce about 10 minutes until it holds a trail. Cool about 5 minutes; it thickens as it cools."
+    },
+    {
+      "t": 488,
+      "text": "Drizzle some sauce over the hot wings and toss to coat."
+    }
+  ]
+}

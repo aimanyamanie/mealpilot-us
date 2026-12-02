@@ -1,0 +1,326 @@
+{
+  "slug": "tokyo-style-tonkatsu-brian-lagerstrom",
+  "market": "US",
+  "title": "Tokyo-Style Tonkatsu with Sesame Tonkatsu Sauce",
+  "summary": "Pounded, tenderized pork chops breaded in cornstarch, egg and misted Japanese panko for a thick, craggy crust, fried one at a time and served sliced over shaved cabbage with a homemade sesame-forward tonkatsu sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/zV5vqtV94w8.json"
+  },
+  "cuisine": "Japanese",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Secret to Perfect Tokyo Style Tonkatsu' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe (embeds this video): https://brianlagerstrom.com/recipes/tokyo-style-tonkatsu/ (6 servings, one chop each; prep 30 min, cook 15 min). Not in the times: the 10-15 minute dry brine. Auto captions: 'orch' is Worcestershire, 'Deon' is Dijon, 'Peno/Pinko' is panko. Pork: six 6 oz (170 g) chops, 36 oz in total, from the fattier shoulder (blade) end of the loin; he pounds them flat and they are sliced to serve, so we assume boneless (neither source mentions a bone). The boneless center-loin chop record is the nearest slug; blade-end chops are fattier, so fat is probably understated. Salt: 'a small pinch' on both sides of six chops, no amount anywhere; 12 small pinches = 3 g kosher salt (the card says kosher salt) is our estimate (house rule 4); some is blotted off with the brine. Cornstarch dredge: no amount in the video or on the card; we assume about 1/2 cup (64 g) in the dish and count 25% = 16 g (house rule 3). Egg wash: 3 eggs whisked with 1 Tbsp neutral oil, counted at 50% (house rule 3). Panko: 350 g of sifted Japanese panko (larger shards than ordinary panko; the generic panko slug is the proxy), a dry dredge counted at 25% = 87.5 g (house rule 3); he presses on as much as possible and re-dips after a water spritz, so the real pickup may be higher. The water sprayed on the crumbs and the chops is not counted (no nutrients). Frying oil: 2-3 quarts of neutral oil, excluded; absorbed oil counted at 10% of the raw fried weight (house rule 2). Tonkatsu sauce: the batch is about 312 g for six chops, and he spreads 'some' of it on top; neither source says how much is used, so 50% of each sauce ingredient is counted (house rule 10, tossed sauce or glaze default; a judgment call). He says store-bought Bulldog sauce can replace it. Shaved green cabbage is served alongside with no amount and is excluded (house rules 8 and 24).",
+  "ingredients": [
+    {
+      "group": "Pork",
+      "ingredient": "pork-loin-chop-boneless",
+      "text": "6 pork chops, about 6 oz (170 g) each, from the shoulder end of the loin",
+      "quantity": 36,
+      "unit": "oz",
+      "basis": "stated",
+      "preparation": "pounded to about 1 inch, tenderized",
+      "evidence": "six 6 oz pork chops",
+      "amount_note": "Video and card: six 6 oz (170 g) chops = 36 oz. Boneless assumed (see notes).",
+      "t": 32.2
+    },
+    {
+      "group": "Pork",
+      "ingredient": "kosher-salt",
+      "text": "A small pinch of kosher salt on each side",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "small pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. Six chops x two sides x a small pinch (about 0.25 g) = 3 g kosher salt, our estimate (house rule 4).",
+      "t": 95.36
+    },
+    {
+      "group": "Breading",
+      "ingredient": "cornstarch",
+      "text": "Cornstarch, for the first dredge (amount not stated)",
+      "quantity": 16,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "the first stage is going to be ... corn starch",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. We assume about 1/2 cup (64 g) in the dredge dish; 25% = 16 g counted as dredge that sticks (house rule 3).",
+      "t": 291.36
+    },
+    {
+      "group": "Breading",
+      "ingredient": "egg",
+      "text": "3 eggs, whisked with the oil for an egg wash",
+      "quantity": 1.5,
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "crack three eggs",
+      "amount_source": "our_estimate",
+      "amount_note": "3 eggs stated; 50% counted as egg wash that sticks (house rule 3).",
+      "t": 307.759
+    },
+    {
+      "group": "Breading",
+      "ingredient": "canola-oil",
+      "text": "1 Tbsp neutral oil, whisked into the egg wash",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "1 tbspoon of neutral oil",
+      "amount_source": "our_estimate",
+      "amount_note": "1 Tbsp stated; part of the egg wash, so 50% counted (house rule 3).",
+      "t": 307.759
+    },
+    {
+      "group": "Breading",
+      "ingredient": "panko",
+      "text": "350 g Japanese panko, sifted, lightly misted with water",
+      "quantity": 87.5,
+      "unit": "g",
+      "basis": "estimated",
+      "preparation": "sifted to remove fine dust, misted with water",
+      "evidence": "350 G of Japanese panko breadcrumbs",
+      "amount_source": "our_estimate",
+      "amount_note": "350 g stated; 25% = 87.5 g counted as dry dredge that sticks (house rule 3).",
+      "t": 317.88
+    },
+    {
+      "group": "Breading",
+      "ingredient": "water",
+      "text": "Water in a spray bottle, for the crumbs and the chops",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "give it a squirt with some ... water",
+      "in_nutrition": false,
+      "excluded_reason": "misting water; no nutrients",
+      "t": 372.639
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "2-3 quarts neutral high-smoke-point oil, about 60% up a wide pan, heated to 325°F",
+      "quantity": "2 1/2",
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "2 to 3 quarts of neutral high smoke point oil",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 213.4
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 120.9,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 to 3 quarts of neutral high smoke point oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight with coating (house rule 2): pork 36 oz (1020.6 g) + salt 3 g + counted cornstarch 16 g + counted egg wash 81.8 g (1.5 eggs at 50 g = 75 g, plus 1/2 Tbsp oil = 6.8 g) + counted panko 87.5 g = 1208.9 g x 10% = 120.9 g.",
+      "t": 213.4
+    },
+    {
+      "group": "Tonkatsu sauce",
+      "ingredient": "worcestershire-sauce",
+      "text": "30 g Worcestershire sauce",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "30 G of orch",
+      "amount_source": "our_estimate",
+      "amount_note": "30 g stated (full batch); 50% counted, share used not stated (house rule 10).",
+      "t": 115.04
+    },
+    {
+      "group": "Tonkatsu sauce",
+      "ingredient": "soy-sauce",
+      "text": "10 g soy sauce",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 G of soy sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (full batch); 50% counted, share used not stated (house rule 10).",
+      "t": 115.04
+    },
+    {
+      "group": "Tonkatsu sauce",
+      "ingredient": "sesame-oil",
+      "text": "10 g sesame oil",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 G of sesame oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (full batch); 50% counted, share used not stated (house rule 10).",
+      "t": 117.56
+    },
+    {
+      "group": "Tonkatsu sauce",
+      "ingredient": "oyster-sauce",
+      "text": "50 g oyster sauce",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 g of oyster sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "50 g stated (full batch); 50% counted, share used not stated (house rule 10).",
+      "t": 117.56
+    },
+    {
+      "group": "Tonkatsu sauce",
+      "ingredient": "molasses",
+      "text": "50 g molasses",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 g of molasses",
+      "amount_source": "our_estimate",
+      "amount_note": "50 g stated (full batch); 50% counted, share used not stated (house rule 10).",
+      "t": 120.039
+    },
+    {
+      "group": "Tonkatsu sauce",
+      "ingredient": "dijon-mustard",
+      "text": "25 g Dijon mustard",
+      "quantity": 12.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 G of Deon mustard",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (full batch); 50% counted, share used not stated (house rule 10).",
+      "t": 120.039
+    },
+    {
+      "group": "Tonkatsu sauce",
+      "ingredient": "onion-powder",
+      "text": "1 g onion powder",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "1 G of onion powder",
+      "amount_source": "our_estimate",
+      "amount_note": "1 g stated (full batch); 50% counted, share used not stated (house rule 10).",
+      "t": 120.039
+    },
+    {
+      "group": "Tonkatsu sauce",
+      "ingredient": "garlic-powder",
+      "text": "1 g garlic powder",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "1 G of garlic powder",
+      "amount_source": "our_estimate",
+      "amount_note": "1 g stated (full batch); 50% counted, share used not stated (house rule 10).",
+      "t": 123.36
+    },
+    {
+      "group": "Tonkatsu sauce",
+      "ingredient": "ginger",
+      "text": "10 g fresh ginger, finely grated",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "preparation": "grated on a microplane",
+      "evidence": "10 G of fresh ginger",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (full batch); 50% counted, share used not stated (house rule 10).",
+      "t": 125.399
+    },
+    {
+      "group": "Tonkatsu sauce",
+      "ingredient": "ketchup",
+      "text": "125 g ketchup",
+      "quantity": 62.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "ketchup 125 G of it",
+      "amount_source": "our_estimate",
+      "amount_note": "125 g stated (full batch); 50% counted, share used not stated (house rule 10).",
+      "t": 130.399
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cabbage-green",
+      "text": "Green cabbage, shaved very thin",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "preparation": "shaved paper-thin on a mandoline",
+      "evidence": "shred down some green cabbage",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 174.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 48,
+      "text": "Put the chops one at a time in a freezer bag and pound each 8-10 times with a saucepan until about 1 inch thick or a little thinner."
+    },
+    {
+      "t": 61,
+      "text": "Tenderize the chops lightly with a jaccard tool, or poke them all over with a fork; don't overdo it or the meat turns mealy."
+    },
+    {
+      "t": 93,
+      "text": "Sprinkle a small pinch of salt on both sides and refrigerate 10-15 minutes."
+    },
+    {
+      "t": 111,
+      "text": "Make the sauce: put the Worcestershire, soy sauce, sesame oil, oyster sauce, molasses, Dijon, onion powder, garlic powder, grated ginger and ketchup in a tall container and blend smooth with an immersion blender."
+    },
+    {
+      "t": 174,
+      "text": "Shave the cabbage paper-thin on a mandoline (or slice as thin as you can with a knife)."
+    },
+    {
+      "t": 198,
+      "text": "Pat the chops dry with paper towels."
+    },
+    {
+      "t": 206,
+      "text": "Fill a wide, shallow 3-4 quart pan about 60% full with neutral oil and heat it to about 325°F."
+    },
+    {
+      "t": 289,
+      "text": "Set up three dishes: cornstarch; the eggs beaten with the tablespoon of oil; and the panko, sifted to remove dust, then sprayed about 30 times with water and tossed until it feels like soft wood shavings, neither wet nor dry."
+    },
+    {
+      "t": 421,
+      "text": "Coat a chop in cornstarch and knock off the excess, dip it in the egg and let it drip, then lay it in the panko, pile crumbs on top and press them on both sides. Spritz both sides with a little water and press it into the crumbs once more."
+    },
+    {
+      "t": 475,
+      "text": "Lower the chop gently into the oil, away from you, and fry one at a time: about 90 seconds, flip, then about 90 seconds more, until golden and around 135°F inside."
+    },
+    {
+      "t": 517,
+      "text": "Drain each cutlet standing on its edge on a wire rack so the bottom stays crisp."
+    },
+    {
+      "t": 544,
+      "text": "After a short rest, slice the cutlets, serve beside the shaved cabbage and spread the tonkatsu sauce over the top."
+    }
+  ]
+}

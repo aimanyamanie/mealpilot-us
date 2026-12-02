@@ -1,0 +1,256 @@
+{
+  "slug": "stuffed-mushrooms-brian-lagerstrom",
+  "market": "US",
+  "title": "Crispy Panko and Parmesan Stuffed Mushrooms",
+  "summary": "Hollowed cremini mushroom caps packed with a cream cheese, Parmesan and herb filling made with the sautéed chopped stems, onion, garlic and butter-toasted panko, then roasted hot until golden.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/S9xoWiVhyb8.json"
+  },
+  "cuisine": "American",
+  "course": "snack",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 25,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Epic Last Minute Party Appetizers' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video shows five appetizers; each has its own file. This is the fifth, the stuffed mushrooms. Written recipe: https://brianlagerstrom.com/recipes/stuffed-mushrooms/ (serves 6; prep 25 min, cook 25 min). Servings: 6, from the card (18 caps, 3 each). Mushrooms: he starts with 2 lb of medium cremini (the card says 1 kg) and, after carving, has 450 g of caps (about 18 large) and 225 g of stems and scraps ('2 25 G' in the captions); we count those two weights, which is what goes into the dish; the remaining trimmings are not used. Filling amounts are all stated in the video in grams and match the card; the 2 g salt is coarse (kosher) salt per the card, the parsley fresh, the thyme dried. Our estimates (rule 24: oils that stay in the food are counted; judgment calls): olive oil tossed with the caps ('a long squeezer'), 1 Tbsp; olive oil for toasting the panko ('a generous amount', all soaked up by the crumbs), 2 Tbsp; salt on the caps ('a generous pinch'), 1 g; salt on the stems ('a strong pinch'), 0.5 g; Parmesan on top ('a generous pinch' on each of 18 caps), 1.5 g each = 27 g, counted because it is baked on as the crust. Roast time in the video is 25-28 minutes at 425°F (card: cook 25).",
+  "ingredients": [
+    {
+      "group": "Caps",
+      "ingredient": "mushroom-cremini",
+      "text": "450 g cremini caps (about 18 large), stems removed and hollowed",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 G of those or about 18 large caps",
+      "preparation": "stemmed and hollowed out with a paring knife",
+      "amount_note": "From 2 lb of medium cremini (card: 1 kg); 450 g of caps after carving, as stated.",
+      "t": 701.68
+    },
+    {
+      "group": "Caps",
+      "ingredient": "olive-oil",
+      "text": "A long squeeze of olive oil, for the caps",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "long squeezer of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card ('a long squeezer'). We estimate 1 Tbsp, all clinging to the caps (rule 24 judgment call).",
+      "t": 709.16
+    },
+    {
+      "group": "Caps",
+      "ingredient": "kosher-salt",
+      "text": "A generous pinch of salt, for the caps",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "generous pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount. 1 g kosher salt for 18 caps is our estimate (house rule 4).",
+      "t": 710.76
+    },
+    {
+      "group": "Filling",
+      "ingredient": "olive-oil",
+      "text": "A generous drizzle of olive oil, for toasting the panko",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "generous amount of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. The panko soaks it up, so we count it; 2 Tbsp is our estimate (rule 24 judgment call).",
+      "t": 718.16
+    },
+    {
+      "group": "Filling",
+      "ingredient": "panko",
+      "text": "75 g panko breadcrumbs",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 G of panko breadcrumbs",
+      "preparation": "toasted golden in olive oil",
+      "t": 721.56
+    },
+    {
+      "group": "Filling",
+      "ingredient": "butter-unsalted",
+      "text": "50 g butter",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of butter",
+      "amount_note": "Amount from the video; the card specifies unsalted butter.",
+      "t": 741.92
+    },
+    {
+      "group": "Filling",
+      "ingredient": "mushroom-cremini",
+      "text": "225 g mushroom stems and scraps, finely diced",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 25 G of stems",
+      "preparation": "finely diced",
+      "amount_note": "Captions read '2 25 G of stems' (225 g); the card does not list the stems separately.",
+      "t": 703.92
+    },
+    {
+      "group": "Filling",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the stems",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount. 0.5 g kosher salt is our estimate (house rule 4).",
+      "t": 747.0
+    },
+    {
+      "group": "Filling",
+      "ingredient": "onion",
+      "text": "50 g onion, small diced",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of small diced onion",
+      "preparation": "small diced",
+      "t": 756.36
+    },
+    {
+      "group": "Filling",
+      "ingredient": "garlic",
+      "text": "10 g garlic, minced",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of minced garlic",
+      "preparation": "minced",
+      "t": 759.12
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cream-cheese",
+      "text": "200 g cream cheese",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of cream cheese",
+      "t": 771.36
+    },
+    {
+      "group": "Filling",
+      "ingredient": "parmigiano-reggiano",
+      "text": "75 g grated Parmesan",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 G of Parmesan",
+      "t": 773.399
+    },
+    {
+      "group": "Filling",
+      "ingredient": "parsley",
+      "text": "10 g chopped parsley",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of chopped parsley",
+      "preparation": "chopped",
+      "t": 773.399
+    },
+    {
+      "group": "Filling",
+      "ingredient": "black-pepper",
+      "text": "2 g black pepper",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 G of black pepper",
+      "t": 775.839
+    },
+    {
+      "group": "Filling",
+      "ingredient": "kosher-salt",
+      "text": "2 g coarse salt",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 G of salt",
+      "amount_note": "Amount from the video; the card says coarse salt, so the kosher salt record is used.",
+      "t": 775.839
+    },
+    {
+      "group": "Filling",
+      "ingredient": "thyme-dried",
+      "text": "2 g dried thyme",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 G of dried thyme",
+      "t": 778.199
+    },
+    {
+      "group": "Topping",
+      "ingredient": "parmigiano-reggiano",
+      "text": "A generous pinch of grated Parmesan on each cap",
+      "quantity": 27,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "generous pinch of grated Parmesan cheese",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. We count it as the baked-on crust (rule 24 judgment call): about 1.5 g per cap x 18 caps = 27 g, our estimate.",
+      "t": 815.279
+    }
+  ],
+  "steps": [
+    {
+      "t": 675,
+      "text": "Cut out each mushroom stem by working a paring knife around it, then carve again to remove about 20% more of the inside so each cap holds more filling. Keep the stems and scraps."
+    },
+    {
+      "t": 705,
+      "text": "Toss the caps with a drizzle of olive oil and a good pinch of salt, and finely dice the stems."
+    },
+    {
+      "t": 715,
+      "text": "Toast the panko in a generous drizzle of olive oil in a large nonstick pan over medium heat, stirring constantly, about a minute until golden. Transfer to a mixer bowl."
+    },
+    {
+      "t": 735,
+      "text": "Melt the butter in the pan over medium-high heat and fry the diced stems with a pinch of salt about 3 minutes to drive off water."
+    },
+    {
+      "t": 756,
+      "text": "Add the onion and garlic and cook about 5 minutes until soft and fragrant, then add to the panko and cool 5 minutes."
+    },
+    {
+      "t": 768,
+      "text": "Add the cream cheese, Parmesan, parsley, pepper, salt and thyme and mix with the paddle about a minute until even."
+    },
+    {
+      "t": 795,
+      "text": "Pack a spoonful of filling into each cap, pressing it down firmly so it bonds to the mushroom, and top each with a generous pinch of grated Parmesan."
+    },
+    {
+      "t": 815,
+      "text": "Roast on a parchment-lined tray at 425°F for 25-28 minutes, until deeply golden."
+    }
+  ]
+}

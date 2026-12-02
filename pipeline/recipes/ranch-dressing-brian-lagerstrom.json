@@ -1,0 +1,133 @@
+{
+  "slug": "ranch-dressing-brian-lagerstrom",
+  "market": "US",
+  "title": "From-Scratch Buttermilk Ranch",
+  "summary": "A blender ranch built on an egg-yolk emulsion with shallot, garlic, lemon, buttermilk and sour cream, streamed with neutral oil.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Xv5xbJLw--Q.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 14,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Never Buy Salad Dressing Again (Make These Instead)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://www.brianlagerstrom.com/recipes/classic-salad-dressings ('Classic Salad Dressings', six dressings on one page; no servings or times). On 2026-12-01 a direct download of that address returned 'Page not found', but WebFetch returned the recipe text the same day (probably a cached copy); amounts taken from it are marked creator_recipe. The card says vinaigrettes keep about 2 weeks in the fridge and creamy dressings 7-10 days. The video makes six dressings; each is its own component file. Servings (house rule 14, our estimate): the batch weighs about 420 g; at about 2 Tbsp (30 g) per salad that is 14 servings. Times are left empty: neither the video nor the card gives any (it is a few minutes of whisking or blending). The video never shows or states the oil amount (the step is cut; he only says 'once the oil spun in'); the card's 240 g (1 cup) neutral oil is used. He uses avocado oil as his neutral oil. The egg yolk is raw; he suggests pasteurized eggs if that worries you. Salt: 'salt' in both video and card (same USDA record as kosher salt, by weight). Every other amount is stated in grams in the video and matches the card. There are no herbs in the dressing itself; the herbs, panko and pickled onions go on the salad, which is not included.",
+  "ingredients": [
+    {
+      "group": "Dressing",
+      "ingredient": "egg-yolk",
+      "text": "1 large egg yolk (raw)",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one large egg yolk",
+      "t": 524.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "shallot",
+      "text": "20 g shallot, chopped and rinsed",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of chopped rinsed shallots",
+      "preparation": "chopped, rinsed",
+      "t": 524.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "garlic",
+      "text": "1 garlic clove, slivered",
+      "quantity": 1,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "one slivered garlic clove",
+      "preparation": "slivered",
+      "t": 527.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "lemon-juice",
+      "text": "15 g lemon juice",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g lemon juice",
+      "t": 529.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "salt",
+      "text": "5 g salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of salt",
+      "t": 529.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "buttermilk",
+      "text": "60 g buttermilk",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 g of buttermilk",
+      "t": 531.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "sour-cream",
+      "text": "60 g sour cream",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 g of sour cream",
+      "t": 531.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "avocado-oil",
+      "text": "240 g neutral oil",
+      "quantity": 240,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "once the oil spun in",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/classic-salad-dressings",
+      "amount_note": "The video skips the oil step ('once the oil['s] spun in', no amount). Card ranch line: 240 g (1 cup) neutral oil (e.g., avocado, canola). He uses avocado oil as his neutral oil ('canola or sunflower would also work'), so avocado-oil.",
+      "t": 554.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 522,
+      "text": "In a tall container, combine the egg yolk, rinsed shallot, garlic, lemon juice, salt, buttermilk and sour cream."
+    },
+    {
+      "t": 534,
+      "text": "Blend with a stick blender until the shallot and garlic are fully broken down."
+    },
+    {
+      "t": 554,
+      "text": "Stream in the oil while blending, then blend about 20 seconds more until very smooth."
+    },
+    {
+      "t": 566,
+      "text": "Use it on little gem or romaine, with fried panko, pickled red onion and picked parsley, dill and chives."
+    }
+  ]
+}

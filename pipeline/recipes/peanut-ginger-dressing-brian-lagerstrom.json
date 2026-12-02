@@ -1,0 +1,131 @@
+{
+  "slug": "peanut-ginger-dressing-brian-lagerstrom",
+  "market": "US",
+  "title": "Peanut Ginger Dressing",
+  "summary": "A blended Asian-style dressing of fresh ginger and garlic, rice vinegar, soy sauce, sriracha, sugar, sesame oil and creamy peanut butter.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Xv5xbJLw--Q.json"
+  },
+  "cuisine": "Asian-American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 15,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Never Buy Salad Dressing Again (Make These Instead)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://www.brianlagerstrom.com/recipes/classic-salad-dressings ('Classic Salad Dressings', six dressings on one page; no servings or times). On 2026-12-01 a direct download of that address returned 'Page not found', but WebFetch returned the recipe text the same day (probably a cached copy); amounts taken from it are marked creator_recipe. The card says vinaigrettes keep about 2 weeks in the fridge and creamy dressings 7-10 days. The video makes six dressings; each is its own component file. Servings (house rule 14, our estimate): the batch weighs about 440 g; at about 2 Tbsp (30 g) per salad that is 15 servings. Times are left empty: neither the video nor the card gives any (it is a few minutes of whisking or blending). Every amount is stated in grams in the video and matches the card. No oil is streamed in. Sesame oil is assumed to be toasted (the only sesame oil slug); he just says sesame oil. Peanut butter: creamy and unsweetened; USDA smooth peanut butter (with salt) is the record. The cabbage salad with chicken is not included.",
+  "ingredients": [
+    {
+      "group": "Dressing",
+      "ingredient": "ginger",
+      "text": "20 g fresh ginger, grated (unpeeled)",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of grated ginger",
+      "preparation": "microplaned, unpeeled",
+      "t": 467.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "garlic",
+      "text": "5 g garlic, grated",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of grated garlic",
+      "preparation": "microplaned",
+      "t": 467.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "rice-vinegar",
+      "text": "90 g rice vinegar",
+      "quantity": 90,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "90 g rice vinegar",
+      "t": 477.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "soy-sauce",
+      "text": "90 g soy sauce",
+      "quantity": 90,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "90 g of soy sauce",
+      "t": 477.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "sriracha",
+      "text": "30 g sriracha",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of sriracha",
+      "t": 480.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "sugar",
+      "text": "50 g sugar",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of sugar",
+      "t": 480.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "sesame-oil",
+      "text": "45 g sesame oil",
+      "quantity": 45,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "45 g of sesame oil",
+      "t": 480.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "peanut-butter",
+      "text": "110 g creamy unsweetened peanut butter",
+      "quantity": 110,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "110 g of creamy unsweetened peanut butter",
+      "amount_note": "The peanut-butter slug is USDA smooth peanut butter (with salt); he asks for unsweetened, not unsalted.",
+      "t": 483.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 465,
+      "text": "Microplane the ginger (no need to peel) and garlic into a tall container."
+    },
+    {
+      "t": 476,
+      "text": "Add the rice vinegar, soy sauce, sriracha, sugar, sesame oil and peanut butter."
+    },
+    {
+      "t": 486,
+      "text": "Blend with an immersion blender until smooth; no extra oil is needed because the peanut butter supplies the fat."
+    },
+    {
+      "t": 503,
+      "text": "Use it on shredded napa and red cabbage, carrots and a little romaine with chopped peanuts and cilantro; add grilled chicken for a Chinese chicken salad."
+    }
+  ]
+}

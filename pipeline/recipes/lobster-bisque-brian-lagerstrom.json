@@ -1,0 +1,350 @@
+{
+  "slug": "lobster-bisque-brian-lagerstrom",
+  "market": "US",
+  "title": "Easier Lobster Tail Bisque",
+  "summary": "A practical lobster bisque: tails poached in clam juice, wine and stock, the shells fried in butter for flavor, then a tomato-paste roux soup blended velvety with cream and finished with chopped lobster.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/XoiaW7XO2sI.json"
+  },
+  "cuisine": "French",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 50,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Lobster Bisque You'll Actually Make (Easier Method)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/lobster-bisque/ (no servings or times on the card). Servings: 6, stated in the video ('for six servings of bisque'); he serves 10-12 oz bowls. Times are our estimates: about 20 minutes hands-on prep (chopping, shelling) and 50 minutes cooking (boil 5, poach 6, shell fry 6, sweat 6, roux 3, simmer about 15, cream 5, blend 3). The 5-minute cooling of the tails is not in the times. Lobster: four 4 oz tails entered in the shell, as bought (16 oz; new slug lobster-tail, for the lead to convert with a shell yield). He says 8-12 easy-peel shell-on shrimp can replace them (alternative, not counted). The shells are fried in the butter and olive oil and then strained out; all of the fat goes back into the soup, so the butter and oil count in full (a little clings to the discarded shells). Butter: two sticks in the video, 230 g unsalted on the card. Olive oil: 'a long squeeze', no amount; 2 Tbsp is our estimate. Ranges: celery and carrots are each '150 to 200 g' in the video; the card says about 200 g each, which we use. Garlic 25-30 g and sugar 2-3 g: midpoints (27.5 g and 2.5 g). Heavy cream: added during the sponsor read, so the captions never give it; the card's 125 g is used. Salt (our estimates, house rule 4): a strong pinch with the vegetables (1.5 g) and 'a couple of strong grips' to season at the end (6 g). The clam juice, stock and bouillon are already salty. Chili flakes: a strong pinch, 0.5 g (our estimate). Wine: a dry, Chardonnay-like white, boiled 5 minutes; counted as cooking alcohol (house rule 17). Bouillon: chicken, the first-named option (lobster base is the alternative). Not counted: the sour cream thinned with heavy cream, black pepper and chives used as garnish (no amounts).",
+  "ingredients": [
+    {
+      "group": "Lobster and poaching liquid",
+      "ingredient": "lobster-tail",
+      "text": "Four 4 oz lobster tails, in the shell",
+      "quantity": 318,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "four 4 oz lobster tails",
+      "preparation": "poached, shelled; one tail cut in large chunks for garnish, the rest chopped small",
+      "amount_note": "In the shell, as bought: 4 tails x 4 oz = 16 oz. The meat is eaten; the shells are fried in the butter and discarded. As bought: 16 oz = 454 g. Counted 318 g as meat: 70% of the in-shell tail weight (our estimate).",
+      "t": 19.08
+    },
+    {
+      "group": "Lobster and poaching liquid",
+      "ingredient": "clam-juice",
+      "text": "1000 g clam juice",
+      "quantity": 1000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1,000 g of clam juice",
+      "t": 57.079
+    },
+    {
+      "group": "Lobster and poaching liquid",
+      "ingredient": "white-wine",
+      "text": "250 g dry white wine (Chardonnay-style)",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 g of a chardonnay adjacent white wine",
+      "t": 73.88
+    },
+    {
+      "group": "Lobster and poaching liquid",
+      "ingredient": "chicken-broth",
+      "text": "1000 g chicken stock",
+      "quantity": 1000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1,000 g of chicken stock",
+      "t": 78.799
+    },
+    {
+      "group": "Lobster and poaching liquid",
+      "ingredient": "chicken-bouillon",
+      "text": "20 g chicken bouillon (or lobster bouillon)",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of chicken buan",
+      "amount_note": "Chicken bouillon is the first-named option; he suggests Better Than Bouillon lobster base instead (alternative, house rule 9).",
+      "t": 81.84
+    },
+    {
+      "group": "Shell butter",
+      "ingredient": "olive-oil",
+      "text": "A long squeeze of olive oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a long squeezer of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card ('olive oil'). 2 Tbsp is our estimate; the strained fat goes back into the soup.",
+      "t": 247.879
+    },
+    {
+      "group": "Shell butter",
+      "ingredient": "butter-unsalted",
+      "text": "2 sticks (230 g) unsalted butter",
+      "quantity": 230,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two sticks of butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/lobster-bisque/",
+      "amount_note": "Video: two sticks; card: 2 sticks (230 g) unsalted butter. All of it goes back into the soup after the shells are strained out.",
+      "t": 250.36
+    },
+    {
+      "group": "Soup",
+      "ingredient": "onion",
+      "text": "1 very large white onion (about 300 g), roughly chopped",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one very large white onion is enough and in total that should yield about 300 g",
+      "preparation": "rough chop",
+      "t": 194.239
+    },
+    {
+      "group": "Soup",
+      "ingredient": "celery",
+      "text": "About 6 large celery stalks (150-200 g), roughly chopped",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "roughly six large stocks for this soup about 150 to 200 g",
+      "preparation": "rough chop",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/lobster-bisque/",
+      "amount_note": "Video: 150-200 g; card: 6 celery stalks, about 200 g, which we use.",
+      "t": 201.799
+    },
+    {
+      "group": "Soup",
+      "ingredient": "carrot",
+      "text": "150-200 g carrots (about 3 medium), roughly chopped",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "next is carrots same as the celery i'm going to chop about 150 to 200 g",
+      "preparation": "rough chop",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/lobster-bisque/",
+      "amount_note": "Video: 150-200 g; card: 3 medium carrots, about 200 g, which we use.",
+      "t": 207.159
+    },
+    {
+      "group": "Soup",
+      "ingredient": "garlic",
+      "text": "6-7 garlic cloves (25-30 g), pressed",
+      "quantity": 27.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "six to seven garlic cloves and just smash them through a garlic press that'll be about 25 to 30 g",
+      "preparation": "pressed",
+      "amount_note": "Video and card: 25-30 g; we use the midpoint, 27.5 g.",
+      "t": 217.68
+    },
+    {
+      "group": "Soup",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the vegetables",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "my veggies and a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a strong pinch'); the card says salt to taste. 1.5 g kosher salt is our estimate (house rule 4).",
+      "t": 293.28
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chili-flakes",
+      "text": "A strong pinch of chili flakes",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of chili flakes",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 0.5 g is our estimate.",
+      "t": 313.96
+    },
+    {
+      "group": "Soup",
+      "ingredient": "paprika",
+      "text": "5 g paprika",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of paprika",
+      "t": 315.36
+    },
+    {
+      "group": "Soup",
+      "ingredient": "flour-all-purpose",
+      "text": "75 g all-purpose flour",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of allpurpose flour",
+      "t": 322.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "tomato-paste",
+      "text": "1 can tomato paste (about 170 g)",
+      "quantity": 170,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one whole can of tomato paste or about 170 g",
+      "t": 338.4
+    },
+    {
+      "group": "Soup",
+      "ingredient": "heavy-cream",
+      "text": "125 g heavy cream",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "now i'll simmer that cream",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/lobster-bisque/",
+      "amount_note": "The cream is added during the sponsor segment, so the captions never state it; he then says he simmers 'that cream' about 5 minutes. Card: 125 g (1/2 c) heavy cream.",
+      "t": 446.319
+    },
+    {
+      "group": "Finish",
+      "ingredient": "kosher-salt",
+      "text": "A couple of strong grips of salt, to season",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a couple of strong grips of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; he seasons near the upper limit of comfortable (card: salt to taste). 6 g kosher salt for about 3 L of soup is our estimate (house rule 4).",
+      "t": 515.68
+    },
+    {
+      "group": "Finish",
+      "ingredient": "sugar",
+      "text": "2-3 g sugar",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "maybe 2 to three gram",
+      "amount_note": "Video and card: 2-3 g; we use the midpoint, 2.5 g.",
+      "t": 548.079
+    },
+    {
+      "group": "To serve",
+      "ingredient": "sour-cream",
+      "text": "A scoop of sour cream, thinned with heavy cream, drizzled on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a scoop of sour cream thinned out with some heavy cream",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 577.36
+    },
+    {
+      "group": "To serve",
+      "ingredient": "heavy-cream",
+      "text": "Heavy cream, to thin the sour cream",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a scoop of sour cream thinned out with some heavy cream",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 577.36
+    },
+    {
+      "group": "To serve",
+      "ingredient": "black-pepper",
+      "text": "A few cranks of black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a few cranks of fresh cracked black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 582.519
+    },
+    {
+      "group": "To serve",
+      "ingredient": "chives",
+      "text": "Minced chives",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some minced chives",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 584.32
+    }
+  ],
+  "steps": [
+    {
+      "t": 55,
+      "text": "In a saucepan, combine the clam juice, white wine, chicken stock and bouillon. Boil hard for 5 minutes to cook off the raw wine taste."
+    },
+    {
+      "t": 107,
+      "text": "Turn off the heat, add the lobster tails and poach 6 minutes (the liquid should sit around 175-180°F), until the thickest part reads 130-135°F. For shrimp, poach 4 minutes."
+    },
+    {
+      "t": 149,
+      "text": "Cool the tails about 5 minutes. Cut down the middle of the shell on both sides with kitchen scissors, pull out the meat and refrigerate it. Chop the shells into chunks."
+    },
+    {
+      "t": 189,
+      "text": "Roughly chop the onion, celery and carrots and press the garlic. Cut the best tail into large bite-size pieces for garnish and chop the rest small."
+    },
+    {
+      "t": 243,
+      "text": "In a large, deep soup pot over medium heat, add olive oil, the butter and the shells. Fry 5-6 minutes to pull the lobster flavor into the fat, then strain out and discard the shells."
+    },
+    {
+      "t": 289,
+      "text": "Return the lobster butter to the pot, add the vegetables and a pinch of salt and sweat 5-6 minutes over moderate heat without browning."
+    },
+    {
+      "t": 311,
+      "text": "Stir in the chili flakes and paprika, then the flour to make a roux. Add the tomato paste and cook, scraping the bottom, until rust-colored."
+    },
+    {
+      "t": 351,
+      "text": "Pour in all of the poaching liquid, bring to a hard boil, cover and simmer until the vegetables are soft (about 15 minutes per the card)."
+    },
+    {
+      "t": 446,
+      "text": "Stir in the heavy cream and simmer about 5 minutes."
+    },
+    {
+      "t": 451,
+      "text": "Blend with an immersion blender for at least 3 minutes, until thick and velvety (or use a countertop blender for a perfectly smooth soup)."
+    },
+    {
+      "t": 497,
+      "text": "Season generously with salt, add a little sugar, then stir in the finely chopped lobster."
+    },
+    {
+      "t": 562,
+      "text": "Ladle 10-12 oz per bowl and top with chunks of the reserved lobster, a drizzle of sour cream thinned with cream, black pepper and chives."
+    }
+  ]
+}

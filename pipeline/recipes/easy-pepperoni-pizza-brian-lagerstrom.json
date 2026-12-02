@@ -1,0 +1,340 @@
+{
+  "slug": "easy-pepperoni-pizza-brian-lagerstrom",
+  "market": "US",
+  "title": "Easy Hand-Stretched Pepperoni Pizza (No-Mixer Dough)",
+  "summary": "Four 12-inch pepperoni pizzas on a hand-mixed, same-day all-purpose-flour dough, topped with a blended crushed-tomato sauce and full-fat mozzarella and baked on a pizza steel at 550°F.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/VJu3YCykO_0.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 30,
+  "cook_minutes": 40,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Easiest Actually Good Pizza Dough - No Mixer' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/the-easiest-pizza-dough/ (yield 4 pizzas; prep 2 hours, cook 15 minutes). This is the full batch of dough made into four pepperoni pizzas like the one he builds; the dough on its own is also written up as easy-pizza-dough-brian-lagerstrom (a component). Servings: 4, one 12-inch pizza each, from the card's yield of 4 pizzas (a judgment call: one pizza is roughly 1,100 kcal, so 8 servings of half a pizza would be the alternative). Times (our estimates): about 30 minutes hands-on (mixing, folds, balling, stretching and topping), and about 40 minutes of baking for four pizzas at 9-10 minutes each on one steel; not in the times: 90 minutes of fermentation and a 15-20 minute rest after balling, plus preheating the steel. Dough: every amount is stated in the video in grams and matches the card; salt is plain salt (neither source says kosher). Sauce: the video only describes his basic pizza sauce (crushed tomatoes, tomato paste, dried herbs, a little sugar) without amounts; the amounts come from the card's pizza sauce, which makes 'enough for 4+ pizzas' (about 940 g). With no exact share stated, 50% of each sauce line is counted (house rule 10), about 117 g per pizza, roughly 1/2 cup. The card's salt, chili flake, garlic powder and onion powder are not named in the video; their evidence quotes his mention of the sauce. Mozzarella: about 1/2 cup shredded full-fat mozzarella per pizza (video and card), 2 cups for four; low-moisture whole-milk mozzarella is the record for shredded full-fat. Pepperoni: no amount (Boar's Head, pre-sliced, 'go kind of hard'); as the defining topping it is counted at our estimate of 40 g per pizza (rule 24 judgment call). Not counted: dusting flour, semolina on the peel, the olive oil sprayed on the tray, and the cast-iron variation (an alternative method: the dough is pressed into a well-oiled 12-inch cast-iron pan, rested 10 minutes, topped the same way and baked 10-12 minutes at 550°F; its pan oil has no amount). Lead change: 8 servings (half a 12-inch pizza each) instead of a whole pizza per serving.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "400 g warm (not hot) water",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add 400 G of ... warm but not hot water",
+      "t": 26.439
+    },
+    {
+      "group": "Dough",
+      "ingredient": "olive-oil",
+      "text": "20 g extra-virgin olive oil",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of extra virgin olive oil",
+      "t": 28.96
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "7 g instant yeast (one packet)",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 G of instant yeast or one packets worth",
+      "t": 31.72
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "15 g salt",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of salt",
+      "t": 33.92
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "20 g sugar",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of sugar",
+      "t": 36.28
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "680 g all-purpose flour",
+      "quantity": 680,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "680 G of allpurpose flour",
+      "t": 36.28
+    },
+    {
+      "group": "Shaping",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour, for the work surface and for stretching",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly flowered work surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 262.52
+    },
+    {
+      "group": "Shaping",
+      "ingredient": "olive-oil",
+      "text": "Olive oil spray, for the sheet tray",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "spray a sheet tray with some olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "greasing the tray; amount not stated",
+      "t": 291.96
+    },
+    {
+      "group": "Pizza sauce (batch)",
+      "ingredient": "tomatoes-crushed",
+      "text": "800 g canned crushed tomatoes",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "crushed tomatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/the-easiest-pizza-dough/",
+      "amount_note": "Card sauce line: 800 g (full batch, 'enough for 4+ pizzas'); the video gives no sauce amounts. No exact share is stated, so 50% = 400 g is counted (house rule 10).",
+      "t": 439.879
+    },
+    {
+      "group": "Pizza sauce (batch)",
+      "ingredient": "tomato-paste",
+      "text": "100 g tomato paste",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "some tomato paste",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/the-easiest-pizza-dough/",
+      "amount_note": "Card sauce line: 100 g (full batch, 'enough for 4+ pizzas'); the video gives no sauce amounts. No exact share is stated, so 50% = 50 g is counted (house rule 10).",
+      "t": 441.84
+    },
+    {
+      "group": "Pizza sauce (batch)",
+      "ingredient": "salt",
+      "text": "12 g salt",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "my basic pizza sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/the-easiest-pizza-dough/",
+      "amount_note": "Card sauce line: 12 g (full batch, 'enough for 4+ pizzas'); the video gives no sauce amounts. No exact share is stated, so 50% = 6 g is counted (house rule 10).",
+      "t": 435.72
+    },
+    {
+      "group": "Pizza sauce (batch)",
+      "ingredient": "sugar",
+      "text": "20 g sugar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a little bit of sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/the-easiest-pizza-dough/",
+      "amount_note": "Card sauce line: 20 g (full batch, 'enough for 4+ pizzas'); the video gives no sauce amounts. No exact share is stated, so 50% = 10 g is counted (house rule 10).",
+      "t": 443.319
+    },
+    {
+      "group": "Pizza sauce (batch)",
+      "ingredient": "basil-dried",
+      "text": "2 g dried basil",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "dried herbs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/the-easiest-pizza-dough/",
+      "amount_note": "Card sauce line: 2 g (full batch, 'enough for 4+ pizzas'); the video gives no sauce amounts. No exact share is stated, so 50% = 1 g is counted (house rule 10).",
+      "t": 443.319
+    },
+    {
+      "group": "Pizza sauce (batch)",
+      "ingredient": "oregano-dried",
+      "text": "2 g dried oregano",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "dried herbs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/the-easiest-pizza-dough/",
+      "amount_note": "Card sauce line: 2 g (full batch, 'enough for 4+ pizzas'); the video gives no sauce amounts. No exact share is stated, so 50% = 1 g is counted (house rule 10).",
+      "t": 443.319
+    },
+    {
+      "group": "Pizza sauce (batch)",
+      "ingredient": "chili-flakes",
+      "text": "1 g chili flakes",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "my basic pizza sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/the-easiest-pizza-dough/",
+      "amount_note": "Card sauce line: 1 g (full batch, 'enough for 4+ pizzas'); the video gives no sauce amounts. No exact share is stated, so 50% = 0.5 g is counted (house rule 10).",
+      "t": 435.72
+    },
+    {
+      "group": "Pizza sauce (batch)",
+      "ingredient": "garlic-powder",
+      "text": "2 g garlic powder",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "my basic pizza sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/the-easiest-pizza-dough/",
+      "amount_note": "Card sauce line: 2 g (full batch, 'enough for 4+ pizzas'); the video gives no sauce amounts. No exact share is stated, so 50% = 1 g is counted (house rule 10).",
+      "t": 435.72
+    },
+    {
+      "group": "Pizza sauce (batch)",
+      "ingredient": "onion-powder",
+      "text": "2 g onion powder",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "my basic pizza sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/the-easiest-pizza-dough/",
+      "amount_note": "Card sauce line: 2 g (full batch, 'enough for 4+ pizzas'); the video gives no sauce amounts. No exact share is stated, so 50% = 1 g is counted (house rule 10).",
+      "t": 435.72
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "mozzarella-low-moisture-whole-milk",
+      "text": "About 1/2 cup shredded full-fat mozzarella per pizza",
+      "quantity": 2,
+      "unit": "cup",
+      "qualifier": "shredded",
+      "basis": "stated",
+      "evidence": "full fat mozzarella cheese ... maybe a/2 cup of cheese",
+      "amount_note": "Video and card: about 1/2 cup per pizza; x 4 pizzas = 2 cups.",
+      "t": 445.479
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "pepperoni",
+      "text": "Pre-sliced pepperoni, a generous layer per pizza",
+      "quantity": 160,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "pre-sliced pepperonis",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('I like to go kind of hard') or on the card. Pepperoni is core to this pizza (rule 24), so we estimate 40 g (about 25 slices) per pizza x 4 = 160 g.",
+      "t": 461.8
+    },
+    {
+      "group": "Baking",
+      "ingredient": "semolina",
+      "text": "Semolina, for dusting the peel",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "semolina flour and dust my pizza peel",
+      "in_nutrition": false,
+      "excluded_reason": "dusting the peel",
+      "t": 419.8
+    },
+    {
+      "group": "Baking",
+      "ingredient": "olive-oil",
+      "text": "Olive oil for the cast-iron version",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "Olive oiled cast iron pan",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 506.199
+    }
+  ],
+  "steps": [
+    {
+      "t": 23,
+      "text": "In a medium bowl combine the warm water, olive oil, instant yeast, salt, sugar and flour."
+    },
+    {
+      "t": 56,
+      "text": "Stir with a sturdy spoon until the flour is mostly picked up into a shaggy mass, then finish mixing by squeezing the dough with a wet hand until it is evenly combined."
+    },
+    {
+      "t": 114,
+      "text": "Cover and leave on the counter for 30 minutes."
+    },
+    {
+      "t": 120,
+      "text": "With a wet hand, stretch one side of the dough up and fold it over itself; repeat around the bowl 5-6 times. Flip it seam side down and tuck it into a tight ball."
+    },
+    {
+      "t": 170,
+      "text": "Cover and ferment 60 minutes more, until roughly doubled (about 90 minutes in total)."
+    },
+    {
+      "t": 255,
+      "text": "Turn the dough onto a lightly floured surface and cut it into 4 pieces of about 280 g."
+    },
+    {
+      "t": 270,
+      "text": "Fold each piece's sides into the middle, turn and repeat, then flip it over and roll it under your hands into a tight ball."
+    },
+    {
+      "t": 288,
+      "text": "Set the balls on an oiled sheet tray, cover and rest 15-20 minutes. Put a pizza steel or stone in the oven and preheat to 550°F."
+    },
+    {
+      "t": 334,
+      "text": "On a lightly floured board, flatten a ball with your palm, press a 1/2-inch rim with your fingertips, then stretch it by pulling the rim outward, flipping it over your wrist and turning, until about 10 inches across."
+    },
+    {
+      "t": 419,
+      "text": "Dust a pizza peel with semolina and lay the dough on it."
+    },
+    {
+      "t": 431,
+      "text": "Spread on the pizza sauce, then about 1/2 cup shredded mozzarella out to the edge and a generous layer of pepperoni."
+    },
+    {
+      "t": 470,
+      "text": "Gently stretch the topped pizza out to about 12 inches with your fingertips and shake the peel to make sure it slides, adding semolina under any sticky spot."
+    },
+    {
+      "t": 498,
+      "text": "Slide it onto the hot steel and bake 9-10 minutes, until the rim is browned and the bottom crisp. Repeat with the remaining dough balls."
+    },
+    {
+      "t": 500,
+      "text": "Cast-iron option: press a ball into a well-oiled 12-inch cast-iron pan to about 8 inches, cover and rest 10 minutes, press it to the edges, top the same way and bake 10-12 minutes at 550°F."
+    }
+  ]
+}

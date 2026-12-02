@@ -1,0 +1,148 @@
+{
+  "slug": "easy-pizza-dough-brian-lagerstrom",
+  "market": "US",
+  "title": "Easy No-Mixer Pizza Dough",
+  "summary": "A same-day, hand-mixed pizza dough of all-purpose flour, olive oil, instant yeast, salt and a little sugar, strengthened with stretch-and-folds and ready to shape into four 12-inch pizzas after about 90 minutes on the counter.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/VJu3YCykO_0.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": null,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Easiest Actually Good Pizza Dough - No Mixer' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/the-easiest-pizza-dough/ (yield 4 pizzas; prep 2 hours, cook 15 minutes). This file is the dough on its own (a component, house rule 7): servings 4 = four dough balls of about 280 g, one per 12-inch pizza (the card's yield). The pizza he builds with it is written up separately as easy-pepperoni-pizza-brian-lagerstrom, which repeats these dough lines. Times: prep 20 minutes is our estimate of hands-on time (mixing, folds, dividing and balling); the card's 2-hour prep includes 90 minutes of room-temperature fermentation (30 minutes, folds, then 60 minutes) and a 15-20 minute rest after balling, which are not in the times. No baking here. All amounts are stated in the video in grams and match the card. Water: 'warm but not hot' (card: 86°F). Salt: 15 g; neither the video nor the card says kosher, so the plain salt record is used (same per gram). Not counted: flour for the work surface (dusting flour, house rule 15) and the olive oil sprayed on the sheet tray under the dough balls (greasing). Make-ahead: the balls keep 4-5 days in the fridge (take them out 60 minutes before stretching) or can be frozen and thawed 1 1/2 hours before use.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "400 g warm (not hot) water",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add 400 G of ... warm but not hot water",
+      "t": 26.439
+    },
+    {
+      "group": "Dough",
+      "ingredient": "olive-oil",
+      "text": "20 g extra-virgin olive oil",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of extra virgin olive oil",
+      "t": 28.96
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "7 g instant yeast (one packet)",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 G of instant yeast or one packets worth",
+      "t": 31.72
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "15 g salt",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of salt",
+      "t": 33.92
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "20 g sugar",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of sugar",
+      "t": 36.28
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "680 g all-purpose flour",
+      "quantity": 680,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "680 G of allpurpose flour",
+      "t": 36.28
+    },
+    {
+      "group": "Shaping",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour, for the work surface",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly flowered work surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 262.52
+    },
+    {
+      "group": "Shaping",
+      "ingredient": "olive-oil",
+      "text": "Olive oil spray, for the sheet tray",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "spray a sheet tray with some olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "greasing the tray; amount not stated",
+      "t": 291.96
+    }
+  ],
+  "steps": [
+    {
+      "t": 23,
+      "text": "In a medium bowl combine the warm water, olive oil, instant yeast, salt, sugar and flour."
+    },
+    {
+      "t": 56,
+      "text": "Stir with a sturdy spoon until the flour is mostly picked up into a shaggy mass, then finish mixing by squeezing the dough with a wet hand until it is evenly combined."
+    },
+    {
+      "t": 114,
+      "text": "Cover and leave on the counter for 30 minutes."
+    },
+    {
+      "t": 120,
+      "text": "With a wet hand, stretch one side of the dough up and fold it over itself; repeat around the bowl 5-6 times. Flip it seam side down and tuck it into a tight ball."
+    },
+    {
+      "t": 170,
+      "text": "Cover and ferment 60 minutes more, until roughly doubled (about 90 minutes in total)."
+    },
+    {
+      "t": 255,
+      "text": "Turn the dough onto a lightly floured surface and cut it into 4 pieces of about 280 g."
+    },
+    {
+      "t": 270,
+      "text": "Fold each piece's sides into the middle, turn and repeat, then flip it over and roll it under your hands into a tight ball."
+    },
+    {
+      "t": 288,
+      "text": "Set the balls on an oiled sheet tray, cover and rest 15 minutes before stretching, or refrigerate up to 4-5 days or freeze."
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "slug": "mac-and-cheese-better-brian-lagerstrom",
+  "market": "US",
+  "title": "One-Pot Sharp Cheddar Mac and Cheese with Evaporated Milk",
+  "summary": "Large elbows simmered right in water and evaporated milk, then finished with butter, American cheese, cornstarch-tossed extra-sharp cheddar and aged Parmesan for a silky, more flavorful sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Hvel0_s4xcY.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 3,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Mac & Cheese 3 Ways' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://www.brianlagerstrom.com/recipes/mac-n-cheese-3-ways (one page with all three versions; it gives no servings, yield or times). That page no longer loads on the redesigned brianlagerstrom.com (curl returns 'Page not found' as of 2026-12-01); we read it through WebFetch, which still returned the card's ingredient lines. Servings: none stated in the video or on the card; 3 is our estimate for 225 g (1/2 lb) of dry pasta served as a main (75 g dry pasta each). Times: not given on the card or in the video (the pasta simmers about 10 minutes), so left null. The pasta cooks in the 750 g water plus evaporated milk and is not drained, so the water and the first salt both stay in the dish and are counted. First salt: 'a medium pinch, about 3 to 4 g' (card just says 'salt'); midpoint 3.5 g counted. Evaporated milk: whole evaporated milk assumed (not specified). Butter: card says 'butter'; we use unsalted (Brian's usual). Parmesan: the video says 30 g; the card says 25-30 g; the transcript amount wins. American cheese: 5 slices, stated. Final salt: 'about 2 to 3 g'; midpoint 2.5 g counted. The garnish of extra sharp cheddar on top has no amount and is excluded (house rule 8). Our cheddar ingredient is a sharp-cheddar record; he uses extra sharp.",
+  "ingredients": [
+    {
+      "group": "Pasta and cooking liquid",
+      "ingredient": "water",
+      "text": "750 g water",
+      "quantity": 750,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "750 G of water",
+      "t": 173.84
+    },
+    {
+      "group": "Pasta and cooking liquid",
+      "ingredient": "evaporated-milk",
+      "text": "225 g (1 cup) evaporated milk",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of evaporated milk",
+      "t": 173.84
+    },
+    {
+      "group": "Pasta and cooking liquid",
+      "ingredient": "kosher-salt",
+      "text": "A medium pinch of salt (about 3-4 g)",
+      "quantity": 3.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "medium pinch of salt about 3 to 4 G",
+      "amount_note": "Video: about 3-4 g; midpoint counted. Card: 'salt', no amount.",
+      "t": 177.159
+    },
+    {
+      "group": "Pasta and cooking liquid",
+      "ingredient": "pasta-dry",
+      "text": "225 g large elbow macaroni",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 25 G of large elbow Mac",
+      "t": 210.36
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "cheddar",
+      "text": "125 g extra sharp cheddar, grated on the large holes",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 G of cheddar",
+      "preparation": "grated on the large holes of a box grater",
+      "t": 251.599
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "cornstarch",
+      "text": "10 g cornstarch, tossed with the cheddar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of corn starch",
+      "t": 253.879
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "butter-unsalted",
+      "text": "50 g butter",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of butter",
+      "t": 283.8
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "american-cheese",
+      "text": "5 slices American cheese",
+      "quantity": 5,
+      "unit": "slice",
+      "basis": "stated",
+      "evidence": "five slices of American cheese",
+      "t": 291.44,
+      "qualifier": "(3/4 oz)",
+      "amount_note": "Slice weight not stated; counted as standard 3/4 oz (21 g) singles."
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "parmigiano-reggiano",
+      "text": "30 g aged Parmesan, finely grated",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of grated Parmesan cheese",
+      "preparation": "grated on the fine side of a box grater",
+      "amount_note": "Video: 30 g; card: 25-30 g. The transcript amount is used.",
+      "t": 365.08
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "kosher-salt",
+      "text": "About 2-3 g more salt, to finish",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "maybe about 2 to 3 gam worth",
+      "amount_note": "Video: about 2-3 g; midpoint counted.",
+      "t": 383.12
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cheddar",
+      "text": "Extra sharp cheddar, shredded, for garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "extra sharp shredded cheddar cheese",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 389.88
+    }
+  ],
+  "steps": [
+    {
+      "t": 173,
+      "text": "In a 4-quart saucepan combine the water, evaporated milk and a medium pinch of salt."
+    },
+    {
+      "t": 210,
+      "text": "Stir in the large elbows, bring to a boil, cover and cook about 10 minutes, until the pasta is past al dente and soft."
+    },
+    {
+      "t": 233,
+      "text": "Meanwhile grate the extra sharp cheddar on the large holes of a box grater and toss it with the cornstarch. Finely grate the Parmesan."
+    },
+    {
+      "t": 282,
+      "text": "When the pasta is tender, stir in the butter until it melts into the starchy milk."
+    },
+    {
+      "t": 360,
+      "text": "Add the American cheese, the cornstarch-coated cheddar and the Parmesan, and stir until the sauce is smooth and silky."
+    },
+    {
+      "t": 383,
+      "text": "Season with a little more salt, spoon into deep bowls and top with extra shredded cheddar."
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "slug": "tlayuda-brian-lagerstrom",
+  "market": "US",
+  "title": "Chorizo and Black Bean Tlayuda (Mexican Pizza)",
+  "summary": "A thin, crisp homemade flour tortilla spread with spiced black bean purée, baked with crumbled chorizo and cherry tomatoes, then piled with Chihuahua cheese, cabbage, radish, avocado and crema.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/lGan3ov7Nj4.json"
+  },
+  "cuisine": "Mexican-inspired",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Mexican Pizza' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/tlyuda/ (servings: 6 tlayudas; prep 35 min, cook 20 min). Brian's take on the Oaxacan tlayuda, which he says is not authentic. Servings: 6, one tlayuda each (card and video: six dough balls of 80-90 g). Times: prep 20 min is the card's 35 min less the 15-minute dough rest (house rule 13); cook 20 min is the card's, though baking six pizzas one at a time at 10 minutes each takes longer. Toppings: the video builds one pizza with stated amounts (about 75 g chorizo, 12-15 halved cherry tomatoes, about 75 g cheese, 15-20 g cabbage, 8-10 radish slices, 7-8 avocado slices); we multiply by six. The card's topping list mixes whole-batch amounts (450 g chorizo, 200 g sour cream, 1/4 head cabbage) with what looks like one pizza's amount (12-15 cherry tomatoes, 2-3 radishes, 1-2 avocados); the transcript wins. Radish and avocado counts are our estimates from the slice counts. Beans: two 15 oz cans, one drained and one undrained; the card's 425 g looks like one can. Counted as 2 x 255 g drained beans (our estimate); the can liquid is entered as water and not counted. The bean sauce, the chorizo and the crema are assumed to be used up across the six pizzas. Chorizo: entered raw (450 g); it is fried in its own fat and all of it goes on the pizzas. Not counted: dusting flour (house rule 15); the olive oil pan spray on the parchment, the water that thins the sour cream, the taco or hot sauce and the cilantro (no amounts; house rules 8 and 24).",
+  "ingredients": [
+    {
+      "group": "Tortilla dough",
+      "ingredient": "flour-all-purpose",
+      "text": "300 g all-purpose flour",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of allpurpose flour",
+      "t": 37.92
+    },
+    {
+      "group": "Tortilla dough",
+      "ingredient": "kosher-salt",
+      "text": "6 g kosher salt",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "6 g of salt",
+      "t": 39.44
+    },
+    {
+      "group": "Tortilla dough",
+      "ingredient": "olive-oil",
+      "text": "50 g olive oil",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of olive oil",
+      "t": 39.44
+    },
+    {
+      "group": "Tortilla dough",
+      "ingredient": "water",
+      "text": "180 g cool water",
+      "quantity": 180,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "180 g of cool water",
+      "t": 52.719
+    },
+    {
+      "group": "Tortilla dough",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour, for kneading and rolling",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "flip this out onto a lightly flowered surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 82.08
+    },
+    {
+      "group": "Bean sauce",
+      "ingredient": "black-beans-canned",
+      "text": "2 cans (15 oz) black beans, one drained and one with its liquid",
+      "quantity": 510,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two cans of black beans one of which is not drained",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: two cans, one drained, one not. Card: '425 g canned black beans (2 15oz cans, one drained, one undrained)'; 425 g is one can's net weight, so the card's gram figure does not match its own two cans. We count the beans of both cans at about 255 g drained beans per 15 oz can (about 60% of the 425 g net weight): 510 g. The liquid of the undrained can is a separate line.",
+      "t": 136.239
+    },
+    {
+      "group": "Bean sauce",
+      "ingredient": "water",
+      "text": "Liquid from the undrained can of beans",
+      "quantity": 170,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one of which is not drained",
+      "amount_source": "our_estimate",
+      "amount_note": "About 425 g net - 255 g beans = 170 g of can liquid; entered as water, so its small starch and sodium content is not counted (no USDA record for bean can liquid).",
+      "in_nutrition": false,
+      "excluded_reason": "can liquid; no USDA record, entered for weight only",
+      "t": 137.84
+    },
+    {
+      "group": "Bean sauce",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "next in goes 5 g of salt",
+      "t": 147.44
+    },
+    {
+      "group": "Bean sauce",
+      "ingredient": "cumin",
+      "text": "10 g ground cumin",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of cumin",
+      "t": 149.76
+    },
+    {
+      "group": "Bean sauce",
+      "ingredient": "onion-powder",
+      "text": "10 g onion powder",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of onion powder",
+      "t": 149.76
+    },
+    {
+      "group": "Bean sauce",
+      "ingredient": "garlic-powder",
+      "text": "5 g garlic powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of garlic powder",
+      "t": 152.0
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "chorizo-mexican",
+      "text": "450 g (1 lb) raw Mexican chorizo, cooked down and crumbled",
+      "quantity": 450,
+      "unit": "g",
+      "preparation": "fried 8-10 minutes until dry and crumbly",
+      "basis": "stated",
+      "evidence": "450 grams or one pound of mexican chorreso",
+      "amount_note": "Video: 450 g (two 225 g tubes), about 75 g of cooked chorizo per pizza; all of it is used. Card: 450 g.",
+      "t": 191.68
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "tomato",
+      "text": "12-15 cherry tomatoes per pizza, halved",
+      "quantity": 81,
+      "unit": "whole",
+      "qualifier": "cherry",
+      "preparation": "halved",
+      "basis": "stated",
+      "evidence": "12 to 15 have cherry tomatoes",
+      "amount_note": "Per pizza in the video; x 6 pizzas: 12-15 (midpoint 13.5) x 6 = 81 cherry tomatoes. The caption's 'have' is read as 'halved', matching the card ('12-15 cherry tomatoes, halved'). The card lists 12-15 for the whole recipe, which matches the video's amount for one pizza; the transcript wins. USDA 170457 gives 17 g per cherry tomato (needs a whole/cherry portion row).",
+      "t": 311.919
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "chihuahua-cheese",
+      "text": "About 75 g shredded Chihuahua cheese per pizza",
+      "quantity": 450,
+      "unit": "g",
+      "preparation": "shredded, added after baking",
+      "basis": "stated",
+      "evidence": "heaping handful or about 75 g of cold shredded cheese",
+      "amount_note": "Per pizza in the video; x 6 pizzas: 75 g x 6 = 450 g. Card: no amount.",
+      "t": 453.919
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "cabbage-red",
+      "text": "15-20 g shredded red cabbage per pizza (from 1/4 head)",
+      "quantity": 105,
+      "unit": "g",
+      "preparation": "thinly shredded",
+      "basis": "stated",
+      "evidence": "shredded cabbage or 15 to 20 grams worth",
+      "amount_note": "Per pizza in the video; x 6 pizzas: 15-20 g (midpoint 17.5 g) x 6 = 105 g. He shreds a quarter head (card: 1/4 head), which is more than the six pizzas use.",
+      "t": 467.599
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "radish",
+      "text": "8-10 thin radish slices per pizza (2-3 radishes)",
+      "quantity": 15,
+      "unit": "medium",
+      "preparation": "thinly sliced on a mandoline",
+      "basis": "estimated",
+      "evidence": "two to three radishes",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: he slices 2-3 radishes and puts 8-10 slices on the one pizza he builds; card: 2-3 radishes for the recipe. We take 2.5 medium radishes per pizza x 6 = 15 medium radishes (about 4.5 g each).",
+      "t": 333.6
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "avocado",
+      "text": "7-8 thin avocado slices per pizza",
+      "quantity": 3,
+      "unit": "whole",
+      "preparation": "thinly sliced",
+      "basis": "estimated",
+      "evidence": "seven to eight avocado slices",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 7-8 quarter-inch slices per pizza, about half an avocado; x 6 = 3 avocados (card: 1-2 avocados, which would not cover six pizzas).",
+      "t": 474.8
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "sour-cream",
+      "text": "About 200 g sour cream, thinned with a little water (crema)",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "take a couple hundred gram of sour cream",
+      "amount_note": "Video: 'a couple hundred gram'; card: 200 g. A generous zigzag on each pizza; we assume the whole batch is used across the six.",
+      "t": 427.52
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "water",
+      "text": "A little water, to thin the sour cream",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "combine it with a little bit of water",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 429.28
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "hot-sauce",
+      "text": "Taco or hot sauce, squiggled on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "taco or hot sauce of my choice",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 488.4
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "cilantro",
+      "text": "Fresh chopped cilantro",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "fresh chopped cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 496.0
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "olive-oil",
+      "text": "Olive oil pan spray, for the parchment",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sprayed with some olive oil pan spray",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; sprayed on the parchment",
+      "t": 284.479
+    }
+  ],
+  "steps": [
+    {
+      "t": 37,
+      "text": "Pulse the flour, salt and olive oil in a food processor about 10 times until gravelly. With the motor running, stream in the cool water and process about 10 seconds more until a dough forms (or mix by hand in a bowl)."
+    },
+    {
+      "t": 82,
+      "text": "Knead on a lightly floured surface about 3 minutes until it holds a firm tug without tearing. Divide into six 80-90 g pieces, round into balls, cover with a damp towel and rest 15 minutes."
+    },
+    {
+      "t": 132,
+      "text": "In the same processor, blend both cans of black beans (one drained, one with its liquid) with the salt, cumin, onion powder and garlic powder until smooth and spreadable."
+    },
+    {
+      "t": 205,
+      "text": "Fry the chorizo in a pan over medium heat 8-10 minutes, crumbling it, until it dries out, browns a little and fries in its own fat. Let it cool."
+    },
+    {
+      "t": 250,
+      "text": "On a floured board, flatten a dough ball and roll it to 10-12 inches, turning 90 degrees and flipping and re-flouring as needed. Lay it on parchment sprayed with olive oil."
+    },
+    {
+      "t": 290,
+      "text": "Spread three large spoonfuls of bean sauce almost to the edge, then scatter about 75 g of chorizo and 12-15 halved cherry tomatoes over it."
+    },
+    {
+      "t": 320,
+      "text": "Slide the parchment onto a pizza steel in a 500F oven and bake about 10 minutes until the edges are crisp and the tomatoes blister."
+    },
+    {
+      "t": 332,
+      "text": "Meanwhile, thinly slice the radishes, shred the red cabbage, slice the avocados and thin the sour cream with a little water into a squeeze bottle."
+    },
+    {
+      "t": 452,
+      "text": "Top the hot tlayuda with about 75 g of shredded Chihuahua cheese, 15-20 g of cabbage, 8-10 radish slices and 7-8 avocado slices."
+    },
+    {
+      "t": 477,
+      "text": "Zigzag with the thinned sour cream and hot sauce, scatter cilantro, then fold in half to eat. Repeat with the remaining dough."
+    }
+  ]
+}

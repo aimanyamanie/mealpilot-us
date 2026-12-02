@@ -1,0 +1,219 @@
+{
+  "slug": "grown-up-chicken-nuggets-brian-lagerstrom-air-fryer",
+  "market": "US",
+  "title": "Grown-Up Buttermilk Chicken Nuggets (Air Fryer)",
+  "summary": "The same buttermilk-brined, craggy-breaded chicken nuggets cooked in an air fryer with a coat of pan spray instead of oil, for a lighter version.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/oXN06_cEihc.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 5,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 42,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Grown Up Chicken Nuggets' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/grown-up-chicken-nuggets/ (servings '25 nuggets'; prep 55 min, cook 20 min). Servings: we use 5 (about 5 nuggets and 6.4 oz raw breast each), our estimate; the card counts 25 nuggets as its servings, which would make one nugget a serving. Chicken: the video's 2 lb (two large breasts) is used; the card gives 900-1200 g. Brine: the buttermilk brine (400 g buttermilk, 2 g each onion powder, garlic powder and paprika, 20 g salt) is a liquid brine; the nuggets are lifted out and the rest is discarded, so it is excluded (house rule 3). A little brine is drizzled into the breading and clings to the meat, and the 5% salt brine seasons the meat, so sodium is understated; a judgment call. Breading: the seasoned flour with buttermilk clumps is a dry dredge, so 25% of each breading ingredient is counted (house rule 3), including the buttermilk worked into the flour (75-100 g, midpoint 87.5 g). Times: prep 10 min is the card's 55 min less the 25-minute brine and the 20-minute rest in the fridge after breading (house rule 13). The three dipping sauces (honey mustard, onion BBQ, quick ranch) are served on the side and are not counted here (house rule 1); they are separate component recipes: honey-mustard-sauce-brian-lagerstrom, onion-bbq-sauce-brian-lagerstrom and quick-ranch-brian-lagerstrom. The video shows two cooking methods; each is its own recipe file (house rule 6): grown-up-chicken-nuggets-brian-lagerstrom (shallow-fried, his 10/10) and grown-up-chicken-nuggets-brian-lagerstrom-air-fryer (his 7/10). Make-ahead option: the breaded nuggets can be frozen and fried from frozen (mentioned only). This file is the air-fryer method: half the nuggets per basket, sprayed liberally with pan spray, at 375F for 20-22 minutes; cook_minutes 42 is two batches of 21 minutes (the card says 20-25 minutes per batch). He rates it 7/10: crisp but the meat is drier and the browning is uneven. Pan spray: no amount; 6 g of oil in total is our estimate, entered as canola oil.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-breast-boneless",
+      "text": "2 large boneless, skinless chicken breasts (about 2 lb)",
+      "quantity": 2,
+      "unit": "lb",
+      "preparation": "tenderized with a Jaccard (or a fork), cut into about 25 one-inch cubes",
+      "basis": "stated",
+      "evidence": "two large chicken breasts in the us that means about 2 lbs",
+      "amount_note": "Video: two large breasts, about 2 lb. The card gives 900-1200 g; the transcript wins.",
+      "t": 20.88
+    },
+    {
+      "group": "Buttermilk brine",
+      "ingredient": "buttermilk",
+      "text": "400 g buttermilk (or 300 g milk + 100 g sour cream)",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 g of buttermilk",
+      "in_nutrition": false,
+      "excluded_reason": "liquid brine, poured off",
+      "t": 84.92
+    },
+    {
+      "group": "Buttermilk brine",
+      "ingredient": "onion-powder",
+      "text": "2 g onion powder",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g each of onion and garlic powder",
+      "in_nutrition": false,
+      "excluded_reason": "liquid brine, poured off",
+      "t": 89.24
+    },
+    {
+      "group": "Buttermilk brine",
+      "ingredient": "garlic-powder",
+      "text": "2 g garlic powder",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g each of onion and garlic powder",
+      "in_nutrition": false,
+      "excluded_reason": "liquid brine, poured off",
+      "t": 89.24
+    },
+    {
+      "group": "Buttermilk brine",
+      "ingredient": "paprika",
+      "text": "2 g paprika",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g paprika",
+      "in_nutrition": false,
+      "excluded_reason": "liquid brine, poured off",
+      "t": 91.479
+    },
+    {
+      "group": "Buttermilk brine",
+      "ingredient": "kosher-salt",
+      "text": "20 g kosher salt",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of salt",
+      "in_nutrition": false,
+      "excluded_reason": "liquid brine, poured off",
+      "t": 93.72
+    },
+    {
+      "group": "Breading",
+      "ingredient": "flour-all-purpose",
+      "text": "300 g all-purpose flour",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "300 g allpurpose flour",
+      "amount_source": "our_estimate",
+      "amount_note": "300 g stated; 25% counted as dry dredge that sticks (house rule 3): 75 g.",
+      "t": 123.28
+    },
+    {
+      "group": "Breading",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 1.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 g salt",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated; 25% counted as dry dredge that sticks (house rule 3): 1.25 g.",
+      "t": 123.28
+    },
+    {
+      "group": "Breading",
+      "ingredient": "black-pepper",
+      "text": "3 g black pepper",
+      "quantity": 0.75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "3 g black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "3 g stated; 25% counted as dry dredge that sticks (house rule 3): 0.75 g.",
+      "t": 125.92
+    },
+    {
+      "group": "Breading",
+      "ingredient": "paprika",
+      "text": "3 g paprika",
+      "quantity": 0.75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "3 g paprika",
+      "amount_source": "our_estimate",
+      "amount_note": "3 g stated; 25% counted as dry dredge that sticks (house rule 3): 0.75 g.",
+      "t": 125.92
+    },
+    {
+      "group": "Breading",
+      "ingredient": "garlic-powder",
+      "text": "5 g garlic powder",
+      "quantity": 1.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "and 5 g of garlic powder",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated; 25% counted as dry dredge that sticks (house rule 3): 1.25 g.",
+      "t": 125.92
+    },
+    {
+      "group": "Breading",
+      "ingredient": "buttermilk",
+      "text": "75-100 g buttermilk, drizzled in to make craggy clumps",
+      "quantity": 21.9,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "75 to 100 g of buttermilk",
+      "amount_source": "our_estimate",
+      "amount_note": "75-100 g stated (card the same); midpoint 87.5 g, worked into the flour as part of the dredge, so 25% counted as dredge that sticks (house rule 3): 21.9 g.",
+      "t": 134.44
+    },
+    {
+      "group": "Air frying",
+      "ingredient": "canola-oil",
+      "text": "Pan spray, sprayed liberally over the nuggets",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "i'll spray them liberally with pan spray",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 'Liberally' over two basket batches of about 12 nuggets: 6 g of oil (3 g per batch) is our estimate. Pan spray entered as canola oil.",
+      "t": 509.319
+    }
+  ],
+  "steps": [
+    {
+      "t": 29,
+      "text": "Pierce each breast 10-12 times with a Jaccard tenderizer (or 20-25 times with a fork), then cut into 1-inch strips and the strips into about 25 one-inch cubes."
+    },
+    {
+      "t": 82,
+      "text": "Whisk the buttermilk with the onion powder, garlic powder, paprika and salt until the salt dissolves. Stir in the chicken so it is submerged and refrigerate 25 minutes."
+    },
+    {
+      "t": 122,
+      "text": "Whisk the flour, salt, pepper, paprika and garlic powder. Drizzle in the buttermilk slowly, whisking, then rub with your hands into small craggy clumps."
+    },
+    {
+      "t": 165,
+      "text": "Drizzle a little brine into the breading, add half the chicken and toss gently to coat; patch bare spots by dipping them in brine and then breading again. Repeat with the rest."
+    },
+    {
+      "t": 199,
+      "text": "Lay the nuggets on a plate or small tray and refrigerate about 20 minutes so the breading hydrates and sets (or freeze them now to fry later)."
+    },
+    {
+      "t": 508,
+      "text": "Put half the nuggets in the air fryer basket in one layer and spray them liberally with pan spray."
+    },
+    {
+      "t": 516,
+      "text": "Air fry at 375F for 20-22 minutes until crisp and browned, then repeat with the second half."
+    }
+  ]
+}

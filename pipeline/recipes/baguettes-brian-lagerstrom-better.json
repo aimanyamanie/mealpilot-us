@@ -1,0 +1,134 @@
+{
+  "slug": "baguettes-brian-lagerstrom-better",
+  "market": "US",
+  "title": "Autolysed, Folded Baguettes",
+  "summary": "The middle of three baguette methods: an autolysed lean dough with the yeast added later, strengthened with two sets of folds over a two-hour ferment, pre-shaped and shaped into tapered loaves, scored and baked on a preheated steel under a foil cover.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/RL9UfafFZgo.json"
+  },
+  "cuisine": "French",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 25,
+  "cook_minutes": 25,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '1 Dough 3 Baguettes - Easiest to Pro-Level' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/1-dough-3-baguettes (no servings or times on the card; it has separate GOOD, BETTER and BEST ingredient lists). The video makes three versions, each its own file (house rule 6): baguettes-brian-lagerstrom-good and baguettes-brian-lagerstrom-best. This is a different written recipe from no-knead-baguettes-brian-lagerstrom (everything-dough), so rule 23 does not apply. This is the BETTER version: autolyse (flour and water first, salt on top), yeast dissolved in 30 g of water and added after 20 minutes, two strength-building folds in a 2-hour ferment, pre-shape, shape, score and bake on a stone or steel. Its ingredients match the GOOD version plus the 30 g of water for the yeast. Servings: the dough makes 2 baguettes (about 620 g of dough, about 310 g each); following house rule 15 we count one baguette as a serving, which is a large portion, so servings are marked estimated. Times are our estimates: about 25 minutes hands-on and a 25-minute bake (about 12 covered, then 12-15 uncovered); not in the times: the 20-minute autolyse, the 2-hour ferment, the 15-minute bench rest and the 45-70 minute proof. He says it is ready in about 3 hours. The captions read 'N9 G of salt'; the card confirms 9 g salt. The flour for dusting the counter is excluded (house rule 15); the water sprayed for steam is not an ingredient. Served as a side bread. Lead change: 8 servings (a quarter baguette each) instead of one per loaf, matching the no-knead baguettes.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "225 g water (90°F)",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of water",
+      "t": 271.479
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "350 g bread flour",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 g of bread flour",
+      "t": 274.199
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "9 g salt",
+      "quantity": 9,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "shake n9 g of salt",
+      "amount_note": "Captions: 'N9 G of salt'; the card's BETTER list gives 9 g salt.",
+      "t": 288.32
+    },
+    {
+      "group": "Yeast mixture",
+      "ingredient": "water",
+      "text": "30 g water (90°F)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of water",
+      "t": 294.72
+    },
+    {
+      "group": "Yeast mixture",
+      "ingredient": "yeast-instant",
+      "text": "8 g instant yeast",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 g of instant yeast",
+      "t": 296.96
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "Flour for dusting the work surface",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly flowered work surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 386.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 269,
+      "text": "Stir the water and bread flour together with a spoon, then squeeze with a wet hand for about 2 minutes until evenly mixed. Sprinkle the salt over the top."
+    },
+    {
+      "t": 292,
+      "text": "Stir the instant yeast into the 30 g of water. Cover the dough and let both sit for 20 minutes."
+    },
+    {
+      "t": 316,
+      "text": "Pour the yeast mixture over the dough and squeeze with a wet hand until completely combined. Cover and rest 30 minutes."
+    },
+    {
+      "t": 334,
+      "text": "Give a strength-building fold: with a wet hand, stretch an edge until you feel tension and fold it over, rotate and repeat 4-5 times, then tuck and round the dough. Cover and ferment 30 minutes, fold again the same way, then ferment 1 hour more (2 hours in all)."
+    },
+    {
+      "t": 384,
+      "text": "Turn the dough onto a lightly floured surface, flour the top, press it into an even slab and cut it in half. Pre-shape each piece into a tight ball with the seam underneath, cover with the bowl and rest 15 minutes."
+    },
+    {
+      "t": 420,
+      "text": "Flip a ball seam side up, press out large air pockets, then fold the top down about an inch at a time, sealing each fold, into a blunt cigar. Roll it out with your fingertips to about 9-10 inches, keeping the seam underneath, and taper the ends."
+    },
+    {
+      "t": 462,
+      "text": "Set both on parchment on an upside-down sheet tray, cover with a foil pan and proof 45-70 minutes, until a poke springs back slowly. Heat the oven to 465°F with a pizza stone or steel inside."
+    },
+    {
+      "t": 480,
+      "text": "Spray the loaves with water and score each four times on a diagonal with a serrated knife. Slide them onto the hot stone, spray a little more water into the oven and cover with the foil pan."
+    },
+    {
+      "t": 514,
+      "text": "Bake about 12 minutes covered, then uncover and bake 12-15 minutes more, until reddish golden brown. Cool on a wire rack."
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "slug": "aromatic-curry-marinade-brian-lagerstrom",
+  "market": "US",
+  "title": "Aromatic Peanut Curry Marinade",
+  "summary": "A Southeast Asian-inspired blender marinade of peanut butter, red onion, garlic, ginger, turmeric, curry powder, fish sauce, lime and brown sugar for chicken thighs, shrimp or tofu.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/a34svWWhVUk.json"
+  },
+  "cuisine": "Southeast Asian",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 0,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Easy Marinades to INSTANTLY UPGRADE Your Cooking' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Third of three marinades; the grilled chicken thighs he makes with it are their own recipe (grilled-curry-chicken-thighs-brian-lagerstrom). Written recipe: https://brianlagerstrom.com/recipes/aromatic-marinade/ (yield '1 cup of marinade'; its prep 45 min and cook 20 min cover salting, marinating and grilling the chicken). Time: he says each marinade takes under 5 minutes, so prep 5 min, no cooking. Servings: the batch weighs about 240 g (about 1 cup), counted as 8 servings of about 2 Tbsp (house rule 14; our estimate). Every amount is stated in grams in the video except the ginger ('an unpeeled knob'), for which we use the midpoint of the card's 15-20 g. Peanut butter is unsalted (new slug peanut-butter-unsalted; the existing peanut-butter row is salted). Neutral oil: the card gives avocado oil as an example; we use the generic neutral-oil row (canola). The hand version grates the onion on a box grater and the garlic and ginger on a microplane.",
+  "ingredients": [
+    {
+      "group": "Aromatic curry marinade",
+      "ingredient": "peanut-butter-unsalted",
+      "text": "25 g unsalted peanut butter",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of unsalted peanut butter",
+      "t": 563.56
+    },
+    {
+      "group": "Aromatic curry marinade",
+      "ingredient": "onion-red",
+      "text": "40 g red onion, roughly chopped",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 G Red Onion",
+      "preparation": "roughly chopped (or grated by hand)",
+      "t": 567.0
+    },
+    {
+      "group": "Aromatic curry marinade",
+      "ingredient": "garlic",
+      "text": "15 g garlic",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G garlic",
+      "t": 567.0
+    },
+    {
+      "group": "Aromatic curry marinade",
+      "ingredient": "turmeric",
+      "text": "2 g ground turmeric",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 G turmeric",
+      "t": 569.68
+    },
+    {
+      "group": "Aromatic curry marinade",
+      "ingredient": "curry-powder",
+      "text": "5 g curry powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G curry powder",
+      "t": 569.68
+    },
+    {
+      "group": "Aromatic curry marinade",
+      "ingredient": "fish-sauce",
+      "text": "40 g fish sauce",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 G fish sauce",
+      "t": 569.68
+    },
+    {
+      "group": "Aromatic curry marinade",
+      "ingredient": "lime-juice",
+      "text": "Juice of 1 lime (about 25 g)",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "the juice of a whole lime or about 25 G",
+      "t": 572.48
+    },
+    {
+      "group": "Aromatic curry marinade",
+      "ingredient": "ginger",
+      "text": "15-20 g fresh ginger, grated unpeeled (17.5 g)",
+      "quantity": 17.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "unpeeled knob of Ginger",
+      "preparation": "grated on a microplane, unpeeled",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/aromatic-marinade/",
+      "amount_note": "Video: 'an unpeeled knob of ginger', no weight; card: 15-20 g fresh ginger, grated. We use the midpoint, 17.5 g.",
+      "t": 574.56
+    },
+    {
+      "group": "Aromatic curry marinade",
+      "ingredient": "brown-sugar",
+      "text": "40 g brown sugar",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 G of brown sugar",
+      "t": 583.16
+    },
+    {
+      "group": "Aromatic curry marinade",
+      "ingredient": "canola-oil",
+      "text": "30 g neutral oil",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of neutral oil",
+      "t": 585.32
+    }
+  ],
+  "steps": [
+    {
+      "t": 564,
+      "text": "Put the peanut butter, red onion, garlic, turmeric, curry powder, fish sauce and lime juice in a blender, then grate in the unpeeled ginger and add the brown sugar and oil."
+    },
+    {
+      "t": 588,
+      "text": "Blend about 1 minute, long enough to break down the fibrous ginger, until creamy."
+    },
+    {
+      "t": 603,
+      "text": "No blender: grate the onion on a box grater and the garlic and ginger on a microplane, then stir everything together until smooth."
+    },
+    {
+      "t": 620,
+      "text": "To use, salt the meat on its own first, then toss it with about half the marinade; brush some fresh marinade on after cooking."
+    }
+  ]
+}

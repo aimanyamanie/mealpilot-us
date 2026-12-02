@@ -1,0 +1,154 @@
+{
+  "slug": "mushroom-jalapeno-quesadillas-brian-lagerstrom",
+  "market": "US",
+  "title": "Mushroom and Pickled Jalapeño Quesadillas",
+  "summary": "Crisp, pan-fried flour tortilla quesadillas filled with well-browned mushrooms, soft onions and briny pickled jalapeños, held together by plenty of melted Chihuahua cheese.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/EtDVHUoStXU.json"
+  },
+  "cuisine": "Mexican",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 25,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Ingredient Mexican Meals - Epic Flavor, Minimal Effort.' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This file is dish 2 of 5, the mushroom and pickled jalapeño quesadilla. His 'five ingredients' count only fresh items; spices, salt, oil, vinegar, hot sauce and pantry items are extra. Written recipe: https://brianlagerstrom.com/recipes/5-ingredient-mexican-mushroom-quesadilla/ (its schema names this video): 2 quesadillas; prep 10 min, cook 25 min. Servings: 2 (card), one quesadilla each; the whole filling (about 3/4 cup plus a big scoop per quesadilla) fills two. Onion: the video says roughly 225 g, the card 250 g; the transcript wins. Mushrooms: 1 lb (450 g), type not named, white mushrooms assumed. Pickled jalapeños 75 g (he tried fresh and found them lacking acidity). Estimates: olive oil for the mushrooms 30 g; salt 2 g in two pinches; tortillas 2 x 70 g (large, 10-inch); cheese 'about a cup and a half per quesadilla' converted at 113 g per shredded cup = 340 g for two; frying oil 1 Tbsp per quesadilla, counted because the shallow layer is soaked up by the tortilla. Cheese: Chihuahua (he says a Mexican blend also works). The card's optional hot sauce or lime is not used in the video, so not listed.",
+  "ingredients": [
+    {
+      "group": "Filling",
+      "ingredient": "onion",
+      "text": "1 large onion (about 225 g), medium dice",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "roughly 225 g",
+      "preparation": "medium dice",
+      "amount_note": "Video: one large onion, 'roughly 225 g' (card: 250 g white onion; the transcript wins).",
+      "t": 175.72
+    },
+    {
+      "group": "Filling",
+      "ingredient": "mushroom-white",
+      "text": "450 g (1 lb) mushrooms, diced",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 450 is G",
+      "preparation": "medium-small dice",
+      "amount_note": "Video: '1B pound are about 450 is G' (caption). Type not named; white button mushrooms assumed.",
+      "t": 179.159
+    },
+    {
+      "group": "Filling",
+      "ingredient": "jalapeno-pickled",
+      "text": "75 g pickled jalapeños, diced",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 G of pickled jalapenos",
+      "preparation": "diced",
+      "t": 194.04
+    },
+    {
+      "group": "Filling",
+      "ingredient": "olive-oil",
+      "text": "A lot of olive oil, for the mushrooms",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a lot of olive ol oil",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a lot of olive oil'; card: no amount. 30 g (about 2 Tbsp) is our estimate.",
+      "t": 207.239
+    },
+    {
+      "group": "Filling",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt for the mushrooms, a pinch for the onions",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Two pinches ('a strong pinch' and 'a pinch'); 1.5 g + 0.5 g kosher salt = 2 g (our estimate, house rule 4).",
+      "t": 209.4
+    },
+    {
+      "group": "Quesadillas",
+      "ingredient": "flour-tortilla",
+      "text": "2 large flour tortillas",
+      "quantity": 140,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "big floppy flow tortilla",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a big floppy flour tortilla' per quesadilla; card: 'large flour tortillas', 2 quesadillas. 2 x 70 g (a 10-inch tortilla) = 140 g (our estimate).",
+      "t": 250.72
+    },
+    {
+      "group": "Quesadillas",
+      "ingredient": "chihuahua-cheese",
+      "text": "About 1 1/2 cups shredded Chihuahua cheese per quesadilla",
+      "quantity": 340,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "maybe about a cup and a half per quesadilla",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: about 1 1/2 cups per quesadilla, 2 quesadillas = 3 cups. Converted by us at 113 g per cup of shredded cheese = 340 g.",
+      "t": 277.12
+    },
+    {
+      "group": "Quesadillas",
+      "ingredient": "olive-oil",
+      "text": "Oil for crisping the quesadillas ('more than you think')",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "add in a lot of oil more than you think",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount. About 1 Tbsp per quesadilla, fried in a shallow layer that the tortilla soaks up (our estimate). Card: olive oil.",
+      "t": 285.6
+    }
+  ],
+  "steps": [
+    {
+      "t": 161,
+      "text": "Cut the onion into a medium dice and the mushrooms into a medium-small dice; dice the pickled jalapeños."
+    },
+    {
+      "t": 199,
+      "text": "Heat plenty of olive oil in a large sauté pan, add the mushrooms and a strong pinch of salt and cook 10-15 minutes until they lose their water and turn golden brown."
+    },
+    {
+      "t": 226,
+      "text": "Add the onion and a pinch of salt and cook over medium heat 5-7 minutes until soft, without browning too much. Stir in the jalapeños and take the pan off the heat."
+    },
+    {
+      "t": 250,
+      "text": "On a large flour tortilla, layer a big handful of shredded Chihuahua cheese, about 3/4 cup of the mushroom mix, more cheese (about 1 1/2 cups in all) and one last scoop of filling, then fold it in half."
+    },
+    {
+      "t": 286,
+      "text": "Heat a generous layer of oil in a 12-inch pan over medium, lay in the quesadilla and press it flat with a large spatula. Fry about 2 minutes until golden."
+    },
+    {
+      "t": 378,
+      "text": "Flip and fry 2 minutes more, pressing gently, until crisp on both sides and the cheese is melted. Repeat with the second quesadilla."
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "slug": "mustard-tarragon-cream-sauce-brian-lagerstrom",
+  "market": "US",
+  "title": "Mustard Tarragon Cream Pan Sauce",
+  "summary": "A bright French-style pan sauce of shallot and garlic deglazed with dry white wine, chicken stock and gelatin, reduced, then finished with grainy mustard, a little cream, parsley and tarragon.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/yQa-1VQ0dGI.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 2,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Easy Pan Sauces To INSTANTLY UPGRADE Your Cooking' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Second of three pan sauces; he serves it over two seared 6 oz boneless pork chops. Written recipe: https://www.brianlagerstrom.com/recipes/easy-pan-sauces (one page for all three sauces; no servings or yield, two pieces of meat per sauce. The page now answers 404 to direct requests and is not in the site's recipe API; we read it through the web fetch tool). Not a duplicate: none of the written recipes in used_recipe_urls.txt is this page (the earlier marsala, beurre rouge, lemon butter and meunière cards are different recipes). Component only (house rule 7): the meat it is made for, its salt and its searing oil are not part of this file; the fond and any searing fat left in the pan are not counted. Servings: one batch sauces two portions of meat, so 2 servings (house rule 14; estimated). Times: about 15 minutes in the pan after the meat comes out (video), left null as the card gives none. Every amount is stated in the video except the butter ('a little bit of butter just like I did before'; card: 2 Tbsp or 30 g) and the salt ('a little pinch'). Tarragon: 2-3 g, midpoint 2.5 g. Gelatin: two packets (card: 14 g). The wine (he likes boxed Chardonnay) is reduced 6-7 minutes; counted as cooking alcohol (house rule 17).",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "butter-unsalted",
+      "text": "About 2 Tbsp (30 g) butter",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a little bit of butter just like I did before",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/easy-pan-sauces",
+      "amount_note": "Video: 'a little bit of butter just like I did before'; card: unsalted butter, 2 Tbsp or 30 g.",
+      "t": 533.7
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "shallot",
+      "text": "50 g shallot, very finely diced",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 grams of Shallot",
+      "preparation": "very small dice",
+      "t": 383.22
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "10 g garlic, pressed",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "press 10 grams of garlic",
+      "preparation": "pressed",
+      "t": 386.1
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "A little pinch of salt",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a little pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; a pinch of salt; 0.5 g is our estimate (house rule 4).",
+      "t": 536.82
+    },
+    {
+      "group": "Cooking liquid",
+      "ingredient": "white-wine",
+      "text": "250 g dry white wine",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 grams of dry white wine",
+      "t": 397.8
+    },
+    {
+      "group": "Cooking liquid",
+      "ingredient": "chicken-broth",
+      "text": "100 g chicken stock",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 grams of chicken stock",
+      "t": 407.52
+    },
+    {
+      "group": "Cooking liquid",
+      "ingredient": "gelatin",
+      "text": "2 packets powdered gelatin (14 g)",
+      "quantity": 2,
+      "unit": "package",
+      "basis": "stated",
+      "evidence": "two packets of powdered gelatin",
+      "t": 409.62
+    },
+    {
+      "group": "Finish",
+      "ingredient": "mustard-whole-grain",
+      "text": "25 g coarse grainy mustard",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 grams of coarse grainy mustard",
+      "t": 565.14
+    },
+    {
+      "group": "Finish",
+      "ingredient": "heavy-cream",
+      "text": "40 g heavy cream",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 grams of heavy cream",
+      "t": 567.24
+    },
+    {
+      "group": "Finish",
+      "ingredient": "parsley",
+      "text": "5 g fresh parsley, minced",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 grams of chopped parsley",
+      "preparation": "minced",
+      "t": 569.459
+    },
+    {
+      "group": "Finish",
+      "ingredient": "tarragon-fresh",
+      "text": "2-3 g fresh tarragon, chopped",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two to three grams of chopped fresh tarragon",
+      "preparation": "chopped",
+      "amount_note": "Range stated (2-3 g); midpoint counted.",
+      "t": 569.459
+    }
+  ],
+  "steps": [
+    {
+      "t": 380,
+      "text": "Finely dice the shallot, press the garlic, and chop the parsley and tarragon."
+    },
+    {
+      "t": 394,
+      "text": "Stir the white wine, chicken stock and gelatin together."
+    },
+    {
+      "t": 531,
+      "text": "After searing the meat and setting it aside, add the butter, shallot, garlic and a little salt to the pan over medium heat and cook 2-3 minutes, scraping the fond with a wooden spoon."
+    },
+    {
+      "t": 547,
+      "text": "Add the wine mixture, scrape up the rest of the fond and simmer hard 6-7 minutes, until pea-sized bubbles form and a spoon leaves a trail."
+    },
+    {
+      "t": 563,
+      "text": "Over low heat stir in the grainy mustard, cream, parsley and tarragon and reduce about 1 minute more, until thickened but not gloppy. Drizzle over the meat."
+    }
+  ]
+}

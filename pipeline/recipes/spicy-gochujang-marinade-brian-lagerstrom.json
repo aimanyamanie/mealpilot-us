@@ -1,0 +1,132 @@
+{
+  "slug": "spicy-gochujang-marinade-brian-lagerstrom",
+  "market": "US",
+  "title": "Spicy Gochujang Marinade",
+  "summary": "A Korean-inspired blender marinade of gochujang, soy sauce, onion, garlic, sesame oil, honey and rice vinegar for skirt steak, pork chops, chicken thighs or tofu.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/a34svWWhVUk.json"
+  },
+  "cuisine": "Korean",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 0,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Easy Marinades to INSTANTLY UPGRADE Your Cooking' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Second of three marinades; the grilled skirt steak he makes with it is its own recipe (gochujang-skirt-steak-brian-lagerstrom). Written recipe: https://brianlagerstrom.com/recipes/spicy-marinade/ (yield 1 cup; its prep 45 min and cook 15 min cover salting, marinating and grilling the steak). Time: he says each marinade takes under 5 minutes, so prep 5 min, no cooking. Servings: the batch weighs about 260 g (about 1 cup), counted as 8 servings of about 2 Tbsp (house rule 14; our estimate). Every amount is stated in grams in the video except the garlic ('three large garlic cloves'), for which we use the card's 15 g. Onion: the card says white onion. Without gochujang he suggests 20 g sriracha plus 20 g miso and 10 g more sugar; not counted (alternative). The hand version grates the onion on a box grater and the garlic on a microplane; it is thinner because the oil is stirred in rather than emulsified. He suggests tofu (salted 10 minutes, marinated 20) for a meatless version.",
+  "ingredients": [
+    {
+      "group": "Spicy gochujang marinade",
+      "ingredient": "gochujang",
+      "text": "50 g Korean gochujang",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of Korean goou jum",
+      "t": 386.0
+    },
+    {
+      "group": "Spicy gochujang marinade",
+      "ingredient": "soy-sauce",
+      "text": "20 g soy sauce",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of soy sauce",
+      "t": 394.759
+    },
+    {
+      "group": "Spicy gochujang marinade",
+      "ingredient": "paprika",
+      "text": "5 g paprika",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G paprika",
+      "t": 394.759
+    },
+    {
+      "group": "Spicy gochujang marinade",
+      "ingredient": "onion",
+      "text": "50 g white onion, roughly chopped",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g onion",
+      "preparation": "roughly chopped (or grated by hand)",
+      "t": 396.919
+    },
+    {
+      "group": "Spicy gochujang marinade",
+      "ingredient": "garlic",
+      "text": "3 large garlic cloves (15 g)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three large garlic cloves",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/spicy-marinade/",
+      "amount_note": "Video: 'three large garlic cloves'; card: 15 g garlic cloves (3 large).",
+      "t": 396.919
+    },
+    {
+      "group": "Spicy gochujang marinade",
+      "ingredient": "sesame-oil",
+      "text": "20 g sesame oil",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G sesame oil",
+      "t": 399.36
+    },
+    {
+      "group": "Spicy gochujang marinade",
+      "ingredient": "honey",
+      "text": "50 g honey",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "squeezer of Honey or 50 g worth",
+      "t": 401.599
+    },
+    {
+      "group": "Spicy gochujang marinade",
+      "ingredient": "rice-vinegar",
+      "text": "50 g rice vinegar",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of rice vinegar",
+      "t": 404.039
+    }
+  ],
+  "steps": [
+    {
+      "t": 384,
+      "text": "Put the gochujang, soy sauce, paprika, onion, garlic, sesame oil, honey and rice vinegar in a blender."
+    },
+    {
+      "t": 407,
+      "text": "Blend on high about 45 seconds, until the onion and garlic are a smooth paste."
+    },
+    {
+      "t": 415,
+      "text": "No blender: grate the onion on the large holes of a box grater and the garlic on a microplane, then stir them with everything else."
+    },
+    {
+      "t": 466,
+      "text": "To use, salt the meat on its own first (about 5 g per pound), then toss it with about half the marinade; brush some of the rest on after cooking."
+    }
+  ]
+}

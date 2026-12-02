@@ -1,0 +1,229 @@
+{
+  "slug": "grilled-broccolini-pasta-salad-brian-lagerstrom",
+  "market": "US",
+  "title": "Grilled Broccolini Bow-Tie Pasta Salad",
+  "summary": "Bow-tie pasta cooked just past al dente and tossed with charred broccolini, olives, red pepper, Parmesan, sun-dried tomatoes and parsley in a grainy-mustard red wine vinaigrette.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/aMRw-v7tO7I.json"
+  },
+  "cuisine": "Mediterranean",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Easy Mediterranean Recipes for Summer Hosting' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Second of the three dishes in the menu. Written recipe: https://brianlagerstrom.com/recipes/mediterranean-summer-menu (one page for the three-dish menu; it states no servings or times. The page now answers 404 to direct requests; we read it through the web fetch tool.) Servings: not stated; we count 6 side servings for 225 g of dry pasta at a party of 4-6 (estimated, matching the chicken's two thighs per guest). Times: not stated on the card; in the video the broccolini grills about 5 minutes and the pasta boils about 11, and the salad rests 15-30 minutes at room temperature (not in the fridge). Every weight is stated in the video and matches the card, except the shallot ('one shallot', card: 1 medium shallot; USDA has no per-shallot weight, so a portion is needed) and the red bell pepper ('a whole red bell pepper'; the card says 50-75 g, 1 whole; we keep the video's whole pepper, which USDA weighs at 119 g for a medium one, so it may overstate the pepper). All of the dressing goes into the salad, so it counts in full. Olives: he recommends spicy marinated olives, or plain green olives; we use pickled green olives as the proxy. Sun-dried tomatoes are oil-packed (he says so). Mustard: grainy (he recommends Maille). Salt: the strong pinch on the broccolini is counted as 1 g (our estimate, house rule 4); the strong pinch in the pasta water is not (house rule 4). The 'long squiggle' of olive oil on the broccolini before grilling has no amount and is not counted (house rule 24; understates fat a little). The 4-quart pot of boiling water is not listed.",
+  "ingredients": [
+    {
+      "group": "Dressing",
+      "ingredient": "red-wine-vinegar",
+      "text": "150 g red wine vinegar",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of red wine vinegar",
+      "t": 85.68
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "honey",
+      "text": "About 15 g honey",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "squeezer of Honey or about 15 G",
+      "t": 90.32
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "mustard-whole-grain",
+      "text": "15 g grainy mustard",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of grainy mustard",
+      "t": 90.32
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "shallot",
+      "text": "1 medium shallot, finely diced and rinsed",
+      "quantity": 1,
+      "unit": "medium",
+      "basis": "stated",
+      "evidence": "grab one shallot",
+      "preparation": "smallest dice, rinsed under cold water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/mediterranean-summer-menu",
+      "amount_note": "Video: 'one shallot (or a little red onion)'; card: 1 medium shallot, finely diced and rinsed. No weight given.",
+      "t": 108.799
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "olive-oil",
+      "text": "150 g extra-virgin olive oil",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of extra virgin olive oil",
+      "t": 128.039
+    },
+    {
+      "group": "Broccolini",
+      "ingredient": "broccolini",
+      "text": "1 bunch broccolini (about 125 g), stems trimmed",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one bunch of broccolini or about 125 G",
+      "preparation": "stem ends trimmed; grilled, then cut into 1/2-inch lengths",
+      "t": 141.28
+    },
+    {
+      "group": "Broccolini",
+      "ingredient": "olive-oil",
+      "text": "Olive oil, to coat the broccolini",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "long Ziggy of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 145.8
+    },
+    {
+      "group": "Broccolini",
+      "ingredient": "salt",
+      "text": "A strong pinch of salt, for the broccolini",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt now",
+      "amount_source": "our_estimate",
+      "amount_note": "'A strong pinch'; no amount on the card ('salt, to taste'). 1 g is our estimate (house rule 4).",
+      "t": 147.879
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "salt",
+      "text": "A strong pinch of salt, for the pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add in a strong pinch of salt then 225 g",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water",
+      "t": 249.879
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "225 g (1/2 lb) bow-tie pasta",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g or a half pound of bow tie pasta",
+      "t": 251.319
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "olives-green",
+      "text": "75 g marinated olives (spicy if possible), cut in 1/2-inch pieces",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 G of olives",
+      "preparation": "cut into 1/2-inch chunks",
+      "t": 269.28
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "bell-pepper-red",
+      "text": "1 red bell pepper, small dice",
+      "quantity": 1,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "a whole red bell pepper",
+      "preparation": "1/4-inch dice",
+      "t": 282.88
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "parmigiano-reggiano",
+      "text": "75 g grated Parmesan",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 G of grated parm",
+      "preparation": "grated (not shredded)",
+      "t": 387.96
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "sun-dried-tomatoes-oil-packed",
+      "text": "50 g oil-packed sun-dried tomatoes, chopped",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of chopped sundried tomatoes",
+      "preparation": "chopped",
+      "t": 394.44
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "parsley",
+      "text": "10 g parsley, finely chopped",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of finely chopped parsley",
+      "preparation": "finely chopped",
+      "t": 396.639
+    }
+  ],
+  "steps": [
+    {
+      "t": 77,
+      "text": "Bring a 4-quart pot of water to a boil."
+    },
+    {
+      "t": 84,
+      "text": "Dressing: in a bowl combine the red wine vinegar, honey and grainy mustard. Finely dice the shallot, rinse it under cold water in a strainer, add it, then whisk in the olive oil just until loosely emulsified."
+    },
+    {
+      "t": 141,
+      "text": "Trim the broccolini, toss it with olive oil and a strong pinch of salt, and grill over high heat about 3 minutes without moving, then about 2 minutes on the other side until charred and snappy."
+    },
+    {
+      "t": 250,
+      "text": "Salt the boiling water, add the bow ties and cook about 11 minutes, a little past al dente."
+    },
+    {
+      "t": 262,
+      "text": "Meanwhile cut the broccolini into 1/2-inch lengths, cut the olives into 1/2-inch pieces and dice the red pepper small."
+    },
+    {
+      "t": 377,
+      "text": "Drain the pasta and rinse it with cold water to stop the cooking."
+    },
+    {
+      "t": 383,
+      "text": "Toss the pasta with the dressing, vegetables, olives, Parmesan, sun-dried tomatoes and parsley. Let it sit 15-30 minutes at room temperature before serving."
+    }
+  ]
+}

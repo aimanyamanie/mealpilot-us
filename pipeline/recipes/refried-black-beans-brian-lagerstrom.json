@@ -1,0 +1,163 @@
+{
+  "slug": "refried-black-beans-brian-lagerstrom",
+  "market": "US",
+  "title": "Pressure-Cooker Refried Black Beans",
+  "summary": "Soaked dried black beans pressure-cooked until tender, then half of them mashed in a pan of spiced olive oil with some cooking liquid and the rest stirred in whole, finished with salt and a splash of vinegar.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/-4PZHHCUJZc.json"
+  },
+  "cuisine": "Mexican",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 50,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How I Make 20 Healthy Meals for $30' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). One of the night-1 components of a five-night meal plan (also used for the night-4 tostadas); the other files from this video are sofrito-rice-brian-lagerstrom, garlicky-kale-brian-lagerstrom, chicken-cabbage-rice-soup-brian-lagerstrom and mushroom-cabbage-fried-rice-brian-lagerstrom. Written recipe: https://brianlagerstrom.com/recipes/20-healthy-meals/ (one card for the whole plan, with no servings or times). Servings: 8, our estimate: the beans cover night 1 and its lunch plus the night-4 tostadas (about half a cup each) for two people. Times: our estimate; 45 minutes at high pressure plus about 5 minutes of frying and mashing. Not in the times: the overnight soak, and the time the cooker takes to come up to and release pressure. Beans: 1 lb dried black beans, soaked overnight and pressure-cooked covered by about 2 inches of water, which is drained off; he says four cans of black beans can replace them (not counted). The spices are 'a little spoonful' each in the video; the card gives 1 Tbsp each of cumin, chili powder, onion powder and garlic powder, which we use. Cumin is the ground spice; if the cumin record has more than one tablespoon portion, the lead should set the qualifier. Olive oil: 'a long squeezer' in the video; the card gives 2-3 Tbsp; midpoint 2.5 Tbsp. Bean liquid: about a cup of the cooking liquid goes back in, counted as water. Salt: 'a strong grip' (card: a pinch); 5 g kosher salt for a pound of unsalted beans is our estimate (house rule 4). Vinegar: 1 Tbsp; he uses vinegar instead of lime because it was free (card: vinegar or lime). He notes the beans tighten when cold and need a little water when reheated.",
+  "ingredients": [
+    {
+      "group": "Beans",
+      "ingredient": "black-beans-dried",
+      "text": "1 lb dried black beans, soaked overnight",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one pound of overnight soaked black beans",
+      "preparation": "soaked overnight, pressure-cooked 45 minutes, drained (liquid reserved)",
+      "t": 138.0
+    },
+    {
+      "group": "Refry",
+      "ingredient": "olive-oil",
+      "text": "2-3 Tbsp olive oil (a long squeeze)",
+      "quantity": 2.5,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "long squeezer of olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/20-healthy-meals/",
+      "amount_note": "Video: 'a long squeezer of olive oil'; card (beans): 'Add 2-3T oil'; midpoint used.",
+      "t": 337.0
+    },
+    {
+      "group": "Refry",
+      "ingredient": "cumin",
+      "text": "1 Tbsp ground cumin",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a little spoonful of cumin",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/20-healthy-meals/",
+      "amount_note": "Video: 'a little spoonful'; card (beans): 1 T cumin.",
+      "t": 339.0
+    },
+    {
+      "group": "Refry",
+      "ingredient": "chili-powder",
+      "text": "1 Tbsp chili powder",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "cumin chili powder",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/20-healthy-meals/",
+      "amount_note": "Video: 'a little spoonful'; card (beans): 1 T chili powder.",
+      "t": 339.0
+    },
+    {
+      "group": "Refry",
+      "ingredient": "onion-powder",
+      "text": "1 Tbsp onion powder",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "onion powder and garlic powder",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/20-healthy-meals/",
+      "amount_note": "Video: 'a little spoonful'; card (beans): 1 T onion powder.",
+      "t": 341.0
+    },
+    {
+      "group": "Refry",
+      "ingredient": "garlic-powder",
+      "text": "1 Tbsp garlic powder",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "onion powder and garlic powder",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/20-healthy-meals/",
+      "amount_note": "Video: 'a little spoonful'; card (beans): 1 T garlic powder.",
+      "t": 341.0
+    },
+    {
+      "group": "Refry",
+      "ingredient": "water",
+      "text": "About 1 cup bean cooking liquid",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about a cup of my bean cooking liquid",
+      "t": 351.0
+    },
+    {
+      "group": "Refry",
+      "ingredient": "kosher-salt",
+      "text": "A strong grip of salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong grip of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a strong grip') or on the card ('pinch of salt'). 5 g kosher salt for 1 lb of unsalted dried beans is our estimate (house rule 4).",
+      "t": 377.0
+    },
+    {
+      "group": "Refry",
+      "ingredient": "white-vinegar",
+      "text": "1 Tbsp vinegar (or lime juice)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of vinegar",
+      "t": 377.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 138,
+      "text": "Put the soaked black beans in a pressure cooker, cover with about 2 inches of water and cook at high pressure for 45 minutes."
+    },
+    {
+      "t": 328,
+      "text": "Release the pressure and drain the beans, keeping some of the cooking liquid."
+    },
+    {
+      "t": 334,
+      "text": "Heat the olive oil in a saucepan over medium heat, add the cumin, chili powder, onion powder and garlic powder and fry gently 30-45 seconds."
+    },
+    {
+      "t": 346,
+      "text": "Add half the beans and about a cup of the cooking liquid and mash with a potato or meat masher while they simmer, about 3 minutes."
+    },
+    {
+      "t": 372,
+      "text": "Stir in the remaining whole beans, then season with a strong pinch of salt and the vinegar. Loosen with a little water if they are not saucy, especially when reheating."
+    }
+  ]
+}

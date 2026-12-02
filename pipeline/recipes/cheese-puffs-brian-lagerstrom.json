@@ -1,0 +1,135 @@
+{
+  "slug": "cheese-puffs-brian-lagerstrom",
+  "market": "US",
+  "title": "Cheesy Gougères (Cheese Puffs)",
+  "summary": "Light, eggy French choux-pastry puffs loaded with shredded Mexican-blend cheese and Parmesan, baked until puffed and golden and left to set in the cooling oven.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/S9xoWiVhyb8.json"
+  },
+  "cuisine": "American",
+  "course": "snack",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 24,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 25,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Epic Last Minute Party Appetizers' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video shows five appetizers; each has its own file. This is the first, the cheese puffs (gougères). Written recipe: https://brianlagerstrom.com/recipes/cheese-puffs/ (yield 30 puffs; prep 20 min, cook 25 min). Servings: 24, one puff each, because he says he gets 'roughly 24' from the batch (the card says 30; the transcript wins; house rule 15 counts pieces). Times from the card; the few minutes the puffs sit in the switched-off oven are not included. All amounts are stated in the video in grams and match the card. Eggs: 'six to seven' large eggs depending on the flour and humidity; he used seven this time, so 7 are counted. Milk: the type is not given; whole milk is our assumption. Salt is kosher and the butter unsalted, per the card. Cheese: a cheap pre-shredded Mexican blend (he says any cheeses work) plus grated Parmesan. Optional fresh herbs (chives, thyme, parsley) are only suggested; not included. He suggests a freezer bag as a piping alternative and reheating at 350°F for about 10 minutes if made ahead.",
+  "ingredients": [
+    {
+      "group": "Choux",
+      "ingredient": "milk-whole",
+      "text": "325 g milk",
+      "quantity": 325,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "325 G of milk",
+      "amount_note": "Milk type not stated; whole milk is our assumption.",
+      "t": 23.439
+    },
+    {
+      "group": "Choux",
+      "ingredient": "kosher-salt",
+      "text": "15 g kosher salt",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of salt",
+      "amount_note": "Amount from the video; the card specifies kosher salt.",
+      "t": 23.439
+    },
+    {
+      "group": "Choux",
+      "ingredient": "butter-unsalted",
+      "text": "175 g unsalted butter",
+      "quantity": 175,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "175 G of butter",
+      "t": 26.119
+    },
+    {
+      "group": "Choux",
+      "ingredient": "flour-all-purpose",
+      "text": "300 g all-purpose flour",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 G of allpurpose flour",
+      "t": 36.719
+    },
+    {
+      "group": "Choux",
+      "ingredient": "egg",
+      "text": "7 large eggs (6-7, added one at a time)",
+      "quantity": 7,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "six to seven large eggs ... definitely needs seven",
+      "amount_note": "He says 6-7 depending on the flour and humidity (sometimes 5 or 6); he uses 7 here.",
+      "t": 75.92
+    },
+    {
+      "group": "Cheese",
+      "ingredient": "mexican-blend-cheese",
+      "text": "175 g shredded cheese (pre-shredded Mexican blend)",
+      "quantity": 175,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "175 G of grated cheese ... pre-shredded Mexican blend",
+      "t": 100.72
+    },
+    {
+      "group": "Cheese",
+      "ingredient": "parmigiano-reggiano",
+      "text": "25 g grated Parmesan",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of grated Parmesan",
+      "t": 105.92
+    }
+  ],
+  "steps": [
+    {
+      "t": 21,
+      "text": "Heat the milk, salt and butter in a saucepan over medium heat until the butter melts and it comes to a simmer."
+    },
+    {
+      "t": 33,
+      "text": "Add the flour all at once and whisk, then switch to a wooden spoon and keep stirring over medium heat about 1 minute more as the dough thickens into a ball."
+    },
+    {
+      "t": 59,
+      "text": "Move the dough to a stand mixer and beat with the paddle on medium for about a minute to cool it."
+    },
+    {
+      "t": 76,
+      "text": "Beat in the eggs one at a time, letting each disappear before adding the next, until the dough is wet, pasty and glossy (6-7 eggs)."
+    },
+    {
+      "t": 100,
+      "text": "Mix in the shredded cheese and Parmesan for about a minute."
+    },
+    {
+      "t": 115,
+      "text": "With wet hands, roll heaping tablespoons of dough into balls (or pipe rounds from a bag) and set about 24 on a parchment-lined sheet tray."
+    },
+    {
+      "t": 137,
+      "text": "Bake at 400°F for 20-25 minutes, until puffed and golden, then turn off the oven, open the door and let them set inside before serving warm."
+    }
+  ]
+}

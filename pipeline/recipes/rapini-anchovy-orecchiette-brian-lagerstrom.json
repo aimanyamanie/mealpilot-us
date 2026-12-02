@@ -1,0 +1,228 @@
+{
+  "slug": "rapini-anchovy-orecchiette-brian-lagerstrom",
+  "market": "US",
+  "title": "Orecchiette with Rapini, Anchovy and Fried Breadcrumbs",
+  "summary": "A Southern Italian-style weeknight pasta: orecchiette and broccoli rabe cooked in the same pot, tossed in a garlicky anchovy, butter and Parmesan sauce and topped with crisp olive-oil-fried panko.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/I8XdCnQALYA.json"
+  },
+  "cuisine": "Italian",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '20 Minute Weeknight Pasta 3 WAYS' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This file is pasta 2 of 3, orecchiette with rapini, garlic, anchovies and fried breadcrumbs. Written recipe: https://brianlagerstrom.com/recipes/rapini-anchovy-pasta/ (its schema names this video): 2 servings; prep 10 min, cook 15 min. Video amounts match the card (the card's rapini is '1 1/2 bunches'; the video says 300 g after trimming). Garlic: 'at least 30 g, up to 50'; we use 30 g. Anchovies: a 2-oz can, 56 g on the card; the anchovy record is drained fillets, so this slightly overstates. He suggests salted capers instead. Crumb oil: 25 g of olive oil fried with 50 g panko and drained on a paper towel; counted in full because the crumbs soak up nearly all of it (our call). Estimates: chili flake 0.5 g. Pasta water: 250 mL into the sauce; the salt in the boiling water is excluded (house rule 4). Excluded garnishes with no amount: extra Parmesan and the finishing olive oil. The fried crumbs on top are the 50 g made for the dish and are counted. He says kale or broccolini can replace the rapini. Parmesan uses animal rennet; anchovies make it not vegetarian anyway.",
+  "ingredients": [
+    {
+      "group": "Pasta and greens",
+      "ingredient": "broccoli-rabe",
+      "text": "300 g rapini (broccoli rabe), trimmed, in 2-3 inch pieces",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "Rini is usually pretty Sandy ... for this dish I need 300 G",
+      "amount_note": "Video: buys about 400 g (a bunch and a half) and uses 300 g after trimming the woody stems.",
+      "t": 313.479
+    },
+    {
+      "group": "Pasta and greens",
+      "ingredient": "salt",
+      "text": "Salt for the pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a big grip of salt",
+      "in_nutrition": false,
+      "excluded_reason": "pasta-cooking water salt",
+      "t": 356.919
+    },
+    {
+      "group": "Pasta and greens",
+      "ingredient": "pasta-dry",
+      "text": "225 g orecchiette",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of orete",
+      "t": 359.52
+    },
+    {
+      "group": "Pasta and greens",
+      "ingredient": "water",
+      "text": "250 mL reserved pasta water",
+      "quantity": 250,
+      "unit": "ml",
+      "basis": "stated",
+      "evidence": "Reserve another 250 Ms of water",
+      "t": 393.52
+    },
+    {
+      "group": "Crumbs",
+      "ingredient": "olive-oil",
+      "text": "25 g olive oil, for the crumbs",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of olive oil",
+      "amount_note": "Counted in full: the panko soaks up nearly all of it before draining on a paper towel (our call).",
+      "t": 475.56
+    },
+    {
+      "group": "Crumbs",
+      "ingredient": "panko",
+      "text": "50 g coarse panko",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of coarse panko breadcrumbs",
+      "t": 477.68
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "About 25 g olive oil, for the garlic",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 25 G",
+      "t": 504.479
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "30 g garlic (7-8 large cloves), thinly sliced",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "going to be garlic ... I need at least 30 G",
+      "preparation": "thinly sliced",
+      "amount_note": "Video: at least 30 g, up to 50 g is fine; we use the stated 30 g (card: 30 g).",
+      "t": 319.88
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chili-flakes",
+      "text": "A strong pinch of chili flake",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of chili flake",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; 0.5 g is our estimate.",
+      "t": 513.56
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "anchovy",
+      "text": "1 can (2 oz) anchovies, rinsed and chopped",
+      "quantity": 56,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 oz can of anchovies",
+      "preparation": "rinsed, roughly chopped",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/rapini-anchovy-pasta/",
+      "amount_note": "Video: a 2-oz can; card: 56 g anchovies (canned, rinsed). The can weight includes some packing oil, so the drained fillets weigh a little less.",
+      "t": 336.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "butter-unsalted",
+      "text": "50 g butter",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of butter",
+      "amount_note": "Card: unsalted butter.",
+      "t": 532.959
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "parmigiano-reggiano",
+      "text": "50 g grated Parmigiano Reggiano",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of grated parm",
+      "t": 550.76
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "More grated Parmesan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a strong grip of parm",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 565.48
+    },
+    {
+      "group": "To serve",
+      "ingredient": "olive-oil",
+      "text": "A little finishing olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little hit of finishing oil",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 570.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 281,
+      "text": "Bring a large pot of water to a boil. Cut the rapini into 2-3 inch pieces, discarding the woody stem ends, and rinse well; you need about 300 g."
+    },
+    {
+      "t": 323,
+      "text": "Thinly slice 7-8 large garlic cloves (at least 30 g). Rinse the anchovies and chop them roughly."
+    },
+    {
+      "t": 351,
+      "text": "Salt the water well and cook the orecchiette; with 1 minute left, add the rapini to the pot."
+    },
+    {
+      "t": 387,
+      "text": "Reserve 250 mL of the cooking water, then drain the pasta and rapini together."
+    },
+    {
+      "t": 404,
+      "text": "Set the pot over medium heat with about 25 g olive oil, add the panko and fry, stirring constantly, about a minute until golden. Drain the crumbs on a paper towel and wipe out the pot."
+    },
+    {
+      "t": 500,
+      "text": "Add another 25 g of olive oil and the garlic and cook about a minute to soften, then add a pinch of chili flake and the anchovies and fry 2 minutes until the anchovies melt."
+    },
+    {
+      "t": 523,
+      "text": "Add the reserved water, the pasta and rapini, and the butter. Over low heat, stir and shake hard until the sauce is creamy and coats the pasta."
+    },
+    {
+      "t": 549,
+      "text": "Off the heat, stir in the Parmesan gently until melted."
+    },
+    {
+      "t": 557,
+      "text": "Serve topped with plenty of the fried breadcrumbs, more Parmesan and a little finishing olive oil."
+    }
+  ]
+}

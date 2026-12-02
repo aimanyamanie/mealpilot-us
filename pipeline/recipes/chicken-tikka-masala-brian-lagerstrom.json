@@ -1,0 +1,366 @@
+{
+  "slug": "chicken-tikka-masala-brian-lagerstrom",
+  "market": "US",
+  "title": "Grilled Chicken Tikka Masala",
+  "summary": "Takeout-style chicken tikka masala: yogurt-and-spice-marinated chicken thighs charred on a very hot grill, then chopped into a tomato and cream masala gravy built on grated onion, garlic, ginger and serrano.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/9T86GpORcfw.json"
+  },
+  "cuisine": "Indian",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 25,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to make AMAZING Indian Takeout at home (TIKKA MASALA)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/tikka-masala/ ('AMAZING Tikka Masala Home'; its schema names this video): 6 servings; prep 30 min, cook 25 min, total 1 h 55 min. Not a duplicate: rotisserie-chicken-tikka-masala-brian-lagerstrom uses a different written recipe (rotisserie-chicken-meals) and shredded rotisserie chicken; this one marinates raw thighs in yogurt and grills them. Not in the times (house rule 13): marinating 15 minutes minimum, preferably 1 hour, in the fridge. Spice blend: 10 g each of cumin, paprika, curry powder and garam masala plus 3 g chili flake, half in the marinade and half in the gravy; entered once in full. Chicken: no weight in the video ('all 12 pieces'); the card's 1 kg boneless skinless thighs is used. The yogurt marinade stays on the chicken and is counted in full (house rule 3). Card-checked: lemon juice is captioned 'the juice of of half of 11 or about 20 grams'; the card confirms half a lemon, 20 g. Crushed tomatoes: one 28-oz can in the video (card 800 g); the transcript wins. Sugar 7 g in the video (card 5-7 g). Salt is kosher per the card. Serrano: 'one little baby serrano' is entered as about 6 g (our conversion); the card's 30 g looks wrong for one small chili. He suggests a poblano if heat-sensitive. Estimates: marinade olive oil 15 g ('a good long squiggy'); gravy salt pinch 1 g. Fat: 30 g ghee, the first-named option; olive or coconut oil is excluded as the alternative. Excluded: oil and pan spray on the grill grates (not eaten), the cilantro garnish and the thinned yogurt drizzle (no amounts). The splash of water to loosen the sauce is not counted. Not included: the basmati rice he serves it on (serving suggestion, no amount). He says a very hot broiler works instead of the grill, flipping halfway.",
+  "ingredients": [
+    {
+      "group": "Tikka masala spice blend",
+      "ingredient": "cumin",
+      "text": "10 g ground cumin",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams of cumin",
+      "t": 20.34
+    },
+    {
+      "group": "Tikka masala spice blend",
+      "ingredient": "paprika",
+      "text": "10 g paprika",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams of paprika",
+      "t": 20.34
+    },
+    {
+      "group": "Tikka masala spice blend",
+      "ingredient": "curry-powder",
+      "text": "10 g curry powder",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams of curry powder",
+      "t": 22.14
+    },
+    {
+      "group": "Tikka masala spice blend",
+      "ingredient": "garam-masala",
+      "text": "10 g garam masala",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams of garam masala",
+      "t": 22.14
+    },
+    {
+      "group": "Tikka masala spice blend",
+      "ingredient": "chili-flakes",
+      "text": "3 g chili flake",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 grams of chili flake",
+      "t": 23.939
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "1 kg boneless, skinless chicken thighs (about 12)",
+      "quantity": 1,
+      "unit": "kg",
+      "basis": "stated",
+      "evidence": "boneless skinless thighs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/tikka-masala/",
+      "amount_note": "Video: boneless skinless thighs, '12 pieces' on the grill, no weight. Card: 1 kg boneless skinless chicken thighs (about 12).",
+      "t": 36.239
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "olive-oil",
+      "text": "A good drizzle of olive oil",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a good long Squiggy of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a good long squiggy of olive oil'; card: 'olive oil', no amount. About 1 Tbsp, 15 g, is our estimate.",
+      "t": 52.44
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "yogurt-greek",
+      "text": "200 g plain Greek yogurt",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 grams of plain Greek yogurt",
+      "t": 54.84
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "kosher-salt",
+      "text": "20 g kosher salt",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 grams of salt",
+      "amount_note": "Video: '20 grams of salt'; the card names kosher salt.",
+      "t": 57.6
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "lemon-juice",
+      "text": "Juice of 1/2 lemon (about 20 g)",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "the juice of of half of 11 or about 20 grams",
+      "amount_note": "Caption: 'the juice of of half of 11 or about 20 grams' (lemon, per the card: '20 g lemon juice (about 1/2 a lemon)').",
+      "t": 57.6
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "garlic",
+      "text": "20 g garlic, grated",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 grams of garlic",
+      "preparation": "grated on a microplane",
+      "t": 59.82
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "ginger",
+      "text": "20 g ginger, grated (unpeeled)",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 grams of Ginger",
+      "preparation": "grated on a microplane, unpeeled",
+      "t": 66.78
+    },
+    {
+      "group": "Masala gravy",
+      "ingredient": "ghee",
+      "text": "30 g ghee",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 grams of ghee",
+      "t": 168.599
+    },
+    {
+      "group": "Masala gravy",
+      "ingredient": "olive-oil",
+      "text": "Olive or coconut oil (instead of ghee)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "Olive or coconut oil",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 170.76
+    },
+    {
+      "group": "Masala gravy",
+      "ingredient": "onion",
+      "text": "1 large onion, peeled and grated",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one large peeled onion",
+      "preparation": "grated on a box grater",
+      "t": 89.82
+    },
+    {
+      "group": "Masala gravy",
+      "ingredient": "garlic",
+      "text": "20 g garlic (4-5 cloves), grated",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "four to five cloves of garlic or about 20 grams",
+      "preparation": "grated",
+      "t": 124.38
+    },
+    {
+      "group": "Masala gravy",
+      "ingredient": "ginger",
+      "text": "20 g ginger, grated",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a small knob of Ginger again I'm looking for about 20 grams",
+      "preparation": "grated",
+      "t": 128.34
+    },
+    {
+      "group": "Masala gravy",
+      "ingredient": "green-chili",
+      "text": "1 small serrano chili, finely diced",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one little baby serrano chili",
+      "preparation": "small dice",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: one small serrano. About 6 g (a typical serrano) is our conversion. The card says '30 g serrano chile (diced, 1 small chile)', which is far heavier than one small serrano; we follow the transcript.",
+      "t": 135.959
+    },
+    {
+      "group": "Masala gravy",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; 1 g kosher salt is our estimate (house rule 4).",
+      "t": 177.48
+    },
+    {
+      "group": "Masala gravy",
+      "ingredient": "tomatoes-crushed",
+      "text": "1 can (28 oz) crushed tomatoes",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "one 28 ounce can of crushed tomatoes",
+      "amount_note": "Video: one 28-oz can (card: 800 g).",
+      "t": 222.42
+    },
+    {
+      "group": "Masala gravy",
+      "ingredient": "kosher-salt",
+      "text": "3 g kosher salt",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three grams of salt",
+      "amount_note": "Video: 'three grams of salt'; the card names kosher salt.",
+      "t": 311.28
+    },
+    {
+      "group": "Masala gravy",
+      "ingredient": "sugar",
+      "text": "7 g sugar",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 grams of sugar",
+      "amount_note": "Video: 7 g (card: 5-7 g).",
+      "t": 312.96
+    },
+    {
+      "group": "Masala gravy",
+      "ingredient": "heavy-cream",
+      "text": "250 g heavy cream",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 grams of heavy cream",
+      "t": 321.84
+    },
+    {
+      "group": "Grill",
+      "ingredient": "canola-oil",
+      "text": "Oil and pan spray for the grill grates",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "oil soaked paper towel",
+      "in_nutrition": false,
+      "excluded_reason": "grill grates, not eaten",
+      "t": 362.639
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cilantro",
+      "text": "Chopped fresh cilantro",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "chopped fresh cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 465.72
+    },
+    {
+      "group": "To serve",
+      "ingredient": "yogurt-greek",
+      "text": "Thinned yogurt (Greek yogurt, heavy cream and salt), to drizzle",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "thinned out yogurt",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 470.099
+    }
+  ],
+  "steps": [
+    {
+      "t": 17,
+      "text": "Stir together the cumin, paprika, curry powder, garam masala and chili flake, and divide the blend in half."
+    },
+    {
+      "t": 44,
+      "text": "Put the chicken thighs in a bowl with half the spice blend, a drizzle of olive oil, the Greek yogurt, 20 g salt, the lemon juice and the grated garlic and ginger. Toss until coated, cover and marinate in the fridge 15 minutes to 1 hour."
+    },
+    {
+      "t": 85,
+      "text": "Grate the onion on a box grater, grate the remaining garlic and ginger, and finely dice the serrano."
+    },
+    {
+      "t": 151,
+      "text": "Heat a grill to its highest setting."
+    },
+    {
+      "t": 163,
+      "text": "Melt the ghee in a heavy pot over medium heat, add the onion, garlic, ginger, serrano and a strong pinch of salt and fry 2-3 minutes until soft, adding a splash of water if the garlic browns too fast."
+    },
+    {
+      "t": 198,
+      "text": "Add the other half of the spice blend and toast about a minute over medium heat, until it forms a brown paste."
+    },
+    {
+      "t": 214,
+      "text": "Stir in the crushed tomatoes (blend them briefly if very chunky), scrape the bottom of the pot, and simmer on low 1-2 minutes until slightly thickened."
+    },
+    {
+      "t": 306,
+      "text": "Stir in 3 g salt, the sugar and the heavy cream. The sauce should be thick but not gloppy, with a little texture. Set it aside."
+    },
+    {
+      "t": 355,
+      "text": "Oil the grates well with an oiled paper towel and then pan spray. Grill the chicken 5-6 minutes without moving it, flip with a metal spatula and grill 2-3 minutes more until charred and cooked through."
+    },
+    {
+      "t": 422,
+      "text": "Chop the chicken into bite-size pieces, stir it into the gravy and loosen with a little water if it has thickened."
+    },
+    {
+      "t": 458,
+      "text": "Serve over basmati rice with chopped cilantro and a drizzle of yogurt thinned with cream and a pinch of salt."
+    }
+  ]
+}

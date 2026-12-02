@@ -1,0 +1,343 @@
+{
+  "slug": "chicken-bok-choy-stir-fry-brian-lagerstrom",
+  "market": "US",
+  "title": "25-Minute Chicken, Bok Choy and Oyster Mushroom Stir-Fry",
+  "summary": "A fast weeknight wok stir-fry of thin-sliced chicken breast, oyster mushrooms and baby bok choy cooked in batches, finished with charred scallions, garlic and ginger and a glossy soy, oyster sauce and mirin sauce, served over medium-grain rice.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/-pN0I02KkDY.json"
+  },
+  "cuisine": "Chinese-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '25 Minute Stir Fry Chicken & Vegetables | WEEKNIGHTING' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). He calls the dish 'chicken in the wok'. Written recipe: https://brianlagerstrom.com/recipes/25-minute-stir-fry/ (serves 2; prep 15 min, cook 10 min). Servings: 2 ('this is a two-person recipe' in the video, and the card). Times from the card; filmed live, the whole thing took about 23 minutes, paced by the rice cooker. Rice: 300 g Calrose medium-grain rice (Botan; he does not wash it), 400 g water and a big pinch of salt, 'maybe three or four grams' (we use 3.5 g); all of it is counted and split between the two plates. Chicken: a 10 oz breast in the video (card 280 g); thighs, shrimp or pork loin are alternatives he mentions; not counted. Oil: 1 1/2 Tbsp for the chicken, 1 1/2 Tbsp for the mushrooms and 1 1/2 tsp for the bok choy as stated, plus 'one last tiny bit' for the aromatics (1 tsp, our estimate); all counted as staying with the food, although he wipes the wok with a wet paper towel after the chicken. The oil is canola, the first-named on the card. Salt pinches on the chicken, mushrooms and bok choy are our small estimates (house rule 4). Oyster mushrooms: no weight; 200 g is our estimate from the card's 10-12 mushrooms (portobello is the alternative; not counted). Bok choy: 'five or six' small Shanghai bok choy in the video; we use the card's 6 (broccolini or sugar snap peas are alternatives). Scallions: about 6, bottom two-thirds only, estimated at 60 g. Ginger: 'a tablespoon' grated from a 1 1/2-inch knob, unpeeled. Garlic: the video is unclear ('five cloves here, four cloves here'); we use the card's 5 cloves. Sauce: all in grams in the video; the mirin is '15 grams or 25 grams', and we use 25 g, as on the card; about 20 g extra stock is added at the end to loosen the sauce, as he does.",
+  "ingredients": [
+    {
+      "group": "Rice",
+      "ingredient": "water",
+      "text": "400 g water",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 grams of water",
+      "t": 122.759
+    },
+    {
+      "group": "Rice",
+      "ingredient": "kosher-salt",
+      "text": "A big pinch of salt (3-4 g)",
+      "quantity": 3.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "big pinch of salt maybe like three or four grams",
+      "amount_note": "Video: 'maybe like three or four grams'; we use the midpoint, 3.5 g. Kosher salt per the card's stir-fry list.",
+      "t": 89.54
+    },
+    {
+      "group": "Rice",
+      "ingredient": "rice-medium-grain-dry",
+      "text": "300 g medium-grain (Calrose) white rice, unwashed",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 grams of rice",
+      "t": 120.06
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-breast-boneless",
+      "text": "1 boneless, skinless chicken breast (about 10 oz), thinly sliced",
+      "quantity": 10,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "10 ounce chicken",
+      "preparation": "sliced thin across the grain, then into thin strips",
+      "amount_note": "Video: a 10 oz breast; the card says 280 g (9.9 oz). The transcript wins.",
+      "t": 194.94
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "canola-oil",
+      "text": "About 1 1/2 Tbsp high-smoke-point oil, for the chicken",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "Squiggy of oil maybe about a ... tablespoon and a half",
+      "amount_note": "Card: high smoke point oil (canola, avocado, light olive); canola, the first-named, is counted.",
+      "t": 755.94
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "kosher-salt",
+      "text": "A little salt, for the chicken",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "little bit of salt goes in",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount (card: kosher salt, no amount). 0.5 g is our estimate (house rule 4).",
+      "t": 768.66
+    },
+    {
+      "group": "Mushrooms",
+      "ingredient": "canola-oil",
+      "text": "About 1 1/2 Tbsp oil, for the mushrooms",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add a little bit more oil maybe a tablespoon and a half",
+      "t": 931.26
+    },
+    {
+      "group": "Mushrooms",
+      "ingredient": "mushroom-oyster",
+      "text": "10-12 oyster mushrooms, halved into bite-size pieces",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "oyster mushrooms",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: about 10 bite-size pieces per person; card: 10-12 oyster mushrooms. No weight; we estimate about 11 mushrooms at 18 g = 200 g.",
+      "preparation": "halved into bite-size pieces",
+      "t": 448.56
+    },
+    {
+      "group": "Mushrooms",
+      "ingredient": "kosher-salt",
+      "text": "A touch of salt, for the mushrooms",
+      "quantity": 0.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "just a touch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount. 0.3 g is our estimate (house rule 4).",
+      "t": 940.32
+    },
+    {
+      "group": "Bok choy",
+      "ingredient": "canola-oil",
+      "text": "About 1 1/2 tsp oil, for the bok choy",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "teaspoon and a half",
+      "t": 1074.12
+    },
+    {
+      "group": "Bok choy",
+      "ingredient": "bok-choy",
+      "text": "6 small Shanghai-style (baby) bok choy, quartered",
+      "quantity": 6,
+      "unit": "head",
+      "basis": "stated",
+      "evidence": "five or six pieces of bok choy",
+      "preparation": "quartered, rinsed and patted dry",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/25-minute-stir-fry/",
+      "amount_note": "Video: 'five or six' small bok choy (later '16-20' quarters); card: 6 baby bok choys, which we use (within the video's range).",
+      "t": 357.36
+    },
+    {
+      "group": "Bok choy",
+      "ingredient": "kosher-salt",
+      "text": "A tiny bit of salt, for the bok choy",
+      "quantity": 0.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "bok choy in a tiny bit of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount. 0.3 g is our estimate (house rule 4).",
+      "t": 1090.62
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "canola-oil",
+      "text": "A last small splash of oil, for the aromatics",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "last tiny bit of oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('one last tiny bit of oil'). 1 tsp is our estimate.",
+      "t": 1213.74
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "green-onion",
+      "text": "About 6 scallions, dark green tops removed, cut into 1/2-inch pieces",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "I grabbed maybe six of them",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'maybe six' scallions (card: 6-7), using only the bottom two-thirds. At USDA's 15 g per medium scallion: 6 x 15 g x 2/3 = 60 g, our estimate.",
+      "preparation": "green tops removed, cut into 1/2-inch pieces",
+      "t": 562.98
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "ginger",
+      "text": "1 Tbsp grated ginger (a 1 1/2-inch knob, unpeeled)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of Ginger",
+      "preparation": "grated unpeeled on a microplane",
+      "t": 644.7
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "garlic",
+      "text": "5 cloves garlic, grated or minced",
+      "quantity": 5,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "five cloves here four cloves here",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/25-minute-stir-fry/",
+      "amount_note": "Video: 'like five cloves here, four cloves here', unclear; card: 5 cloves, which we use.",
+      "t": 661.5
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "soy-sauce",
+      "text": "25 g soy sauce",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 grams of soy sauce",
+      "t": 1114.02
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sesame-oil",
+      "text": "5 g toasted sesame oil",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "five grams of sesame oil",
+      "t": 1116.12
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "oyster-sauce",
+      "text": "25 g oyster sauce",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 grams of oyster sauce",
+      "t": 1132.98
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "mirin",
+      "text": "25 g mirin",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 grams or 25 grams of mirin",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/25-minute-stir-fry/",
+      "amount_note": "Video: '15 grams or 25 grams of mirin' (he corrects himself); card: 25 g, which we use.",
+      "t": 1145.76
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chicken-broth",
+      "text": "50 g chicken stock",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 grams of chicken stock",
+      "t": 1149.84
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "cornstarch",
+      "text": "5 g cornstarch",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "five grams of corn starch",
+      "t": 1160.52
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chicken-broth",
+      "text": "About 20 g more chicken stock, to loosen the sauce",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "another maybe 20 grams",
+      "amount_note": "Reserved stock added at the end because the sauce was a little thick; he says the amount varies with the heat and taste.",
+      "t": 1298.7
+    }
+  ],
+  "steps": [
+    {
+      "t": 83,
+      "text": "Put the rice, water and a big pinch of salt in a rice cooker and start it on the white rice setting."
+    },
+    {
+      "t": 194,
+      "text": "Slice the chicken breast thinly across the grain, then cut the slices into thin strips."
+    },
+    {
+      "t": 298,
+      "text": "Quarter the bok choy, rinse and pat it very dry. Halve the oyster mushrooms into bite-size pieces."
+    },
+    {
+      "t": 562,
+      "text": "Trim off the scallion tops and cut the rest into 1/2-inch pieces; grate the ginger and garlic."
+    },
+    {
+      "t": 589,
+      "text": "Preheat a wok over high heat until smoking."
+    },
+    {
+      "t": 755,
+      "text": "Add about 1 1/2 tablespoons of oil, then the chicken and a little salt. Spread it out and leave it about 30-90 seconds before stirring, then stir-fry until about 65-70% cooked. Move it to a bowl."
+    },
+    {
+      "t": 898,
+      "text": "Wipe the wok with a wet paper towel if needed, reheat, add another 1 1/2 tablespoons of oil, the mushrooms and a touch of salt, and stir-fry about 90 seconds until browned and wilted. Add to the chicken."
+    },
+    {
+      "t": 1066,
+      "text": "Add about 1 1/2 teaspoons of oil, then the bok choy and a tiny pinch of salt, and stir-fry 1-2 minutes until the leaves wilt and char but the stems stay crisp. Add to the bowl."
+    },
+    {
+      "t": 1110,
+      "text": "Meanwhile, whisk the soy sauce, sesame oil, oyster sauce, mirin, chicken stock and cornstarch until smooth, holding back a little stock."
+    },
+    {
+      "t": 1213,
+      "text": "Add a last bit of oil, then the scallions, garlic and ginger, and toss quickly until the scallions char a little without letting the garlic burn."
+    },
+    {
+      "t": 1255,
+      "text": "Pour the sauce around the hot sides of the wok so it sizzles, then return the chicken, mushrooms and bok choy and toss until coated and the chicken is cooked through. Loosen with a splash of the reserved stock if the sauce is too thick."
+    },
+    {
+      "t": 1344,
+      "text": "Spoon rice onto two plates and top with the stir-fry."
+    }
+  ]
+}

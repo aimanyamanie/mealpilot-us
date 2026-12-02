@@ -1,0 +1,235 @@
+{
+  "slug": "slow-cooker-al-pastor-tacos-brian-lagerstrom",
+  "market": "US",
+  "title": "Slow-Cooker Pork Al Pastor Tacos",
+  "summary": "An easy al pastor-style taco: pork shoulder slow-cooked all day in chili spices and pineapple juice, then shredded and crisped in a pan with caramelized pineapple and a glaze of its own juices, served on corn tortillas with onion and cilantro.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/EtDVHUoStXU.json"
+  },
+  "cuisine": "Mexican",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 430,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Ingredient Mexican Meals - Epic Flavor, Minimal Effort.' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This file is dish 4 of 5, the slow-cooker al pastor tacos. His 'five ingredients' count only fresh items; spices, salt, oil, vinegar, hot sauce and pantry items are extra. Written recipe: https://brianlagerstrom.com/recipes/5-ingredient-mexican-slow-cooker-al-pastor/ (its schema names this video): 6 servings; prep 15 min, cook 430 min (slow cooker on low 7-8 h; the video says 7-9 h). Servings: 6 (card), read as six double-stacked tacos with 3-4 oz of filling each from half the pork, which fits his '6 to 8 tacos'. The card lists the full 1.5 kg of pork and also says to freeze half, so it is unclear whether its 6 servings cover one half or both; a judgment call. Share counted: he slow-cooks 3 lb of pork (card 1.5 kg; the transcript wins) with the salt, spices and pineapple juice, then uses half the meat and freezes the other half in its liquid. We count 50% of everything that went into the slow cooker (house rule 10, stated share). About a cup of the cooking liquid goes back into the pan and is reduced to a glaze; he says 'maybe about 100 G or about a cup', which disagree, so no separate line: it is part of the 50% share. Salt may be slightly overstated because some of the used half's liquid is left behind. Pineapple: juice-pack cans assumed. The juice weight is our estimate (about 200 g per 20-oz can); the card's '550 g canned pineapple (2 20oz cans)' does not say whether that is fruit or juice. The chopped pineapple (1-1 1/2 cups) is converted by us at 165 g per cup. Other estimates: frying oil 15 g; 12 taco-size corn tortillas at 25 g; 1 small onion; 15 g cilantro. Excluded: bay leaves (removed, not eaten) and the optional squeeze of lime or hot sauce (he mentions it, not shown). He notes beef chuck or chicken thighs also work instead of pork.",
+  "ingredients": [
+    {
+      "group": "Slow-cooker pork",
+      "ingredient": "pork-shoulder",
+      "text": "3 lb boneless pork shoulder, in 6-8 chunks (half used here)",
+      "quantity": 1.5,
+      "unit": "lb",
+      "basis": "estimated",
+      "evidence": "3 lbs of boneless pork shoulder",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 3 lb (card: 1.5 kg; the transcript wins). Counted at 50%, 1.5 lb: half of the slow-cooker batch is used for these tacos; he freezes the other half of the meat in its liquid.",
+      "t": 612.399
+    },
+    {
+      "group": "Slow-cooker pork",
+      "ingredient": "kosher-salt",
+      "text": "30 g kosher salt (half used here)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "30 G of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 30 g for the whole batch; counted at 50% = 15 g (half of the slow-cooker batch is used for these tacos; he freezes the other half of the meat in its liquid). Kosher per the card.",
+      "t": 634.399
+    },
+    {
+      "group": "Slow-cooker pork",
+      "ingredient": "cumin",
+      "text": "5 g cumin (half used here)",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 G of cumin",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 5 g; counted at 50% (half of the slow-cooker batch is used for these tacos; he freezes the other half of the meat in its liquid).",
+      "t": 634.399
+    },
+    {
+      "group": "Slow-cooker pork",
+      "ingredient": "oregano-dried",
+      "text": "5 g dried oregano (half used here)",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 G of oregano",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 5 g oregano (dried assumed); counted at 50% (half of the slow-cooker batch is used for these tacos; he freezes the other half of the meat in its liquid).",
+      "t": 634.399
+    },
+    {
+      "group": "Slow-cooker pork",
+      "ingredient": "paprika",
+      "text": "10 g paprika (half used here)",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 G of paprika",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 10 g; counted at 50% (half of the slow-cooker batch is used for these tacos; he freezes the other half of the meat in its liquid).",
+      "t": 637.079
+    },
+    {
+      "group": "Slow-cooker pork",
+      "ingredient": "chili-powder",
+      "text": "30 g chili powder (half used here)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "30 G of chili powder",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 30 g; counted at 50% (half of the slow-cooker batch is used for these tacos; he freezes the other half of the meat in its liquid).",
+      "t": 637.079
+    },
+    {
+      "group": "Slow-cooker pork",
+      "ingredient": "bay-leaf",
+      "text": "A couple of bay leaves (optional)",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "a couple bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "not eaten",
+      "t": 639.56
+    },
+    {
+      "group": "Slow-cooker pork",
+      "ingredient": "pineapple-juice-canned",
+      "text": "Juice from 2 cans of pineapple (half used here)",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "the juice from two cans of pineapple",
+      "amount_source": "our_estimate",
+      "amount_note": "No weight. Card: two 20-oz cans; we estimate about 200 g of juice per can, 400 g in all, counted at 50% = 200 g (half of the slow-cooker batch is used for these tacos; he freezes the other half of the meat in its liquid). About a cup of the cooking liquid goes back into the filling.",
+      "t": 641.48
+    },
+    {
+      "group": "Taco filling",
+      "ingredient": "pineapple-canned",
+      "text": "1-1 1/2 cups chopped canned pineapple",
+      "quantity": 206,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a cup to a cup and a half of chopped pineapple",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 1 to 1 1/2 cups for 6-8 tacos; midpoint 1 1/4 cups x 165 g per cup of chunks = 206 g (our conversion).",
+      "t": 697.44
+    },
+    {
+      "group": "Taco filling",
+      "ingredient": "olive-oil",
+      "text": "A long squiggle of oil, to fry the pineapple and pork",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a long squiggle of oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a long squiggle'; card: olive oil). About 1 Tbsp, 15 g, is our estimate.",
+      "t": 707.279
+    },
+    {
+      "group": "Tacos",
+      "ingredient": "corn-tortilla",
+      "text": "12 corn tortillas (doubled up)",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "hot and floppy corn tortillas",
+      "amount_source": "our_estimate",
+      "amount_note": "Six tacos on double-stacked tortillas = 12 tortillas x 25 g (taco size) = 300 g (our estimate; he shows 3 double stacks).",
+      "t": 765.199
+    },
+    {
+      "group": "Tacos",
+      "ingredient": "onion",
+      "text": "1 small white onion, small diced and rinsed",
+      "quantity": 1,
+      "unit": "small",
+      "basis": "estimated",
+      "evidence": "small diced onion",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount. One small onion (about 70 g) for 6 tacos is our estimate.",
+      "preparation": "small diced, rinsed under cold water",
+      "t": 771.44
+    },
+    {
+      "group": "Tacos",
+      "ingredient": "cilantro",
+      "text": "A lot of chopped fresh cilantro",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a ton of chopped fresh cilantro",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a ton'). 15 g for 6 tacos is our estimate; counted as one of his five ingredients.",
+      "t": 780.56
+    },
+    {
+      "group": "Tacos",
+      "ingredient": "lime-juice",
+      "text": "A squeeze of lime or smoky hot sauce",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a squeeze of lime",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 784.44
+    }
+  ],
+  "steps": [
+    {
+      "t": 609,
+      "text": "Cut 3 lb of boneless pork shoulder into 6-8 large chunks, about 3 inches, and put them in a slow cooker."
+    },
+    {
+      "t": 630,
+      "text": "Add the salt, cumin, oregano, paprika, chili powder, a couple of bay leaves and the juice from two cans of pineapple (keep the fruit). Cover and cook on low 7-9 hours, until the pork pulls apart easily."
+    },
+    {
+      "t": 667,
+      "text": "Shred half the pork with two forks and chop it a few times into small pieces; freeze the other half in its cooking liquid for another meal."
+    },
+    {
+      "t": 686,
+      "text": "Cut the drained pineapple rings into small pieces; you need 1-1 1/2 cups."
+    },
+    {
+      "t": 700,
+      "text": "Heat a 12-inch nonstick pan over medium-high with a squiggle of oil and caramelize the pineapple 2-3 minutes."
+    },
+    {
+      "t": 720,
+      "text": "Add the chopped pork and fry 3-5 minutes until crisp at the edges."
+    },
+    {
+      "t": 738,
+      "text": "Add about a cup of the cooking liquid, toss, and cook until it reduces to a glaze on the meat."
+    },
+    {
+      "t": 762,
+      "text": "Fill double stacks of warm corn tortillas with 3-4 oz of pork and pineapple each, then top with rinsed diced onion and plenty of chopped cilantro."
+    }
+  ]
+}

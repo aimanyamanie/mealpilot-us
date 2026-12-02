@@ -1,0 +1,253 @@
+{
+  "slug": "brown-butter-sage-squash-pasta-brian-lagerstrom",
+  "market": "US",
+  "title": "Brown Butter Sage Pasta with Roasted Butternut Squash",
+  "summary": "Campanelle tossed in a silky brown butter and sage sauce emulsified with pasta water and Parmesan, with roasted butternut squash triangles and toasted pine nuts.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/I8XdCnQALYA.json"
+  },
+  "cuisine": "Italian",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '20 Minute Weeknight Pasta 3 WAYS' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This file is pasta 1 of 3, campanelle with brown butter, sage, roasted butternut squash and pine nuts. Written recipe: https://brianlagerstrom.com/recipes/brown-butter-pasta/ (its schema names this video): 2 servings; prep 15 min, cook 15 min. Pasta, pine nuts, butter (2 x 50 g) and Parmesan are stated in the video and match the card. Squash: no weight anywhere; he uses the peeled neck of a large butternut (the bulb is saved for soup) cut into 1/4-inch triangles, which the card says nearly fills a half sheet tray. 600 g is our estimate; a judgment call that drives the carbohydrate total. Other estimates: 15 g olive oil, 1.5 g salt and 0.5 g pepper on the squash; 5-6 sage leaves at about 0.5 g each = 3 g (fresh sage uses a dried-sage proxy, see the ingredient note). Pasta water: 250-300 mL (midpoint 275 mL) goes into the sauce; the salt in the boiling water is excluded (house rule 4). Pine nuts: all 50 g counted (half in, half on top). Excluded garnishes with no amount (house rules 8 and 24): lemon juice squeeze, extra Parmesan, chili flake and the drizzle of finishing oil. Parmesan is made with animal rennet, so the dish is not vegetarian. Squash roasts 10 min at 450°F; pine nuts toast 5-6 min above it.",
+  "ingredients": [
+    {
+      "group": "Roasted squash",
+      "ingredient": "butternut-squash",
+      "text": "Neck of 1 large butternut squash, peeled, in 1/4-inch triangles",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "large butternut squash",
+      "amount_source": "our_estimate",
+      "amount_note": "No weight in the video; card: '1 leg of butternut squash', enough to nearly fill a half sheet tray. The peeled neck of a large squash, about 600 g, is our estimate (the bulb is saved for soup).",
+      "preparation": "peeled, cut into 1/4-inch triangles",
+      "t": 25.92
+    },
+    {
+      "group": "Roasted squash",
+      "ingredient": "olive-oil",
+      "text": "A long drizzle of olive oil",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a long Ziggy of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; card: 'olive oil'. About 1 Tbsp, 15 g, is our estimate.",
+      "t": 59.239
+    },
+    {
+      "group": "Roasted squash",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; 1.5 g kosher salt is our estimate (house rule 4).",
+      "t": 61.84
+    },
+    {
+      "group": "Roasted squash",
+      "ingredient": "black-pepper",
+      "text": "A strong pinch of black pepper",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; 0.5 g is our estimate.",
+      "t": 64.08
+    },
+    {
+      "group": "Pasta and sauce",
+      "ingredient": "pine-nuts",
+      "text": "50 g pine nuts, toasted (half in the pasta, half on top)",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of pine nuts",
+      "preparation": "toasted",
+      "amount_note": "All 50 g are used: half stirred in, the rest on top. He suggests walnut pieces to save money.",
+      "t": 70.32
+    },
+    {
+      "group": "Pasta and sauce",
+      "ingredient": "salt",
+      "text": "Salt for the pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a strong grip of salt",
+      "in_nutrition": false,
+      "excluded_reason": "pasta-cooking water salt",
+      "t": 110.079
+    },
+    {
+      "group": "Pasta and sauce",
+      "ingredient": "pasta-dry",
+      "text": "225 g (1/2 lb) campanelle",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g or a half pound of campanell",
+      "t": 110.079
+    },
+    {
+      "group": "Pasta and sauce",
+      "ingredient": "water",
+      "text": "250-300 mL reserved pasta water",
+      "quantity": 275,
+      "unit": "ml",
+      "basis": "stated",
+      "evidence": "250 to 300 Ms of starchy cooking liquid",
+      "amount_note": "Video: 250 to 300 mL; we use the midpoint (card: 250 mL).",
+      "t": 136.04
+    },
+    {
+      "group": "Pasta and sauce",
+      "ingredient": "sage-fresh",
+      "text": "5-6 fresh sage leaves, thinly sliced",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 to six leaves of fresh Sage",
+      "amount_source": "our_estimate",
+      "amount_note": "Video and card: 5-6 leaves. About 0.5 g per leaf, 3 g, is our conversion.",
+      "preparation": "thinly sliced",
+      "t": 154.16
+    },
+    {
+      "group": "Pasta and sauce",
+      "ingredient": "butter-unsalted",
+      "text": "50 g butter, browned with the sage",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 gr of butter",
+      "amount_note": "Card: unsalted butter (100 g in total).",
+      "t": 166.08
+    },
+    {
+      "group": "Pasta and sauce",
+      "ingredient": "butter-unsalted",
+      "text": "Another 50 g butter, to emulsify",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "another 50 g of butter",
+      "t": 188.72
+    },
+    {
+      "group": "Pasta and sauce",
+      "ingredient": "parmigiano-reggiano",
+      "text": "50 g grated Parmigiano Reggiano",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of grated parmesano regano",
+      "t": 221.159
+    },
+    {
+      "group": "To serve",
+      "ingredient": "lemon-juice",
+      "text": "A squeeze of lemon juice",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "squeeze a little lemon juice",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 247.879
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "More grated Parmesan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a bunch more grated parm",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 251.56
+    },
+    {
+      "group": "To serve",
+      "ingredient": "chili-flakes",
+      "text": "A little chili flake",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little chili flake",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 253.879
+    },
+    {
+      "group": "To serve",
+      "ingredient": "olive-oil",
+      "text": "A drizzle of spicy finishing olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little drizz of spicy",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 260.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 17,
+      "text": "Bring a large pot of water to a boil. Cut the stem end and the round bulb off a large butternut squash (save the bulb for another use), peel the neck, halve it lengthwise and cut it into 1/4-inch-thick triangles."
+    },
+    {
+      "t": 55,
+      "text": "Spread the squash on a parchment-lined sheet tray, drizzle with olive oil and season with salt and pepper. Roast at 450°F about 10 minutes, until tender but still with a little bite."
+    },
+    {
+      "t": 70,
+      "text": "Toast the pine nuts on a small tray on the rack above the squash for 5-6 minutes, until golden."
+    },
+    {
+      "t": 101,
+      "text": "Salt the boiling water well and cook the campanelle about 9 minutes, until just tender. Reserve 250-300 mL of the cooking water, drain the pasta and set it aside."
+    },
+    {
+      "t": 150,
+      "text": "Thinly slice the sage. Set the empty pot over medium heat, add 50 g butter and the sage and fry about 90 seconds until the butter turns dark chestnut brown."
+    },
+    {
+      "t": 180,
+      "text": "Add the reserved pasta water and the pasta, then the second 50 g of butter. Turn the heat to low and stir while shaking the pot for about a minute, until the sauce is silky and opaque."
+    },
+    {
+      "t": 209,
+      "text": "Off the heat, stir in half the pine nuts, all the squash and the grated Parmesan, gently, so the cheese melts without seizing."
+    },
+    {
+      "t": 240,
+      "text": "Serve topped with a squeeze of lemon, more Parmesan, the remaining pine nuts, a pinch of chili flake and a drizzle of olive oil."
+    }
+  ]
+}

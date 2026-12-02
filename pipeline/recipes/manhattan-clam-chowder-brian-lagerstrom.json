@@ -1,0 +1,272 @@
+{
+  "slug": "manhattan-clam-chowder-brian-lagerstrom",
+  "market": "US",
+  "title": "Manhattan Clam Chowder with Fennel and Bacon",
+  "summary": "A chunky tomato-based clam chowder with bacon, potatoes, carrot, onion and fennel in clam juice and part-blended whole tomatoes, finished with parsley, fish sauce, black pepper and olive oil.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/lECjl1EIEiI.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": 30,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '2 Very Good Clam Chowder Recipes' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Version 2 of 2 (Manhattan; the New England chowder from the same video is new-england-clam-chowder-brian-lagerstrom). Written recipe: https://www.brianlagerstrom.com/recipes/clam-chowder (one page with both chowders; no servings or times given). Servings (our estimate): about 3.3 kg of ingredients, roughly 3.0 kg of soup after the wine, bacon and vegetables cook down, so 6 main-course bowls of about 2 cups (500 g). Times (our estimate from the step times he gives): cook about 30 minutes (bacon 5-6, sweating 5, wine 2-3, coming to a simmer, potatoes 10, finishing); prep is not stated, so left null. Clams: canned clams, as in the New England version: about 325 g of drained meat (no shell) from four cans, whose juice plus two bottles makes the 800 g of clam juice. clams-canned is the slug proposed by helper k1 (drafts/new_k1.csv) for the same food; we reuse it. Stated in grams in the video: onion, carrot, potato, fennel, garlic, tomato paste, wine, clam juice, clams, parsley and fish sauce. From the card: olive oil (video 'a long squiggle'; card 2 T) and bacon (video: 'three slices of bacon just like I did before', i.e. the New England chowder's three thick slices of about 150 g; card 150 g). Tomatoes: one can of whole peeled tomatoes; neither the video nor the card gives the can size; we estimate a 28 oz (794 g) can, the usual size for this use (he pulls four whole tomatoes out to chop and blends the rest). Salt: a strong pinch with the vegetables and one last strong pinch at the end, each counted as 2 g kosher salt (our estimate, house rule 4). Black pepper: 'a dozen or so cranks' on each bowl; at about 0.5 g per bowl (our estimate) x 6 bowls = 3 g. The finishing drizzle of extra-virgin olive oil has no amount and is excluded (house rule 8). The wine is reduced and counted as cooking alcohol (house rule 17). Bacon fat stays in the soup and is counted with the bacon.",
+  "ingredients": [
+    {
+      "group": "Vegetables",
+      "ingredient": "onion",
+      "text": "250 g onion, diced",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "diced, about 50% larger than for New England chowder",
+      "basis": "stated",
+      "evidence": "i'll dice 250 g of onions and 150 g of carrots",
+      "t": 474.919
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "carrot",
+      "text": "150 g carrots, diced",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "i'll dice 250 g of onions and 150 g of carrots",
+      "t": 474.919
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "potato-russet",
+      "text": "500 g russet potatoes, medium dice",
+      "quantity": 500,
+      "unit": "g",
+      "preparation": "medium dice",
+      "basis": "stated",
+      "evidence": "500 g of rusted potatoes and 150 g of fennel",
+      "t": 487.68
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "fennel-bulb",
+      "text": "150 g fennel bulb, diced",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "500 g of rusted potatoes and 150 g of fennel",
+      "t": 487.68
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "garlic",
+      "text": "20 g garlic (5-6 cloves), pressed",
+      "quantity": 20,
+      "unit": "g",
+      "preparation": "pressed",
+      "basis": "stated",
+      "evidence": "in total we'll need 20 g",
+      "t": 499.08
+    },
+    {
+      "group": "Soup",
+      "ingredient": "bacon",
+      "text": "3 slices thick-cut bacon (about 150 g), small dice",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "small dice",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/clam-chowder",
+      "amount_note": "Video: 'three slices of bacon just like I did before' (the New England chowder's three thick slices, 'about 150 g'); Manhattan card: thick-cut bacon 150 g (3 slices).",
+      "evidence": "three slices of bacon just like i did before",
+      "t": 502.759
+    },
+    {
+      "group": "Soup",
+      "ingredient": "olive-oil",
+      "text": "2 Tbsp olive oil (a long squiggle)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/clam-chowder",
+      "amount_note": "Video: 'a long squiggle of olive oil'; Manhattan card: olive oil 2 T.",
+      "evidence": "a long squiggle of olive oil",
+      "t": 510.319
+    },
+    {
+      "group": "Soup",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, with the vegetables",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a strong pinch') or on the card. 2 g kosher salt is our estimate (house rule 4).",
+      "evidence": "a strong pinch of salt to draw out the moisture",
+      "t": 526.36
+    },
+    {
+      "group": "Soup",
+      "ingredient": "tomato-paste",
+      "text": "25 g tomato paste",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of tomato paste",
+      "t": 528.36
+    },
+    {
+      "group": "Soup",
+      "ingredient": "white-wine",
+      "text": "100 g dry white wine",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of dry white wine to bring some floral",
+      "t": 539.64
+    },
+    {
+      "group": "Soup",
+      "ingredient": "clam-juice",
+      "text": "800 g clam juice (from 4 cans of clams plus 2 bottles)",
+      "quantity": 800,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "800 g of clam juice",
+      "t": 551.959
+    },
+    {
+      "group": "Soup",
+      "ingredient": "tomatoes-canned-whole",
+      "text": "1 can whole peeled tomatoes: 4 tomatoes chopped, the rest blended smooth",
+      "quantity": 28,
+      "unit": "oz",
+      "preparation": "4 tomatoes lifted out and chopped; the rest blended",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "One can stated; the size is not given in the video or on the card. A 28 oz (794 g) can is our estimate.",
+      "evidence": "one nice tasting of whole peeled tomatoes",
+      "t": 568.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "clams-canned",
+      "text": "325 g drained canned clams",
+      "quantity": 325,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "in goes 3 25 g of clams",
+      "amount_note": "Drained canned clam meat, no shell (captions read '3 25 G'; the card says 325 g).",
+      "t": 605.92
+    },
+    {
+      "group": "Soup",
+      "ingredient": "parsley",
+      "text": "20 g parsley, chopped",
+      "quantity": 20,
+      "unit": "g",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "20 g of chopped parsley",
+      "t": 609.44
+    },
+    {
+      "group": "Soup",
+      "ingredient": "fish-sauce",
+      "text": "25 g fish sauce",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of fish sauce",
+      "t": 609.44
+    },
+    {
+      "group": "Soup",
+      "ingredient": "kosher-salt",
+      "text": "One last strong pinch of salt, to finish",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('one last strong pinch'). 2 g kosher salt is our estimate (house rule 4).",
+      "evidence": "one last strong pinch of salt",
+      "t": 624.16
+    },
+    {
+      "group": "To serve",
+      "ingredient": "black-pepper",
+      "text": "A dozen or so grinds of black pepper on each bowl",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "Stated as 'a dozen or so cranks' per bowl; about 0.5 g per bowl is our estimate, x 6 bowls = 3 g.",
+      "evidence": "a dozen or so cranks of black pepper",
+      "t": 638.839
+    },
+    {
+      "group": "To serve",
+      "ingredient": "olive-oil",
+      "text": "A drizzle of fresh extra-virgin olive oil on each bowl",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some bright fresh extra virgin olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 642.32
+    }
+  ],
+  "steps": [
+    {
+      "t": 473,
+      "text": "Dice the onion and carrots a little larger than you would for New England chowder, cut the potatoes into a medium dice, dice the fennel and press the garlic."
+    },
+    {
+      "t": 503,
+      "text": "Cut the bacon into small pieces."
+    },
+    {
+      "t": 510,
+      "text": "Heat a heavy pot, add the olive oil and bacon and render it for 5-6 minutes without letting it color."
+    },
+    {
+      "t": 522,
+      "text": "Turn the heat up a little and add the onion, fennel, carrots, garlic, a strong pinch of salt and the tomato paste. Sweat about 5 minutes until the vegetables soften and the paste turns rusty red."
+    },
+    {
+      "t": 540,
+      "text": "Add the wine and cook until it has reduced, scraping up the browned bits."
+    },
+    {
+      "t": 552,
+      "text": "Add the clam juice, the tomatoes (four of them lifted from the can and chopped, the rest blended smooth) and the potatoes. Bring to a simmer, then lower to medium-low and cook gently, without a hard boil, for about 10 minutes, stirring once so nothing sticks."
+    },
+    {
+      "t": 601,
+      "text": "When the potatoes are soft but not falling apart, stir in the clams, parsley and fish sauce, then season with a final strong pinch of salt."
+    },
+    {
+      "t": 637,
+      "text": "Ladle into bowls and finish each with about a dozen grinds of black pepper and a drizzle of good extra-virgin olive oil."
+    }
+  ]
+}

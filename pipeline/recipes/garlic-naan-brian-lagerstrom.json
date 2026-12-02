@@ -1,0 +1,197 @@
+{
+  "slug": "garlic-naan-brian-lagerstrom",
+  "market": "US",
+  "title": "Fast Skillet Garlic Naan",
+  "summary": "A quick beer-and-yogurt yeasted dough, rolled thin and blistered in a cast-iron skillet, then brushed with garlicky cilantro ghee.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/uHL5mOzzhH4.json"
+  },
+  "cuisine": "Indian",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 12,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Takeout Tandoori Chicken w. Fast Garlic Naan' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/tandoori-chicken/ (the naan and garlic butter are on the tandoori chicken card; serves 4; the card's prep 1 h 30 min and cook 20 min cover both dishes). The chicken is its own file (tandoori-chicken-brian-lagerstrom). Servings: 4, one naan each (four 150 g dough balls, card serves 4). Times are our estimates for the naan alone: about 20 minutes hands-on (dough, shaping, rolling) and 12 minutes cooking (four naan in 8-10 minutes, plus the garlic butter). Not in the times: the 20-minute rest and the 10-minute rest after shaping. Every amount is stated in grams in the video and matches the card, except the cilantro (video about 5 g, card 5-8 g; we use 5 g). The captions garble the yogurt as 'Girt'; the card confirms plain Greek yogurt. The beer (a regular lager is our assumption; he does not name a style) is baked into the dough and counted as stated (house rule 17). Salt is kosher salt per the card. Garlic butter: judgment call. He makes 125 g ghee with 30 g garlic and 5 g cilantro for four naan and brushes it on 'liberally', saying restaurant naan is 'borderline soaked'; neither the video nor the card says any is left over, so we count all of it (about 31 g fat per naan). If the lead reads it as a brushed batch with leftovers, house rule 10's 25% would apply instead. Not counted: flour for dusting (house rule 15), the water misted on the rolled dough, and the optional splash of cold water for the garlic butter.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "beer",
+      "text": "170 g beer, warmed to about 90°F (32°C)",
+      "quantity": 170,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "warming 170 g of beer",
+      "preparation": "warmed to about 90°F",
+      "t": 167.8
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "350 g all-purpose flour",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 g of of allpurpose flour",
+      "t": 177.879
+    },
+    {
+      "group": "Dough",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "allpurpose flour 5 g of salt",
+      "t": 179.84
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "8 g granulated sugar",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "and 8 g of sugar",
+      "t": 179.84
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "7 g instant yeast",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 g of instant yeast",
+      "t": 186.519
+    },
+    {
+      "group": "Dough",
+      "ingredient": "olive-oil",
+      "text": "15 g olive oil",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of olive oil",
+      "t": 189.68
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yogurt-greek",
+      "text": "75 g plain Greek yogurt",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of girt",
+      "amount_note": "The captions read '75 G of Girt'; the card line is 75 g plain Greek yogurt.",
+      "t": 191.959
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "All-purpose flour, for the counter and rolling",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a lightly flowered surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 236.159
+    },
+    {
+      "group": "Garlic butter",
+      "ingredient": "ghee",
+      "text": "125 g ghee or melted butter",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 g of medium heat ghee or melted butter",
+      "amount_note": "Ghee is the first-named option (house rule 9). All of it is counted, brushed over the four naan (see notes).",
+      "t": 386.28
+    },
+    {
+      "group": "Garlic butter",
+      "ingredient": "garlic",
+      "text": "30 g garlic (about 6 cloves), minced",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 30 g of garlic",
+      "preparation": "minced",
+      "t": 389.68
+    },
+    {
+      "group": "Garlic butter",
+      "ingredient": "cilantro",
+      "text": "5 g fresh cilantro, chopped",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 5 g of chopped fresh cilantro",
+      "preparation": "chopped",
+      "amount_note": "Video: about 5 g; card: 5-8 g. The transcript wins.",
+      "t": 400.039
+    }
+  ],
+  "steps": [
+    {
+      "t": 166,
+      "text": "Warm the beer in a small saucepan to about 90°F (32°C); cold beer slows the yeast too much."
+    },
+    {
+      "t": 177,
+      "text": "Pulse the flour, salt and sugar in a food processor until evenly mixed."
+    },
+    {
+      "t": 186,
+      "text": "Stir the yeast, olive oil and yogurt into the warm beer; a few yogurt lumps are fine."
+    },
+    {
+      "t": 198,
+      "text": "With the processor running, pour in the beer mixture and run until it gathers into a rough ball. (By hand: stir wet into dry in a bowl with a sturdy spoon, then squeeze out the lumps.)"
+    },
+    {
+      "t": 234,
+      "text": "Turn the dough onto a lightly floured counter and knead about 2 minutes, until it stretches without tearing."
+    },
+    {
+      "t": 249,
+      "text": "Cover the dough in a bowl and rest it 20 minutes."
+    },
+    {
+      "t": 329,
+      "text": "Divide into four pieces of about 150 g, round each into a loose ball, cover with a damp towel and rest 10 minutes."
+    },
+    {
+      "t": 350,
+      "text": "Flour each ball and roll it out, flipping and turning, to a round about 10 inches across and 1/8 inch thick. Mist with water and keep covered."
+    },
+    {
+      "t": 384,
+      "text": "Warm the ghee over medium heat, add the garlic and cook about 30 seconds, until fragrant but not colored. Off the heat, stir in the cilantro (a splash of cold water stops the cooking if the fat is very hot)."
+    },
+    {
+      "t": 409,
+      "text": "Heat a cast-iron skillet over medium-high. Cook one naan about 90 seconds until puffed and golden underneath, flip and cook 90 seconds to 2 minutes more."
+    },
+    {
+      "t": 435,
+      "text": "Brush the hot naan generously with the garlic butter. Repeat with the rest, keeping the cooked naan covered in a 200°F oven."
+    }
+  ]
+}

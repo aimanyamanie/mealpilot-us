@@ -1,0 +1,118 @@
+{
+  "slug": "mustard-balsamic-vinaigrette-brian-lagerstrom",
+  "market": "US",
+  "title": "Mustard Balsamic Vinaigrette",
+  "summary": "A honey-sweetened balsamic and grainy mustard vinaigrette with rinsed shallot and garlic, whisked into a light emulsion with extra-virgin olive oil.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Xv5xbJLw--Q.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 11,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Never Buy Salad Dressing Again (Make These Instead)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://www.brianlagerstrom.com/recipes/classic-salad-dressings ('Classic Salad Dressings', six dressings on one page; no servings or times). On 2026-12-01 a direct download of that address returned 'Page not found', but WebFetch returned the recipe text the same day (probably a cached copy); amounts taken from it are marked creator_recipe. The card says vinaigrettes keep about 2 weeks in the fridge and creamy dressings 7-10 days. The video makes six dressings; each is its own component file. Servings (house rule 14, our estimate): the batch weighs about 336.5 g; at about 2 Tbsp (30 g) per salad that is 11 servings. Times are left empty: neither the video nor the card gives any (it is a few minutes of whisking or blending). Every amount is stated in grams in the video and matches the card, except the black pepper (10-12 cranks; 0.5 g is our estimate). Garlic is counted as 2 cloves. The mustard is Maille whole-grain ('the my brand' in the captions); grainy mustard is a proxy slug (yellow mustard record). He uses a cheap unaged balsamic.",
+  "ingredients": [
+    {
+      "group": "Vinaigrette",
+      "ingredient": "balsamic-vinegar",
+      "text": "60 g balsamic vinegar (inexpensive, unaged)",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 g of balsamic vinegar",
+      "t": 26.0
+    },
+    {
+      "group": "Vinaigrette",
+      "ingredient": "honey",
+      "text": "About 20 g honey (a 3-second squeeze)",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a 3 second squeezer of honey or about 20 g",
+      "t": 34.0
+    },
+    {
+      "group": "Vinaigrette",
+      "ingredient": "mustard-whole-grain",
+      "text": "20 g grainy mustard (Maille)",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of grainy mustard",
+      "t": 39.0
+    },
+    {
+      "group": "Vinaigrette",
+      "ingredient": "shallot",
+      "text": "20 g shallot, finely minced and rinsed",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of finely minced shallots",
+      "preparation": "finely minced, rinsed under cold water",
+      "t": 49.0
+    },
+    {
+      "group": "Vinaigrette",
+      "ingredient": "garlic",
+      "text": "2 garlic cloves, pressed",
+      "quantity": 2,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "two cloves of garlic",
+      "preparation": "pressed",
+      "t": 56.0
+    },
+    {
+      "group": "Vinaigrette",
+      "ingredient": "black-pepper",
+      "text": "10-12 cranks of fresh black pepper",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 10 to 12 cranks of fresh cracked black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "Video and card: 10-12 grinder cranks. About 0.5 g is our estimate.",
+      "t": 59.0
+    },
+    {
+      "group": "Vinaigrette",
+      "ingredient": "olive-oil",
+      "text": "210 g extra-virgin olive oil",
+      "quantity": 210,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "210 g of extra virgin olive oil",
+      "t": 65.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 25,
+      "text": "In a medium bowl, combine the balsamic, honey, grainy mustard, minced and rinsed shallot, pressed garlic and black pepper."
+    },
+    {
+      "t": 62,
+      "text": "Whisk while drizzling in the olive oil slowly until it emulsifies, then whisk hard a few more times so the mustard holds it together."
+    },
+    {
+      "t": 106,
+      "text": "Use it on tender greens such as arugula or spring mix."
+    }
+  ]
+}

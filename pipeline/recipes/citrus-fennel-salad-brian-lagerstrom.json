@@ -1,0 +1,164 @@
+{
+  "slug": "citrus-fennel-salad-brian-lagerstrom",
+  "market": "US",
+  "title": "Citrus and Shaved Fennel Salad with Pistachios",
+  "summary": "Supremed oranges and grapefruit topped with rinsed shaved red onion, shaved fennel and fronds and chopped roasted pistachios, dressed with olive oil, a splash of champagne vinegar and flaky salt.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/aMRw-v7tO7I.json"
+  },
+  "cuisine": "Mediterranean",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Easy Mediterranean Recipes for Summer Hosting' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Third of the three dishes in the menu. Written recipe: https://brianlagerstrom.com/recipes/mediterranean-summer-menu (one page for the three-dish menu; it states no servings or times. The page now answers 404 to direct requests; we read it through the web fetch tool.) Servings: not stated; one platter for the party, counted as 6 servings (estimated, matching the other sides). Times: not stated; supreming eight citrus fruits is the long step. Oranges and grapefruits: whole fruit counts as stated (6 large oranges, 2 grapefruits). They are peeled and supremed, so the membranes and pith are left behind; USDA's whole peeled-fruit weights therefore overstate a little. Grapefruit color is not stated. Fennel: he shaves the bulb only until he nears the core and saves the rest, so we count half a bulb (our estimate). The fronds, 'a few tablespoons', are counted as 3 g (our estimate). Red onion: a quarter onion is stated; he shaves only 10-15 passes ('more than enough') and uses 'a few strong pinches', so the quarter may overstate it slightly. Pistachios: 3-4 Tbsp, chopped, roasted; we count the midpoint, 3 1/2 Tbsp. Olive oil: 'a generous squiggle' with no amount (card: 'olive oil, for dressing'). It is the salad's dressing, so we count an estimated 2 Tbsp (house rule 24). Vinegar: about 2 tsp of champagne vinegar in the video (the card says 1-2 Tbsp; the transcript wins); champagne vinegar is a white wine vinegar, so we use that row. Lemon juice is his alternative (not counted). Flaky salt: 'an aggressive hit', counted as 1.5 g (our estimate, house rule 4).",
+  "ingredients": [
+    {
+      "group": "Citrus",
+      "ingredient": "orange",
+      "text": "6 large oranges, peeled and supremed",
+      "quantity": 6,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "six large oranges",
+      "preparation": "peel and pith removed, cut into supremes",
+      "t": 427.12
+    },
+    {
+      "group": "Citrus",
+      "ingredient": "grapefruit",
+      "text": "2 grapefruits, peeled and supremed",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "two grapefruits",
+      "preparation": "peel and pith removed, cut into supremes",
+      "t": 427.12
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "fennel-bulb",
+      "text": "1 fennel bulb, shaved thin on a mandoline (about half used)",
+      "quantity": "1/2",
+      "unit": "whole",
+      "basis": "estimated",
+      "evidence": "one fennel bulb",
+      "preparation": "shaved thin, stopping before the core",
+      "amount_source": "our_estimate",
+      "amount_note": "1 bulb stated, but he stops shaving before the core and saves the rest of the bulb; half a bulb is our estimate.",
+      "t": 427.12
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "fennel-bulb",
+      "text": "A few tablespoons of fennel fronds",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "pick off a few tablespoons of the thin wispy stuff",
+      "amount_source": "our_estimate",
+      "amount_note": "'A few tablespoons' of the wispy fronds; about 3 g is our estimate.",
+      "t": 502.44
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "onion-red",
+      "text": "1/4 red onion, shaved thin and rinsed",
+      "quantity": "1/4",
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "quarter of a red onion",
+      "preparation": "shaved thin on a mandoline, rinsed",
+      "t": 429.319
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "pistachios-roasted",
+      "text": "3-4 Tbsp chopped roasted pistachios",
+      "quantity": "3 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "3 to 4 tablespoons of chopped roasted pistachios",
+      "preparation": "chopped",
+      "amount_note": "Range stated (3-4 Tbsp); midpoint counted.",
+      "t": 544.279
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "olive-oil",
+      "text": "A generous drizzle of fresh, bright extra-virgin olive oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "generous squiggle of bright bitter fresh tasting olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a generous squiggle') or on the card ('olive oil, for dressing'). It is the dressing, so we count 2 Tbsp for the platter (our estimate, house rule 24).",
+      "t": 549.56
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "white-wine-vinegar",
+      "text": "About 2 tsp champagne vinegar (or lemon juice)",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "champagne vinegar or a lemon and drizzle on about 2 tspoons",
+      "amount_note": "Video: about 2 tsp; card: 1-2 Tbsp. The transcript wins. Champagne vinegar is entered as white wine vinegar (proxy).",
+      "t": 554.16
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "salt",
+      "text": "An aggressive hit of flaky salt",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "aggressive hit of flaky salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('an aggressive hit'; card: flaky salt). 1.5 g is our estimate (house rule 4).",
+      "t": 563.48
+    }
+  ],
+  "steps": [
+    {
+      "t": 431,
+      "text": "Cut the top and bottom off each orange, stand it up and cut away the peel and pith from top to bottom, turning as you go."
+    },
+    {
+      "t": 450,
+      "text": "Cut along both sides of each segment's membrane to free clean supremes; repeat with all the oranges and then the grapefruits."
+    },
+    {
+      "t": 486,
+      "text": "Trim the fennel, saving the fronds, and shave the bulb thinly on a mandoline, stopping before the core. Pick a few tablespoons of the fine fronds."
+    },
+    {
+      "t": 511,
+      "text": "Shave a quarter red onion thinly, 10-15 passes, and rinse it briefly."
+    },
+    {
+      "t": 526,
+      "text": "Lay the drained citrus on a platter and top with a few pinches of onion, the shaved fennel, the fronds and the chopped pistachios."
+    },
+    {
+      "t": 549,
+      "text": "Dress with a generous drizzle of olive oil, about 2 teaspoons of champagne vinegar or lemon juice, and plenty of flaky salt."
+    }
+  ]
+}

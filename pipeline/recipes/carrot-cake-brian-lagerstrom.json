@@ -1,0 +1,335 @@
+{
+  "slug": "carrot-cake-brian-lagerstrom",
+  "market": "US",
+  "title": "Two-Layer Carrot Cake with Tangy Cream Cheese Frosting",
+  "summary": "A soft, lightly spiced two-layer carrot cake made moist with applesauce and finely chopped carrots, trimmed into clean layers and covered in a tangy cream cheese frosting with toasted pecans pressed around the sides.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/w5aT8VfO7z4.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 60,
+  "cook_minutes": 65,
+  "times_basis": "estimated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Very Good Carrot Cake Recipe' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/carrot-cake/ (12 slices; prep 3 hours 20 minutes, cook 1 hour; two 9-inch springform pans). Servings: 12 slices, from the card. Times: the card's 3 h 20 min prep is mostly waiting; we give about 60 minutes hands-on (shredding, mixing, making the frosting, trimming and frosting; our estimate) and 65 minutes of baking (the video's 60-70 minutes). Not in the times: tempering the butter and cream cheese, about 1 hour cooling, 30 minutes to 2 hours in the freezer, 15-20 more minutes after trimming, and 25 minutes to set the crumb coat. Every cake and frosting amount is stated in the video in grams and matches the card, except the frosting's cream cheese and butter, which he names as 'three blocks' and 'two sticks'; we use the card's 675 g and 230 g. Salt is kosher per the card; the oil is vegetable (olive is his alternative); the applesauce is unsweetened per the card. Trimming: he slices off the tops, bottoms and outer edges of both layers and eats the scraps; all batter is counted (house rule 15), so a slice's share includes the trimmings. Pecans: 8 oz toasted and chopped, pressed onto the sides; a garnish with an amount, counted in full (house rule 8). Pan spray is not counted. The 9x13 sheet-cake version he mentions uses a smaller batch whose amounts are only in the YouTube description (not on the card or in the transcript), so it is not written up.",
+  "ingredients": [
+    {
+      "group": "Cake",
+      "ingredient": "carrot",
+      "text": "675 g (1 1/2 lb) peeled carrots, finely shredded",
+      "quantity": 675,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "675 G of peeled carrots",
+      "preparation": "peeled, shredded in a food processor, then chopped finer with a knife",
+      "t": 21.84
+    },
+    {
+      "group": "Cake",
+      "ingredient": "flour-all-purpose",
+      "text": "550 g all-purpose flour",
+      "quantity": 550,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "550 g of all-purpose flour",
+      "t": 76.439
+    },
+    {
+      "group": "Cake",
+      "ingredient": "baking-powder",
+      "text": "20 g baking powder",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of baking powder",
+      "t": 78.2
+    },
+    {
+      "group": "Cake",
+      "ingredient": "baking-soda",
+      "text": "10 g baking soda",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of baking soda",
+      "t": 80.4
+    },
+    {
+      "group": "Cake",
+      "ingredient": "kosher-salt",
+      "text": "20 g kosher salt",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of salt",
+      "amount_note": "Amount from the video; the card specifies kosher salt.",
+      "t": 80.4
+    },
+    {
+      "group": "Cake",
+      "ingredient": "cinnamon",
+      "text": "8 g ground cinnamon",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 G of cinnamon",
+      "t": 82.799
+    },
+    {
+      "group": "Cake",
+      "ingredient": "ginger-ground",
+      "text": "3 g ground ginger",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 G of ground ginger",
+      "t": 82.799
+    },
+    {
+      "group": "Cake",
+      "ingredient": "nutmeg",
+      "text": "3 g ground nutmeg",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 G of ground nutmeg",
+      "t": 85.119
+    },
+    {
+      "group": "Cake",
+      "ingredient": "sugar",
+      "text": "400 g white sugar",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 G of white sugar",
+      "t": 91.72
+    },
+    {
+      "group": "Cake",
+      "ingredient": "brown-sugar",
+      "text": "300 g brown sugar",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 G of brown sugar",
+      "t": 94.24
+    },
+    {
+      "group": "Cake",
+      "ingredient": "canola-oil",
+      "text": "350 g vegetable oil (or olive oil)",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 G of oil I'm using vegetable",
+      "amount_note": "He uses vegetable oil and says olive oil also works; the first-named (vegetable) is counted, with the canola record that stands in for neutral oil.",
+      "t": 94.24
+    },
+    {
+      "group": "Cake",
+      "ingredient": "vanilla-extract",
+      "text": "20 g vanilla extract",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of vanilla extract",
+      "t": 99.399
+    },
+    {
+      "group": "Cake",
+      "ingredient": "egg",
+      "text": "8 large eggs",
+      "quantity": 8,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "eight large eggs",
+      "t": 101.64
+    },
+    {
+      "group": "Cake",
+      "ingredient": "applesauce-unsweetened",
+      "text": "250 g unsweetened applesauce",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 g of applesauce",
+      "amount_note": "Amount from the video; the card specifies unsweetened applesauce.",
+      "t": 103.68
+    },
+    {
+      "group": "Pans",
+      "ingredient": "canola-oil",
+      "text": "Pan spray, for the springform pans",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "pan spray",
+      "in_nutrition": false,
+      "excluded_reason": "greasing the pans; amount not stated",
+      "t": 171.92
+    },
+    {
+      "group": "Cream cheese frosting",
+      "ingredient": "cream-cheese",
+      "text": "675 g (three 8-oz blocks) cream cheese, room temperature",
+      "quantity": 675,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three blocks of cream cheese",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/carrot-cake/",
+      "amount_note": "Video: 'three blocks of cream cheese' (standard 8-oz blocks); card frosting line: 675 g, which we use.",
+      "t": 18.68
+    },
+    {
+      "group": "Cream cheese frosting",
+      "ingredient": "butter-unsalted",
+      "text": "230 g (2 sticks) unsalted butter, room temperature",
+      "quantity": 230,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two sticks of butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/carrot-cake/",
+      "amount_note": "Video: 'two sticks of butter'; card frosting line: 230 g unsalted butter, which we use.",
+      "t": 16.72
+    },
+    {
+      "group": "Cream cheese frosting",
+      "ingredient": "vanilla-extract",
+      "text": "10 g vanilla extract",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of vanilla extract",
+      "t": 307.72
+    },
+    {
+      "group": "Cream cheese frosting",
+      "ingredient": "kosher-salt",
+      "text": "7 g kosher salt",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 G of salt",
+      "amount_note": "Amount from the video; the card specifies kosher salt.",
+      "t": 310.56
+    },
+    {
+      "group": "Cream cheese frosting",
+      "ingredient": "sour-cream",
+      "text": "50 g sour cream",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of ... sour cream",
+      "t": 310.56
+    },
+    {
+      "group": "Cream cheese frosting",
+      "ingredient": "powdered-sugar",
+      "text": "375 g powdered sugar",
+      "quantity": 375,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "375 G of powdered sugar",
+      "t": 331.919
+    },
+    {
+      "group": "Cream cheese frosting",
+      "ingredient": "cornstarch",
+      "text": "25 g cornstarch",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of cornstarch",
+      "t": 334.6
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "pecans",
+      "text": "8 oz toasted chopped pecans, pressed onto the sides",
+      "quantity": 8,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "8 oz of toasted chopped pecans",
+      "preparation": "toasted, chopped",
+      "amount_note": "Stated garnish amount, counted in full (house rule 8); he scrapes a few stray pecans off the bottom edge.",
+      "t": 622.519
+    }
+  ],
+  "steps": [
+    {
+      "t": 12,
+      "text": "Set the butter and cream cheese out to come to room temperature and heat the oven to 350°F."
+    },
+    {
+      "t": 28,
+      "text": "Shred the peeled carrots in a food processor (or on a box grater), then run a knife through them 5-6 times so they are almost ground."
+    },
+    {
+      "t": 72,
+      "text": "Whisk the flour, baking powder, baking soda, salt, cinnamon, ginger and nutmeg in a bowl."
+    },
+    {
+      "t": 89,
+      "text": "In a stand mixer with the paddle, mix the white and brown sugars, oil, vanilla, eggs and applesauce on low speed until combined, without whipping in air."
+    },
+    {
+      "t": 118,
+      "text": "Add the dry ingredients and mix on medium until there are no lumps, then fold in the carrots on low for about a minute and scrape down the bowl."
+    },
+    {
+      "t": 145,
+      "text": "Spray two 9-inch springform pans, line the bottoms with parchment rounds, spray again and set them on sheet trays. Divide the batter between them."
+    },
+    {
+      "t": 178,
+      "text": "Bake 60-70 minutes, until a cake tester comes out clean, then cool completely, about an hour."
+    },
+    {
+      "t": 297,
+      "text": "For the frosting, whip the butter, cream cheese, vanilla, salt and sour cream with the whisk 3-4 minutes, scraping halfway, until silky. Add the powdered sugar and cornstarch and mix 1 minute until completely smooth. Chill it in a piping bag or freezer bag."
+    },
+    {
+      "t": 376,
+      "text": "Cover the cooled cakes and freeze at least 30 minutes, ideally 2 hours, until firm."
+    },
+    {
+      "t": 407,
+      "text": "With a long knife, slice the domed tops and a thin layer off the bottoms flat, then trace around a plate just under 9 inches to cut away the outer crust, keeping the knife vertical. Freeze 15-20 minutes more."
+    },
+    {
+      "t": 498,
+      "text": "Anchor a cake board to a turntable with dabs of frosting, set down the first layer and pipe and spread an even 1/2-inch layer of frosting. Add the second layer and press down."
+    },
+    {
+      "t": 540,
+      "text": "Spread a very thin crumb coat over the whole cake and chill 25 minutes."
+    },
+    {
+      "t": 569,
+      "text": "Spread on the final layer of frosting, slightly more than 1/4 inch thick, using the turntable to smooth the sides."
+    },
+    {
+      "t": 617,
+      "text": "Press the toasted pecans onto the lower sides of the cake, scrape any excess off the bottom edge and move the cake to a serving plate."
+    }
+  ]
+}

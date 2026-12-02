@@ -1,0 +1,390 @@
+{
+  "slug": "shrimp-tacos-brian-lagerstrom",
+  "market": "US",
+  "title": "25-Minute Shrimp Tacos with Jalapeño Slaw and Spicy Mayo",
+  "summary": "Quick-thawed small shrimp tossed in taco spices and seared for two minutes, served in warm flour tortillas with a lime-honey jalapeño-cilantro slaw, a fast seasoned avocado mash and a garlicky sriracha mayo.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/ij4XIP1TUOA.json"
+  },
+  "cuisine": "Mexican",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 5,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Shrimp Tacos in Under 25 Minutes (Really!) | WEEKNIGHTING' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/shrimp-tacos/ (serves 2; prep 20 min, cook 5 min; 6 flour tortillas). Servings: 2 from the card, three tacos each; the video says the shrimp is enough for about six tacos and he makes his on flour tortillas while Lauren has hers on corn. Shrimp: the video thaws 1 1/2 lb from a 2 lb bag of frozen 51/60s; the card's 1350 g (about 3 lb) disagrees, and the transcript wins. Entered at frozen weight and assumed peeled and deveined, since he does not peel them; the frozen weight includes some ice glaze, so this slightly overstates the shrimp. The pan juices are discarded. Shrimp seasoning: the transcript gives about 1/2 tsp each of paprika, chili powder and cumin and about 1 tsp kosher salt, which win over the card's grams; onion and garlic powder have no amounts in the video, so the card's 2 g and 3 g are used. The card also lists 1 g chile flakes in the shrimp seasoning, which the video does not add; not counted. Oil: a 'good long squiggle' of olive oil for tossing (1 Tbsp) and 'a little bit more' in the pan (1 tsp) are our estimates; both stay with the shrimp (rule 24, judgment call). Slaw: cabbage and carrot use the card's weights (250 g, 125 g) because the video's loose volumes ('maybe three cups ish', 'a cup and a half') are unclear; honey uses the video's 1 Tbsp + 1 tsp, not the card's 75 g; lime is one whole lime (the card lists 2 limes for the whole recipe). Cilantro, a third of a bunch, is our estimate of 20 g. Salt pinches in the slaw and guac are counted at 1 g each (house rule 4). Guac: counted in full; nothing suggests leftovers. Onion powder is the video's 1/4-1/2 tsp (midpoint 3/8 tsp), not the card's 2 g. Spicy mayo: made as a batch that he says goes on other dishes too; he suggests about 1 1/2 tsp per taco (about 30% of the batch for six tacos) but then tops his taco generously, so we count 50% of each mayo line (house rule 10, judgment call). Tortillas: 6-inch flour tortillas; 6 x about 32 g is our conversion. Honey: agave is named as an alternative (not counted). The sponsor segment (Magic Spoon) is ignored.",
+  "ingredients": [
+    {
+      "group": "Shrimp",
+      "ingredient": "shrimp",
+      "text": "1 1/2 lb frozen 51/60 raw shrimp, thawed",
+      "quantity": "1 1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "a pound and a half of this 5160",
+      "amount_note": "Video: a pound and a half from a 2 lb bag (card: 1350 g; the transcript wins). Frozen weight, assumed peeled and deveined (no peeling in the video).",
+      "t": 45.54
+    },
+    {
+      "group": "Shrimp",
+      "ingredient": "olive-oil",
+      "text": "A good long squiggle of olive oil, for tossing",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a good long squiggle of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 1 Tbsp is our estimate; it coats the shrimp (rule 24).",
+      "t": 953.339
+    },
+    {
+      "group": "Shrimp",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of kosher salt, about 1 tsp",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a nice strong pinch of salt maybe a teaspoon",
+      "amount_note": "Video: 'maybe a teaspoon maybe a little bit more'; card: kosher salt, no amount.",
+      "t": 957.0
+    },
+    {
+      "group": "Shrimp",
+      "ingredient": "paprika",
+      "text": "About 1/2 tsp paprika",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "regular paprika maybe a half a teaspoon",
+      "amount_note": "Video: about 1/2 tsp (card: 2 g; the transcript wins).",
+      "t": 972.899
+    },
+    {
+      "group": "Shrimp",
+      "ingredient": "chili-powder",
+      "text": "About 1/2 tsp chili powder",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "we'll do the same for some chili powder",
+      "amount_note": "Video: 'the same' as the paprika, 1/2 tsp (card: 2 g).",
+      "t": 975.899
+    },
+    {
+      "group": "Shrimp",
+      "ingredient": "cumin",
+      "text": "About 1/2 tsp ground cumin",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "chili powder ... and some cumin",
+      "amount_note": "Video: 'the same' as the paprika, 1/2 tsp (card: 2 g).",
+      "t": 979.139
+    },
+    {
+      "group": "Shrimp",
+      "ingredient": "onion-powder",
+      "text": "2 g onion powder",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "onion powder garlic powder to round it all out",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shrimp-tacos/",
+      "amount_note": "No amount in the video; card: 4 g onion powder divided, 2 g for the shrimp seasoning.",
+      "t": 996.24
+    },
+    {
+      "group": "Shrimp",
+      "ingredient": "garlic-powder",
+      "text": "3 g garlic powder",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "onion powder garlic powder to round it all out",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shrimp-tacos/",
+      "amount_note": "No amount in the video; card: 3 g garlic powder.",
+      "t": 996.24
+    },
+    {
+      "group": "Shrimp",
+      "ingredient": "olive-oil",
+      "text": "A little more oil, for the pan",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "hit the pan with just a little bit more oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 1 tsp is our estimate; it stays with the shrimp.",
+      "t": 1018.92
+    },
+    {
+      "group": "Jalapeño-cilantro slaw",
+      "ingredient": "cabbage-green",
+      "text": "About 3 cups shredded green cabbage (1/4 head, 250 g)",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "maybe three cups ish of shredded cabbage",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shrimp-tacos/",
+      "amount_note": "Video: a quarter head, 'maybe three cups ish' shredded; card: 250 g cabbage, shredded. The card weight is used because the loose volume is unclear (USDA's 70 g per shredded cup would give 210 g).",
+      "preparation": "shredded on a mandoline",
+      "t": 141.3
+    },
+    {
+      "group": "Jalapeño-cilantro slaw",
+      "ingredient": "carrot",
+      "text": "1 large carrot, julienned (about 1 1/2 cups, 125 g)",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "grab a large carrot",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shrimp-tacos/",
+      "amount_note": "Video: one large carrot, about 1 1/2 cups julienned; card: 125 g carrot, shredded (1 medium). The card weight is used because the loose volume is unclear (USDA's 122 g per cup of strips would give 183 g).",
+      "preparation": "julienned with a julienne peeler",
+      "t": 150.599
+    },
+    {
+      "group": "Jalapeño-cilantro slaw",
+      "ingredient": "jalapeno",
+      "text": "1 fresh jalapeño, ribs removed, julienned",
+      "quantity": 1,
+      "unit": "pepper",
+      "basis": "stated",
+      "evidence": "one fresh jalapeno",
+      "preparation": "ribs removed, cut into thin strips",
+      "t": 230.58
+    },
+    {
+      "group": "Jalapeño-cilantro slaw",
+      "ingredient": "cilantro",
+      "text": "1/3 bunch fresh cilantro, roughly chopped",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "cilantro and just tearing off a third of a bunch",
+      "amount_source": "our_estimate",
+      "amount_note": "Video and card: a third of a bunch, no weight. 20 g is our estimate (a bunch is about 60 g).",
+      "preparation": "roughly chopped",
+      "t": 282.12
+    },
+    {
+      "group": "Jalapeño-cilantro slaw",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "strong pinch of salt don't be shy",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 1 g is our estimate (house rule 4).",
+      "t": 335.039
+    },
+    {
+      "group": "Jalapeño-cilantro slaw",
+      "ingredient": "honey",
+      "text": "1 Tbsp + 1 tsp honey (or agave)",
+      "quantity": 4,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "that's like a tablespoon and a teaspoon in total",
+      "amount_note": "Video: 1 Tbsp, then a little more, 'a tablespoon and a teaspoon in total' (card: 75 g; the transcript wins).",
+      "t": 393.06
+    },
+    {
+      "group": "Jalapeño-cilantro slaw",
+      "ingredient": "lime-juice",
+      "text": "Juice of 1 whole lime",
+      "quantity": 1,
+      "unit": "lime",
+      "basis": "stated",
+      "evidence": "got one whole lime",
+      "t": 355.32
+    },
+    {
+      "group": "Weekday guac",
+      "ingredient": "avocado",
+      "text": "2 ripe avocados",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "two ripe avocados",
+      "t": 434.58
+    },
+    {
+      "group": "Weekday guac",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "so strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 1 g is our estimate (house rule 4).",
+      "t": 489.979
+    },
+    {
+      "group": "Weekday guac",
+      "ingredient": "lime-juice",
+      "text": "About 1 Tbsp lime juice (from 1/2 lime)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "it's probably like a tablespoon of lime juice",
+      "t": 506.94
+    },
+    {
+      "group": "Weekday guac",
+      "ingredient": "garlic",
+      "text": "1 large garlic clove, pressed",
+      "quantity": 1,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "one large garlic clove",
+      "preparation": "pressed",
+      "t": 513.779
+    },
+    {
+      "group": "Weekday guac",
+      "ingredient": "onion-powder",
+      "text": "1/4-1/2 tsp onion powder",
+      "quantity": "3/8",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "onion powder maybe like a half a teaspoon or a quarter of a teaspoon",
+      "amount_note": "Video: 'maybe like a half a teaspoon or a quarter of a teaspoon'; midpoint 3/8 tsp (card: 2 g; the transcript wins).",
+      "t": 554.64
+    },
+    {
+      "group": "Weekday guac",
+      "ingredient": "chili-flakes",
+      "text": "A pinch of chile flakes",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "a little bit of chili flake",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shrimp-tacos/",
+      "amount_note": "Video: 'a little bit'; card: pinch of chile flake.",
+      "t": 565.14
+    },
+    {
+      "group": "Spicy garlic mayo",
+      "ingredient": "mayonnaise",
+      "text": "About 1/2 cup (110 g) mayonnaise (Duke's)",
+      "quantity": 55,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about a half a cup maybe slightly more",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: about 1/2 cup, maybe slightly more; card: 110 g. 110 x 50% = 55 g. Spicy mayo is a batch: he says a teaspoon and a half per taco is enough and that it goes well on other dishes, but then tops his taco generously; no share is fixed, so 50% of the batch is counted (house rule 10).",
+      "t": 755.7
+    },
+    {
+      "group": "Spicy garlic mayo",
+      "ingredient": "sriracha",
+      "text": "About 1 1/2 Tbsp sriracha",
+      "quantity": "3/4",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "let's call it a tablespoon and a half",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 1 1/2 Tbsp (card: 25 g). x 50% = 3/4 Tbsp. Spicy mayo is a batch: he says a teaspoon and a half per taco is enough and that it goes well on other dishes, but then tops his taco generously; no share is fixed, so 50% of the batch is counted (house rule 10).",
+      "t": 765.48
+    },
+    {
+      "group": "Spicy garlic mayo",
+      "ingredient": "lime-juice",
+      "text": "About 2 tsp lime juice",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "maybe two teaspoons",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: about 2 tsp. x 50% = 1 tsp. Spicy mayo is a batch: he says a teaspoon and a half per taco is enough and that it goes well on other dishes, but then tops his taco generously; no share is fixed, so 50% of the batch is counted (house rule 10).",
+      "t": 781.26
+    },
+    {
+      "group": "Spicy garlic mayo",
+      "ingredient": "garlic",
+      "text": "1 garlic clove, pressed",
+      "quantity": "1/2",
+      "unit": "clove",
+      "basis": "estimated",
+      "evidence": "pre-peeled garlic clove",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: one clove. x 50% = 1/2 clove. Spicy mayo is a batch: he says a teaspoon and a half per taco is enough and that it goes well on other dishes, but then tops his taco generously; no share is fixed, so 50% of the batch is counted (house rule 10).",
+      "preparation": "pressed",
+      "t": 784.38
+    },
+    {
+      "group": "To serve",
+      "ingredient": "flour-tortilla",
+      "text": "6 small (6-inch) flour tortillas, warmed",
+      "quantity": 192,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "basic six inch flour tortilla",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shrimp-tacos/",
+      "amount_note": "Card: 6 flour tortillas (the video: enough shrimp for about six tacos). 6 x about 32 g per 6-inch tortilla = 192 g is our conversion; the ingredient's default tortilla (49 g) is a 7-8 inch one.",
+      "t": 892.32
+    }
+  ],
+  "steps": [
+    {
+      "t": 16,
+      "text": "Thaw about 1 1/2 lb of frozen 51/60 shrimp in a colander or salad spinner basket under cold running water, about 5 minutes, then let them drain well."
+    },
+    {
+      "t": 71,
+      "text": "For the slaw, shred a quarter head of cabbage on a mandoline, julienne a large carrot with a julienne peeler, cut a jalapeño into thin strips without the ribs, and roughly chop a third of a bunch of cilantro. Combine them in a bowl."
+    },
+    {
+      "t": 329,
+      "text": "Season the slaw with a strong pinch of salt, about a tablespoon of honey and the juice of a whole lime. Toss with tongs, taste, and add a little more honey if it is too sour."
+    },
+    {
+      "t": 432,
+      "text": "For the quick guac, mash two ripe avocados with a strong pinch of salt, about a tablespoon of lime juice, a pressed garlic clove, a little onion powder and a pinch of chili flakes."
+    },
+    {
+      "t": 704,
+      "text": "For the spicy mayo, stir about 1/2 cup of mayonnaise with about 1 1/2 tablespoons of sriracha, about 2 teaspoons of lime juice and a pressed garlic clove."
+    },
+    {
+      "t": 875,
+      "text": "Warm the flour tortillas in a dry nonstick pan and keep them in a tortilla warmer or wrapped in a towel."
+    },
+    {
+      "t": 930,
+      "text": "Toss the shrimp with olive oil, salt, paprika, chili powder, cumin, onion powder and garlic powder."
+    },
+    {
+      "t": 1014,
+      "text": "Heat the same pan over medium heat, add a little more oil and spread the shrimp in one layer. Cook about a minute, toss, then 30-40 seconds more, just until the edges turn opaque, about 2 minutes in all. Lift them out at once and leave the juices behind."
+    },
+    {
+      "t": 1196,
+      "text": "Build each taco: a warm tortilla, a heaping spoonful of guac, eight or nine shrimp, a pile of slaw and a squeeze of spicy mayo."
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "slug": "dan-dan-noodles-brian-lagerstrom",
+  "market": "US",
+  "title": "Weeknight Dan Dan-Style Pork Noodles",
+  "summary": "Thick spaghetti tossed in a skillet with crumbled ground pork, broccolini and chili crisp in a hoisin, tahini, soy and five-spice sauce, finished with scallions, peanuts and sesame seeds.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/qANt7-pM_IM.json"
+  },
+  "cuisine": "Chinese-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '25 Minute Spicy Noodle Stir Fry | Weeknighting' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/dan-dan-noodles/ ('Weeknighting: Dan Dan Noodles'; serves 2; prep 10 min, cook 15 min; he advises against multiplying it). He calls it a loose weeknight take on Hong Kong-style dan dan noodles, not an authentic version. Servings: the video says it makes 'four medium-sized portions or two absolutely massive' ones; we use 4 (the video's first figure); the card says 2. Not a duplicate of chili-crisp-peanut-noodles-brian-lagerstrom (written recipe /recipes/chili-crisp-noodles, ground beef): he mentions that earlier dish as similar, but this is a separate written recipe with ground pork, a hoisin-tahini-five-spice sauce and spaghetti. Every amount is stated in grams in the video. Where the video and card differ, the video wins: ground pork 12 oz (card 350 g), broccolini 200 g (card 190 g). Neutral oil for the pan: 'a little squiggle', no amount in the video or on the card; excluded (house rule 24). Salt: a small pinch with the broccolini, counted as 0.5 g kosher salt (our estimate, house rule 4). The card also salts the pasta water and tosses the drained noodles in oil; neither appears in the video (he moves the noodles straight into the pan with some cooking water), so neither is included. Garnishes (scallions, chopped peanuts with the dust sifted out, sesame seeds) have no amount in the video or on the card, so they are excluded (house rule 8); the peanuts are a 'big dose' and would add calories if counted. Chili crisp: he uses Fly By Jing (Lao Gan Ma also fine; sambal at half the amount). He uses tahini in place of Chinese sesame paste (peanut butter also works) and suggests ground chicken thigh or ground beef in place of pork; none of these alternatives is counted.",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "chicken-broth",
+      "text": "125 g chicken stock",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 g of chicken stock",
+      "t": 60.519
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "hoisin-sauce",
+      "text": "40 g hoisin sauce",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 g of hoisin",
+      "t": 68.439
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sugar",
+      "text": "10 g sugar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of sugar",
+      "t": 71.2
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tahini",
+      "text": "30 g tahini",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of tahini sauce",
+      "t": 74.92
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "mirin",
+      "text": "40 g mirin",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 g of mirin",
+      "t": 95.119
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "soy-sauce",
+      "text": "40 g soy sauce",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 g of soy sauce",
+      "t": 97.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sesame-oil",
+      "text": "5 g toasted sesame oil",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of sesame oil",
+      "t": 97.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "five-spice",
+      "text": "2 g Chinese five-spice powder",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 2 g of chinese five spice",
+      "t": 104.68
+    },
+    {
+      "group": "Stir fry",
+      "ingredient": "canola-oil",
+      "text": "A little neutral high-smoke-point oil, for the pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little squiggle of high smoke point neutral oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 340.16
+    },
+    {
+      "group": "Stir fry",
+      "ingredient": "pork-ground",
+      "text": "12 oz ground pork",
+      "quantity": 12,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "12 oz of ground pork",
+      "amount_note": "Video 12 oz (340 g); the card says 350 g. The transcript wins.",
+      "t": 408.599
+    },
+    {
+      "group": "Stir fry",
+      "ingredient": "broccolini",
+      "text": "200 g broccolini (1 bunch), stems cut into thin coins, florets halved",
+      "quantity": 200,
+      "unit": "g",
+      "preparation": "woody ends trimmed, stems sliced under 1/4 inch, florets halved",
+      "basis": "stated",
+      "evidence": "in total i need 200 g of broccolini",
+      "amount_note": "Video 200 g; the card says 190 g. The transcript wins.",
+      "t": 221.4
+    },
+    {
+      "group": "Stir fry",
+      "ingredient": "kosher-salt",
+      "text": "A small pinch of salt, with the broccolini",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a small pinch') or on the card ('a pinch'). 0.5 g kosher salt is our estimate (house rule 4).",
+      "evidence": "give it a small pinch of salt too",
+      "t": 546.8
+    },
+    {
+      "group": "Stir fry",
+      "ingredient": "chili-crisp",
+      "text": "125 g chili crisp (Fly By Jing or Lao Gan Ma)",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 g of chili crisp",
+      "t": 587.839
+    },
+    {
+      "group": "Stir fry",
+      "ingredient": "pasta-dry",
+      "text": "200 g dried thick spaghetti",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of thick spaghetti",
+      "t": 475.039
+    },
+    {
+      "group": "To finish",
+      "ingredient": "green-onion",
+      "text": "Scallions, thinly sliced, raw",
+      "quantity": null,
+      "unit": null,
+      "preparation": "thinly sliced",
+      "basis": "to_taste",
+      "evidence": "a strong pinch of those raw scallions",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 742.92
+    },
+    {
+      "group": "To finish",
+      "ingredient": "peanuts-roasted",
+      "text": "Toasted peanuts, chopped, fine dust sifted out",
+      "quantity": null,
+      "unit": null,
+      "preparation": "chopped, sifted",
+      "basis": "to_taste",
+      "evidence": "another big dose of those chopped peanuts",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 748.639
+    },
+    {
+      "group": "To finish",
+      "ingredient": "sesame-seeds",
+      "text": "Sesame seeds",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "put some sesame seeds right on top",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 753.6
+    }
+  ],
+  "steps": [
+    {
+      "t": 21,
+      "text": "Bring a 4-quart saucepan of water to a boil for the noodles."
+    },
+    {
+      "t": 58,
+      "text": "In a container, stir together the chicken stock, hoisin, sugar, tahini, mirin, soy sauce, sesame oil and five-spice. The tahini does not need to dissolve completely."
+    },
+    {
+      "t": 176,
+      "text": "Trim the woody ends of the broccolini, slice the stems into coins just under 1/4 inch thick and halve the florets."
+    },
+    {
+      "t": 246,
+      "text": "Slice the scallions very thinly. Chop the toasted peanuts and shake them in a fine sieve to remove the powdery dust."
+    },
+    {
+      "t": 334,
+      "text": "Heat a 12-inch nonstick pan over medium-high for a minute or two and add a little neutral oil."
+    },
+    {
+      "t": 409,
+      "text": "Add the pork and mash it into fine crumbles while it is still half raw; it takes about 3 minutes to get it mostly cooked."
+    },
+    {
+      "t": 473,
+      "text": "Drop the spaghetti into the boiling water."
+    },
+    {
+      "t": 533,
+      "text": "Add the broccolini and a small pinch of salt to the pork and cook about 3 minutes over medium-high until it softens, tearing up any big florets."
+    },
+    {
+      "t": 567,
+      "text": "Stir in the chili crisp and let it sizzle with the pork, then turn the heat to low and hold while the pasta finishes."
+    },
+    {
+      "t": 610,
+      "text": "About 30 seconds before the pasta is done, pour in the sauce and bring it to a simmer over medium-high."
+    },
+    {
+      "t": 624,
+      "text": "When the noodles are just past al dente, move them straight into the pan with some cooking water clinging to them, then toss for a minute or two until the sauce turns creamy and coats everything. It will thicken as it sits."
+    },
+    {
+      "t": 728,
+      "text": "Divide into four bowls and top with the scallions, chopped peanuts and sesame seeds."
+    }
+  ]
+}

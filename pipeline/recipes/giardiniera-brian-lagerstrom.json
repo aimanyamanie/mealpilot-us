@@ -1,0 +1,178 @@
+{
+  "slug": "giardiniera-brian-lagerstrom",
+  "market": "US",
+  "title": "Spicy Oil-Packed Giardiniera",
+  "summary": "Chicago-style hot giardiniera: small-diced cauliflower, celery, carrot, bell pepper, onion, serranos and garlic, quick-pickled in a hot vinegar brine, drained and covered in canola and olive oil.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/yOFWzmtzpXM.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 24,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Easiest Italian Beef Sandwich Ever' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/crockpot-italian-beef/ (the Italian beef card, which includes the giardiniera; no separate servings or times). Made as the condiment for the Slow-Cooker Chicago Italian Beef Sandwich (italian-beef-sandwich-brian-lagerstrom). Servings: about 840 g of vegetables plus 500 g of oil make roughly 6 cups; 24 servings of 1/4 cup (his amount per sandwich) is our estimate (house rule 14). Times are left null: the video and card give none for the hands-on work; the vegetables cool in the brine about an hour and then marinate overnight (card: at least 8 hours). He says the oil keeps it for months in the fridge. The pickling brine (600 g vinegar, 400 g water, 30 g salt) is drained off and excluded, so the salt the vegetables absorb is not counted. The oil is part of the condiment and is counted in full. Garlic: 5-6 cloves, midpoint 5.5. Serranos (jalapeños for milder, poblanos for mild, per the video) are entered as fresh green chili.",
+  "ingredients": [
+    {
+      "group": "Giardiniera",
+      "ingredient": "cauliflower",
+      "text": "150 g cauliflower, torn into small florets",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "cored, torn into small florets",
+      "basis": "stated",
+      "evidence": "150 g each of collie carrot celery onion and bell pepper",
+      "t": 211.68
+    },
+    {
+      "group": "Giardiniera",
+      "ingredient": "carrot",
+      "text": "150 g carrots (2 medium), small diced",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "small diced",
+      "basis": "stated",
+      "evidence": "150 g each of collie carrot celery onion and bell pepper",
+      "t": 211.68
+    },
+    {
+      "group": "Giardiniera",
+      "ingredient": "celery",
+      "text": "150 g celery (4 stalks), small diced",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "small diced",
+      "basis": "stated",
+      "evidence": "150 g each of collie carrot celery onion and bell pepper",
+      "t": 211.68
+    },
+    {
+      "group": "Giardiniera",
+      "ingredient": "bell-pepper-green",
+      "text": "150 g green bell pepper (1 large), small diced",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "small diced",
+      "basis": "stated",
+      "evidence": "150 g each of collie carrot celery onion and bell pepper",
+      "t": 211.68
+    },
+    {
+      "group": "Giardiniera",
+      "ingredient": "onion",
+      "text": "150 g white onion (1 small), small diced",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "small diced",
+      "basis": "stated",
+      "evidence": "150 g each of collie carrot celery onion and bell pepper",
+      "t": 211.68
+    },
+    {
+      "group": "Giardiniera",
+      "ingredient": "green-chili",
+      "text": "75 g serrano chilies (4-5), thinly sliced",
+      "quantity": 75,
+      "unit": "g",
+      "preparation": "thinly sliced",
+      "basis": "stated",
+      "evidence": "75 g of sliced sanos",
+      "t": 227.48
+    },
+    {
+      "group": "Giardiniera",
+      "ingredient": "garlic",
+      "text": "5-6 garlic cloves, pressed",
+      "quantity": 5.5,
+      "unit": "clove",
+      "preparation": "pressed",
+      "basis": "stated",
+      "evidence": "five to six cloves of garlic",
+      "amount_note": "Video and card: 5-6 cloves; midpoint 5.5.",
+      "t": 230.56
+    },
+    {
+      "group": "Giardiniera",
+      "ingredient": "white-vinegar",
+      "text": "600 g white distilled vinegar, for the brine",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "600 g of white distilled vinegar 400 g of water and 30 g of salt",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, drained off",
+      "t": 236.36
+    },
+    {
+      "group": "Giardiniera",
+      "ingredient": "water",
+      "text": "400 g water, for the brine",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "600 g of white distilled vinegar 400 g of water and 30 g of salt",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, drained off",
+      "t": 236.36
+    },
+    {
+      "group": "Giardiniera",
+      "ingredient": "kosher-salt",
+      "text": "30 g kosher salt, for the brine",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "600 g of white distilled vinegar 400 g of water and 30 g of salt",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, drained off",
+      "t": 236.36
+    },
+    {
+      "group": "Giardiniera",
+      "ingredient": "canola-oil",
+      "text": "300 g canola oil, to cover the drained vegetables",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of canola oil and 200 g of olive",
+      "t": 256.72
+    },
+    {
+      "group": "Giardiniera",
+      "ingredient": "olive-oil",
+      "text": "200 g olive oil, to cover the drained vegetables",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of canola oil and 200 g of olive",
+      "t": 256.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 178,
+      "text": "Core the cauliflower and tear it into small florets. Small-dice the celery, carrots, green bell pepper and white onion (150 g each). Thinly slice the serranos (75 g) and press in the garlic; toss together."
+    },
+    {
+      "t": 236,
+      "text": "Bring the vinegar, water and salt to a rapid boil, add the vegetables, cover and take off the heat. Let cool in the brine about an hour."
+    },
+    {
+      "t": 249,
+      "text": "Refrigerate overnight, then drain off the brine and cover the vegetables with the canola and olive oils."
+    }
+  ]
+}

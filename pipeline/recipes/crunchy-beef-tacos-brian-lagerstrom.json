@@ -1,0 +1,443 @@
+{
+  "slug": "crunchy-beef-tacos-brian-lagerstrom",
+  "market": "US",
+  "title": "Crunchy Ground Beef Tacos with Fried Shells",
+  "summary": "Taco-night hard-shell tacos: finely crumbled 90/10 beef simmered with homemade chili spices, stock and tomato sauce until saucy, packed into corn tortillas fried crisp at home, then topped with pepper jack and cheddar, a guajillo taco sauce and shredded romaine.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/vXFme2T8Ot4.json"
+  },
+  "cuisine": "Tex-Mex",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "estimated",
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'EPIC Taco Night That’s 100x Better than Taco Bell!' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/crunchy-tacos/ (yield 12 tacos from 12-16 corn tortillas; prep 30 min, cook 1 hour). Servings: 6 of 2 tacos each, our estimate: the card makes 12 tacos and in the video the meat is for '12 to 16 tacos' and the sauce for '6-8 people'. The taco sauce is also written up on its own as taco-sauce-brian-lagerstrom. Beef: the video says 2 lb of 90/10; the card says 1 kg; the transcript wins (2 lb, 907 g). Olive oil: 'maybe 3 tablespoons' in the video (card 45 mL, the same). Onions: 'two small white onions' in the video, 125 g on the card; we use the video's count. Salt for the meat: three pinches, which he totals at 'about 5 to 7 g'; we use the midpoint, 6 g. The store-bought alternative (two packets of taco seasoning instead of the spices) is not counted. Taco sauce (house rule 10): the full recipe makes about 890 g of ingredients (roughly 3 3/4-4 cups once blended); he says he serves 'about a cup's worth for 6-8 people' and freezes the rest, so we count 25% of each sauce ingredient (1 cup of about 4); the full batch amounts are in each line's text. The guajillo soaking water is discarded and not counted. Shells: 12 corn tortillas (card yield 12 tacos), entered as 12 x 26 g = 312 g, our estimate for 6-inch tortillas (lead: please confirm against the USDA portion). They are deep-fried in about 3 quarts of neutral oil at 325°F; the pot of oil is excluded and absorbed oil is counted at 10% of the raw tortilla weight (house rule 2). The shallow-pan alternative (about 1 inch of oil in a 10-inch pan) is the same oil and is not counted separately. Cheese and lettuce: all of the stated 8 oz pepper jack, 8 oz sharp cheddar and two heads of romaine are prepped for these tacos, so we count them in full (a judgment call; some lettuce may go unused). Fresh tomato is added 'a little' per taco with no amount; excluded as a garnish with no amount (rule 24 judgment call). The card's optional sour cream and raw onion are not used in the video and not listed.",
+  "ingredients": [
+    {
+      "group": "Taco meat",
+      "ingredient": "olive-oil",
+      "text": "About 3 Tbsp olive oil",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "generous squiggle of olive oil maybe 3 tablespoons",
+      "t": 19.08
+    },
+    {
+      "group": "Taco meat",
+      "ingredient": "beef-ground-90",
+      "text": "2 lb 90/10 ground beef",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "2 lbs of 910 ground beef",
+      "amount_note": "Video: 2 lb; card: 1 kg. The transcript wins.",
+      "t": 21.0
+    },
+    {
+      "group": "Taco meat",
+      "ingredient": "kosher-salt",
+      "text": "Salt, about 5-7 g in total, in three pinches",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "in total I think I'm at about 5 to",
+      "amount_note": "Video: a strong pinch with the beef, a strong pinch with the aromatics and a small pinch with the liquids, 'in total ... about 5 to 7 g'; midpoint 6 g. Kosher salt per the card.",
+      "t": 210.76
+    },
+    {
+      "group": "Taco meat",
+      "ingredient": "onion",
+      "text": "2 small white onions, small diced",
+      "quantity": 2,
+      "unit": "small",
+      "preparation": "small diced",
+      "basis": "stated",
+      "evidence": "two small white onions",
+      "amount_note": "Video: two small white onions; card: 125 g. We use the video's count.",
+      "t": 49.32
+    },
+    {
+      "group": "Taco meat",
+      "ingredient": "garlic",
+      "text": "25 g garlic (about 5 large cloves), minced",
+      "quantity": 25,
+      "unit": "g",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "25 G or about five large cloves of garlic",
+      "t": 56.96
+    },
+    {
+      "group": "Taco meat",
+      "ingredient": "chili-powder",
+      "text": "40 g chili powder",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 G of chili powder",
+      "t": 72.479
+    },
+    {
+      "group": "Taco meat",
+      "ingredient": "paprika",
+      "text": "10 g paprika",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of paprika",
+      "t": 75.08
+    },
+    {
+      "group": "Taco meat",
+      "ingredient": "cumin",
+      "text": "10 g ground cumin",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G ground cumin",
+      "t": 75.08
+    },
+    {
+      "group": "Taco meat",
+      "ingredient": "chili-flakes",
+      "text": "2 g chili flakes",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 G of chili flakes",
+      "t": 77.64
+    },
+    {
+      "group": "Taco meat",
+      "ingredient": "oregano-dried",
+      "text": "2 g dried oregano",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 G of dried oregano",
+      "t": 77.64
+    },
+    {
+      "group": "Taco meat",
+      "ingredient": "taco-seasoning",
+      "text": "Or, instead of the spices: 2 packets store-bought taco seasoning",
+      "quantity": 2,
+      "unit": "package",
+      "basis": "stated",
+      "evidence": "store-bought taco seasoning can work for this just use two packets",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 83.68
+    },
+    {
+      "group": "Taco meat",
+      "ingredient": "chicken-broth",
+      "text": "500 g chicken stock",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "500 G of chicken stock",
+      "t": 106.479
+    },
+    {
+      "group": "Taco meat",
+      "ingredient": "tomato-sauce",
+      "text": "200 g tomato sauce",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of tomato sauce",
+      "t": 106.479
+    },
+    {
+      "group": "Taco meat",
+      "ingredient": "brown-sugar",
+      "text": "20 g brown sugar",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of brown sugar",
+      "t": 108.88
+    },
+    {
+      "group": "Taco meat",
+      "ingredient": "apple-cider-vinegar",
+      "text": "30 g apple cider vinegar",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of apple cider vinegar",
+      "t": 108.88
+    },
+    {
+      "group": "Taco sauce (1/4 of the batch)",
+      "ingredient": "tomato-sauce",
+      "text": "400 g tomato sauce (full batch)",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "400 G of tomato sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "400 g x 25% = 100 g; he serves about 1 cup of the roughly 4-cup batch per taco night (house rule 10).",
+      "t": 138.76
+    },
+    {
+      "group": "Taco sauce (1/4 of the batch)",
+      "ingredient": "dried-chili",
+      "text": "4 dried guajillo chiles (about 25 g), stemmed, seeded and soaked (full batch)",
+      "quantity": 6.25,
+      "unit": "g",
+      "preparation": "stemmed, seeded, softened in hot water",
+      "basis": "estimated",
+      "evidence": "four softened guo chilies or about 25 G worth",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g dried x 25% = 6.25 g (house rule 10).",
+      "t": 138.76
+    },
+    {
+      "group": "Taco sauce (1/4 of the batch)",
+      "ingredient": "water",
+      "text": "300 g water (full batch)",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "300 G of water",
+      "amount_source": "our_estimate",
+      "amount_note": "300 g x 25% = 75 g (house rule 10).",
+      "t": 155.04
+    },
+    {
+      "group": "Taco sauce (1/4 of the batch)",
+      "ingredient": "sugar",
+      "text": "20 g sugar (full batch)",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 g of sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g x 25% = 5 g (house rule 10).",
+      "t": 157.48
+    },
+    {
+      "group": "Taco sauce (1/4 of the batch)",
+      "ingredient": "paprika",
+      "text": "10 g paprika (full batch)",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 G of paprika",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g x 25% = 2.5 g (house rule 10).",
+      "t": 157.48
+    },
+    {
+      "group": "Taco sauce (1/4 of the batch)",
+      "ingredient": "garlic-powder",
+      "text": "10 g garlic powder (full batch)",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 G of garlic powder",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g x 25% = 2.5 g (house rule 10).",
+      "t": 160.44
+    },
+    {
+      "group": "Taco sauce (1/4 of the batch)",
+      "ingredient": "cumin",
+      "text": "3 g ground cumin (full batch)",
+      "quantity": 0.75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "3 G of cumin",
+      "amount_source": "our_estimate",
+      "amount_note": "3 g x 25% = 0.75 g (house rule 10).",
+      "t": 160.44
+    },
+    {
+      "group": "Taco sauce (1/4 of the batch)",
+      "ingredient": "oregano-dried",
+      "text": "2 g dried oregano (full batch)",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 G of oregano",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g x 25% = 0.5 g (house rule 10).",
+      "t": 160.44
+    },
+    {
+      "group": "Taco sauce (1/4 of the batch)",
+      "ingredient": "onion-powder",
+      "text": "10 g onion powder (full batch)",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 G of onion powder",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g x 25% = 2.5 g (house rule 10).",
+      "t": 162.72
+    },
+    {
+      "group": "Taco sauce (1/4 of the batch)",
+      "ingredient": "kosher-salt",
+      "text": "10 g salt (full batch)",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 G of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g x 25% = 2.5 g (house rule 10). Kosher salt per the card.",
+      "t": 162.72
+    },
+    {
+      "group": "Taco sauce (1/4 of the batch)",
+      "ingredient": "apple-cider-vinegar",
+      "text": "100 g apple cider vinegar (full batch)",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "100 G of apple cider vinegar",
+      "amount_source": "our_estimate",
+      "amount_note": "100 g x 25% = 25 g (house rule 10).",
+      "t": 164.84
+    },
+    {
+      "group": "Shells",
+      "ingredient": "corn-tortilla",
+      "text": "12 corn tortillas (6-inch)",
+      "quantity": 312,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "12 to 16 tacos",
+      "amount_source": "our_estimate",
+      "amount_note": "Count from the card (12 tacos; video: meat for '12 to 16 tacos'). Our conversion: 12 x 26 g for a 6-inch corn tortilla = 312 g.",
+      "t": 219.439
+    },
+    {
+      "group": "Shells",
+      "ingredient": "canola-oil",
+      "text": "About 3 quarts neutral oil, for deep-frying",
+      "quantity": 3,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "neutral oil in total that'll be about 3 quarts",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 323.72
+    },
+    {
+      "group": "Shells",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 31.2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "neutral oil in total that'll be about 3 quarts",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule 2): 12 tortillas x 26 g = 312 g x 10% = 31.2 g.",
+      "t": 323.72
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "pepper-jack",
+      "text": "8 oz pepper jack, coarsely grated",
+      "quantity": 8,
+      "unit": "oz",
+      "preparation": "grated on the large holes",
+      "basis": "stated",
+      "evidence": "8 oz of pepper jack",
+      "t": 230.12
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "cheddar",
+      "text": "8 oz sharp cheddar, coarsely grated",
+      "quantity": 8,
+      "unit": "oz",
+      "preparation": "grated on the large holes",
+      "basis": "stated",
+      "evidence": "8 oz of generic sharp cheddar",
+      "t": 232.28
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "lettuce-romaine",
+      "text": "2 heads romaine, shredded very thin",
+      "quantity": 2,
+      "unit": "head",
+      "preparation": "very thinly shredded",
+      "basis": "stated",
+      "evidence": "two heads of Romain",
+      "t": 223.36
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "tomato",
+      "text": "A little diced fresh tomato",
+      "quantity": null,
+      "unit": null,
+      "preparation": "diced",
+      "basis": "to_taste",
+      "evidence": "a little fresh tomato",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 483.639
+    }
+  ],
+  "steps": [
+    {
+      "t": 17,
+      "text": "Heat the olive oil in a heavy pot, add the beef and a good pinch of salt, and brown it while mashing it into very fine crumbles until all the moisture has cooked off."
+    },
+    {
+      "t": 49,
+      "text": "Add the finely diced onions, the garlic and another pinch of salt; sweat 3-4 minutes until fragrant and the onion is half cooked."
+    },
+    {
+      "t": 70,
+      "text": "Stir in the chili powder, paprika, cumin, chili flakes and oregano and toast 20-30 seconds."
+    },
+    {
+      "t": 104,
+      "text": "Add the stock, tomato sauce, brown sugar, vinegar and a small pinch of salt. Simmer on low 15-20 minutes until thick and saucy but not wet; taste for salt."
+    },
+    {
+      "t": 137,
+      "text": "For the sauce, soak stemmed, seeded guajillos in just-simmered water off the heat 10-15 minutes. Blend them with the tomato sauce, water, sugar, spices, salt and vinegar on high 2-3 minutes until very smooth. Put about a cup in a squeeze bottle; freeze the rest."
+    },
+    {
+      "t": 217,
+      "text": "Shred the romaine as thin as you can and coarsely grate both cheeses together."
+    },
+    {
+      "t": 319,
+      "text": "Heat a 3-quart saucepan about 3/4 full of neutral oil to 325°F. Fry each tortilla in taco-shell tongs about 90 seconds until the bubbling slows and it is lightly golden; hold the shells in a 185°F oven."
+    },
+    {
+      "t": 405,
+      "text": "Without a deep fryer: heat an inch of oil in a 10-inch pan to 325°F. Fry one half of the tortilla 25-30 seconds, flip and hold the other half under the oil with a second pair of tongs at a 50-60 degree fold for about 60 seconds, then refry the first side 30-60 seconds."
+    },
+    {
+      "t": 466,
+      "text": "Fill each shell with about 1/4 cup of meat, a big pinch of cheese, a squiggle of taco sauce, shredded romaine and a little diced tomato."
+    }
+  ]
+}

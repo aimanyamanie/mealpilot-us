@@ -1,0 +1,189 @@
+{
+  "slug": "italian-house-dressing-brian-lagerstrom",
+  "market": "US",
+  "title": "Blended Italian House Dressing",
+  "summary": "A tangy, restaurant-style Italian dressing: two vinegars, grainy mustard, garlic, bell pepper, red onion and dried herbs blended smooth, then emulsified with neutral oil.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Xv5xbJLw--Q.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 13,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Never Buy Salad Dressing Again (Make These Instead)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://www.brianlagerstrom.com/recipes/classic-salad-dressings ('Classic Salad Dressings', six dressings on one page; no servings or times). On 2026-12-01 a direct download of that address returned 'Page not found', but WebFetch returned the recipe text the same day (probably a cached copy); amounts taken from it are marked creator_recipe. The card says vinaigrettes keep about 2 weeks in the fridge and creamy dressings 7-10 days. The video makes six dressings; each is its own component file. Servings (house rule 14, our estimate): the batch weighs about 399 g; at about 2 Tbsp (30 g) per salad that is 13 servings. Times are left empty: neither the video nor the card gives any (it is a few minutes of whisking or blending). Every weighed amount is stated in grams in the video and matches the card. Champagne vinegar has no slug; white wine vinegar is the proxy. Bell pepper color is not given; we assume red. Dried oregano, basil, chili flakes and black pepper: 'a strong pinch each' (card: pinches); 0.3 g each is our estimate, so the herbs are entered in grams. Salt: 'salt' in both video and card; entered as salt (same USDA record as kosher salt, by weight). Oil: he uses avocado oil as his neutral oil. Different from the dressing in italian-deli-pasta-salad-brian-lagerstrom (that one uses red wine vinegar and peanut oil). The salad he builds with it (little gem, salami, pepperoncini, tomatoes, mozzarella, Parmesan) is not included.",
+  "ingredients": [
+    {
+      "group": "Dressing",
+      "ingredient": "white-wine-vinegar",
+      "text": "25 g champagne vinegar",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g champagne vinegar",
+      "amount_note": "Proxy: white wine vinegar stands in for champagne vinegar (no slug of its own).",
+      "t": 125.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "white-vinegar",
+      "text": "45 g white distilled vinegar",
+      "quantity": 45,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "45 g white distilled vinegar",
+      "t": 125.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "sugar",
+      "text": "15 g sugar",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of sugar",
+      "t": 128.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "salt",
+      "text": "5 g salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of salt",
+      "t": 128.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "mustard-whole-grain",
+      "text": "25 g grainy mustard",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of grainy mustard",
+      "t": 130.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "garlic",
+      "text": "1 garlic clove",
+      "quantity": 1,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "one garlic clove",
+      "t": 130.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "bell-pepper-red",
+      "text": "10 g bell pepper",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of bell pepper",
+      "amount_note": "Color not stated in the video or on the card; red bell pepper is our assumption.",
+      "t": 133.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "oregano-dried",
+      "text": "A strong pinch of dried oregano",
+      "quantity": 0.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch each of oregano basil chili flake and black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a strong pinch each of oregano, basil, chili flake and black pepper'; card: pinches. 0.3 g is our estimate.",
+      "t": 133.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "basil-dried",
+      "text": "A strong pinch of dried basil",
+      "quantity": 0.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch each of oregano basil chili flake and black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a strong pinch each of oregano, basil, chili flake and black pepper'; card: pinches. 0.3 g is our estimate.",
+      "t": 133.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "chili-flakes",
+      "text": "A strong pinch of chili flakes",
+      "quantity": 0.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch each of oregano basil chili flake and black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a strong pinch each of oregano, basil, chili flake and black pepper'; card: pinches. 0.3 g is our estimate.",
+      "t": 133.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "black-pepper",
+      "text": "A strong pinch of black pepper",
+      "quantity": 0.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch each of oregano basil chili flake and black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a strong pinch each of oregano, basil, chili flake and black pepper'; card: pinches. 0.3 g is our estimate.",
+      "t": 133.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "onion-red",
+      "text": "20 g red onion",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of red onion",
+      "t": 138.0
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "avocado-oil",
+      "text": "250 g neutral oil (avocado; canola or sunflower also work)",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 g of neutral oil",
+      "amount_note": "He uses avocado oil as his neutral oil ('canola or sunflower would also work'), so avocado-oil.",
+      "t": 152.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 121,
+      "text": "In a tall container, combine both vinegars, the sugar, salt, grainy mustard, garlic, bell pepper, red onion and a strong pinch each of oregano, basil, chili flakes and black pepper."
+    },
+    {
+      "t": 141,
+      "text": "Blend with an immersion blender until the onion, pepper and mustard are fully broken down."
+    },
+    {
+      "t": 152,
+      "text": "With the blender running, stream in the oil, then keep blending 10-15 seconds more so the droplets are very fine and the emulsion holds."
+    },
+    {
+      "t": 182,
+      "text": "Use it on crunchy lettuces such as romaine or little gem, for example with salami, pepperoncini, cherry tomatoes, fresh mozzarella and lots of Parmesan."
+    }
+  ]
+}

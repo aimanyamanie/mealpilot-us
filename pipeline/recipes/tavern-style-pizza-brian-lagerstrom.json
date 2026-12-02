@@ -1,0 +1,399 @@
+{
+  "slug": "tavern-style-pizza-brian-lagerstrom",
+  "market": "US",
+  "title": "Chicago Tavern-Style Thin Crust Sausage Pizza",
+  "summary": "Two cracker-thin, buttery 12-inch crusts on cornmeal, cold-cured overnight, topped edge to edge with a thick dried-herb tomato sauce, homemade fennel pork sausage and whole-milk mozzarella, then baked dark at 550°F.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/jvzX7-JnZb4.json"
+  },
+  "cuisine": "American (Chicago)",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": 45,
+  "cook_minutes": 10,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Tavern Style Chicago Thin Crust Pizza' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://www.brianlagerstrom.com/recipes/chicago-style-thin-crust-pizza (embeds this video; yield two 12-inch pizzas; prep '1 day 2 hours 30 minutes', cook 10 min). The same recipe also appears at https://brianlagerstrom.com/recipes/tavern-style-pizza with identical amounts. Servings: the recipe makes two 12-inch pizzas and gives no portion count; for meal-sized servings we count half a pizza per person, so 4 servings (our estimate). Times: the card's prep includes 2 hours of bulk fermentation, a 20-minute rest and an overnight (4-24 hour, preferably 24) uncovered cold cure, which go here rather than in prep_minutes (house rule 13); 45 minutes of hands-on work (dough, rolling and docking two crusts, sauce, sausage, grating, assembling) is our estimate. Cook: about 10 minutes per pizza at 550°F on a steel (stated). Every dough, sauce and sausage amount is stated in grams in the video, except the tomato paste (the number is missing from the captions: 'add in G of tomato paste'; card 100 g) and the crushed tomatoes (captions: 'about a/2 cups worth ... from 1 128 Oz can'; the card lists the whole 28 oz/800 g can, which we use). Sauce (house rule 10): the batch is about 941 g, roughly 3 3/4 cups (800 g crushed tomatoes at 242 g per cup = 3.3 cups, 100 g paste = 1/3 cup per the card, plus about 0.1 cup of salt, sugar and spices). He spreads 'three large spoonfuls ... maybe a/2 Cup's worth' on a pizza; we read the garbled caption as 1/2 cup, so the two pizzas use about 1 cup, and each sauce line counts 1/3.75 = 26.7% of the batch. The rest of the sauce is left over. Sausage: the full 450 g batch is used, half on each pizza (video and card). Mozzarella: 450 g full-fat aged (low-moisture whole-milk) mozzarella, half on each pizza. Top seasoning: 'a strong pinch of dried oregano like a teaspoon worth' and the same of dried basil on the pizza he builds; we count it for both pizzas (2 tsp each) and a strong pinch of salt per pizza, 0.5 g each (our estimate, house rule 4). Cornmeal (house rule 24): no amount in the video or on the card, but he calls it a core part of this style's flavor and texture; we estimate 1 Tbsp per pizza that ends up on the crust, 2 Tbsp (19.6 g) in total. Not counted: the flour for dusting while rolling (dusting flour) and the olive-oil pan spray on the parchment (amount not stated). Salt: the video says 'salt'; the card says kosher salt.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "360 g (3 cups) bread flour",
+      "quantity": 360,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "360 G of bread flour",
+      "t": 55.559
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "40 g (3 Tbsp) cold butter",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 G of cold butter",
+      "preparation": "cold",
+      "t": 58.079
+    },
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "180 g (3/4 cup) ice-cold water, in two 90 g portions",
+      "quantity": 180,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "90 G G of ice water ... 90 more gram of ice cold water",
+      "t": 88.36
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "5 g (1 1/2 tsp) yeast, dissolved in the first 90 g water",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of yeast",
+      "t": 90.24
+    },
+    {
+      "group": "Dough",
+      "ingredient": "kosher-salt",
+      "text": "7 g (1 1/2 tsp) kosher salt, dissolved in the second 90 g water",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 G of salt dissolved",
+      "t": 94.72
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "Flour, for dusting while rolling",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "hit this with some flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 203.64
+    },
+    {
+      "group": "Dough",
+      "ingredient": "olive-oil",
+      "text": "Olive oil pan spray, for the parchment",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "olive oil pan spray",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 279.8
+    },
+    {
+      "group": "Dough",
+      "ingredient": "cornmeal",
+      "text": "A generous sprinkle of fine cornmeal under each crust (about 1 Tbsp each)",
+      "quantity": 19.6,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "generous sprinkle of fine grind cornmeal",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. We estimate 1 Tbsp per pizza that stays on the crust: 2 Tbsp x 9.8 g (USDA 157 g per cup / 16) = 19.6 g. Counted because he calls it core to the style (house rule 24).",
+      "t": 281.72
+    },
+    {
+      "group": "Pizza sauce (about 1 cup of the batch used)",
+      "ingredient": "tomatoes-crushed",
+      "text": "800 g crushed tomatoes (one 28-oz can)",
+      "quantity": 213.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "crushed tomatoes from 1 128 Oz can",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/chicago-style-thin-crust-pizza",
+      "amount_note": "Captions garbled ('about a/2 cups worth ... from 1 128 Oz can'); card: 800 g can. About 1 cup of a ~3.75-cup batch goes on the two pizzas (house rule 10): 800 x 26.7% = 213.3 g.",
+      "t": 385.96
+    },
+    {
+      "group": "Pizza sauce (about 1 cup of the batch used)",
+      "ingredient": "tomato-paste",
+      "text": "100 g (1/3 cup) tomato paste",
+      "quantity": 26.7,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "add in G of tomato paste",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/chicago-style-thin-crust-pizza",
+      "amount_note": "The number is missing from the captions; card: 100 g. 26.7% of the batch used (house rule 10): 100 x 0.267 = 26.7 g.",
+      "t": 388.72
+    },
+    {
+      "group": "Pizza sauce (about 1 cup of the batch used)",
+      "ingredient": "kosher-salt",
+      "text": "12 g (2 1/2 tsp) kosher salt",
+      "quantity": 3.2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "12 G of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "12 g stated (full batch). 26.7% used (house rule 10): 12 x 0.267 = 3.2 g.",
+      "t": 388.72
+    },
+    {
+      "group": "Pizza sauce (about 1 cup of the batch used)",
+      "ingredient": "sugar",
+      "text": "20 g (5 tsp) granulated sugar",
+      "quantity": 5.33,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 g of sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g stated (full batch). 26.7% used (house rule 10): 20 x 0.267 = 5.33 g.",
+      "t": 391.199
+    },
+    {
+      "group": "Pizza sauce (about 1 cup of the batch used)",
+      "ingredient": "chili-flakes",
+      "text": "1 g (1/2 tsp) chili flakes",
+      "quantity": 0.27,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "1 G of chili flake",
+      "amount_source": "our_estimate",
+      "amount_note": "1 g stated (full batch). 26.7% used (house rule 10): 1 x 0.267 = 0.27 g.",
+      "t": 391.199
+    },
+    {
+      "group": "Pizza sauce (about 1 cup of the batch used)",
+      "ingredient": "basil-dried",
+      "text": "2 g dried basil",
+      "quantity": 0.53,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 G dried basil",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated (full batch). 26.7% used (house rule 10): 2 x 0.267 = 0.53 g.",
+      "t": 393.479
+    },
+    {
+      "group": "Pizza sauce (about 1 cup of the batch used)",
+      "ingredient": "oregano-dried",
+      "text": "2 g dried oregano",
+      "quantity": 0.53,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 G dried oregano",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated (full batch). 26.7% used (house rule 10): 2 x 0.267 = 0.53 g.",
+      "t": 393.479
+    },
+    {
+      "group": "Pizza sauce (about 1 cup of the batch used)",
+      "ingredient": "onion-powder",
+      "text": "2 g (1/2 tsp) onion powder",
+      "quantity": 0.53,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 G of onion powder",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated (full batch). 26.7% used (house rule 10): 2 x 0.267 = 0.53 g.",
+      "t": 393.479
+    },
+    {
+      "group": "Pizza sauce (about 1 cup of the batch used)",
+      "ingredient": "garlic-powder",
+      "text": "2 g (1/2 tsp) garlic powder",
+      "quantity": 0.53,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 G of garlic powder",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated (full batch). 26.7% used (house rule 10): 2 x 0.267 = 0.53 g.",
+      "t": 396.0
+    },
+    {
+      "group": "Italian sausage",
+      "ingredient": "pork-ground",
+      "text": "450 g (1 lb) 80/20 ground pork",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 lb or 450 G of 8020 ground pork",
+      "t": 427.919
+    },
+    {
+      "group": "Italian sausage",
+      "ingredient": "kosher-salt",
+      "text": "7 g (1 1/2 tsp) kosher salt",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "next in goes 7 G of salt",
+      "t": 432.8
+    },
+    {
+      "group": "Italian sausage",
+      "ingredient": "black-pepper",
+      "text": "2 g (3/4 tsp) black pepper",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 G black pepper",
+      "t": 435.28
+    },
+    {
+      "group": "Italian sausage",
+      "ingredient": "chili-flakes",
+      "text": "2 g (1 tsp) chili flakes",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 G chili flake",
+      "t": 435.28
+    },
+    {
+      "group": "Italian sausage",
+      "ingredient": "red-wine-vinegar",
+      "text": "5 g (1 tsp) red wine vinegar",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g red win vinegar",
+      "t": 437.639
+    },
+    {
+      "group": "Italian sausage",
+      "ingredient": "fennel-seed",
+      "text": "2 g (1 tsp) ground fennel seed",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 G of ground fennel seed",
+      "preparation": "ground",
+      "t": 437.639
+    },
+    {
+      "group": "Italian sausage",
+      "ingredient": "garlic",
+      "text": "5 g (1 clove) fresh garlic, minced",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of fresh garlic",
+      "preparation": "minced",
+      "t": 446.96
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "mozzarella-low-moisture-whole-milk",
+      "text": "450 g (16 oz) full-fat aged mozzarella, grated (half per pizza)",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 16 oz here or 450 G",
+      "preparation": "grated on the large holes",
+      "t": 487.68
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "oregano-dried",
+      "text": "About 1 tsp dried oregano per pizza",
+      "quantity": 2,
+      "unit": "tsp",
+      "qualifier": "leaves",
+      "basis": "stated",
+      "evidence": "strong pinch of dried oregano like a teaspoon worth",
+      "amount_note": "Video: 'like a teaspoon worth' on one pizza; doubled for the two pizzas.",
+      "t": 562.36
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "basil-dried",
+      "text": "About 1 tsp dried basil per pizza",
+      "quantity": 2,
+      "unit": "tsp",
+      "qualifier": "leaves",
+      "basis": "stated",
+      "evidence": "then the same amount of dried basil",
+      "amount_note": "Video: 'the same amount' as the oregano (about 1 tsp) on one pizza; doubled for the two pizzas.",
+      "t": 566.04
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt over each pizza",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 0.5 g per pizza x 2 = 1 g is our estimate (house rule 4).",
+      "t": 569.48
+    }
+  ],
+  "steps": [
+    {
+      "t": 53,
+      "text": "In a food processor, pulse the bread flour with the cold butter 10-12 times, until it looks like damp sand with small flecks of butter."
+    },
+    {
+      "t": 88,
+      "text": "Dissolve the yeast in 90 g of ice water and the salt in another 90 g of ice water (keep them separate). Add both to the processor and run 20-30 seconds, just until the flour is evenly moistened."
+    },
+    {
+      "t": 127,
+      "text": "Turn the dough out and knead about 2 minutes into a smooth ball. Cover in a bowl and let it ferment 2 hours; it will grow only about 50%."
+    },
+    {
+      "t": 162,
+      "text": "Divide the dough in two, pre-shape each piece into a tight ball, cover and rest 20 minutes."
+    },
+    {
+      "t": 198,
+      "text": "Flour a ball lightly, press it flat with a 12-inch pizza pan, then roll it out, turning 90° between passes, into an even 12-inch round, pressing the edges thin. Repeat with the second ball."
+    },
+    {
+      "t": 245,
+      "text": "Dock each round all over with a docker or a fork."
+    },
+    {
+      "t": 276,
+      "text": "Spray parchment with a little olive oil, sprinkle it generously with fine cornmeal and lay a crust on it. Stack both crusts on a sheet tray and refrigerate uncovered 4-24 hours (24 is best) so they dry out and form a skin."
+    },
+    {
+      "t": 381,
+      "text": "For the sauce, blend the crushed tomatoes, tomato paste, salt, sugar, chili flakes, dried basil, dried oregano, onion powder and garlic powder with an immersion blender until the herbs are broken down."
+    },
+    {
+      "t": 424,
+      "text": "For the sausage, mix the ground pork with the salt, black pepper, chili flakes, red wine vinegar, ground fennel and garlic by hand, then refrigerate."
+    },
+    {
+      "t": 461,
+      "text": "Grate the mozzarella on the large holes of a box grater. Preheat the oven with a pizza steel (or an upside-down sheet tray) to 550°F."
+    },
+    {
+      "t": 502,
+      "text": "Spread about 1/2 cup of sauce over a crust all the way to the edge. Scatter half the sausage over it in quarter-size pieces, then half the mozzarella to the edge. Finish with about a teaspoon each of dried oregano and dried basil and a strong pinch of salt."
+    },
+    {
+      "t": 576,
+      "text": "Slide the pizza on its parchment onto the steel and bake about 10 minutes, until very deeply browned. Repeat with the second pizza and cut into squares."
+    }
+  ]
+}

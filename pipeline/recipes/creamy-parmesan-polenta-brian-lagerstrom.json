@@ -1,0 +1,102 @@
+{
+  "slug": "creamy-parmesan-polenta-brian-lagerstrom",
+  "market": "US",
+  "title": "Creamy Parmesan Polenta",
+  "summary": "Toasted polenta cooked in whole milk until thick and tender, then finished with a full stick of butter and grated Parmesan; the base for braised short ribs.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/rAQQMiQYq3Q.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "side",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 2,
+  "cook_minutes": 18,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'BETTER Braised Beef Short Ribs (w. Creamy Polenta)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/beef-short-ribs/ (the polenta section of the short rib card; serves 6; the card's times cover the whole short rib recipe). Servings: 6, the card's servings for the dish, as the polenta goes under all six plates of short ribs (braised-short-ribs-brian-lagerstrom). Times are our estimates from the video: about 3 minutes toasting, 3-4 minutes to come to a simmer, about 10 minutes on low, plus a minute or two to stir in the butter and cheese. All amounts are stated in grams in the video and match the card. Polenta uses the cornmeal record (he explains polenta is a medium, uniform grind of cornmeal). If only medium-grind cornmeal is available he suggests 20% more liquid and 20-40% more cooking time; not reflected in the amounts. Butter: 'a whole stick'; the card says unsalted. Parmesan: 'grated parm', counted as Parmigiano Reggiano (animal rennet, so not vegetarian).",
+  "ingredients": [
+    {
+      "group": "Polenta",
+      "ingredient": "cornmeal",
+      "text": "300 g polenta (medium, uniform-grind cornmeal)",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 G of palenta",
+      "t": 425.319
+    },
+    {
+      "group": "Polenta",
+      "ingredient": "milk-whole",
+      "text": "1,200 g whole milk",
+      "quantity": 1200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1,200 G of whole milk",
+      "t": 461.479
+    },
+    {
+      "group": "Polenta",
+      "ingredient": "kosher-salt",
+      "text": "7 g kosher salt",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 G of salt",
+      "amount_note": "Amount from the video; the card specifies kosher salt.",
+      "t": 463.639
+    },
+    {
+      "group": "Polenta",
+      "ingredient": "butter-unsalted",
+      "text": "115 g unsalted butter (1 stick)",
+      "quantity": 115,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "115 G or a whole stick of butter",
+      "t": 506.24
+    },
+    {
+      "group": "Polenta",
+      "ingredient": "parmigiano-reggiano",
+      "text": "100 g grated Parmesan",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "grated",
+      "basis": "stated",
+      "evidence": "100 G of grated parm",
+      "t": 511.199
+    }
+  ],
+  "steps": [
+    {
+      "t": 419,
+      "text": "Heat a deep nonstick pan over medium-high heat, add the polenta and toast it about 3 minutes, stirring often, until it smells like popcorn."
+    },
+    {
+      "t": 461,
+      "text": "Add the milk and salt and whisk to hydrate the grains evenly. Keep stirring 3-4 minutes until it simmers and starts to thicken."
+    },
+    {
+      "t": 480,
+      "text": "Turn the heat to low and cook about 10 minutes more, stirring every 2-3 minutes, until it looks like thick scrambled eggs and the grains are swollen and tender."
+    },
+    {
+      "t": 505,
+      "text": "Stir in the butter until melted, then the Parmesan over low heat until smooth; too much heat will make it greasy."
+    }
+  ]
+}

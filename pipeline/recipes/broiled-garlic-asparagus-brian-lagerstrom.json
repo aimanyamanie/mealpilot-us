@@ -1,0 +1,148 @@
+{
+  "slug": "broiled-garlic-asparagus-brian-lagerstrom",
+  "market": "US",
+  "title": "Broiled Asparagus with Garlic Butter",
+  "summary": "A pound of asparagus blistered under a hot broiler with oil, salt and pepper, then tossed with garlic gently sizzled in butter and a squeeze of lemon.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/fXMj9C-x0yc.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 5,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Restaurant Level French Pepper Steak (Steak au Poivre)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The side dish shown after the steak (the steak is a separate file, steak-au-poivre-brian-lagerstrom). Written recipe: https://brianlagerstrom.com/recipes/steak-au-poivre/, group 'Garlic Roasted Asparagus' (the card serves 2 with the steak; its times cover the whole meal). Servings: 2, from the card. Times are our estimates from the video: about 5 minutes to trim and season, and 4-5 minutes under the broiler while the garlic butter cooks. Asparagus: 'about 500 g or a generous pound' before snapping off the woody ends (card: 500 g, ends trimmed), entered as stated, so the edible weight is slightly overstated. Oil: 'a tablespoon or two' (card: 1-2 Tbsp olive oil); we count the midpoint, 1 1/2 Tbsp, as olive oil per the card. Salt and pepper have no amounts (card: to taste): a modest sprinkle of kosher salt before broiling (1.5 g) and a touch more at the end (0.3 g) are counted as our estimates (house rule 4); 'a bunch of' black pepper is counted as 0.5 g (our estimate). Garlic: four to five cloves, midpoint 4.5. The lemon juice at the end has no amount in the video or on the card and is not counted.",
+  "ingredients": [
+    {
+      "group": "Asparagus",
+      "ingredient": "asparagus",
+      "text": "About 500 g (a generous pound) asparagus, woody ends trimmed",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 500 g or a generous pounds worth of asparagus",
+      "preparation": "woody ends trimmed",
+      "amount_note": "Weight before trimming (video and card: 500 g).",
+      "t": 652.92
+    },
+    {
+      "group": "Asparagus",
+      "ingredient": "olive-oil",
+      "text": "1-2 Tbsp olive oil",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "drizzle the asparagus with a tablespoon or two of oil",
+      "amount_note": "Video: 'a tablespoon or two of oil'; midpoint 1 1/2 Tbsp. The card names olive oil (1-2 Tbsp).",
+      "t": 664.92
+    },
+    {
+      "group": "Asparagus",
+      "ingredient": "kosher-salt",
+      "text": "A modest sprinkle of kosher salt",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "sprinkle on a modest amount of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 1.5 g for 500 g asparagus is our estimate (house rule 4).",
+      "t": 666.72
+    },
+    {
+      "group": "Asparagus",
+      "ingredient": "black-pepper",
+      "text": "A good amount of cracked black pepper",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "crank on a bunch of black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 0.5 g is our estimate.",
+      "t": 669.0
+    },
+    {
+      "group": "Garlic butter",
+      "ingredient": "butter-unsalted",
+      "text": "About 30 g butter",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "melt about 30 gram of butter",
+      "t": 682.48
+    },
+    {
+      "group": "Garlic butter",
+      "ingredient": "garlic",
+      "text": "4-5 garlic cloves, minced",
+      "quantity": "4 1/2",
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "four to five minced garlic cloves",
+      "preparation": "minced",
+      "amount_note": "Range 4-5 cloves (video and card); midpoint 4 1/2.",
+      "t": 685.839
+    },
+    {
+      "group": "Garlic butter",
+      "ingredient": "kosher-salt",
+      "text": "A touch more salt, to finish",
+      "quantity": 0.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a touch more salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 0.3 g is our estimate (house rule 4).",
+      "t": 708.72
+    },
+    {
+      "group": "Garlic butter",
+      "ingredient": "lemon-juice",
+      "text": "A little fresh lemon juice",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of lemon juice",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 714.399
+    }
+  ],
+  "steps": [
+    {
+      "t": 652,
+      "text": "Snap or cut the woody ends off about 500 g of asparagus and spread it on a quarter sheet pan."
+    },
+    {
+      "t": 663,
+      "text": "Drizzle with a tablespoon or two of oil, sprinkle with salt and plenty of black pepper, and roll the spears with your palm to coat them evenly."
+    },
+    {
+      "t": 676,
+      "text": "Slide the pan under a hot broiler for about 4-5 minutes, turning the pan halfway so the spears blister evenly."
+    },
+    {
+      "t": 682,
+      "text": "Meanwhile, melt about 30 g of butter in a small pan over low heat, add the minced garlic and cook gently about 2 minutes, until it is just about to color."
+    },
+    {
+      "t": 705,
+      "text": "Pour the garlic butter over the asparagus, add a little more salt and toss with tongs. Finish with a squeeze of lemon and toss again."
+    }
+  ]
+}

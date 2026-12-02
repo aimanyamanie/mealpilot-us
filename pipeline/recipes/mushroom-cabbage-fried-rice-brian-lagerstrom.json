@@ -1,0 +1,253 @@
+{
+  "slug": "mushroom-cabbage-fried-rice-brian-lagerstrom",
+  "market": "US",
+  "title": "Budget Mushroom and Cabbage Fried Rice",
+  "summary": "Leftover rice stir-fried with browned mushrooms, steamed carrots and cabbage, scrambled eggs and peas, glazed with oyster sauce, soy sauce and sesame oil.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/-4PZHHCUJZc.json"
+  },
+  "cuisine": "Chinese-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 20,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How I Make 20 Healthy Meals for $30' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Night 5 of a five-night meal plan; the other files from this video are sofrito-rice-brian-lagerstrom, refried-black-beans-brian-lagerstrom, garlicky-kale-brian-lagerstrom and chicken-cabbage-rice-soup-brian-lagerstrom. Different from fried-rice-brian-lagerstrom (egg and scallion). Written recipe: https://brianlagerstrom.com/recipes/20-healthy-meals/ (one card for the whole plan, with no servings or times). Servings: 4, stated as the plan: five cooking nights make 20 portions, each night's dish covering dinner and the next day's lunch for two. Times: our estimate (about 5 minutes for the mushrooms, 4-5 for the vegetables, 30 seconds for the eggs, 2-3 to toast the rice and about 3 to glaze). Amounts from the card where the video gives none: mushrooms 8 oz (225 g), carrots 4 oz (110 g), cabbage 1/2 head, and stale rice 500 g (1 lb), cooked on night 3. Cabbage: the other half of the 3-lb head; in the soup segment he says half a head yields about 350 g, which we use. Rice salt: the night-3 rice batch is cooked with 8 g salt; 500 g of the about 900 g batch (our estimate) carries 500/900 x 8 g = 4.4 g (our estimate). Salt (house rule 4, our estimates): 'some salt' on the mushrooms, 1 g; 'a little bit' on the carrots and cabbage, 1 g; on the eggs, 0.5 g. Not counted: the cooking oil ('a squiggle' per batch, no amount in the video or on the card; house rule 24) and the Sriracha mayo squiggled on top (2 parts mayonnaise to 1 part Sriracha, no amount; a topping without an amount stays excluded).",
+  "ingredients": [
+    {
+      "group": "Vegetables",
+      "ingredient": "canola-oil",
+      "text": "Cooking oil, a squiggle per batch",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "hot pan oil goes in",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 845.0
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "mushroom-white",
+      "text": "8 oz (225 g) button mushrooms, sliced",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "sliced mushrooms",
+      "preparation": "sliced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/20-healthy-meals/",
+      "amount_note": "Video: sliced mushrooms from one clamshell, no weight; card (night 5): 8 oz mushrooms (225 g, sliced).",
+      "t": 839.0
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "kosher-salt",
+      "text": "Some salt, for the mushrooms",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "then mushrooms and some salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('some salt'). 1 g kosher salt is our estimate (house rule 4).",
+      "t": 845.0
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "carrot",
+      "text": "4 oz (110 g) carrot sticks, chopped",
+      "quantity": 110,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "I've got carrots and cabbage",
+      "preparation": "chopped",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/20-healthy-meals/",
+      "amount_note": "Video: carrots cut as for the soup, no weight; card (night 5): 4 oz carrots (110 g, chopped).",
+      "t": 835.0
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "cabbage-green",
+      "text": "1/2 head green cabbage (about 350 g), chopped",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "cabbage cut the same way we did for the soup",
+      "preparation": "cored and thinly sliced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/20-healthy-meals/",
+      "amount_note": "Card (night 5): 1/2 head cabbage, chopped. In the soup segment he says half a head yields about 350 g; 350 g used.",
+      "t": 837.0
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "kosher-salt",
+      "text": "A little salt, for the carrots and cabbage",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a little bit of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little bit of salt'). 1 g kosher salt for about 460 g of vegetables is our estimate (house rule 4).",
+      "t": 861.0
+    },
+    {
+      "group": "Eggs",
+      "ingredient": "egg",
+      "text": "4 large eggs, cracked",
+      "quantity": 4,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "my four cracked eggs",
+      "t": 880.0
+    },
+    {
+      "group": "Eggs",
+      "ingredient": "kosher-salt",
+      "text": "Salt, for the eggs",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "I'll top with salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount. 0.5 g kosher salt on 4 eggs is our estimate (house rule 4).",
+      "t": 880.0
+    },
+    {
+      "group": "Rice",
+      "ingredient": "rice-white-cooked",
+      "text": "500 g (1 lb) stale cooked white rice",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add my stale rice",
+      "preparation": "cooked the day before, refrigerated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/20-healthy-meals/",
+      "amount_note": "Video: the rest of the night-3 rice, no weight; card (night 5): 500 g stale rice (1 lb).",
+      "t": 889.0
+    },
+    {
+      "group": "Rice",
+      "ingredient": "salt",
+      "text": "Salt from cooking the rice (share of 8 g)",
+      "quantity": 4.4,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "8 grams of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "The rice was cooked with 8 g salt for about 900 g cooked (our estimate); 500/900 x 8 g = 4.4 g.",
+      "t": 519.0
+    },
+    {
+      "group": "Rice",
+      "ingredient": "peas-frozen",
+      "text": "100 g frozen peas",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 grams of frozen peas and then my stir fry",
+      "t": 895.0
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "oyster-sauce",
+      "text": "75 g oyster sauce",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 grams of oyster sauce",
+      "t": 899.0
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "soy-sauce",
+      "text": "50 g soy sauce",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 grams of soy sauce",
+      "t": 901.0
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "sesame-oil",
+      "text": "15 g sesame oil",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 grams of sesame oil",
+      "t": 901.0
+    },
+    {
+      "group": "To serve",
+      "ingredient": "mayonnaise",
+      "text": "Sriracha mayo: 2 parts mayonnaise",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "two parts mayonnaise and one part Sriracha",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 924.0
+    },
+    {
+      "group": "To serve",
+      "ingredient": "sriracha",
+      "text": "Sriracha mayo: 1 part Sriracha",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "two parts mayonnaise and one part Sriracha",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 924.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 830,
+      "text": "Heat a 12-inch nonstick pan over medium-high. Stir together the oyster sauce, soy sauce and sesame oil."
+    },
+    {
+      "t": 845,
+      "text": "Add a little oil, the mushrooms and some salt and stir-fry about 5 minutes until their water cooks off and they brown; move them to a bowl."
+    },
+    {
+      "t": 857,
+      "text": "Add a squiggle of oil, the carrots, cabbage and a little salt, stir, then cover and let them steam 4-5 minutes until snappy-tender; add them to the bowl."
+    },
+    {
+      "t": 878,
+      "text": "Add the eggs, salt them and scramble over medium-high about 30 seconds until just set; add them to the bowl."
+    },
+    {
+      "t": 889,
+      "text": "Add a last bit of oil and the stale rice and fry 2-3 minutes until toasty."
+    },
+    {
+      "t": 895,
+      "text": "Add the peas, the sauce and all the cooked vegetables and eggs, and stir and fold about 3 minutes until the sauce reduces to a glaze."
+    },
+    {
+      "t": 921,
+      "text": "Serve with a squiggle of Sriracha mayo (2 parts mayonnaise to 1 part Sriracha)."
+    }
+  ]
+}

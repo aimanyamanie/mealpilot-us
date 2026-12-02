@@ -1,0 +1,277 @@
+{
+  "slug": "new-england-clam-chowder-brian-lagerstrom",
+  "market": "US",
+  "title": "New England Clam Chowder with Fennel (No Cream)",
+  "summary": "A light, briny New England chowder of canned clams, bacon, potatoes, onion, celery and fennel simmered in clam juice and milk, partly blended for creaminess without any cream.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/lECjl1EIEiI.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": 35,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '2 Very Good Clam Chowder Recipes' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Version 1 of 2 (New England; the Manhattan chowder from the same video is manhattan-clam-chowder-brian-lagerstrom). Written recipe: https://www.brianlagerstrom.com/recipes/clam-chowder (one page with both chowders; no servings or times given). Servings (our estimate): the pot holds about 4.1 kg of ingredients, roughly 3.8 kg of soup after the wine, bacon and vegetables cook down, so 8 main-course bowls of about 2 cups (475 g). Times (our estimate from the step times he gives): cook about 35 minutes (bacon 5-7, sweating 10, wine 2-3, coming up to temperature, potatoes 10, blending); prep (a lot of small dicing) is not stated, so left null. Clams: he blind-tested fresh littlenecks, canned and frozen clam meat and chose canned clams; four cans give about 325 g of drained meat (entered as drained canned clams, no shell) and about 300 g of juice, plus two bottles (500 g) of clam juice, 800 g of juice in all. The card says 4 x 180 g cans. clams-canned is the slug proposed by helper k1 (drafts/new_k1.csv) for the same food; we reuse it rather than add a duplicate. Every amount is stated in grams in the video except: olive oil (video 'a long squiggle'; card 2 T, used), the three salt additions (a strong pinch with the vegetables, a strong pinch in the cooking liquid, a 'strong grip' at the end), counted as 2 g kosher salt each (our estimate, house rule 4), and the bay leaves, '2 to 3', which are excluded as not eaten. The water for the cornstarch slurry ('a little bit') is not listed. The wine is reduced until it evaporates and is counted as cooking alcohol (house rule 17). Bacon fat stays in the soup and is counted with the bacon. About a quart of the finished soup is blended and returned to the pot. The card's garnish of oyster crackers and black pepper is not in the video and is not included.",
+  "ingredients": [
+    {
+      "group": "Vegetables",
+      "ingredient": "onion",
+      "text": "250 g white onion (1 large), small dice",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "small dice",
+      "basis": "stated",
+      "evidence": "a large onion should give me about 250 g",
+      "t": 32.64
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "celery",
+      "text": "200 g celery (3 ribs), small dice",
+      "quantity": 200,
+      "unit": "g",
+      "preparation": "small dice",
+      "basis": "stated",
+      "evidence": "three ribs should yield me about 200 g of celery",
+      "t": 46.32
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "fennel-bulb",
+      "text": "200 g fennel bulb (about 1/2 bulb), small dice",
+      "quantity": 200,
+      "unit": "g",
+      "preparation": "small dice",
+      "basis": "stated",
+      "evidence": "i'll need 200 g of fennel",
+      "t": 65.0
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "garlic",
+      "text": "20 g garlic (5-6 cloves), smashed",
+      "quantity": 20,
+      "unit": "g",
+      "preparation": "smashed or pressed",
+      "basis": "stated",
+      "evidence": "five to six cloves of garlic that'll be roughly 20 g",
+      "t": 70.6
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "potato-russet",
+      "text": "1,200 g russet potatoes (5 medium), peeled, medium dice",
+      "quantity": 1200,
+      "unit": "g",
+      "preparation": "peeled, medium (1/2 inch) dice",
+      "basis": "stated",
+      "evidence": "about 1,200 g of potato",
+      "t": 88.079
+    },
+    {
+      "group": "Clams",
+      "ingredient": "clams-canned",
+      "text": "4 cans clams, drained (about 325 g meat)",
+      "quantity": 325,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "four cans of clams will give me about 300 g of juice and 325 g of meat",
+      "amount_note": "Drained canned clam meat, no shell. Card: 4 x 180 g cans.",
+      "t": 165.76
+    },
+    {
+      "group": "Clams",
+      "ingredient": "clam-juice",
+      "text": "About 300 g clam juice reserved from the cans",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 300 g of juice",
+      "t": 167.84
+    },
+    {
+      "group": "Clams",
+      "ingredient": "clam-juice",
+      "text": "500 g bottled clam juice (2 bottles)",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two bottles of just clam juice that'll give me another 500 g of clam juice",
+      "t": 173.319
+    },
+    {
+      "group": "Soup",
+      "ingredient": "olive-oil",
+      "text": "2 Tbsp olive oil (a long squiggle)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/clam-chowder",
+      "amount_note": "Video: 'a long squiggle of olive oil'; New England card: olive oil 2 T.",
+      "evidence": "a long squiggle of olive oil",
+      "t": 188.36
+    },
+    {
+      "group": "Soup",
+      "ingredient": "bacon",
+      "text": "150 g thick-cut bacon (3 slices), very small dice",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "chilled, very small dice",
+      "basis": "stated",
+      "evidence": "my bacon which was about 150 g by the way",
+      "t": 193.2
+    },
+    {
+      "group": "Soup",
+      "ingredient": "butter-unsalted",
+      "text": "50 g butter",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 50 g of butter",
+      "t": 285.32
+    },
+    {
+      "group": "Soup",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, with the vegetables",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a strong pinch') or on the card. 2 g kosher salt is our estimate (house rule 4).",
+      "evidence": "all of my aromatics a strong pinch of salt",
+      "t": 287.479
+    },
+    {
+      "group": "Soup",
+      "ingredient": "white-wine",
+      "text": "100 g dry white wine",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of dry white wine",
+      "t": 306.639
+    },
+    {
+      "group": "Soup",
+      "ingredient": "milk-whole",
+      "text": "700 g whole milk",
+      "quantity": 700,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "700 g of milk",
+      "t": 318.56
+    },
+    {
+      "group": "Soup",
+      "ingredient": "bay-leaf",
+      "text": "2-3 bay leaves",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "two to three bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "bay leaves are not eaten",
+      "t": 320.72
+    },
+    {
+      "group": "Soup",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the cooking liquid",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a strong pinch'). 2 g kosher salt is our estimate (house rule 4).",
+      "evidence": "a strong pinch of salt to season the cooking liquid",
+      "t": 320.72
+    },
+    {
+      "group": "Soup",
+      "ingredient": "cornstarch",
+      "text": "15 g cornstarch, mixed with a little water into a slurry",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of cornstarch that i've mixed with a little bit of water",
+      "t": 323.84
+    },
+    {
+      "group": "Soup",
+      "ingredient": "kosher-salt",
+      "text": "A strong grip of salt, to finish",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a strong grip'). 2 g kosher salt is our estimate (house rule 4).",
+      "evidence": "taste for salt level and as i thought this needs a strong grip",
+      "t": 420.319
+    }
+  ],
+  "steps": [
+    {
+      "t": 22,
+      "text": "Cut the onion, celery and fennel into a small dice so they don't crowd out the clams, and smash the garlic."
+    },
+    {
+      "t": 75,
+      "text": "Peel the potatoes and cut them into a medium dice, a little larger than the other vegetables so they don't turn mushy."
+    },
+    {
+      "t": 92,
+      "text": "Firm the bacon in the freezer for about 10 minutes, then cut it into thin strips and a very small dice."
+    },
+    {
+      "t": 162,
+      "text": "Drain the canned clams, keeping the meat and the juice separately, and combine the can juice with the bottled clam juice."
+    },
+    {
+      "t": 185,
+      "text": "Set a large heavy pot over medium-low heat, add the olive oil and the bacon and render it gently for 5-7 minutes without letting it brown or crisp."
+    },
+    {
+      "t": 284,
+      "text": "Add the butter, the diced vegetables and garlic and a strong pinch of salt. Sweat over medium heat for about 10 minutes, stirring often, until soft and without color."
+    },
+    {
+      "t": 305,
+      "text": "Pour in the wine and cook until it has evaporated, scraping up anything stuck to the bottom."
+    },
+    {
+      "t": 314,
+      "text": "Add all the clam juice, the milk, the bay leaves and a strong pinch of salt, then stir in the cornstarch slurry before the milk comes to a boil (it keeps the milk from splitting). Add the potatoes."
+    },
+    {
+      "t": 359,
+      "text": "Lower the heat to medium-low so the soup stays at or just below a simmer, cover and cook about 10 minutes, until the potatoes are tender but still have a little bite."
+    },
+    {
+      "t": 390,
+      "text": "Blend about a quart of the soup for about 90 seconds until smooth and stir it back into the pot."
+    },
+    {
+      "t": 414,
+      "text": "Stir in the drained clams, taste and season with more salt. Keep the chowder on the thinner side and serve."
+    }
+  ]
+}

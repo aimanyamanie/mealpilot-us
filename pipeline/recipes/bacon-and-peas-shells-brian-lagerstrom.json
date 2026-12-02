@@ -1,0 +1,217 @@
+{
+  "slug": "bacon-and-peas-shells-brian-lagerstrom",
+  "market": "US",
+  "title": "Pasta Shells with Crispy Bacon and Peas",
+  "summary": "A light, carbonara-like weeknight pasta: medium shells in a butter and Parmesan sauce emulsified with pasta water, with crisp thick-cut bacon, soft onion, sweet peas and plenty of black pepper.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/I8XdCnQALYA.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '20 Minute Weeknight Pasta 3 WAYS' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This file is pasta 3 of 3, shells with bacon and peas. Written recipe: https://brianlagerstrom.com/recipes/bacon-pea-pasta/ (its schema names this video): 2 servings; prep 10 min, cook 15 min. Video amounts match the card. Bacon: 8 oz (225 g) raw thick-cut bacon is rendered 7-8 minutes until crisp and drained on a paper towel; the card says to remove the bulk of the fat. We enter crisp cooked bacon at an estimated 30% cooking yield, 68 g, rather than raw bacon whose rendered fat is left in the pot; a judgment call. Any bacon fat left in the pot for the onions is not counted. Onion: 'I only need half'; the card gives 100 g, used here. Estimates: olive oil for the onion 10 g; salt 0.5 g; black pepper 0.3 g on top (counted as part of the dish's flavor, though it is a finishing pinch). Pasta water: 250 mL into the sauce; the salt in the boiling water is excluded (house rule 4). Excluded garnishes with no amount: extra Parmesan and the olive oil on top. If the sauce breaks, he adds a little water and butter; not counted. Parmesan uses animal rennet.",
+  "ingredients": [
+    {
+      "group": "Pasta",
+      "ingredient": "salt",
+      "text": "Salt for the pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a strong grip of salt",
+      "in_nutrition": false,
+      "excluded_reason": "pasta-cooking water salt",
+      "t": 601.04
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "225 g medium pasta shells",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of medium shells",
+      "t": 602.76
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "water",
+      "text": "250 mL reserved pasta water",
+      "quantity": 250,
+      "unit": "ml",
+      "basis": "stated",
+      "evidence": "the 250 Ms of pasta water",
+      "t": 642.72
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "bacon-cooked",
+      "text": "225 g (8 oz) thick-cut bacon, diced and rendered crisp",
+      "quantity": 68,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "8 oz or 225 g of thick cut bacon",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 8 oz (225 g) raw thick-cut bacon, rendered 7-8 minutes until crisp and drained on a paper towel, with the fat left behind. Entered as crisp cooked bacon at about 30% of the raw weight = 68 g (our estimate of the cooking yield).",
+      "preparation": "cut into 1/2-inch squares, rendered crisp, drained",
+      "t": 609.88
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "A little olive oil, for the onion",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a little bit more olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little bit more olive oil'). 10 g is our estimate.",
+      "t": 672.959
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "onion",
+      "text": "1/2 onion (about 100 g), small diced",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "grab an onion I only need half",
+      "preparation": "small dice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/bacon-pea-pasta/",
+      "amount_note": "Video: half an onion, no weight; card: 100 g white onion, small diced.",
+      "t": 626.839
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "A small pinch of salt, for the onion",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a small pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; 0.5 g kosher salt is our estimate (house rule 4).",
+      "t": 676.959
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "butter-unsalted",
+      "text": "50 g butter",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of butter",
+      "amount_note": "Card: unsalted butter.",
+      "t": 693.399
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "peas-frozen",
+      "text": "125 g frozen peas",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 G of frozen peas",
+      "t": 702.88
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "parmigiano-reggiano",
+      "text": "50 g grated Parmesan",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of grated Parmesan",
+      "t": 705.76
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "More grated Parmesan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a big grip of Parmesan cheese",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 721.399
+    },
+    {
+      "group": "To serve",
+      "ingredient": "black-pepper",
+      "text": "A strong pinch of black pepper",
+      "quantity": 0.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; 0.3 g is our estimate. Counted because the pepper is a defining flavor here (he compares it to cacio e pepe).",
+      "t": 723.2
+    },
+    {
+      "group": "To serve",
+      "ingredient": "olive-oil",
+      "text": "A little olive oil on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 725.519
+    }
+  ],
+  "steps": [
+    {
+      "t": 594,
+      "text": "Salt a pot of boiling water and cook the shells according to the package (about 9 minutes)."
+    },
+    {
+      "t": 609,
+      "text": "Meanwhile, halve the thick-cut bacon slices lengthwise and dice into 1/2-inch squares, and finely dice half an onion."
+    },
+    {
+      "t": 641,
+      "text": "Reserve 250 mL of the pasta water and drain the shells."
+    },
+    {
+      "t": 650,
+      "text": "Set the empty pot over medium heat, add the bacon and render 7-8 minutes, stirring almost constantly, until crisp and reddish brown. Drain it on a paper towel."
+    },
+    {
+      "t": 672,
+      "text": "Add a little olive oil, the onion and a small pinch of salt to the pot and cook 3 minutes, scraping up the browned bits, until soft."
+    },
+    {
+      "t": 684,
+      "text": "Add the reserved water, the shells and the butter and shake and stir until the sauce is creamy and opaque."
+    },
+    {
+      "t": 697,
+      "text": "Off the heat, add the bacon, frozen peas and Parmesan and toss until the cheese melts. If the sauce looks broken, add a splash of water and a little butter and keep stirring."
+    },
+    {
+      "t": 720,
+      "text": "Serve topped with more Parmesan, a strong pinch of black pepper and a little olive oil."
+    }
+  ]
+}

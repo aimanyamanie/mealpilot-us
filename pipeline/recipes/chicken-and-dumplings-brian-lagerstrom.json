@@ -1,0 +1,355 @@
+{
+  "slug": "chicken-and-dumplings-brian-lagerstrom",
+  "market": "US",
+  "title": "Creamy Chicken and Fluffy Drop Dumplings",
+  "summary": "Oven-roasted boneless chicken thighs chopped into a creamy, herby roux-thickened stew of onion, celery, carrot, fennel and peas, then covered with spoon-shaped milk-and-butter drop dumplings and steamed under a lid until fluffy.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/WxXFeBP0Lb4.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 60,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Creamy, Cozy Chicken & Dumplings' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/chicken-and-dumplings/ (serves 8; prep 20 min, cook 1 hr). The video makes 12-16 dumplings and serves two to three per person, which fits the card's 8 servings. Chicken: the video says six boneless, skinless thighs without a weight; the card's 1 kg is used. Salt on the chicken: 'a strong pinch of salt maybe a half teaspoon per side'. We read this as 1/2 tsp per side of the whole tray, 1 tsp (3 g) of kosher salt in total, our estimate; read as 1/2 tsp per side of each thigh it would be 6 tsp (18 g). Flagged for review. Pepper on the chicken: a strong pinch per side, counted as 1 g (our estimate). Salt with the vegetables and the final strong pinch before the dumplings go on: 1 g each, our estimates (house rule 4). The roasted thighs' rendered fat and juices are not mentioned and not counted. Garlic: the video says four to five cloves; the card gives 20 g (4-5 cloves), which we use. Thyme: three sprigs (card: 3-4), counted as 1 g of leaves (Brian's steak Diane card weighs about 3 sprigs at 1 g); the stems are assumed to be fished out. Bay leaves: a couple (card: 2), not eaten. Wine: 100 g dry white wine, cooked 30 seconds before the broth goes in; counted as cooking alcohol (house rule 17). He suggests 800 g stock plus 400 g milk instead of 1200 g stock and 100 g cream; not counted. Dumplings: milk is whole milk per the card; the video says 'milk'. A cup-for-cup gluten-free flour can replace the all-purpose flour in the roux and dumplings (not counted). The sponsor segment (Seed) is ignored.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "6 boneless, skinless chicken thighs (about 1 kg)",
+      "quantity": 1000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "six boneless skinless chicken",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-and-dumplings/",
+      "amount_note": "Video: six thighs, no weight; card main line: 1 kg boneless skinless chicken thighs.",
+      "t": 22.68
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of kosher salt, about 1/2 tsp per side",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt maybe a half teaspoon per side",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'maybe a half teaspoon per side'. Read as per side of the whole tray: 1 tsp (3 g) in total, our reading; per thigh it would be 6 tsp (see notes).",
+      "t": 37.2
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "black-pepper",
+      "text": "A strong pinch of black pepper per side",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 1 g for both sides is our estimate.",
+      "t": 41.12
+    },
+    {
+      "group": "Stew",
+      "ingredient": "onion",
+      "text": "1 large white onion, roughly diced (about 300 g)",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one large white onion ... in total i need about 300 g",
+      "preparation": "rough 'weeknight' dice",
+      "t": 54.96
+    },
+    {
+      "group": "Stew",
+      "ingredient": "celery",
+      "text": "150 g celery (3-4 stalks), medium dice",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "in total i want 150 g of celery",
+      "preparation": "medium dice",
+      "t": 82.439
+    },
+    {
+      "group": "Stew",
+      "ingredient": "carrot",
+      "text": "150 g carrots, diced",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "carrots i need 150 g of those",
+      "preparation": "diced the same size as the celery",
+      "t": 85.28
+    },
+    {
+      "group": "Stew",
+      "ingredient": "fennel-bulb",
+      "text": "150 g fennel (1 medium bulb), cored and chopped",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of fennel",
+      "preparation": "cored, chopped to match the other vegetables",
+      "t": 101.84
+    },
+    {
+      "group": "Stew",
+      "ingredient": "garlic",
+      "text": "4-5 garlic cloves (20 g), pressed",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "four to five garlic cloves",
+      "preparation": "pressed",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-and-dumplings/",
+      "amount_note": "Video: four to five cloves; card main line: 20 g garlic, minced/pressed, 4-5 cloves.",
+      "t": 104.52
+    },
+    {
+      "group": "Stew",
+      "ingredient": "butter-unsalted",
+      "text": "1 stick (115 g) unsalted butter",
+      "quantity": 115,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a whole stick of butter or 115 g",
+      "t": 143.92
+    },
+    {
+      "group": "Stew",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for sweating the vegetables",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt and then i'll stir",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 1 g is our estimate (house rule 4).",
+      "t": 148.599
+    },
+    {
+      "group": "Stew",
+      "ingredient": "flour-all-purpose",
+      "text": "135 g all-purpose flour",
+      "quantity": 135,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "135 g of allpurpose flour",
+      "t": 180.84
+    },
+    {
+      "group": "Stew",
+      "ingredient": "white-wine",
+      "text": "100 g dry white wine",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of drinkable but not expensive dry white wine",
+      "t": 198.36
+    },
+    {
+      "group": "Stew",
+      "ingredient": "chicken-broth",
+      "text": "1200 g store-bought chicken broth",
+      "quantity": 1200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1,200 g of store-bought chicken broth",
+      "t": 210.64
+    },
+    {
+      "group": "Stew",
+      "ingredient": "heavy-cream",
+      "text": "100 g heavy cream",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of heavy cream",
+      "t": 212.68
+    },
+    {
+      "group": "Stew",
+      "ingredient": "thyme-fresh",
+      "text": "3 sprigs fresh thyme",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "three sprigs of thyme",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: three sprigs (card: 3-4). About 1 g of leaves, after Brian's steak Diane card (about 3 sprigs = 1 g); our conversion.",
+      "t": 225.439
+    },
+    {
+      "group": "Stew",
+      "ingredient": "bay-leaf",
+      "text": "2 bay leaves",
+      "quantity": 2,
+      "unit": null,
+      "basis": "stated",
+      "evidence": "a couple of bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "bay leaves are not eaten",
+      "t": 225.439
+    },
+    {
+      "group": "Stew",
+      "ingredient": "poultry-seasoning",
+      "text": "2 g poultry seasoning",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of poultry seasoning",
+      "t": 227.239
+    },
+    {
+      "group": "Stew",
+      "ingredient": "peas-frozen",
+      "text": "200 g frozen peas",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of frozen peas",
+      "t": 265.759
+    },
+    {
+      "group": "Stew",
+      "ingredient": "kosher-salt",
+      "text": "One more strong pinch of salt, before the dumplings go on",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one more strong pinch",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video; the card says adjust the salt. 1 g is our estimate (house rule 4).",
+      "t": 426.12
+    },
+    {
+      "group": "Dumplings",
+      "ingredient": "flour-all-purpose",
+      "text": "360 g all-purpose flour",
+      "quantity": 360,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "360 g of all purpose flour",
+      "t": 357.639
+    },
+    {
+      "group": "Dumplings",
+      "ingredient": "kosher-salt",
+      "text": "8 g kosher salt",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 g of salt",
+      "t": 360.08
+    },
+    {
+      "group": "Dumplings",
+      "ingredient": "baking-powder",
+      "text": "12 g baking powder",
+      "quantity": 12,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "12 g of baking powder",
+      "t": 360.08
+    },
+    {
+      "group": "Dumplings",
+      "ingredient": "black-pepper",
+      "text": "4 g black pepper",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "4 g of black pepper",
+      "t": 368.96
+    },
+    {
+      "group": "Dumplings",
+      "ingredient": "butter-unsalted",
+      "text": "75 g unsalted butter, melted",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of melted butter",
+      "preparation": "melted",
+      "t": 376.96
+    },
+    {
+      "group": "Dumplings",
+      "ingredient": "milk-whole",
+      "text": "340 g whole milk, warmed with the butter",
+      "quantity": 340,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "340 g of milk",
+      "preparation": "warmed, not hot",
+      "amount_note": "Video: 340 g of milk; the card specifies whole milk.",
+      "t": 376.96
+    }
+  ],
+  "steps": [
+    {
+      "t": 22,
+      "text": "Season six boneless, skinless chicken thighs on both sides with salt and black pepper and roast them at 400°F for about 30 minutes, until cooked well past 180°F and tender."
+    },
+    {
+      "t": 52,
+      "text": "Meanwhile, roughly dice the onion, dice the celery and carrots, and core and chop the fennel to a similar size. Press the garlic into the same bowl."
+    },
+    {
+      "t": 115,
+      "text": "Pull the thighs out and let them rest. Melt the butter in a heavy pot of about 6 3/4 quarts over medium heat."
+    },
+    {
+      "t": 147,
+      "text": "Add the vegetables and garlic with a strong pinch of salt and sweat them, stirring often, for 6-8 minutes until soft but not browned."
+    },
+    {
+      "t": 180,
+      "text": "Stir in the flour until there are no lumps. Add the wine, scrape the bottom of the pot, and cook for about 30 seconds."
+    },
+    {
+      "t": 210,
+      "text": "Pour in the chicken broth and cream, then add the thyme, bay leaves and poultry seasoning."
+    },
+    {
+      "t": 239,
+      "text": "Cut the roasted chicken into strips, then chop it into small, irregular pieces. Add it to the pot with the frozen peas, stir while scraping the bottom, and simmer on medium-low or lower for 5 minutes."
+    },
+    {
+      "t": 356,
+      "text": "For the dumplings, mix the flour, salt, baking powder and pepper. Warm the butter and milk together (not hot), pour them in while stirring gently, and stop as soon as it is barely combined."
+    },
+    {
+      "t": 403,
+      "text": "Taste the stew and add another strong pinch of salt if needed; you cannot season it once the dumplings are on."
+    },
+    {
+      "t": 431,
+      "text": "Shape 12-16 dumplings by passing two-teaspoon portions of dough between two spoons and drop them over the stew. Lower the heat, cover and cook for 15 minutes."
+    },
+    {
+      "t": 463,
+      "text": "Cut one dumpling open to check it is fluffy and cooked through, not gluey. Ladle the stew into bowls and top each with two or three dumplings."
+    }
+  ]
+}

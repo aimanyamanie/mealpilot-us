@@ -1,0 +1,508 @@
+{
+  "slug": "italian-beef-sandwich-brian-lagerstrom",
+  "market": "US",
+  "title": "Slow-Cooker Chicago Italian Beef Sandwich",
+  "summary": "Salted, seared beef chuck slow-cooked in a herby beef stock, shredded and re-fried with reduced jus, then piled onto a homemade Italian roll with spicy oil-packed giardiniera.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/yOFWzmtzpXM.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": 480,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Easiest Italian Beef Sandwich Ever' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/crockpot-italian-beef/ (servings: 6 sandwiches; prep 12 hours, which includes the overnight pickling; cook 8 hours). This is his easier remake of an earlier Italian beef that needed a deli slicer. Servings: 4, our estimate. The two 12-inch rolls give four 6-inch sandwiches, and he puts 'at least 8 oz' of beef on each; 4 lb of raw chuck cooks down to roughly 2.5 lb, about 4-5 such portions. The card says 6 sandwiches (with 2 kg of beef). Times: cook 480 min is the card's 8 hours of slow cooking (the video says 8-10 hours; or 5-6 hours in a 300F oven). Prep is left null: the card's 12 hours is mostly pickling, fermenting and proofing, not hands-on (house rule 13). Not in the times: the 15-minute dry brine, the overnight giardiniera, 90 minutes of fermenting, 15 minutes of resting and 60 minutes of proofing the rolls. Beef: the video's 4 lb is used; the card says 2 kg. The 30 g dry-brine salt stays on the meat and is counted in full; some of it leaches into the cooking liquid. Slow-cooker liquid: the 900 g of stock with the spices, Worcestershire, tomato paste and beef base becomes the jus. He reduces 2-3 cups of it with the shredded beef and ladles more onto each sandwich, but not all of it is used (roughly 6 cups of liquid with the meat juices). We count 50% of each liquid ingredient (house rule 10 default for a batch sauce whose share is not stated). Better Than Bouillon is entered as beef base paste. Oils with no stated amount, counted as our estimates because they stay with the beef (house rule 24 judgment call): 1 Tbsp olive oil for searing (the pan is deglazed into the pot) and 2 Tbsp for re-frying the shredded beef. Not counted: the splash of stock to deglaze, and the pan spray on the parchment. Rolls: the whole batch (two 12-inch rolls) is counted; it makes exactly the four 6-inch sandwich lengths. Giardiniera: about 1/4 cup per sandwich ('or maybe even more'), oil included, not drained. The batch is about 840 g of vegetables plus 500 g of oil, roughly 6 cups, so the four sandwiches use about 1 cup, 1/6 of the batch (our estimate); each giardiniera ingredient is counted at 1/6. The pickling brine (vinegar, water, 30 g salt) is drained off and excluded, so the salt the vegetables absorb is not counted. Serranos are entered as fresh green chili. The full giardiniera is also its own component recipe: giardiniera-brian-lagerstrom.",
+  "ingredients": [
+    {
+      "group": "Beef",
+      "ingredient": "beef-chuck",
+      "text": "4 lb beef chuck, cut into 5-6 chunks (2-3 inches)",
+      "quantity": 4,
+      "unit": "lb",
+      "preparation": "cut into 5-6 chunks, 2-3 inches across",
+      "basis": "stated",
+      "evidence": "4 lbs of beef chuck",
+      "amount_note": "Video: 4 lb. Card: 2 kg; the transcript wins.",
+      "t": 13.599
+    },
+    {
+      "group": "Beef",
+      "ingredient": "kosher-salt",
+      "text": "About 30 g (2-3 Tbsp) kosher salt, as a quick dry brine",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 to 3 tablespoons or about 30 g",
+      "t": 66.2
+    },
+    {
+      "group": "Beef",
+      "ingredient": "olive-oil",
+      "text": "A long squeeze of olive oil, for searing",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "in goes a long squeezer of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 1 Tbsp for a 12-inch nonstick pan is our estimate; the pan is deglazed into the slow cooker, so it is counted.",
+      "t": 84.759
+    },
+    {
+      "group": "Beef",
+      "ingredient": "beef-broth",
+      "text": "A splash of stock, to deglaze the pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "quick splash of stock to deglaze",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 126.28
+    },
+    {
+      "group": "Slow-cooker liquid",
+      "ingredient": "beef-broth",
+      "text": "1 box (about 900 g) beef stock",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one box of beef stock",
+      "amount_source": "our_estimate",
+      "amount_note": "900 g stated (whole slow-cooker batch); 50% of the slow-cooker liquid counted (see notes): 450 g.",
+      "t": 133.68
+    },
+    {
+      "group": "Slow-cooker liquid",
+      "ingredient": "onion-powder",
+      "text": "10 g onion powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 g of onion powder",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (whole slow-cooker batch); 50% of the slow-cooker liquid counted (see notes): 5 g.",
+      "t": 137.68
+    },
+    {
+      "group": "Slow-cooker liquid",
+      "ingredient": "garlic-powder",
+      "text": "10 g garlic powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 g of garlic powder",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (whole slow-cooker batch); 50% of the slow-cooker liquid counted (see notes): 5 g.",
+      "t": 140.44
+    },
+    {
+      "group": "Slow-cooker liquid",
+      "ingredient": "oregano-dried",
+      "text": "5 g dried oregano",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 g of oregano",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated (whole slow-cooker batch); 50% of the slow-cooker liquid counted (see notes): 2.5 g.",
+      "t": 140.44
+    },
+    {
+      "group": "Slow-cooker liquid",
+      "ingredient": "basil-dried",
+      "text": "5 g dried basil",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 g of basil",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated (whole slow-cooker batch); 50% of the slow-cooker liquid counted (see notes): 2.5 g.",
+      "t": 140.44
+    },
+    {
+      "group": "Slow-cooker liquid",
+      "ingredient": "chili-flakes",
+      "text": "3 g chili flakes",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "3 g of chili flake",
+      "amount_source": "our_estimate",
+      "amount_note": "3 g stated (whole slow-cooker batch); 50% of the slow-cooker liquid counted (see notes): 1.5 g.",
+      "t": 143.12
+    },
+    {
+      "group": "Slow-cooker liquid",
+      "ingredient": "coriander",
+      "text": "5 g ground coriander",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 g of coriander",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated (whole slow-cooker batch); 50% of the slow-cooker liquid counted (see notes): 2.5 g.",
+      "t": 143.12
+    },
+    {
+      "group": "Slow-cooker liquid",
+      "ingredient": "paprika",
+      "text": "5 g paprika",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 g paprika",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated (whole slow-cooker batch); 50% of the slow-cooker liquid counted (see notes): 2.5 g.",
+      "t": 145.239
+    },
+    {
+      "group": "Slow-cooker liquid",
+      "ingredient": "worcestershire-sauce",
+      "text": "50 g Worcestershire sauce",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 g of worch",
+      "amount_source": "our_estimate",
+      "amount_note": "50 g stated (whole slow-cooker batch); 50% of the slow-cooker liquid counted (see notes): 25 g.",
+      "t": 145.239
+    },
+    {
+      "group": "Slow-cooker liquid",
+      "ingredient": "tomato-paste",
+      "text": "25 g tomato paste",
+      "quantity": 12.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 g of tomato paste",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (whole slow-cooker batch); 50% of the slow-cooker liquid counted (see notes): 12.5 g.",
+      "t": 145.239
+    },
+    {
+      "group": "Slow-cooker liquid",
+      "ingredient": "beef-base-paste",
+      "text": "50 g beef base (Better Than Bouillon)",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 g of a highquality beef buan",
+      "amount_source": "our_estimate",
+      "amount_note": "50 g stated (whole slow-cooker batch); 50% of the slow-cooker liquid counted (see notes): 25 g.",
+      "t": 149.0
+    },
+    {
+      "group": "Beef",
+      "ingredient": "olive-oil",
+      "text": "A generous squiggle of olive oil, for re-frying the shredded beef",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "squiggle in a generous dose of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card ('a generous dose'). 2 Tbsp is our estimate; it stays with the crisped beef, so it is counted.",
+      "t": 558.12
+    },
+    {
+      "group": "Italian rolls",
+      "ingredient": "water",
+      "text": "225 g warm water",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of warm water",
+      "t": 274.84
+    },
+    {
+      "group": "Italian rolls",
+      "ingredient": "yeast-instant",
+      "text": "9 g instant yeast",
+      "quantity": 9,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "9 g of instant yeast",
+      "t": 274.84
+    },
+    {
+      "group": "Italian rolls",
+      "ingredient": "olive-oil",
+      "text": "20 g olive oil",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of olive oil",
+      "t": 277.6
+    },
+    {
+      "group": "Italian rolls",
+      "ingredient": "sugar",
+      "text": "15 g sugar",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of sugar",
+      "t": 277.6
+    },
+    {
+      "group": "Italian rolls",
+      "ingredient": "bread-flour",
+      "text": "350 g bread flour",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 g of bread flour",
+      "t": 279.84
+    },
+    {
+      "group": "Italian rolls",
+      "ingredient": "kosher-salt",
+      "text": "9 g kosher salt",
+      "quantity": 9,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "and then 9 g of salt",
+      "t": 279.84
+    },
+    {
+      "group": "Italian rolls",
+      "ingredient": "canola-oil",
+      "text": "Pan spray, for the parchment",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "pan sprayed piece of parchment paper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; sprayed on the parchment",
+      "t": 453.4
+    },
+    {
+      "group": "Giardiniera (1/6 of the batch)",
+      "ingredient": "cauliflower",
+      "text": "150 g cauliflower, torn into small florets",
+      "quantity": 25,
+      "unit": "g",
+      "preparation": "cored, torn into small florets",
+      "basis": "estimated",
+      "evidence": "150 g each of collie carrot celery onion and bell pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "150 g stated; 1/6 of the batch counted: about 1/4 cup per sandwich x 4 sandwiches = 1 cup of a roughly 6-cup batch (see notes).",
+      "t": 211.68
+    },
+    {
+      "group": "Giardiniera (1/6 of the batch)",
+      "ingredient": "carrot",
+      "text": "150 g carrots (2 medium), small diced",
+      "quantity": 25,
+      "unit": "g",
+      "preparation": "small diced",
+      "basis": "estimated",
+      "evidence": "150 g each of collie carrot celery onion and bell pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "150 g stated; 1/6 of the batch counted: about 1/4 cup per sandwich x 4 sandwiches = 1 cup of a roughly 6-cup batch (see notes).",
+      "t": 211.68
+    },
+    {
+      "group": "Giardiniera (1/6 of the batch)",
+      "ingredient": "celery",
+      "text": "150 g celery (4 stalks), small diced",
+      "quantity": 25,
+      "unit": "g",
+      "preparation": "small diced",
+      "basis": "estimated",
+      "evidence": "150 g each of collie carrot celery onion and bell pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "150 g stated; 1/6 of the batch counted: about 1/4 cup per sandwich x 4 sandwiches = 1 cup of a roughly 6-cup batch (see notes).",
+      "t": 211.68
+    },
+    {
+      "group": "Giardiniera (1/6 of the batch)",
+      "ingredient": "bell-pepper-green",
+      "text": "150 g green bell pepper (1 large), small diced",
+      "quantity": 25,
+      "unit": "g",
+      "preparation": "small diced",
+      "basis": "estimated",
+      "evidence": "150 g each of collie carrot celery onion and bell pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "150 g stated; 1/6 of the batch counted: about 1/4 cup per sandwich x 4 sandwiches = 1 cup of a roughly 6-cup batch (see notes).",
+      "t": 211.68
+    },
+    {
+      "group": "Giardiniera (1/6 of the batch)",
+      "ingredient": "onion",
+      "text": "150 g white onion (1 small), small diced",
+      "quantity": 25,
+      "unit": "g",
+      "preparation": "small diced",
+      "basis": "estimated",
+      "evidence": "150 g each of collie carrot celery onion and bell pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "150 g stated; 1/6 of the batch counted: about 1/4 cup per sandwich x 4 sandwiches = 1 cup of a roughly 6-cup batch (see notes).",
+      "t": 211.68
+    },
+    {
+      "group": "Giardiniera (1/6 of the batch)",
+      "ingredient": "green-chili",
+      "text": "75 g serrano chilies (4-5), thinly sliced",
+      "quantity": 12.5,
+      "unit": "g",
+      "preparation": "thinly sliced",
+      "basis": "estimated",
+      "evidence": "75 g of sliced sanos",
+      "amount_source": "our_estimate",
+      "amount_note": "75 g stated; 1/6 of the batch counted: about 1/4 cup per sandwich x 4 sandwiches = 1 cup of a roughly 6-cup batch (see notes).",
+      "t": 227.48
+    },
+    {
+      "group": "Giardiniera (1/6 of the batch)",
+      "ingredient": "garlic",
+      "text": "5-6 garlic cloves, pressed",
+      "quantity": 0.92,
+      "unit": "clove",
+      "preparation": "pressed",
+      "basis": "estimated",
+      "evidence": "five to six cloves of garlic",
+      "amount_source": "our_estimate",
+      "amount_note": "5-6 cloves stated, midpoint 5.5; 1/6 of the batch counted: about 1/4 cup per sandwich x 4 sandwiches = 1 cup of a roughly 6-cup batch (see notes).",
+      "t": 230.56
+    },
+    {
+      "group": "Giardiniera (1/6 of the batch)",
+      "ingredient": "white-vinegar",
+      "text": "600 g white distilled vinegar, for the brine",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "600 g of white distilled vinegar 400 g of water and 30 g of salt",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, drained off",
+      "t": 236.36
+    },
+    {
+      "group": "Giardiniera (1/6 of the batch)",
+      "ingredient": "water",
+      "text": "400 g water, for the brine",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "600 g of white distilled vinegar 400 g of water and 30 g of salt",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, drained off",
+      "t": 236.36
+    },
+    {
+      "group": "Giardiniera (1/6 of the batch)",
+      "ingredient": "kosher-salt",
+      "text": "30 g kosher salt, for the brine",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "600 g of white distilled vinegar 400 g of water and 30 g of salt",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, drained off",
+      "t": 236.36
+    },
+    {
+      "group": "Giardiniera (1/6 of the batch)",
+      "ingredient": "canola-oil",
+      "text": "300 g canola oil, to cover the drained vegetables",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "300 g of canola oil and 200 g of olive",
+      "amount_source": "our_estimate",
+      "amount_note": "300 g stated; 1/6 of the batch counted: about 1/4 cup per sandwich x 4 sandwiches = 1 cup of a roughly 6-cup batch (see notes).",
+      "t": 256.72
+    },
+    {
+      "group": "Giardiniera (1/6 of the batch)",
+      "ingredient": "olive-oil",
+      "text": "200 g olive oil, to cover the drained vegetables",
+      "quantity": 33.33,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "300 g of canola oil and 200 g of olive",
+      "amount_source": "our_estimate",
+      "amount_note": "200 g stated; 1/6 of the batch counted: about 1/4 cup per sandwich x 4 sandwiches = 1 cup of a roughly 6-cup batch (see notes).",
+      "t": 256.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 50,
+      "text": "Cut the chuck into 5-6 chunks 2-3 inches across, toss with about 30 g of kosher salt and let sit 15 minutes."
+    },
+    {
+      "t": 81,
+      "text": "Sear the beef in a little olive oil in a large nonstick pan over medium-high heat, 5-10 minutes, until browned on two sides. Move it to a slow cooker."
+    },
+    {
+      "t": 126,
+      "text": "Deglaze the pan with a splash of stock and pour it over the beef. Add the beef stock, onion powder, garlic powder, oregano, basil, chili flakes, coriander, paprika, Worcestershire, tomato paste and beef base, and stir."
+    },
+    {
+      "t": 169,
+      "text": "Cover and slow cook 8-10 hours (or about 5-6 hours in a 300F oven)."
+    },
+    {
+      "t": 174,
+      "text": "For the giardiniera, a day ahead: core the cauliflower and tear it into small florets; small-dice the celery, carrots, green bell pepper and white onion; thinly slice the serranos; press in the garlic and toss together."
+    },
+    {
+      "t": 236,
+      "text": "Boil the vinegar, water and salt, add the vegetables, cover and turn off the heat. Cool in the brine about an hour, then refrigerate overnight."
+    },
+    {
+      "t": 253,
+      "text": "Drain off the brine and cover the vegetables with the canola and olive oils."
+    },
+    {
+      "t": 273,
+      "text": "For the rolls, mix the warm water, yeast, olive oil, sugar, bread flour and salt with a dough hook 3 minutes on medium, then 4 minutes on high until strong. Round it, cover and ferment 90 minutes."
+    },
+    {
+      "t": 385,
+      "text": "Divide into two pieces of about 300 g, pre-shape into balls and rest 15 minutes."
+    },
+    {
+      "t": 411,
+      "text": "Shape each into a tight 12-inch log, seam down, on pan-sprayed parchment on the back of a sheet tray. Press them a little flatter, cover and proof 60 minutes."
+    },
+    {
+      "t": 477,
+      "text": "Spray the rolls with water, score each tip to tip and bake at 375F for 30 minutes until golden."
+    },
+    {
+      "t": 537,
+      "text": "Pull the beef out and break each piece into 4-5 chunks, keeping some texture."
+    },
+    {
+      "t": 556,
+      "text": "Heat a generous squiggle of olive oil in a nonstick pan over medium-high heat and re-fry the beef 4-5 minutes for crisp edges. Add 2-3 cups of the jus and reduce by about half, watching the salt."
+    },
+    {
+      "t": 605,
+      "text": "Cut a 6-inch length of roll and crisp it in the oven 5 minutes. Add about 1/4 cup of giardiniera with its oil, at least 8 oz of the glazed beef and a ladle of jus from the pot."
+    },
+    {
+      "t": 641,
+      "text": "Wrap the sandwich tightly in parchment and serve."
+    }
+  ]
+}

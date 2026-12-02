@@ -1,0 +1,240 @@
+{
+  "slug": "one-pot-carbonara-brian-lagerstrom",
+  "market": "US",
+  "title": "One-Pot Bacon Carbonara for a Crowd",
+  "summary": "A one-pot spaghetti carbonara for eight: smoked bacon is rendered in a Dutch oven, the halved spaghetti cooks in the same pot, and a Parmigiano, Pecorino, egg and cornstarch mixture is tempered in and gently heated into a creamy sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/amJkDvYjOw8.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": 30,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Faster BETTER way to make Carbonara (25 Mins!)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/one-pot-carbonara/ (no servings or times given). Servings: 8, stated in the video ('can easily feed eight people'). Times: he calls it a 25-minute one-pot carbonara; the step times he gives (water cooked off about 5 min, bacon fried 5-10, pasta 10 covered, finishing 1-2, plus bringing 2.5 kg of water to a boil) add up to about 30 minutes of cooking, which we use (our estimate); prep (dicing bacon, grating 300 g of cheese, separating yolks) is not stated, so left null. Every amount is stated in grams in the video. Where the card differs the video wins: pasta water 2,500 g (captions '2 500 grams'; card 2250 mL). Salt: the 10 g of salt goes into the water the pasta cooks in, but this is a one-pot method and nothing is drained (2-3 cups of liquid remain and become the sauce), so the salt is counted. The 1/2 cup of water used to start rendering the bacon evaporates (listed, no nutrition). Bacon fat (judgment call, for the lead): the 650 g of raw smoked thick-cut bacon is counted in full, but he pours off about two-thirds of the rendered fat and keeps about 3 Tbsp; there is no way to subtract the discarded fat (roughly 6 Tbsp, about 75-80 g) with a non-negative line, so fat and calories are overstated by roughly 85 kcal per serving. The 10-12 bacon pieces on top of each bowl come from the same batch. Olive oil: 'a long squiggle' to start the bacon, no amount (card: 'a generous amount'), and most of the fat is poured off; excluded (house rule 24). Garnishes with no amount (extra grated Parmesan or Pecorino, a few grinds of black pepper) are excluded (house rule 8). Egg whites from the nine separated eggs are not used. Parmigiano and Pecorino use animal rennet, so this is not vegetarian.",
+  "ingredients": [
+    {
+      "group": "Egg and cheese mixture",
+      "ingredient": "parmigiano-reggiano",
+      "text": "150 g aged Parmigiano Reggiano (18 months), finely shredded",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "shredded on the fine (feathery) side of a box grater",
+      "basis": "stated",
+      "evidence": "in total i'll need 150 grams of parmesan",
+      "t": 92.4
+    },
+    {
+      "group": "Egg and cheese mixture",
+      "ingredient": "pecorino-romano",
+      "text": "150 g Pecorino Romano, finely shredded",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "shredded on the fine (feathery) side of a box grater",
+      "basis": "stated",
+      "evidence": "pecorino feather shred that until i've got 150 grams",
+      "t": 98.46
+    },
+    {
+      "group": "Egg and cheese mixture",
+      "ingredient": "egg",
+      "text": "3 large eggs",
+      "quantity": 3,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "crack three large eggs",
+      "t": 104.759
+    },
+    {
+      "group": "Egg and cheese mixture",
+      "ingredient": "egg-yolk",
+      "text": "9 egg yolks",
+      "quantity": 9,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "in goes nine egg yolks",
+      "t": 107.18
+    },
+    {
+      "group": "Egg and cheese mixture",
+      "ingredient": "black-pepper",
+      "text": "5-6 g cracked black pepper",
+      "quantity": 5.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "five to six grams of cracked black pepper",
+      "amount_note": "Video '5 to 6 g' (card 5-6 g); midpoint 5.5 g.",
+      "t": 120.659
+    },
+    {
+      "group": "Egg and cheese mixture",
+      "ingredient": "cornstarch",
+      "text": "10 g cornstarch",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams of cornstarch",
+      "t": 122.7
+    },
+    {
+      "group": "Bacon",
+      "ingredient": "bacon",
+      "text": "650 g (about 1 1/2 lb) very thick-cut smoked bacon, diced",
+      "quantity": 650,
+      "unit": "g",
+      "preparation": "cut into small squares",
+      "basis": "stated",
+      "evidence": "i've got 650 grams or just about a pound and a half of very thick cut stuff",
+      "amount_note": "Raw weight. About two-thirds of the rendered fat is poured off after frying (about 3 Tbsp kept); the raw bacon line still includes it (see notes).",
+      "t": 36.18
+    },
+    {
+      "group": "Bacon",
+      "ingredient": "olive-oil",
+      "text": "A long squiggle of olive oil, to start the bacon",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a long squiggle of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 148.62
+    },
+    {
+      "group": "Bacon",
+      "ingredient": "water",
+      "text": "About 1/2 cup water, to start rendering the bacon (cooks off)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about a half cup of water",
+      "t": 155.28
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "water",
+      "text": "2,500 g water, for cooking the pasta in the same pot",
+      "quantity": 2500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 2 500 grams of water",
+      "amount_note": "Captions read '2 500 grams'; the card says 2250 mL. The transcript wins. Not drained; the leftover liquid becomes the sauce.",
+      "t": 225.599
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "kosher-salt",
+      "text": "10 g salt, for the pasta water",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams of salt",
+      "amount_note": "Counted: one-pot method, the cooking water is not drained but becomes the sauce.",
+      "t": 239.519
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "2 lb (900 g) dried spaghetti, broken in half",
+      "quantity": 900,
+      "unit": "g",
+      "preparation": "broken in half",
+      "basis": "stated",
+      "evidence": "all 2 pounds or 900 grams of my halved spaghett",
+      "t": 242.159
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "Extra grated Parmesan or Pecorino, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "garnish with some grated parmesan or pecorino",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 437.819
+    },
+    {
+      "group": "To serve",
+      "ingredient": "black-pepper",
+      "text": "A few grinds of black pepper, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a few cranks of fresh cracked black peppy",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 442.919
+    }
+  ],
+  "steps": [
+    {
+      "t": 41,
+      "text": "Cut the bacon into roughly even small squares."
+    },
+    {
+      "t": 79,
+      "text": "Shred the Parmigiano and Pecorino on the fine, feathery side of a box grater into a large mixing bowl."
+    },
+    {
+      "t": 105,
+      "text": "Add the whole eggs, the yolks (keep the whites for another use), the cracked pepper and the cornstarch to the cheese."
+    },
+    {
+      "t": 145,
+      "text": "Set a 6 1/2-quart Dutch oven over medium heat, add a little olive oil, the bacon and about 1/2 cup of water. Simmer hard until the water has cooked off and the fat has rendered, about 5 minutes."
+    },
+    {
+      "t": 168,
+      "text": "Keep frying the bacon in its own fat 5-10 minutes, stirring every minute or so, until reddish-brown and just crisping at the edges."
+    },
+    {
+      "t": 180,
+      "text": "Take the pot off the heat and tip the bacon and fat into a bowl. Pour off about two-thirds of the fat, keeping about 3 tablespoons."
+    },
+    {
+      "t": 201,
+      "text": "Break the spaghetti in half so it fits and stirs easily in one pot."
+    },
+    {
+      "t": 224,
+      "text": "Return the pot to high heat, add the water and scrape up the browned bacon bits. Bring to a rolling boil, add the salt and the spaghetti and push the noodles under the water."
+    },
+    {
+      "t": 255,
+      "text": "Lower the heat to medium-low, cover and cook 10 minutes, stirring and re-submerging the noodles halfway, until just past al dente. About 2-3 cups of liquid should remain; add a cup or two of water if it looks dry."
+    },
+    {
+      "t": 362,
+      "text": "Ladle 1 1/2-2 cups of the hot cooking liquid into the egg and cheese bowl, whisking right away to temper it."
+    },
+    {
+      "t": 382,
+      "text": "Pour the egg mixture over the spaghetti, add the bacon and the reserved fat and stir to combine."
+    },
+    {
+      "t": 404,
+      "text": "Set the pot over very low heat and fold with tongs for 1-2 minutes, lifting from the bottom, until steamy and thickened but still saucy."
+    },
+    {
+      "t": 432,
+      "text": "Serve in bowls topped with a few extra bacon pieces, a little grated cheese and black pepper."
+    }
+  ]
+}

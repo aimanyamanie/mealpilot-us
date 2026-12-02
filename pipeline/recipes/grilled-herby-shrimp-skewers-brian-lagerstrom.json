@@ -1,0 +1,227 @@
+{
+  "slug": "grilled-herby-shrimp-skewers-brian-lagerstrom",
+  "market": "US",
+  "title": "Grilled Herby Shrimp Skewers",
+  "summary": "Large shrimp salted, coated in a basil-parsley-lemon zest marinade, skewered four to a stick and grilled hot, then brushed with more fresh marinade.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/a34svWWhVUk.json"
+  },
+  "cuisine": "Mediterranean",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Easy Marinades to INSTANTLY UPGRADE Your Cooking' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The shrimp dish made with the first (herby) marinade; the marinade itself is also its own component (herby-marinade-brian-lagerstrom). Written recipe: https://brianlagerstrom.com/recipes/herby-marinade/ (yield 1 cup of marinade for 1 kg / 2 lb shrimp; prep 30 min, cook 10 min). Times: cook 10 min from the card (the video grills about 5 minutes); prep is left null because the card's 30 minutes include the 10-minute salt rest and the 20-30 minute marinade (house rule 13), not hands-on work. Servings: not stated. He makes eight skewers of four 8/12-count shrimp from 2 lb; we count 4 servings of two skewers (about 8 oz raw each). Shrimp: peeled 8/12 count, entered as 2 lb as stated; he skewers through the tail, so tails seem to be left on, and their small shell weight is included in the 2 lb (slightly overstates the meat). Salt: he salts the shrimp separately at about 1 tsp or 5 g per lb, so 10 g for 2 lb (stated rate; he explains why he does not put the 15 g of salt into the marinade). Marinade: a thick, clinging paste that stays on the shrimp, so it counts (house rule 3). He tosses the shrimp with 'about half' of the batch and brushes 'just a little bit' of the reserved half on after grilling; the rest is kept as sauce or frozen. Each marinade line counts 62.5% of the batch: the stated half plus 25% of the reserved half for the brushing (house rule 10's brushed share; our estimate). Grill-grate oil (pan spray or an oiled paper towel) has no amount and is not counted. Soaked wooden skewers are equipment. Indoor option: a nonstick pan over medium heat, 2-3 minutes per side, keeping the shrimp moving because the sugar can burn.",
+  "ingredients": [
+    {
+      "group": "Shrimp",
+      "ingredient": "shrimp",
+      "text": "2 lb peeled 8/12-count shrimp (tails on)",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "grab 2 lbs of high surface area meat ... peeled 8 to 12 count shrimps",
+      "preparation": "peeled",
+      "t": 123.64
+    },
+    {
+      "group": "Shrimp",
+      "ingredient": "kosher-salt",
+      "text": "About 1 tsp (5 g) salt per lb of shrimp",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 1 teaspoon or 5 G per pound",
+      "amount_note": "5 g per lb stated, for 2 lb = 10 g (the card also says 5 g / 1 tsp per lb).",
+      "t": 137.44
+    },
+    {
+      "group": "Herby marinade (about half to marinate, a little brushed on)",
+      "ingredient": "basil-fresh",
+      "text": "15 g fresh basil leaves",
+      "quantity": 9.375,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "add 15 G of Basil",
+      "amount_source": "our_estimate",
+      "amount_note": "15 g stated (full batch, about 227 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 15 x 0.625 = 9.375 g.",
+      "t": 24.88
+    },
+    {
+      "group": "Herby marinade (about half to marinate, a little brushed on)",
+      "ingredient": "rosemary-fresh",
+      "text": "5 g fresh rosemary leaves",
+      "quantity": 3.125,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 G of Rosemary",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated (full batch, about 227 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 5 x 0.625 = 3.125 g.",
+      "t": 24.88
+    },
+    {
+      "group": "Herby marinade (about half to marinate, a little brushed on)",
+      "ingredient": "parsley",
+      "text": "25 g fresh parsley leaves (no stems)",
+      "quantity": 15.625,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 G of parsley leaves only",
+      "preparation": "leaves only",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (full batch, about 227 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 25 x 0.625 = 15.625 g.",
+      "t": 27.48
+    },
+    {
+      "group": "Herby marinade (about half to marinate, a little brushed on)",
+      "ingredient": "garlic",
+      "text": "3-4 garlic cloves (15 g)",
+      "quantity": 9.375,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "three to four garlic cloves",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/herby-marinade/",
+      "amount_note": "Video: 'three to four garlic cloves'; card: 15 g garlic (3-4 cloves). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 15 x 0.625 = 9.375 g.",
+      "t": 36.879
+    },
+    {
+      "group": "Herby marinade (about half to marinate, a little brushed on)",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 3.125,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 G of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated (full batch, about 227 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 5 x 0.625 = 3.125 g.",
+      "t": 36.879
+    },
+    {
+      "group": "Herby marinade (about half to marinate, a little brushed on)",
+      "ingredient": "sugar",
+      "text": "10 g sugar",
+      "quantity": 6.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 g of sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (full batch, about 227 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 10 x 0.625 = 6.25 g.",
+      "t": 38.8
+    },
+    {
+      "group": "Herby marinade (about half to marinate, a little brushed on)",
+      "ingredient": "oregano-dried",
+      "text": "2 g dried oregano",
+      "quantity": 1.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 G of oregano",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated (full batch, about 227 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 2 x 0.625 = 1.25 g.",
+      "t": 38.8
+    },
+    {
+      "group": "Herby marinade (about half to marinate, a little brushed on)",
+      "ingredient": "water",
+      "text": "40 g water",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "40 G of water",
+      "amount_source": "our_estimate",
+      "amount_note": "40 g stated (full batch, about 227 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 40 x 0.625 = 25 g.",
+      "t": 38.8
+    },
+    {
+      "group": "Herby marinade (about half to marinate, a little brushed on)",
+      "ingredient": "avocado-oil",
+      "text": "75 g avocado oil (neutral oil; not olive oil)",
+      "quantity": 46.875,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "75 G of neutral oil I'm using avocado",
+      "amount_source": "our_estimate",
+      "amount_note": "75 g stated (full batch, about 227 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 75 x 0.625 = 46.875 g.",
+      "t": 41.64
+    },
+    {
+      "group": "Herby marinade (about half to marinate, a little brushed on)",
+      "ingredient": "dijon-mustard",
+      "text": "25 g Dijon mustard",
+      "quantity": 15.625,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 G of Deon mustard",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (full batch, about 227 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 25 x 0.625 = 15.625 g.",
+      "t": 49.48
+    },
+    {
+      "group": "Herby marinade (about half to marinate, a little brushed on)",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 1-2 lemons (about 10 g)",
+      "quantity": 6.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "the zest of 1 to two lemons are about 10 G worth",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (full batch, about 227 g). Share: about half the batch tossed with the meat to marinate (he says 'about half of my marinade'; the card says half) + a little of the reserved half brushed on after cooking, counted as 25% of that half (house rule 10's brushed share) = 12.5%; 62.5% of the batch in total. 10 x 0.625 = 6.25 g.",
+      "t": 51.879
+    },
+    {
+      "group": "Grill",
+      "ingredient": "canola-oil",
+      "text": "Pan spray or an oiled paper towel, for the grates",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "pan spray or an olive oiled paper towel",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 243.519
+    }
+  ],
+  "steps": [
+    {
+      "t": 134,
+      "text": "Season the shrimp with about 5 g of salt per pound and let them sit for 10 minutes."
+    },
+    {
+      "t": 208,
+      "text": "Toss the shrimp with about half the herby marinade until well coated but not soaked; keep the rest. Refrigerate 20-30 minutes."
+    },
+    {
+      "t": 228,
+      "text": "Thread four shrimp onto each soaked wooden skewer, through the tail and then the thick end."
+    },
+    {
+      "t": 241,
+      "text": "Oil the grates of a very hot grill and grill the skewers about 3 minutes, flip, and cook about 2 minutes more, until about 130°F inside."
+    },
+    {
+      "t": 249,
+      "text": "Indoors, cook 8-12 shrimp at a time in a nonstick pan over medium heat for 2-3 minutes per side, keeping them moving so the marinade does not burn."
+    },
+    {
+      "t": 291,
+      "text": "Brush the cooked shrimp with a little of the reserved marinade before serving."
+    }
+  ]
+}

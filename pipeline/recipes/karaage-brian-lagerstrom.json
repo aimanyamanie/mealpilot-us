@@ -1,0 +1,313 @@
+{
+  "slug": "karaage-brian-lagerstrom",
+  "market": "US",
+  "title": "Triple-Fried Japanese Karaage",
+  "summary": "Bite-size chicken thigh pieces marinated in ginger, garlic, soy, mirin and sake, coated in moistened potato starch and fried three times for a brittle, long-lasting crunch, served with cabbage, lemon and a spicy Kewpie mayo.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/jIKzqNvj4Ps.json"
+  },
+  "cuisine": "Japanese",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Very Good Japanese Fried Chicken Recipe' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe (embeds this video): https://brianlagerstrom.com/recipes/karaage/ (serves 4; prep 25 min, cook 15 min). Not in the times: marinating, at least 30 minutes (card: up to 24 hours). Chicken: the video says 2 lb of boneless, skinless thighs (six thighs); the card says 1 kg. The transcript wins (2 lb, 907 g); servings stay at the card's 4. All other amounts match between video and card. Auto captions: 'Cy mayonnaise' is Kewpie. Marinade: thick (it contains 30 g cornstarch), stays on the chicken and is not poured off, so it counts in full (house rule 3). Sake is the first-named option; white wine is the alternative and is excluded (house rule 9); sake is cooking alcohol (house rule 17). Salt: the video says '8 g of salt', the card says kosher salt; entered by weight. MSG: he adds it (he says it is optional), so it counts. Dredge: 500 g potato starch (about a pound) moistened with about 30 sprays of water (3-4 Tbsp); a dry dredge, so 25% = 125 g counted (house rule 3). The misting water is not counted (no nutrients; it fries off). Frying oil: canola, about 2 quarts, excluded; absorbed oil counted at 10% of the raw fried weight (house rule 2): chicken 907.2 g + marinade 126 g + counted dredge 125 g = 1158.2 g, so 115.8 g. Spicy mayo (200 g Kewpie, 10 g seasoned rice vinegar, 5 g togarashi, 10 g chili oil) is served alongside for dipping, so it is excluded ('served on the side', house rule 1); he says paprika can replace togarashi and plain mayo with sriracha can replace the whole sauce. Seasoned rice vinegar uses the rice-vinegar slug and togarashi and chili oil are new slugs; none of them count. Finely shredded cabbage and a lemon are served on the plate with no amounts and are excluded (house rules 8 and 24).",
+  "ingredients": [
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "2 lb boneless, skinless chicken thighs (about 6), each cut into 4 pieces",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "preparation": "cut into 4 pieces each, about 1 1/2 inches across",
+      "evidence": "2 lbs of boneless ... skinless chicken thighs",
+      "amount_note": "Video: 2 lb. The card says 1 kg; the transcript wins.",
+      "t": 30.359
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "ginger",
+      "text": "10 g fresh ginger, grated unpeeled (about 1 Tbsp)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "preparation": "grated on a microplane, unpeeled",
+      "evidence": "knob of Ginger ... roughly 10 G Worth",
+      "t": 57.039
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "garlic",
+      "text": "10 g garlic (4-5 cloves), grated",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "preparation": "grated on a microplane",
+      "evidence": "four to five cloves of ... garlic about 10 G worth",
+      "t": 76.119
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "soy-sauce",
+      "text": "20 g soy sauce",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of soy sauce",
+      "t": 80.32
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "sesame-oil",
+      "text": "5 g sesame oil",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of sesame oil",
+      "t": 80.32
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "mirin",
+      "text": "20 g mirin",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of mirin",
+      "t": 80.32
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "sake",
+      "text": "20 g sake (or white wine)",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of sake or white wine",
+      "t": 82.96
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "white-wine",
+      "text": "White wine, instead of the sake",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "sake or white wine",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 82.96
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "kosher-salt",
+      "text": "8 g kosher salt",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 G of salt",
+      "amount_note": "Video: '8 g of salt'; the card names kosher salt.",
+      "t": 85.72
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "cornstarch",
+      "text": "30 g cornstarch",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of cornstarch",
+      "t": 85.72
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "msg",
+      "text": "3 g MSG (optional)",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 G of MSG",
+      "t": 85.72
+    },
+    {
+      "group": "Dredge",
+      "ingredient": "potato-starch",
+      "text": "500 g (about 1 lb) potato starch, for dredging",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about a pound worth of potato starch or ... about 500 G",
+      "amount_source": "our_estimate",
+      "amount_note": "500 g stated; 25% = 125 g counted as dredge that sticks (house rule 3).",
+      "t": 296.52
+    },
+    {
+      "group": "Dredge",
+      "ingredient": "water",
+      "text": "About 30 sprays of water (3-4 Tbsp), to moisten the starch",
+      "quantity": "3 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "30ish sprays of water maybe about 3 to 4 tablespoons",
+      "in_nutrition": false,
+      "excluded_reason": "misting water for the dredge; no nutrients, fries off",
+      "t": 301.16
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "About 2 quarts canola oil, half-filling a heavy pot, heated to 325°F",
+      "quantity": 2,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "halfway with canola oil in total I'm using about ... 2 quarts",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 171.84
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 115.8,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "halfway with canola oil in total I'm using about ... 2 quarts",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule 2): chicken 2 lb (907.2 g) + marinade 126 g (10 ginger + 10 garlic + 20 soy + 5 sesame oil + 20 mirin + 20 sake + 8 salt + 30 cornstarch + 3 MSG) + counted dredge 125 g = 1158.2 g x 10% = 115.8 g.",
+      "t": 171.84
+    },
+    {
+      "group": "Spicy mayo (served on the side)",
+      "ingredient": "mayonnaise",
+      "text": "200 g Kewpie mayonnaise",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of Cy ... mayonnaise",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 126.52
+    },
+    {
+      "group": "Spicy mayo (served on the side)",
+      "ingredient": "rice-vinegar",
+      "text": "10 g seasoned rice vinegar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of seasoned rice vinegar",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 136.04
+    },
+    {
+      "group": "Spicy mayo (served on the side)",
+      "ingredient": "togarashi",
+      "text": "5 g togarashi (or paprika)",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of ... togarashi",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 138.2
+    },
+    {
+      "group": "Spicy mayo (served on the side)",
+      "ingredient": "chili-oil",
+      "text": "About 10 g chili oil",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 10 G of chili oil",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 147.28
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cabbage-green",
+      "text": "Very finely shredded cabbage",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "very finely shredded ... cabbage",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 467.68
+    },
+    {
+      "group": "To serve",
+      "ingredient": "lemon-juice",
+      "text": "Lemon wedges",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a lemon to ... bring a little bit of acidity",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 472.28
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "Cut each chicken thigh into four even pieces, roughly 1 1/2 inches across, and put them in a medium bowl."
+    },
+    {
+      "t": 57,
+      "text": "Grate the ginger (no need to peel it) and the garlic straight over the chicken, then add the soy sauce, sesame oil, mirin, sake, salt, cornstarch and MSG. Mix until every piece is coated and refrigerate at least 30 minutes."
+    },
+    {
+      "t": 122,
+      "text": "For the spicy mayo, stir the Kewpie mayonnaise, seasoned rice vinegar, togarashi and chili oil together in a small bowl."
+    },
+    {
+      "t": 168,
+      "text": "Half-fill a heavy pot with canola oil (about 2 quarts) and heat it to 325°F."
+    },
+    {
+      "t": 295,
+      "text": "Put the potato starch in a bowl, mist it with about 30 sprays of water and toss with your hands, breaking up big clumps, until it looks like lumpy wet snow."
+    },
+    {
+      "t": 330,
+      "text": "Toss half the chicken in the starch. Then, piece by piece, crumble extra moistened starch onto both sides, press it on firmly and shake off the loose bits."
+    },
+    {
+      "t": 366,
+      "text": "Lower the pieces into the oil with a spider. After 20-30 seconds, nudge them gently so they don't stick. Fry about 2 1/2 minutes until just lightly colored, then drain on a wire rack for 1 minute."
+    },
+    {
+      "t": 404,
+      "text": "Fry again for 90 seconds until medium brown and rest 1 minute on the rack, then fry a third time for 90 seconds until deep reddish-brown and very crisp."
+    },
+    {
+      "t": 450,
+      "text": "Keep the first batch warm on the rack in a 200°F oven while you coat and fry the second half."
+    },
+    {
+      "t": 465,
+      "text": "Serve with a pile of very finely shredded cabbage, the spicy mayo and lemon wedges."
+    }
+  ]
+}

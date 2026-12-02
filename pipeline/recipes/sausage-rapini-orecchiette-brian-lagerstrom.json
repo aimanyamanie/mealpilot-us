@@ -1,0 +1,162 @@
+{
+  "slug": "sausage-rapini-orecchiette-brian-lagerstrom",
+  "market": "US",
+  "title": "Italian Sausage and Rapini Orecchiette",
+  "summary": "Orecchiette tossed with well-browned crumbled Italian sausage and blanched rapini in a butter and Parmesan pan sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/3klNRVxgnM4.json"
+  },
+  "cuisine": "Italian",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '4 Simple Italian Dishes Anyone Can Master' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes four dishes; each is its own file. Written recipe: https://brianlagerstrom.com/recipes/italian-sausage-and-rapini-pasta/ ('Italian Sausage and Rapini Pasta'; serves 2; prep 10 min, cook 15 min). All amounts are stated in grams in the video and match the card, except the olive oil ('a long squiggle', no amount; 1 Tbsp is our estimate) and the pasta water (half a cup in the video, reserve 1 cup on the card; water only). Rapini: new slug broccoli-rabe; he says kale or Swiss chard can replace it (alternatives, not counted). The captions mangle rapini ('Rini') and orecchiette ('orete'). Sausage: two large raw Italian sausages, 225 g; casings are not mentioned. Butter: unsalted per the card. Not counted: the salt in the blanching and pasta water (house rule 4) and the Parmesan, black pepper and chili-flake garnish (no amounts).",
+  "ingredients": [
+    {
+      "group": "Pasta",
+      "ingredient": "broccoli-rabe",
+      "text": "150 g rapini (about half a bunch), stems removed, cut in 1-inch pieces",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "half a bunch or about 150 g of chopped rini",
+      "preparation": "cut into 1-inch pieces, blanched 30 seconds",
+      "t": 535.08
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "kosher-salt",
+      "text": "Salt, for the blanching and pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "salty boiling water",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water",
+      "t": 537.2
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "225 g dried orecchiette",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of orete",
+      "t": 563.8
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "olive-oil",
+      "text": "A long squiggle of olive oil",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a long squiggle of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 1 Tbsp is our estimate.",
+      "t": 582.36
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "italian-sausage",
+      "text": "2 large Italian sausages (225 g, about 1/2 lb)",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two large italian sausages combined these weigh 225 g",
+      "preparation": "browned and crumbled small",
+      "t": 584.839
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "water",
+      "text": "About 1/2 cup pasta water",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a/2 cup measure and scoop out some pasta water",
+      "amount_note": "Video: a half-cup measure of pasta water (the card says reserve 1 cup). Its salt is not counted (house rule 4).",
+      "t": 627.64
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "butter-unsalted",
+      "text": "115 g (1 stick) unsalted butter",
+      "quantity": 115,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one stick of butter or 11 15",
+      "t": 637.2
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "parmigiano-reggiano",
+      "text": "40 g grated Parmesan",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 g of grated parmesan cheese",
+      "preparation": "grated",
+      "t": 654.68
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "More grated Parmesan, cracked black pepper and red chili flakes, to finish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "grated parmesan cheese some cracked black pepper and then some red chili flake",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 672.519
+    }
+  ],
+  "steps": [
+    {
+      "t": 532,
+      "text": "Blanch the chopped rapini in a big pot of salted boiling water for 30 seconds, then lift it onto paper towels and get it as dry as possible."
+    },
+    {
+      "t": 562,
+      "text": "Cook the orecchiette in the same water until tender with a little bite, about 8 minutes."
+    },
+    {
+      "t": 580,
+      "text": "Meanwhile, heat olive oil in a large nonstick pan over medium-high, add the sausage and brown it, then smash it 2-3 minutes into crumbles of 1/2 inch or smaller."
+    },
+    {
+      "t": 610,
+      "text": "Toss in the rapini to sizzle off its moisture and lift the browned bits."
+    },
+    {
+      "t": 625,
+      "text": "Add about half a cup of pasta water, then lift the pasta into the pan. Add the butter and toss until glossy and emulsified."
+    },
+    {
+      "t": 652,
+      "text": "Turn off the heat, add the Parmesan and toss a few more times until it melts in smoothly."
+    },
+    {
+      "t": 668,
+      "text": "Serve in shallow bowls topped with more Parmesan, black pepper and chili flakes."
+    }
+  ]
+}

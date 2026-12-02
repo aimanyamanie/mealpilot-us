@@ -1,0 +1,261 @@
+{
+  "slug": "bean-and-bacon-breakfast-tacos-brian-lagerstrom",
+  "market": "US",
+  "title": "Bean and Bacon Breakfast Tacos",
+  "summary": "Corn tortillas spread with doctored-up canned refried beans (lime, cumin, garlic and onion powder, chili flakes), topped with crispy thick-cut bacon, a crispy fried egg, chili crisp, queso fresco, cilantro and pickled red onions.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/tjrjrQ-mRdg.json"
+  },
+  "cuisine": "Tex-Mex",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'These SUPERFAST Tacos Redefine Breakfast.' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Second of three tacos in the video; the first is hash-brown-quesadilla-tacos-brian-lagerstrom, and the third (chorizo and egg) is already in the catalogue as chorizo-egg-tacos-brian-lagerstrom. Written recipe: https://brianlagerstrom.com/recipes/bean-bacon-breakfast-taco/ (4 tacos; prep 5 min, cook 10 min). Servings: 4 tacos, one per serving (he uses a quarter of the bacon per taco; the card yields 4). Bacon: four thick slices of about 1 oz each, 4 oz (card: 110 g); counted as raw bacon. Most of the fat renders out and is drained on paper towels, so the raw record overstates the fat; the lead may prefer the cooked-bacon record with a cooked weight. Refried beans: one can (Siete brand in the video); the card gives 425 g. Lime: the juice of half a lime in the video and in the card's method (the card's ingredient list says one lime's worth); the transcript wins. Water: 'maybe a half cup' to loosen the beans (card: a splash). Seasonings (our estimates, house rule 4): a strong pinch of ground cumin 0.5 g; a little garlic powder 0.3 g and onion powder 0.3 g; some red chili flakes 0.3 g; a strong pinch of salt 1 g; a little black pepper 0.2 g; salt on the four eggs 1.5 g (he cooks them exactly as for the first taco, with a generous pinch each). Eggs: one per taco (card: 4 eggs). Tortillas: white corn (card: 4); 4 x 26 g (standard 6-inch) = 104 g is our conversion. Not counted: the bacon fat left in the pan for the eggs (no amount), and the toppings with no amounts: chili crisp (or Sriracha), crumbled queso fresco, chopped cilantro and pickled red onions (or pickled jalapeños). Pickled red onions are listed with the red-onion record.",
+  "ingredients": [
+    {
+      "group": "Bacon",
+      "ingredient": "bacon",
+      "text": "4 slices thick-cut bacon (about 1 oz each), cut into chunky squares",
+      "quantity": 4,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "four slices of thick cut bacon ... about one ounce a piece",
+      "preparation": "cut into squares, rendered under a lid until crisp, drained",
+      "amount_note": "Video: 4 thick slices of about 1 oz each (or 8 thin slices); card: 110 g. Raw weight; rendered fat is drained (see notes).",
+      "t": 279.72
+    },
+    {
+      "group": "Beans",
+      "ingredient": "refried-beans-canned",
+      "text": "1 can (425 g) refried beans",
+      "quantity": 425,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a can of refried beans",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/bean-bacon-breakfast-taco/",
+      "amount_note": "Video: one can (Siete brand), no weight; card: 425 g canned refried beans.",
+      "t": 413.64
+    },
+    {
+      "group": "Beans",
+      "ingredient": "lime-juice",
+      "text": "Juice of 1/2 lime",
+      "quantity": "1/2",
+      "unit": "lime",
+      "basis": "stated",
+      "evidence": "the juice of half of a lime",
+      "t": 444.54
+    },
+    {
+      "group": "Beans",
+      "ingredient": "cumin",
+      "text": "A strong pinch of ground cumin",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of cumin",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a strong pinch'; card: 1 pinch). 0.5 g is our estimate.",
+      "t": 444.54
+    },
+    {
+      "group": "Beans",
+      "ingredient": "garlic-powder",
+      "text": "A little garlic powder",
+      "quantity": 0.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a little garlic powder",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little'; card: 1 pinch). 0.3 g is our estimate.",
+      "t": 444.54
+    },
+    {
+      "group": "Beans",
+      "ingredient": "onion-powder",
+      "text": "A little onion powder",
+      "quantity": 0.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a little onion powder",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little'; card: 1 pinch). 0.3 g is our estimate.",
+      "t": 444.54
+    },
+    {
+      "group": "Beans",
+      "ingredient": "chili-flakes",
+      "text": "Some red chili flakes",
+      "quantity": 0.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "some red chill really Flakes",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('some'; card: 1 pinch). 0.3 g is our estimate.",
+      "t": 448.98
+    },
+    {
+      "group": "Beans",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt and then a little bit of cracked black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a strong pinch'; card: 1 pinch kosher salt). 1 g is our estimate (house rule 4); canned beans are already salted.",
+      "t": 448.98
+    },
+    {
+      "group": "Beans",
+      "ingredient": "black-pepper",
+      "text": "A little cracked black pepper",
+      "quantity": 0.2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a little bit of cracked black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little bit'; card: 1 pinch). 0.2 g is our estimate.",
+      "t": 448.98
+    },
+    {
+      "group": "Beans",
+      "ingredient": "water",
+      "text": "About 1/2 cup water, to loosen",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "maybe a half cups worth of water",
+      "t": 457.68
+    },
+    {
+      "group": "Tacos",
+      "ingredient": "egg",
+      "text": "4 large eggs (1 per taco), fried crisp",
+      "quantity": 4,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "fry my egg",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/bean-bacon-breakfast-taco/",
+      "amount_note": "Video: one egg per taco, shown for one taco; card: 4 eggs.",
+      "t": 480.06
+    },
+    {
+      "group": "Tacos",
+      "ingredient": "kosher-salt",
+      "text": "A generous pinch of salt per egg",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "cook the egg exactly the same as I did for taco one",
+      "amount_source": "our_estimate",
+      "amount_note": "Eggs cooked as for the first taco (a generous pinch of salt each). 1.5 g for four eggs is our estimate (house rule 4).",
+      "t": 480.06
+    },
+    {
+      "group": "Tacos",
+      "ingredient": "corn-tortilla",
+      "text": "4 white corn tortillas",
+      "quantity": 104,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "drop a tortilla in My Pan",
+      "amount_source": "our_estimate",
+      "amount_note": "Card: 4 white corn tortillas (the video shows one per taco). 4 x 26 g (a standard 6-inch corn tortilla) = 104 g is our conversion.",
+      "t": 474.6
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "chili-crisp",
+      "text": "Chili crisp (or Sriracha)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "pantry ingredient chili crisp",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 507.3
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "queso-fresco",
+      "text": "Crumbled queso fresco",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "crumbly light queso fresco",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 518.52
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "cilantro",
+      "text": "Chopped fresh cilantro",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "chopped fresh cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 523.86
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "onion-red",
+      "text": "Pickled red onions (or pickled jalapeños)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "pickled red onions",
+      "preparation": "pickled",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 523.86
+    }
+  ],
+  "steps": [
+    {
+      "t": 279,
+      "text": "Cut four thick slices of bacon in half lengthwise, then across into chunky squares."
+    },
+    {
+      "t": 295,
+      "text": "Put the bacon in a dry pan over medium-high heat and cover with a lid; after 3-5 minutes, when most of the fat has rendered, uncover, stir and crisp 2-3 minutes more, 8-9 minutes in all. Drain on paper towels."
+    },
+    {
+      "t": 433,
+      "text": "Put the refried beans in a bowl, cover with a damp paper towel and microwave 2 minutes."
+    },
+    {
+      "t": 444,
+      "text": "Stir in the lime juice, cumin, garlic powder, onion powder, chili flakes, salt and black pepper, then about half a cup of water until creamy; taste."
+    },
+    {
+      "t": 474,
+      "text": "Warm a corn tortilla in a pan, and fry an egg per taco in the bacon pan over medium heat, hard on the bottom, 3-4 minutes, until crisp-edged with a runny yolk."
+    },
+    {
+      "t": 490,
+      "text": "Build each taco: spread the beans on the tortilla, add a quarter of the bacon and a fried egg, then chili crisp, queso fresco, cilantro and pickled red onions."
+    }
+  ]
+}

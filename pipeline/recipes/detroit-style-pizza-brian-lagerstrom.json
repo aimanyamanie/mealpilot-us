@@ -1,0 +1,279 @@
+{
+  "slug": "detroit-style-pizza-brian-lagerstrom",
+  "market": "US",
+  "title": "Extra-Crispy Detroit-Style Pan Pizza",
+  "summary": "A high-hydration, cold-fermented dough proofed in oiled Detroit pans, covered edge to edge with grated brick cheese and four dollops of thick garlicky tomato sauce, baked on a steel, then re-crisped out of the pan for a glassy bottom and fried cheese edges.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/9v60RaIPcRA.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": 30,
+  "cook_minutes": 25,
+  "times_basis": "estimated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Extra Crispy Detroit Style Pan Pizza Recipe' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/detroit-pizza/ (the '2.0' version in this video: yield 2 pizzas, 8x10 inches; prep '1 day', mostly fermentation; cook 25 min). An older version, https://brianlagerstrom.com/recipes/detroit-style-pizza/ (Detroit Style Pepperoni Pizza: same-day dough, pepperoni, 300 g brick cheese), is a different recipe; we used it only for two oil amounts and the chili flakes (see below). Servings: 4, our estimate of a meal-sized serving: each 8x10 pizza cut into 4 squares, 2 squares per person. Times: cook 25 min is the card's; prep 30 min is our estimate of hands-on time (mixing, two sets of folds, dividing, panning, the sauce). Not in the times: 30 + 30 + 60 minutes of room-temperature fermentation, the overnight cold ferment (card: 8-24 hours), about 1 hour of proofing in the pans and the 5-minute rest on a rack. All dough, sauce and cheese amounts are stated in the video in grams; the crushed tomatoes are 'a 28 oz can' (card: 800 g). Pan oil: he oils the pans 'heavily' with olive oil and the current card gives no amount; since the oil fries the bottom crust and stays with the pizza, we count it (rule 24 judgment call) at the older card's 50 g oil for coating the two pans. Sauce oil: 'a long ziggy' of olive oil, no amount on the current card; we use the older card's 2 Tbsp. Chili flakes: 'a strong pinch' (current card: 1 pinch); we use the older card's 1 g. The whole sauce batch (a 28 oz can reduced by half) is counted: he spoons four medium dollops onto each pizza and does not say any is left over (a judgment call; house rule 10 would count 50% if it were a larger batch). Cheese: about 125 g grated Wisconsin brick cheese per pizza, 250 g for two; full-fat mozzarella is the suggested substitute and not counted. Dusting flour for the counter is excluded (house rule 15). He reheats the baked pizzas directly on the steel for 3-5 minutes for extra crispness. A stand mixer (7-8 min on medium-high) can replace the hand mix; 8x8 brownie pans can replace Lloyd pans.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "250 g warm water",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 g of water",
+      "t": 43.2
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "3 g instant yeast",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 G of instant yeast",
+      "t": 43.2
+    },
+    {
+      "group": "Dough",
+      "ingredient": "kosher-salt",
+      "text": "9 g kosher salt",
+      "quantity": 9,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "9 G of salt",
+      "amount_note": "Amount from the video; the card specifies kosher salt.",
+      "t": 46.0
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "365 g bread flour",
+      "quantity": 365,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "365 G of bread flour",
+      "t": 48.64
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour, for the counter",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "onto a flowered surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 249.239
+    },
+    {
+      "group": "Dough",
+      "ingredient": "olive-oil",
+      "text": "Olive oil, to coat the two pans heavily",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "heavily Olive oiled Lloyd pans",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/detroit-style-pizza/",
+      "amount_note": "No amount in the video or on the current card. The older Detroit pizza card (same two 8x10 Lloyd pans) lists 50 g oil for coating the pans; we use it. Counted because the oil fries the bottom crust and stays with the pizza.",
+      "t": 286.759
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomatoes-crushed",
+      "text": "1 can (28 oz) crushed tomatoes",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "28 Oz can of crushed tomatoes",
+      "amount_note": "Video: a 28 oz can; card: 800 g.",
+      "t": 379.28
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomato-paste",
+      "text": "50 g tomato paste",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of tomato paste",
+      "t": 381.599
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "7 g kosher salt",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 G of salt",
+      "t": 383.599
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sugar",
+      "text": "12 g sugar",
+      "quantity": 12,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "12 g of sugar",
+      "t": 383.599
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "oregano-dried",
+      "text": "1/2 g dried oregano",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "half G of oregano",
+      "t": 386.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "basil-dried",
+      "text": "1/2 g dried basil",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "half G of basil",
+      "t": 386.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chili-flakes",
+      "text": "A strong pinch of chili flakes",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "strong pinch of chili flakes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/detroit-style-pizza/",
+      "amount_note": "Video: 'a strong pinch'; current card: 1 pinch. The older Detroit pizza card lists 1 g chili flakes for the same sauce; we use it.",
+      "t": 388.319
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "A long drizzle of olive oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "long Ziggy of olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/detroit-style-pizza/",
+      "amount_note": "Video: 'a long ziggy'; current card: 'a large drizzle'. The older Detroit pizza card lists 2 Tbsp olive oil for the sauce; we use it.",
+      "t": 400.72
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "10 g garlic, minced",
+      "quantity": 10,
+      "unit": "g",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "10 G of minced garlic",
+      "t": 400.72
+    },
+    {
+      "group": "Topping",
+      "ingredient": "brick-cheese",
+      "text": "About 250 g Wisconsin brick cheese, grated (about 125 g per pizza)",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "grated",
+      "basis": "stated",
+      "evidence": "125 G of grated cheese",
+      "amount_note": "Video: about 125 g per pizza x 2 pizzas = 250 g (card: 250 g).",
+      "t": 545.64
+    },
+    {
+      "group": "Topping",
+      "ingredient": "mozzarella-whole-milk",
+      "text": "Or, instead of brick cheese: full-fat block mozzarella",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "full fat mozzarella block",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 530.24
+    }
+  ],
+  "steps": [
+    {
+      "t": 40,
+      "text": "In a medium bowl, stir the water, yeast, salt and bread flour with a sturdy spoon until it clumps, then mix and squeeze with a wet hand 1-2 minutes. The dough will stay shaggy and sticky."
+    },
+    {
+      "t": 104,
+      "text": "Cover and rest 30 minutes. Do 5-6 stretch-and-folds around the bowl, then round the dough and tuck the tension underneath."
+    },
+    {
+      "t": 140,
+      "text": "Rest 30 minutes more, repeat the folds and rounding, then cover and ferment 1 hour until about doubled."
+    },
+    {
+      "t": 191,
+      "text": "Refrigerate the dough overnight (about 24 hours)."
+    },
+    {
+      "t": 242,
+      "text": "Turn the dough onto a floured counter, flatten it into a rough square and cut it into two pieces of about 310 g."
+    },
+    {
+      "t": 261,
+      "text": "Oil two 8x10 Detroit pans heavily with olive oil, add the dough and dimple it out with your fingertips rather than pulling it."
+    },
+    {
+      "t": 299,
+      "text": "Cover and proof about 30 minutes somewhere warm, around 90°F."
+    },
+    {
+      "t": 379,
+      "text": "For the sauce, blend the crushed tomatoes, tomato paste, salt, sugar, oregano, basil and chili flakes until smooth with an immersion blender."
+    },
+    {
+      "t": 396,
+      "text": "Warm olive oil in a nonstick pan over medium heat and fry the garlic until fragrant and just turning light golden. Add the tomatoes, bring to a simmer and reduce by half, about 10 minutes, until very thick."
+    },
+    {
+      "t": 433,
+      "text": "Dimple the dough again with wet fingertips to reach the corners, cover and proof about 30 minutes more until it fills the pans and has risen about an inch. Preheat the oven to 500°F with a pizza steel or stone."
+    },
+    {
+      "t": 543,
+      "text": "Spread about 125 g grated brick cheese over each dough all the way to the edges, then add four medium dollops of sauce and spread them a little."
+    },
+    {
+      "t": 563,
+      "text": "Bake on the steel 10-14 minutes until the cheese edges are fried and brown."
+    },
+    {
+      "t": 593,
+      "text": "Slide the pizzas out of the pans onto a wire rack and rest 5 minutes."
+    },
+    {
+      "t": 619,
+      "text": "For a glassy, extra-crispy bottom, put the pizzas directly on the steel for another 3-5 minutes, then slice into squares."
+    }
+  ]
+}

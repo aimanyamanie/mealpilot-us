@@ -1,0 +1,363 @@
+{
+  "slug": "ground-beef-stroganoff-brian-lagerstrom",
+  "market": "US",
+  "title": "Creamy Ground Beef Stroganoff with Egg Noodles",
+  "summary": "Broiler-browned ground beef simmered in a mushroom, white wine and beef-base gravy given body with gelatin, finished with cream, sour cream, Dijon and plenty of black pepper, and tossed with curly egg noodles.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/WrI_lMhc9Jw.json"
+  },
+  "cuisine": "American (Eastern European-inspired)",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 45,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Mom Style Creamy Ground Beef Stroganoff' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/ground-beef-stroganoff/ (embeds this video; serves 6; prep 30 min, cook 45 min). Not the same dish as cheeseburger-casserole-brian-lagerstrom (a different written recipe). Ground beef: 85/15; the video says '2 lbs of meat' (907 g), the card says 1 kg; the transcript wins. It is broiled as a sheet and all the fat and drippings on the tray go into the pot, so it is counted in full. Seasoning for the beef: 'about 2 teaspoons give or take' of salt and 'the same amount of black pepper' (video; the card gives no amounts); kosher salt per the card, counted at 3 g per tsp. Onion: 'one whole white onion' in the video; the card weighs it at 125 g, which we use. Mushroom oil: the video says 'a long squiggy of olive oil maybe 3 tablespoons'; the card says about 3 Tbsp neutral oil; the transcript wins (olive oil). Salt pinches with the mushrooms ('a small pinch') and the onions ('another tiny pinch') are our estimates, 0.5 g and 0.3 g (house rule 4). Gelatin: three packets in the video; the card gives 21 g (3 packets), which we use. Wine: 175 g dry white (boxed Chardonnay), reduced; counted as cooking alcohol (house rule 17). Noodles: 340 g (12 oz) dry egg noodles, cooked about 10 minutes; the 'two big grips' of salt in the pasta water are excluded (house rule 4). Olive oil tossed with the drained noodles: 'a long squeezer' in the video; the card says 1-2 Tbsp, midpoint 1.5 Tbsp. Black pepper to finish: '4 to 5 G' (card 5 g); we use 4.5 g. Not counted: the fresh dill and chives garnish (no amount; house rule 8). He mentions homemade roasted meat stock as an alternative to water plus beef base; not used.",
+  "ingredients": [
+    {
+      "group": "Beef",
+      "ingredient": "beef-ground-85",
+      "text": "2 lb 85/15 ground beef",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "this is 2 lbs of meat",
+      "preparation": "pressed into a 1/4-inch sheet and broiled",
+      "amount_note": "Video: 2 lb; card: 1 kg. The transcript wins.",
+      "t": 42.48
+    },
+    {
+      "group": "Beef",
+      "ingredient": "kosher-salt",
+      "text": "About 2 tsp kosher salt",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "season the top side with salt about 2 teaspoons",
+      "t": 36.48
+    },
+    {
+      "group": "Beef",
+      "ingredient": "black-pepper",
+      "text": "About 2 tsp ground black pepper",
+      "quantity": 2,
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "the same amount of black pepper",
+      "t": 40.719
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "onion",
+      "text": "1 white onion (about 125 g), small-medium dice",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one whole white onion",
+      "preparation": "small to medium dice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/ground-beef-stroganoff/",
+      "amount_note": "Video: 'one whole white onion'; card: 125 g white onion, small diced.",
+      "t": 72.24
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "20 g garlic (4-5 cloves), pressed",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "in total I'll need about 20 G",
+      "preparation": "pressed",
+      "t": 87.2
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "mushroom-cremini",
+      "text": "450 g (1 lb) baby bella mushrooms, sliced",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 G of baby bella mushrooms",
+      "preparation": "brushed clean, sliced",
+      "t": 91.2
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "About 3 Tbsp olive oil",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "olive oil maybe 3 tablespoons",
+      "t": 169.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "A small pinch of salt, with the mushrooms",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a small pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 0.5 g is our estimate (house rule 4).",
+      "t": 173.519
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "A tiny pinch of salt, with the onion",
+      "quantity": 0.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "another tiny pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 0.3 g is our estimate (house rule 4).",
+      "t": 190.28
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomato-paste",
+      "text": "25 g tomato paste",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of tomato paste",
+      "t": 208.64
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "flour-all-purpose",
+      "text": "50 g all-purpose flour",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of allpurpose flour",
+      "t": 211.2
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "white-wine",
+      "text": "175 g dry white wine (about one large glass)",
+      "quantity": 175,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "175 G or one large glasses worth of white wine",
+      "t": 224.84
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "worcestershire-sauce",
+      "text": "40 g Worcestershire sauce",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 G of worch",
+      "t": 250.519
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "water",
+      "text": "500 g water",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "500 G of water",
+      "t": 257.479
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "gelatin",
+      "text": "3 packets (21 g) unflavored powdered gelatin",
+      "quantity": 21,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three packets of powdered gelatin",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/ground-beef-stroganoff/",
+      "amount_note": "Video: three packets; card: 21 g powdered gelatine, 3 packets.",
+      "t": 257.479
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "beef-base-paste",
+      "text": "50 g Better Than Bouillon roasted beef base",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of better than buan roasted beef base",
+      "t": 270.84
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "kosher-salt",
+      "text": "Two big grips of salt, for the noodle water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "two big grips of salt",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water",
+      "t": 393.36
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "egg-noodles-dry",
+      "text": "340 g (12 oz) dry egg noodles",
+      "quantity": 340,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "12 oz or 340 G of egg noodles",
+      "t": 395.759
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "olive-oil",
+      "text": "1-2 Tbsp olive oil, tossed with the drained noodles",
+      "quantity": 1.5,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a long squeezer of olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/ground-beef-stroganoff/",
+      "amount_note": "Video: 'a long squeezer of olive oil'; card: 1-2 Tbsp olive oil, midpoint 1.5 Tbsp used.",
+      "t": 439.56
+    },
+    {
+      "group": "To finish",
+      "ingredient": "heavy-cream",
+      "text": "225 g heavy cream",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of heavy cream",
+      "t": 445.56
+    },
+    {
+      "group": "To finish",
+      "ingredient": "sour-cream",
+      "text": "75 g sour cream",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 G of sour cream",
+      "t": 466.479
+    },
+    {
+      "group": "To finish",
+      "ingredient": "dijon-mustard",
+      "text": "30 g Dijon mustard",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of Deon mustard",
+      "t": 466.479
+    },
+    {
+      "group": "To finish",
+      "ingredient": "black-pepper",
+      "text": "4-5 g ground black pepper",
+      "quantity": 4.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "4 to 5 G of ground black pepper",
+      "amount_note": "Video: 4-5 g (card 5 g); midpoint 4.5 g used.",
+      "t": 469.4
+    },
+    {
+      "group": "To serve",
+      "ingredient": "dill-fresh",
+      "text": "Fresh dill, chopped",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "fresh dill",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 517.56
+    },
+    {
+      "group": "To serve",
+      "ingredient": "chives",
+      "text": "Fresh chives, minced",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "minced chives",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 519.2
+    }
+  ],
+  "steps": [
+    {
+      "t": 26,
+      "text": "Press the ground beef into a sheet about 1/4 inch thick on a sheet tray. Season the top with about 2 teaspoons each of salt and black pepper."
+    },
+    {
+      "t": 47,
+      "text": "Broil on high 10-15 minutes, until the top is deeply browned. Cool about 5 minutes, then crumble it finely."
+    },
+    {
+      "t": 72,
+      "text": "Meanwhile dice the onion, press the garlic, and brush clean and slice the mushrooms."
+    },
+    {
+      "t": 163,
+      "text": "Heat a large heavy pot over medium-high, add the olive oil, the mushrooms and a small pinch of salt, and cook until they release their water and the pot is dry again, about 5 minutes in all."
+    },
+    {
+      "t": 188,
+      "text": "Add the onion, garlic and a tiny pinch of salt and cook until softened, using their moisture to loosen the browned bits."
+    },
+    {
+      "t": 208,
+      "text": "Stir in the tomato paste and flour and cook 1-2 minutes until the paste darkens."
+    },
+    {
+      "t": 224,
+      "text": "Add the white wine, scrape up the flour and reduce until almost gone, about a minute."
+    },
+    {
+      "t": 250,
+      "text": "Add the Worcestershire, then the water whisked with the gelatin and beef base. Bring to a simmer to thicken."
+    },
+    {
+      "t": 372,
+      "text": "Add the crumbled beef and any fat and drippings from the tray, return to a low simmer and reduce about 10 minutes."
+    },
+    {
+      "t": 391,
+      "text": "Meanwhile boil the egg noodles in well-salted water about 10 minutes until just past al dente. Drain, rinse briefly with cold water and toss with the olive oil."
+    },
+    {
+      "t": 443,
+      "text": "When the sauce has reduced by about half, stir in the cream and simmer about 10 minutes, stirring every couple of minutes, until thick."
+    },
+    {
+      "t": 464,
+      "text": "Stir in the sour cream, Dijon and black pepper."
+    },
+    {
+      "t": 486,
+      "text": "Fold in the noodles until evenly coated. Serve topped with chopped dill and chives."
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "slug": "taco-sauce-brian-lagerstrom",
+  "market": "US",
+  "title": "Bri-Tega Guajillo Taco Sauce",
+  "summary": "A homemade take on squeeze-bottle taco sauce: tomato sauce blended smooth with soaked guajillo chiles, cider vinegar, a little sugar and dried spices. Makes a double batch to freeze.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/vXFme2T8Ot4.json"
+  },
+  "cuisine": "Tex-Mex",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 30,
+  "servings_basis": "estimated",
+  "prep_minutes": 20,
+  "cook_minutes": null,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'EPIC Taco Night That’s 100x Better than Taco Bell!' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/crunchy-tacos/ (the 'BRI-TEGA Taco Sauce' section of the crunchy tacos card; the card gives times only for the whole taco recipe). Every amount is stated in grams in the video and matches the card. The auto-captions render the name as 'briga' and the chiles as 'guo chilies' (guajillo, per the card). Servings: 30 of 2 Tbsp, our estimate (house rule 14): the ingredients weigh about 890 g, roughly 3 3/4 cups once blended with the soaked chiles; he serves about a cup for 6-8 people, i.e. about 2 Tbsp each, and freezes about half the batch. Times: prep 20 min is our estimate (10-15 min chile soak plus 2-3 min blending); there is no cooking. The water used to soak the chiles is discarded and not listed. The tacos it goes on are crunchy-beef-tacos-brian-lagerstrom.",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "tomato-sauce",
+      "text": "400 g tomato sauce",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 G of tomato sauce",
+      "t": 138.76
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "dried-chili",
+      "text": "4 dried guajillo chiles (about 25 g), stemmed, seeded and soaked",
+      "quantity": 25,
+      "unit": "g",
+      "preparation": "stemmed, seeded, softened 10-15 min in hot water",
+      "basis": "stated",
+      "evidence": "four softened guo chilies or about 25 G worth",
+      "t": 138.76
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "water",
+      "text": "300 g water",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 G of water",
+      "t": 155.04
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sugar",
+      "text": "20 g sugar",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of sugar",
+      "t": 157.48
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "paprika",
+      "text": "10 g paprika",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of paprika",
+      "t": 157.48
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic-powder",
+      "text": "10 g garlic powder",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of garlic powder",
+      "t": 160.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "cumin",
+      "text": "3 g ground cumin",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 G of cumin",
+      "t": 160.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "oregano-dried",
+      "text": "2 g dried oregano",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 G of oregano",
+      "t": 160.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "onion-powder",
+      "text": "10 g onion powder",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of onion powder",
+      "t": 162.72
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "10 g kosher salt",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of salt",
+      "amount_note": "Amount from the video; the card specifies kosher salt.",
+      "t": 162.72
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "apple-cider-vinegar",
+      "text": "100 g apple cider vinegar",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 G of apple cider vinegar",
+      "t": 164.84
+    }
+  ],
+  "steps": [
+    {
+      "t": 143,
+      "text": "Bring a small pot of water to a simmer, add the stemmed and seeded guajillo chiles, turn off the heat and let them soften 10-15 minutes. Drain."
+    },
+    {
+      "t": 137,
+      "text": "Put the tomato sauce, softened chiles, water, sugar, paprika, garlic powder, cumin, oregano, onion powder, salt and vinegar in a blender."
+    },
+    {
+      "t": 167,
+      "text": "Blend on high 2-3 minutes until completely smooth."
+    },
+    {
+      "t": 176,
+      "text": "Keep about a cup in a squeeze bottle for taco night and freeze the rest."
+    }
+  ]
+}

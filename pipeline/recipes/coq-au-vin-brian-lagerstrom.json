@@ -1,0 +1,351 @@
+{
+  "slug": "coq-au-vin-brian-lagerstrom",
+  "market": "US",
+  "title": "Oven-Roasted Drumstick Coq au Vin with Buttered Egg Noodles",
+  "summary": "Wine-marinated chicken drumsticks roasted to render the skin, then braised in the red wine with bacon, mushrooms, pearl onions, carrots, cognac and a gelatin-boosted stock, served over buttered egg noodles.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/OjP9fH-h1Cg.json"
+  },
+  "cuisine": "French",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 40,
+  "cook_minutes": 75,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Cozy AF French Chicken Stew' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/coq-au-vin/ (serves 4; prep 40 min, cook 1 h 15 min, total 1 h 55 min). The video says 60-70 minutes start to finish; we use the card's times. Not in the times: the 20-30 minute wine marinade (no longer than 30, he says) and the rest after braising. Servings: 4, from the card (about 10 drumsticks). Chicken: 'three pounds of skin-on chicken drumsticks' in the video (card 1500 g); the transcript wins. Entered as bought, bone-in (house rule 12); the lead converts to edible weight. Bone-in thighs are his alternative; not used. Wine: the whole 750 ml bottle of dry red is the marinade and then all of it goes into the braise, which is reduced about 30% at the end; counted in full as cooking alcohol (house rule 17). Cognac (75 g) is cooked off in the pot and counted (house rule 17). Pearl onions: 225 g (frozen pearl onions or chunks of shallot are his alternatives); the generic onion record is the proxy, as USDA has no separate pearl-onion entry. Stock: his 'full-bodied chicken stock' is 300 g water, 25 g Better Than Bouillon roasted chicken base and 'like three packets' of unflavored gelatin (card: 3 gelatin packets); entered as those three ingredients (the card also allows 300 g of rich homemade stock). Olive oil about 2 Tbsp (stated) to render the bacon; the bacon fat stays in the pot and is counted with the bacon. Salt: a strong pinch with the mushrooms and another with the onions and carrots, 2 g kosher salt each, and about 1 g when he tastes and seasons the reduced sauce (all our estimates, house rule 4). The 2 Tbsp of water to loosen the fond is stated. Thyme (2 sprigs) is counted as stated; the 2 bay leaves are excluded as not eaten. Egg noodles: 200 g dried egg noodles glazed with 50 g starchy cooking water and 100 g cold butter, as on the card; any salt in the noodle water is not mentioned.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-drumstick",
+      "text": "3 lb skin-on chicken drumsticks (about 10)",
+      "quantity": 993,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three pounds of skin on chicken drumsticks",
+      "amount_note": "As bought, bone-in. Video: 3 lb, 10 pieces; the card says 1500 g. The transcript wins. As bought: 3 lb = 1361 g. Counted 993 g after 27% leg bone, USDA SR28 refuse for NDB 05075.",
+      "t": 23.439
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "red-wine",
+      "text": "1 bottle (750 ml) inexpensive dry red wine, for marinating and braising",
+      "quantity": 750,
+      "unit": "ml",
+      "basis": "stated",
+      "evidence": "grab a 750 of drinkable but cheap dry red wine",
+      "amount_note": "A 750 ml bottle; used as the marinade, then all of it goes into the braise (house rule 17).",
+      "t": 39.079
+    },
+    {
+      "group": "Braise",
+      "ingredient": "bacon",
+      "text": "150 g thick-cut bacon (about 4 slices), cut into 1/4-inch lardons",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "cut into 1/4-inch lardons",
+      "basis": "stated",
+      "evidence": "in total i'll need 150 g or about four thick slices of bacon",
+      "t": 111.88
+    },
+    {
+      "group": "Braise",
+      "ingredient": "onion",
+      "text": "225 g pearl onions, trimmed and peeled",
+      "quantity": 225,
+      "unit": "g",
+      "preparation": "ends trimmed, peeled",
+      "basis": "stated",
+      "evidence": "once i've got 225 g of pearl onions",
+      "amount_note": "Pearl onions; the generic onion record is the proxy.",
+      "t": 157.4
+    },
+    {
+      "group": "Braise",
+      "ingredient": "carrot",
+      "text": "225 g carrots, large dice",
+      "quantity": 225,
+      "unit": "g",
+      "preparation": "large dice",
+      "basis": "stated",
+      "evidence": "i'll need 225 g of those as well",
+      "t": 166.8
+    },
+    {
+      "group": "Braise",
+      "ingredient": "mushroom-cremini",
+      "text": "1 lb cremini mushrooms, quartered",
+      "quantity": 1,
+      "unit": "lb",
+      "preparation": "quartered",
+      "basis": "stated",
+      "evidence": "take a pound of crini mushrooms",
+      "t": 169.4
+    },
+    {
+      "group": "Braise",
+      "ingredient": "olive-oil",
+      "text": "About 2 Tbsp olive oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a long squiggle of olive oil about 2 tbspoon",
+      "t": 186.159
+    },
+    {
+      "group": "Braise",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, with the mushrooms",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a strong pinch') or on the card. 2 g kosher salt is our estimate (house rule 4).",
+      "evidence": "a strong pinch of salt to draw out some moisture",
+      "t": 212.439
+    },
+    {
+      "group": "Braise",
+      "ingredient": "water",
+      "text": "About 2 Tbsp water, to loosen the fond",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add about 2 tablespoons of water",
+      "t": 225.68
+    },
+    {
+      "group": "Braise",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, with the onions and carrots",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a strong pinch'; card: 'a large pinch'). 2 g kosher salt is our estimate (house rule 4).",
+      "evidence": "my diced carrots and then a strong pinch of salt",
+      "t": 288.919
+    },
+    {
+      "group": "Braise",
+      "ingredient": "tomato-paste",
+      "text": "25 g tomato paste",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of tomato paste 25 g of minced garlic",
+      "t": 299.16
+    },
+    {
+      "group": "Braise",
+      "ingredient": "garlic",
+      "text": "25 g garlic, minced",
+      "quantity": 25,
+      "unit": "g",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "25 g of tomato paste 25 g of minced garlic",
+      "t": 299.16
+    },
+    {
+      "group": "Braise",
+      "ingredient": "brandy",
+      "text": "75 g cognac",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "so in goes 75 g of conac",
+      "t": 323.6
+    },
+    {
+      "group": "Braise",
+      "ingredient": "flour-all-purpose",
+      "text": "40 g all-purpose flour",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 g of allpurpose flour",
+      "t": 356.039
+    },
+    {
+      "group": "Braise",
+      "ingredient": "water",
+      "text": "300 g water, for the stock",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of water with 25 g of better than buan roasted chicken base",
+      "t": 371.84
+    },
+    {
+      "group": "Braise",
+      "ingredient": "chicken-base-paste",
+      "text": "25 g Better Than Bouillon roasted chicken base",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of water with 25 g of better than buan roasted chicken base",
+      "t": 371.84
+    },
+    {
+      "group": "Braise",
+      "ingredient": "gelatin",
+      "text": "3 packets unflavored powdered gelatin",
+      "quantity": 3,
+      "unit": "package",
+      "basis": "stated",
+      "evidence": "like three packets of powdered gelatin",
+      "amount_note": "Video 'like three packets'; card: 3 gelatin packets (1 envelope = 7 g, extra_portions.csv).",
+      "t": 376.72
+    },
+    {
+      "group": "Braise",
+      "ingredient": "thyme-fresh",
+      "text": "2 sprigs fresh thyme",
+      "quantity": 2,
+      "unit": "sprig",
+      "basis": "stated",
+      "evidence": "two sprigs of thyme and two bay leaves",
+      "t": 484.24,
+      "in_nutrition": false,
+      "excluded_reason": "herb sprigs; the stems are discarded and the leaves weigh almost nothing"
+    },
+    {
+      "group": "Braise",
+      "ingredient": "bay-leaf",
+      "text": "2 bay leaves",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "two sprigs of thyme and two bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "bay leaves are not eaten",
+      "t": 484.24
+    },
+    {
+      "group": "Braise",
+      "ingredient": "kosher-salt",
+      "text": "Salt to season the reduced sauce",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "He tastes the reduced sauce for seasoning ('a little bit more sparkle'); the card says salt to taste. 1 g kosher salt is our estimate (house rule 4).",
+      "evidence": "taste the sauce for seasoning",
+      "t": 568.48
+    },
+    {
+      "group": "Buttered egg noodles",
+      "ingredient": "egg-noodles-dry",
+      "text": "200 g dried egg noodles",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of dried egg noodles",
+      "t": 618.68
+    },
+    {
+      "group": "Buttered egg noodles",
+      "ingredient": "water",
+      "text": "50 g starchy noodle cooking water",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of starchy water",
+      "t": 621.079
+    },
+    {
+      "group": "Buttered egg noodles",
+      "ingredient": "butter-unsalted",
+      "text": "100 g cold butter",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of cold butter",
+      "t": 623.24
+    }
+  ],
+  "steps": [
+    {
+      "t": 37,
+      "text": "Put the drumsticks in a large freezer bag, pour in the whole bottle of wine, press out the air and seal. Set the bag in a bowl and refrigerate 20-30 minutes, no longer."
+    },
+    {
+      "t": 62,
+      "text": "Lift the chicken out onto a parchment-lined sheet tray, keeping the wine. Pat the drumsticks very dry on all sides."
+    },
+    {
+      "t": 89,
+      "text": "Roast at 450°F for 20-30 minutes, until the skin has rendered and taken on some color."
+    },
+    {
+      "t": 95,
+      "text": "Meanwhile, cut the bacon into 1/4-inch lardons, trim and peel the pearl onions (slit the skin and slip it off), cut the carrots into a large dice and quarter the mushrooms."
+    },
+    {
+      "t": 180,
+      "text": "In a heavy pot over medium heat, add the olive oil and bacon and render 10-12 minutes, stirring often, until crisp. Move the bacon to a paper towel and leave the fat in the pot."
+    },
+    {
+      "t": 210,
+      "text": "Add the mushrooms and a strong pinch of salt. Add about 2 tablespoons of water and scrape up the bacon glaze, then fry the mushrooms 5-6 minutes, stirring every minute, until soft and starting to brown."
+    },
+    {
+      "t": 287,
+      "text": "Add the pearl onions, carrots and another strong pinch of salt and sweat 3-4 minutes without browning."
+    },
+    {
+      "t": 299,
+      "text": "Stir in the tomato paste and garlic and cook about a minute, until the paste turns rusty red and glazes the pot."
+    },
+    {
+      "t": 324,
+      "text": "Pour in the cognac and scrape the bottom of the pot until it has evaporated."
+    },
+    {
+      "t": 354,
+      "text": "Stir in the flour and cook a minute or two until pasty."
+    },
+    {
+      "t": 364,
+      "text": "Whisk the water, chicken base and gelatin together into a quick rich stock. Add the reserved wine and the stock to the pot, return the bacon and bring to a simmer."
+    },
+    {
+      "t": 463,
+      "text": "Nestle the drumsticks into the liquid so they are as submerged as possible, pour in any juices from the roasting tray, add the thyme and bay leaves and cover with a parchment-paper lid."
+    },
+    {
+      "t": 515,
+      "text": "Braise in a 350°F oven for 40-50 minutes, until the meat is tender but still holds its shape."
+    },
+    {
+      "t": 541,
+      "text": "Move the chicken to a plate. Simmer the liquid on the stove about 10 minutes, until reduced by roughly 30% into a glossy sauce, then taste and season."
+    },
+    {
+      "t": 587,
+      "text": "Return the drumsticks to the pot and baste them with the sauce."
+    },
+    {
+      "t": 607,
+      "text": "Boil the egg noodles about 7 minutes, keep about 1/2 cup of the cooking water and drain. Return the noodles to the heat with 50 g of that water and the cold butter and toss hard until glossy."
+    },
+    {
+      "t": 638,
+      "text": "Serve each drumstick on buttered noodles with a big spoonful of the mushrooms, carrots, onions and sauce."
+    }
+  ]
+}

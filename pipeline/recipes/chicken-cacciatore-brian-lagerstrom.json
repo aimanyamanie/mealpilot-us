@@ -1,0 +1,213 @@
+{
+  "slug": "chicken-cacciatore-brian-lagerstrom",
+  "market": "US",
+  "title": "Braised Chicken Cacciatore with Castelvetrano Olives",
+  "summary": "Seared bone-in chicken thighs braised in the oven on a bed of onions, sweet peppers, garlic and buttery Castelvetrano olives in pureed tomato until fall-apart tender.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/3klNRVxgnM4.json"
+  },
+  "cuisine": "Italian",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 50,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '4 Simple Italian Dishes Anyone Can Master' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes four dishes; each is its own file. Written recipe: https://brianlagerstrom.com/recipes/braised-chicken-cacciatore/ (serves 6; prep 15 min, cook 50 min). Chicken: the video says four to six bone-in, skin-on thighs of about 6 oz each, one per person; the card lists 1 kg, which we enter as bought, bone-in (house rule 12), with 6 servings from the card. Olive oil: 'a significant amount' to sear (card: 'a few Tbsp', we take 3 Tbsp) and 'some additional' for the vegetables (1 Tbsp, our estimate). The seared-chicken fat and oil stay in the pan, so both count. Salt and pepper on the chicken (4 g and 0.5 g) and the strong pinch of salt with the vegetables (1.5 g) are our estimates; the card lists them without amounts. Chili flakes: 'a strong pinch' in the video; the card gives 3 g (1 tsp). Tomatoes: one 28 oz can in the video (card: 800 g); the transcript wins. Peppers: 150 g each of orange and red (card: 300 g, one of each); orange is entered with the red bell pepper record as a proxy. Olives: Castelvetrano (he says any olive works); new slug olives-green (USDA green olives as proxy). Braising time (45 minutes in the oven) is part of the cook time. Not included: the polenta or bread he suggests serving it with.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-bone-in",
+      "text": "1 kg bone-in, skin-on chicken thighs (about six 6 oz thighs)",
+      "quantity": 810,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "four to six skin on bone in chicken thighs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/braised-chicken-cacciatore/",
+      "amount_note": "As bought, bone-in. Video: 4-6 bone-in, skin-on thighs of about 6 oz each, one per person; card: 1 kg (six 6 oz thighs = 1,020 g). As bought: 1 kg = 1000 g. Counted 810 g after 19% bone, USDA SR28 refuse for NDB 05092 (thigh, fried, batter).",
+      "t": 408.479
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "kosher-salt",
+      "text": "Salt, on both sides of the thighs",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "with salt and pepper on both sides",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 4 g kosher salt for about 1 kg of thighs, both sides, is our estimate (house rule 4).",
+      "t": 410.96
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, on both sides of the thighs",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "with salt and pepper on both sides",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 0.5 g is our estimate.",
+      "t": 410.96
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "olive-oil",
+      "text": "A few Tbsp olive oil, for searing",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a significant amount of olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/braised-chicken-cacciatore/",
+      "amount_note": "Video: 'a significant amount'; card: 'a few Tbsp olive oil'. We take 3 Tbsp. It stays in the pan for the vegetables, so it counts.",
+      "t": 421.599
+    },
+    {
+      "group": "Braise",
+      "ingredient": "olive-oil",
+      "text": "A little more olive oil, for the vegetables",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "some additional olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 1 Tbsp is our estimate.",
+      "t": 446.599
+    },
+    {
+      "group": "Braise",
+      "ingredient": "onion",
+      "text": "250 g onion, sliced",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 g of sliced onion",
+      "preparation": "sliced (julienned)",
+      "t": 448.599
+    },
+    {
+      "group": "Braise",
+      "ingredient": "bell-pepper-red",
+      "text": "150 g orange bell pepper, sliced",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g each of sliced orange and red bell peppers",
+      "preparation": "sliced",
+      "amount_note": "Proxy: orange bell pepper entered as red bell pepper (no orange slug; similar nutrition).",
+      "t": 451.199
+    },
+    {
+      "group": "Braise",
+      "ingredient": "bell-pepper-red",
+      "text": "150 g red bell pepper, sliced",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g each of sliced orange and red bell peppers",
+      "preparation": "sliced",
+      "t": 451.199
+    },
+    {
+      "group": "Braise",
+      "ingredient": "garlic",
+      "text": "40 g garlic (10-12 cloves), sliced",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 g of sliced garlic",
+      "preparation": "sliced",
+      "t": 454.039
+    },
+    {
+      "group": "Braise",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the vegetables",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 1.5 g kosher salt is our estimate (house rule 4).",
+      "t": 454.039
+    },
+    {
+      "group": "Braise",
+      "ingredient": "chili-flakes",
+      "text": "A strong pinch of chili flakes (about 1 tsp, 3 g)",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a strong pinch of chili flakes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/braised-chicken-cacciatore/",
+      "amount_note": "Video: 'a strong pinch'; card: 3 g (1 tsp) chili flakes.",
+      "t": 467.159
+    },
+    {
+      "group": "Braise",
+      "ingredient": "olives-green",
+      "text": "125 g Castelvetrano olives, halved",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 g of haved castl vetrano olives",
+      "preparation": "pitted, halved",
+      "t": 469.08
+    },
+    {
+      "group": "Braise",
+      "ingredient": "tomatoes-canned-whole",
+      "text": "One 28 oz can whole peeled tomatoes, pureed",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "one 28 oz can of whole peeled tomatoes",
+      "preparation": "pureed with an immersion blender",
+      "amount_note": "Video: one 28 oz can; card: 800 g. The transcript wins (28 oz = 794 g).",
+      "t": 479.919
+    }
+  ],
+  "steps": [
+    {
+      "t": 408,
+      "text": "Season the chicken thighs on both sides with salt and pepper."
+    },
+    {
+      "t": 420,
+      "text": "In a deep, lidded ovenproof skillet, heat a good amount of olive oil and sear the thighs skin side down about 5-6 minutes, until browned and crisp. Set them aside on a rack."
+    },
+    {
+      "t": 444,
+      "text": "Add a little more oil to the pan, then the onion, both bell peppers, garlic and a strong pinch of salt. Sauté over medium heat 5-8 minutes, until soft and starting to color."
+    },
+    {
+      "t": 465,
+      "text": "Stir in the chili flakes and halved olives, then the pureed tomatoes, and bring to a simmer."
+    },
+    {
+      "t": 488,
+      "text": "Nestle the thighs back into the sauce skin side up, cover and braise in a 325°F (165°C) oven for 45 minutes, until the meat pulls off the bone."
+    },
+    {
+      "t": 511,
+      "text": "Serve one thigh per person over the peppers, onions and olives, with baked polenta or crusty bread."
+    }
+  ]
+}

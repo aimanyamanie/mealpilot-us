@@ -1,0 +1,257 @@
+{
+  "slug": "steak-au-poivre-brian-lagerstrom",
+  "market": "US",
+  "title": "Steak au Poivre with Cognac Mustard Cream Sauce",
+  "summary": "Dry-brined filet mignon pressed into coarsely cracked black pepper, seared hard and finished in a hot oven, then smothered in a flambéed brandy, Dijon and cream pan sauce mounted with butter.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/fXMj9C-x0yc.json"
+  },
+  "cuisine": "French",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 25,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Restaurant Level French Pepper Steak (Steak au Poivre)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/steak-au-poivre/ (serves 2; prep 30 min, cook 25 min). Not in the times: the 30-60 minute dry brine on the counter and the rest on a wire rack while the sauce is made. The broiled garlic asparagus side from the same video and card is a separate file (broiled-garlic-asparagus-brian-lagerstrom). Steak: two 8 oz (225 g) filets mignons, 450 g in total; he offers baseball-cut sirloin (tenderized with a jaccard) or pork chops as cheaper options, not counted. Salt: the captions say 'about 1 to 1 and 1/2 tblspoon of salt per steak'; we count the midpoint, 1 1/4 Tbsp per steak, 2 1/2 Tbsp kosher salt in total (card: kosher salt, no amount). This is very heavy for 450 g of beef (about 22 g at Diamond Crystal's 9 g per Tbsp) and may be a caption error for teaspoons; some salt also leaves with the moisture he dabs off. Flagged for review. Pepper crust: 250-300 g whole peppercorns are cracked and sifted to about 1/2 cup of coarse pepper for the two steaks; the powdery fines are discarded. We count 25% of the 1/2 cup as crust that sticks (house rule 3): 1/2 cup at USDA's 6.9 g per Tbsp of ground pepper = 55 g, 25% = 13.8 g. Coarse pepper is lighter by volume and some crust burns in the pan, so this may overstate. Searing oil: 'a long squiggle' of canola (avocado or peanut also fine), no amount; it is poured off with the burnt pepper, so not counted. Sauce oil: 'a squiggle of olive oil' for the shallots, no amount on the card (which lists no olive oil); because it stays in the sauce we count 1 Tbsp as our estimate (rule 24, judgment call). Thyme: two to three sprigs, leaves picked; we count 2.5 sprigs as 0.8 g of leaves (Brian's steak Diane card weighs about 3 sprigs of chopped thyme at 1 g). Brandy or cognac: 125 g flambéed and reduced until dry, counted as cooking alcohol (house rule 17; the brandy slug is a distilled-spirit proxy, so energy is overstated). Finishing pepper: 1-2 g, midpoint 1.5 g. Salt: a little pinch with the shallots (0.3 g) and a little more to finish the sauce (0.5 g) are our estimates (house rule 4). The sponsor segment (Made In cookware) is ignored.",
+  "ingredients": [
+    {
+      "group": "Steak",
+      "ingredient": "beef-tenderloin",
+      "text": "Two 8 oz (225 g) filets mignons",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two steaks specifically i'm using 8 oz 225 g filet minion",
+      "amount_note": "Video: two steaks of 8 oz / 225 g each = 450 g (card: 450 g).",
+      "t": 23.08
+    },
+    {
+      "group": "Steak",
+      "ingredient": "kosher-salt",
+      "text": "About 1-1 1/2 Tbsp kosher salt per steak, for the dry brine",
+      "quantity": "2 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about 1 to 1 and 1/2 tblspoon of salt per steak",
+      "amount_note": "Video: 1 to 1 1/2 Tbsp per steak; midpoint 1 1/4 Tbsp x 2 steaks = 2 1/2 Tbsp. Very heavy; possibly a caption error for teaspoons (see notes).",
+      "t": 49.6
+    },
+    {
+      "group": "Steak",
+      "ingredient": "black-pepper",
+      "text": "250-300 g whole black peppercorns, coarsely cracked and sifted to about 1/2 cup, for the crust",
+      "quantity": 13.8,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "half cups worth of very coarsely ground black pepper",
+      "preparation": "pulsed coarse in a blender, fines sifted out",
+      "amount_source": "our_estimate",
+      "amount_note": "About 1/2 cup of sifted coarse pepper coats both steaks; 1/2 cup at 6.9 g per Tbsp (USDA ground pepper) = 55 g, x 25% counted as crust that sticks (house rule 3) = 13.8 g.",
+      "t": 114.28
+    },
+    {
+      "group": "Steak",
+      "ingredient": "canola-oil",
+      "text": "A long squiggle of high smoke point oil (canola), for searing",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a long squiggle of high smoke point oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; poured off with the burnt pepper",
+      "t": 369.36
+    },
+    {
+      "group": "Pan sauce",
+      "ingredient": "olive-oil",
+      "text": "A squiggle of olive oil, for the shallots",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a squiggle of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 1 Tbsp is our estimate; it stays in the sauce (rule 24).",
+      "t": 509.879
+    },
+    {
+      "group": "Pan sauce",
+      "ingredient": "shallot",
+      "text": "75 g shallots, very finely diced (brunoise)",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of brun ws shallots",
+      "preparation": "brunoise",
+      "t": 512.2
+    },
+    {
+      "group": "Pan sauce",
+      "ingredient": "kosher-salt",
+      "text": "A little pinch of salt, for the shallots",
+      "quantity": 0.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a little pinch of salt into my shallot",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 0.3 g is our estimate (house rule 4).",
+      "t": 527.04
+    },
+    {
+      "group": "Pan sauce",
+      "ingredient": "garlic",
+      "text": "10 g garlic, minced",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of minced garlic",
+      "preparation": "minced",
+      "t": 536.6
+    },
+    {
+      "group": "Pan sauce",
+      "ingredient": "thyme-fresh",
+      "text": "2-3 sprigs fresh thyme, leaves picked",
+      "quantity": 0.8,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "three spring rs of picked time",
+      "preparation": "leaves picked",
+      "amount_source": "our_estimate",
+      "amount_note": "Video and card: 2-3 sprigs. 2.5 sprigs at about 0.33 g of leaves each (Brian's steak Diane card: about 3 sprigs = 1 g) = 0.8 g, our conversion.",
+      "t": 538.92
+    },
+    {
+      "group": "Pan sauce",
+      "ingredient": "brandy",
+      "text": "125 g brandy or cognac, flambéed and reduced until dry",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 g of brandy or cnac",
+      "t": 551.0
+    },
+    {
+      "group": "Pan sauce",
+      "ingredient": "dijon-mustard",
+      "text": "25 g Dijon mustard",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of deon mustard",
+      "t": 578.6
+    },
+    {
+      "group": "Pan sauce",
+      "ingredient": "beef-broth",
+      "text": "150 g beef stock",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of beef stock",
+      "t": 580.92
+    },
+    {
+      "group": "Pan sauce",
+      "ingredient": "heavy-cream",
+      "text": "150 g heavy cream",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of heavy",
+      "t": 580.92
+    },
+    {
+      "group": "Pan sauce",
+      "ingredient": "butter-unsalted",
+      "text": "45 g unsalted butter",
+      "quantity": 45,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "45 g of butter",
+      "t": 610.76
+    },
+    {
+      "group": "Pan sauce",
+      "ingredient": "black-pepper",
+      "text": "1-2 g freshly cracked black pepper, for the sauce",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 to 2 g of cracked black pepper",
+      "amount_note": "Range 1-2 g (video and card); midpoint 1.5 g.",
+      "t": 612.68
+    },
+    {
+      "group": "Pan sauce",
+      "ingredient": "kosher-salt",
+      "text": "A little more salt, to finish the sauce",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "i think it needs just a little bit more",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 0.5 g is our estimate (house rule 4).",
+      "t": 628.279
+    }
+  ],
+  "steps": [
+    {
+      "t": 23,
+      "text": "Salt two 8 oz filets generously on the top, bottom and sides, then leave them on the counter to dry-brine for 30-60 minutes."
+    },
+    {
+      "t": 65,
+      "text": "About 15 minutes before cooking, heat the oven to 450°F. Pulse the whole peppercorns in a blender four or five times (or crush them under a saucepan) until coarse, then sift out the powder, leaving about 1/2 cup of coarse pepper."
+    },
+    {
+      "t": 137,
+      "text": "Blot the steaks with paper towels until the surface looks matte. Press each one hard into the cracked pepper on every side so the crust is fully covered."
+    },
+    {
+      "t": 267,
+      "text": "Heat a 12-inch stainless pan over high heat, add a long squiggle of high smoke point oil, and when it shimmers lay in the steaks. Press them flat with a spatula for 15-20 seconds, then sear about 2 1/2 minutes without moving them."
+    },
+    {
+      "t": 412,
+      "text": "Flip the steaks away from you, give them about 90 seconds on the second side, then move the pan to the oven for 3-5 minutes, until they reach 120°F for medium-rare. Rest them on a wire rack."
+    },
+    {
+      "t": 476,
+      "text": "Pour out the oil and burnt pepper (onto layered paper towels in the trash); there is no usable fond."
+    },
+    {
+      "t": 507,
+      "text": "Return the pan to medium heat with a little olive oil. Add the shallots and a small pinch of salt and cook about 2 minutes until soft and just starting to color, then add the garlic and thyme leaves for about a minute."
+    },
+    {
+      "t": 548,
+      "text": "Turn off the burner, add the brandy and carefully ignite it, keeping a lid nearby. When the flames die down, turn the heat back on and reduce for about a minute until nearly dry."
+    },
+    {
+      "t": 576,
+      "text": "Whisk in the Dijon, beef stock and cream. Simmer over medium heat about 5 minutes, stirring now and then, until reduced by more than half and thick enough to coat a spoon."
+    },
+    {
+      "t": 608,
+      "text": "Turn the heat to low and whisk in the butter and cracked pepper until glossy. Taste and add a little salt."
+    },
+    {
+      "t": 634,
+      "text": "Plate each rested steak and spoon the pepper cream sauce over it."
+    }
+  ]
+}

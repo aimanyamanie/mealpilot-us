@@ -1,0 +1,164 @@
+{
+  "slug": "baguettes-brian-lagerstrom-best",
+  "market": "US",
+  "title": "Poolish Parisian-Style Baguettes",
+  "summary": "The pro-level version of three baguette methods: an overnight poolish mixed in a stand mixer with malt powder into a wetter dough, folded over a two-hour ferment, divided into four small baguettes, proofed in a couche and baked in a covered bread pan for a thin, brittle, reddish crust.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/RL9UfafFZgo.json"
+  },
+  "cuisine": "French",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 16,
+  "servings_basis": "estimated",
+  "prep_minutes": 35,
+  "cook_minutes": 25,
+  "times_basis": "estimated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '1 Dough 3 Baguettes - Easiest to Pro-Level' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/1-dough-3-baguettes (no servings or times on the card; it has separate GOOD, BETTER and BEST ingredient lists). The video makes three versions, each its own file (house rule 6): baguettes-brian-lagerstrom-good and baguettes-brian-lagerstrom-better. This is a different written recipe from no-knead-baguettes-brian-lagerstrom (everything-dough), so rule 23 does not apply. This is the BEST version: a 150 g flour / 150 g water poolish with a pinch of yeast fermented 12-24 hours, then a stand-mixer dough with diastatic malt powder, two folds in a 2-hour ferment, four pieces of about 230 g, couche proof and a Challenger bread pan. Servings: 4 baguettes (about 965 g of dough, about 240 g each); following house rule 15 we count one baguette as a serving, which is a large portion, so servings are marked estimated. Times are our estimates: about 35 minutes hands-on including the 9-minute mix, and a 25-minute bake (12 covered, 12-15 uncovered); not in the times: the 12-24 hour poolish, the 2-hour ferment, the 15-minute bench rest and the 45-60 minute proof. Flour: the captions read '4 G of bread flour', clearly a garble; the card's BEST dough line gives 400 g, which we use. Pinch of yeast in the poolish: no weight in the video or on the card; we count 0.25 g, our conversion of a pinch of instant yeast. Diastatic malt powder is proposed as a new ingredient (proxy: malted barley flour); he says a little malt syrup or molasses can stand in (not counted). Salt: 'salt' in the video and on the card, so table salt. Flour for the work surface, the couche and the bread pan is excluded as dusting flour (house rule 15). Lead change: 16 servings (a quarter baguette each) instead of one per loaf, matching the no-knead baguettes.",
+  "ingredients": [
+    {
+      "group": "Poolish",
+      "ingredient": "water",
+      "text": "150 g room-temperature water",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of room temperature water",
+      "t": 568.12
+    },
+    {
+      "group": "Poolish",
+      "ingredient": "yeast-instant",
+      "text": "A pinch of instant yeast",
+      "quantity": 0.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a pinch of yeast",
+      "amount_source": "our_estimate",
+      "amount_note": "Video and card: a pinch. 0.25 g is our conversion of a pinch of instant yeast.",
+      "t": 570.36
+    },
+    {
+      "group": "Poolish",
+      "ingredient": "bread-flour",
+      "text": "150 g bread flour",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of bread",
+      "t": 570.36
+    },
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "240 g warm water (90°F)",
+      "quantity": 240,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "240 g of warm water",
+      "t": 598.92
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "3 g instant yeast",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of instant yeast",
+      "t": 601.48
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "400 g bread flour",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "4 g of bread flour",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/1-dough-3-baguettes",
+      "amount_note": "Captions: '4 G of bread flour' (garbled); card BEST dough line: 400 g bread flour (2 3/4 c).",
+      "t": 601.48
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "11 g salt",
+      "quantity": 11,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "11 g of salt",
+      "t": 603.959
+    },
+    {
+      "group": "Dough",
+      "ingredient": "diastatic-malt-powder",
+      "text": "10 g diastatic malt powder",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of diastatic malt powder",
+      "t": 603.959
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "Flour for dusting the work surface, couche and bread pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly flowed surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 668.399
+    }
+  ],
+  "steps": [
+    {
+      "t": 566,
+      "text": "Mix the room-temperature water, a pinch of instant yeast and the bread flour for the poolish and leave it on the counter for 12-24 hours, until it smells sweet and yeasty."
+    },
+    {
+      "t": 594,
+      "text": "Put the ripe poolish in a stand mixer with the warm water, instant yeast, bread flour, salt and diastatic malt powder."
+    },
+    {
+      "t": 619,
+      "text": "With the dough hook, mix 3 minutes on low, then 6 minutes on high, until the slack dough holds together when tugged."
+    },
+    {
+      "t": 645,
+      "text": "Move the dough to a covered bowl and ferment 2 hours, giving it a strength-building fold at 30 and at 60 minutes."
+    },
+    {
+      "t": 666,
+      "text": "Turn it out onto a lightly floured surface and cut four pieces of about 230 g. Pre-shape each into a tight ball, cover with a towel and rest 15 minutes."
+    },
+    {
+      "t": 694,
+      "text": "Shape each piece into a tapered baguette as in the second method, then proof seam side up in a floured linen couche, covered, for 45-60 minutes."
+    },
+    {
+      "t": 739,
+      "text": "Heat a Challenger bread pan in a 465°F oven. Flip two baguettes seam side up onto a piece of cardboard, roll them onto the lightly floured pan and score each on a diagonal with a lame."
+    },
+    {
+      "t": 773,
+      "text": "Cover and bake 12 minutes, then uncover and bake 12-15 minutes more, until the crust is reddish gold. Repeat with the other two."
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "slug": "pesto-chicken-plate-meal-prep-brian-lagerstrom",
+  "market": "US",
+  "title": "Pesto Chicken with Broccoli and Roasted Baby Potatoes (Meal Prep)",
+  "summary": "A meal-prep plate built from batch-cooked blocks: oven-baked chicken breast, blanched broccoli and crispy roasted baby potatoes, reheated and topped with basil pesto.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/LzWb_P4lYgA.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 1,
+  "servings_basis": "stated",
+  "prep_minutes": 2,
+  "cook_minutes": 2,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How I Cook 20 Healthy Meals in 1 HOUR' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/healthy-meals-in-1-hour/ (a week of meal-prep blocks for two people, 4-5 days of lunches and dinners, 'about 60 minutes'; no servings or times per meal). This is one of the meal setups he builds from the blocks: 'about 6 oz of chicken breast with a cup and a half of broccoli and a cup and a half of roasted baby potatoes', topped with store-bought pesto. Servings: 1 plate, as he describes it. Times: our estimates for assembling and reheating one plate; the blocks come from the hour-long weekly batch cook (chicken baked on parchment at 425°F for about 20-25 minutes; broccoli blanched about 90 seconds in very salty boiling water; halved baby potatoes tossed with olive oil and salt and roasted at 475°F for about 25 minutes). Amounts are entered as cooked food: 6 oz cooked chicken breast (proposed cooked-breast record), 1 1/2 cups blanched broccoli (cooked, chopped cup), and the potatoes in grams: 1 1/2 cups of roasted halved baby potatoes at about 140 g a cup = 210 g, our conversion (proposed record: red potato, flesh and skin, baked, as the nearest to roasted baby potatoes; the oil is counted separately). Potato oil and salt are shares of the tray (our estimates): a 'generous squiggle' of olive oil, about 2 Tbsp (27 g), and a 'strong pinch' of salt, about 2 g, on 1.5 lb (680 g) of raw potatoes, which roast down to roughly 510 g; 210 g is about 41% of the tray, so 11 g oil and 0.8 g salt. Chicken seasoning: salt and black pepper on the top side, no amounts; our estimates per 6 oz cooked portion (about 8 oz raw): 1 g kosher salt and 0.1 g pepper. The salt in the blanching water is excluded (like pasta water). Pesto: 'some store-bought pesto', no amount; 30 g (about 2 Tbsp) is our estimate, counted because it is drizzled on the plate. The extra olive oil to loosen thick pesto is only suggested ('if yours is looking a little thick'); not counted. The video says he cooks 'three pounds' of each protein; the card lists 2 lb each; this does not affect the per-plate amounts. Other meals in the video (salads, rice bowls, tacos, a salmon-kale-sweet potato pesto plate) are not part of this file.",
+  "ingredients": [
+    {
+      "group": "Plate",
+      "ingredient": "chicken-breast-cooked",
+      "text": "6 oz oven-baked chicken breast (cooked weight)",
+      "quantity": 6,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "6 oz of chicken breast",
+      "amount_note": "Cooked weight from the batch-baked boneless, skinless breasts.",
+      "t": 666.399
+    },
+    {
+      "group": "Plate",
+      "ingredient": "kosher-salt",
+      "text": "Salt, on the chicken before baking",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "hit the top side with salt and black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount. About 1 g kosher salt for the roughly 8 oz raw breast behind a 6 oz cooked portion, seasoned on one side; our estimate (house rule 4).",
+      "t": 81.68
+    },
+    {
+      "group": "Plate",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, on the chicken before baking",
+      "quantity": 0.1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "hit the top side with salt and black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; 0.1 g per portion is our estimate.",
+      "t": 81.68
+    },
+    {
+      "group": "Plate",
+      "ingredient": "broccoli-cooked",
+      "text": "1 1/2 cups blanched broccoli",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "qualifier": "chopped",
+      "basis": "stated",
+      "evidence": "a cup and a half of broccoli",
+      "amount_note": "Cooked volume; bite-sized florets blanched about 90 seconds.",
+      "t": 669.0
+    },
+    {
+      "group": "Plate",
+      "ingredient": "water",
+      "text": "Very salty water, for blanching",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "very salty water",
+      "in_nutrition": false,
+      "excluded_reason": "salt in the blanching water",
+      "t": 47.92
+    },
+    {
+      "group": "Plate",
+      "ingredient": "potato-red-baked",
+      "text": "1 1/2 cups roasted baby potatoes (halved)",
+      "quantity": 210,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "half of roasted baby potatoes",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 1 1/2 cups. Our conversion at about 140 g per cup of roasted halved baby potatoes = 210 g.",
+      "t": 670.519
+    },
+    {
+      "group": "Plate",
+      "ingredient": "olive-oil",
+      "text": "Olive oil, the plate's share of a generous drizzle on the potato tray",
+      "quantity": 11,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "generous squiggle of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount. About 2 Tbsp (27 g) for 1.5 lb raw potatoes, roasting to about 510 g; 210 g / 510 g = 41% x 27 g = 11 g.",
+      "t": 394.28
+    },
+    {
+      "group": "Plate",
+      "ingredient": "kosher-salt",
+      "text": "Salt, the plate's share of a strong pinch on the potatoes",
+      "quantity": 0.8,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount. About 2 g for the tray x 41% = 0.8 g (house rule 4).",
+      "t": 396.36
+    },
+    {
+      "group": "Plate",
+      "ingredient": "basil-pesto",
+      "text": "Store-bought basil pesto, to top",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "top it with some store bought pesto",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('some'); 30 g, about 2 Tbsp, is our estimate.",
+      "t": 674.2
+    },
+    {
+      "group": "Plate",
+      "ingredient": "olive-oil",
+      "text": "A little extra olive oil, if the pesto is thick",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add some additional olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 677.399
+    }
+  ],
+  "steps": [
+    {
+      "t": 78,
+      "text": "Batch cook: lay boneless, skinless chicken breasts on a parchment-lined sheet tray, season the tops with salt and pepper and bake at 425°F about 20-25 minutes, until 150-160°F inside. Cool uncovered in the fridge."
+    },
+    {
+      "t": 212,
+      "text": "Cut broccoli into bite-sized florets and blanch about 90 seconds in a big pot of very salty boiling water, until tender but still snappy. Cool in paper-towel-lined containers."
+    },
+    {
+      "t": 377,
+      "text": "Halve baby potatoes, toss on a parchment-lined tray with a generous drizzle of olive oil and a strong pinch of salt, set them cut side down and roast at 475°F about 20-25 minutes until crisp and browned. Refrigerate."
+    },
+    {
+      "t": 664,
+      "text": "To serve, plate about 6 oz chicken with 1 1/2 cups each of broccoli and potatoes and microwave until hot."
+    },
+    {
+      "t": 671,
+      "text": "Top with store-bought pesto, loosened with a little olive oil if it is very thick."
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "slug": "caesar-deviled-eggs-brian-lagerstrom",
+  "market": "US",
+  "title": "Caesar Salad Deviled Eggs",
+  "summary": "Deviled eggs with a Caesar-dressing-style filling of anchovy, Dijon, garlic, lemon and finely grated Parmesan, finished with shaved Parmesan and plenty of black pepper.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/S9xoWiVhyb8.json"
+  },
+  "cuisine": "American",
+  "course": "snack",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 24,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 12,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Epic Last Minute Party Appetizers' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video shows five appetizers; each has its own file. This is the fourth, the Caesar salad deviled eggs. Written recipe: https://brianlagerstrom.com/recipes/caesar-salad-deviled-eggs/ (24 pieces; prep 20 min, cook 12 min). Servings: 24 deviled egg halves, one each (the card's yield; house rule 15 counts pieces). He boils 13 eggs for 24 halves so the 12 eggs' whites can be overfilled: all 13 yolks go into the filling and the 13th white is left over, so we count 12 whole large eggs plus 1 large yolk. The small slice trimmed off each white so it sits flat is ignored. Every filling amount is stated in the video in grams and matches the card; anchovies are 3 fillets (capers are his alternative; not counted). Garlic is pressed. Not counted: the boiling water and ice water, the Parmesan shaved on top and the black pepper cranked over (garnish with no amount; the card says pepper to taste).",
+  "ingredients": [
+    {
+      "group": "Eggs",
+      "ingredient": "egg",
+      "text": "12 large eggs (whites and yolks)",
+      "quantity": 12,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "13 eggs",
+      "amount_note": "He boils 13 eggs; 12 give the 24 white halves. The 13th egg's yolk is counted on its own line; its white is not used.",
+      "t": 564.88
+    },
+    {
+      "group": "Eggs",
+      "ingredient": "egg-yolk",
+      "text": "1 extra large egg yolk (the 13th egg)",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "13 eggs",
+      "amount_note": "He cooks 13 eggs instead of 12 so the filling overflows the whites; only the 13th yolk is used.",
+      "t": 585.44
+    },
+    {
+      "group": "Filling",
+      "ingredient": "anchovy",
+      "text": "3 anchovy fillets, chopped to a paste",
+      "quantity": 3,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "three anchovie fillets",
+      "preparation": "chopped to a fine paste",
+      "t": 594.16
+    },
+    {
+      "group": "Filling",
+      "ingredient": "dijon-mustard",
+      "text": "25 g Dijon mustard",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of Deon mustard",
+      "t": 599.959
+    },
+    {
+      "group": "Filling",
+      "ingredient": "mayonnaise",
+      "text": "75 g mayonnaise",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 G of mayo",
+      "t": 602.519
+    },
+    {
+      "group": "Filling",
+      "ingredient": "garlic",
+      "text": "5 g garlic, pressed",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of garlic",
+      "preparation": "pressed",
+      "t": 602.519
+    },
+    {
+      "group": "Filling",
+      "ingredient": "lemon-juice",
+      "text": "20 g lemon juice",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of lemon juice",
+      "t": 606.8
+    },
+    {
+      "group": "Filling",
+      "ingredient": "parmigiano-reggiano",
+      "text": "25 g finely grated Parmesan",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of grated Parmesan",
+      "preparation": "finely grated on a microplane",
+      "t": 606.8
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parmigiano-reggiano",
+      "text": "A little shaved Parmesan on each egg",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "shave a little parmesan on top",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 640.88
+    },
+    {
+      "group": "To finish",
+      "ingredient": "black-pepper",
+      "text": "Several cranks of black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "cranks of black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 645.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 562,
+      "text": "Lower 13 eggs gently into 2 quarts of boiling water and cook 12 minutes."
+    },
+    {
+      "t": 575,
+      "text": "Drain and cover with ice water right away to stop the cooking, then peel."
+    },
+    {
+      "t": 585,
+      "text": "Halve 12 of the eggs and put all 13 yolks in a large zip-top bag with the anchovy paste, Dijon, mayonnaise, pressed garlic, lemon juice and grated Parmesan."
+    },
+    {
+      "t": 616,
+      "text": "Squish the bag until the filling is smooth, snip off a corner and pipe it generously into the egg whites, trimming a sliver off the bottom of each white so it sits flat."
+    },
+    {
+      "t": 640,
+      "text": "Finish each egg with shaved Parmesan and a few grinds of black pepper."
+    }
+  ]
+}
