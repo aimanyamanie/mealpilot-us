@@ -1,0 +1,423 @@
+{
+  "slug": "birria-tacos-brian-lagerstrom",
+  "market": "US",
+  "title": "Quesabirria Tacos with Consommé",
+  "summary": "Salted, broiled chuck roast braised in a smoky guajillo-ancho adobo with chipotle and achiote, shredded into chunks and griddled with Oaxaca cheese in adobo-brushed corn tortillas until crisp, with a beefy consommé for dipping.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/O1TNRYVZD8w.json"
+  },
+  "cuisine": "Mexican",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": 60,
+  "cook_minutes": 165,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'I Thought Birria Tacos Were All Hype. Then I made THESE.' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/birria-tacos/ (yield 12 tacos; prep 60 min, cook 165 min). Servings: one serving is one taco, as the card's yield (12 tacos) gives it. The card's prep time includes the 20-minute salt rest; the braised beef also rests 30 minutes covered before shredding (both in the card's totals, not hands-on). Beef: the video's 3 lb chuck roast is used (card: 1 1/2 kg). At about 100 g of shredded beef per taco, 3 lb of raw chuck may give closer to 9 tacos than 12; we keep the card's 12 because the per-taco cheese, tortilla and oil are scaled to it. All of the beef is counted. The 20 g salt and 3 Tbsp oil tossed with the beef stay with the meat (the sheet-tray drippings are deglazed into the pot), so they count in full; the oil is canola (unnamed). Adobo amounts are stated in grams in the video and match the card, except: the cloves (captions garbled, 'an 1/ teaspoon or a tiny pinch'; card 1/8 tsp) and the chipotle (one large chipotle in adobo; our estimate 20 g with its sauce). Braising adobo (house rule 10): about 1,270 g of puree plus the 200 g deglazing stock goes into the pot. Of that, 200 g is ladled out for the consommé (excluded, served on the side), some is brushed on the tortillas and some is reabsorbed by the beef; the rest stays in the pot. The share eaten is not stated, so every braising line (chilies, aromatics, stock, seasonings, deglazing stock) counts 50% of the batch, with the full amount in the text. The 675 g chili-simmering water is drained off and not counted. Consommé (house rule 1, served on the side for dipping): the 200 g of adobo, about 300 g beef stock and 3-5 g Better Than Bouillon beef base are excluded. Assembly amounts are not given and are our estimates for 12 tacos: 12 corn tortillas (about 26 g each for a 6-inch tortilla, 312 g), Oaxaca cheese 'a four-finger pinch' per taco (about 30 g, 360 g), and pan oil from 'a liberal amount' of oil in a nonstick pan, about 1 tsp per taco staying with it after draining on a rack (4 Tbsp in all, shallow-fry oil counted). Achiote paste and agave syrup are new slugs (drafts/new_g8.csv); guajillos use dried-chili (alias guajillo). He says Chihuahua or Monterey Jack can replace the Oaxaca. Not included: the cilantro, onion and salsa he suggests if you serve the beef as plain tacos. Lead change: servings set to 4 (3 tacos each) instead of the card's 12-taco yield, so a serving is a meal; all amounts unchanged.",
+  "ingredients": [
+    {
+      "group": "Beef",
+      "ingredient": "beef-chuck",
+      "text": "3 lb well-marbled beef chuck roast, in 2-3 inch chunks",
+      "quantity": 3,
+      "unit": "lb",
+      "preparation": "cut into 2-3 inch chunks, fat left on",
+      "basis": "stated",
+      "evidence": "three lbs of beef chuck roast",
+      "t": 60.239
+    },
+    {
+      "group": "Beef",
+      "ingredient": "kosher-salt",
+      "text": "20 g kosher salt",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of kosher salt",
+      "t": 114.479
+    },
+    {
+      "group": "Beef",
+      "ingredient": "canola-oil",
+      "text": "About 3 Tbsp oil",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a few long ziggies of oil or about 3 ... tablespoons",
+      "t": 116.96
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "dried-chili",
+      "text": "30 g dried guajillo chilies, stemmed and seeded",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "stemmed, seeded, torn",
+      "basis": "estimated",
+      "evidence": "30 g of ... guajillo chilis",
+      "amount_source": "our_estimate",
+      "amount_note": "30 g stated (full batch). Braising adobo, share eaten not stated: 50% counted (house rule 10), 15 g.",
+      "t": 142.56
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "ancho-chili",
+      "text": "30 g dried ancho chilies, stemmed and seeded",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "stemmed, seeded, torn",
+      "basis": "estimated",
+      "evidence": "30 g of ancho",
+      "amount_source": "our_estimate",
+      "amount_note": "30 g stated (full batch). Braising adobo, share eaten not stated: 50% counted (house rule 10), 15 g.",
+      "t": 144.959
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "water",
+      "text": "675 g water, for simmering the chilies (drained off)",
+      "quantity": 675,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "675 gram of water",
+      "in_nutrition": false,
+      "excluded_reason": "chili simmering water, drained off",
+      "t": 244.799
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "onion",
+      "text": "175 g white onion, rough chopped",
+      "quantity": 87.5,
+      "unit": "g",
+      "preparation": "rough chopped",
+      "basis": "estimated",
+      "evidence": "175 gram of rough chopped onion",
+      "amount_source": "our_estimate",
+      "amount_note": "175 g stated (full batch). Braising adobo, share eaten not stated: 50% counted (house rule 10), 87.5 g.",
+      "t": 247.28
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "garlic",
+      "text": "25 g garlic (6-7 cloves)",
+      "quantity": 12.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 ... gram or about six to seven garlic",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (full batch). Braising adobo, share eaten not stated: 50% counted (house rule 10), 12.5 g.",
+      "t": 247.28
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "beef-broth",
+      "text": "675 g store-bought beef stock, for the blender",
+      "quantity": 337.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "675 gram of store-bought ... beeftock",
+      "amount_source": "our_estimate",
+      "amount_note": "675 g stated (full batch). Braising adobo, share eaten not stated: 50% counted (house rule 10), 337.5 g.",
+      "t": 326.72
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "tomato-paste",
+      "text": "20 g tomato paste",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 gram of tomato paste",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g stated (full batch). Braising adobo, share eaten not stated: 50% counted (house rule 10), 10 g.",
+      "t": 329.039
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "chipotle-in-adobo",
+      "text": "1 large chipotle chili in adobo",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "large chipotle chili and adopo",
+      "amount_source": "our_estimate",
+      "amount_note": "1 large chipotle stated (card the same, no weight). About 20 g with its clinging sauce is our conversion; braising adobo, 50% counted (house rule 10), 10 g.",
+      "t": 331.52
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "achiote-paste",
+      "text": "35 g achiote (annatto) paste",
+      "quantity": 17.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "35 g of ... achiote anado paste",
+      "amount_source": "our_estimate",
+      "amount_note": "35 g stated (full batch). Braising adobo, share eaten not stated: 50% counted (house rule 10), 17.5 g.",
+      "t": 339.639
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "cumin",
+      "text": "2 g ground cumin",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 grams of cumin",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated (full batch). Braising adobo, share eaten not stated: 50% counted (house rule 10), 1 g.",
+      "t": 357.28
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "coriander",
+      "text": "2 g ground coriander",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 grams ... of coriander",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated (full batch). Braising adobo, share eaten not stated: 50% counted (house rule 10), 1 g.",
+      "t": 357.28
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "cinnamon",
+      "text": "2 g ground cinnamon",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 g of cinnamon",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated (full batch). Braising adobo, share eaten not stated: 50% counted (house rule 10), 1 g.",
+      "t": 359.12
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "black-pepper",
+      "text": "3 g ground black pepper",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "3 g of ... black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "3 g stated (full batch). Braising adobo, share eaten not stated: 50% counted (house rule 10), 1.5 g.",
+      "t": 359.12
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "cloves",
+      "text": "1/8 tsp ground cloves (a tiny pinch)",
+      "quantity": "1/16",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "an 1/ teaspoon or a tiny pinch of ground cloves",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/birria-tacos/",
+      "amount_note": "Captions garbled ('an 1/ teaspoon or a tiny pinch'); card line: 1/8 t cloves (ground). Braising adobo, share eaten not stated: 50% counted (house rule 10), 1/16 tsp.",
+      "t": 361.36
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "oregano-dried",
+      "text": "1 g dried oregano",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "1 g of dried ... oregano",
+      "amount_source": "our_estimate",
+      "amount_note": "1 g stated (full batch). Braising adobo, share eaten not stated: 50% counted (house rule 10), 0.5 g.",
+      "t": 363.52
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "apple-cider-vinegar",
+      "text": "20 g apple cider vinegar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 g of apple cider vinegar",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g stated (full batch). Braising adobo, share eaten not stated: 50% counted (house rule 10), 10 g.",
+      "t": 365.44
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "kosher-salt",
+      "text": "10 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 ... g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (full batch). Braising adobo, share eaten not stated: 50% counted (house rule 10), 5 g.",
+      "t": 365.44
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "agave-syrup",
+      "text": "20 g agave syrup (a long squeeze)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "squeeze of agave syrup, or about 20 g",
+      "amount_source": "our_estimate",
+      "amount_note": "About 20 g stated (full batch). Braising adobo, share eaten not stated: 50% counted (house rule 10), 10 g.",
+      "t": 370.0
+    },
+    {
+      "group": "Braising adobo (half of the batch counted)",
+      "ingredient": "beef-broth",
+      "text": "200 g beef stock, to deglaze the sheet tray",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "an additional 200 g of ... beeftock",
+      "amount_source": "our_estimate",
+      "amount_note": "200 g stated; it goes into the braising liquid. Share eaten not stated: 50% counted (house rule 10), 100 g.",
+      "t": 426.24
+    },
+    {
+      "group": "Consommé (served on the side)",
+      "ingredient": "beef-broth",
+      "text": "About 300 g store-bought beef stock, with 200 g of the braising adobo",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 gram or so of store-bought ... beef stock",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 642.32
+    },
+    {
+      "group": "Consommé (served on the side)",
+      "ingredient": "beef-base-paste",
+      "text": "3-5 g Better Than Bouillon beef base",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 to five gram nip of Better Than Bon",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 647.6
+    },
+    {
+      "group": "Tacos",
+      "ingredient": "corn-tortilla",
+      "text": "12 corn tortillas, brushed on both sides with braising adobo",
+      "quantity": 312,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "brush some onto a corn tortilla",
+      "amount_source": "our_estimate",
+      "amount_note": "No number in the video or on the card; the card yields 12 tacos, one tortilla each. About 26 g per 6-inch corn tortilla is our estimate: 12 x 26 = 312 g.",
+      "t": 679.519
+    },
+    {
+      "group": "Tacos",
+      "ingredient": "canola-oil",
+      "text": "A liberal amount of oil, for pan-frying the tacos",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a liberal amount of hot oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. Shallow-fried in a nonstick pan, then drained on a rack: about 1 tsp per taco stays with it, 12 tsp = 4 Tbsp (our estimate).",
+      "t": 697.519
+    },
+    {
+      "group": "Tacos",
+      "ingredient": "oaxaca-cheese",
+      "text": "Grated Oaxaca cheese, a four-finger pinch per taco",
+      "quantity": 360,
+      "unit": "g",
+      "preparation": "grated",
+      "basis": "estimated",
+      "evidence": "a four-finger pinch of grated Mexican melting cheese",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. About 30 g per four-finger pinch is our estimate: 12 tacos x 30 g = 360 g.",
+      "t": 703.2
+    }
+  ],
+  "steps": [
+    {
+      "t": 84,
+      "text": "Cut the chuck into 2-inch planks and then 2-3 inch chunks, leaving the fat between the muscles."
+    },
+    {
+      "t": 111,
+      "text": "Toss the beef with the salt and oil and let it sit 20 minutes."
+    },
+    {
+      "t": 201,
+      "text": "Snap the stems off the dried chilies, shake out the seeds and tear them into pieces. Heat the broiler to high."
+    },
+    {
+      "t": 222,
+      "text": "Toast the chilies in a Dutch oven over medium-low 2-3 minutes, stirring constantly, until fragrant and soft but not toasted dark."
+    },
+    {
+      "t": 242,
+      "text": "Add the water, onion and garlic, bring to a low simmer, cover and cook on low about 10 minutes."
+    },
+    {
+      "t": 259,
+      "text": "Pat the beef dry, spread it on a sheet tray and broil hard about 15 minutes until well browned."
+    },
+    {
+      "t": 300,
+      "text": "Drain off the chili cooking water and put the chilies, onion and garlic in a blender."
+    },
+    {
+      "t": 324,
+      "text": "Add the beef stock, tomato paste, chipotle, achiote paste, spices, oregano, vinegar, salt and agave and blend on high about 2 minutes until smooth and saucy."
+    },
+    {
+      "t": 424,
+      "text": "Pour the extra beef stock onto the hot sheet tray and scrape up the browned bits. Put the beef, the drippings and the adobo in the pot, submerging the meat."
+    },
+    {
+      "t": 456,
+      "text": "Bring to a simmer on the stove, cover and braise in a 300 F oven for about 2 hours, until the beef gives under a gentle pull but still holds together."
+    },
+    {
+      "t": 579,
+      "text": "Rest the covered pot 30 minutes, then pull the beef by hand into small chunks rather than fine shreds."
+    },
+    {
+      "t": 636,
+      "text": "For the consommé, simmer 200 g of the braising adobo with the beef stock and beef base just until dissolved; keep it hot."
+    },
+    {
+      "t": 673,
+      "text": "Brush corn tortillas on both sides with braising adobo, just before cooking."
+    },
+    {
+      "t": 690,
+      "text": "Heat a nonstick pan over medium-low with a generous amount of oil. Lay in the tortillas, add a pinch of grated cheese to each and about 100 g beef over half, then fold them over."
+    },
+    {
+      "t": 727,
+      "text": "Fry about 5 minutes, pressing them flat and rotating the pan for even crisping, then flip and fry about 4 minutes more until both sides are deeply browned."
+    },
+    {
+      "t": 774,
+      "text": "Drain on a wire rack, then serve with the hot consommé in a small dish for dipping."
+    }
+  ]
+}

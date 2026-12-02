@@ -1,0 +1,218 @@
+{
+  "slug": "spicy-chilled-kimchi-ramen-brian-lagerstrom",
+  "market": "US",
+  "title": "Spicy Chilled Kimchi Ramen (Bibim Guksu Style)",
+  "summary": "Instant ramen boiled, chilled under cold water and blotted dry, then tossed with a sweet-spicy gochujang, soy, sesame and kimchi-juice sauce and julienned kimchi, topped with cucumber matchsticks and scallions.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/QpvjxBKehlY.json"
+  },
+  "cuisine": "Korean",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 1,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 5,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Shockingly Fast Noodle Dishes for Hungry Boys' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Dish 3 of three ramen dishes in the video (one file per dish, house rule 21). No written recipe: brianlagerstrom.com has no page for this video (searched the site for ramen, pad thai, anchovy, kimchi and bibim, December 2026). Each recipe makes one portion (he says so) and can be doubled or tripled. Ramen: one block of instant ramen without the seasoning packet. We enter 75 g (our estimate: a standard 3 oz / 85 g US pack less its seasoning packet); ramen-noodles-plain is a new slug for the block alone (ramen-noodles-instant includes the packet). He calls the Korean dish bibim guksu; here 'spicy chilled Korean noodles'. The ramen is boiled 4-5 minutes, rinsed cold and blotted dry, so the cooking water is excluded. Sauce amounts are stated in grams. Paprika or gochugaru: paprika is named first (house rule 9); the gochugaru slug uses the same USDA paprika proxy anyway. Kimchi juice: '10 grams or about 2 tablespoons' (these disagree; we use 10 g), entered with the kimchi slug as a proxy for its brine. Our estimates: the cucumber (2-inch length, about 70 g). Not counted: scallions, crispy seaweed and untoasted sesame seeds on top (no amounts). Times are our estimates (about 10 min prep, 5 min cook).",
+  "ingredients": [
+    {
+      "group": "Noodles",
+      "ingredient": "water",
+      "text": "A small pot of water, for boiling",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little sauce pot of water",
+      "in_nutrition": false,
+      "excluded_reason": "noodle cooking water, drained",
+      "t": 663.36
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "ramen-noodles-plain",
+      "text": "1 package instant ramen noodles, seasoning packet discarded (or about 100 g other thin noodles)",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one package of ramen",
+      "amount_note": "One block, no seasoning packet. 75 g is our estimate for the noodle block of a standard 3 oz (85 g) US pack. He says about 100 g of any noodles (somen, thin spaghetti) also works.",
+      "amount_source": "our_estimate",
+      "t": 669.92
+    },
+    {
+      "group": "Bibim sauce",
+      "ingredient": "gochujang",
+      "text": "20 g gochujang",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "first in is 20 g of gouang",
+      "t": 713.6
+    },
+    {
+      "group": "Bibim sauce",
+      "ingredient": "soy-sauce",
+      "text": "15 g soy sauce",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of soy sauce",
+      "t": 716.079
+    },
+    {
+      "group": "Bibim sauce",
+      "ingredient": "sesame-oil",
+      "text": "About 5 g sesame oil",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "bit of sesame oil or about 5 g worth",
+      "t": 718.8
+    },
+    {
+      "group": "Bibim sauce",
+      "ingredient": "rice-vinegar",
+      "text": "5 g rice vinegar",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of rice vinegar",
+      "t": 720.88
+    },
+    {
+      "group": "Bibim sauce",
+      "ingredient": "honey",
+      "text": "About 10 g honey",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "squeeze of honey or about 10 grams",
+      "t": 723.76
+    },
+    {
+      "group": "Bibim sauce",
+      "ingredient": "kimchi",
+      "text": "10 g kimchi juice",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams or about 2 tablespoons of kimchi juice",
+      "amount_note": "Kimchi slug stands in for the juice (brine). He says '10 grams or about 2 tablespoons'; 2 Tbsp would be about 30 g, so we use his gram figure.",
+      "t": 725.44
+    },
+    {
+      "group": "Bibim sauce",
+      "ingredient": "paprika",
+      "text": "5 g paprika or gochugaru",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "grab some paprika or gou garu powder and add in five grams",
+      "t": 729.279
+    },
+    {
+      "group": "Bibim sauce",
+      "ingredient": "kimchi",
+      "text": "About 50 g kimchi, julienned",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "kimchi out the jar ... about 50 gram of",
+      "preparation": "sliced very thin, noodle width",
+      "t": 737.279
+    },
+    {
+      "group": "To finish",
+      "ingredient": "cucumber",
+      "text": "A 2-inch length of cucumber, cut in thin matchsticks",
+      "quantity": 70,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2-in length of cucumber",
+      "preparation": "planked 1/4 inch, then julienned",
+      "amount_note": "A 2-inch piece; about 70 g is our estimate (USDA's 8 1/4-inch cucumber is 301 g, about 36 g per inch). He suggests pear, apple or bell pepper instead.",
+      "amount_source": "our_estimate",
+      "t": 762.72
+    },
+    {
+      "group": "To finish",
+      "ingredient": "green-onion",
+      "text": "Very thinly sliced scallions",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "thinly slice some scallions",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 781.04
+    },
+    {
+      "group": "To finish",
+      "ingredient": "seaweed-snack",
+      "text": "Fried crispy seaweed",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "fried crispy seaweed",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 811.44
+    },
+    {
+      "group": "To finish",
+      "ingredient": "sesame-seeds",
+      "text": "Untoasted sesame seeds",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "untoasted sesame seeds",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 814.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 663,
+      "text": "Boil the ramen block (no seasoning) in a small pot of water for 4-5 minutes until tender."
+    },
+    {
+      "t": 684,
+      "text": "Drain, rinse right away under cold water until chilled, then blot the noodles dry on a paper towel in your serving bowl."
+    },
+    {
+      "t": 711,
+      "text": "Mix the sauce: gochujang, soy sauce, sesame oil, rice vinegar, honey, kimchi juice and paprika or gochugaru."
+    },
+    {
+      "t": 735,
+      "text": "Slice the kimchi very thinly, about noodle width, and add it to the sauce."
+    },
+    {
+      "t": 753,
+      "text": "Add the chilled noodles and toss until coated."
+    },
+    {
+      "t": 762,
+      "text": "Cut the cucumber into thin planks and then matchsticks, and slice the scallions very thinly on a bias."
+    },
+    {
+      "t": 799,
+      "text": "Pile the noodles back into the bowl and top with cucumber, scallions, crispy seaweed and sesame seeds."
+    }
+  ]
+}

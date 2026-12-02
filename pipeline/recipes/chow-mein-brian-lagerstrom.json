@@ -1,0 +1,186 @@
+{
+  "slug": "chow-mein-brian-lagerstrom",
+  "market": "US",
+  "title": "Hong Kong-Style Chicken Chow Mein",
+  "summary": "Fresh Hong Kong-style pan-fried egg noodles, snipped short and fried until lightly crisp, then tossed with seared chicken thigh, carrots, scallions, bean sprouts and a soy-oyster sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/niYUYxe_HGc.json"
+  },
+  "cuisine": "Chinese-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": null,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Real Chinese Takeout at Home' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes three dishes (fried rice, beef and broccoli, chow mein); each has its own written recipe and its own file. Written recipe: https://brianlagerstrom.com/recipes/chow-mein/ (serves 2; prep 10 min). The card's cook time of 3 h 10 min (total 3 h 20 min) does not match the video, where the wok cooking takes roughly 10 minutes, so it looks like an error; cook_minutes is left null. Noodles, carrots, bean sprouts and the sauce are stated in grams in the video and match the card. Scallions: 'four to five scallions', later '75 g each of scallions, carrots, and bean sprouts' (card: 75 g, greens only). Chicken: the video says 'one large chicken thigh', cut into strips; the card gives 150 g of chicken thigh, which we use for the weight (boneless skinless thigh assumed, since he slices it straight into strips). Oil: he adds oil in several stages (for the chicken, for the noodles plus more on top, more with the vegetables) and then says, of the dish, 'there's five tablespoons of oil in this dish' and that the fried noodles need that much fat, so we count 5 Tbsp in total as stated. The card gives no amount. 'High smoke point oil' is entered as canola oil (neutral-oil proxy). Salt pinches are our estimates (house rule 4), calibrated on Brian's own statement in another video that two three-finger pinches of salt are about 10 g: a 'little pinch' = 0.5 g, a 'strong/generous pinch' = 3 g. Not counted: shrimp or velveted beef as substitutes for the chicken, and spaghetti as a substitute for the Hong Kong noodles (he links another video for that). Hong Kong pan-fried noodles are fresh egg noodles, entered with the fresh egg noodle slug.",
+  "ingredients": [
+    {
+      "group": "Noodles and vegetables",
+      "ingredient": "egg-noodles-fresh",
+      "text": "300 g fresh Hong Kong-style pan-fried egg noodles, snipped into 5-7 inch lengths",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "start with 300 g of noodles",
+      "preparation": "cut 8-10 times with scissors into 5-7 in lengths",
+      "t": 712.48
+    },
+    {
+      "group": "Noodles and vegetables",
+      "ingredient": "green-onion",
+      "text": "75 g scallions (4-5), cut into 1 1/2-inch pieces, bottom white ends trimmed",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "along with 75 g each of scallions",
+      "preparation": "cut into 1 1/2 in pieces, last 1/2 in of white discarded",
+      "t": 776.56
+    },
+    {
+      "group": "Noodles and vegetables",
+      "ingredient": "carrot",
+      "text": "75 g carrots, julienned",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "julenne 75 g of carrots",
+      "preparation": "julienned",
+      "t": 747.6
+    },
+    {
+      "group": "Noodles and vegetables",
+      "ingredient": "bean-sprouts",
+      "text": "75 g fresh bean sprouts",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of fresh bean sprouts",
+      "t": 902.16
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "1 large boneless chicken thigh (about 150 g), cut into long thin strips",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one large chicken thigh",
+      "preparation": "cut into long thin strips",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chow-mein/",
+      "amount_note": "Video: 'one large chicken thigh'; card: 150 g chicken thigh, thinly sliced. We use the card's weight for the same thigh.",
+      "t": 761.76
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the chicken",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "'A strong pinch' (no weight); counted as 3 g (house rule 4).",
+      "t": 795.36
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "About 5 Tbsp high smoke point oil in total, added in stages (chicken, noodles, vegetables)",
+      "quantity": 5,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "there's five tablespoons of oil in this dish",
+      "t": 890.88
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "soy-sauce",
+      "text": "30 g soy sauce",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of soy sauce",
+      "t": 782.959
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "oyster-sauce",
+      "text": "30 g oyster sauce",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of oyster sauce",
+      "t": 782.959
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sesame-oil",
+      "text": "5 g sesame oil",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of sesame oil",
+      "t": 785.279
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chicken-broth",
+      "text": "100 g chicken stock",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of chicken stock",
+      "t": 787.44
+    }
+  ],
+  "steps": [
+    {
+      "t": 712,
+      "text": "Snip the noodles 8-10 times with scissors so they are about 5-7 inches long."
+    },
+    {
+      "t": 731,
+      "text": "Cut the scallions into 1 1/2-inch pieces, dropping the last half inch of pure white; julienne the carrots; and cut the chicken thigh into a few large pieces, then into long thin strips."
+    },
+    {
+      "t": 781,
+      "text": "Stir together the soy sauce, oyster sauce, sesame oil and chicken stock."
+    },
+    {
+      "t": 787,
+      "text": "Heat a wok over medium-high, add a long drizzle of oil and the chicken with a strong pinch of salt, spread it out, and sear about 60 seconds without moving. Toss and cook another 60-90 seconds until cooked through, then set aside."
+    },
+    {
+      "t": 829,
+      "text": "Add more oil, then the noodles, plus a little more oil on top. Toss to coat and work the noodles apart with tongs until they are lightly crisp and toasty."
+    },
+    {
+      "t": 869,
+      "text": "Add the carrots and scallions, with more oil if the pan is dry, and stir-fry 2-3 minutes until just softened."
+    },
+    {
+      "t": 902,
+      "text": "Add the bean sprouts and toss; snip the noodles a couple more times if they are not mixing in. Return the chicken."
+    },
+    {
+      "t": 917,
+      "text": "Pour the sauce around the hot edge and toss over fairly high heat until it steams and softens the noodles slightly without making them mushy."
+    }
+  ]
+}

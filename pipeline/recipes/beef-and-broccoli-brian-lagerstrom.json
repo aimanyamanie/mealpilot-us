@@ -1,0 +1,270 @@
+{
+  "slug": "beef-and-broccoli-brian-lagerstrom",
+  "market": "US",
+  "title": "Velveted Beef and Broccoli",
+  "summary": "Flank steak velveted with baking soda and cornstarch, seared hard in batches, then tossed with wok-charred broccoli and onion, garlic, ginger and a savory oyster-soy sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/niYUYxe_HGc.json"
+  },
+  "cuisine": "Chinese-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Real Chinese Takeout at Home' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes three dishes (fried rice, beef and broccoli, chow mein); each has its own written recipe and its own file. Written recipe: https://brianlagerstrom.com/recipes/beef-and-broccoli/ (serves 2; prep 20 min, cook 10 min). The beef marinates 15 minutes (not in the times). Every amount except the cooking oil and salt is stated in the video and matches the card (the card gives the beef as 450 g; the video says one pound). The velveting marinade stays on the beef and is counted in full. Cornstarch in the sauce: '5 to 7 g' in the video and card; we use 6 g. Shaoxing wine is the first-named option in both the marinade and sauce ('or mirin', not counted); the card says to cut the sauce sugar to about 5 g if using mirin. Beef stock is the first-named option for the sauce ('or water'). Cooking oil: neither the video ('a long squiggle' for the vegetables, 'a generous hit' for each of two beef batches) nor the card gives an amount. We estimate 1 Tbsp per stage, 3 Tbsp in total, because shallow stir-fry oil stays with the food; this is our guess. 'High smoke point oil' is entered as canola oil (neutral-oil proxy). Salt pinches are our estimates (house rule 4), calibrated on Brian's own statement in another video that two three-finger pinches of salt are about 10 g: a 'little pinch' = 0.5 g, a 'strong/generous pinch' = 3 g. Flank steak is a new slug; he names sirloin (baseball steak or sirloin flap) as substitutes, not counted. Serve with rice (not included).",
+  "ingredients": [
+    {
+      "group": "Beef",
+      "ingredient": "beef-flank-steak",
+      "text": "1 lb flank steak, cut with the grain into 2-inch planks, then sliced about 1/4 inch thick",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "grab one pound of beef ... flank steak",
+      "preparation": "cut into 2-in planks with the grain, then sliced 1/4 in thick",
+      "t": 354.16
+    },
+    {
+      "group": "Velveting marinade",
+      "ingredient": "soy-sauce",
+      "text": "10 g soy sauce",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of soy sauce",
+      "t": 395.12
+    },
+    {
+      "group": "Velveting marinade",
+      "ingredient": "sesame-oil",
+      "text": "5 g sesame oil",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of sesame oil",
+      "t": 396.72
+    },
+    {
+      "group": "Velveting marinade",
+      "ingredient": "shaoxing-wine",
+      "text": "5 g Shaoxing cooking wine (or mirin)",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of shiao singh cooking wine or mirin",
+      "t": 396.72
+    },
+    {
+      "group": "Velveting marinade",
+      "ingredient": "sugar",
+      "text": "2 g sugar",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of sugar",
+      "t": 399.12
+    },
+    {
+      "group": "Velveting marinade",
+      "ingredient": "cornstarch",
+      "text": "2 g cornstarch",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of cornstarch",
+      "t": 401.36
+    },
+    {
+      "group": "Velveting marinade",
+      "ingredient": "baking-soda",
+      "text": "2 g baking soda",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of baking soda",
+      "t": 401.36
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "canola-oil",
+      "text": "High smoke point oil, for the vegetables (1 Tbsp, our estimate)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a long squiggle of high smoke oil",
+      "amount_source": "our_estimate",
+      "amount_note": "'A long squiggle'; no amount in the video or card. Our estimate: 1 Tbsp.",
+      "t": 499.36
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "broccoli",
+      "text": "350 g broccoli florets, cut no bigger than 1 1/2 inches",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 g of chopped broccoli",
+      "preparation": "florets cut in 3-4 pieces, max 1 1/2 in",
+      "t": 504.24
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "onion",
+      "text": "100 g onion, thinly sliced",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of thinly sliced onions",
+      "preparation": "thinly sliced",
+      "t": 513.039
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "'A strong pinch' (no weight); counted as 3 g (house rule 4).",
+      "t": 515.2
+    },
+    {
+      "group": "Beef",
+      "ingredient": "canola-oil",
+      "text": "High smoke point oil, for searing the beef in two batches (2 Tbsp, our estimate)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a generous hit of oil",
+      "amount_source": "our_estimate",
+      "amount_note": "'A generous hit of oil' per batch, two batches; no amount in the video or card. Our estimate: 1 Tbsp per batch = 2 Tbsp.",
+      "t": 560.0
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "garlic",
+      "text": "10 g garlic, minced",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of minced garlic",
+      "preparation": "minced",
+      "t": 614.32
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "ginger",
+      "text": "10 g fresh ginger, grated",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of grated fresh ginger",
+      "preparation": "grated",
+      "t": 614.32
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "soy-sauce",
+      "text": "30 g soy sauce",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of soy sauce",
+      "t": 642.64
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "beef-broth",
+      "text": "30 g beef stock (or water)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of beeftock or water",
+      "t": 644.48
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "shaoxing-wine",
+      "text": "30 g Shaoxing cooking wine (or mirin)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of shiao singh cooking wine or mirin",
+      "t": 644.48
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "oyster-sauce",
+      "text": "50 g oyster sauce",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of oyster sauce",
+      "t": 646.959
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "sugar",
+      "text": "10 g sugar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of sugar",
+      "t": 649.36
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "cornstarch",
+      "text": "5-7 g cornstarch, depending on how thick you want the sauce (6 g used)",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 to 7 g of cornstarch",
+      "t": 651.68
+    }
+  ],
+  "steps": [
+    {
+      "t": 372,
+      "text": "Cut the flank steak with the grain into 2-inch-wide planks, then slice them across into pieces about 1/4 inch thick."
+    },
+    {
+      "t": 395,
+      "text": "Stir together the soy sauce, sesame oil, Shaoxing wine, sugar, cornstarch and baking soda, toss the beef in it, and leave it 15 minutes."
+    },
+    {
+      "t": 499,
+      "text": "Heat a wok until very hot, add oil, then the broccoli, onion and a strong pinch of salt. Stir-fry 3-4 minutes over high heat until the broccoli loses its raw edge and the onion browns, then move to a bowl."
+    },
+    {
+      "t": 556,
+      "text": "Wipe the wok, add oil and sear half the beef in one layer about 60 seconds, then toss and cook up to 90 seconds more, to about medium. Move it to the bowl and repeat with the rest."
+    },
+    {
+      "t": 612,
+      "text": "Add the garlic and ginger to the wok and stir for no more than about 20 seconds, until fragrant."
+    },
+    {
+      "t": 630,
+      "text": "Return the beef and vegetables, then pour the stir-fry sauce (soy, beef stock, Shaoxing, oyster sauce, sugar and cornstarch, mixed) around the hot edge and toss until thick and glossy. Serve with rice."
+    }
+  ]
+}

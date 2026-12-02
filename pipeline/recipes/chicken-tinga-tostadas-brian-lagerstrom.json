@@ -1,0 +1,325 @@
+{
+  "slug": "chicken-tinga-tostadas-brian-lagerstrom",
+  "market": "US",
+  "title": "Chicken Tinga Tostadas",
+  "summary": "Roasted boneless chicken thighs pulled into chunky pieces and folded into a smoky blended sauce of fire-roasted and fresh tomatoes, chipotle in adobo and cilantro stems, piled on crisp tostadas with lettuce, crema and cilantro.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/oWG_UXtOrXE.json"
+  },
+  "cuisine": "Mexican",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 40,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Weeknight Chicken Tinga Tostadas | Weeknighting' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/chicken-tinga/ (yield 8 tostadas; prep 15 min, cook 40 min). Servings: 8 (one tostada each), from the card. He spreads 5-6 oz of tinga per tostada; the whole batch (about 1.2 kg chicken plus the sauce) is probably more than 8 x 5-6 oz, so per-serving numbers assume all the tinga is spread over 8 tostadas. Captions are auto-generated (asr-en) and quoted as they appear ('better than buan', 'little squiggy'). Amounts from the card where the video is vague: onion 100 g (video: half a white onion), cilantro stems 25 g (video: a small handful), cider vinegar 20 g (video: 15-20 g), and the count of 8 tostada shells (card yield). Garlic stays at the video's 3 cloves (card: 15 g). Salt in the sauce: 5-8 g stated, counted 6.5 g; plus our estimates of 1 g for the pinch with the onions and 1 g for the final 'little bit more'. Chicken salt: 'a liberal amount', counted 6 g (our estimate, 0.5% of the meat; unclear whether the pinches are per thigh or per tray). Cooking oil: 'a little squiggy', counted 2 tsp neutral oil (our estimate). Fire-roasted canned tomatoes use the canned diced tomatoes slug (proxy). Better Than Bouillon Roasted Chicken is the chicken-base-paste slug (branded record); he says any chicken bouillon works, watching the salt. Chipotles: 2 peppers in adobo with their sauce; the weight per pepper comes from the record's portion. He uses regular dried oregano, not Mexican. Tostada shells are a new slug (tostada-shell, drafts/new_g12.csv). Not counted (no amount): the shredded little gem or romaine lettuce, the crema (sour cream whisked with a little lime) and the cilantro leaves. The crema is a real topping, so fat and calories are understated. Boneless thighs are his choice; breast works if cooked gently to 150-155F.",
+  "ingredients": [
+    {
+      "group": "Roast chicken",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "1,200 g (2-2 1/2 lb) boneless skinless chicken thighs (about 8)",
+      "quantity": 1200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 to 2 and2 lbs of boneless skinless chicken thighs or about 1,200 g worth",
+      "t": 55.48
+    },
+    {
+      "group": "Roast chicken",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, a liberal amount on both sides",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a liberal amount of salt on both sides",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount: 'a strong three-finger pinch' per side 'or maybe a little bit more'; card: 'generously salt each'. It is unclear whether the pinches are per thigh or for the whole tray; 6 g (0.5% of the meat) is our estimate (house rule 4).",
+      "t": 62.92
+    },
+    {
+      "group": "Smoky tomato sauce",
+      "ingredient": "onion",
+      "text": "Half a white onion (100 g), roughly chopped",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a half of a white onion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-tinga/",
+      "amount_note": "Video: half a white onion; card: 100 g white onion, rough chopped. We use the card's weight.",
+      "preparation": "rough chopped",
+      "t": 119.56
+    },
+    {
+      "group": "Smoky tomato sauce",
+      "ingredient": "garlic",
+      "text": "3 cloves garlic, sliced",
+      "quantity": 3,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "three cloves of garlic",
+      "preparation": "roughly sliced",
+      "amount_note": "Card: 15 g garlic, which matches 3 cloves.",
+      "t": 141.64
+    },
+    {
+      "group": "Smoky tomato sauce",
+      "ingredient": "canola-oil",
+      "text": "A little squiggle of cooking oil",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a little squiggy of oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a little squiggy') or on the card ('cooking oil'). 2 tsp is our estimate; neutral oil assumed.",
+      "t": 160.84
+    },
+    {
+      "group": "Smoky tomato sauce",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the onions",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a strong pinch'; card: a pinch). 1 g of kosher salt is our estimate (house rule 4).",
+      "t": 169.879
+    },
+    {
+      "group": "Smoky tomato sauce",
+      "ingredient": "tomato-paste",
+      "text": "25 g tomato paste",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of tomato paste",
+      "t": 210.239
+    },
+    {
+      "group": "Smoky tomato sauce",
+      "ingredient": "tomatoes-canned-diced",
+      "text": "400 g canned fire-roasted tomatoes",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 g of fire roasted tomatoes",
+      "t": 240.92
+    },
+    {
+      "group": "Smoky tomato sauce",
+      "ingredient": "tomato",
+      "text": "1 fresh tomato (about 200 g), stemmed and roughly chopped",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "my chopped fresh tomato or about 200 g worth",
+      "preparation": "stemmed, rough chopped",
+      "t": 282.0
+    },
+    {
+      "group": "Smoky tomato sauce",
+      "ingredient": "chicken-broth",
+      "text": "200 g chicken stock",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "chicken stock 200 g of that goes in",
+      "t": 292.639
+    },
+    {
+      "group": "Smoky tomato sauce",
+      "ingredient": "chicken-base-paste",
+      "text": "About 10 g Better Than Bouillon Roasted Chicken base",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "better than buan chicken flavor ... add about 10 g of that",
+      "t": 303.28
+    },
+    {
+      "group": "Smoky tomato sauce",
+      "ingredient": "chipotle-in-adobo",
+      "text": "2 chipotle chilies in adobo, with their sauce",
+      "quantity": 2,
+      "unit": "pepper",
+      "basis": "stated",
+      "evidence": "two chipotle chilies in adobo with their sauce",
+      "t": 321.639
+    },
+    {
+      "group": "Smoky tomato sauce",
+      "ingredient": "oregano-dried",
+      "text": "About 1 g dried oregano (not Mexican oregano)",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 1 g of dried oregano",
+      "t": 328.72
+    },
+    {
+      "group": "Smoky tomato sauce",
+      "ingredient": "apple-cider-vinegar",
+      "text": "15-20 g cider vinegar",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 to 20 g of cider vinegar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-tinga/",
+      "amount_note": "Video: 15-20 g; the card gives 20 g apple cider vinegar, which we use.",
+      "t": 457.199
+    },
+    {
+      "group": "Smoky tomato sauce",
+      "ingredient": "kosher-salt",
+      "text": "5-8 g kosher salt, to finish the sauce",
+      "quantity": 6.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 5 to 8 g of salt",
+      "amount_note": "Range 5-8 g (video and card); midpoint 6.5 g.",
+      "t": 459.08
+    },
+    {
+      "group": "Smoky tomato sauce",
+      "ingredient": "cilantro",
+      "text": "A small handful (25 g) chopped cilantro stems",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a small handful of chopped cilantro stems",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-tinga/",
+      "amount_note": "Video: 'a small handful'; card: 25 g cilantro stems (about a handful).",
+      "preparation": "stems, chopped",
+      "t": 463.479
+    },
+    {
+      "group": "Smoky tomato sauce",
+      "ingredient": "kosher-salt",
+      "text": "A little more salt, after tasting",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "bump it up just a little bit more",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little bit more'). 1 g is our estimate (house rule 4).",
+      "t": 542.079
+    },
+    {
+      "group": "Tostadas",
+      "ingredient": "tostada-shell",
+      "text": "8 crisp corn tostada shells",
+      "quantity": 8,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "build a tostada",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-tinga/",
+      "amount_note": "The card lists tostada shells without a count and yields 8 tostadas, so 8 shells.",
+      "t": 688.48
+    },
+    {
+      "group": "Tostadas",
+      "ingredient": "lettuce-romaine",
+      "text": "Shredded little gem or romaine lettuce",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little gem or roma lettuce that i've shredded",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 700.079
+    },
+    {
+      "group": "Tostadas",
+      "ingredient": "sour-cream",
+      "text": "Crema: sour cream, drizzled liberally",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "liberal ziggy of crema that's just sour cream",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 713.079
+    },
+    {
+      "group": "Tostadas",
+      "ingredient": "lime-juice",
+      "text": "A little lime juice, whisked into the sour cream",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of lime",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 716.88
+    },
+    {
+      "group": "Tostadas",
+      "ingredient": "cilantro",
+      "text": "Fresh cilantro leaves, to finish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit more fresh cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 719.76
+    }
+  ],
+  "steps": [
+    {
+      "t": 61,
+      "text": "Season the chicken thighs generously with salt on both sides and roast in a 400F oven for about 20 minutes, until cooked through and browned at the edges but not falling apart."
+    },
+    {
+      "t": 120,
+      "text": "Meanwhile, roughly chop half a white onion and slice 3 garlic cloves; they will be blended, so neatness doesn't matter."
+    },
+    {
+      "t": 159,
+      "text": "In a saucepan over medium heat, add a little oil, the onion, garlic and a pinch of salt, and sweat 5-6 minutes until translucent without browning."
+    },
+    {
+      "t": 210,
+      "text": "Add the tomato paste and fry about 2 minutes until rusty red, then the fire-roasted tomatoes; bring to a simmer."
+    },
+    {
+      "t": 256,
+      "text": "Add the chopped fresh tomato, the chicken stock, the chicken base, the chipotles with their adobo and the oregano. Simmer on medium-low about 15 minutes until everything is soft."
+    },
+    {
+      "t": 455,
+      "text": "Stir in the cider vinegar, 5-8 g salt and the chopped cilantro stems, then pulse with an immersion blender into a slightly rustic puree. Taste and add a little more salt; it should be seasoned a bit more than a table salsa."
+    },
+    {
+      "t": 570,
+      "text": "When the chicken is cool enough to handle, pull it into pieces about 1/4 inch wide; don't shred it into fine threads."
+    },
+    {
+      "t": 643,
+      "text": "Gently fold the chicken into the sauce and keep it warm. (It freezes well, so a double batch is an option.)"
+    },
+    {
+      "t": 692,
+      "text": "Build each tostada: spread 5-6 oz of tinga to the edges, then top with shredded lettuce, a drizzle of crema (sour cream with a little lime) and cilantro leaves."
+    }
+  ]
+}

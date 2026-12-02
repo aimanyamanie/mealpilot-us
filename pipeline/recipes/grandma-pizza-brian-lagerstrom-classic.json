@@ -1,0 +1,390 @@
+{
+  "slug": "grandma-pizza-brian-lagerstrom-classic",
+  "market": "US",
+  "title": "1-Hour Grandma Pizza with Homemade Fennel Sausage",
+  "summary": "A thin, crisp-edged sheet-pan grandma pie made from a hand-kneaded beer dough, layered with sliced mozzarella and provolone, striped with a no-cook tomato paste sauce and topped with crumbled homemade fennel sausage and Parmesan.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/pk0iu7wu7Yw.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 40,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '1 Hour Grandma Pizza - No Mixer' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/grandma-pizza/ (6 servings; prep 40 min, cook 15 min), which lists the classic pie and a 'Spinach & Bacon Variation'; the video shows both, so they are separate files sharing the dough. Servings: 6 per half-sheet pizza (card). Times are the card's; the 20-minute dough rise overlaps the topping prep. Dough: 210 g beer, counted (house rule 17; water is his alcohol-free swap). The 3 Tbsp olive oil for the pan stays with the crust and is counted. Dusting flour is excluded. Cheese: 10-12 thin (1/16 inch) deli slices each of full-fat aged mozzarella (count in the video) and provolone (count only on the card). Neither source gives a weight; we count 11 slices x about 18 g = 198 g of each (our estimate from covering a half-sheet at 1/16 inch; USDA's 28 g provolone slice is a thicker 1 oz slice). Aged full-fat mozzarella is proposed as new slug mozzarella-low-moisture-whole-milk (drafts/new_g12.csv). Grated Parmesan has no amount in the video or on the card, so it is not counted; it is a real topping, so fat, protein and sodium are understated. Parmigiano uses animal rennet. Classic version: the sausage is pre-baked 12-15 min at 350F (not in the card's cook time; it overlaps the oven preheat). Sauce: the whole small can of tomato paste is used, 170 g (range 150-170 g; a US small can is 6 oz); the pinches of dried basil and oregano are the card's 1/2 g each; all of the sauce goes on the pie (he suggests making a double batch and freezing half). Sausage: all 450 g is counted, though he says he puts on 'almost all' and sometimes saves a little for eggs; fat that renders out during the pre-bake is not subtracted. Chili flakes 3-5 g, counted 4 g. The fennel is the first option; 1 g anise seed is his alternative (not counted). Store-bought Italian sausage also works. Ground pork slug is about 21% fat vs his 80/20.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "beer",
+      "text": "210 g beer, warmed to 80-90F (or water)",
+      "quantity": 210,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "210 g of beer",
+      "amount_note": "Beer is the first-named liquid; he says water works if you don't drink beer (not counted). Counted as part of the dough (house rule 17).",
+      "t": 41.44
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "7 g (1 packet) instant yeast",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 g or one packet of instant yeast",
+      "t": 51.039
+    },
+    {
+      "group": "Dough",
+      "ingredient": "olive-oil",
+      "text": "15 g olive oil",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of olive oil",
+      "t": 57.44
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "350 g all-purpose flour",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 g of allpurpose flour",
+      "t": 63.199
+    },
+    {
+      "group": "Dough",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of salt",
+      "t": 65.199
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "8 g sugar",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 g of sugar",
+      "t": 65.199
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour, for rolling",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly flowered surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 384.56
+    },
+    {
+      "group": "Pan and toppings",
+      "ingredient": "olive-oil",
+      "text": "About 3 Tbsp olive oil, for the half-sheet pan",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about 3 tablespoons of olive oil",
+      "amount_note": "Pan oil that stays with the crust (shallow oil, counted as stated).",
+      "t": 372.88
+    },
+    {
+      "group": "Pan and toppings",
+      "ingredient": "mozzarella-low-moisture-whole-milk",
+      "text": "10-12 thin deli slices full-fat aged mozzarella (about 1/16 inch)",
+      "quantity": 198,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 to 12 slices of full fat aged mozzarella cheese",
+      "amount_source": "our_estimate",
+      "amount_note": "10-12 slices stated; no weight in the video or on the card. 11 slices x about 18 g = 198 g, our estimate: 12 slices plus edge half-slices cover a half-sheet (about 110 cm2 each) at 1/16 inch (0.16 cm) thick = ~17 cm3, ~18 g per slice.",
+      "t": 456.479
+    },
+    {
+      "group": "Pan and toppings",
+      "ingredient": "provolone",
+      "text": "10-12 thin deli slices provolone",
+      "quantity": 198,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "sliced provolone",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/grandma-pizza/",
+      "amount_note": "The video gives no count; the card lists 10-12 thin slices of provolone. Weight is our estimate, as for the mozzarella: 11 slices x about 18 g = 198 g (USDA's 28 g slice is a thicker 1 oz slice).",
+      "t": 476.319
+    },
+    {
+      "group": "Pizza sauce",
+      "ingredient": "tomato-paste",
+      "text": "One small (6 oz) can tomato paste, 150-170 g",
+      "quantity": 170,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one whole baby can of tomato paste, or about 150 to 170 g",
+      "amount_note": "Video and card: one small can, 150-170 g. A US small can is 6 oz (170 g) and he uses the whole can, so 170 g.",
+      "t": 142.48
+    },
+    {
+      "group": "Pizza sauce",
+      "ingredient": "sugar",
+      "text": "10 g sugar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of sugar",
+      "t": 147.28
+    },
+    {
+      "group": "Pizza sauce",
+      "ingredient": "kosher-salt",
+      "text": "2 g kosher salt",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of salt",
+      "t": 150.0
+    },
+    {
+      "group": "Pizza sauce",
+      "ingredient": "black-pepper",
+      "text": "1 g black pepper",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 g black pepper",
+      "t": 150.0
+    },
+    {
+      "group": "Pizza sauce",
+      "ingredient": "basil-dried",
+      "text": "A pinch of dried basil (1/2 g)",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a pinch of dried basil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/grandma-pizza/",
+      "amount_note": "Video: 'a pinch'; card: 1/2 g dried basil.",
+      "t": 150.0
+    },
+    {
+      "group": "Pizza sauce",
+      "ingredient": "oregano-dried",
+      "text": "A pinch of dried oregano (1/2 g)",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a pinch of dried oregano",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/grandma-pizza/",
+      "amount_note": "Video: 'a pinch'; card: 1/2 g dried oregano.",
+      "t": 152.72
+    },
+    {
+      "group": "Pizza sauce",
+      "ingredient": "onion-powder",
+      "text": "1 g onion powder",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 g onion powder",
+      "t": 154.56
+    },
+    {
+      "group": "Pizza sauce",
+      "ingredient": "garlic-powder",
+      "text": "1 g garlic powder",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 g garlic powder",
+      "t": 154.56
+    },
+    {
+      "group": "Pizza sauce",
+      "ingredient": "olive-oil",
+      "text": "10 g olive oil",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of olive oil",
+      "t": 156.8
+    },
+    {
+      "group": "Pizza sauce",
+      "ingredient": "water",
+      "text": "150 g water",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of water",
+      "t": 158.48
+    },
+    {
+      "group": "Italian sausage",
+      "ingredient": "pork-ground",
+      "text": "1 lb (450 g) 80/20 ground pork",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one pound or 450 gram of 80/20 ground pork",
+      "amount_note": "All of the sausage is counted: he crumbles 'almost all' of it on, says meat lovers should use all of it, and the card does not give a share.",
+      "t": 192.08
+    },
+    {
+      "group": "Italian sausage",
+      "ingredient": "kosher-salt",
+      "text": "7 g kosher salt",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 g of salt",
+      "t": 197.92
+    },
+    {
+      "group": "Italian sausage",
+      "ingredient": "black-pepper",
+      "text": "2 g black pepper",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g black pepper",
+      "t": 197.92
+    },
+    {
+      "group": "Italian sausage",
+      "ingredient": "fennel-seed",
+      "text": "2 g ground fennel seed (or 1 g anise seed)",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g ground fennel seed or 1 g of ana seed",
+      "preparation": "ground",
+      "amount_note": "Fennel is the first-named option; the anise alternative is not counted (house rule 9).",
+      "t": 200.08
+    },
+    {
+      "group": "Italian sausage",
+      "ingredient": "chili-flakes",
+      "text": "3-5 g chili flakes",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 to 5 g of chili flakes",
+      "amount_note": "Range 3-5 g (video and card); midpoint 4 g.",
+      "t": 202.64
+    },
+    {
+      "group": "Italian sausage",
+      "ingredient": "garlic",
+      "text": "10 g garlic, minced",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of minced garlic",
+      "preparation": "minced",
+      "t": 205.2
+    },
+    {
+      "group": "Italian sausage",
+      "ingredient": "red-wine-vinegar",
+      "text": "5 g red wine vinegar",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of red wine vinegar",
+      "t": 205.2
+    },
+    {
+      "group": "Pan and toppings",
+      "ingredient": "parmigiano-reggiano",
+      "text": "A big hit of grated Parmesan, over the top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a big hit of grated parmesan cheese",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 520.8
+    }
+  ],
+  "steps": [
+    {
+      "t": 41,
+      "text": "Warm the beer (or water) to 80-90F, stir in the yeast until dissolved, then the olive oil."
+    },
+    {
+      "t": 61,
+      "text": "In a bowl, stir together the flour, salt and sugar. Add the beer mixture and stir until shaggy, then knead with a wet hand in the bowl."
+    },
+    {
+      "t": 98,
+      "text": "Turn it out and knead about 2 minutes, until it takes a firm tug without tearing. Cover and let rise about 20 minutes while you prep the toppings. (Stand mixer: mix everything on medium-high instead.)"
+    },
+    {
+      "t": 142,
+      "text": "For the sauce, whisk the tomato paste with the sugar, salt, pepper, dried basil and oregano, onion and garlic powders, olive oil and water until smooth."
+    },
+    {
+      "t": 190,
+      "text": "For the sausage, squish the ground pork with the salt, pepper, fennel, chili flakes, garlic and vinegar until evenly mixed. Press it into a thin sheet on a small tray and bake at 350F for 12-15 minutes, until almost cooked through and lightly browned. Rest briefly, then crumble by hand."
+    },
+    {
+      "t": 277,
+      "text": "Heat the oven to 550F (or as hot as it goes), ideally with a pizza steel or stone inside."
+    },
+    {
+      "t": 370,
+      "text": "Spread about 3 Tbsp olive oil over a half-sheet pan, into the corners and up the sides."
+    },
+    {
+      "t": 385,
+      "text": "On a lightly floured surface, press out the bubbles and roll the dough to a rectangle about 80% of the pan's size, roughly 1/8 inch thick. Lay it in the pan and push it into the corners and up the sides."
+    },
+    {
+      "t": 443,
+      "text": "Pop any bubbles and dock the dough all over with a fork, 40-50 times."
+    },
+    {
+      "t": 456,
+      "text": "Cover the dough with an even layer of thin mozzarella slices (half slices at the edges), then a layer of provolone slices."
+    },
+    {
+      "t": 487,
+      "text": "Spoon the sauce over the cheese in two wide strips (about 4 inches), Detroit-style."
+    },
+    {
+      "t": 503,
+      "text": "Scatter the crumbled sausage over the pizza and finish with a generous shake of grated Parmesan."
+    },
+    {
+      "t": 528,
+      "text": "Bake 13-15 minutes until the crust is deep golden and crisp, then move the pizza to a wire rack for a couple of minutes so the bottom stays crisp."
+    }
+  ]
+}

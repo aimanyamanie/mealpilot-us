@@ -1,0 +1,275 @@
+{
+  "slug": "braised-veal-shanks-brian-lagerstrom",
+  "market": "US",
+  "title": "Oven-Seared Braised Veal Shanks (Osso Buco)",
+  "summary": "Tied veal shanks browned in a hot oven, then braised low and slow in red wine and beef stock thickened with a finely chopped onion, carrot and fennel base, anchovy, tomato paste and a light roux, rested overnight and reduced to a glossy sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/myyuO9iTSng.json"
+  },
+  "cuisine": "Italian",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 165,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Cozy AF Braised Veal Shanks and Saffron Risotto' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes the braised shanks and a saffron risotto to serve under them; this file is the braise (the risotto is saffron-risotto-brian-lagerstrom). Written recipe: https://brianlagerstrom.com/recipes/osso-buco/ (titled 'Osso Buco'; it embeds this video; one card for the braise and the risotto: serves 6; prep 1 hour, cook 2 hours 45 minutes). Servings: the card's 6 for the whole meal; the video cooks four shanks and plates one shank on risotto, so a shank-per-person reading would be 4 (not used). Times: cook 165 min is the card's, and matches the video (about 25 min oven sear while the vegetables sweat, about 2 hours braising, about 20 min reducing the next day). Prep 30 min is our estimate of the hands-on part (tying, chopping, food processor); the card's 60 min covers the risotto prep too. Not in the times (house rule 13): the 15-minute rest after salting (or a few hours in the fridge, per the card), 2 hours cooling on the counter and an overnight rest in the fridge (he says it can be served the same day). Veal: '4 to 5 lb of veal shanks' (four cross-cut shanks, tied with twine); we enter the midpoint, 4.5 lb, as bought with bone (house rule 20; the lead converts to edible weight). Card: 2-2.5 kg. The bone marrow renders into the dish. His cheaper substitute is bone-in short ribs (card: pork shoulder or beef chuck); not counted. Salt for the shanks is not stated ('generously season both sides', 'what feels right, then a little more'); our estimate 10 g kosher salt (about 0.5% of the as-bought weight). The 'strong pinch of salt' with the vegetables: our estimate 1 g. Olive oil: he oils each shank lightly before the oven sear and uses a '4 to 5 second' pour in the Dutch oven; neither has a weight. The card gives 2-3 Tbsp olive oil 'for cooking' for the whole braise; we count the midpoint, 2 1/2 Tbsp, on the Dutch-oven line, and the shank drizzle is not counted separately so it is not counted twice. All other braise amounts are stated in grams in the video and match the card. The roasting juices from the tray go into the pot (part of the veal; not listed). The splash of water to loosen browning vegetables (optional, no amount) is not listed. Red wine (300 g) is cooking alcohol, reduced and braised (house rule 17). Beef stock is one box of store-bought (850 g); the roasted beef base is Better Than Bouillon (sponsor). The braising liquid is reduced by about 40% before serving; all of it is spooned over the shanks, so it is counted in full. Garnish: chopped parsley, no amount, not counted (house rule 8). Anchovies are chopped oil-packed fillets.",
+  "ingredients": [
+    {
+      "group": "Shanks",
+      "ingredient": "veal-shank-bone-in",
+      "text": "4-5 lb veal shanks (osso buco cut, 4 shanks), tied with kitchen twine",
+      "quantity": 873,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "4 to 5 lb of ve shanks",
+      "preparation": "tied around the edge with twine",
+      "amount_note": "As bought, bone-in (house rule 20). Video: 4 to 5 lb (four shanks); we use the midpoint, 4 1/2 lb. Card: 2-2.5 kg. As bought: 4 1/2 lb with bone. Counted 873 g cooked edible meat: USDA's yield on the braised shank record (172569) is 194 g cooked lean and fat per 1 lb raw with refuse.",
+      "t": 18.08
+    },
+    {
+      "group": "Shanks",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, generously, on both sides of the shanks",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "generously season both sides",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or card; our estimate 10 g (about 0.5% of the 2 kg as-bought weight; house rule 4).",
+      "t": 65.68
+    },
+    {
+      "group": "Shanks",
+      "ingredient": "olive-oil",
+      "text": "A little oil rubbed on each shank before searing",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "grab some oil and give each shank a little ziggy",
+      "in_nutrition": false,
+      "excluded_reason": "counted in the card's 2-3 Tbsp on the Dutch-oven line",
+      "t": 81.68
+    },
+    {
+      "group": "Braise",
+      "ingredient": "olive-oil",
+      "text": "2-3 Tbsp olive oil (a 4-5 second pour), for sweating",
+      "quantity": "2 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "4 to 5c squeezer of olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/osso-buco/",
+      "amount_note": "Video: a 4-5 second pour, no weight. Card: 2-3 Tbsp olive oil 'for cooking' (covers the shank drizzle and the sweat); we use the midpoint, 2 1/2 Tbsp.",
+      "t": 161.56
+    },
+    {
+      "group": "Braise",
+      "ingredient": "onion",
+      "text": "350 g onion (1 1/2 medium or 1 very large), rough-chopped then pulsed fine",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 g of onion",
+      "preparation": "rough-chopped, then pulsed in a food processor",
+      "t": 139.879
+    },
+    {
+      "group": "Braise",
+      "ingredient": "carrot",
+      "text": "250 g carrot (2 large), rough-chopped then pulsed fine",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 g of carrot",
+      "preparation": "rough-chopped, then pulsed in a food processor",
+      "t": 139.879
+    },
+    {
+      "group": "Braise",
+      "ingredient": "fennel-bulb",
+      "text": "250 g fennel (1 large bulb, core removed), rough-chopped then pulsed fine",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 g of fennel",
+      "preparation": "woody core removed, rough-chopped, then pulsed",
+      "t": 142.64
+    },
+    {
+      "group": "Braise",
+      "ingredient": "garlic",
+      "text": "30 g peeled garlic, pulsed with the vegetables",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of peeled garlic",
+      "t": 142.64
+    },
+    {
+      "group": "Braise",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the vegetables",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; our estimate 1 g (house rule 4).",
+      "t": 165.56
+    },
+    {
+      "group": "Braise",
+      "ingredient": "anchovy",
+      "text": "20 g chopped anchovies (5-6 fillets)",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of chopped anchovies",
+      "preparation": "chopped",
+      "t": 200.44
+    },
+    {
+      "group": "Braise",
+      "ingredient": "tomato-paste",
+      "text": "30 g tomato paste",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of tomato paste",
+      "t": 201.92
+    },
+    {
+      "group": "Braise",
+      "ingredient": "butter-unsalted",
+      "text": "25 g butter",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of butter",
+      "amount_note": "Card: unsalted butter.",
+      "t": 212.04
+    },
+    {
+      "group": "Braise",
+      "ingredient": "flour-all-purpose",
+      "text": "25 g all-purpose flour, for a light roux",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of allpurpose flour",
+      "t": 233.4
+    },
+    {
+      "group": "Braise",
+      "ingredient": "red-wine",
+      "text": "300 g dry red wine",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of red wine",
+      "amount_note": "Cooking alcohol, reduced and braised (house rule 17). Card: dry red wine.",
+      "t": 251.36
+    },
+    {
+      "group": "Braise",
+      "ingredient": "beef-base-paste",
+      "text": "15 g Better Than Bouillon roasted beef base",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of better than buan roasted beef base",
+      "t": 264.08
+    },
+    {
+      "group": "Braise",
+      "ingredient": "beef-broth",
+      "text": "1 box (about 850 g) store-bought beef stock",
+      "quantity": 850,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 850 g of store-bought beef stock",
+      "t": 266.8
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parsley",
+      "text": "Chopped parsley",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little chopped parsley",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 686.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 15,
+      "text": "Heat the oven to 500°F. Tie each veal shank around its edge with kitchen twine (a surgeon's knot holds tight) so it stays in a neat round."
+    },
+    {
+      "t": 63,
+      "text": "Salt the shanks generously on both sides. Set them on a wire rack over a foil-lined sheet tray and rub each with a little oil."
+    },
+    {
+      "t": 87,
+      "text": "Roast the shanks at 500°F for about 25-30 minutes, until well browned, while you make the braise base."
+    },
+    {
+      "t": 115,
+      "text": "Rough-chop the onion, carrots and cored fennel into chunks, then pulse them with the peeled garlic in a food processor 20-25 times until finely chopped but not a paste."
+    },
+    {
+      "t": 157,
+      "text": "Heat olive oil in a Dutch oven over medium-high heat, add the vegetables and a pinch of salt, and sweat over medium heat about 10 minutes, without browning, until soft."
+    },
+    {
+      "t": 198,
+      "text": "Stir in the anchovies and tomato paste for a couple of minutes, then melt in the butter; add a splash of water and scrape if the bottom starts to brown."
+    },
+    {
+      "t": 230,
+      "text": "Stir in the flour and cook 30 seconds, then add the red wine, scraping the bottom, and simmer 2-3 minutes."
+    },
+    {
+      "t": 262,
+      "text": "Add the beef base and beef stock and bring to a low simmer."
+    },
+    {
+      "t": 336,
+      "text": "Nestle in the seared shanks and pour in the tray juices (skip them if they look burnt). Cover and braise in a 300°F oven."
+    },
+    {
+      "t": 353,
+      "text": "Check after 90 minutes; if the meat is not yet tender, uncover and braise 30-40 minutes more, until the meat is eager to come apart but not falling apart."
+    },
+    {
+      "t": 617,
+      "text": "Cool the pot on the counter for 2 hours, then refrigerate overnight (or serve the same day, with a little less depth)."
+    },
+    {
+      "t": 636,
+      "text": "Rewarm over medium-low heat, scraping the bottom well first and every 5 minutes, and reduce the liquid by about 40% over about 20 minutes."
+    },
+    {
+      "t": 674,
+      "text": "Set a shank (twine removed) on the saffron risotto, spoon over a ladle of the sauce and vegetables, and finish with chopped parsley."
+    }
+  ]
+}

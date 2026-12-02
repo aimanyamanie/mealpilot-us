@@ -1,0 +1,235 @@
+{
+  "slug": "chicken-al-pastor-tacos-brian-lagerstrom",
+  "market": "US",
+  "title": "Broiler Chicken Al Pastor Tacos",
+  "summary": "Chicken thighs slathered in a blended achiote, orange and pineapple marinade, broiled with pineapple planks until charred, then chopped small and piled onto doubled corn tortillas.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/5tyfohd6rDg.json"
+  },
+  "cuisine": "Mexican",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Ways I Make Chicken Thighs into Dinner Under 25 Mins' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This is dish 3 of five in the video (one file per dish, house rule 21). Written recipe: https://brianlagerstrom.com/recipes/chicken-al-pastor-tacos/ (serves 4; prep 25 min, cook 20 min). That card is an earlier version of the dish: 1 kg thighs with half the marinade (plus 25 g water in the marinade), a pan-fry with the reserved marinade at the end, and a tomatillo salsa recipe. We follow the video: every marinade amount is stated in grams, there is no water, and all of the marinade is tossed with 2 lb of thighs. The marinade is a thick blended paste that stays on the meat (and he optionally scrapes what is left back over the chopped meat), so it counts in full (house rule 3). Servings: the card's 4 (for a similar 1 kg of chicken). Times: the card's 25 min prep and 20 min cook; the video broils 15-18 minutes. Marinating overnight is optional. Estimates: the pineapple planks (card: 4 planks; about 80 g each = 320 g) and the tortillas (no count given; 12 tacos on doubled 4 1/2-inch tortillas, 24 x 15 g = 360 g). The tortillas are counted because the dish is tacos; this is our judgment and the largest guess in the recipe. If you can't find achiote paste he suggests two chipotles in adobo instead (not counted). Achiote paste is a new slug (likely a branded record). Not counted: cilantro, onion and tomatillo salsa toppings (no amounts).",
+  "ingredients": [
+    {
+      "group": "Al pastor marinade",
+      "ingredient": "pineapple",
+      "text": "50 g pineapple, canned or fresh",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of pineapple",
+      "t": 656.8
+    },
+    {
+      "group": "Al pastor marinade",
+      "ingredient": "orange-juice",
+      "text": "100 g orange juice, fresh or from the carton",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of orange juice",
+      "t": 658.959
+    },
+    {
+      "group": "Al pastor marinade",
+      "ingredient": "chili-powder",
+      "text": "10 g chili powder",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of chili powder",
+      "t": 661.279
+    },
+    {
+      "group": "Al pastor marinade",
+      "ingredient": "oregano-dried",
+      "text": "2 g dried oregano",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of oregano",
+      "t": 662.959
+    },
+    {
+      "group": "Al pastor marinade",
+      "ingredient": "cumin",
+      "text": "5 g ground cumin",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g cumin",
+      "t": 662.959
+    },
+    {
+      "group": "Al pastor marinade",
+      "ingredient": "garlic-powder",
+      "text": "5 g garlic powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g garlic powder",
+      "t": 662.959
+    },
+    {
+      "group": "Al pastor marinade",
+      "ingredient": "achiote-paste",
+      "text": "30 g achiote (annatto) paste",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of achiote anado",
+      "t": 665.44
+    },
+    {
+      "group": "Al pastor marinade",
+      "ingredient": "white-vinegar",
+      "text": "25 g white distilled vinegar",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of white distilled vinegar",
+      "t": 672.8
+    },
+    {
+      "group": "Al pastor marinade",
+      "ingredient": "sugar",
+      "text": "20 g sugar",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 gram of sugar",
+      "t": 674.64
+    },
+    {
+      "group": "Al pastor marinade",
+      "ingredient": "kosher-salt",
+      "text": "20 g salt",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 gram of salt",
+      "t": 676.32
+    },
+    {
+      "group": "Chicken and pineapple",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "2 lb boneless, skinless chicken thighs",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "two lbs of chicken thighs",
+      "t": 690.079
+    },
+    {
+      "group": "Chicken and pineapple",
+      "ingredient": "pineapple",
+      "text": "4 planks of fresh pineapple, cut as thick as the thighs",
+      "quantity": 320,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "lay out some pineapple",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-al-pastor-tacos/",
+      "amount_source": "creator_recipe",
+      "preparation": "cut in planks",
+      "amount_note": "Video: 'some pineapple' cut to the thickness of the thighs, laid on both sides; card: 4 planks of fresh pineapple. About 80 g per plank (4 x 80 = 320 g) is our estimate.",
+      "t": 709.44
+    },
+    {
+      "group": "To serve",
+      "ingredient": "corn-tortilla",
+      "text": "Corn tortillas, warmed, doubled (about 24 small 4 1/2-inch tortillas for 12 tacos)",
+      "quantity": 360,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "double layer of hot corn tortillas",
+      "amount_note": "No number given. Our estimate: 12 tacos for the batch (3 per serving), each on two street-taco tortillas of about 15 g (a 4 1/2-inch corn tortilla label gives 4 tortillas = 60 g): 24 x 15 = 360 g.",
+      "amount_source": "our_estimate",
+      "t": 787.76
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cilantro",
+      "text": "Chopped cilantro",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "cilantro, onion",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 791.76
+    },
+    {
+      "group": "To serve",
+      "ingredient": "onion",
+      "text": "Diced white onion",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "cilantro, onion",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 791.76
+    },
+    {
+      "group": "To serve",
+      "ingredient": "salsa-verde",
+      "text": "Tomatillo salsa",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "toatio salsa",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 791.76
+    }
+  ],
+  "steps": [
+    {
+      "t": 645,
+      "text": "Preheat the broiler to high."
+    },
+    {
+      "t": 653,
+      "text": "Blend the pineapple, orange juice, chili powder, oregano, cumin, garlic powder, achiote paste, vinegar, sugar and salt into a smooth paste."
+    },
+    {
+      "t": 690,
+      "text": "Toss the thighs with all of the marinade. (You can do this a day ahead and refrigerate.)"
+    },
+    {
+      "t": 703,
+      "text": "Lay the thighs close together on a foil-lined sheet tray, with pineapple planks about as thick as the chicken along both sides."
+    },
+    {
+      "t": 720,
+      "text": "Broil right under the element 5-8 minutes, rotate the tray for even browning, broil 5-7 minutes more, then flip the thighs and broil another 5-7 minutes, about 15-18 minutes in all, until charred and glazed."
+    },
+    {
+      "t": 759,
+      "text": "Chop the chicken and pineapple into 1/2-inch pieces or smaller. Optionally toss them in a bowl with any marinade and juices scraped from the tray."
+    },
+    {
+      "t": 787,
+      "text": "Serve on doubled warm corn tortillas with cilantro, onion and tomatillo salsa."
+    }
+  ]
+}

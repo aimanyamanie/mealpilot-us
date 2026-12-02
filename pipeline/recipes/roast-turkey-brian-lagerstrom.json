@@ -1,0 +1,227 @@
+{
+  "slug": "roast-turkey-brian-lagerstrom",
+  "market": "US",
+  "title": "Brined Upside-Down Roast Turkey",
+  "summary": "A whole turkey injected with and soaked in an herb-garlic wet brine for three days, roasted breast side down so dark and white meat finish together, then flipped and blasted at 500 F to brown the skin.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/mcb4R6wRSzQ.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 45,
+  "cook_minutes": 200,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Greatest Roast Turkey Recipe of All Time (The GOAT)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/roast-turkey/ (12 servings; prep 4,320 min = the 3-day brine; cook 270 min including the rest). The gravy from the same video is a separate component recipe: roasted-turkey-gravy-brian-lagerstrom (written recipe https://brianlagerstrom.com/recipes/make-ahead-turkey-gravy/). Servings: 12 (card; the video does not say). Times: prep 45 min is our estimate of hands-on work (removing wings and giblets, making and cooling the brine, injecting and perforating, setting up the pan). Cook 200 min is from the video: 1 hour at 425 F under foil, then 90-120 min at 325 F ('about 3 hours of roasting in total'), then 20 min at 500 F breast side up. Not in the times: 3 to 4 days thawing in the fridge, the 3-day wet brine (house rule 13), the 10-minute brine infusion and its cooling, and the 45-60 min rest before the final browning. Turkey: 17 lb as bought, bone-in (house rule 20), on a new whole-turkey slug; the lead converts it to edible weight. The 17 lb includes the neck, giblets and both wings, which he removes before brining (wings and neck go to the gravy; giblets and liver are discarded), so the roasted bird is somewhat lighter than 17 lb. Brine: all brine lines are excluded as a liquid brine that is poured off (house rule 3), but this one is also injected into the meat and the bird soaks 3 days in a 5% brine, so the meat does absorb salt that we do not count: sodium is understated. Card differences: the card brine uses 300 g salt and 4 bay leaves, 4 heads garlic; the video says 400 g salt, 4-5 bay leaves, 3-4 heads garlic (video used in the excluded lines). The herb blend line uses the sage slug for the whole clamshell (excluded anyway). Oil for the breast skin: our estimate of 1 Tbsp, olive oil per the card. Pan spray on the foil is excluded (no amount). The cup of water in the pan becomes part of the drippings, which go into the gravy. A same-day shortcut (a quarter batch of brine: 1,000 g water, 100 g salt, 25 g sugar, herbs and garlic, 1,000 g ice; injected, then rested 1 hour on the counter) is described but not written up separately. He also says cooking breast side up throughout works at about 80% of the quality.",
+  "ingredients": [
+    {
+      "group": "Turkey",
+      "ingredient": "turkey-whole",
+      "text": "One 17 lb whole turkey, thawed; neck, giblets and wings removed",
+      "quantity": 5398,
+      "unit": "g",
+      "preparation": "thawed; cavity emptied, wings cut off at the joint (neck and wings go to the gravy)",
+      "basis": "stated",
+      "evidence": "one turkey this one 17 lb",
+      "amount_note": "As bought, bone-in: 17 lb whole bird (card: 8 kg, about 17 lb), weighed with the neck, giblets and wings that are removed before roasting (giblets discarded; neck and wings go into the gravy stock and are strained out). As bought: 17 lb = 7711 g. Counted 5398 g after 30% bone (ratio of UK CoFID 'Turkey, whole, raw' with and without bone, via patient.info).",
+      "t": 27.56
+    },
+    {
+      "group": "Wet brine (drained off)",
+      "ingredient": "water",
+      "text": "4,000 g water",
+      "quantity": 4000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "4 kilos or 4,000 G of water",
+      "in_nutrition": false,
+      "excluded_reason": "brine; poured off, not eaten",
+      "t": 102.119
+    },
+    {
+      "group": "Wet brine (drained off)",
+      "ingredient": "kosher-salt",
+      "text": "400 g kosher salt",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 G of salt preferably kosher",
+      "in_nutrition": false,
+      "excluded_reason": "brine; poured off, not eaten",
+      "t": 105.079
+    },
+    {
+      "group": "Wet brine (drained off)",
+      "ingredient": "sugar",
+      "text": "100 g sugar",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of sugar",
+      "in_nutrition": false,
+      "excluded_reason": "brine; poured off, not eaten",
+      "t": 105.079
+    },
+    {
+      "group": "Wet brine (drained off)",
+      "ingredient": "bay-leaf",
+      "text": "4-5 bay leaves",
+      "quantity": 4,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "four to five bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "brine; poured off, not eaten",
+      "t": 107.799
+    },
+    {
+      "group": "Wet brine (drained off)",
+      "ingredient": "garlic",
+      "text": "3-4 heads garlic, halved",
+      "quantity": 3,
+      "unit": "head",
+      "preparation": "halved crosswise",
+      "basis": "stated",
+      "evidence": "3 to four heads of garlic",
+      "in_nutrition": false,
+      "excluded_reason": "brine; poured off, not eaten",
+      "t": 109.84
+    },
+    {
+      "group": "Wet brine (drained off)",
+      "ingredient": "sage-fresh",
+      "text": "1 clamshell fresh poultry herb blend (sage, rosemary, thyme)",
+      "quantity": 1,
+      "unit": "package",
+      "basis": "stated",
+      "evidence": "one clam shell of poultry blend herbs that Sage Rosemary and Thyme all fresh",
+      "in_nutrition": false,
+      "excluded_reason": "brine; poured off, not eaten",
+      "t": 111.88
+    },
+    {
+      "group": "Wet brine (drained off)",
+      "ingredient": "water",
+      "text": "4,000 g ice",
+      "quantity": 4000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "4,000 G of ice",
+      "in_nutrition": false,
+      "excluded_reason": "brine; poured off, not eaten",
+      "t": 298.12
+    },
+    {
+      "group": "Roasting",
+      "ingredient": "canola-oil",
+      "text": "Pan spray, for the folded foil on the rack",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "hit it with some pan spray",
+      "in_nutrition": false,
+      "excluded_reason": "pan grease; amount not stated",
+      "t": 623.8
+    },
+    {
+      "group": "Roasting",
+      "ingredient": "water",
+      "text": "1 cup water, in the roasting pan",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup of water into the pan",
+      "in_nutrition": false,
+      "excluded_reason": "ends up in the drippings, which go into the gravy (separate recipe)",
+      "t": 626.959
+    },
+    {
+      "group": "Roasting",
+      "ingredient": "olive-oil",
+      "text": "A little oil, brushed over the breast skin",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a little Drizzy of oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a little drizzy of oil') or on the card ('olive oil, for brushing'; the card names olive oil). Our estimate: 1 Tbsp to brush the breast skin.",
+      "t": 1009.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 40,
+      "text": "Thaw the turkey in the fridge for 3-4 days (or about 8 hours in a sink of cold water). Empty the cavity, keeping the neck for gravy and discarding the giblets and the pop-up timer."
+    },
+    {
+      "t": 75,
+      "text": "Cut off both wings at the joint between the drumette and the body and save them with the neck for the gravy."
+    },
+    {
+      "t": 100,
+      "text": "Brine: in a large pot combine the water, salt, sugar, bay leaves, halved garlic heads and the fresh sage, rosemary and thyme. Bring to a boil and infuse 10 minutes."
+    },
+    {
+      "t": 295,
+      "text": "Pour the hot infused brine over the ice to dilute it to about 5% salt and chill it to around 40 F."
+    },
+    {
+      "t": 335,
+      "text": "With a brine injector, inject cold brine 5-6 times into each breast and 2-3 times into each leg and thigh, then pierce the meat with the injector tip 40-50 times per breast and 20-30 times per leg."
+    },
+    {
+      "t": 385,
+      "text": "Submerge the turkey breast side down in the brine in a lidded container (or a clean fridge drawer) and refrigerate for 3 days."
+    },
+    {
+      "t": 585,
+      "text": "On roasting day, turn the bird breast side up in the brine and give each breast one more injection."
+    },
+    {
+      "t": 600,
+      "text": "Set a rack in a roasting pan, lay a few strips of foil folded into a thick pad on it, spray the foil, and add a cup of water to the pan."
+    },
+    {
+      "t": 630,
+      "text": "Set the turkey on the rack breast side down. Insert one probe thermometer deep into the breast and one into the thickest part of the thigh, not touching bone. Cover with a double layer of foil."
+    },
+    {
+      "t": 806,
+      "text": "Roast at 425 F for 1 hour."
+    },
+    {
+      "t": 875,
+      "text": "Remove the foil, lower the oven to 325 F and roast another 90-120 minutes, until the breast reads 150 F and the thigh 165 F."
+    },
+    {
+      "t": 917,
+      "text": "Tent loosely with foil and rest 45-60 minutes (bake the side dishes meanwhile)."
+    },
+    {
+      "t": 955,
+      "text": "Using tongs in the cavity and a towel, flip the bird breast side up. Tie the drumsticks together with twine and brush the pale breast skin with a little oil."
+    },
+    {
+      "t": 1013,
+      "text": "Lift the turkey out, pour the pan drippings into the gravy, return the bird and roast at 500 F for about 20 minutes, until the skin is browned."
+    },
+    {
+      "t": 1098,
+      "text": "Carve: cut between breast and leg down to the thigh joint, press the legs away to free them, slice each breast off along the breastbone, and slice it skin side up. Serve with the gravy."
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "slug": "grandma-pizza-brian-lagerstrom-spinach-bacon",
+  "market": "US",
+  "title": "Spinach and Bacon Grandma Pizza with Lemon Dressing",
+  "summary": "A crisp sheet-pan grandma pie on a beer dough, topped with mozzarella, provolone, a whole bag of baby spinach, oiled garlic slices and bacon, then dressed after baking with olive oil, lemon juice and Parmesan.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/pk0iu7wu7Yw.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 40,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '1 Hour Grandma Pizza - No Mixer' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/grandma-pizza/ (6 servings; prep 40 min, cook 15 min), which lists the classic pie and a 'Spinach & Bacon Variation'; the video shows both, so they are separate files sharing the dough. Servings: 6 per half-sheet pizza (card). Times are the card's; the 20-minute dough rise overlaps the topping prep. Dough: 210 g beer, counted (house rule 17; water is his alcohol-free swap). The 3 Tbsp olive oil for the pan stays with the crust and is counted. Dusting flour is excluded. Cheese: 10-12 thin (1/16 inch) deli slices each of full-fat aged mozzarella (count in the video) and provolone (count only on the card). Neither source gives a weight; we count 11 slices x about 18 g = 198 g of each (our estimate from covering a half-sheet at 1/16 inch; USDA's 28 g provolone slice is a thicker 1 oz slice). Aged full-fat mozzarella is proposed as new slug mozzarella-low-moisture-whole-milk (drafts/new_g12.csv). Grated Parmesan has no amount in the video or on the card, so it is not counted; it is a real topping, so fat, protein and sodium are understated. Parmigiano uses animal rennet. Spinach and bacon version (his mentor Ted Wilson's pie): no tomato sauce and no sausage. The bacon is pre-roasted 20 min at 350F (not in the card's times). Garlic (20-25 slices) and bacon (30-40 chunks) are given only as counts; our gram estimates are on the lines (garlic ~12 g; bacon ~50 g cooked-crisp weight, very approximate). The olive oil the garlic soaks in is not counted (no amount). The post-bake dressing is the card's 50 mL of a 50/50 olive oil and lemon juice mix, counted in full (25 mL each). Pan oil, cheeses and the uncounted Parmesan as for the classic.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "beer",
+      "text": "210 g beer, warmed to 80-90F (or water)",
+      "quantity": 210,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "210 g of beer",
+      "amount_note": "Beer is the first-named liquid; he says water works if you don't drink beer (not counted). Counted as part of the dough (house rule 17).",
+      "t": 41.44
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "7 g (1 packet) instant yeast",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 g or one packet of instant yeast",
+      "t": 51.039
+    },
+    {
+      "group": "Dough",
+      "ingredient": "olive-oil",
+      "text": "15 g olive oil",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of olive oil",
+      "t": 57.44
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "350 g all-purpose flour",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 g of allpurpose flour",
+      "t": 63.199
+    },
+    {
+      "group": "Dough",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of salt",
+      "t": 65.199
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "8 g sugar",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 g of sugar",
+      "t": 65.199
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour, for rolling",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly flowered surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 384.56
+    },
+    {
+      "group": "Pan and toppings",
+      "ingredient": "olive-oil",
+      "text": "About 3 Tbsp olive oil, for the half-sheet pan",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about 3 tablespoons of olive oil",
+      "amount_note": "Pan oil that stays with the crust (shallow oil, counted as stated).",
+      "t": 372.88
+    },
+    {
+      "group": "Pan and toppings",
+      "ingredient": "mozzarella-low-moisture-whole-milk",
+      "text": "10-12 thin deli slices full-fat aged mozzarella (about 1/16 inch)",
+      "quantity": 198,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 to 12 slices of full fat aged mozzarella cheese",
+      "amount_source": "our_estimate",
+      "amount_note": "10-12 slices stated; no weight in the video or on the card. 11 slices x about 18 g = 198 g, our estimate: 12 slices plus edge half-slices cover a half-sheet (about 110 cm2 each) at 1/16 inch (0.16 cm) thick = ~17 cm3, ~18 g per slice.",
+      "t": 456.479
+    },
+    {
+      "group": "Pan and toppings",
+      "ingredient": "provolone",
+      "text": "10-12 thin deli slices provolone",
+      "quantity": 198,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "sliced provolone",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/grandma-pizza/",
+      "amount_note": "The video gives no count; the card lists 10-12 thin slices of provolone. Weight is our estimate, as for the mozzarella: 11 slices x about 18 g = 198 g (USDA's 28 g slice is a thicker 1 oz slice).",
+      "t": 476.319
+    },
+    {
+      "group": "Spinach and bacon topping",
+      "ingredient": "spinach",
+      "text": "One 8 oz (225 g) bag baby spinach",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "an 8 oz bag of baby spinach",
+      "t": 590.16
+    },
+    {
+      "group": "Spinach and bacon topping",
+      "ingredient": "garlic",
+      "text": "20-25 thin garlic slices, briefly soaked in olive oil",
+      "quantity": 12,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 to 25 slices of garlic",
+      "amount_source": "our_estimate",
+      "amount_note": "20-25 slices stated (card too), no weight. About 8 thin slices per clove and ~4 g per clove: ~3 cloves = 12 g, our estimate.",
+      "preparation": "thinly sliced, soaked briefly in olive oil",
+      "t": 599.92
+    },
+    {
+      "group": "Spinach and bacon topping",
+      "ingredient": "olive-oil",
+      "text": "Olive oil, for soaking the garlic slices",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "briefly soaked in olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 602.399
+    },
+    {
+      "group": "Spinach and bacon topping",
+      "ingredient": "bacon-cooked",
+      "text": "30-40 chunks thick-cut bacon, partly rendered (roasted 20 min at 350F)",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "partially rendered thick cut bacon. about 30 to 40 little chunks",
+      "amount_source": "our_estimate",
+      "amount_note": "30-40 chunks stated (card too), no weight. Our estimate: 35 chunks / ~8 chunks per thick-cut slice = ~4.4 slices x ~40 g raw = ~175 g raw bacon; it is roasted, then baked crisp on the pizza, and cooked-crisp bacon is roughly 30% of raw weight, so ~50 g cooked.",
+      "t": 610.56
+    },
+    {
+      "group": "Spinach and bacon topping",
+      "ingredient": "olive-oil",
+      "text": "Olive oil, half of a 50 ml 50/50 oil-lemon dressing, drizzled after baking",
+      "quantity": 25,
+      "unit": "ml",
+      "basis": "stated",
+      "evidence": "a 50/50 mix of olive oil and fresh lemon juice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/grandma-pizza/",
+      "amount_note": "Video: a 50/50 mix, 'don't be shy', no total. Card: 50 mL of the 50/50 mix, so 25 mL olive oil; all of it is drizzled on.",
+      "t": 648.32
+    },
+    {
+      "group": "Spinach and bacon topping",
+      "ingredient": "lemon-juice",
+      "text": "Fresh lemon juice, half of a 50 ml 50/50 oil-lemon dressing",
+      "quantity": 25,
+      "unit": "ml",
+      "basis": "stated",
+      "evidence": "a 50/50 mix of olive oil and fresh lemon juice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/grandma-pizza/",
+      "amount_note": "Card: 50 mL of the 50/50 mix, so 25 mL fresh lemon juice; all of it is drizzled on.",
+      "t": 648.32
+    },
+    {
+      "group": "Pan and toppings",
+      "ingredient": "parmigiano-reggiano",
+      "text": "Two big handfuls of grated Parmesan, before baking",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "liberal hit of grated parmesan cheese. two big handfuls at least",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 629.44
+    },
+    {
+      "group": "Pan and toppings",
+      "ingredient": "parmigiano-reggiano",
+      "text": "A very generous dose of grated Parmesan, after baking",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "one more very generous dose of grated parmesan cheese",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 660.48
+    }
+  ],
+  "steps": [
+    {
+      "t": 41,
+      "text": "Warm the beer (or water) to 80-90F, stir in the yeast until dissolved, then the olive oil."
+    },
+    {
+      "t": 61,
+      "text": "In a bowl, stir together the flour, salt and sugar. Add the beer mixture and stir until shaggy, then knead with a wet hand in the bowl."
+    },
+    {
+      "t": 98,
+      "text": "Turn it out and knead about 2 minutes, until it takes a firm tug without tearing. Cover and let rise about 20 minutes while you prep the toppings. (Stand mixer: mix everything on medium-high instead.)"
+    },
+    {
+      "t": 617,
+      "text": "While the dough rises, roast thick-cut bacon on a wire rack at 350F for 20 minutes, until partly rendered but not crisp, and cut it into small chunks. Slice the garlic thin and soak it briefly in olive oil so it won't burn."
+    },
+    {
+      "t": 277,
+      "text": "Heat the oven to 550F (or as hot as it goes), ideally with a pizza steel or stone inside."
+    },
+    {
+      "t": 370,
+      "text": "Spread about 3 Tbsp olive oil over a half-sheet pan, into the corners and up the sides."
+    },
+    {
+      "t": 385,
+      "text": "On a lightly floured surface, press out the bubbles and roll the dough to a rectangle about 80% of the pan's size, roughly 1/8 inch thick. Lay it in the pan and push it into the corners and up the sides."
+    },
+    {
+      "t": 443,
+      "text": "Pop any bubbles and dock the dough all over with a fork, 40-50 times."
+    },
+    {
+      "t": 456,
+      "text": "Cover the dough with an even layer of thin mozzarella slices (half slices at the edges), then a layer of provolone slices."
+    },
+    {
+      "t": 590,
+      "text": "Pile the baby spinach over the cheese and spread it within the edges of the crust."
+    },
+    {
+      "t": 600,
+      "text": "Scatter the oiled garlic slices and 30-40 bacon chunks over the spinach, then cover with at least two big handfuls of grated Parmesan."
+    },
+    {
+      "t": 637,
+      "text": "Bake at 550F about 15 minutes, until the spinach has melted into the cheese and the bacon is crisp."
+    },
+    {
+      "t": 648,
+      "text": "Shake equal parts olive oil and fresh lemon juice together and drizzle it generously over the hot pizza, then finish with more grated Parmesan."
+    }
+  ]
+}

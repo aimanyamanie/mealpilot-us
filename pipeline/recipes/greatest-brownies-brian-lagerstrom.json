@@ -1,0 +1,208 @@
+{
+  "slug": "greatest-brownies-brian-lagerstrom",
+  "market": "US",
+  "title": "Chewy-Fudgy Brownies with Milk and Dark Chocolate",
+  "summary": "Brownies balanced between fudgy and cakey: butter and olive oil melted with white and brown sugar and milk chocolate, Dutch cocoa, a rested batter for a shiny crackly top, and chopped dark chocolate chips, baked in a metal 8x8 pan.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/al7_0j1h9x4.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 16,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 35,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'I Perfected This Brownie Recipe After 100 Tries' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/the-greatest-brownies-of-all-time/ (16 brownies; prep 25 min, cook 35 min, cooling 1 hr). Servings: 16 brownies (card). Not in the times: the 10-minute batter rest (sugar dissolves for the shiny skin) and at least 60-90 minutes cooling. His companion video 'I Spent 6 Weeks Trying to Create The Greatest Brownie Recipe Of All Time' (biCaFzjQ5_E) documents the development and ends at this same formula (version 5: all-butter base plus a little olive oil, brown sugar, melted milk chocolate, Dutch cocoa, baking powder, dark chocolate mix-in chips, hand-mixed melted method). It gives no amounts, so no separate file was written for it. All amounts are stated in the video and match the card. Butter: the captions garble the grams ('one stick or5 g'); the card gives 115 g (1 stick). Dark chocolate chips: 85-100 g, midpoint 92.5 g; 60-70% cacao per the video (new slug chocolate-dark-60). Dutch-processed cocoa is a new slug; 65 g natural cocoa is his substitute (not counted). Brown sugar is dark brown per the card. Pan spray is not counted. Bake at 325 F (no convection, no pizza steel) in a greased metal 8x8 pan, without parchment; done at 202-205 F inside.",
+  "ingredients": [
+    {
+      "group": "Dry",
+      "ingredient": "flour-all-purpose",
+      "text": "100 g all-purpose flour",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of allpurpose flour",
+      "t": 57.16
+    },
+    {
+      "group": "Dry",
+      "ingredient": "baking-powder",
+      "text": "1 g (1/4 tsp) baking powder",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 g of baking powder or use a/4 teaspoon",
+      "t": 59.0
+    },
+    {
+      "group": "Dry",
+      "ingredient": "kosher-salt",
+      "text": "4 g kosher salt",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "4 g of salt",
+      "t": 66.52
+    },
+    {
+      "group": "Melt",
+      "ingredient": "olive-oil",
+      "text": "30 g olive oil",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of olive oil",
+      "t": 94.84
+    },
+    {
+      "group": "Melt",
+      "ingredient": "butter-unsalted",
+      "text": "115 g (1 stick) unsalted butter",
+      "quantity": 115,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one stick or5 g of unsalted butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/the-greatest-brownies-of-all-time/",
+      "amount_note": "Video: 'one stick or [garbled] g of unsalted butter'; card: 115 g unsalted butter, 1 stick.",
+      "t": 94.84
+    },
+    {
+      "group": "Melt",
+      "ingredient": "sugar",
+      "text": "150 g white sugar",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of white sugar",
+      "t": 97.04
+    },
+    {
+      "group": "Melt",
+      "ingredient": "brown-sugar",
+      "text": "50 g dark brown sugar",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of brown sugar",
+      "amount_note": "Dark brown per the card.",
+      "t": 100.36
+    },
+    {
+      "group": "Melt",
+      "ingredient": "milk-chocolate",
+      "text": "100 g milk chocolate chips",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of milk chocolate chips",
+      "t": 136.319
+    },
+    {
+      "group": "Batter",
+      "ingredient": "cocoa-powder-dutch",
+      "text": "50 g Dutch-processed cocoa (or 65 g natural cocoa)",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of dutch processed cocoa",
+      "t": 173.72
+    },
+    {
+      "group": "Batter",
+      "ingredient": "vanilla-extract",
+      "text": "5 g vanilla extract",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of vanilla x ext ract",
+      "t": 208.2
+    },
+    {
+      "group": "Batter",
+      "ingredient": "egg",
+      "text": "2 large eggs",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two large eggs",
+      "t": 208.2
+    },
+    {
+      "group": "Mix-in",
+      "ingredient": "chocolate-dark-60",
+      "text": "85-100 g dark (60-70%) chocolate chips, chopped in half and sifted",
+      "quantity": 92.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "85 to 100 g of dark chocolate chips",
+      "preparation": "chopped by about half, dust sifted out",
+      "amount_note": "Range 85-100 g (video and card); midpoint 92.5 g. He says the dark chips are 60-70% (at 402 s). The sifted-out chocolate dust is not quantified, so this may overstate slightly.",
+      "t": 362.88
+    },
+    {
+      "group": "Pan",
+      "ingredient": "canola-oil",
+      "text": "Pan spray, to grease the pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a well greased metal",
+      "excluded_reason": "pan grease, amount not stated",
+      "in_nutrition": false,
+      "t": 410.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 57,
+      "text": "Whisk the flour, baking powder and salt in a small bowl."
+    },
+    {
+      "t": 88,
+      "text": "Heat the oven to 325 F. In a small saucepan over low heat, stir the olive oil, butter, white sugar and brown sugar until the butter melts; it will still look sandy."
+    },
+    {
+      "t": 134,
+      "text": "Off the heat, stir in the milk chocolate chips until melted, then move the mixture to a medium bowl and let it cool 3-5 minutes until warm, not hot."
+    },
+    {
+      "t": 173,
+      "text": "Whisk in the Dutch cocoa until there are no lumps."
+    },
+    {
+      "t": 206,
+      "text": "Add the vanilla and eggs and whisk well. Let the batter rest 10 minutes so the sugar dissolves, then whisk again 30-60 seconds."
+    },
+    {
+      "t": 348,
+      "text": "Add the dry mix and stir with a spatula just until combined; don't overmix."
+    },
+    {
+      "t": 362,
+      "text": "Chop the dark chocolate chips in half, sift out the chocolate dust, and stir them in."
+    },
+    {
+      "t": 408,
+      "text": "Pour the batter into a greased metal 8x8 pan (no parchment) and bang the pan firmly on the counter to level it instead of spreading it."
+    },
+    {
+      "t": 464,
+      "text": "Bake about 35 minutes, until the center reads 202-205 F or a tester comes out with only a little batter. Cool at least an hour before cutting into 16."
+    }
+  ]
+}

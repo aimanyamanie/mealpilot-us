@@ -1,0 +1,323 @@
+{
+  "slug": "chicken-thigh-khao-soi-brian-lagerstrom",
+  "market": "US",
+  "title": "Weeknight Chicken Thigh Khao Soi",
+  "summary": "A shortcut Northern Thai curry noodle soup: a quick paste of curry powder, turmeric and tubed aromatics fried in oil, simmered with coconut milk, stock and whole chicken thighs, with egg noodles cooked right in the broth and crunchy toppings.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/5tyfohd6rDg.json"
+  },
+  "cuisine": "Thai",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 25,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Ways I Make Chicken Thighs into Dinner Under 25 Mins' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This is dish 1 of five in the video (one file per dish, house rule 21). Written recipe: https://brianlagerstrom.com/recipes/chicken-thigh-khao-soi/ (serves 4; prep 10 min, cook 25 min). Amounts are from the video except where the card fills a gap: thigh salt 5 g (video 'a little bit'), the oil (video 'a big spoonful', card 1 T coconut oil) and the coconut milk (video three cans, card 1200 mL). Salt: the card has a single 5 g salt line (for the thighs) and no salt in the curry paste, while the video adds 5 g salt to the paste and also salts the thighs; we count both (10 g), so salt may be overstated by up to 5 g. Chicken: four boneless skinless thighs (card 600 g), entered as 4 thighs. Brown sugar: video 20 g, card 25 g; we use 20 g. Sambal: video 15-25 g, card 20-25 g; we use 20 g. Garlic, ginger and lemongrass are tubed pastes in the video; the plain fresh slugs stand in (tube pastes add a little salt, sugar and oil, not counted). Lime zest of one lime: 1 1/2 tsp is our estimate. Egg noodles are dry 'egg dumpling' noodles. Not counted: the splash of stock to thin the soup and the toppings (wonton strips, red onion, cilantro, pickled mustard greens or sauerkraut), which have no amounts; he does not deep-fry noodles for the top.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "4 boneless, skinless chicken thighs (about 600 g)",
+      "quantity": 4,
+      "unit": "thigh",
+      "basis": "stated",
+      "evidence": "i'll start with four chicken thighs",
+      "preparation": "left whole",
+      "t": 18.24
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt, for the thighs",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "hit the thighs with a little bit of salt",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-thigh-khao-soi/",
+      "amount_source": "creator_recipe",
+      "amount_note": "Video: 'a little bit of salt on either side'; card: 'Salt the chicken thighs with 5g of salt'. The card lists only one 5 g salt line, while the video also puts 5 g salt in the curry paste, so salt may be overstated by up to 5 g for the batch.",
+      "t": 30.88
+    },
+    {
+      "group": "Curry paste",
+      "ingredient": "curry-powder",
+      "text": "10 g curry powder",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g curry powder",
+      "t": 45.6
+    },
+    {
+      "group": "Curry paste",
+      "ingredient": "turmeric",
+      "text": "10 g ground turmeric",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g turmeric",
+      "t": 47.44
+    },
+    {
+      "group": "Curry paste",
+      "ingredient": "paprika",
+      "text": "5 g paprika",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g paprika",
+      "t": 47.44
+    },
+    {
+      "group": "Curry paste",
+      "ingredient": "coriander",
+      "text": "3 g ground coriander",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of coriander",
+      "t": 47.44
+    },
+    {
+      "group": "Curry paste",
+      "ingredient": "kosher-salt",
+      "text": "5 g salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of salt",
+      "t": 50.239
+    },
+    {
+      "group": "Curry paste",
+      "ingredient": "garlic",
+      "text": "30 g garlic paste (tube), or finely grated garlic",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g each of garlic and ginger paste",
+      "preparation": "paste or grated",
+      "t": 50.239
+    },
+    {
+      "group": "Curry paste",
+      "ingredient": "ginger",
+      "text": "30 g ginger paste (tube), or finely grated ginger",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g each of garlic and ginger paste",
+      "preparation": "paste or grated",
+      "t": 50.239
+    },
+    {
+      "group": "Curry paste",
+      "ingredient": "lemongrass",
+      "text": "15 g lemongrass paste (tube), or finely minced lemongrass",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of lemongrass paste",
+      "preparation": "paste or finely minced",
+      "t": 52.8
+    },
+    {
+      "group": "Curry paste",
+      "ingredient": "lime-zest",
+      "text": "Zest of 1 lime",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "grate the zest of one lime",
+      "amount_note": "Video and card: zest of 1 lime. About 1 1/2 tsp of microplaned zest per lime is our estimate.",
+      "amount_source": "our_estimate",
+      "t": 84.32
+    },
+    {
+      "group": "Broth and noodles",
+      "ingredient": "coconut-oil",
+      "text": "1 Tbsp coconut oil (or any oil)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a big spoonful of coconut oil",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-thigh-khao-soi/",
+      "amount_source": "creator_recipe",
+      "amount_note": "Video: 'a big spoonful of coconut oil or whatever oil you like'; card: 1 T coconut oil.",
+      "t": 98.64
+    },
+    {
+      "group": "Broth and noodles",
+      "ingredient": "chicken-broth",
+      "text": "500 g chicken stock",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "500 g of chicken stock",
+      "t": 129.36
+    },
+    {
+      "group": "Broth and noodles",
+      "ingredient": "coconut-milk",
+      "text": "3 cans full-fat coconut milk (1200 mL)",
+      "quantity": 1200,
+      "unit": "ml",
+      "basis": "stated",
+      "evidence": "three cans of coconut milk",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-thigh-khao-soi/",
+      "amount_source": "creator_recipe",
+      "amount_note": "Video: three cans of full-fat coconut milk; card: 1200 mL (3 x 400 mL cans). Entered in mL from the card.",
+      "t": 131.36
+    },
+    {
+      "group": "Broth and noodles",
+      "ingredient": "fish-sauce",
+      "text": "30 g fish sauce",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 grams of fish sauce",
+      "t": 135.04
+    },
+    {
+      "group": "Broth and noodles",
+      "ingredient": "brown-sugar",
+      "text": "20 g brown sugar",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 grams of brown sugar",
+      "amount_note": "Video 20 g; the card says 25 g. The transcript wins.",
+      "t": 136.64
+    },
+    {
+      "group": "Broth and noodles",
+      "ingredient": "sambal-oelek",
+      "text": "15-25 g sambal chili sauce, to taste for heat (20 g used)",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 to 25 grams of sambal chili sauce",
+      "t": 138.48
+    },
+    {
+      "group": "Broth and noodles",
+      "ingredient": "egg-noodles-dry",
+      "text": "175 g dried egg noodles (egg dumpling noodles)",
+      "quantity": 175,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "175 g of egg noodles",
+      "t": 154.72
+    },
+    {
+      "group": "Broth and noodles",
+      "ingredient": "chicken-broth",
+      "text": "A big splash of chicken stock, to thin",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a big splash of chicken stock",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 232.0
+    },
+    {
+      "group": "To serve",
+      "ingredient": "wonton-strips-fried",
+      "text": "Crispy fried wonton strips (store-bought)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "crispy fried wonton strips",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 239.36
+    },
+    {
+      "group": "To serve",
+      "ingredient": "onion-red",
+      "text": "Thinly shaved raw red onion",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "shaved raw red onion",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 259.28
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cilantro",
+      "text": "Fresh cilantro",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little fresh cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 260.799
+    },
+    {
+      "group": "To serve",
+      "ingredient": "pickled-mustard-greens",
+      "text": "Chopped pickled mustard greens (or sauerkraut)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "chopped pickled mustard greens",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 263.28
+    }
+  ],
+  "steps": [
+    {
+      "t": 29,
+      "text": "Salt the chicken thighs lightly on both sides and set them aside."
+    },
+    {
+      "t": 43,
+      "text": "Make the curry paste: stir together the curry powder, turmeric, paprika, coriander, salt, garlic, ginger and lemongrass pastes and the lime zest."
+    },
+    {
+      "t": 96,
+      "text": "Heat the oil in a heavy pot over medium-high heat and fry the paste for 2-3 minutes, stirring constantly, until fragrant."
+    },
+    {
+      "t": 129,
+      "text": "Add the stock, coconut milk, fish sauce, brown sugar and sambal and bring to a simmer to dissolve the paste."
+    },
+    {
+      "t": 146,
+      "text": "Add the whole thighs and simmer over medium heat for 10 minutes."
+    },
+    {
+      "t": 154,
+      "text": "Stir in the egg noodles, cover and simmer 8-10 minutes more, until the noodles are just past al dente."
+    },
+    {
+      "t": 197,
+      "text": "Lift out the thighs, shred them and chop into spoon-sized pieces, then return the meat to the pot. Thin with a splash of stock if the soup has thickened."
+    },
+    {
+      "t": 235,
+      "text": "Serve in bowls topped with fried wonton strips, shaved red onion, cilantro and chopped pickled mustard greens (or a little sauerkraut)."
+    }
+  ]
+}

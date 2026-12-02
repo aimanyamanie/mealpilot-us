@@ -1,0 +1,219 @@
+{
+  "slug": "keema-curry-brian-lagerstrom",
+  "market": "US",
+  "title": "Ground Beef Keema Curry with Potatoes, Peas and Spinach",
+  "summary": "A weeknight Indian-inspired curry of browned ground beef with cumin, curry powder and garam masala, simmered with par-cooked potatoes and onion in coconut milk, then finished with peas and spinach.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/RS8yo3JEkoA.json"
+  },
+  "cuisine": "Indian",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Ways To Make Ground Beef Less Boring Under 30 Minutes' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Dish 2 of 5. He opens by saying each of the five dishes turns one pound of ground beef into dinner for four people, and that he uses 85/15 ground beef for every recipe in the video. Written recipe: https://brianlagerstrom.com/recipes/keema-curry/ (serves 4; prep 15 min, cook 20 min). Servings: 4 (video and card agree). Differences from the card, where the transcript wins: potatoes 225 g (card 150 g); oil 2 Tbsp for the vegetables (card about 1 Tbsp). The liquid after the onions and potatoes is garbled in the captions ('200 g of No.'); the card says 225 g water there, so we enter 200 g water as he says. Coconut milk 'one can' = the card's 400 g. Salt: three strong pinches in the video, one of which he forgot to film; we count the card's 10 g kosher salt total. Not counted: the card's 25 g minced garlic, which he never mentions or adds in the video (cannot be quoted); serving rice (card only, no amount). He suggests a splash more coconut milk, water or stock if it looks dry (no amount, not counted). If you have no garam masala, he says use 3 g more curry powder. Potato slug is the raw-potato proxy (russet per card).",
+  "ingredients": [
+    {
+      "group": "Vegetables",
+      "ingredient": "olive-oil",
+      "text": "2 Tbsp oil, for the onion and potatoes",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "drizzling in two tablespoons of oil",
+      "amount_note": "Amount from the video (card: about 1 Tbsp here, 30 g olive oil in total). Oil type from the card: olive oil.",
+      "t": 313.28
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "onion",
+      "text": "225 g onion, medium dice",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of medium diced onion",
+      "preparation": "medium dice",
+      "t": 317.28
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "potato-russet",
+      "text": "225 g potatoes, large dice",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of potatoes",
+      "preparation": "peeled, large dice (about 1/2 inch)",
+      "amount_note": "Video: 225 g; card: 150 g russet potato. The transcript wins; potato type (russet) from the card.",
+      "t": 320.0
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt: a strong pinch each for the vegetables, the beef and the simmer (10 g total)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "drop a strong pinch of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/keema-curry/",
+      "amount_note": "Video: three strong pinches (vegetables, beef, and one added during the simmer he says he forgot to film). Card: 10 g kosher salt, divided, plus more to taste; we count the 10 g.",
+      "t": 326.32
+    },
+    {
+      "group": "Beef",
+      "ingredient": "olive-oil",
+      "text": "About 1 Tbsp oil, for the beef",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "moving into some medium heat oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/keema-curry/",
+      "amount_note": "Video: 'some medium heat oil', no amount; card: another Tbsp of olive oil for the beef.",
+      "t": 348.4
+    },
+    {
+      "group": "Beef",
+      "ingredient": "beef-ground-85",
+      "text": "1 lb (450 g) 85/15 ground beef",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one lb or 450 g of 8515 ground beef",
+      "t": 350.16
+    },
+    {
+      "group": "Beef",
+      "ingredient": "tomato-paste",
+      "text": "25 g tomato paste",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of tomato paste",
+      "t": 368.8
+    },
+    {
+      "group": "Beef",
+      "ingredient": "cumin",
+      "text": "5 g ground cumin",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of cumin",
+      "qualifier": "ground",
+      "t": 370.72
+    },
+    {
+      "group": "Beef",
+      "ingredient": "curry-powder",
+      "text": "5 g curry powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of curry powder",
+      "t": 370.72
+    },
+    {
+      "group": "Beef",
+      "ingredient": "garam-masala",
+      "text": "3 g garam masala (or 3 g more curry powder)",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of garam masala",
+      "t": 372.8
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "water",
+      "text": "200 g water",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "next in is 200 g of no",
+      "amount_note": "The caption garbles the ingredient ('200 g of No.'); the card lists water at this step (225 g). We keep the 200 g he says, as water.",
+      "t": 399.12
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "coconut-milk",
+      "text": "1 can (400 g) full-fat coconut milk",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one can of full fat coconut milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/keema-curry/",
+      "amount_note": "Video: one can; card: 400 g full-fat coconut milk.",
+      "t": 406.08
+    },
+    {
+      "group": "Finish",
+      "ingredient": "peas-frozen",
+      "text": "150 g frozen peas",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 gram of frozen peas",
+      "t": 442.639
+    },
+    {
+      "group": "Finish",
+      "ingredient": "spinach",
+      "text": "150 g baby spinach, chopped",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 150 g of spinach",
+      "preparation": "chopped",
+      "t": 442.639
+    }
+  ],
+  "steps": [
+    {
+      "t": 310,
+      "text": "Heat a 12-inch nonstick pan over medium heat with the oil. Add the onion, the potatoes and a strong pinch of salt."
+    },
+    {
+      "t": 329,
+      "text": "Sauté 5-6 minutes, stirring, until the potatoes and onion are about half cooked and lightly browned; move them to a bowl."
+    },
+    {
+      "t": 348,
+      "text": "Add a little more oil and the ground beef with a pinch of salt. Mash and brown it 5-6 minutes into small, golden crumbles."
+    },
+    {
+      "t": 368,
+      "text": "Add the tomato paste, cumin, curry powder and garam masala and stir for 30-40 seconds to toast; don't let the spices burn."
+    },
+    {
+      "t": 390,
+      "text": "Return the potatoes and onion and stir to coat."
+    },
+    {
+      "t": 399,
+      "text": "Add the water and the coconut milk plus a strong pinch of salt, bring to a simmer and reduce over medium heat 5-8 minutes, until a spatula leaves a trail and the potatoes are tender but not mushy."
+    },
+    {
+      "t": 442,
+      "text": "Stir in the frozen peas and chopped spinach and cook about 1 minute more. Loosen with a splash of coconut milk, water or stock if it looks dry."
+    }
+  ]
+}

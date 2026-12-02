@@ -1,0 +1,148 @@
+{
+  "slug": "pumpkin-creme-brulee-brian-lagerstrom",
+  "market": "US",
+  "title": "Pumpkin Crème Brûlée",
+  "summary": "Silky pumpkin-spice custard baked low and slow in ramekins, chilled, and finished with a crackly torched sugar-in-the-raw top.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Je1i3fU9EHE.json"
+  },
+  "cuisine": "French-American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 95,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Pumpkin Desserts Easier Than Pie' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). First of three desserts. Written recipe: https://brianlagerstrom.com/recipes/pumpkin-creme-brulee/ (6 bowls; prep 15 min, cook 75 min, total 210 min). Servings: 6 ramekins of 7-8 oz in the video and 6 on the card, so 6 (stated). Times: prep 15 min (he says about 15 minutes of active work; card agrees); cook 95 min = about 5 min heating the cream plus about 90 min baking at 215 F in the video (card: 1 h 15 min, to 170-180 F; video: to 180-185 F). Chilling at least 2 hours is not in the times. All custard amounts are stated in grams in the video and match the card (card: kosher salt). The 9 whole eggs are separated; only the yolks are used (whites not counted). The fibrous pumpkin solids caught by the strainer are not deducted. Brûlée sugar: 'three large pinches' of sugar in the raw per ramekin, no weight; our estimate 5 g each, 30 g total, entered as granulated sugar (turbinado proxy). Pumpkin puree and pumpkin pie spice are new slugs (drafts/new_g11.csv).",
+  "ingredients": [
+    {
+      "group": "Custard",
+      "ingredient": "heavy-cream",
+      "text": "600 g heavy cream",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "600 g of heavy cream",
+      "t": 18.24
+    },
+    {
+      "group": "Custard",
+      "ingredient": "egg-yolk",
+      "text": "9 large egg yolks",
+      "quantity": 9,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "once I've got nine yolks in this bowl",
+      "t": 60.16
+    },
+    {
+      "group": "Custard",
+      "ingredient": "pumpkin-puree",
+      "text": "300 g pumpkin puree",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of pumpkin puree",
+      "t": 63.28
+    },
+    {
+      "group": "Custard",
+      "ingredient": "sugar",
+      "text": "120 g sugar",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "120 g of sugar",
+      "t": 63.28
+    },
+    {
+      "group": "Custard",
+      "ingredient": "pumpkin-pie-spice",
+      "text": "3 g pumpkin spice",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of pumpkin spice",
+      "t": 66.0
+    },
+    {
+      "group": "Custard",
+      "ingredient": "vanilla-extract",
+      "text": "5 g vanilla extract",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of vanilla extract",
+      "t": 66.0
+    },
+    {
+      "group": "Custard",
+      "ingredient": "kosher-salt",
+      "text": "4 g kosher salt",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "also add in 4 g of salt",
+      "t": 77.52
+    },
+    {
+      "group": "Brûlée top",
+      "ingredient": "sugar",
+      "text": "Sugar in the raw (turbinado), about three large pinches per ramekin",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "three large pinches of sugar in the raw",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount on the card ('sugar in the raw'). Our estimate: three large pinches = about 5 g per ramekin x 6 = 30 g. Turbinado entered as granulated sugar (nutritionally near-identical proxy).",
+      "t": 176.4
+    }
+  ],
+  "steps": [
+    {
+      "t": 20,
+      "text": "Warm the cream gently in a saucepan to about 150 F, about 5 minutes, then set aside."
+    },
+    {
+      "t": 38,
+      "text": "Separate the eggs, keeping the 9 yolks in a medium bowl."
+    },
+    {
+      "t": 63,
+      "text": "Add the pumpkin puree, sugar, pumpkin spice, vanilla and salt to the yolks, pour in the warm cream and whisk until smooth."
+    },
+    {
+      "t": 84,
+      "text": "Pour the custard through a fine-mesh strainer to remove the pumpkin fibers."
+    },
+    {
+      "t": 100,
+      "text": "Fill six 7-8 oz ramekins to the inner lip, wrap each tightly in plastic wrap and poke a small vent hole."
+    },
+    {
+      "t": 133,
+      "text": "Bake at 215 F for about 90 minutes, until the center reads 180-185 F or the custard is set like gelatin when shaken."
+    },
+    {
+      "t": 170,
+      "text": "Chill a couple of hours until cold and set."
+    },
+    {
+      "t": 177,
+      "text": "Scatter about three large pinches of sugar in the raw over each custard and caramelize it with a butane torch held 5-6 inches away (or under a watchful broiler)."
+    }
+  ]
+}

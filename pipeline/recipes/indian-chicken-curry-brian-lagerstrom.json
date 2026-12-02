@@ -1,0 +1,310 @@
+{
+  "slug": "indian-chicken-curry-brian-lagerstrom",
+  "market": "US",
+  "title": "Indian Chicken Drumstick Curry without Cream",
+  "summary": "Skinless drumsticks marinated in yogurt and spices, braised in a blended base of caramelized onion, tomato, serrano, ginger and garlic that is re-fried in ghee with whole-spice powders until the oil separates.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/NSlqxrq6ca0.json"
+  },
+  "cuisine": "Indian",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 35,
+  "cook_minutes": 70,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'CURRY 3 WAYS - Thailand, Japan, India' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This file is the third of the three curries (Indian chicken curry); the Thai and Japanese curries are separate files from the same transcript. Written recipe: https://brianlagerstrom.com/recipes/indian-curry/ (serves 4; prep 35 min, cook 70 min; the card also rests the finished curry 15 minutes, covered, off the heat). Captions are auto-generated; quotes keep their errors ('cashmere chili' for Kashmiri). Drumsticks: he grabs 'eight to 10' and skins eight; we count 8 (card 8-10), bone-in with the skin removed, as a new slug (chicken-drumstick-skinless, drafts/new_g8.csv) so the lead can apply USDA's drumstick yield. The yogurt marinade (35 g yogurt, 20 g salt, spices) stays on the meat and is counted in full (house rule 3). The card says plain Greek yogurt; the video just says yogurt, so whole-milk plain yogurt is used. Marinating time is not given (it sits in the fridge while he builds the sauce). Oil: in the video the onions go into 'a very generous dose of oil' and the puree is later re-fried in 100 g ghee; the card instead fries the onions in ghee and lists only 100 g ghee. We count the video's 100 g ghee plus 3 Tbsp canola for the onions (our estimate of 'very generous'); this may overstate fat if the card's 100 g was meant to cover both. Amounts the video leaves out come from the card: serranos ('three'; card 30 g, used because USDA's per-pepper weight fits a larger chili) and ginger ('a knob'; card 30 g). Garlic: 'about 10 cloves' (card 30 g). Water: 500-600 g (card the same); 550 g. The small pinch of salt in the re-fried base: 0.5 g, our estimate (house rule 4). Kashmiri chili uses the kashmiri-chili slug (USDA paprika proxy); he suggests paprika plus a pinch of cayenne as a sub. Serranos can be swapped for poblanos for less heat. Not included: the basmati rice it is served on.",
+  "ingredients": [
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "chicken-drumstick-skinless",
+      "text": "8 chicken drumsticks (8-10), skin removed",
+      "quantity": 8,
+      "unit": "whole",
+      "preparation": "skin pulled off",
+      "basis": "stated",
+      "evidence": "once i've got eight skinless drummies",
+      "amount_note": "As bought, bone-in; skin removed. He grabs 'eight to 10' and skins eight; card: 8-10 drumsticks (skin removed).",
+      "t": 762.48
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "yogurt-whole",
+      "text": "35 g plain yogurt",
+      "quantity": 35,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "35 g of yogurt",
+      "t": 769.04
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "kosher-salt",
+      "text": "20 g kosher salt",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of salt",
+      "t": 769.04
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "coriander",
+      "text": "2 g ground coriander",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of coriander",
+      "t": 769.04
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "cumin",
+      "text": "2 g ground cumin",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g cumin",
+      "t": 771.68
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "garam-masala",
+      "text": "2 g garam masala",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g garam masala",
+      "t": 771.68
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "kashmiri-chili",
+      "text": "10 g Kashmiri chili powder",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of cashmere chili powder",
+      "t": 773.76
+    },
+    {
+      "group": "Curry base",
+      "ingredient": "canola-oil",
+      "text": "A very generous dose of oil (about 3 Tbsp), for the onions",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a very generous dose of oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video; the card fries the onions in ghee instead and gives no separate oil. 3 Tbsp is our estimate of 'very generous' for 325 g onions.",
+      "t": 803.36
+    },
+    {
+      "group": "Curry base",
+      "ingredient": "onion",
+      "text": "325 g yellow onions, sliced (rough julienne)",
+      "quantity": 325,
+      "unit": "g",
+      "preparation": "sliced into a rough julienne",
+      "basis": "stated",
+      "evidence": "325 grams of sliced yellow onions",
+      "t": 807.12
+    },
+    {
+      "group": "Curry base",
+      "ingredient": "tomato",
+      "text": "275 g fresh tomato, roughly chopped",
+      "quantity": 275,
+      "unit": "g",
+      "preparation": "roughly chopped",
+      "basis": "stated",
+      "evidence": "275 gram of fresh tomato",
+      "t": 828.959
+    },
+    {
+      "group": "Curry base",
+      "ingredient": "green-chili",
+      "text": "3 serrano chilies (about 30 g), rough chopped",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "rough chopped",
+      "basis": "stated",
+      "evidence": "three serrano chilies",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/indian-curry/",
+      "amount_note": "Video: three serrano chilies; card line: 30 g serrano chiles. Grams used because USDA's per-pepper weight fits a larger chili.",
+      "t": 839.839
+    },
+    {
+      "group": "Curry base",
+      "ingredient": "ginger",
+      "text": "A knob of ginger (about 30 g), rough chopped",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "rough chopped",
+      "basis": "stated",
+      "evidence": "a knob of ginger",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/indian-curry/",
+      "amount_note": "Video: 'a knob of ginger'; card line: 30 g ginger.",
+      "t": 847.519
+    },
+    {
+      "group": "Curry base",
+      "ingredient": "garlic",
+      "text": "About 10 garlic cloves (about 30 g), rough chopped",
+      "quantity": 10,
+      "unit": "clove",
+      "preparation": "rough chopped",
+      "basis": "stated",
+      "evidence": "about 10 cloves of garlic",
+      "t": 850.079
+    },
+    {
+      "group": "Curry base",
+      "ingredient": "ghee",
+      "text": "100 g ghee",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of ghee",
+      "t": 904.399
+    },
+    {
+      "group": "Curry base",
+      "ingredient": "kosher-salt",
+      "text": "A small pinch of salt, for the re-fried base",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "pinch of salt to help draw out",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a small pinch'); 0.5 g is our estimate (house rule 4).",
+      "t": 936.079
+    },
+    {
+      "group": "Curry base",
+      "ingredient": "cumin",
+      "text": "5 g ground cumin",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g cumin",
+      "t": 948.079
+    },
+    {
+      "group": "Curry base",
+      "ingredient": "turmeric",
+      "text": "3 g ground turmeric",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g turmeric",
+      "t": 948.079
+    },
+    {
+      "group": "Curry base",
+      "ingredient": "garam-masala",
+      "text": "10 g garam masala",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g garam masala",
+      "t": 948.079
+    },
+    {
+      "group": "Curry base",
+      "ingredient": "coriander",
+      "text": "3 g ground coriander",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g coriander",
+      "t": 950.8
+    },
+    {
+      "group": "Curry base",
+      "ingredient": "kashmiri-chili",
+      "text": "10 g Kashmiri chili powder",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of cashmere chili powder",
+      "t": 950.8
+    },
+    {
+      "group": "Curry base",
+      "ingredient": "water",
+      "text": "500-600 g water, enough to mostly submerge the drumsticks",
+      "quantity": 550,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "500 to 600 g of water",
+      "t": 1001.839
+    }
+  ],
+  "steps": [
+    {
+      "t": 747,
+      "text": "Pull the skin off the drumsticks, gripping it with a paper towel."
+    },
+    {
+      "t": 765,
+      "text": "In a medium bowl, toss the drumsticks with the yogurt, salt, coriander, cumin, garam masala and Kashmiri chili, then refrigerate while you make the sauce."
+    },
+    {
+      "t": 803,
+      "text": "Heat a generous amount of oil in a Dutch oven over medium heat, add the sliced onions without salt, and cook about 10 minutes until well caramelized."
+    },
+    {
+      "t": 825,
+      "text": "Meanwhile, roughly chop the tomato, serranos, ginger and garlic."
+    },
+    {
+      "t": 860,
+      "text": "Add them to the onions and keep frying 5-10 minutes, until the tomatoes turn jammy and start to color."
+    },
+    {
+      "t": 884,
+      "text": "Blend the mixture about 1 minute into a rough puree."
+    },
+    {
+      "t": 904,
+      "text": "Melt the ghee in the pot over medium heat, add the puree and fry it 10-15 minutes with a small pinch of salt, stirring, until the water is gone, the base turns deep reddish-orange and the fat separates."
+    },
+    {
+      "t": 946,
+      "text": "Add the cumin, turmeric, garam masala, coriander and Kashmiri chili and fry about 3 minutes until very fragrant and the oil shows again."
+    },
+    {
+      "t": 966,
+      "text": "Stir in the marinated drumsticks. If your chicken releases a lot of liquid, cook it about 10 minutes to boil that off."
+    },
+    {
+      "t": 1001,
+      "text": "Add water to mostly submerge the drumsticks, scrape the bottom clean, cover and simmer over medium-low for 20 minutes."
+    },
+    {
+      "t": 1019,
+      "text": "Uncover and reduce about 15 minutes, until the sauce sits below halfway up the drumsticks and releases its oil. The meat should pull easily off the bone; if not, add water and keep cooking."
+    },
+    {
+      "t": 1048,
+      "text": "Serve over basmati rice with a big spoonful of the sauce on top."
+    }
+  ]
+}

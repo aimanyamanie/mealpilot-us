@@ -1,0 +1,266 @@
+{
+  "slug": "beef-pad-kra-pao-brian-lagerstrom",
+  "market": "US",
+  "title": "Beef Pad Kra Pao with Green Beans and Spinach",
+  "summary": "A fast Thai-style basil stir-fry of crumbled ground beef, charred green beans, shallots, ginger, garlic and spinach glazed in an oyster, fish and soy sauce mix, finished with fresh basil.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/RS8yo3JEkoA.json"
+  },
+  "cuisine": "Thai",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Ways To Make Ground Beef Less Boring Under 30 Minutes' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Dish 1 of 5. He opens by saying each of the five dishes turns one pound of ground beef into dinner for four people, and that he uses 85/15 ground beef for every recipe in the video. Written recipe: https://brianlagerstrom.com/recipes/beef-pad-kra-pao/ (prep 15 min, cook 15 min; the card says 2 portions). Servings: we use the video's four people per pound of beef; the card's 2 portions disagrees, so per-serving numbers are half the card's. He says the dish took him about 18 minutes. Oil: about 2 Tbsp for the green beans (video; card 15 g) plus 15 g for the beef (card; video 'some more oil'). Salt is only given as pinches; we count 1 g and 0.5 g (house rule 4). Basil: 15-20 g, midpoint 17.5 g; he prefers Thai or holy basil, Italian-type basil works (fresh-basil slug covers both). Shallots: red onion is his substitute. Alternative not counted: 30 g hoisin if there is no oyster sauce (house rule 9). Stock: beef or chicken stock or water; beef stock, the first named, is counted. A splash of water to loosen the pan is not listed. He serves it on sticky rice with a crispy fried egg; neither has an amount in the video or on the card, so both are listed but not counted. Ground beef is 85/15 (new slug beef-ground-85).",
+  "ingredients": [
+    {
+      "group": "Green beans",
+      "ingredient": "canola-oil",
+      "text": "About 2 Tbsp neutral oil, for the green beans",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a long squeezer of oil or about 2 tablespoons worth",
+      "amount_note": "Video: about 2 Tbsp. The card has 30 g oil 'divided in half' (15 g here); the transcript wins. Card: neutral oil.",
+      "t": 70.799
+    },
+    {
+      "group": "Green beans",
+      "ingredient": "green-beans",
+      "text": "200 g green beans, cut in 1-inch lengths",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "roughly half pound or 200ish grams of green beans",
+      "preparation": "cut in 1-inch lengths",
+      "t": 51.44
+    },
+    {
+      "group": "Green beans",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the green beans",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "my chopped green beans and a strong pinch of salt",
+      "amount_note": "No amount in the video; the card lists kosher salt without an amount. 1 g is our estimate of a strong pinch (house rule 4).",
+      "amount_source": "our_estimate",
+      "t": 74.4
+    },
+    {
+      "group": "Beef",
+      "ingredient": "canola-oil",
+      "text": "15 g neutral oil, for the beef",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "put in some more oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/beef-pad-kra-pao/",
+      "amount_note": "Video: 'some more oil'; card: 30 g neutral oil divided in half, so 15 g for the beef.",
+      "t": 104.079
+    },
+    {
+      "group": "Beef",
+      "ingredient": "beef-ground-85",
+      "text": "1 lb (450 g) 85/15 ground beef",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "drop in one pound of ground beef ... an 8515 blend of ground beef",
+      "t": 104.079
+    },
+    {
+      "group": "Beef",
+      "ingredient": "kosher-salt",
+      "text": "A two-finger pinch of salt, for the beef",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "then a two-finger pinch of salt",
+      "amount_note": "No amount in the video or on the card. 0.5 g is our estimate of a two-finger pinch (house rule 4).",
+      "amount_source": "our_estimate",
+      "t": 106.079
+    },
+    {
+      "group": "Beef",
+      "ingredient": "shallot",
+      "text": "About 100 g shallots (about 3), in 1/2 x 1/4 inch chunks",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "take three shallots ... in total, i need roughly 100 g",
+      "preparation": "cut in chunks about 1/2 inch wide and 1/4 inch thick",
+      "t": 56.48
+    },
+    {
+      "group": "Beef",
+      "ingredient": "ginger",
+      "text": "15 g ginger, grated",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g each of grated ginger and minced garlic",
+      "preparation": "grated",
+      "t": 152.8
+    },
+    {
+      "group": "Beef",
+      "ingredient": "garlic",
+      "text": "15 g garlic, pressed or minced",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g each of grated ginger and minced garlic",
+      "preparation": "pressed or minced",
+      "t": 152.8
+    },
+    {
+      "group": "Beef",
+      "ingredient": "spinach",
+      "text": "150 g (5 oz) baby spinach, roughly chopped",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 5 oz of spinach, or 150 g",
+      "preparation": "roughly chopped",
+      "t": 187.76
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "oyster-sauce",
+      "text": "50 g oyster sauce",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of oyster sauce",
+      "t": 208.159
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "fish-sauce",
+      "text": "25 g fish sauce",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of fish sauce",
+      "t": 212.64
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "soy-sauce",
+      "text": "25 g soy sauce",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of soy sauce",
+      "t": 212.64
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "beef-broth",
+      "text": "50 g beef or chicken stock (or water)",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of beef or chicken stock or water",
+      "t": 215.04
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "brown-sugar",
+      "text": "25 g brown sugar",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of brown sugar",
+      "t": 217.84
+    },
+    {
+      "group": "Finish",
+      "ingredient": "basil-fresh",
+      "text": "15-20 g basil leaves (Thai or holy basil if you can), chiffonade",
+      "quantity": 17.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 to 20 g of chifonaded basil leaves",
+      "preparation": "chiffonade",
+      "amount_note": "Range 15-20 g (video and card); midpoint 17.5 g.",
+      "t": 229.84
+    },
+    {
+      "group": "To serve",
+      "ingredient": "glutinous-rice",
+      "text": "Sticky rice, for serving",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "pile it on some sticky rice",
+      "excluded_reason": "serving accompaniment, amount not stated",
+      "in_nutrition": false,
+      "t": 259.04
+    },
+    {
+      "group": "To serve",
+      "ingredient": "egg",
+      "text": "A crispy fried egg per plate",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a crispy fried egg with a runny yolk",
+      "excluded_reason": "serving accompaniment, amount not stated",
+      "in_nutrition": false,
+      "t": 260.239
+    }
+  ],
+  "steps": [
+    {
+      "t": 31,
+      "text": "Heat a wok over high heat (or a large nonstick pan over medium-high). Meanwhile cut the green beans into 1-inch lengths and the shallots into chunks about 1/2 inch wide."
+    },
+    {
+      "t": 70,
+      "text": "Add about 2 Tbsp oil, then the green beans and a pinch of salt. Stir-fry hard for 90 seconds to 2 minutes until charred and slightly softened; move them to a bowl."
+    },
+    {
+      "t": 102,
+      "text": "Add more oil and the ground beef with a pinch of salt. Brown it about 5 minutes, mashing it into pea-sized crumbles."
+    },
+    {
+      "t": 133,
+      "text": "Add the shallots and stir-fry 2-3 minutes until about half cooked, adding a splash of water if anything sticks."
+    },
+    {
+      "t": 152,
+      "text": "Stir in the ginger and garlic and cook about 1 minute until fragrant."
+    },
+    {
+      "t": 168,
+      "text": "Add the chopped spinach and the green beans and stir until the spinach wilts, about 1 minute."
+    },
+    {
+      "t": 201,
+      "text": "Stir together the oyster sauce, fish sauce, soy sauce, stock and brown sugar; pour it around the edge of the wok and simmer 30-60 seconds until it glazes everything."
+    },
+    {
+      "t": 228,
+      "text": "Take it off the heat and stir in the basil. Serve over sticky rice with a crispy fried egg."
+    }
+  ]
+}

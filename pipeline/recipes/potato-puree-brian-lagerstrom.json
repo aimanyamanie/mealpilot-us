@@ -1,0 +1,99 @@
+{
+  "slug": "potato-puree-brian-lagerstrom",
+  "market": "US",
+  "title": "Restaurant-Style Potato Purée for a Crowd",
+  "summary": "Ten pounds of gently simmered russets mashed with four sticks of butter and hot cream, pushed through a fine-mesh strainer for a silky purée, then salted and held warm in a slow cooker.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/vdH_3TWYpJI.json"
+  },
+  "cuisine": "French",
+  "course": "side",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": 50,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Thanksgiving Recipes You'll Come Back to Forever' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). One of seven dishes in the video. Written recipe: https://brianlagerstrom.com/recipes/potato-puree/ ('Restaurant-Style Potato Purée (For a Crowd)'; 12 servings; cook 50 min; no prep time given, so prep is null; peeling and pushing 10 lb of potatoes through a strainer takes a while). The video simmers the potatoes 35-40 minutes (card: 25-30). Potatoes: '10 lbs of rusted potatoes that I've peeled and chopped' (card: 10 lb russets, peeled and large diced); it is unclear whether 10 lb is the weight before or after peeling, and we enter it as the potato weight. If it is the unpeeled weight, the potato is overstated by roughly 15-20%. Butter: 450 g (four sticks), melted; unsalted per the card. Cream: he heats about 500 g but adds 350 g and keeps the rest to adjust the texture; 350 g is counted (the card also says 350 g). Salt: '15 to 20 gram'; we use the card's 15 g. The card's extra 75 g butter 'for finishing if needed' is not in the video and not counted. The potato cooking water is not salted in the video and is drained (not counted). The card says the recipe halves well.",
+  "ingredients": [
+    {
+      "group": "Potatoes",
+      "ingredient": "potato-russet",
+      "text": "10 lb russet potatoes, peeled and cut in large chunks",
+      "quantity": 10,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "10 lbs of rusted ... potatoes that I've peeled and chopped",
+      "preparation": "peeled, large chunks",
+      "t": 1111.84
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "butter-unsalted",
+      "text": "450 g (4 sticks) unsalted butter, melted",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 g or four sticks of melted butter",
+      "preparation": "melted",
+      "t": 1147.039
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "heavy-cream",
+      "text": "350 g heavy cream, hot (heat about 500 g and keep the rest to adjust)",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 g of hot, heavy cream",
+      "t": 1149.6
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "kosher-salt",
+      "text": "15-20 g salt",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 to 20 gram of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/potato-puree/",
+      "amount_note": "Video: '15 to 20 gram'; the card's line gives 15 g salt, which we use (kosher salt assumed; the card just says salt).",
+      "t": 1200.88
+    }
+  ],
+  "steps": [
+    {
+      "t": 1111,
+      "text": "Cover the peeled potato chunks with water, bring to a lazy simmer and cook gently 35-40 minutes until fully tender but not waterlogged."
+    },
+    {
+      "t": 1124,
+      "text": "Drain well and return the potatoes to a large pot; smash them with a wooden spoon or masher."
+    },
+    {
+      "t": 1145,
+      "text": "Stir in the melted butter, then the hot cream, breaking the potatoes up further."
+    },
+    {
+      "t": 1161,
+      "text": "Working in batches, push the hot potatoes through a fine-mesh strainer with a spatula or a 2 oz ladle."
+    },
+    {
+      "t": 1186,
+      "text": "Keep the purée warm in a slow cooker; do not let it cool. Season with the salt and adjust the texture with the reserved cream if needed."
+    }
+  ]
+}

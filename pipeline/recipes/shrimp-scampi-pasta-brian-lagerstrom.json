@@ -1,0 +1,246 @@
+{
+  "slug": "shrimp-scampi-pasta-brian-lagerstrom",
+  "market": "US",
+  "title": "Angel Hair Shrimp Scampi Cooked in Clam Juice",
+  "summary": "Angel hair cooked directly in a wine and clam-juice broth built on lots of shallot, garlic and Calabrian chili, then finished with pre-salted shrimp, cold butter emulsified into a silky sauce, parsley and lemon zest.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/8fQcu6ZwlQg.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 12,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Pasta Trick No One Knows About...And How To Do It.' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The 'trick' is cooking angel hair directly in the sauce instead of boiling water; he calls the dish 'super scampy'. Written recipe: https://brianlagerstrom.com/recipes/shrimp-scampi-pasta/ (2 servings; prep 15 min, cook 12 min). The video gives no servings; we use the card's 2. Every amount except the oil, salt pinch and lemon zest is stated in grams in the video and matches the card. Shrimp: he buys 375 g of 16/20 easy-peel shrimp in the shell and states that peeling and cutting gives 275 g; we enter the stated 275 g of peeled raw shrimp (raw, shelled slug), so no shell conversion is needed. The salted shrimp chill in the fridge while the sauce is made (not in the times). Olive oil: 'a 5-count squirt or about 3 tablespoons' (card 3 T). The pinch of salt with the aromatics is our estimate, 0.5 g (house rule 4); the 3 g on the shrimp is stated (kosher per the card). White wine (250 g, reduced almost dry) counts as cooking alcohol (house rule 17). Clam juice: 500 g to cook the pasta plus 'about another 200 or so' added in splashes to keep it saucy (card: 500 g + about 200 g as needed); both count, and water or stock can stand in for the extra. Angel hair uses the generic dry pasta slug. Butter is unsalted per the card. Lemon zest: the zest of half a lemon; at about 1 Tbsp of zest per lemon, 1/2 Tbsp is our estimate. Not counted (no amount): the extra chopped parsley ('green chop chop') and the aged Parmesan he showers on top (card: parmesan for finishing; Parmigiano uses animal rennet).",
+  "ingredients": [
+    {
+      "group": "Shrimp",
+      "ingredient": "shrimp",
+      "text": "375 g 16/20 easy-peel shrimp, peeled and cut into 1/2-3/4 inch oblique pieces (about 275 g)",
+      "quantity": 275,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "prepping 375 g of easy peels has turned into 275 g of cut shrimp",
+      "preparation": "peeled, deveined, oblique-cut",
+      "amount_note": "As bought 375 g in the shell; the video states the peeled, cut weight, 275 g (card: same), which is entered.",
+      "t": 66.96
+    },
+    {
+      "group": "Shrimp",
+      "ingredient": "kosher-salt",
+      "text": "3 g kosher salt, for the shrimp",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of salt",
+      "t": 72.72
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "About 3 Tbsp olive oil",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "5count squirt of olive oil or about 3 tablespoons",
+      "t": 96.56
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "shallot",
+      "text": "100 g shallots, very finely diced (brunoise)",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of shallots",
+      "preparation": "brunoise",
+      "t": 100.56
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "50 g garlic, finely chopped or pressed",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of garlic",
+      "preparation": "finely chopped or pressed",
+      "t": 102.479
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "A small pinch of salt, for the aromatics",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a small pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a small pinch'). 0.5 g kosher salt is our estimate (house rule 4).",
+      "t": 102.479
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "calabrian-chili",
+      "text": "10 g Calabrian chilies, finely chopped",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of Calabrian chilies",
+      "preparation": "finely chopped",
+      "t": 147.52
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "white-wine",
+      "text": "250 g dry white wine, reduced almost dry",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 g of white wine",
+      "t": 167.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "clam-juice",
+      "text": "500 g clam juice (two bottles), to cook the pasta",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "500 g or two bottles of clam juice",
+      "t": 194.72
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "pasta-dry",
+      "text": "225 g dried angel hair pasta",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of angel hair pasta",
+      "t": 278.16
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "clam-juice",
+      "text": "About 200 g more clam juice (or stock or water), added in splashes",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "another 200 or so",
+      "t": 459.52
+    },
+    {
+      "group": "Finish",
+      "ingredient": "butter-unsalted",
+      "text": "75 g cold unsalted butter, cubed",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of cold cubed butter",
+      "preparation": "cold, cubed",
+      "t": 394.24
+    },
+    {
+      "group": "Finish",
+      "ingredient": "parsley",
+      "text": "15 g parsley, very finely chopped",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of finely chopped parsley",
+      "preparation": "very finely chopped",
+      "t": 397.199
+    },
+    {
+      "group": "Finish",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 1/2 lemon",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "zest of half of a lemon",
+      "amount_source": "our_estimate",
+      "amount_note": "Zest of 1/2 lemon stated. At about 1 Tbsp of zest per lemon (our estimate), 1/2 Tbsp.",
+      "t": 408.319
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parsley",
+      "text": "More chopped parsley",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "green chop chop",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 488.639
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "Finely grated aged Parmesan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "ground aged parmesan cheese",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 492.16
+    }
+  ],
+  "steps": [
+    {
+      "t": 44,
+      "text": "Peel the shrimp and cut them into 1/2-3/4 inch pieces on alternating diagonals. Toss with the salt and refrigerate while you make the sauce."
+    },
+    {
+      "t": 90,
+      "text": "Heat a heavy pot over medium. Add the olive oil, shallots, garlic and a small pinch of salt and sweat 5-6 minutes, without browning, until soft and translucent."
+    },
+    {
+      "t": 147,
+      "text": "Stir in the chopped Calabrian chilies and cook about 2 minutes, until the oil smells fruity and turns orange."
+    },
+    {
+      "t": 167,
+      "text": "Add the wine, bring to a simmer and reduce until nearly dry, about 2 minutes."
+    },
+    {
+      "t": 194,
+      "text": "Add the clam juice and bring it to a lively simmer. Add the angel hair straight into the liquid and stir with tongs to submerge it."
+    },
+    {
+      "t": 334,
+      "text": "Keep stirring, lifting pasta from the bottom to the top, about 2 minutes, until it is most of the way cooked."
+    },
+    {
+      "t": 350,
+      "text": "Add the salted shrimp and a splash more clam juice (or stock or water). Stir, adding splashes as needed to keep it saucy, until the shrimp turn mostly pink and the pasta is nearly al dente."
+    },
+    {
+      "t": 394,
+      "text": "Add the cold butter, parsley and lemon zest and stir vigorously until the butter emulsifies into an opaque, satiny sauce, loosening with more clam juice if it tightens."
+    },
+    {
+      "t": 481,
+      "text": "Twirl into shallow bowls, top with the extra shrimp, more parsley and grated aged Parmesan."
+    }
+  ]
+}

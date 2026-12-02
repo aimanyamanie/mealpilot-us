@@ -1,0 +1,181 @@
+{
+  "slug": "chocolate-brownie-ice-cream-brian-lagerstrom",
+  "market": "US",
+  "title": "Chocolate Brownie Ice Cream (Ninja Creami)",
+  "summary": "Dark chocolate custard ice cream with frozen 1-inch brownie cubes spun in on the Creami's mix-in setting.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/M2-pn0bzGWE.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Rich Creamy Ice Cream at Home (6 Ways)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes three custard bases for the Ninja Creami (vanilla, chocolate, strawberry) and three mix-in versions (cookie dough and snickerdoodle 'cookies and cream' on vanilla, brownie on chocolate); each is its own recipe. Written recipe for the base: https://brianlagerstrom.com/recipes/chocolate-ice-cream/ (yield 2 pints; prep 1 day, cook 15 min); the brownie mix-in is only in the video. The base lines repeat the chocolate recipe. Servings: the card yields 2 pints; we count 6 servings (3 per pint, about 2/3 cup each, the US label reference amount for ice cream); estimated. Times: prep 15 min is the video's 'about 15 minutes of active prep time'; cook 15 min is the card's. Not in the times: about 30 min uncovered chilling in the fridge, then at least 20-24 hours in the freezer (card prep time: 1 day), and the spin in the Creami. All base amounts are stated in the video and match the card (card: 30 g cocoa, half regular, half Dutch-processed; we split it into the two cocoa slugs). Salt: video 'a pinch'; card 0.25 g kosher salt. Vanilla: 10 g vanilla bean paste (card: or 3 g extract; video: or 2-3 g extract, listed, not counted). He says milk chocolate can replace the 70% dark chips for a lighter flavor (not counted). Vanilla bean paste is a new slug (proxy named in drafts/new_g7.csv). Brownies: he bakes a pan of his own 'greatest of all time' brownies (separate video; any good brownie works), chops about 200 g into 1-inch cubes and freezes them 1 hour, then adds about 100 g to a pint that has been spun once and refirmed 20-30 minutes in the freezer: 2 pints x 100 g = the 200 g he chops, counted. Brownie is a new slug (store-bought brownie record as proxy for his recipe; drafts/new_g7.csv).",
+  "ingredients": [
+    {
+      "group": "Chocolate custard base",
+      "ingredient": "heavy-cream",
+      "text": "500 g heavy cream",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "heat 500 g of cream",
+      "t": 646.16
+    },
+    {
+      "group": "Chocolate custard base",
+      "ingredient": "milk-whole",
+      "text": "250 g whole milk",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 g of whole milk",
+      "t": 646.16
+    },
+    {
+      "group": "Chocolate custard base",
+      "ingredient": "chocolate-dark",
+      "text": "100 g dark chocolate chips (70% cacao)",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of dark chocolate chips",
+      "t": 654.48
+    },
+    {
+      "group": "Chocolate custard base",
+      "ingredient": "egg-yolk",
+      "text": "6 large egg yolks",
+      "quantity": 6,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "six large egg yolks",
+      "t": 672.88
+    },
+    {
+      "group": "Chocolate custard base",
+      "ingredient": "sugar",
+      "text": "80 g sugar",
+      "quantity": 80,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "80 g of sugar",
+      "t": 675.279
+    },
+    {
+      "group": "Chocolate custard base",
+      "ingredient": "cocoa-powder",
+      "text": "15 g natural (regular) cocoa powder",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of cocoa",
+      "amount_note": "30 g cocoa stated, a 50/50 blend of regular and Dutch-processed: 15 g each.",
+      "t": 678.24
+    },
+    {
+      "group": "Chocolate custard base",
+      "ingredient": "cocoa-powder-dutch",
+      "text": "15 g Dutch-processed cocoa powder",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50/50 blend of regular and dutch processed cocoa",
+      "amount_note": "30 g cocoa stated, a 50/50 blend of regular and Dutch-processed: 15 g each.",
+      "t": 680.64
+    },
+    {
+      "group": "Chocolate custard base",
+      "ingredient": "kosher-salt",
+      "text": "A pinch of kosher salt",
+      "quantity": 0.25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in a pinch of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chocolate-ice-cream/",
+      "amount_note": "Video: 'a pinch of salt'; card chocolate ice cream line: 0.25 g kosher salt (small pinch).",
+      "t": 686.64
+    },
+    {
+      "group": "Chocolate custard base",
+      "ingredient": "vanilla-bean-paste",
+      "text": "10 g vanilla bean paste",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of the vanilla paste",
+      "t": 695.12
+    },
+    {
+      "group": "Chocolate custard base",
+      "ingredient": "vanilla-extract",
+      "text": "Or: 2-3 g vanilla extract instead of the paste",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 to 3 g of vanilla extract",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 696.959
+    },
+    {
+      "group": "Mix-in",
+      "ingredient": "brownie",
+      "text": "About 200 g baked brownies, cut in 1-in cubes and frozen 1 hour",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "chop about 200 gram worth into 1-in cubes",
+      "preparation": "1-inch cubes, frozen 1 hour",
+      "amount_note": "About 200 g chopped; about 100 g per pint, and the base makes 2 pints.",
+      "t": 842.32
+    }
+  ],
+  "steps": [
+    {
+      "t": 644,
+      "text": "Heat the cream and milk to about 190 F, take off the heat and stir in the dark chocolate chips until melted."
+    },
+    {
+      "t": 672,
+      "text": "Whisk the yolks with the sugar, both cocoas, the salt and the vanilla paste; it will be thick."
+    },
+    {
+      "t": 702,
+      "text": "Temper: ladle the hot chocolate milk into the yolks while whisking (the first few additions take effort), then pour in the rest."
+    },
+    {
+      "t": 727,
+      "text": "Return to the saucepan over medium-low heat and stir constantly with a spatula (not a whisk or wooden spoon) until it reaches about 195 F, then pour it into a bowl at once."
+    },
+    {
+      "t": 759,
+      "text": "Chill 30 minutes in the fridge, divide between two Creami pints and freeze 24 hours."
+    },
+    {
+      "t": 840,
+      "text": "Cut about 200 g of cooled brownies into 1-inch cubes and freeze them for 1 hour."
+    },
+    {
+      "t": 850,
+      "text": "Spin a pint of chocolate base, refirm it 20-30 minutes in the freezer, top with about 100 g of frozen brownie cubes and run the mix-in setting."
+    }
+  ]
+}

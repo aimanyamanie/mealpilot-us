@@ -1,0 +1,184 @@
+{
+  "slug": "cast-iron-focaccia-brian-lagerstrom",
+  "market": "US",
+  "title": "Cast Iron Focaccia",
+  "summary": "A hand-mixed, high-hydration focaccia built with an autolyse and two sets of stretch-and-folds, fermented overnight in the fridge, then proofed and baked in a heavily oiled 12-inch cast iron skillet for a fried, golden bottom and flaky-salt top.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/1_dD-EDA95A.json"
+  },
+  "cuisine": "Italian",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 18,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'This Bread is TOO Easy To Be This Good...' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The bread is a cast iron focaccia. Written recipe: https://brianlagerstrom.com/recipes/cast-iron-focaccia (serves 8; 12-inch cast iron skillet; prep 30 min, cook 18 min). The video bakes 18-20 minutes; we keep the card's times. Not in the times: 30 min autolyse, 30 + 30 min bulk fermentation with folds, 12-24 hours in the fridge (or about 60 min at room temperature if rushed), 60-90 min proof in the pan, and about 15 min cooling. Servings: 8, from the card; the video gives none. Every dough amount is stated in grams in the video and matches the card. Pan oil: 'probably like a quarter cup' of olive oil in the skillet (card: about 1/4 cup); it soaks into and fries the bottom crust, so it is counted in full as shallow pan oil (house rule 2). Not counted: the extra oil on his fingers for docking (no amount), and the card's top drizzle before the second proof (not in the video). Flaky salt: 'two or three generous pinches' of Maldon, no amount on the card; we count 2 g (our estimate, house rule 4). Salt in the dough: 12 g, unspecified type; kosher salt slug (same USDA record, weighed in grams). Water and salt are weighed, so the salt type does not change the amount. Toppings he mentions (rosemary, sun-dried tomatoes, olives, cheese) are only suggestions; not used. He says all-purpose flour works with about 40 g less water, and a half sheet tray needs a 1.5x batch; neither is used here.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "360 g warm water (about 90°F)",
+      "quantity": 360,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "in total, i need 360",
+      "t": 59.84
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "450 g bread flour",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 450 ... g of bread flour",
+      "t": 104.0
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "10 g sugar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of sugar",
+      "t": 126.799
+    },
+    {
+      "group": "Dough",
+      "ingredient": "olive-oil",
+      "text": "25 g extra-virgin olive oil",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of extra virgin olive oil",
+      "t": 126.799
+    },
+    {
+      "group": "Yeast and salt",
+      "ingredient": "water",
+      "text": "20 g warm water (about 90°F)",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 20 g of warm water",
+      "t": 268.639
+    },
+    {
+      "group": "Yeast and salt",
+      "ingredient": "yeast-instant",
+      "text": "4 g instant yeast",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "four grams of instant yeast",
+      "t": 273.04
+    },
+    {
+      "group": "Yeast and salt",
+      "ingredient": "kosher-salt",
+      "text": "12 g salt",
+      "quantity": 12,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "12 grams of salt",
+      "t": 275.04
+    },
+    {
+      "group": "Pan and topping",
+      "ingredient": "olive-oil",
+      "text": "About 1/4 cup olive oil, for the skillet",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "liberally hit it with olive oil ... this is probably like a quarter cup",
+      "t": 547.36
+    },
+    {
+      "group": "Pan and topping",
+      "ingredient": "salt",
+      "text": "Two or three generous pinches of flaky salt (Maldon)",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two or three generous pinches ... of flaky molden salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card ('flaky salt, for finishing'). 2-3 generous pinches of flaky salt: 2 g is our estimate (house rule 4).",
+      "t": 822.32
+    }
+  ],
+  "steps": [
+    {
+      "t": 53,
+      "text": "Weigh the warm (90-95°F) water into a medium bowl, then add the bread flour, sugar and olive oil."
+    },
+    {
+      "t": 130,
+      "text": "Stir with a sturdy spoon, then squeeze with a wet hand until no lumps remain. Scrape the sides down into the dough."
+    },
+    {
+      "t": 252,
+      "text": "Cover and let the dough rest (autolyse) for 30 minutes."
+    },
+    {
+      "t": 266,
+      "text": "Dissolve the yeast and salt in the small amount of warm water, pour it over the dough and squeeze it through with a wet hand until evenly spread."
+    },
+    {
+      "t": 328,
+      "text": "Cover and ferment 30 minutes."
+    },
+    {
+      "t": 343,
+      "text": "With a wet hand, stretch a side of the dough up and fold it over; rotate the bowl and repeat about five times. Flip the dough seam-side down and round it into a tidy ball. Cover and rest 30 minutes."
+    },
+    {
+      "t": 445,
+      "text": "Repeat the set of stretch-and-folds and round the dough again."
+    },
+    {
+      "t": 494,
+      "text": "Cover and refrigerate 12-24 hours (or leave about 60 minutes at room temperature if short on time)."
+    },
+    {
+      "t": 544,
+      "text": "Coat a 12-inch cast iron skillet generously with olive oil, up the sides too. Turn the dough into it, pop any big bubbles and spread it into an even round."
+    },
+    {
+      "t": 604,
+      "text": "With oiled fingers, dimple the dough all over to spread it toward the edges."
+    },
+    {
+      "t": 667,
+      "text": "Cover and proof in a warm spot (at least 70°F) for 60-90 minutes, dimpling again with wet fingers halfway through. Preheat the oven to 500°F, with a baking steel if you have one."
+    },
+    {
+      "t": 787,
+      "text": "When the dough is bubbly, jiggly and more than doubled, sprinkle it with flaky salt."
+    },
+    {
+      "t": 848,
+      "text": "Bake at 500°F for 18-20 minutes until deep golden."
+    },
+    {
+      "t": 878,
+      "text": "Turn it out onto a wire rack right away so the bottom stays crisp, and cool about 15 minutes before cutting."
+    }
+  ]
+}

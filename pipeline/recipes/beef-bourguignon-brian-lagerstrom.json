@@ -1,0 +1,311 @@
+{
+  "slug": "beef-bourguignon-brian-lagerstrom",
+  "market": "US",
+  "title": "Beef Bourguignon with Glazed Carrots and Mushrooms",
+  "summary": "Broiler-seared chuck braised in a red-wine reduction and gelatin-enriched beef stock, then glazed in the strained, heavily reduced sauce with fresh carrots and browned cremini mushrooms.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/b_BWnmk9nZI.json"
+  },
+  "cuisine": "French",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "estimated",
+  "prep_minutes": 30,
+  "cook_minutes": 210,
+  "times_basis": "estimated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Iconic Stews Every Home Cook Should Master' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Stew 3 of 3 in the video (beef bourguignon); the goulash and Irish stew are separate files from the same transcript. No written recipe: brianlagerstrom.com has cards for the goulash and the Irish stew from this video, but searching the site (WordPress search for bourguignon, burgundy, wine, beef, stew) found no bourguignon page, so every amount here is from the transcript or our estimate. Servings: not stated; we estimate 6, the same as his goulash and Irish stew cards for the same 3-3 1/2 lb of chuck. Times: estimated from the video: prep 30 min (cutting beef and vegetables, as on the goulash card), cook 210 min (15 min broil alongside the 15 min wine reduction, 3 hours in the oven, then about 15 min of reducing and basting the next day). The 30 minutes of cooling and the overnight rest are not in the times. Beef: 3-3 1/2 lb of cut-up chuck; we use the midpoint 3 1/4 lb. Estimates (no amounts in the video): olive oil on the beef 3 Tbsp (his stated amount for the same step in the goulash), salt on the beef 15 g (his Irish stew card's figure for the same four-finger pinch), mushroom oil 3 Tbsp, mushroom salt 1 g (house rule 4). Gelatin: 4 + 1 packets at 7 g each (his own cards use 7 g per packet). The red wine (one 750 ml bottle, dry red, he uses boxed Cabernet) is reduced and braised and counts as cooking alcohol (house rule 17). The wine-reduction vegetables (300 g onion, 300 g carrot, 150 g celery, 2 heads garlic, thyme, bay) are strained out and discarded after the braise, so they are excluded; some of their sugars stay in the pressed-out liquid, which this understates slightly. The fresh 300 g carrots and 275 g mushrooms are the served garnish and count. Sauce: the whole reduced liquid (about 3 cups) stays with the dish and counts in full; he serves only 3-4 spoonfuls per plate. Not subtracted: the set fat he lifts off the next day (amount unknown), so fat is overstated. Not included: the potato puree he serves it on (no recipe or amount in the video).",
+  "ingredients": [
+    {
+      "group": "Beef",
+      "ingredient": "beef-chuck",
+      "text": "3-3 1/2 lb boneless chuck roast, cut in large stew pieces",
+      "quantity": "3 1/4",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "lbs of cut up boneless chuck roast",
+      "preparation": "cut into large chunks (2-3 per serving)",
+      "amount_note": "Video: 3-3 1/2 lb of cut-up chuck; we use the midpoint, 3 1/4 lb.",
+      "t": 1259.84
+    },
+    {
+      "group": "Beef",
+      "ingredient": "olive-oil",
+      "text": "A long drizzle of olive oil, tossed with the beef",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "long drizzle of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('long drizzle') and no written recipe. 3 Tbsp is our estimate, matching the about 3 Tbsp he states for the same broiler-sear step on the same amount of beef in the goulash.",
+      "t": 1282.08
+    },
+    {
+      "group": "Beef",
+      "ingredient": "kosher-salt",
+      "text": "A big four-finger pinch of kosher salt, for the beef",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "big four-finger pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount and no written recipe for this stew. His Irish stew card (https://brianlagerstrom.com/recipes/irish-beef-stew/) gives 15 g kosher salt for the same four-finger pinch on the same cut and weight; we use 15 g (house rule 4).",
+      "t": 1282.08
+    },
+    {
+      "group": "Wine reduction (vegetables strained out)",
+      "ingredient": "red-wine",
+      "text": "1 bottle (750 ml) dry red wine (he uses boxed Cabernet), reduced by about 75%",
+      "quantity": 750,
+      "unit": "ml",
+      "basis": "stated",
+      "evidence": "one bottle or 750 mls of dryish wine",
+      "amount_note": "Cooking alcohol, reduced and braised (house rule 17).",
+      "t": 1298.559
+    },
+    {
+      "group": "Wine reduction (vegetables strained out)",
+      "ingredient": "onion",
+      "text": "300 g onions, roughly chopped",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of rough chopped onions",
+      "in_nutrition": false,
+      "excluded_reason": "aromatic vegetables strained out and discarded after the braise",
+      "t": 1313.36
+    },
+    {
+      "group": "Wine reduction (vegetables strained out)",
+      "ingredient": "carrot",
+      "text": "300 g carrots, chopped",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of carrots",
+      "in_nutrition": false,
+      "excluded_reason": "aromatic vegetables strained out and discarded after the braise",
+      "t": 1313.36
+    },
+    {
+      "group": "Wine reduction (vegetables strained out)",
+      "ingredient": "celery",
+      "text": "150 g celery, chopped",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 of celery",
+      "in_nutrition": false,
+      "excluded_reason": "aromatic vegetables strained out and discarded after the braise",
+      "t": 1316.48
+    },
+    {
+      "group": "Wine reduction (vegetables strained out)",
+      "ingredient": "garlic",
+      "text": "2 heads garlic, chopped",
+      "quantity": 2,
+      "unit": "head",
+      "basis": "stated",
+      "evidence": "couple heads of chopped garlic",
+      "in_nutrition": false,
+      "excluded_reason": "aromatic vegetables strained out and discarded after the braise",
+      "t": 1316.48
+    },
+    {
+      "group": "Wine reduction (vegetables strained out)",
+      "ingredient": "thyme-fresh",
+      "text": "A few sprigs fresh thyme",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "few sprigies of thyme",
+      "in_nutrition": false,
+      "excluded_reason": "aromatic vegetables strained out and discarded after the braise",
+      "t": 1318.799
+    },
+    {
+      "group": "Wine reduction (vegetables strained out)",
+      "ingredient": "bay-leaf",
+      "text": "2 bay leaves",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "a couple bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "aromatic vegetables strained out and discarded after the braise",
+      "t": 1320.559
+    },
+    {
+      "group": "Braise and sauce",
+      "ingredient": "beef-broth",
+      "text": "900 g beef stock",
+      "quantity": 900,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "900 g of beefto",
+      "t": 1377.039
+    },
+    {
+      "group": "Braise and sauce",
+      "ingredient": "gelatin",
+      "text": "4 packets powdered gelatin (about 28 g), whisked into the stock",
+      "quantity": 28,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "four packets of powdered gelatin",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: four packets. 4 x 7 g = 28 g, using 7 g per packet as on his own goulash (2 packs = 14 g) and Irish stew (3 packets = 21 g) cards.",
+      "t": 1379.76
+    },
+    {
+      "group": "Braise and sauce",
+      "ingredient": "tomato-paste",
+      "text": "15 g tomato paste",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of tomato paste",
+      "t": 1382.159
+    },
+    {
+      "group": "Braise and sauce",
+      "ingredient": "beef-base-paste",
+      "text": "20 g Better Than Bouillon beef base",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of better than buon beef base",
+      "t": 1382.159
+    },
+    {
+      "group": "Braise and sauce",
+      "ingredient": "beef-broth",
+      "text": "300 g more beef stock, added to the strained liquid",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "another 300 g of beefto",
+      "t": 1510.24
+    },
+    {
+      "group": "Braise and sauce",
+      "ingredient": "gelatin",
+      "text": "1 more packet powdered gelatin (about 7 g)",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one more packet of gelatin",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: one packet; 7 g per packet as on his goulash and Irish stew cards.",
+      "t": 1512.72
+    },
+    {
+      "group": "Carrot and mushroom garnish",
+      "ingredient": "carrot",
+      "text": "300 g carrots, in chunky pieces, cooked in the reducing sauce",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of chunky carrots",
+      "preparation": "chunky pieces",
+      "t": 1561.12
+    },
+    {
+      "group": "Carrot and mushroom garnish",
+      "ingredient": "olive-oil",
+      "text": "A long squeeze of olive oil plus a little more, for the mushrooms",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a long squeezer of olive oil...a little bit more oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amounts ('a long squeezer' plus 'a little bit more oil'). 2 Tbsp + 1 Tbsp = 3 Tbsp for 275 g mushrooms is our estimate; he says the mushrooms soak up the oil.",
+      "t": 1582.08
+    },
+    {
+      "group": "Carrot and mushroom garnish",
+      "ingredient": "mushroom-cremini",
+      "text": "275 g cremini mushrooms, quartered",
+      "quantity": 275,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "275 gram of quartered creini mushrooms",
+      "preparation": "quartered",
+      "t": 1584.159
+    },
+    {
+      "group": "Carrot and mushroom garnish",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the mushrooms",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "with a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount. 1 g is our estimate of a strong pinch (house rule 4).",
+      "t": 1587.039
+    }
+  ],
+  "steps": [
+    {
+      "t": 1257,
+      "text": "Cut 3-3 1/2 lb of chuck into large pieces, bigger than for the other stews, so each serving gets two or three chunks."
+    },
+    {
+      "t": 1282,
+      "text": "Toss the beef with a long drizzle of olive oil and a big pinch of salt, spread it on a sheet tray and broil about 15 minutes until well seared."
+    },
+    {
+      "t": 1296,
+      "text": "Meanwhile, make the wine reduction: simmer the bottle of red wine with the chopped onions, carrots, celery, garlic, thyme and bay until the vegetables soften and the wine is reduced by about 75%, to about 1 1/2 cups (about 15 minutes)."
+    },
+    {
+      "t": 1363,
+      "text": "With the burner off, line a Dutch oven with cheesecloth folded into four layers. Add the beef stock with the gelatin whisked in, the tomato paste and beef base, then the seared beef with all its tray juices, and stir so the beef is submerged (the reduction and its vegetables go in around the cheesecloth)."
+    },
+    {
+      "t": 1406,
+      "text": "Cover and braise in a 300F oven for about 2 1/2-3 hours, until the beef will shred but still holds together."
+    },
+    {
+      "t": 1432,
+      "text": "Cool for 30 minutes, then refrigerate overnight with the lid ajar."
+    },
+    {
+      "t": 1442,
+      "text": "The next day, lift off most of the set fat, warm the pot until the liquid melts, and lift out the cheesecloth bundle of beef with tongs into a bowl."
+    },
+    {
+      "t": 1473,
+      "text": "Squeeze the cheesecloth and strain the braising liquid, pressing hard on the vegetables to get all the liquid; discard the vegetables."
+    },
+    {
+      "t": 1504,
+      "text": "Return the liquid to the pot with another 300 g beef stock and one more packet of gelatin, bring to a simmer, add the fresh carrots and reduce by 75-80% until sticky while the carrots cook."
+    },
+    {
+      "t": 1574,
+      "text": "In a large saute pan, brown the quartered mushrooms in olive oil with a strong pinch of salt, adding a little more oil as they absorb it, about 8 minutes."
+    },
+    {
+      "t": 1629,
+      "text": "Add the mushrooms to the reducing sauce, gently lower in the beef, turn the heat to medium-low and baste the beef repeatedly for about 15 minutes until it is shiny and glazed and the liquid is down to about 3 cups."
+    },
+    {
+      "t": 1699,
+      "text": "Serve over potato puree with the carrots and mushrooms, two big pieces of beef, and three or four spoonfuls of the reduced sauce."
+    }
+  ]
+}

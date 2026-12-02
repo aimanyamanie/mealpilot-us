@@ -1,0 +1,323 @@
+{
+  "slug": "ground-beef-gyro-brian-lagerstrom",
+  "market": "US",
+  "title": "Ground Beef Gyro with Tzatziki",
+  "summary": "Food-processor gyro meat of ground beef, onion, garlic and warm spices, shaped into thin patties, grilled hard and sliced, then piled into warm pitas with tzatziki, tomato, pepperoncini and lettuce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/RS8yo3JEkoA.json"
+  },
+  "cuisine": "Greek",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Ways To Make Ground Beef Less Boring Under 30 Minutes' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Dish 5 of 5. He opens by saying each of the five dishes turns one pound of ground beef into dinner for four people, and that he uses 85/15 ground beef for every recipe in the video. Written recipe: https://brianlagerstrom.com/recipes/ground-beef-gyro/ (makes 4 gyros; prep 20 min, cook 15 min). Servings: 4 gyros (video: four patties of about 130 g; card: 4). Card differences: garlic 10 g on the card, two cloves in the video (transcript wins); patties 100 g each on the card vs about 130 g in the video (no effect on totals). Ground beef: the video says 'that trusty 8515' and one pound per dish at the start; we use the card's 450 g. Chili flakes: a strong pinch, entered as the card's 1 pinch. Tzatziki (judgment call, house rule 10): the full batch is about 455 g (150 g squeezed cucumber, 200 g Greek yogurt, 75 g mayonnaise, 1 garlic clove, 5 g salt, 5 g dill, 15 g lemon juice), over 110 g per gyro; he puts 'a lot' on but presents it as a sauce for any Mediterranean sandwich and doesn't say how much is used, so we count 50%. The cucumber is weighed after grating and squeezing out the water (150 g); the cucumber slug is whole raw cucumber, so this slightly understates it. Greek yogurt fat level is not stated (new slug yogurt-greek). Not counted (no amounts in video or card): grill pan spray, pepperoncini, shredded lettuce. Oven alternative: roast the patties at 500-550 F for about 12 minutes. Patties are cooked to 145-150 F and rested 5 minutes.",
+  "ingredients": [
+    {
+      "group": "Gyro meat",
+      "ingredient": "beef-ground-85",
+      "text": "1 lb (450 g) 85/15 ground beef",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "grab that trusty 8515",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/ground-beef-gyro/",
+      "amount_note": "Video: 'that trusty 8515' (one pound per dish, said at the start); card: 450 g (1 lb) ground beef.",
+      "t": 994.8
+    },
+    {
+      "group": "Gyro meat",
+      "ingredient": "breadcrumbs",
+      "text": "25 g breadcrumbs",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of breadcrumbs",
+      "t": 999.279
+    },
+    {
+      "group": "Gyro meat",
+      "ingredient": "onion",
+      "text": "50 g onion, cut small",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of onions",
+      "preparation": "cut small",
+      "t": 999.279
+    },
+    {
+      "group": "Gyro meat",
+      "ingredient": "garlic",
+      "text": "2 garlic cloves",
+      "quantity": 2,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "two cloves of garlic",
+      "amount_note": "Video: two cloves; card: 10 g fresh garlic.",
+      "t": 1004.16
+    },
+    {
+      "group": "Gyro meat",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "five grams of salt",
+      "t": 1005.92
+    },
+    {
+      "group": "Gyro meat",
+      "ingredient": "black-pepper",
+      "text": "2 g ground black pepper",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two grams of black pepper",
+      "qualifier": "ground",
+      "t": 1005.92
+    },
+    {
+      "group": "Gyro meat",
+      "ingredient": "coriander",
+      "text": "3 g ground coriander",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three grams of coriander",
+      "t": 1007.759
+    },
+    {
+      "group": "Gyro meat",
+      "ingredient": "cumin",
+      "text": "5 g ground cumin",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "five grams of cumin",
+      "qualifier": "ground",
+      "t": 1008.959
+    },
+    {
+      "group": "Gyro meat",
+      "ingredient": "oregano-dried",
+      "text": "1 g dried oregano",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 gram of oregano",
+      "t": 1008.959
+    },
+    {
+      "group": "Gyro meat",
+      "ingredient": "chili-flakes",
+      "text": "A strong pinch of chili flakes",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "a strong pinch of chili flakes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/ground-beef-gyro/",
+      "amount_note": "Video: 'a strong pinch'; card: 1 pinch chile flakes.",
+      "t": 1010.959
+    },
+    {
+      "group": "Grill",
+      "ingredient": "olive-oil",
+      "text": "Olive oil pan spray, for the grill grates",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "olive oil pan spray",
+      "excluded_reason": "sprayed on the grill grates, amount not stated",
+      "in_nutrition": false,
+      "t": 1048.64
+    },
+    {
+      "group": "Tzatziki (half of the batch counted)",
+      "ingredient": "cucumber",
+      "text": "1 large English cucumber, grated and squeezed dry (about 150 g)",
+      "quantity": 75.0,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "grate one large english cucumber ... in total, i need about 150 g",
+      "amount_note": "150 g stated (full batch). The batch (about 455 g) is more than goes on 4 gyros by his own words ('ready to lube up the Mediterranean sandwich of your choice'); share not stated, so 50% counted (house rule 10): 150 x 0.5 = 75.0 g.",
+      "preparation": "grated, squeezed dry",
+      "amount_source": "our_estimate",
+      "t": 1121.44
+    },
+    {
+      "group": "Tzatziki (half of the batch counted)",
+      "ingredient": "yogurt-greek",
+      "text": "200 g plain Greek yogurt",
+      "quantity": 100.0,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "200 g of plain greek yogurt",
+      "amount_note": "200 g stated (full batch). The batch (about 455 g) is more than goes on 4 gyros by his own words ('ready to lube up the Mediterranean sandwich of your choice'); share not stated, so 50% counted (house rule 10): 200 x 0.5 = 100.0 g.",
+      "amount_source": "our_estimate",
+      "t": 1136.559
+    },
+    {
+      "group": "Tzatziki (half of the batch counted)",
+      "ingredient": "mayonnaise",
+      "text": "75 g mayonnaise",
+      "quantity": 37.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "75 g of mayonnaise",
+      "amount_note": "75 g stated (full batch). The batch (about 455 g) is more than goes on 4 gyros by his own words ('ready to lube up the Mediterranean sandwich of your choice'); share not stated, so 50% counted (house rule 10): 75 x 0.5 = 37.5 g.",
+      "amount_source": "our_estimate",
+      "t": 1139.2
+    },
+    {
+      "group": "Tzatziki (half of the batch counted)",
+      "ingredient": "garlic",
+      "text": "1 garlic clove, minced",
+      "quantity": 0.5,
+      "unit": "clove",
+      "basis": "estimated",
+      "evidence": "one minced garlic clove",
+      "amount_note": "1 clove stated (full batch). The batch (about 455 g) is more than goes on 4 gyros by his own words ('ready to lube up the Mediterranean sandwich of your choice'); share not stated, so 50% counted (house rule 10): 1 x 0.5 = 0.5 clove.",
+      "preparation": "minced",
+      "amount_source": "our_estimate",
+      "t": 1142.32
+    },
+    {
+      "group": "Tzatziki (half of the batch counted)",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 g of salt",
+      "amount_note": "5 g stated (full batch). The batch (about 455 g) is more than goes on 4 gyros by his own words ('ready to lube up the Mediterranean sandwich of your choice'); share not stated, so 50% counted (house rule 10): 5 x 0.5 = 2.5 g.",
+      "amount_source": "our_estimate",
+      "t": 1142.32
+    },
+    {
+      "group": "Tzatziki (half of the batch counted)",
+      "ingredient": "dill-fresh",
+      "text": "5 g fresh dill, chopped",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 g of chopped fresh dill",
+      "amount_note": "5 g stated (full batch). The batch (about 455 g) is more than goes on 4 gyros by his own words ('ready to lube up the Mediterranean sandwich of your choice'); share not stated, so 50% counted (house rule 10): 5 x 0.5 = 2.5 g.",
+      "preparation": "chopped",
+      "amount_source": "our_estimate",
+      "t": 1144.559
+    },
+    {
+      "group": "Tzatziki (half of the batch counted)",
+      "ingredient": "lemon-juice",
+      "text": "Juice of 1/2 lemon (about 15 g)",
+      "quantity": 7.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "the juice of half of a lemon or about 15 g worth",
+      "amount_note": "15 g stated (full batch). The batch (about 455 g) is more than goes on 4 gyros by his own words ('ready to lube up the Mediterranean sandwich of your choice'); share not stated, so 50% counted (house rule 10): 15 x 0.5 = 7.5 g.",
+      "amount_source": "our_estimate",
+      "t": 1146.72
+    },
+    {
+      "group": "To build",
+      "ingredient": "pita",
+      "text": "4 small pitas, warmed",
+      "quantity": 4,
+      "unit": "small",
+      "basis": "stated",
+      "evidence": "a hot and floppy pa",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/ground-beef-gyro/",
+      "amount_note": "Video: a hot, floppy pita (one per gyro); card: 4 small pitas.",
+      "t": 1112.799
+    },
+    {
+      "group": "To build",
+      "ingredient": "tomato",
+      "text": "1 tomato, diced",
+      "quantity": 1,
+      "unit": "medium",
+      "basis": "stated",
+      "evidence": "juicy diced fresh tomato",
+      "preparation": "diced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/ground-beef-gyro/",
+      "amount_note": "Video: diced fresh tomato, no amount; card: 1 tomato, diced. Size not given; entered as medium.",
+      "t": 1156.88
+    },
+    {
+      "group": "To build",
+      "ingredient": "pepperoncini",
+      "text": "Pepperoncini",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "pepper and cheese dogs",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1159.679
+    },
+    {
+      "group": "To build",
+      "ingredient": "lettuce-romaine",
+      "text": "Shredded lettuce (little gem or romaine)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some shredded lettuce",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1161.6
+    }
+  ],
+  "steps": [
+    {
+      "t": 994,
+      "text": "Put the ground beef in a food chopper or processor with the breadcrumbs, finely cut onion, garlic, salt, pepper, coriander, cumin, oregano and chili flakes."
+    },
+    {
+      "t": 1013,
+      "text": "Process about 1 minute, scraping down a few times, until the onion disappears and the mixture is a smooth, sticky paste."
+    },
+    {
+      "t": 1027,
+      "text": "Divide into four portions (about 130 g each) and press each into a thin oval patty, like a thick hash brown."
+    },
+    {
+      "t": 1042,
+      "text": "Heat a grill very hot and spray or wipe the grates with oil. Grill the patties 4-5 minutes per side until deeply marked and 145-150 F inside (or roast at 500-550 F for about 12 minutes)."
+    },
+    {
+      "t": 1121,
+      "text": "For the tzatziki: grate the cucumber, chop it a little, and squeeze it dry in a towel. Stir it with the Greek yogurt, mayonnaise, garlic, salt, dill and lemon juice."
+    },
+    {
+      "t": 1093,
+      "text": "Rest the patties 5 minutes, slice them about 1/4 inch thick, and cut the slices in half."
+    },
+    {
+      "t": 1112,
+      "text": "Pile the meat on a warm pita and top with plenty of tzatziki, diced tomato, pepperoncini and shredded lettuce."
+    }
+  ]
+}

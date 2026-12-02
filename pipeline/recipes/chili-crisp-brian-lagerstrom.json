@@ -1,0 +1,261 @@
+{
+  "slug": "chili-crisp-brian-lagerstrom",
+  "market": "US",
+  "title": "Double-Infused Chili Crisp",
+  "summary": "A big-batch chili crisp of fried garlic and shallot chips, peanuts and sesame in peanut oil infused twice with gochugaru, chili flakes, ginger, cinnamon and star anise, seasoned with soy, fish sauce, MSG and honey.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/-wgZ7s3YxWI.json"
+  },
+  "cuisine": "Chinese-American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 64,
+  "servings_basis": "estimated",
+  "prep_minutes": 20,
+  "cook_minutes": 45,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Very Good Chili Crisp Recipe' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/chili-crisp/ (yield 4 cups; prep 20 min, cook 45 min). Component (house rule 7). Servings: the batch makes about 4 cups (card), and chili crisp is used about 1 Tbsp at a time, so 64 servings of 1 Tbsp (estimated; house rule 14). All counted amounts are stated in grams in the video. Where the card differs, the video wins: the card lists 700-750 g oil (video 700 g), 15 g sesame seeds (video 20 g), and 60 g gochugaru split into two 30 g portions, whereas the video uses 60 g for the first infusion and 30 g more for the second (90 g in all). The first 60 g is strained out as spent chili and is not counted; the second 30 g stays in the crisp and is counted. Ginger, cinnamon sticks and star anise only infuse the oil and are strained out (not counted); the card lists 100 g ginger and '60 g' cinnamon sticks, while the video says 75-100 g ginger and two sticks. Sichuan pepper: 'just a little bit' in the video; the card's 1-2 g, midpoint 1.5 g, is used. The whole 700 g of oil stays in the crisp and is counted in full (the small amount held back in the strained solids and the paper towels is not deducted, so fat is slightly overstated). Garlic and shallots are counted at their raw sliced weights (frying drives off water, not nutrients). Peanuts: roasted assumed (not stated); the sifted peanut dust is not deducted. Salt: kosher per the card. He marinates it in the fridge at least one day (two days shown) before using; it keeps 4-5 weeks in the fridge, and can be frozen. A shortcut version with store-bought fried garlic and shallots is described but not written up separately.",
+  "ingredients": [
+    {
+      "group": "Crispy aromatics",
+      "ingredient": "garlic",
+      "text": "75 g garlic (about 15 cloves), sliced thin on a mandoline",
+      "quantity": 75,
+      "unit": "g",
+      "preparation": "sliced thin and even on a mandoline",
+      "basis": "stated",
+      "evidence": "75 G of evenly sliced garlic",
+      "t": 72.64
+    },
+    {
+      "group": "Crispy aromatics",
+      "ingredient": "shallot",
+      "text": "200 g shallots (2-3 large), sliced 1/16 inch",
+      "quantity": 200,
+      "unit": "g",
+      "preparation": "sliced about 1/16 inch on a mandoline",
+      "basis": "stated",
+      "evidence": "in total I need 200 g",
+      "t": 96.92
+    },
+    {
+      "group": "Oil",
+      "ingredient": "peanut-oil",
+      "text": "700 g peanut oil",
+      "quantity": 700,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "700 g of peanut oil",
+      "t": 105.64
+    },
+    {
+      "group": "Infusion (strained out)",
+      "ingredient": "ginger",
+      "text": "75-100 g unpeeled ginger, cut in rough coins",
+      "quantity": 75,
+      "unit": "g",
+      "preparation": "unpeeled, cut in large coins",
+      "basis": "stated",
+      "evidence": "75 to 100 G worth",
+      "in_nutrition": false,
+      "excluded_reason": "strained out after infusing the oil",
+      "t": 198.239
+    },
+    {
+      "group": "Infusion (strained out)",
+      "ingredient": "cinnamon",
+      "text": "2 cinnamon sticks",
+      "quantity": 2,
+      "unit": "stick",
+      "basis": "stated",
+      "evidence": "two cinnamon sticks",
+      "in_nutrition": false,
+      "excluded_reason": "strained out after infusing the oil",
+      "t": 228.84
+    },
+    {
+      "group": "Infusion (strained out)",
+      "ingredient": "star-anise",
+      "text": "5-6 star anise pods",
+      "quantity": 6,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "five to six PODS of star anise",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chili-crisp/",
+      "amount_note": "Video: five to six pods; card: 6 pods.",
+      "in_nutrition": false,
+      "excluded_reason": "strained out after infusing the oil",
+      "t": 228.84
+    },
+    {
+      "group": "Infusion (strained out)",
+      "ingredient": "gochugaru",
+      "text": "60 g gochugaru, for the first infusion",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 G of Korean gochugaru",
+      "in_nutrition": false,
+      "excluded_reason": "spent chili strained out after the first infusion",
+      "t": 242.879
+    },
+    {
+      "group": "Chili mix",
+      "ingredient": "gochugaru",
+      "text": "30 g gochugaru",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 more gam of goou Garo",
+      "t": 430.319
+    },
+    {
+      "group": "Chili mix",
+      "ingredient": "chili-flakes",
+      "text": "30 g red chili flakes",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of regular old chili flakes",
+      "t": 432.759
+    },
+    {
+      "group": "Chili mix",
+      "ingredient": "sesame-seeds",
+      "text": "20 g sesame seeds",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 G of sesame seeds",
+      "t": 441.639
+    },
+    {
+      "group": "Chili mix",
+      "ingredient": "sichuan-peppercorn",
+      "text": "1-2 g Sichuan peppercorns, cracked to a powder",
+      "quantity": 1.5,
+      "unit": "g",
+      "preparation": "ground to a coarse powder",
+      "basis": "stated",
+      "evidence": "cracked Sichuan peppercorns and sneak out just a little bit",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chili-crisp/",
+      "amount_note": "Video: 'just a little bit'; card: 1-2 g szechuan peppercorn, ground. We use the midpoint, 1.5 g.",
+      "t": 443.919
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "peanuts-roasted",
+      "text": "75 g peanuts, chopped and sifted",
+      "quantity": 75,
+      "unit": "g",
+      "preparation": "chopped, peanut dust sifted off",
+      "basis": "stated",
+      "evidence": "75 G of chopped peanuts",
+      "t": 533.08
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "kosher-salt",
+      "text": "35 g kosher salt",
+      "quantity": 35,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "35 G of salt",
+      "t": 548.36
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "msg",
+      "text": "5 g MSG",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of MSG",
+      "t": 548.36
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "fish-sauce",
+      "text": "3 g fish sauce",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 G of fish sauce",
+      "t": 548.36
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "soy-sauce",
+      "text": "25 g soy sauce",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of soy sauce",
+      "t": 552.12
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "honey",
+      "text": "40 g honey",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "squeezer of Honey or 40 G",
+      "t": 554.839
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "Slice the garlic and the shallots very thin and even, ideally on a mandoline with cut-resistant gloves, keeping them separate."
+    },
+    {
+      "t": 100,
+      "text": "Heat the peanut oil in a 3-4 quart pot to about 300 F."
+    },
+    {
+      "t": 120,
+      "text": "Fry the garlic over medium-low, stirring to separate the slices, about 2 1/2 minutes until pale blond; lift onto paper towels before it looks done, as it keeps darkening."
+    },
+    {
+      "t": 160,
+      "text": "Bring the oil back to 300 F and fry the shallots 5-6 minutes, stirring every minute, until light golden and dry. Drain with the garlic."
+    },
+    {
+      "t": 199,
+      "text": "Raise the oil to about 325 F and fry the ginger coins 1-2 minutes, then add the cinnamon sticks and star anise and fry 3-5 minutes more."
+    },
+    {
+      "t": 240,
+      "text": "Put the first portion of gochugaru in a heatproof bowl and pour the hot oil over it through a strainer to catch the ginger and spices. Infuse 5 minutes."
+    },
+    {
+      "t": 340,
+      "text": "Strain the oil back into the pot, pressing the spent chili to recover the oil, and reheat to 325 F."
+    },
+    {
+      "t": 428,
+      "text": "In the bowl combine the second portion of gochugaru, the chili flakes, the sesame seeds and the ground Sichuan pepper. Pour the 325 F oil over, stir to cool it, and infuse 10 minutes."
+    },
+    {
+      "t": 515,
+      "text": "Crumble in the fried shallots and garlic by hand, then add the sifted chopped peanuts, salt, MSG, fish sauce, soy sauce and honey and stir well."
+    },
+    {
+      "t": 575,
+      "text": "Pack into containers and refrigerate at least a day before using; it keeps 4-5 weeks chilled and can be frozen."
+    }
+  ]
+}

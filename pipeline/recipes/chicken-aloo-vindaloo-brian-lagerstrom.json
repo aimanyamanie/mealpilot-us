@@ -1,0 +1,287 @@
+{
+  "slug": "chicken-aloo-vindaloo-brian-lagerstrom",
+  "market": "US",
+  "title": "Chicken Aloo Vindaloo",
+  "summary": "A fast weeknight curry: grated onion fried until brown, then tomato paste, ginger, garlic and warm spices, simmered uncovered with stock, chicken thigh pieces and Yukon Gold potatoes into a thick, spicy gravy.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/5tyfohd6rDg.json"
+  },
+  "cuisine": "Indian",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 25,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Ways I Make Chicken Thighs into Dinner Under 25 Mins' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This is dish 5 of five in the video (one file per dish, house rule 21). Written recipe: https://brianlagerstrom.com/recipes/chicken-vindaloo/ ('Chicken Aloo Vindaloo', serves 4; prep 15 min, cook 25 min). The spice, paste and stock amounts are stated in grams in the video and match the card. From the card: the chicken salt (video 'a strong pinch'; card 4 g), the potatoes (video two medium-large Yukon Golds; card 300 g) and the onion (video one very large onion; card 250 g). Fat: about 1/4 cup in the video (card 60 mL oil or ghee); olive oil is the first-named option (house rule 9). Ginger and garlic are tubed pastes; fresh slugs stand in. Chili flakes are optional and to taste; he uses 2 g, which we count. Not counted: the discretionary splash of water or stock to loosen the gravy, the basmati rice it is served on, and the thinned Greek yogurt and cilantro garnish (no amounts), so the nutrition is for the curry alone. He warns against russets, which fall apart. The card notes that a 5-10 g cornstarch slurry can thicken a loose sauce (not in the video, not counted).",
+  "ingredients": [
+    {
+      "group": "Chicken and potatoes",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "1 lb boneless, skinless chicken thighs (about 6), cut in 1 1/2-inch pieces",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "grab one pound of chicken thighs",
+      "preparation": "cut in 1 1/2-inch pieces",
+      "t": 1035.12
+    },
+    {
+      "group": "Chicken and potatoes",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt (4 g), for the chicken",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a strong pinch of salt",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-vindaloo/",
+      "amount_source": "creator_recipe",
+      "amount_note": "Video: 'a strong pinch of salt'; card: 4 g (1 tsp) kosher salt for the chicken.",
+      "t": 1046.24
+    },
+    {
+      "group": "Chicken and potatoes",
+      "ingredient": "potato-yukon",
+      "text": "2 medium-large Yukon Gold potatoes (300 g), cut in 1-inch dice",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two medium large yukon gold potatoes",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-vindaloo/",
+      "amount_source": "creator_recipe",
+      "preparation": "1-inch dice",
+      "amount_note": "Video: two medium-large Yukon Golds; card: 300 g. The card weight pins the size (USDA 'medium' would be 213 g each), so we use it.",
+      "t": 1059.12
+    },
+    {
+      "group": "Vindaloo",
+      "ingredient": "onion",
+      "text": "1 very large onion (250 g), grated and blotted",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one very large one",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-vindaloo/",
+      "amount_source": "creator_recipe",
+      "preparation": "grated on large holes, liquid blotted off",
+      "amount_note": "Video: one very large onion; card: 250 g large onion, grated. Weight is before blotting off the onion water.",
+      "t": 1079.84
+    },
+    {
+      "group": "Vindaloo",
+      "ingredient": "olive-oil",
+      "text": "About 1/4 cup olive oil (or ghee)",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a long squeezer of olive oil ... about a/4 cup of fat",
+      "t": 1094.96
+    },
+    {
+      "group": "Vindaloo",
+      "ingredient": "ginger",
+      "text": "20 g ginger paste (tube)",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g each of tubed ginger and garlic",
+      "preparation": "paste",
+      "t": 1114.799
+    },
+    {
+      "group": "Vindaloo",
+      "ingredient": "garlic",
+      "text": "20 g garlic paste (tube)",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g each of tubed ginger and garlic",
+      "preparation": "paste",
+      "t": 1114.799
+    },
+    {
+      "group": "Vindaloo",
+      "ingredient": "tomato-paste",
+      "text": "50 g tomato paste",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of tomato paste",
+      "t": 1117.039
+    },
+    {
+      "group": "Vindaloo",
+      "ingredient": "garam-masala",
+      "text": "10 g garam masala",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g garam masala",
+      "t": 1137.6
+    },
+    {
+      "group": "Vindaloo",
+      "ingredient": "cumin",
+      "text": "5 g ground cumin",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of cumin",
+      "t": 1137.6
+    },
+    {
+      "group": "Vindaloo",
+      "ingredient": "curry-powder",
+      "text": "10 g curry powder",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of curry powder",
+      "t": 1139.84
+    },
+    {
+      "group": "Vindaloo",
+      "ingredient": "paprika",
+      "text": "10 g paprika",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of paprika",
+      "t": 1142.0
+    },
+    {
+      "group": "Vindaloo",
+      "ingredient": "chili-flakes",
+      "text": "2 g chili flakes (less if sensitive)",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "i go with two grams",
+      "t": 1144.72
+    },
+    {
+      "group": "Vindaloo",
+      "ingredient": "chicken-broth",
+      "text": "750 g chicken stock",
+      "quantity": 750,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "750 g of chicken stock",
+      "t": 1157.919
+    },
+    {
+      "group": "Vindaloo",
+      "ingredient": "kosher-salt",
+      "text": "About 5 g salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 5 g of salt",
+      "t": 1160.48
+    },
+    {
+      "group": "Vindaloo",
+      "ingredient": "water",
+      "text": "A splash of water or stock, to loosen",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "discretionary splash of water or chicken stock",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1203.84
+    },
+    {
+      "group": "To serve",
+      "ingredient": "rice-white-cooked",
+      "text": "Basmati rice, to serve",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "basmati and then drizzle",
+      "in_nutrition": false,
+      "excluded_reason": "served alongside, amount not stated",
+      "t": 1216.0
+    },
+    {
+      "group": "To serve",
+      "ingredient": "yogurt-greek",
+      "text": "Greek yogurt thinned with a little water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "greek yogurt that i thinned out",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 1216.0
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cilantro",
+      "text": "A little cilantro",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "of cilantro for greenness",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 1221.84
+    }
+  ],
+  "steps": [
+    {
+      "t": 1035,
+      "text": "Cut each thigh into about 8 pieces (about 1 1/2 inches) and toss with a strong pinch of salt."
+    },
+    {
+      "t": 1059,
+      "text": "Cut the Yukon Golds into 1-inch planks, then into 1-inch dice."
+    },
+    {
+      "t": 1077,
+      "text": "Grate the onion on the large holes of a box grater and blot off the excess liquid with paper towel."
+    },
+    {
+      "t": 1093,
+      "text": "Heat about 1/4 cup oil or ghee in a large heavy pot, add the onion without salt and fry over medium to medium-high heat about 5 minutes until browned."
+    },
+    {
+      "t": 1114,
+      "text": "Add the ginger and garlic pastes and the tomato paste and fry about 2 minutes, adding a splash of water if the paste sticks."
+    },
+    {
+      "t": 1135,
+      "text": "Add the garam masala, cumin, curry powder, paprika and chili flakes and fry for about 1 minute."
+    },
+    {
+      "t": 1156,
+      "text": "Add the stock and salt and bring to a hard boil."
+    },
+    {
+      "t": 1164,
+      "text": "Add the chicken and potatoes, make sure they are submerged, and simmer uncovered 15-18 minutes until the potatoes are tender and the sauce has reduced."
+    },
+    {
+      "t": 1197,
+      "text": "If the gravy is too thick, loosen it with a splash of water or stock."
+    },
+    {
+      "t": 1214,
+      "text": "Serve over basmati rice with a drizzle of Greek yogurt thinned with water and a little cilantro."
+    }
+  ]
+}

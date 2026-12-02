@@ -1,0 +1,84 @@
+{
+  "slug": "cranberry-sauce-brian-lagerstrom",
+  "market": "US",
+  "title": "Simple Make-Ahead Cranberry Sauce",
+  "summary": "A minimalist cranberry sauce of fresh cranberries, water, sugar and a little salt, simmered hard until jammy and made a few days before the holiday.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/vdH_3TWYpJI.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 16,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 15,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Thanksgiving Recipes You'll Come Back to Forever' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). One of seven dishes in the video. No written recipe found on brianlagerstrom.com for this cranberry sauce (searched the site; the full holiday menu is only offered as an emailed PDF, https://brianlagerstrom.com/thanksgiving-recipes/). All amounts come from the video. Sugar: '125 to 150 g'; we use 140 g. Salt: '3 g of salt'; kosher salt assumed (his usual). Servings: about 583 g of ingredients cook down to roughly 2 cups (our estimate of 10-15 minutes of hard simmering), counted as 16 servings of 2 Tbsp (house rule 14, estimated). Times: our estimate from the video (a few minutes to measure, 10-15 minutes of cooking); cooling is not included. It thickens a lot in the fridge; he loosens it with a splash of water on the day (not counted). He deliberately leaves out orange and warm spices.",
+  "ingredients": [
+    {
+      "group": "Cranberry sauce",
+      "ingredient": "cranberries",
+      "text": "1 bag (340 g / 12 oz) fresh cranberries",
+      "quantity": 340,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one bag or ... 340 gram of cranberries",
+      "t": 309.36
+    },
+    {
+      "group": "Cranberry sauce",
+      "ingredient": "water",
+      "text": "100 g water",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of water",
+      "t": 313.36
+    },
+    {
+      "group": "Cranberry sauce",
+      "ingredient": "sugar",
+      "text": "125-150 g sugar (140 g used)",
+      "quantity": 140,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 to 150 g of sugar",
+      "t": 315.919
+    },
+    {
+      "group": "Cranberry sauce",
+      "ingredient": "kosher-salt",
+      "text": "3 g kosher salt",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of salt",
+      "t": 315.919
+    }
+  ],
+  "steps": [
+    {
+      "t": 309,
+      "text": "Put the cranberries in a saucepan with the water, sugar and salt."
+    },
+    {
+      "t": 319,
+      "text": "Bring to a hard simmer over medium-high heat and cook 10-15 minutes, until the berries burst, soften completely and turn jammy."
+    },
+    {
+      "t": 353,
+      "text": "Cool and refrigerate up to 2-3 days ahead. It firms up a lot when cold; loosen with a splash of water before serving if needed."
+    }
+  ]
+}

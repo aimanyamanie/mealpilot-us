@@ -1,0 +1,193 @@
+{
+  "slug": "saffron-risotto-brian-lagerstrom",
+  "market": "US",
+  "title": "Saffron Risotto",
+  "summary": "Arborio rice toasted in olive oil with finely diced onion and garlic, deglazed with white wine and cooked in three additions of ground-saffron chicken stock, then finished with butter and Parmesan.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/myyuO9iTSng.json"
+  },
+  "cuisine": "Italian",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 35,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Cozy AF Braised Veal Shanks and Saffron Risotto' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes braised veal shanks and this saffron risotto to serve under them; this file is the risotto (the braise is braised-veal-shanks-brian-lagerstrom). Written recipe: https://brianlagerstrom.com/recipes/osso-buco/ (titled 'Osso Buco'; it embeds this video; one card for the braise and the risotto: serves 6; prep 1 hour, cook 2 hours 45 minutes). Servings: the card's 6, for the whole meal. Times are our estimate from the video: about 10 minutes to cut the onion very fine and mince the garlic; cooking about 35 minutes (5 min sweating, 5 min toasting the rice, reducing the wine, three rounds of stock at 3-4 minutes each, then 3-4 minutes covered). The card's times cover the braise and the risotto together. Saffron: the video uses 'about a teaspoon of saffron threads' ground in a mortar; it says that without grinding you can add 'about a half gram' directly, for a weaker flavor. The card instead lists 1/2 g saffron threads (1 g if not grinding). The transcript wins: 1 tsp (USDA about 0.7 g a tsp). Nutritionally trivial either way. Olive oil: 'a generous hit', no amount (card: 'as needed'); our estimate 2 Tbsp. The 'strong pinch of salt' with the onion: our estimate 1 g. The 5 g of salt is in the stock (kosher per the card). All other amounts are stated in grams in the video and match the card. Chicken stock: 1,000 g, not said to be homemade (chicken-broth). White wine (200 g) is cooking alcohol, reduced until the pan is dry (house rule 17); card: dry white wine. Rice: Arborio (carnaroli on the card), unrinsed; entered as medium-grain white rice, the nearest existing ingredient (lead: consider adding 'arborio' and 'carnaroli' as aliases). Not listed: the splash of water to rinse the mortar into the stock and the splash of water stirred in at the end (no amounts, no nutrients). Parmesan is Parmigiano-style (animal rennet), so not vegetarian; butter is unsalted per the card.",
+  "ingredients": [
+    {
+      "group": "Saffron stock",
+      "ingredient": "chicken-broth",
+      "text": "About 1,000 g chicken stock",
+      "quantity": 1000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1,000 g of chicken stock",
+      "t": 396.08
+    },
+    {
+      "group": "Saffron stock",
+      "ingredient": "saffron",
+      "text": "About 1 tsp saffron threads, ground in a mortar",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a teaspoon of saffron threads",
+      "preparation": "ground in a mortar and pestle",
+      "amount_note": "Video: about 1 tsp ground threads (or about 1/2 g unground). The card says 1/2 g (1 g if not grinding); the transcript wins.",
+      "t": 398.319
+    },
+    {
+      "group": "Saffron stock",
+      "ingredient": "kosher-salt",
+      "text": "5 g salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of salt",
+      "amount_note": "Card: kosher salt.",
+      "t": 420.52
+    },
+    {
+      "group": "Risotto",
+      "ingredient": "olive-oil",
+      "text": "A generous hit of olive oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a generous hit of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a generous hit') or card ('as needed'); our estimate 2 Tbsp.",
+      "t": 424.68
+    },
+    {
+      "group": "Risotto",
+      "ingredient": "onion",
+      "text": "225 g onion (1 onion), cut in fine brunoise",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of minced onion",
+      "preparation": "very small dice (brunoise)",
+      "amount_note": "Card: yellow onion.",
+      "t": 426.639
+    },
+    {
+      "group": "Risotto",
+      "ingredient": "garlic",
+      "text": "10 g garlic, minced",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of minced garlic",
+      "t": 429.08
+    },
+    {
+      "group": "Risotto",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the onion",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; our estimate 1 g (house rule 4).",
+      "t": 429.08
+    },
+    {
+      "group": "Risotto",
+      "ingredient": "rice-medium-grain-dry",
+      "text": "400 g Arborio rice, not rinsed",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 g of arboro rice",
+      "amount_note": "Arborio (card: arborio or carnaroli), entered as medium-grain white rice, the nearest existing ingredient.",
+      "t": 448.44
+    },
+    {
+      "group": "Risotto",
+      "ingredient": "white-wine",
+      "text": "200 g dry white wine",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of white wine",
+      "amount_note": "Cooking alcohol, reduced until the pan is dry (house rule 17).",
+      "t": 466.879
+    },
+    {
+      "group": "Risotto",
+      "ingredient": "butter-unsalted",
+      "text": "50 g butter",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of butter",
+      "t": 581.88
+    },
+    {
+      "group": "Risotto",
+      "ingredient": "parmigiano-reggiano",
+      "text": "75 g grated Parmesan",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of grated parm",
+      "preparation": "grated",
+      "t": 581.88
+    }
+  ],
+  "steps": [
+    {
+      "t": 378,
+      "text": "Cut the onion into a very fine dice so it melts into the rice, and mince the garlic."
+    },
+    {
+      "t": 393,
+      "text": "In a saucepan, warm the chicken stock with the ground saffron (rinse the mortar into the pot with a splash of water) and the salt, and bring it up to a simmer."
+    },
+    {
+      "t": 422,
+      "text": "In a saucier over medium heat, add a generous amount of olive oil, the onion, garlic and a pinch of salt, and sweat about 5 minutes without any browning."
+    },
+    {
+      "t": 448,
+      "text": "Add the unrinsed rice and fry it in the oil about 5 minutes, until the grains turn slightly translucent."
+    },
+    {
+      "t": 465,
+      "text": "Add the white wine and cook until it has almost evaporated."
+    },
+    {
+      "t": 473,
+      "text": "Ladle in about 2 cups of the hot saffron stock, bring to a simmer, and stir often (about every 30 seconds), keeping the grains submerged, for 3-4 minutes until mostly absorbed."
+    },
+    {
+      "t": 502,
+      "text": "Repeat with another 2 cups of stock, then add the rest of the stock and stir in the same way."
+    },
+    {
+      "t": 551,
+      "text": "When about half of the last addition is absorbed, cover and cook on low for 3-4 minutes. Taste: the rice should be just past al dente, with bite but not chalky."
+    },
+    {
+      "t": 579,
+      "text": "Off the heat, gently stir in the butter, Parmesan and a splash of water so the risotto stays loose. Adjust the salt and serve."
+    }
+  ]
+}

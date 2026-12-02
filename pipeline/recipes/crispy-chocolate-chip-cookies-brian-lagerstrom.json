@@ -1,0 +1,201 @@
+{
+  "slug": "crispy-chocolate-chip-cookies-brian-lagerstrom",
+  "market": "US",
+  "title": "Thin and Crispy Chocolate Chip Cookies",
+  "summary": "Melted-butter cookies with corn syrup, chopped dark chocolate and pea-sized walnuts that spread into thin, golden, deeply crunchy rounds topped with flaky salt.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/5oR29gOLyPU.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 25,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 15,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Chocolate Chip Cookies (3 WAYS)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Thin and crispy cookie, second of the three. Written recipe: https://brianlagerstrom.com/recipes/crispy-cookies/ (25 cookies; prep 25 min, cook 15 min, total 40 min). Every dough amount is stated in grams in the video and matches the card (card: unsalted butter, kosher salt). Servings: he scoops about 45 g balls and says the batch yields about 24-26 cookies; the card says 25, which we use (25 cookies = 25 servings, house rule 15). Times: prep 15 min is the card's 25 min less the 10-minute fridge chill (house rule 13; our adjustment); cook 15 min is stated (14-16 min at 325 F). Corn syrup is the first-named option (honey is the alternative, not counted). Milk type is not stated; whole milk is our assumption. The extra chocolate piece pressed on top of each cookie is not weighed and not counted beyond the stated 165 g; the sifted chocolate dust is not deducted. Flaky salt has no amount: our estimate is 2.5 g for the batch (0.1 g per cookie). The card's older 'Crispy Chocolate Chip Cookie' page (brianlagerstrom.com/recipes/crispy-chocolate-chip-cookie, a different video) uses 230 g butter and 270 g flour; not used.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "275 g unsalted butter, melted",
+      "quantity": 275,
+      "unit": "g",
+      "preparation": "melted, not hot",
+      "basis": "stated",
+      "evidence": "275 G of butter",
+      "t": 307.12
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "125 g white sugar",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 G of white sugar",
+      "t": 314.84
+    },
+    {
+      "group": "Dough",
+      "ingredient": "brown-sugar",
+      "text": "125 g brown sugar",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 G of brown sugar",
+      "t": 317.479
+    },
+    {
+      "group": "Dough",
+      "ingredient": "corn-syrup-light",
+      "text": "30 g corn syrup (or honey)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of corn syrup but you could sub honey",
+      "t": 320.16
+    },
+    {
+      "group": "Dough",
+      "ingredient": "milk-whole",
+      "text": "30 g milk",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of milk",
+      "t": 342.4
+    },
+    {
+      "group": "Dough",
+      "ingredient": "vanilla-extract",
+      "text": "10 g vanilla extract",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of vanilla extract",
+      "t": 342.4
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg-yolk",
+      "text": "1 large egg yolk",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one large egg yolk",
+      "t": 344.96
+    },
+    {
+      "group": "Dough",
+      "ingredient": "baking-soda",
+      "text": "8 g baking soda",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 G of baking soda",
+      "t": 352.039
+    },
+    {
+      "group": "Dough",
+      "ingredient": "kosher-salt",
+      "text": "10 g kosher salt",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 G of salt",
+      "t": 352.039
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "285 g all-purpose flour",
+      "quantity": 285,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "285 G of allpurpose flour",
+      "t": 354.72
+    },
+    {
+      "group": "Dough",
+      "ingredient": "chocolate-dark",
+      "text": "165 g 70% cacao baking chocolate, chopped and sifted",
+      "quantity": 165,
+      "unit": "g",
+      "preparation": "chopped into 1/4-1/2 inch chunks, dust sifted out",
+      "basis": "stated",
+      "evidence": "165 G of chopped chocolate",
+      "t": 384.479
+    },
+    {
+      "group": "Dough",
+      "ingredient": "walnuts",
+      "text": "100 g walnuts, chopped to pea size",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "chopped to pea size",
+      "basis": "stated",
+      "evidence": "100 G of chopped walnuts",
+      "t": 394.319
+    },
+    {
+      "group": "Topping",
+      "ingredient": "salt",
+      "text": "Flaky (Maldon) salt or cracked sea salt, a little on each cookie",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "little hit of flaky malen salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card ('flaky salt, to top'). Our estimate: about 0.1 g per small cookie x 25 = 2.5 g (house rule 4).",
+      "t": 450.28
+    }
+  ],
+  "steps": [
+    {
+      "t": 307,
+      "text": "Melt the butter in a saucepan and let it cool so it is warm, not hot."
+    },
+    {
+      "t": 315,
+      "text": "In a stand mixer combine the white sugar, brown sugar and corn syrup, then stream in the melted butter with the mixer running and mix until uniform."
+    },
+    {
+      "t": 342,
+      "text": "Add the milk, vanilla and egg yolk and mix about 30 seconds."
+    },
+    {
+      "t": 350,
+      "text": "Add the baking soda, salt and flour and mix on low with the paddle for about 45 seconds; the dough will be loose and batter-like."
+    },
+    {
+      "t": 385,
+      "text": "Add the chopped, sifted chocolate and the pea-sized walnut pieces and mix 20-25 seconds, then give it one quick burst on high."
+    },
+    {
+      "t": 415,
+      "text": "Scoop about 45 g portions, set them out 2 by 3 on parchment-lined trays, roll each very briefly to round it, and press a piece of chocolate on top."
+    },
+    {
+      "t": 437,
+      "text": "Chill the tray 10 minutes in the fridge (optional; it helps them spread into rounder circles)."
+    },
+    {
+      "t": 446,
+      "text": "Sprinkle each with flaky salt and bake at 325 F for 14-16 minutes, until thin, golden and crisp. Cool completely."
+    }
+  ]
+}

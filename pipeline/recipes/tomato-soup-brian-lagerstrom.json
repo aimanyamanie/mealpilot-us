@@ -1,0 +1,228 @@
+{
+  "slug": "tomato-soup-brian-lagerstrom",
+  "market": "US",
+  "title": "Silky Tomato Soup with Chipotle (No Cream)",
+  "summary": "A cream-free tomato soup: onions and lots of garlic sweated in plenty of olive oil, simmered with good canned whole tomatoes, chicken stock, roasted chicken base, sugar and one chipotle, then blended until silky.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Ss5gLToS9o0.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to ABSOLUTELY NAIL Grilled Cheese & Tomato Soup' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes both the soup and grilled cheese; this file is the soup only (the sandwich is grilled-cheese-brian-lagerstrom). Written recipe: https://brianlagerstrom.com/recipes/grilled-cheese-tomato-soup/ (one card for both: serves 4; prep 15 min, cook 30 min). We give the card's servings and times to the soup, which is what the card's quantities serve (about 2.6 kg of soup); the sandwich list on the card is for one sandwich. Every amount is stated in grams in the video and matches the card, except: the tomatoes (video: 'two cans'; card: 1600 g, and its method says two 28-oz cans), the onion count (video: two onions, about 300 g, which we use), the garlic (video: about 10 cloves, about 40 g; card: 40 g, '6-7 cloves'). Olive oil: about 40 g by his 8-second squeeze, card 40 g. The extra stock used to thin the soup after blending is '100 to 150 g' in the video; we use 125 g (card: extra stock as needed). Chipotle: one pepper in adobo, entered as 1 whole (the lead may need a weight for the branded record; one canned chipotle with clinging sauce is roughly 10-15 g, our estimate). Chicken stock is boxed store-bought (chicken-broth). The roasted chicken base is Better Than Bouillon (sponsor). Salt: 15 g, kosher per the card. Not counted (garnish with no amount, house rule 8): minced chives, a drizzle of olive oil, a strong pinch of grated aged Parmesan, cracked black pepper. Any extra salt to taste after blending is not counted. He recommends sweet, jammy canned tomatoes (Cento, Bianco DiNapoli). Course: main, since the card's 4 servings are about 650 g bowls; it is served with the grilled cheese.",
+  "ingredients": [
+    {
+      "group": "Soup",
+      "ingredient": "olive-oil",
+      "text": "40 g extra-virgin olive oil (about an 8-second pour)",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a long squeezer of olive oil i'm talking about 8 seconds maybe that'll end up being about 40 g",
+      "t": 76.759
+    },
+    {
+      "group": "Soup",
+      "ingredient": "onion",
+      "text": "2 onions (about 300 g), roughly diced",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "in total i need about 300 g",
+      "preparation": "roughly diced",
+      "t": 57.48
+    },
+    {
+      "group": "Soup",
+      "ingredient": "garlic",
+      "text": "About 10 cloves garlic (about 40 g), pressed or minced",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 10 cloves worth ... in total we need about 40 g",
+      "preparation": "pressed or minced",
+      "t": 62.64
+    },
+    {
+      "group": "Soup",
+      "ingredient": "kosher-salt",
+      "text": "15 g kosher salt",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of salt",
+      "t": 90.159
+    },
+    {
+      "group": "Soup",
+      "ingredient": "tomato-paste",
+      "text": "40 g tomato paste",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "tomato paste or 40 g worth",
+      "t": 113.24
+    },
+    {
+      "group": "Soup",
+      "ingredient": "tomatoes-canned-whole",
+      "text": "2 cans (28 oz each, 1600 g) whole peeled tomatoes, with juice",
+      "quantity": 1600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two cans of nice tasting whole peeled tomatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/grilled-cheese-tomato-soup/",
+      "amount_note": "Video: 'two cans', size not said; the card lists 1600 g canned whole peeled tomatoes and its method says 2 28-oz cans.",
+      "t": 126.92
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-broth",
+      "text": "600 g boxed chicken stock",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "600 g of boxed chicken stock",
+      "t": 172.56
+    },
+    {
+      "group": "Soup",
+      "ingredient": "sugar",
+      "text": "35 g sugar",
+      "quantity": 35,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "35 g of sugar",
+      "t": 172.56
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chipotle-in-adobo",
+      "text": "1 chipotle pepper in adobo",
+      "quantity": 1,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "one chipotle chili in adobo",
+      "t": 182.28
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-base-paste",
+      "text": "25 g Better Than Bouillon roasted chicken base",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 gram of better than buan roasted chicken base",
+      "t": 201.84
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-broth",
+      "text": "100-150 g more chicken stock, to thin after blending (125 g used)",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 100 to 150 g of stock",
+      "amount_note": "Range in the video; we use the midpoint, 125 g. The card says to thin with extra stock if needed.",
+      "t": 336.479
+    },
+    {
+      "group": "To serve",
+      "ingredient": "chives",
+      "text": "Minced chives",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "minced chives",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 694.24
+    },
+    {
+      "group": "To serve",
+      "ingredient": "olive-oil",
+      "text": "A drizzle of olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "drizzle of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 698.2
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "A strong pinch of grated aged Parmesan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "strong pinch of age grated parm",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 700.36
+    },
+    {
+      "group": "To serve",
+      "ingredient": "black-pepper",
+      "text": "Fresh cracked black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "many cranks of fresh cracked black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "qualifier": "ground",
+      "t": 705.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 38,
+      "text": "Roughly dice the onions (about 300 g) and press or mince about 10 cloves of garlic (about 40 g); the soup gets blended, so the cuts can be rough."
+    },
+    {
+      "t": 69,
+      "text": "Heat a deep 3-4 quart saucepan over medium heat, add a generous 40 g of olive oil, then the onions, garlic and salt. Sweat for 5-7 minutes without browning, until soft and translucent."
+    },
+    {
+      "t": 113,
+      "text": "Stir in the tomato paste and fry it for about 2 minutes (you can skip this if rushed)."
+    },
+    {
+      "t": 126,
+      "text": "Add the canned whole tomatoes, chicken stock, sugar, chipotle and chicken base. Bring to a lively simmer, then lower to medium-low and cook 15-20 minutes, stirring every few minutes, until the tomatoes fall apart when pressed."
+    },
+    {
+      "t": 296,
+      "text": "Blend in two batches on high for about a minute each, never filling the blender more than halfway with hot liquid. An immersion blender works but gives a more rustic texture."
+    },
+    {
+      "t": 330,
+      "text": "If the soup is too thick, stir in 100-150 g more stock. Taste and adjust the salt."
+    },
+    {
+      "t": 686,
+      "text": "Ladle into warmed bowls and top with chives, a little olive oil, grated Parmesan and plenty of black pepper."
+    }
+  ]
+}

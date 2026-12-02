@@ -1,0 +1,266 @@
+{
+  "slug": "mongolian-beef-no-wok-brian-lagerstrom",
+  "market": "US",
+  "title": "Mongolian Beef in a Skillet (No Frying)",
+  "summary": "The no-wok take on takeout Mongolian beef: velveted flank steak seared in a nonstick pan instead of starch-fried, then glazed with the same brown-sugar soy sauce, chiles, ginger, garlic, peppers and scallions.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/oIrXVTyb5EE.json"
+  },
+  "cuisine": "Chinese-American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 10,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Epic Crispy Takeout Mongolian Beef at Home' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video shows a crispy wok version and this no-wok version: skip the cornstarch dredge and the frying, sear the marinated beef in a nonstick pan for 3-4 minutes, set it aside, then follow the same steps over lower heat. He says it is not crispy and eats more like beef and broccoli. The wok version is mongolian-beef-brian-lagerstrom. The written recipe is for the wok version only; its servings (4) apply here too, since the amounts are the same. Written recipe: https://brianlagerstrom.com/recipes/mongolian-beef/ (serves 4; prep 30 min, cook 20 min). Every marinade, aromatic and sauce amount is stated in grams in the video and matches the card, except: the baking soda (video: 1/4 tsp or a strong two-finger pinch; card 1 g), the flank (video: about 1 lb; card 450 g) and the bell peppers (video: two, no size; card 225 g, '2 medium', which we use). Bell pepper color is not stated in the video or on the card; red is assumed. The velveting marinade (soy, sesame oil, Shaoxing, baking soda, cornstarch, MSG) clings to the beef and is counted in full (house rule 3, a thick marinade that stays); he leaves any loose liquid in the bowl, which is small. Stir-fry oil: '2 to 3 tablespoons', we use 2 1/2 Tbsp; the 'touch more oil' before the peppers has no amount and is not counted. Dried chiles: 5-6, we use 5 1/2 (chile de árbol, 0.5 g each); they stay in the dish. The wok sauce is fully used to glaze the beef and is counted in full. Not counted: the optional 2:1 water-to-cornstarch slurry for a too-thin sauce (house rule 11) and the splash of water if the wok gets too dark (not added). Shaoxing wine is cooking alcohol (house rule 17); mirin is his substitute (not counted). Beef stock is store-bought (beef-broth). Flank steak is a new slug; top round is his cheaper substitute (not counted). No-wok specifics: there is no dredge and no frying oil. The oil for searing the beef in the nonstick pan is not stated; we count 1 Tbsp peanut oil (our estimate). Times are our estimate from the video: about 20 minutes of hands-on prep (slicing beef and vegetables, mixing the sauce) plus the 15-minute marinade (not counted in prep, house rule 13); cooking about 10 minutes (3-4 min beef, about 1 min aromatics, 60-90 s peppers, 90 s sauce).",
+  "ingredients": [
+    {
+      "group": "Beef",
+      "ingredient": "beef-flank-steak",
+      "text": "About 1 lb flank steak (or top round), sliced 1/4 inch against the grain",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "about 1 lb of flank steak",
+      "preparation": "cut into 3 strips with the grain, then 1/4-inch slices against the grain",
+      "t": 16.68
+    },
+    {
+      "group": "Marinade (stays on the beef)",
+      "ingredient": "soy-sauce",
+      "text": "10 g soy sauce",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of soy sauce",
+      "t": 55.0
+    },
+    {
+      "group": "Marinade (stays on the beef)",
+      "ingredient": "sesame-oil",
+      "text": "10 g sesame oil",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of sesame oil",
+      "t": 56.96
+    },
+    {
+      "group": "Marinade (stays on the beef)",
+      "ingredient": "shaoxing-wine",
+      "text": "15 g Shaoxing cooking wine (or mirin)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of shia cooking wine",
+      "t": 56.96
+    },
+    {
+      "group": "Marinade (stays on the beef)",
+      "ingredient": "baking-soda",
+      "text": "1/4 tsp baking soda (a strong two-finger pinch)",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/4 teaspoon of baking soda",
+      "t": 64.0
+    },
+    {
+      "group": "Marinade (stays on the beef)",
+      "ingredient": "cornstarch",
+      "text": "10 g cornstarch",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of cornstarch",
+      "t": 66.56
+    },
+    {
+      "group": "Marinade (stays on the beef)",
+      "ingredient": "msg",
+      "text": "5 g MSG",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of msg",
+      "t": 68.32
+    },
+    {
+      "group": "Searing the beef",
+      "ingredient": "peanut-oil",
+      "text": "Oil for searing the beef in a nonstick pan (not stated; 1 Tbsp)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "recreate this dish in a non-stick pan",
+      "amount_source": "our_estimate",
+      "amount_note": "He sears the marinated beef over medium-high heat for 3-4 minutes but gives no oil amount; our estimate 1 Tbsp, the same peanut oil as the rest of the dish.",
+      "t": 425.8
+    },
+    {
+      "group": "Stir-fry",
+      "ingredient": "peanut-oil",
+      "text": "A generous drizzle (2-3 Tbsp) peanut oil",
+      "quantity": "2 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a generous drizzle of peanut oil or about 2 to 3 tablespoons",
+      "amount_note": "Range in the video (2-3 Tbsp); we use the midpoint, 2 1/2 Tbsp.",
+      "t": 470.8
+    },
+    {
+      "group": "Stir-fry",
+      "ingredient": "dried-chili",
+      "text": "5-6 dried chiles de árbol",
+      "quantity": "5 1/2",
+      "unit": "pepper",
+      "basis": "stated",
+      "evidence": "5 to six dried chilies",
+      "amount_note": "Range 5-6 in the video and the card; we use the midpoint, 5 1/2.",
+      "t": 475.24
+    },
+    {
+      "group": "Stir-fry",
+      "ingredient": "green-onion",
+      "text": "75 g scallions (1 1/2 bunches), whites thinly sliced, greens cut in 2-inch lengths",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g or one and 1 half bunches of scallions",
+      "preparation": "whites thinly sliced; greens in 2-inch pieces, kept separate",
+      "t": 186.28
+    },
+    {
+      "group": "Stir-fry",
+      "ingredient": "ginger",
+      "text": "15 g ginger, grated (from a 3-inch knob)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of ginger",
+      "preparation": "microplaned, unpeeled",
+      "t": 491.199
+    },
+    {
+      "group": "Stir-fry",
+      "ingredient": "garlic",
+      "text": "25 g garlic (5-6 cloves), roughly minced",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of garlic",
+      "preparation": "smashed and roughly minced",
+      "t": 494.36
+    },
+    {
+      "group": "Stir-fry",
+      "ingredient": "peanut-oil",
+      "text": "A touch more peanut oil before the peppers",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a touch more oil goes in",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 507.52
+    },
+    {
+      "group": "Stir-fry",
+      "ingredient": "bell-pepper-red",
+      "text": "2 bell peppers (225 g), cut in 1/4-inch strips",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two bell pees",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/mongolian-beef/",
+      "preparation": "pith removed, 1/4-inch strips",
+      "amount_note": "Video: two bell peppers, no size or weight; card: 225 g bell peppers (2 medium). Color not stated in the video or card; red assumed.",
+      "t": 204.4
+    },
+    {
+      "group": "Wok sauce",
+      "ingredient": "brown-sugar",
+      "text": "60 g brown sugar",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 g of brown sugar",
+      "t": 230.959
+    },
+    {
+      "group": "Wok sauce",
+      "ingredient": "soy-sauce",
+      "text": "85 g soy sauce",
+      "quantity": 85,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "85 gr of soy sauce",
+      "t": 230.959
+    },
+    {
+      "group": "Wok sauce",
+      "ingredient": "beef-broth",
+      "text": "120 g store-bought beef stock",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "120 g of store bought beef stock",
+      "t": 233.959
+    },
+    {
+      "group": "Wok sauce",
+      "ingredient": "cornstarch",
+      "text": "5 g cornstarch",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 gr of corn starch",
+      "t": 236.319
+    }
+  ],
+  "steps": [
+    {
+      "t": 34,
+      "text": "Cut the flank into three long pieces with the grain, then slice each against the grain about 1/4 inch thick."
+    },
+    {
+      "t": 52,
+      "text": "Toss the beef with the soy sauce, sesame oil, Shaoxing wine, baking soda, 10 g cornstarch and MSG, and marinate 15 minutes."
+    },
+    {
+      "t": 154,
+      "text": "Meanwhile grate the ginger, roughly mince the garlic, slice the scallion whites and cut the greens into 2-inch lengths (keep them apart), cut the bell peppers into 1/4-inch strips, and stir the brown sugar, soy sauce, beef stock and 5 g cornstarch together."
+    },
+    {
+      "t": 425,
+      "text": "Heat a little oil in a nonstick pan over medium-high heat and sear the marinated beef 3-4 minutes, until cooked through and browned. Move it to a plate."
+    },
+    {
+      "t": 591,
+      "text": "Over lower heat (to protect the nonstick), bloom the dried chiles in 2-3 Tbsp peanut oil, then fry the scallion whites, ginger and garlic about a minute."
+    },
+    {
+      "t": 597,
+      "text": "Add the bell peppers and sauté 60-90 seconds, then pour in the sauce and cook about 90 seconds until slightly thickened."
+    },
+    {
+      "t": 604,
+      "text": "Fold the beef back in to coat, add the scallion greens, and serve right away."
+    }
+  ]
+}

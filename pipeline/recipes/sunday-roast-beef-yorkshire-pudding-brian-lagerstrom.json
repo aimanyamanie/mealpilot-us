@@ -1,0 +1,271 @@
+{
+  "slug": "sunday-roast-beef-yorkshire-pudding-brian-lagerstrom",
+  "market": "US",
+  "title": "Sunday Roast Beef with Yorkshire Puddings and Gravy",
+  "summary": "A mustard-marinated sirloin tip roast seared at 500 F, then slow-roasted to rosy medium-rare, served with tall muffin-tin Yorkshire puddings and a beef gravy finished with the pan drippings.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/mYCV6rwqHkI.json"
+  },
+  "cuisine": "British",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 200,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Roast Beef & Yorkshire Pudding Recipe' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/sunday-roast/ (card 'Homemade Roast Beef': serves 6; prep 30 min, cook 3 hr 20 min). The video gives no servings; we use the card's 6. Not in the times: marinating at least 1 hour, preferably overnight; resting the batter in the fridge; resting the roast 30 minutes. Video amounts win over the card: 5 lb roast (card 2 1/2 kg, about 5.5 lb) and 6 large eggs (card 300 g). Rump roast is his substitute for sirloin tip. The mustard-oil-salt-pepper paste stays on the meat and counts in full (house rule 3). Extra salt: a strong three-finger pinch on each of four sides, our estimate 6 g in total. The olive oil drizzled on before searing has no amount; our estimate 15 g. The cup of water under the roast catches the drippings, which are deglazed with a little more water (not listed) and strained into the gravy, so the gravy counts in full. Yorkshire puddings: he bakes one 12-cup muffin tin filled halfway; the card says the batter makes 24, so the recipe as written (all the batter, about 4 puddings per serving) is counted. Pan spray (or beef fat) for the tin is not counted (no amount). Served with steamed Brussels sprouts and smashed potatoes, which have no recipe or amounts and are not included. Target: pull at 122 F for medium-rare; roast 90-120 minutes at 275 F after a 15-20 minute sear at 500 F. Sirloin tip is a new slug (beef-sirloin-tip).",
+  "ingredients": [
+    {
+      "group": "Roast and marinade",
+      "ingredient": "beef-sirloin-tip",
+      "text": "5 lb sirloin tip roast (or rump roast), tied every 2 inches",
+      "quantity": 5,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "a 5 lb ro ro of beef specifically a sirloin tip roast",
+      "preparation": "tied with butcher's twine every 2 inches",
+      "amount_note": "Video: 5 lb; card: 2 1/2 kg. The transcript wins. Boneless.",
+      "t": 28.679
+    },
+    {
+      "group": "Roast and marinade",
+      "ingredient": "olive-oil",
+      "text": "50 g olive oil",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of olive oil",
+      "t": 135.08
+    },
+    {
+      "group": "Roast and marinade",
+      "ingredient": "dijon-mustard",
+      "text": "50 g Dijon mustard (Grey Poupon)",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of deon mustard",
+      "t": 137.2
+    },
+    {
+      "group": "Roast and marinade",
+      "ingredient": "black-pepper",
+      "text": "5 g cracked black pepper",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of cracked black pepper",
+      "t": 142.44
+    },
+    {
+      "group": "Roast and marinade",
+      "ingredient": "kosher-salt",
+      "text": "20 g kosher salt",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of salt",
+      "t": 144.72
+    },
+    {
+      "group": "Roast and marinade",
+      "ingredient": "kosher-salt",
+      "text": "A strong three-finger pinch of salt on each of the four sides",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "give each of the four sides a strong three-finger pinch",
+      "amount_note": "No amount in the video or on the card ('additional salt'). Our estimate: 1.5 g per strong three-finger pinch x 4 sides = 6 g (house rule 4).",
+      "amount_source": "our_estimate",
+      "t": 179.56
+    },
+    {
+      "group": "Roast and marinade",
+      "ingredient": "olive-oil",
+      "text": "A long drizzle of olive oil before searing",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a long ziggy of olive oil",
+      "amount_note": "No amount in the video or on the card ('drizzle with olive oil'). 15 g is our estimate; in his meal prep video he calls a long squiggle/ziggy of olive oil 15-20 g.",
+      "amount_source": "our_estimate",
+      "t": 214.519
+    },
+    {
+      "group": "Roast and marinade",
+      "ingredient": "water",
+      "text": "About 1 cup water, poured under the roast",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about a cups worth of water",
+      "t": 259.6
+    },
+    {
+      "group": "Yorkshire puddings",
+      "ingredient": "egg",
+      "text": "6 large eggs",
+      "quantity": 6,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "six large eggs",
+      "amount_note": "Video: six large eggs; card: 300 g eggs.",
+      "t": 291.4
+    },
+    {
+      "group": "Yorkshire puddings",
+      "ingredient": "kosher-salt",
+      "text": "9 g kosher salt",
+      "quantity": 9,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "9 g of salt",
+      "t": 293.68
+    },
+    {
+      "group": "Yorkshire puddings",
+      "ingredient": "milk-whole",
+      "text": "375 g whole milk",
+      "quantity": 375,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "375 g of whole milk",
+      "t": 293.68
+    },
+    {
+      "group": "Yorkshire puddings",
+      "ingredient": "flour-all-purpose",
+      "text": "240 g all-purpose flour",
+      "quantity": 240,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "240 g of allpurpose flour",
+      "t": 315.52
+    },
+    {
+      "group": "Yorkshire puddings",
+      "ingredient": "canola-oil",
+      "text": "Pan spray (or beef fat), for the muffin pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a liberal dose of pan spray",
+      "excluded_reason": "pan spray for the muffin tin, amount not stated",
+      "in_nutrition": false,
+      "t": 498.96
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "butter-unsalted",
+      "text": "50 g unsalted butter",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of butter",
+      "t": 413.72
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "flour-all-purpose",
+      "text": "25 g all-purpose flour",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of allpurpose flour",
+      "t": 416.0
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "beef-broth",
+      "text": "450 g store-bought beef stock",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 g of store-bought beef stock",
+      "t": 429.599
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "worcestershire-sauce",
+      "text": "10 g Worcestershire sauce",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 gs of worch",
+      "t": 434.28
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "beef-base-paste",
+      "text": "30 g Better Than Bouillon beef base",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of better than buan beef based",
+      "t": 436.599
+    }
+  ],
+  "steps": [
+    {
+      "t": 60,
+      "text": "Tie the roast with butcher's twine: start with a double-looped butcher's knot, then make a tight loop every 2 inches, run the string back under the roast, and tie it off. (Or ask your butcher.)"
+    },
+    {
+      "t": 133,
+      "text": "Stir together the olive oil, Dijon, cracked pepper and salt, and spread the paste all over the beef. Add a strong pinch of salt to each of the four sides."
+    },
+    {
+      "t": 194,
+      "text": "Refrigerate uncovered at least 1 hour, preferably overnight."
+    },
+    {
+      "t": 207,
+      "text": "Heat the oven to 500 F. Drizzle the roast with olive oil, rub it over, and sear in the oven 15-20 minutes (or sear it on the stovetop if your oven doesn't get that hot)."
+    },
+    {
+      "t": 252,
+      "text": "Lower the oven to 275 F with the door open to cool it quickly. Pour about a cup of water into the pan, insert a probe thermometer, and roast 90-120 minutes until the center reads 122 F."
+    },
+    {
+      "t": 289,
+      "text": "Yorkshire batter: whisk the eggs, salt and milk, then whisk in the flour about a minute until smooth. Refrigerate until 30 minutes before baking."
+    },
+    {
+      "t": 407,
+      "text": "Gravy: melt the butter in a 2-quart saucepan over medium heat, whisk in the flour and cook 1 minute. Whisk in the beef stock, then the Worcestershire and beef base; simmer about 10 minutes over medium-low until thickened. Cover and set aside."
+    },
+    {
+      "t": 465,
+      "text": "Take out the roast at 122 F, tent with foil, and rest about 30 minutes."
+    },
+    {
+      "t": 484,
+      "text": "Heat a 12-cup muffin tin in the oven at 500 F for about 5 minutes, spray it well, fill each cup halfway with batter, and turn the oven down to 425 F."
+    },
+    {
+      "t": 552,
+      "text": "Bake 20-22 minutes, then pierce each pudding with a paring knife so it doesn't collapse; bake until fully puffed and deep golden. Repeat with the remaining batter."
+    },
+    {
+      "t": 591,
+      "text": "Deglaze the roasting pan with a splash of water, strain the drippings into the hot gravy and stir."
+    },
+    {
+      "t": 612,
+      "text": "Slice the beef thinly and serve on warm plates with the Yorkshire puddings, gravy (some inside each pudding), steamed Brussels sprouts and smashed potatoes."
+    }
+  ]
+}

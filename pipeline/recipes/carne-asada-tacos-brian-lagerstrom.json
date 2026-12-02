@@ -1,0 +1,417 @@
+{
+  "slug": "carne-asada-tacos-brian-lagerstrom",
+  "market": "US",
+  "title": "Carne Asada Tacos with Pico de Gallo and Fresh Flour Tortillas",
+  "summary": "Jaccarded skirt steak dry-brined and marinated overnight in a blended chipotle, citrus and spice paste, grilled hard and diced, then served in homemade butter flour tortillas with mashed avocado and a curated, drained pico de gallo.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/8s_ZHiNfAzc.json"
+  },
+  "cuisine": "Mexican",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": 45,
+  "cook_minutes": 25,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Steak Tacos You'll Ever Make' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/carne-asada/ (titled Carne Asada Tacos; embeds this video; yield 12 tacos; prep 165 min, cook 25 min). Servings: the card's 12 tacos, so one serving is one taco (he tops each with 3-4 oz of steak; about 3 tacos makes a meal). Times: the card's 165 min of prep includes the 15 min dry brine, the 20 min pico rest and other waiting; prep_minutes is our estimate of hands-on time, 45 min (marinade, pico, tortilla dough, rolling), and cook is the card's 25 min (grill plus tortillas). The marinade needs at least 4 hours, ideally overnight (house rule 13). The tortillas and pico are made for these tacos and fully used, so they are part of this recipe rather than separate components. Amounts are stated in grams in the video and match the card, except: the steak (video 2 lb; card 907 g), the bouillon (video 5-7 g; card 6 g, used), the pico onion (video 'one medium large onion'; card 150 g, used) and the pico cilantro (video 'a bunch'; card 15 g, used). Estimates: steak salt 8 g ('a few big grips'; card 'as needed'), the lime squirt (5 g) and pinch of salt (0.5 g) for the avocado (house rule 4). Marinade judgment: it is blended to a smooth paste and he says it soaks in, sticks to the meat and cooks into a lacquer, so it counts in full as a thick marinade (house rule 3); some is left in the bag or drips on the grill, so this overstates slightly (notably the 75 g oil). Mexican bouillon (Knorr-style chicken-and-tomato powder) uses the dry chicken bouillon record as a proxy. Skirt steak is a new slug (raw, separable lean and fat). Pico: the tomato water he strains off first is not counted (the 300 g is diced flesh); he drains the finished pico lightly before serving, which we do not subtract. Not counted: the grill-grate spray or oil and the dusting flour (no amounts). Lead change: servings set to 4 (3 tacos each) instead of the card's 12-taco yield, so a serving is a meal; all amounts unchanged.",
+  "ingredients": [
+    {
+      "group": "Steak",
+      "ingredient": "beef-skirt-steak",
+      "text": "2 lb skirt steak, jaccarded and cut into 8 pieces of 6-8 oz",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "i'll grab 2 lbs of skirt steak",
+      "preparation": "jaccarded 10-12 times, cut into 6-8 oz pieces",
+      "amount_note": "Card: 907 g skirt steak. He says flank steak is the next-best option.",
+      "t": 26.72
+    },
+    {
+      "group": "Steak",
+      "ingredient": "kosher-salt",
+      "text": "A few big grips of kosher salt, for dry-brining the steak",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a few big grips of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video; the card says kosher salt 'as needed'. 8 g (just under 1% of the 907 g steak, both sides seasoned liberally) is our estimate (house rule 4).",
+      "t": 101.92
+    },
+    {
+      "group": "Steak",
+      "ingredient": "canola-oil",
+      "text": "Pan spray or oil for the grill grates",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "the grill with pan spray",
+      "in_nutrition": false,
+      "excluded_reason": "oil for the grill grates; amount not stated",
+      "t": 626.32
+    },
+    {
+      "group": "Carne asada marinade",
+      "ingredient": "canola-oil",
+      "text": "75 g neutral oil",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "combine 75 g of oil",
+      "amount_note": "Card: neutral oil.",
+      "t": 130.879
+    },
+    {
+      "group": "Carne asada marinade",
+      "ingredient": "soy-sauce",
+      "text": "15 g soy sauce",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of soy sauce",
+      "t": 133.44
+    },
+    {
+      "group": "Carne asada marinade",
+      "ingredient": "chipotle-in-adobo",
+      "text": "2 chipotle chiles in adobo (about 25 g)",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two chipotle chilies in adobo, or 25 g worth",
+      "t": 133.44
+    },
+    {
+      "group": "Carne asada marinade",
+      "ingredient": "garlic",
+      "text": "25 g garlic (4-5 cloves)",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of garlic",
+      "t": 135.76
+    },
+    {
+      "group": "Carne asada marinade",
+      "ingredient": "oregano-dried",
+      "text": "5 g dried oregano",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of oregano",
+      "amount_note": "Card: dried oregano.",
+      "t": 138.72
+    },
+    {
+      "group": "Carne asada marinade",
+      "ingredient": "coriander",
+      "text": "5 g ground coriander",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of coriander",
+      "amount_note": "Card: ground coriander.",
+      "t": 138.72
+    },
+    {
+      "group": "Carne asada marinade",
+      "ingredient": "paprika",
+      "text": "15 g smoked paprika",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of smoked paprika",
+      "t": 138.72
+    },
+    {
+      "group": "Carne asada marinade",
+      "ingredient": "cumin",
+      "text": "5 g ground cumin",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of cumin",
+      "amount_note": "Card: ground cumin.",
+      "t": 141.28
+    },
+    {
+      "group": "Carne asada marinade",
+      "ingredient": "chicken-bouillon",
+      "text": "5-7 g Mexican bouillon powder (chicken and tomato)",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 to 7 g of mexican bullion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/carne-asada/",
+      "amount_note": "Video: 5-7 g; card: 6 g Mexican bouillon powder, which we use. He describes it as chicken-and-tomato bouillon; the dry chicken bouillon record is the proxy (no USDA tomato-chicken bouillon).",
+      "t": 143.36
+    },
+    {
+      "group": "Carne asada marinade",
+      "ingredient": "black-pepper",
+      "text": "10 g ground black pepper",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams of ground black pepper",
+      "qualifier": "ground",
+      "t": 178.48
+    },
+    {
+      "group": "Carne asada marinade",
+      "ingredient": "cilantro",
+      "text": "25 g fresh cilantro",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 gram of fresh cilantro",
+      "t": 180.16
+    },
+    {
+      "group": "Carne asada marinade",
+      "ingredient": "lime-juice",
+      "text": "60 g fresh lime juice (about 3 lime halves)",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 gram of lime juice",
+      "t": 182.64
+    },
+    {
+      "group": "Carne asada marinade",
+      "ingredient": "orange-juice",
+      "text": "150 g fresh orange juice (about 2 oranges)",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of orange juice",
+      "t": 188.08
+    },
+    {
+      "group": "Pico de gallo",
+      "ingredient": "tomato",
+      "text": "300 g ripe tomato flesh, diced (pith and jelly removed) and drained",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "i need 300 g of perfectly diced tomatoes",
+      "preparation": "small dice, pith and gel removed, drained in a strainer",
+      "t": 338.32
+    },
+    {
+      "group": "Pico de gallo",
+      "ingredient": "onion",
+      "text": "1 medium-large white onion, small-diced and rinsed (150 g)",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one medium large onion",
+      "preparation": "small dice, rinsed in cold water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/carne-asada/",
+      "amount_note": "Video: one medium-large onion, no weight; card: 150 g white onion, small-diced and rinsed.",
+      "t": 377.52
+    },
+    {
+      "group": "Pico de gallo",
+      "ingredient": "jalapeno",
+      "text": "30 g jalapeno, finely diced",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of diced jalapeno",
+      "preparation": "small dice",
+      "amount_note": "He says poblano (milder) or serrano (hotter) also work.",
+      "t": 409.12
+    },
+    {
+      "group": "Pico de gallo",
+      "ingredient": "cilantro",
+      "text": "A bunch of cilantro, finely chopped (15 g)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "grab a bunch of cilantro",
+      "preparation": "finely chopped",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/carne-asada/",
+      "amount_note": "Video: 'a bunch of cilantro', no weight; card: 15 g cilantro, finely chopped.",
+      "t": 411.52
+    },
+    {
+      "group": "Pico de gallo",
+      "ingredient": "lime-juice",
+      "text": "About 30 g fresh lime juice",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 30 g of lime juice",
+      "t": 422.4
+    },
+    {
+      "group": "Pico de gallo",
+      "ingredient": "kosher-salt",
+      "text": "8 g kosher salt",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 g of salt",
+      "amount_note": "Card: kosher salt.",
+      "t": 426.8
+    },
+    {
+      "group": "Flour tortillas (12)",
+      "ingredient": "flour-all-purpose",
+      "text": "300 g all-purpose flour",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 gram of all-purpose flour",
+      "t": 461.84
+    },
+    {
+      "group": "Flour tortillas (12)",
+      "ingredient": "kosher-salt",
+      "text": "6 g kosher salt",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "6 g of salt",
+      "amount_note": "Card: kosher salt.",
+      "t": 461.84
+    },
+    {
+      "group": "Flour tortillas (12)",
+      "ingredient": "butter-unsalted",
+      "text": "50 g cold unsalted butter, cubed",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of cold cubed butter",
+      "amount_note": "Card: cold unsalted butter.",
+      "t": 464.319
+    },
+    {
+      "group": "Flour tortillas (12)",
+      "ingredient": "water",
+      "text": "170 g cold water",
+      "quantity": 170,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "170 g of cold water",
+      "t": 474.639
+    },
+    {
+      "group": "Flour tortillas (12)",
+      "ingredient": "flour-all-purpose",
+      "text": "A little flour, for rolling",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "hit it with a little bit",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 567.12
+    },
+    {
+      "group": "To serve",
+      "ingredient": "avocado",
+      "text": "1 ripe avocado, mashed",
+      "quantity": 1,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "just a ripe avocado",
+      "t": 753.36
+    },
+    {
+      "group": "To serve",
+      "ingredient": "lime-juice",
+      "text": "A squirt of lime juice, for the avocado",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a squirt of lime and a pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount. 5 g (about 1 tsp) is our estimate of a squirt.",
+      "t": 755.12
+    },
+    {
+      "group": "To serve",
+      "ingredient": "kosher-salt",
+      "text": "A pinch of salt, for the avocado",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a squirt of lime and a pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount. 0.5 g is our estimate of a pinch (house rule 4).",
+      "t": 755.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 50,
+      "text": "Jaccard the skirt steaks 10-12 times (or poke 30-40 times with a fork), then cut each into four pieces of about 6-8 oz."
+    },
+    {
+      "t": 101,
+      "text": "Season both sides of each piece liberally with salt and set aside to dry-brine."
+    },
+    {
+      "t": 128,
+      "text": "Blend the oil, soy sauce, chipotles, garlic, oregano, coriander, smoked paprika, cumin, bouillon, black pepper, cilantro, lime juice and orange juice on high about 30 seconds into a smooth paste (or grate the garlic, finely chop the cilantro and stir it all together by hand)."
+    },
+    {
+      "t": 229,
+      "text": "Put the steaks in a freezer bag with all the marinade, massage to coat, and refrigerate overnight (same-day also works)."
+    },
+    {
+      "t": 333,
+      "text": "For the pico, dice the firm tomato flesh into small cubes, leaving out the pith and jelly, and drain off the excess tomato water in a strainer."
+    },
+    {
+      "t": 377,
+      "text": "Small-dice the onion and rinse it under cold water; finely dice the jalapeno and finely chop the cilantro. Mix with the tomatoes, lime juice and salt and let sit 20 minutes."
+    },
+    {
+      "t": 459,
+      "text": "For the tortillas, pulse the flour, salt and cold cubed butter in a food chopper about 30 seconds, then stream in the cold water with the machine running until a dough forms (or rub grated butter in by hand and stir in the water)."
+    },
+    {
+      "t": 521,
+      "text": "Knead the dough on a board about 2 minutes until it holds together when tugged. Divide into 12 pieces of 40 g and roll into balls."
+    },
+    {
+      "t": 556,
+      "text": "Roll each ball into a 7-inch round, flipping and dusting lightly with flour. Cook in a nonstick pan over medium heat about 90 seconds, until puffy, flip for 30 seconds, and keep warm in a tortilla warmer."
+    },
+    {
+      "t": 623,
+      "text": "Oil the grill grates heavily. Grill the steaks over high heat 3-4 minutes, until the marinade turns to a lacquer, flip and grill about 3 minutes more, to about medium or a little past."
+    },
+    {
+      "t": 709,
+      "text": "Rest the steaks 5-10 minutes, slice against the grain and dice into 1/2-inch cubes."
+    },
+    {
+      "t": 742,
+      "text": "Mash the avocado with a squirt of lime and a pinch of salt. Warm the tortillas, spread each with avocado, add 3-4 oz of steak and a spoonful of drained pico."
+    }
+  ]
+}

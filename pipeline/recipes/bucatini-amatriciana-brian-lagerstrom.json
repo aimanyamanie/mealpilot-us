@@ -1,0 +1,258 @@
+{
+  "slug": "bucatini-amatriciana-brian-lagerstrom",
+  "market": "US",
+  "title": "Bucatini all'Amatriciana with Calabrian Chili",
+  "summary": "Bucatini in a deep tomato sauce of sweated red onion, garlic and Calabrian chili, fried tomato paste and white wine, simmered with crushed tomatoes and finished with pecorino and gently rendered guanciale.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/U4NZllj854o.json"
+  },
+  "cuisine": "Italian",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 35,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Restaurant Quality Pasta Sauces in 15 Minutes' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This file is the second of the five pasta dishes in the video (amatriciana with bucatini); the others are separate files from the same transcript. Written recipe: https://brianlagerstrom.com/recipes/bucatini-amatriciana/ (serves 4; prep 25 min, cook 35 min; prep includes 15 minutes in the freezer to firm the guanciale). Amounts are stated in grams in the video and match the card, except: crushed tomatoes (video: 'one pureed can'; card 794 g, a 28 oz can, used), sugar (video 3-5 g; card 4 g, used) and pecorino (video 40-50 g; card 40 g, used). Guanciale: the rendered pork is set aside and, in the video and on the card, only used as a topping when serving; we count all 225 g as eaten. The card also removes its rendered fat with it; the guanciale slug is a raw fresh-jowl proxy, so fat may be overstated and curing salt understated. He says pancetta or bacon are fine subs. Salt amounts are not given: a strong three-finger pinch with the onions (1 g), one more pinch with the tomatoes (0.5 g) and a tiny pinch at the end (0.25 g) are our estimates (house rule 4). The splashes of water used to render and deglaze are not listed (no amounts, no nutrients). Pasta water salt is not counted (house rule 4). White wine (100 g) is cooking alcohol reduced until dry and is counted (house rule 17). Calabrian chilies use the calabrian-chili slug (chilies in oil). Not counted: the extra pecorino he adds after tasting and the 'hefty dose' on top (no amounts).",
+  "ingredients": [
+    {
+      "group": "Pork",
+      "ingredient": "guanciale",
+      "text": "225 g (1/2 lb) guanciale, small diced",
+      "quantity": 225,
+      "unit": "g",
+      "preparation": "frozen 15 minutes, then cut into a small dice",
+      "basis": "stated",
+      "evidence": "a half pound or 225 g",
+      "t": 327.52
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "60 g olive oil",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 grams of olive oil",
+      "t": 383.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "onion-red",
+      "text": "200 g red onion, small to medium dice",
+      "quantity": 200,
+      "unit": "g",
+      "preparation": "small to medium dice",
+      "basis": "stated",
+      "evidence": "200 gram of small to medium diced red onion",
+      "t": 385.28
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "20 g garlic, minced",
+      "quantity": 20,
+      "unit": "g",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "20 grams of minced garlic",
+      "t": 387.52
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "A strong three-finger pinch of salt",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong three-finger pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; 1 g is our estimate (house rule 4).",
+      "t": 389.52
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "calabrian-chili",
+      "text": "20 g Calabrian chilies, finely chopped",
+      "quantity": 20,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "20 g of finely chopped calabrian chilies",
+      "t": 408.56
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomato-paste",
+      "text": "25 g tomato paste",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of tomato paste",
+      "t": 428.72
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "white-wine",
+      "text": "100 g dry white wine",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 gram of dry white wine",
+      "t": 448.319
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomatoes-crushed",
+      "text": "1 can (794 g / 28 oz) crushed tomatoes, pureed",
+      "quantity": 794,
+      "unit": "g",
+      "preparation": "pureed",
+      "basis": "stated",
+      "evidence": "one pureed can of nice tasting crushed tomatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/bucatini-amatriciana/",
+      "amount_note": "Video: 'one pureed can'; card line: 794 g crushed tomatoes.",
+      "t": 464.8
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "oregano-dried",
+      "text": "1 g dried oregano",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 grams of oregano",
+      "t": 469.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sugar",
+      "text": "4 g sugar (3-5 g)",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 to 5 grams of sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/bucatini-amatriciana/",
+      "amount_note": "Video: 3-5 g; card line: 4 g sugar, which we use.",
+      "t": 471.84
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "One more pinch of salt, for the tomatoes",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "more pinch of salt to season the",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('one more pinch'); 0.5 g is our estimate (house rule 4).",
+      "t": 473.919
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "1 lb dried bucatini",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one lb of ... pasta into my pot",
+      "t": 479.759
+    },
+    {
+      "group": "To finish",
+      "ingredient": "pecorino-romano",
+      "text": "40 g grated pecorino (40-50 g)",
+      "quantity": 40,
+      "unit": "g",
+      "preparation": "grated",
+      "basis": "stated",
+      "evidence": "40 to 50 grams of grated pecorino cheese",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/bucatini-amatriciana/",
+      "amount_note": "Video: 40-50 g; card line: 40 g grated pecorino, which we use.",
+      "t": 502.96
+    },
+    {
+      "group": "To finish",
+      "ingredient": "kosher-salt",
+      "text": "A tiny pinch more salt, to finish",
+      "quantity": 0.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a tiny ... pinch more salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a tiny pinch'); 0.25 g is our estimate (house rule 4).",
+      "t": 517.599
+    },
+    {
+      "group": "To finish",
+      "ingredient": "pecorino-romano",
+      "text": "More pecorino, to taste and for serving",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a hefty dose of grated pecorino cheese",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 525.2
+    }
+  ],
+  "steps": [
+    {
+      "t": 287,
+      "text": "Freeze the guanciale about 15 minutes to firm it, then slice into 1/2-inch discs, cut into strips and then a small, even dice."
+    },
+    {
+      "t": 337,
+      "text": "Put the guanciale in a heavy pot over medium heat with a big splash of water and render gently about 10 minutes, stirring every couple of minutes, until fully rendered and only lightly browned. Deglaze with a splash of water and set the pork aside."
+    },
+    {
+      "t": 381,
+      "text": "In the same pot over medium heat, add the olive oil, red onion, garlic, a strong pinch of salt and a little water, scrape up the pork bits, and sweat over medium-low 5-10 minutes until soft."
+    },
+    {
+      "t": 408,
+      "text": "Stir in the Calabrian chilies and fry briefly, then add the tomato paste and fry about 2 minutes until rusty."
+    },
+    {
+      "t": 448,
+      "text": "Deglaze with the white wine and reduce until the pan is nearly dry."
+    },
+    {
+      "t": 463,
+      "text": "Add the pureed crushed tomatoes, oregano, sugar and a pinch of salt and simmer gently 7-10 minutes."
+    },
+    {
+      "t": 479,
+      "text": "Meanwhile cook the bucatini in salted water, reserving some pasta water before draining."
+    },
+    {
+      "t": 497,
+      "text": "Add the drained bucatini to the sauce with a splash of pasta water and the pecorino, and fold until the cheese melts and the sauce coats the pasta."
+    },
+    {
+      "t": 511,
+      "text": "Taste and adjust with a little more pecorino and salt."
+    },
+    {
+      "t": 519,
+      "text": "Twirl into bowls and top with some of the rendered guanciale, a little extra sauce and plenty of grated pecorino."
+    }
+  ]
+}

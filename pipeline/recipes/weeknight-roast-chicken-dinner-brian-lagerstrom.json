@@ -1,0 +1,292 @@
+{
+  "slug": "weeknight-roast-chicken-dinner-brian-lagerstrom",
+  "market": "US",
+  "title": "Two-Tray Roast Chicken Legs with Vegetables and Quick Jus",
+  "summary": "Chicken leg quarters rubbed with a salt, sugar and poultry-seasoning dust, slow-roasted at 300F and then crisped at 450F beside a tray of onion, carrot, russet potato and fennel, served with a quick roux jus built on the pan drippings.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/P5l5MlAr57M.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 100,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Weeknight Roast Chicken Dinner You'll ACTUALLY Make' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/weeknight-roast-chicken-dinner/ (serves 4; prep 25 min, cook 1 h 40 min). Four leg quarters, one per serving. Chicken: the video says four leg quarters (backbone near the thigh already removed, or cut off yourself); the card gives 1,200 g (the description: 4 leg quarters, about 1.2 kg / 2 1/2 lb). Entered as bought, bone-in, with the chicken-leg-quarter slug (house rule 12); the lead converts to edible weight. The chicken dust (20 g salt, 5 g sugar, 3 g each garlic powder, onion powder, poultry seasoning) is all used on the four legs, as he says, and counted in full. Olive oil brushed on the skin before the hot roast: 'a little ziggy' in the video, about 1 Tbsp on the card. Vegetables: the video gives only the fennel (300 g), oil ('at least four tablespoons') and salt ('about 10 g'); onions ('two onions'), carrots and russet potatoes have no weight in the video, so the card's 300 g, 300 g and 450 g are used. The oil sprayed or brushed on the hot sheet tray has no amount and is not counted. Jus: he calls it optional but makes it in the video and spoons it over the plate, so it is counted (house rules 1 and 11). He says it is twice what this meal needs (the rest freezes), so each jus line counts 50% (house rule 10); text keeps the full batch. Chicken base: '5 to 10 g' (card 5-10 g); we use 7.5 g, of which 50% = 3.75 g. Deglazing liquid: 'about 1/2 cup of water or stock' (water, the first option). The pan drippings he scrapes into the jus come from the chicken and are not listed separately. Times: 75 minutes at 300F, then 20-25 minutes at 450F, then up to about 10 minutes under the broiler for the vegetables.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-leg-quarter",
+      "text": "4 chicken leg quarters (about 1,200 g / 2 1/2 lb), backbone removed",
+      "quantity": 876,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "grab four chicken leg quarters",
+      "preparation": "backbone near the thigh joint removed",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/weeknight-roast-chicken-dinner/",
+      "amount_note": "As bought, bone-in. Video: four chicken leg quarters; card: 1,200 g chicken leg quarters (about 4-6 pieces); description: 4 leg quarters, about 1.2 kg / 2 1/2 lb. As bought: 1200 g = 1200 g. Counted 876 g after 27% bone, USDA SR28 refuse for NDB 05075 (leg, meat and skin, raw).",
+      "t": 27.199
+    },
+    {
+      "group": "Chicken dust",
+      "ingredient": "kosher-salt",
+      "text": "20 g salt",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of salt",
+      "t": 74.32
+    },
+    {
+      "group": "Chicken dust",
+      "ingredient": "sugar",
+      "text": "5 g sugar",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of sugar",
+      "t": 76.32
+    },
+    {
+      "group": "Chicken dust",
+      "ingredient": "garlic-powder",
+      "text": "3 g garlic powder",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g garlic powder",
+      "t": 76.32
+    },
+    {
+      "group": "Chicken dust",
+      "ingredient": "onion-powder",
+      "text": "3 g onion powder",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g onion powder",
+      "t": 76.32
+    },
+    {
+      "group": "Chicken dust",
+      "ingredient": "poultry-seasoning",
+      "text": "3 g poultry seasoning",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of poultry seasoning",
+      "t": 78.72
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "olive-oil",
+      "text": "About 1 Tbsp olive oil, brushed on the skin before the hot roast",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a little ziggy of olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/weeknight-roast-chicken-dinner/",
+      "amount_note": "Video: 'a little ziggy of olive oil'; card step: brush or drizzle the skin with about 1 tbsp olive oil.",
+      "t": 266.96
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "onion",
+      "text": "2 onions (about 300 g), rustic medium chop",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "start with two onions",
+      "preparation": "medium chop, a little smaller than the rest",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/weeknight-roast-chicken-dinner/",
+      "amount_note": "Video: two onions; card: 300 g onions, medium dice (description: 300 g, 2 medium).",
+      "t": 145.92
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "carrot",
+      "text": "300 g thick carrots, cut into 1 1/4-inch obliques",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "take the chunkiest carrots",
+      "preparation": "1 1/4 in oblique cut",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/weeknight-roast-chicken-dinner/",
+      "amount_note": "Video: no amount; card: 300 g carrots, cut into 1 1/4 in obliques.",
+      "t": 162.8
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "potato-russet",
+      "text": "450 g russet potatoes, large dice",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "i prefer rusts over yukons",
+      "preparation": "large dice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/weeknight-roast-chicken-dinner/",
+      "amount_note": "Video: no amount; card: 450 g russet potatoes, large dice (3 medium).",
+      "t": 181.44
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "fennel-bulb",
+      "text": "300 g fennel, medium dice",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of fennel",
+      "preparation": "medium dice",
+      "t": 214.64
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "olive-oil",
+      "text": "At least 4 Tbsp olive oil",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a long squirt of olive oil ... at least four tablespoons",
+      "t": 221.36
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "kosher-salt",
+      "text": "About 10 g salt (two three-finger pinches)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "it'd be about 10 g",
+      "t": 230.879
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "olive-oil",
+      "text": "Olive oil sprayed or brushed on the hot sheet tray",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "brush it with some olive oil",
+      "excluded_reason": "amount not stated",
+      "in_nutrition": false,
+      "t": 286.16
+    },
+    {
+      "group": "Quick chicken jus (half used)",
+      "ingredient": "butter-unsalted",
+      "text": "30 g unsalted butter",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "30 g of butter",
+      "amount_source": "our_estimate",
+      "amount_note": "30 g stated (full batch). Stated share: he says the jus makes two times the amount you need and freezes the other half, so 50% is counted (house rule 10). 30 x 0.5 = 15 g.",
+      "t": 380.56
+    },
+    {
+      "group": "Quick chicken jus (half used)",
+      "ingredient": "flour-all-purpose",
+      "text": "30 g all-purpose flour",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "30 g of allpurpose flour",
+      "amount_source": "our_estimate",
+      "amount_note": "30 g stated (full batch). Stated share: he says the jus makes two times the amount you need and freezes the other half, so 50% is counted (house rule 10). 30 x 0.5 = 15 g.",
+      "t": 385.36
+    },
+    {
+      "group": "Quick chicken jus (half used)",
+      "ingredient": "chicken-broth",
+      "text": "400 g store-bought chicken stock",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "400 g of store-bought chicken stock",
+      "amount_source": "our_estimate",
+      "amount_note": "400 g stated (full batch). Stated share: he says the jus makes two times the amount you need and freezes the other half, so 50% is counted (house rule 10). 400 x 0.5 = 200 g.",
+      "t": 395.12
+    },
+    {
+      "group": "Quick chicken jus (half used)",
+      "ingredient": "chicken-base-paste",
+      "text": "5-10 g Better Than Bouillon chicken base",
+      "quantity": 3.75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 to 10 g of better than bouan chicken base",
+      "amount_source": "our_estimate",
+      "amount_note": "5-10 g stated (full batch); midpoint 7.5 g. Stated share: he says the jus makes two times the amount you need and freezes the other half, so 50% is counted (house rule 10). 7.5 x 0.5 = 3.75 g.",
+      "t": 396.96
+    },
+    {
+      "group": "Quick chicken jus (half used)",
+      "ingredient": "water",
+      "text": "About 1/2 cup water (or stock), to deglaze the chicken tray",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "a/2 cup of water or stock",
+      "amount_source": "our_estimate",
+      "amount_note": "About 1/2 cup stated (full batch). Stated share: he says the jus makes two times the amount you need and freezes the other half, so 50% is counted (house rule 10). 1/2 x 0.5 = 1/4 cup.",
+      "t": 473.68
+    }
+  ],
+  "steps": [
+    {
+      "t": 44,
+      "text": "If the leg quarters still have a piece of backbone at the thigh, cut along it, open the joint, and cut it away."
+    },
+    {
+      "t": 72,
+      "text": "Mix the salt, sugar, garlic powder, onion powder and poultry seasoning, then sprinkle it over each leg on all sides, working over a bowl, until all of it is used."
+    },
+    {
+      "t": 124,
+      "text": "Roast the legs on a sheet tray at 300F for 75 minutes, until the fat has rendered and the thigh is at least 160F. Put an empty sheet tray in the oven to heat."
+    },
+    {
+      "t": 141,
+      "text": "Meanwhile cut the onions into a medium chop, the carrots into 1 1/4-inch obliques, the potatoes into a large dice and the fennel into a medium dice, then toss them with the olive oil and about 10 g salt."
+    },
+    {
+      "t": 265,
+      "text": "Brush the chicken skin with a little olive oil and raise the oven to 450F. Oil the hot empty tray, spread the vegetables on it with every potato touching the tray, and roast both trays about 20 minutes."
+    },
+    {
+      "t": 379,
+      "text": "For the jus, melt the butter, whisk in the flour and cook 30 seconds, then whisk in the stock and chicken base and simmer about 2 minutes until slightly thickened; keep it a little under-seasoned."
+    },
+    {
+      "t": 418,
+      "text": "Take the chicken out once the thigh reads about 185F. Broil the vegetables at high, about 10 inches from the heat, 5-6 minutes, stir, then about 5 minutes more."
+    },
+    {
+      "t": 470,
+      "text": "Deglaze the chicken tray with about 1/2 cup water, warming it on the stove if it has cooled, and scrape the drippings into the jus."
+    },
+    {
+      "t": 544,
+      "text": "Bring the jus back to a simmer to thicken, then plate a leg with the vegetables and spoon jus over. Freeze the leftover half of the jus."
+    }
+  ]
+}

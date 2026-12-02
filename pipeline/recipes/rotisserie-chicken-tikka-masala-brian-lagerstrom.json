@@ -1,0 +1,263 @@
+{
+  "slug": "rotisserie-chicken-tikka-masala-brian-lagerstrom",
+  "market": "US",
+  "title": "30-Minute Rotisserie Chicken Tikka Masala",
+  "summary": "A fast, heavily spiced tikka masala: grated onion, ginger and garlic softened in ghee, curry powder, paprika, garam masala and cumin bloomed, then simmered with crushed tomatoes and cream before shredded rotisserie chicken goes in.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/blIoTNj-dN0.json"
+  },
+  "cuisine": "Indian",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '30 Minute Meals That Start with a Rotisserie Chicken' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). One of five dishes in the video, each written up as its own recipe. Written recipe: https://www.brianlagerstrom.com/recipes/rotisserie-chicken-meals (one page with all five dishes). Note: on 2026-12-01 a direct request to that address returned 'page not found', but a web fetch of it returned the recipe cards used here and the Wayback Machine lists a 2025-12-10 snapshot; the page may since have been taken down. Rotisserie chicken (ingredient chicken-rotisserie-meat) is entered as cooked, picked meat (white and dark mixed), as the video weighs it: he standardizes one bird at 650 g of picked meat ('standardized at 650 g'; a whole bird gives 600-750 g). Card: '30-Minute Rotisserie Tikka Masala (4 servings)', no prep or cook time. Times are our estimate from the video's steps: about 10 min grating; about 20 min cooking (onion 5-6 min, aromatics 2 min, spices 1 min, bring to a simmer and simmer 5 min covered, chicken 1-2 min). Amounts from the card where the video gives none: onion (video: 'one onion', grated; card: 200 g (1 c) grated onion) and crushed tomatoes (video: 'one can'; card: 800 g/28 oz can). Salt: the video adds a small pinch with the onions and later 'another pinch of salt. Maybe about 3 to four grams worth'; the card gives 6 g in total. We count 3.5 g for the second pinch (video) and the card's remainder, 2.5 g, for the first. Sugar: video '5 to seven grams', card 6 g; 6 g used. Ghee: he says olive oil or coconut oil can replace it; not counted. Ginger and garlic: 20 g each (about 7-8 garlic cloves). Cumin is ground (card). He uses Cento or Bianco crushed tomatoes. Not counted (no amounts): the basmati rice it is served on, the drizzle of thinned yogurt and the cilantro garnish (card: 'serve over basmati rice with yogurt and cilantro'). Counting the rice would need an amount we do not have; the per-serving numbers are for the curry alone.",
+  "ingredients": [
+    {
+      "group": "Masala sauce",
+      "ingredient": "onion",
+      "text": "1 onion (about 200 g), grated on the large holes of a box grater",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "grating one onion",
+      "preparation": "grated, then chopped once or twice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/rotisserie-chicken-meals",
+      "amount_note": "Video: 'one onion', grated; card tikka masala line: 200 g (1 c) grated onion.",
+      "t": 471.199
+    },
+    {
+      "group": "Masala sauce",
+      "ingredient": "ginger",
+      "text": "20 g fresh ginger, grated",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "in total, i want 20 g of ginger",
+      "preparation": "grated on a microplane",
+      "t": 494.4
+    },
+    {
+      "group": "Masala sauce",
+      "ingredient": "garlic",
+      "text": "20 g garlic (7-8 cloves), grated",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of ginger and 20 g of garlic",
+      "preparation": "grated on a microplane",
+      "t": 494.4
+    },
+    {
+      "group": "Masala sauce",
+      "ingredient": "ghee",
+      "text": "30 g ghee (a large dollop)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "ghee or about 30 g worth",
+      "t": 571.44
+    },
+    {
+      "group": "Masala sauce",
+      "ingredient": "kosher-salt",
+      "text": "A small pinch of salt, for the onions",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "add in a small pinch of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/rotisserie-chicken-meals",
+      "amount_note": "Video: 'a small pinch', no amount. Card: 6 g salt in total; the video's second pinch is 3-4 g (3.5 g used), so the first is the card's remainder: 6 - 3.5 = 2.5 g.",
+      "t": 584.72
+    },
+    {
+      "group": "Masala sauce",
+      "ingredient": "curry-powder",
+      "text": "10 g curry powder",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of curry powder",
+      "t": 616.8
+    },
+    {
+      "group": "Masala sauce",
+      "ingredient": "paprika",
+      "text": "10 g paprika",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of paprika",
+      "t": 618.88
+    },
+    {
+      "group": "Masala sauce",
+      "ingredient": "garam-masala",
+      "text": "10 g garam masala",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of garam masala",
+      "t": 618.88
+    },
+    {
+      "group": "Masala sauce",
+      "ingredient": "chili-flakes",
+      "text": "5 g chili flakes",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of chili flakes",
+      "t": 621.12
+    },
+    {
+      "group": "Masala sauce",
+      "ingredient": "cumin",
+      "text": "10 g ground cumin",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of cumin",
+      "t": 623.2
+    },
+    {
+      "group": "Masala sauce",
+      "ingredient": "tomatoes-crushed",
+      "text": "1 can (800 g / 28 oz) crushed tomatoes",
+      "quantity": 800,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one can of good tasting crushed tomatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/rotisserie-chicken-meals",
+      "amount_note": "Video: 'one can'; card tikka masala line: 800g/28oz can crushed tomatoes.",
+      "t": 634.079
+    },
+    {
+      "group": "Masala sauce",
+      "ingredient": "heavy-cream",
+      "text": "250 g heavy cream",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 g of heavy cream",
+      "t": 639.36
+    },
+    {
+      "group": "Masala sauce",
+      "ingredient": "sugar",
+      "text": "6 g sugar (5-7 g)",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 to seven grams of sugar",
+      "amount_note": "Video: 5-7 g; midpoint 6 g, the same as the card.",
+      "t": 642.16
+    },
+    {
+      "group": "Masala sauce",
+      "ingredient": "kosher-salt",
+      "text": "3-4 g salt",
+      "quantity": 3.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "another pinch of salt. maybe about 3 to four grams worth",
+      "amount_note": "Video: 3-4 g; 3.5 g used.",
+      "t": 644.0
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-rotisserie-meat",
+      "text": "650 g rotisserie chicken meat (one bird), shredded",
+      "quantity": 650,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a whole bird or 650 g of picked and shredded rotisserie chicken meat",
+      "t": 670.0
+    },
+    {
+      "group": "To serve",
+      "ingredient": "rice-long-grain-dry",
+      "text": "Steamed basmati rice",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "steamy aromatic basmati rice",
+      "in_nutrition": false,
+      "excluded_reason": "served alongside, amount not stated",
+      "t": 686.32
+    },
+    {
+      "group": "To serve",
+      "ingredient": "yogurt-whole",
+      "text": "Plain yogurt, thinned, drizzled on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "thinned out yogurt",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 690.56
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cilantro",
+      "text": "Fresh cilantro",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little fresh cilantro to bring some",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 692.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 469,
+      "text": "Grate the onion on the large holes of a box grater and chop through it once or twice. Grate the ginger and garlic on a microplane."
+    },
+    {
+      "t": 567,
+      "text": "Melt the ghee in a medium saucepan over medium heat. Add the onion (carefully, it splutters) and a small pinch of salt, and sweat for 5-6 minutes until softened."
+    },
+    {
+      "t": 598,
+      "text": "Add the ginger and garlic and cook about 2 minutes over medium heat, stirring often so the grated aromatics don't burn."
+    },
+    {
+      "t": 616,
+      "text": "Add the curry powder, paprika, garam masala, chili flakes and cumin and fry for about 1 minute, until you have a fragrant reddish-brown paste."
+    },
+    {
+      "t": 631,
+      "text": "Stir in the crushed tomatoes, cream, sugar and the rest of the salt. Bring to a simmer with the lid on (it spatters badly) and simmer 5 minutes."
+    },
+    {
+      "t": 670,
+      "text": "Stir in the shredded chicken and simmer 1-2 minutes to heat through; it should be thick but still saucy."
+    },
+    {
+      "t": 684,
+      "text": "Serve over basmati rice with a drizzle of thinned yogurt and some cilantro."
+    }
+  ]
+}

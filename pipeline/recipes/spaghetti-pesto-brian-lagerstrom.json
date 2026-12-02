@@ -1,0 +1,141 @@
+{
+  "slug": "spaghetti-pesto-brian-lagerstrom",
+  "market": "US",
+  "title": "Spaghetti with Basil-Heavy Pesto",
+  "summary": "Spaghetti tossed with a very basil-forward food-processor pesto of coarsely ground Parmesan cubes, raw pine nuts, olive oil and a large amount of fresh basil, loosened with pasta water.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/U4NZllj854o.json"
+  },
+  "cuisine": "Italian",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Restaurant Quality Pasta Sauces in 15 Minutes' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This file is the fourth of the five pasta dishes in the video (pesto with spaghetti); the others are separate files from the same transcript. Written recipe: https://brianlagerstrom.com/recipes/basil-pesto-pasta/ (serves 4; prep 10 min, cook 10 min). Every pesto amount is stated in grams in the video and matches the card (salt is kosher per the card). The whole batch of pesto goes onto the pound of spaghetti ('all of my pesto'), so it is counted in full. The pine nuts are untoasted. Basil is weighed after stemming. Not counted: the salt in the pasta water (house rule 4), the ladle of pasta water, the optional extra olive oil if the pesto is too tight (not added), and the grated Parmesan and chopped pine nuts on top (no amounts).",
+  "ingredients": [
+    {
+      "group": "Pesto",
+      "ingredient": "parmigiano-reggiano",
+      "text": "100 g Parmesan, cubed",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "cubed, pulsed to a coarse crumb",
+      "basis": "stated",
+      "evidence": "100 g of cubed parm",
+      "t": 837.68
+    },
+    {
+      "group": "Pesto",
+      "ingredient": "pine-nuts",
+      "text": "100 g raw (untoasted) pine nuts",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of untoasted pine nuts",
+      "t": 860.0
+    },
+    {
+      "group": "Pesto",
+      "ingredient": "olive-oil",
+      "text": "125 g olive oil",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 g of olive oil",
+      "t": 862.0
+    },
+    {
+      "group": "Pesto",
+      "ingredient": "basil-fresh",
+      "text": "100 g fresh basil leaves, stemmed",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "stemmed",
+      "basis": "stated",
+      "evidence": "100 g of demmed fresh basil",
+      "t": 864.8
+    },
+    {
+      "group": "Pesto",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of salt",
+      "t": 886.959
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "1 lb dried spaghetti",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one pound of ... spaghetti into a salty pot",
+      "t": 916.959
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "Grated Parmesan, for serving",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "top up with some grated Parmesan",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 955.839
+    },
+    {
+      "group": "To serve",
+      "ingredient": "pine-nuts",
+      "text": "A few chopped pine nuts, for serving",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a few chopped pine",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 957.759
+    }
+  ],
+  "steps": [
+    {
+      "t": 837,
+      "text": "Pulse the Parmesan cubes in a food processor about 30 seconds into a coarse, crumbly texture."
+    },
+    {
+      "t": 860,
+      "text": "Add the pine nuts, olive oil, basil and salt and blend 20-30 seconds, just until broken down but still saucy and bright green; do not overblend or it warms and darkens."
+    },
+    {
+      "t": 915,
+      "text": "Cook the spaghetti in salted boiling water, reserve a little pasta water, drain, and return the pasta to the pot."
+    },
+    {
+      "t": 928,
+      "text": "Add a ladle of pasta water and all of the pesto and toss briskly until the pasta is coated and the cheese just starts to melt."
+    },
+    {
+      "t": 952,
+      "text": "Twirl into bowls and top with grated Parmesan and a few chopped pine nuts."
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "slug": "peanut-butter-cookies-brian-lagerstrom",
+  "market": "US",
+  "title": "Brown Butter Miso Peanut Butter Cookies",
+  "summary": "Big, 120 g peanut butter cookies made with browned and re-chilled butter, white miso and honey, creamed with two sugars and baked low so the ridged edges crisp while the centers stay soft and chewy.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/q_fzycED-tA.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 22,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Perfect Peanut Butter Cookie Actually Exists' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://www.brianlagerstrom.com/recipes/brown-butter-miso-peanut-butter-cookies (12 cookies of 120 g; prep 30 min, cook 22 min, plus 1 hour cooling). Servings: 12 cookies, stated in the video ('12 roughly 120 g size cookies') and on the card; one cookie per serving (house rule 15). Not in the times: about 15 minutes chilling the brown butter (stirred every 5 minutes) and at least 1 hour cooling after baking. Every amount is stated in grams in the video. Brown butter: he browns 140 g of butter and scoops 115 g of the cooled, re-solidified brown butter into the bowl; browning drives off about 10-15% water and some stays in the pan. We count the 140 g of raw butter he starts with, because 115 g of water-free brown butter carries about the fat and solids of 135-140 g of butter (the card starts from 145 g for the same reason); counting 115 g of raw butter would understate it. Softened butter: 'a softened stick', which he equates with 115 g; the card says 115 g. Eggs: the video adds two large eggs; the card says 90 g (about 1 1/2 large eggs); the transcript wins (2 large, about 100 g). Salt: 12 g, unspecified type; kosher salt slug (same USDA record as table salt, weighed in grams). Butter is unspecified; unsalted butter used. Peanut butter: standard commercial creamy (Jif-style, with salt); he advises against natural peanut butter. White (shiro) miso. Not counted: the raw or demerara sugar the card sprinkles on top before baking (not in the video, no amount), and the pan spray he suggests for a 1/3-cup scoop. Gluten-free flour is his optional swap; not used.",
+  "ingredients": [
+    {
+      "group": "Brown butter",
+      "ingredient": "butter-unsalted",
+      "text": "140 g butter, browned and chilled until solid (about 115 g goes into the dough)",
+      "quantity": 140,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "140 g of butter, which is slightly more",
+      "preparation": "browned to deep chestnut, chilled 15 min, stirring every 5 min",
+      "t": 20.64
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "1 stick (115 g) softened butter",
+      "quantity": 115,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in a softened stick of butter",
+      "preparation": "softened",
+      "t": 145.599
+    },
+    {
+      "group": "Dough",
+      "ingredient": "brown-sugar",
+      "text": "185 g dark brown sugar",
+      "quantity": 185,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "185 of dark brown sugar",
+      "t": 152.56
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "185 g white sugar",
+      "quantity": 185,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "185 g of white sugar",
+      "t": 155.04
+    },
+    {
+      "group": "Dough",
+      "ingredient": "peanut-butter",
+      "text": "350 g creamy commercial peanut butter (Jif-style)",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 g of plain old gif style peanut butter",
+      "t": 186.72
+    },
+    {
+      "group": "Dough",
+      "ingredient": "miso",
+      "text": "65 g white miso",
+      "quantity": 65,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "65 g of white miso",
+      "t": 207.599
+    },
+    {
+      "group": "Dough",
+      "ingredient": "honey",
+      "text": "25 g honey",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of honey",
+      "t": 226.4
+    },
+    {
+      "group": "Dough",
+      "ingredient": "vanilla-extract",
+      "text": "20 g vanilla extract",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of vanilla extract",
+      "t": 324.88
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg",
+      "text": "2 large eggs",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two large eggs",
+      "t": 328.32
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "flour-all-purpose",
+      "text": "330 g all-purpose flour",
+      "quantity": 330,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "330 g of allpurpose flour",
+      "t": 352.88
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "kosher-salt",
+      "text": "12 g salt",
+      "quantity": 12,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "12 g of salt",
+      "t": 355.919
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "baking-soda",
+      "text": "7 g baking soda",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 g of baking soda",
+      "t": 355.919
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "baking-powder",
+      "text": "7 g baking powder",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 g of baking powder",
+      "t": 359.199
+    }
+  ],
+  "steps": [
+    {
+      "t": 18,
+      "text": "Melt the butter in a small pan over medium heat, then lower the heat and keep cooking until the milk solids turn a deep chestnut brown. Pour it into a shallow dish."
+    },
+    {
+      "t": 107,
+      "text": "Chill the brown butter about 15 minutes, stirring every 5 minutes, until it has set solid again. Weigh about 115 g of it into the mixer bowl."
+    },
+    {
+      "t": 145,
+      "text": "Add the softened butter, both sugars, the peanut butter, miso and honey."
+    },
+    {
+      "t": 237,
+      "text": "Cream with the paddle for 3-5 minutes until the mixture lightens from dark to light brown; don't overdo it. Scrape down the bowl."
+    },
+    {
+      "t": 319,
+      "text": "On low speed, add the vanilla and eggs and mix only 10-15 seconds, just until uniform."
+    },
+    {
+      "t": 350,
+      "text": "Whisk the flour, salt, baking soda and baking powder together in a separate bowl so the leaveners and salt are evenly spread."
+    },
+    {
+      "t": 400,
+      "text": "Add the dry mix and stir on the lowest speed for 15-20 seconds, stopping as soon as no dry flour remains."
+    },
+    {
+      "t": 462,
+      "text": "Portion 12 dough balls of about 120 g each with a 4 oz scoop onto parchment-lined trays, leaving about 4 inches between them; handle them as little as possible."
+    },
+    {
+      "t": 571,
+      "text": "Bake at 325°F (not convection, and without a baking steel underneath) for 20-22 minutes, until the edges and ridges are lightly browned."
+    },
+    {
+      "t": 633,
+      "text": "Let the cookies cool for at least an hour so they set before eating."
+    }
+  ]
+}

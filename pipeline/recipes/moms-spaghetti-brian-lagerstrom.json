@@ -1,0 +1,326 @@
+{
+  "slug": "moms-spaghetti-brian-lagerstrom",
+  "market": "US",
+  "title": "Mom's 30-Minute Spaghetti and Meat Sauce",
+  "summary": "A nostalgic Midwestern meat sauce of finely crumbled ground beef and Italian sausage, onion, garlic, toasted tomato paste and crushed tomatoes, boosted with beef base and finished with fresh basil, served over spaghetti with Parmesan.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/RPBqiyPbl7E.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The 30-Minute Spaghetti I Make for People I Love' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/moms-spaghetti/ ('Mom's 30 Minute Spaghetti Sauce', which embeds this video; serves 4; prep 10 min, cook 20 min). The video says about 30 minutes start to finish; we keep the card's times. Servings: 4, from the card; the video gives none. Most amounts are stated in the video and match the card. Water: he fills the empty 28 oz can about 3/4 full, 'maybe two cups, 2 and 1/2'; we use the card's 600 g (no nutrients either way). The splash of water to deglaze the tomato paste has no amount; listed, not counted. Spaghetti: 'a pound's worth' (card 450 g); we enter 1 lb. Italian sausage: the card says hot Italian pork sausage, casings removed; the slug is USDA mild pork Italian sausage. Ground beef: 80/20 (card: ground chuck 80/20). Salt (house rule 4, our estimates): 1.5 g kosher salt on the meat ('a little bit of salt'; the sausage is already salted) and 1 g with the onions ('a nice strong pinch'). The final salt adjustment is not counted: he tastes and says it 'might need a little bit more' but shows no addition and gives no amount (his '11 g' is an example of an amount he says he cannot prescribe). Salt in the pasta water is excluded (house rule 4). Olive oil tossed with the drained pasta: 'a 3 or 4 second ziggy', no amount on the card; we count 1 Tbsp (our estimate). Finishing olive oil: he calls it optional but drizzles it on and praises it, so it is counted (house rule 11) at 1 tsp per plate, 4 tsp for 4 servings (our estimate). Parmesan: he adds 'a bunch' of grated 18-24 month Parmesan, but neither the video nor the card gives an amount, so it is excluded as a garnish with no amount (house rule 8); this understates fat, protein and sodium. He suggests 90/10 beef as a lighter option and extra ground beef instead of the sausage for non-pork eaters; not used.",
+  "ingredients": [
+    {
+      "group": "Meat sauce",
+      "ingredient": "olive-oil",
+      "text": "About 2 Tbsp olive oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a long ziggy of olive oil. maybe about two tablespoons",
+      "t": 33.52
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "beef-ground-80",
+      "text": "1 lb 80/20 ground beef",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one lb of 80/20 ground beef",
+      "t": 37.44
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "italian-sausage",
+      "text": "8 oz (225 g) Italian sausage, casings removed",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 oz ... or 225 g of italian sausage",
+      "preparation": "casings removed",
+      "t": 42.8
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "kosher-salt",
+      "text": "A little salt, for the meat",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "hit this with a little bit of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 1.5 g kosher salt on 1 1/2 lb of meat (the sausage is already salted) is our estimate (house rule 4).",
+      "t": 61.52
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "onion",
+      "text": "200 g onion, medium chopped",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g ... of medium chopped onion",
+      "preparation": "medium chopped",
+      "t": 153.519
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "garlic",
+      "text": "20 g garlic, minced",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of minced garlic",
+      "preparation": "minced or pressed",
+      "t": 156.8
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the onions",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a nice strong ... pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a nice strong pinch') or on the card ('a pinch'). 1 g is our estimate (house rule 4).",
+      "t": 160.16
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "tomato-paste",
+      "text": "75 g tomato paste",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of tomato ... paste",
+      "t": 209.76
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "water",
+      "text": "A splash of water, to deglaze",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add ... some water to delaze that real quick",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 250.72
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "tomatoes-crushed",
+      "text": "One 28 oz can crushed tomatoes",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "28 oz of ... nice tasting crushed tomatoes",
+      "t": 294.56
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "water",
+      "text": "600 g water (the tomato can filled about 3/4 full)",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "fill this up about 3/4 of the way. ... this is maybe two cups, 2 and 1/2",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/moms-spaghetti/",
+      "amount_note": "Video: the can filled about 3/4 full, 'maybe two cups, 2 and 1/2'; card: 600 g water, or enough to fill the empty can 3/4 of the way.",
+      "t": 329.199
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "sugar",
+      "text": "8 g granulated sugar",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 g of sugar",
+      "t": 359.039
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "beef-base-paste",
+      "text": "15 g Better Than Bouillon beef base",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of better than bouon beef base",
+      "t": 361.44
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "chili-flakes",
+      "text": "1 g red chili flakes",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 g each of chili flake",
+      "t": 364.0
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "oregano-dried",
+      "text": "1 g dried oregano",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 g each of chili flake and dried oregano",
+      "t": 364.0
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "basil-fresh",
+      "text": "10 g fresh basil, chopped",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of chopped fresh basil",
+      "preparation": "chopped",
+      "t": 481.919
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "kosher-salt",
+      "text": "More salt to taste, at the end",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "it might need a little bit more",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 505.919
+    },
+    {
+      "group": "Spaghetti",
+      "ingredient": "kosher-salt",
+      "text": "Salt for the pasta water (heavily)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "salt that heavily",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water",
+      "t": 435.919
+    },
+    {
+      "group": "Spaghetti",
+      "ingredient": "pasta-dry",
+      "text": "1 lb dried spaghetti",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "a pounds worth of ... spaghetti",
+      "t": 437.44
+    },
+    {
+      "group": "Spaghetti",
+      "ingredient": "olive-oil",
+      "text": "A 3-4 second drizzle of olive oil, tossed with the drained pasta",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a 3 or 4 second ziggy of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a 3 or 4 second ziggy') or on the card ('olive oil, for tossing pasta'). 1 Tbsp is our estimate.",
+      "t": 611.12
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "Grated aged Parmesan (18-24 months), a generous amount",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add a bunch of ... parmesan cheese",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 641.6
+    },
+    {
+      "group": "To serve",
+      "ingredient": "olive-oil",
+      "text": "A drizzle of good olive oil on top (optional)",
+      "quantity": 4,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "drizzle a little nice tasting olive oil on top",
+      "amount_source": "our_estimate",
+      "amount_note": "Optional, but he adds it in the video (house rule 11). No amount in the video or on the card; 1 tsp per plate x 4 servings = 4 tsp is our estimate.",
+      "t": 667.839
+    }
+  ],
+  "steps": [
+    {
+      "t": 18,
+      "text": "Put a big pot of water on to boil for the pasta."
+    },
+    {
+      "t": 26,
+      "text": "Heat a Dutch oven over medium-high heat, add the olive oil, then the ground beef and Italian sausage and a little salt."
+    },
+    {
+      "t": 63,
+      "text": "Brown the meat for about 7 minutes, constantly mashing it with a meat masher into pea-sized crumbs; lower the heat if it gets too hot."
+    },
+    {
+      "t": 153,
+      "text": "Add the onion, garlic and a strong pinch of salt. Sweat over medium heat 5-7 minutes until the onion is soft and translucent."
+    },
+    {
+      "t": 209,
+      "text": "Stir in the tomato paste and cook about 90 seconds until rusty red. Deglaze any dark bits on the bottom with a splash of water."
+    },
+    {
+      "t": 294,
+      "text": "Add the crushed tomatoes, then fill the can about 3/4 with water, swirl and add it, scraping up the bottom."
+    },
+    {
+      "t": 359,
+      "text": "Stir in the sugar, beef base, chili flakes and oregano."
+    },
+    {
+      "t": 381,
+      "text": "Cover with the lid ajar and simmer over medium to medium-low about 20-30 minutes, stirring and scraping every 5 minutes, until reduced by 30-40% and thick enough to leave a trail."
+    },
+    {
+      "t": 434,
+      "text": "Meanwhile, salt the boiling water heavily and cook the spaghetti per the package, or a little past al dente."
+    },
+    {
+      "t": 480,
+      "text": "Off the heat, stir the basil into the sauce, then taste and adjust the salt."
+    },
+    {
+      "t": 584,
+      "text": "Drain the pasta very well, toss it with a little olive oil and let it sit about 3 minutes to steam off."
+    },
+    {
+      "t": 623,
+      "text": "Twirl portions of spaghetti into bowls, top each with 3-4 ladles of sauce, plenty of grated Parmesan and, if you like, a drizzle of good olive oil."
+    }
+  ]
+}

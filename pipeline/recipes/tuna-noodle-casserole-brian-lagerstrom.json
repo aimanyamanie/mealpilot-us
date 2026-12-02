@@ -1,0 +1,372 @@
+{
+  "slug": "tuna-noodle-casserole-brian-lagerstrom",
+  "market": "US",
+  "title": "Upgraded Tuna Noodle Casserole",
+  "summary": "Frilly egg-white noodles folded with a velvety mushroom and onion sauce enriched with chicken base, cream and cream cheese, plus good canned tuna, peas, cheddar and Parmesan, under a crisp fried-panko top.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/RwO10-czkLg.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 40,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Casserole Thats Actually Good. (2 Ways)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Casserole 1 of 2. Written recipe: https://brianlagerstrom.com/recipes/tuna-noodle-casserole/ (6 servings; prep 15 min, cook 40 min). Servings 6 (card; the video does not say). Times are the card's (bake 20-25 min at 425 F, 10 min rest). Amounts are stated in grams in the video except: onion (video 150-200 g; card 150 g, used); the oil for the noodles (estimate 1 Tbsp); the frying oil for the panko ('very generous'; card 50 g, counted as shallow pan oil that stays with the crumbs); and the Parmesan on top (estimate 15 g, counted as a baked-on topping rather than a garnish). Card differences: Better Than Bouillon 25 g in the video vs 15 g on the card (video used); panko about 1 cup in the video vs 60 g on the card (video used; our panko cup portion is 84 g, so this may overstate the crumbs by about 24 g). The card adds a pinch of salt to the panko, which the video does not; not counted. Noodles: No Yolks dumpling noodles are made with egg whites only, so a new slug is proposed (drafts/new_g11.csv) rather than the egg-noodle record with yolk. Tuna: Wild Planet skipjack (StarKist as the budget option); a new canned light tuna slug is proposed (the existing tuna slug is raw yellowfin). Mushroom variety is not stated; entered as cremini. Cheddar is medium-sharp; the sharp cheddar record is used. Small salt amounts are our estimates (1 g with the onions, 0.25 g with the mushrooms); the fistful of salt in the pasta water is excluded (house rule 4). Black pepper: 20 cranks, estimated at 1 g. The 30-40 g of water to loosen is counted at 35 g (no nutrients).",
+  "ingredients": [
+    {
+      "group": "Pasta",
+      "ingredient": "water",
+      "text": "At least 4 quarts water, for boiling",
+      "quantity": 4,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "at least four quarts of water",
+      "in_nutrition": false,
+      "excluded_reason": "pasta cooking water, drained",
+      "t": 35.28
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "kosher-salt",
+      "text": "A fistful of salt, for the pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a fist full of salt",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water",
+      "t": 42.52
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "no-yolk-egg-noodles",
+      "text": "1 bag (about 350 g) No Yolks dumpling egg-white noodles",
+      "quantity": 350,
+      "unit": "g",
+      "preparation": "boiled just under al dente, drained",
+      "basis": "stated",
+      "evidence": "one bag or about 350 GS of egg noodles",
+      "t": 42.52
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "olive-oil",
+      "text": "A long drizzle of olive oil, tossed with the noodles",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a long Ziggy of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a long ziggy') or on the card ('a little olive oil'). Our estimate: 1 Tbsp.",
+      "t": 119.88
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "butter-unsalted",
+      "text": "145 g unsalted butter",
+      "quantity": 145,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "145 G of butter",
+      "t": 131.08
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "onion",
+      "text": "150-200 g yellow onion (1/2 large), diced",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "in total I want 150 to 200 g of diced onion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/tuna-noodle-casserole/",
+      "amount_note": "Video: 150-200 g; card: 150 g yellow onion (1/2 of 1 large), which we use.",
+      "t": 79.64
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "15 g garlic, minced",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "15 G of minced garlic",
+      "t": 136.84
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, with the onions",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a strong pinch'; card: a pinch). Our estimate: 1 g (house rule 4).",
+      "t": 139.12
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "mushroom-cremini",
+      "text": "175 g mushrooms, sliced 1/4 inch",
+      "quantity": 175,
+      "unit": "g",
+      "preparation": "stemmed, sliced about 1/4 inch",
+      "basis": "stated",
+      "evidence": "175 G of sliced mushrooms",
+      "t": 99.119
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "A tiny bit more salt, with the mushrooms",
+      "quantity": 0.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a tiny bit more salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a tiny bit more'; card: another pinch). Our estimate: 0.25 g (house rule 4).",
+      "t": 155.92
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "flour-all-purpose",
+      "text": "75 g all-purpose flour",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 G of all-purpose flour",
+      "t": 174.959
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chicken-broth",
+      "text": "600 g chicken stock",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "600 G of chicken stock",
+      "t": 185.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chicken-base-paste",
+      "text": "25 g Better Than Bouillon roasted chicken base",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 G of better than buan roasted chicken base",
+      "t": 192.48
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "10 g kosher salt",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 GS of salt",
+      "t": 194.879
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "dijon-mustard",
+      "text": "15 g Dijon mustard",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of dejon mustard",
+      "t": 199.319
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "heavy-cream",
+      "text": "150 g heavy cream",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of heavy cream",
+      "t": 201.92
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "cream-cheese",
+      "text": "100 g cream cheese",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a big plop of cream cheese which is exactly 100 G",
+      "t": 204.599
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "tuna-light-canned",
+      "text": "4 cans (450 g) good canned tuna (Wild Planet skipjack), crumbled",
+      "quantity": 450,
+      "unit": "g",
+      "preparation": "crumbled",
+      "basis": "stated",
+      "evidence": "four cans or 450 G of nice tasting tuna fish",
+      "t": 234.48
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "peas-frozen",
+      "text": "200 g frozen peas",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of frozen peas",
+      "t": 270.56
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "cheddar",
+      "text": "100 g medium-sharp cheddar, shredded",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "shredded",
+      "basis": "stated",
+      "evidence": "100 G of shredded medium sharp cheddar",
+      "t": 270.56
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "parmigiano-reggiano",
+      "text": "50 g Parmesan, grated",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "grated",
+      "basis": "stated",
+      "evidence": "50 g of grated Parmesan cheese",
+      "t": 273.479
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "black-pepper",
+      "text": "20 cranks of black pepper",
+      "quantity": 1,
+      "unit": "g",
+      "qualifier": "ground",
+      "basis": "estimated",
+      "evidence": "20 cranks of black Peppe",
+      "amount_source": "our_estimate",
+      "amount_note": "20 grinder cranks (card: about 20 cranks). Our estimate: about 1 g.",
+      "t": 278.28
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "water",
+      "text": "30-40 g water, to loosen",
+      "quantity": 35,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "I've added about 30 to 40 G here",
+      "amount_note": "Video and card: 30-40 g; midpoint 35 g used.",
+      "t": 294.52
+    },
+    {
+      "group": "Fried panko topping",
+      "ingredient": "olive-oil",
+      "text": "A very generous amount of olive oil, for frying the panko",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a very generous amount of olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/tuna-noodle-casserole/",
+      "amount_note": "Video: 'a very generous amount'; card fried-panko section: 50 g (4 Tbsp) olive oil. Shallow pan oil that stays with the crumbs is counted in full; they drain briefly on paper towels, so this may slightly overstate fat.",
+      "t": 310.32
+    },
+    {
+      "group": "Fried panko topping",
+      "ingredient": "panko",
+      "text": "About 1 cup panko breadcrumbs",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about 1 cup of panko breadcrumbs",
+      "t": 314.24
+    },
+    {
+      "group": "Fried panko topping",
+      "ingredient": "parmigiano-reggiano",
+      "text": "3-4 grips grated Parmesan, on top",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "3 to four grips of grated Parmesan cheese",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('3 to four grips') or on the card ('additional grated parmesan'). Our estimate: about 4 g per grip, 15 g.",
+      "t": 330.52
+    }
+  ],
+  "steps": [
+    {
+      "t": 36,
+      "text": "Bring at least 4 quarts of water to a rolling boil, salt it well, and cook the egg-white noodles until just under al dente."
+    },
+    {
+      "t": 68,
+      "text": "Meanwhile dice the onion and slice the stemmed mushrooms about 1/4 inch thick."
+    },
+    {
+      "t": 108,
+      "text": "Drain the noodles, tip them into your largest bowl and toss with a drizzle of olive oil."
+    },
+    {
+      "t": 131,
+      "text": "Melt the butter in the pot over medium heat, add the onion, garlic and a good pinch of salt and sweat until the onion softens and the garlic smells fragrant."
+    },
+    {
+      "t": 152,
+      "text": "Add the mushrooms and a little more salt and cook about 4 minutes, until their liquid is gone and they begin to fry and color."
+    },
+    {
+      "t": 177,
+      "text": "Stir in the flour and cook about 1 minute, then whisk in the chicken stock, bouillon base and salt and bring to a simmer."
+    },
+    {
+      "t": 199,
+      "text": "Stir in the Dijon, cream and cream cheese until the sauce is smooth and velvety."
+    },
+    {
+      "t": 225,
+      "text": "Scrape the sauce over the noodles and add the crumbled tuna, frozen peas, cheddar, Parmesan and black pepper. Fold together, adding a splash of water (about 30-40 g) if it looks dry."
+    },
+    {
+      "t": 299,
+      "text": "Spread into a 9x13 dish and press it level."
+    },
+    {
+      "t": 308,
+      "text": "Fry the panko in a generous amount of olive oil in a 10-inch nonstick pan over medium-high, stirring often, for 3-4 minutes until golden, then drain on paper towels."
+    },
+    {
+      "t": 328,
+      "text": "Scatter the fried panko over the casserole and finish with a few handfuls of grated Parmesan."
+    },
+    {
+      "t": 334,
+      "text": "Bake at 425 F for 20-25 minutes, until bubbling and lightly browned, and let it sit a few minutes before serving."
+    }
+  ]
+}

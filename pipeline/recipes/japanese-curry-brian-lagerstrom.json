@@ -1,0 +1,290 @@
+{
+  "slug": "japanese-curry-brian-lagerstrom",
+  "market": "US",
+  "title": "Japanese Chicken Curry Stew from Scratch",
+  "summary": "A thick, glossy Japanese-style curry stew: seared salted chicken thighs, shiitake and onion, a butter-flour roux toasted with curry powder and garam masala, then simmered with stock, dashi, soy, Worcestershire and honey until the potatoes and carrots are tender.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/NSlqxrq6ca0.json"
+  },
+  "cuisine": "Japanese",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 40,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'CURRY 3 WAYS - Thailand, Japan, India' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This file is the second of the three curries (Japanese curry); the Thai and Indian curries are separate files from the same transcript. Written recipe: https://brianlagerstrom.com/recipes/japanese-curry/ (serves 6; prep 20 min, cook 40 min). Captions are auto-generated; quotes keep their errors ('shiake', 'wir'). Amounts are stated in grams in the video and match the card, except: chicken '1 lb' (card 450 g; the video's 1 lb is used), honey '40 to 50 g' (card 45 g, used), and the oil ('a long squeezer'; card 2 Tbsp, counted as canola, the unnamed neutral oil). The chicken is boneless, skinless thigh (cut into chunks like the Thai curry). The salt on the chicken stays on the meat and is counted; the card says to let it sit at least 10 minutes (not in prep time). The small pinch of salt with the onions and mushrooms has no amount: 0.5 g is our estimate (house rule 4). The 'couple of tablespoons' of water to deglaze are counted as 2 Tbsp (no nutrients). Japanese curry powder uses the generic curry-powder slug as a proxy (USDA has one curry powder; he says Indian curry powder is a fine sub). Butter: the card just says butter (one stick); unsalted is assumed. Chicken stock: store-bought broth slug (not stated which). Instant dashi powder is a new slug (drafts/new_g8.csv); his sub is a big spoonful of Better Than Bouillon chicken base (not counted). Not included: the Japanese medium-grain rice and beer he serves it with.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "1 lb boneless, skinless chicken thighs, cut into 3/4-1 inch chunks",
+      "quantity": 1,
+      "unit": "lb",
+      "preparation": "cut into 3/4-1 inch chunks",
+      "basis": "stated",
+      "evidence": "one pound of chicken thighs",
+      "t": 341.759
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "kosher-salt",
+      "text": "6 g kosher salt, for the chicken",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "six grams of salt",
+      "t": 348.16
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "potato-yukon",
+      "text": "225 g Yukon Gold potatoes (2-3 small), chunky dice",
+      "quantity": 225,
+      "unit": "g",
+      "preparation": "chunky dice",
+      "basis": "stated",
+      "evidence": "two to three small Yukon gold potatoes ... i need about 225 g",
+      "t": 358.88
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "carrot",
+      "text": "175 g carrots, chunky dice",
+      "quantity": 175,
+      "unit": "g",
+      "preparation": "chunky dice",
+      "basis": "stated",
+      "evidence": "175 gram of carrots",
+      "t": 374.639
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "mushroom-shiitake",
+      "text": "125 g shiitake mushrooms, stemmed and cut into chunky squares",
+      "quantity": 125,
+      "unit": "g",
+      "preparation": "stemmed, cut into chunky squares",
+      "basis": "stated",
+      "evidence": "125 gram of diced shiake",
+      "t": 397.6
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "onion",
+      "text": "150 g onion (about 1), small dice",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "small dice",
+      "basis": "stated",
+      "evidence": "one onion and give it a small dice ... i want about 150 grams",
+      "t": 399.84
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "ginger",
+      "text": "15 g fresh ginger, grated",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "grated",
+      "basis": "stated",
+      "evidence": "15 grams each of ginger and garlic",
+      "t": 410.08
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "garlic",
+      "text": "15 g garlic, grated",
+      "quantity": 15,
+      "unit": "g",
+      "preparation": "grated",
+      "basis": "stated",
+      "evidence": "15 grams each of ginger and garlic",
+      "t": 410.08
+    },
+    {
+      "group": "Stew",
+      "ingredient": "canola-oil",
+      "text": "About 2 Tbsp high smoke point oil, for searing",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a long squeezer of oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/japanese-curry/",
+      "amount_note": "Video: 'a long squeezer of oil'; card method: add in 2 tbsp of oil before the chicken.",
+      "t": 487.52
+    },
+    {
+      "group": "Stew",
+      "ingredient": "kosher-salt",
+      "text": "A small pinch of salt, for the onions and mushrooms",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a small pinch of salt to draw out their moisture",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a small pinch'); 0.5 g is our estimate (house rule 4).",
+      "t": 523.76
+    },
+    {
+      "group": "Stew",
+      "ingredient": "water",
+      "text": "A couple of tablespoons of water, to deglaze",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a couple of tablespoons of water",
+      "t": 540.399
+    },
+    {
+      "group": "Stew",
+      "ingredient": "curry-powder",
+      "text": "20 g Japanese curry powder",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of Japanese curry powder",
+      "t": 567.2
+    },
+    {
+      "group": "Stew",
+      "ingredient": "garam-masala",
+      "text": "10 g garam masala",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of garam masala",
+      "t": 567.2
+    },
+    {
+      "group": "Stew",
+      "ingredient": "butter-unsalted",
+      "text": "115 g (1 stick) butter",
+      "quantity": 115,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "115 grams or one stick of butter",
+      "t": 591.519
+    },
+    {
+      "group": "Stew",
+      "ingredient": "flour-all-purpose",
+      "text": "60 g all-purpose flour",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 g of allpurpose flour",
+      "t": 602.399
+    },
+    {
+      "group": "Stew",
+      "ingredient": "chicken-broth",
+      "text": "1,000 g chicken stock",
+      "quantity": 1000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1,000 g of chicken stock",
+      "t": 612.399
+    },
+    {
+      "group": "Stew",
+      "ingredient": "dashi-powder",
+      "text": "25 g instant dashi powder",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of instant dashi powder",
+      "t": 614.64
+    },
+    {
+      "group": "Stew",
+      "ingredient": "soy-sauce",
+      "text": "50 g soy sauce",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 grams of soy sauce",
+      "t": 644.399
+    },
+    {
+      "group": "Stew",
+      "ingredient": "worcestershire-sauce",
+      "text": "15 g Worcestershire sauce",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 grams of wir",
+      "t": 644.399
+    },
+    {
+      "group": "Stew",
+      "ingredient": "honey",
+      "text": "45 g honey (40-50 g)",
+      "quantity": 45,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a 40 to 50 gram squeezer of honey",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/japanese-curry/",
+      "amount_note": "Video: 40-50 g; card line: 45 g honey, which we use.",
+      "t": 646.88
+    }
+  ],
+  "steps": [
+    {
+      "t": 341,
+      "text": "Cut the chicken thighs into rough 3/4-1 inch chunks and toss them with the salt."
+    },
+    {
+      "t": 358,
+      "text": "Cut the potatoes and carrots into a chunky dice, stem the shiitakes and cut them into similar squares, finely dice the onion, and grate the ginger and garlic."
+    },
+    {
+      "t": 485,
+      "text": "Heat a Dutch oven over medium-high, add the oil and the chicken in one layer, and sear hard for about 5 minutes to build browning."
+    },
+    {
+      "t": 520,
+      "text": "Add the onion, mushrooms and a small pinch of salt and cook 3-5 minutes. When the bottom starts to glaze, add a couple tablespoons of water and scrape up the fond."
+    },
+    {
+      "t": 549,
+      "text": "Once the onions and mushrooms have softened and shrunk by about half, add the ginger and garlic and cook 2 minutes to mellow them."
+    },
+    {
+      "t": 565,
+      "text": "Stir in the curry powder and garam masala, then add the butter and keep stirring so the spices do not burn. When melted, stir in the flour until smooth and cook about 1 minute."
+    },
+    {
+      "t": 610,
+      "text": "Add the chicken stock and dashi powder and simmer about 2 minutes so the roux thickens the liquid."
+    },
+    {
+      "t": 640,
+      "text": "Add the potatoes, carrots, soy sauce, Worcestershire and honey, push the vegetables under, and scrape the bottom clean."
+    },
+    {
+      "t": 664,
+      "text": "Cover, lower to medium-low and simmer 15-20 minutes, stirring every 5 minutes, until thick and glossy and the potatoes are tender but still hold their shape."
+    },
+    {
+      "t": 691,
+      "text": "Serve in a low bowl beside Japanese medium-grain rice."
+    }
+  ]
+}

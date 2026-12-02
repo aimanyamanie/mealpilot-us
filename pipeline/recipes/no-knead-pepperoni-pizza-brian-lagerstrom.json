@@ -1,0 +1,178 @@
+{
+  "slug": "no-knead-pepperoni-pizza-brian-lagerstrom",
+  "market": "US",
+  "title": "No-Knead Pepperoni Pizza",
+  "summary": "Four 12-13 inch hand-stretched pizzas from the cold-fermented everything dough, topped with pizza sauce, full-fat mozzarella and thick-cut pepperoni and baked hard on a steel at 550 F.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/wiCEyvooYYI.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 20,
+  "cook_minutes": 10,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The 25 Minute No Knead Dough I Use to Make Everything' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video mixes one 'everything dough' and turns it into five breads: a large loaf, baguettes, pizza, bagels and soft pretzels. The dough is its own component recipe, and each bread is its own recipe that repeats the full dough. Written recipe: https://brianlagerstrom.com/recipes/everything-dough/ (no servings or times on the card; it gives the dough in grams and short methods for all five breads). Dough amounts are stated in grams in the video and match the card (450 g warm water at 86-90 F, 7 g instant yeast = one packet, 20 g sugar, 20 g olive oil, 15 g salt, 680 g all-purpose flour; about 1,192 g of dough). The card's 15 g salt = 2 1/2 tsp, a table-salt measure, so the salt slug is used. Active dry yeast works as a direct substitute. Fermentation (not in the times): 20-25 minutes covered at room temperature (about 50% rise), then overnight in the fridge (best at 24-48 hours, keeps up to 7 days), or 90 minutes more at room temperature for same-day use (weaker, less flavor). Four 300 g dough balls use the whole batch, so this recipe makes four 12-13 inch pizzas (he bakes one on camera). Servings: 8, our estimate (half a pizza each). Times: cook 10 min is the stated 6-10 minute bake at 550 F for one pizza (they bake one at a time); prep 20 min is our estimate (5 min mixing plus dividing, balling, stretching and topping). Not in the times: the fermentation above, the 30-40 minute rest of the balls and the oven/steel preheat. Toppings, per pizza: 1/2 cup pizza sauce (stated; x 4 = 2 cups); 'two big handfuls' of grated full-fat mozzarella (our estimate 110 g; x 4 = 440 g; low-moisture whole-milk mozzarella slug, as it is grated); 'some' thick-sliced pepperoni (our estimate 45 g; x 4 = 180 g). The card says only 'sauce and top'. Semolina on the peel is not counted (dusting; he warns all-purpose flour would burn). The pan spray on the tray is not listed (negligible). Pizza sauce and pepperoni are new slugs (drafts/new_g7.csv).",
+  "ingredients": [
+    {
+      "group": "Everything dough",
+      "ingredient": "water",
+      "text": "450 g warm water (86-90 F)",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 gram of warm water",
+      "t": 28.4
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "yeast-instant",
+      "text": "7 g instant yeast (one packet)",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 g of instant yeast",
+      "t": 39.2
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "sugar",
+      "text": "20 g sugar",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of sugar",
+      "t": 48.8
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "olive-oil",
+      "text": "20 g olive oil",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of olive oil",
+      "t": 51.039
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "salt",
+      "text": "15 g salt",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of salt",
+      "t": 51.039
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "flour-all-purpose",
+      "text": "680 g all-purpose flour",
+      "quantity": 680,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "680 g of allpurpose flour",
+      "t": 53.44
+    },
+    {
+      "group": "Shaping and baking",
+      "ingredient": "semolina",
+      "text": "Semolina, for the pizza peel",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "very generous dose of semolina flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 797.44
+    },
+    {
+      "group": "Toppings (for 4 pizzas)",
+      "ingredient": "pizza-sauce",
+      "text": "1/2 cup pizza sauce per pizza (2 cups for 4)",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a/2 cup dollop of standardisssue pizza sauce",
+      "amount_note": "1/2 cup per pizza x 4 pizzas = 2 cups.",
+      "t": 807.76
+    },
+    {
+      "group": "Toppings (for 4 pizzas)",
+      "ingredient": "mozzarella-low-moisture-whole-milk",
+      "text": "Two big handfuls of grated full-fat mozzarella per pizza",
+      "quantity": 440,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two big handfuls of grated full fat mozzarella cheese",
+      "amount_source": "our_estimate",
+      "amount_note": "No weight ('two big handfuls'); about 110 g per 12-13 inch pizza is our estimate, x 4 pizzas = 440 g.",
+      "t": 815.04
+    },
+    {
+      "group": "Toppings (for 4 pizzas)",
+      "ingredient": "pepperoni",
+      "text": "Thick-sliced pepperoni",
+      "quantity": 180,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "thick sliced roies",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('some'); about 45 g per pizza is our estimate, x 4 pizzas = 180 g.",
+      "t": 821.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 25,
+      "text": "Pour the warm water into a tall lidded container of about 6 quarts. Add the yeast, then the sugar, olive oil, salt and flour."
+    },
+    {
+      "t": 56,
+      "text": "Stir with a sturdy spoon about 15 seconds, until a shaggy mass forms, then wet your hand and squeeze the dough until no dry flour is left. Don't try to knead."
+    },
+    {
+      "t": 91,
+      "text": "Cover and leave at room temperature 20-25 minutes, until risen by about half."
+    },
+    {
+      "t": 114,
+      "text": "Refrigerate overnight (up to 7 days; 24-48 hours is the sweet spot), or for same-day use leave 90 minutes more at room temperature."
+    },
+    {
+      "t": 700,
+      "text": "Divide the cold dough into four pieces of about 300 g and shape them into loose balls (too tight and they won't stretch). Set them on a sprayed sheet tray, cover and rest 30-40 minutes."
+    },
+    {
+      "t": 727,
+      "text": "Heat the oven, with a pizza steel or stone, to its highest setting (550 F)."
+    },
+    {
+      "t": 742,
+      "text": "Flip a ball, press out large bubbles, and press a rim about 1/2 inch in from the edge with your fingertips; flatten the middle. Stretch it over your hands to 10-11 inches."
+    },
+    {
+      "t": 792,
+      "text": "Lay it on a peel generously dusted with semolina. Spread about 1/2 cup sauce, leaving an inch at the edge, then add two big handfuls of mozzarella and the pepperoni."
+    },
+    {
+      "t": 823,
+      "text": "Gently pull the pizza out to 12-13 inches, shake it loose on the peel and slide it onto the steel. Bake 6-10 minutes, until the crust is deeply browned and firm."
+    }
+  ]
+}

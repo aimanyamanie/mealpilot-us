@@ -1,0 +1,186 @@
+{
+  "slug": "chewy-chocolate-chip-cookies-brian-lagerstrom",
+  "market": "US",
+  "title": "Chewy Chocolate Chip Cookies",
+  "summary": "Jumbo bread-flour cookies with a 2:1 brown-to-white sugar ratio, creamed butter and chopped 70% chocolate, mixed a little longer for extra chew, frozen and baked with flaky salt.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/5oR29gOLyPU.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 18,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Chocolate Chip Cookies (3 WAYS)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Chewy cookie, first of the three. Written recipe: https://brianlagerstrom.com/recipes/chewy-cookies/ (8 jumbo cookies; prep 255 min including the freeze, cook 18 min). Every dough amount is stated in grams in the video and matches the card (card: kosher salt, unsalted butter). Servings: he scoops eight 4 oz balls (about 150 g each; the dough totals about 1.2 kg), and the card says 8, so 8 cookies = 8 servings (house rule 15). Times: prep_minutes is our estimate of hands-on time (about 20 min: 8-9 min creaming, mixing, scooping); the card's 255 min includes freezing the dough balls for at least 1 hour, preferably overnight (house rule 13). Cook 18 min is stated (video 18-20 min at 375 F; card 18-19). The chocolate is counted at the stated 225 g; the fine chocolate dust he sifts out and the few reserved chunks he drops into the scoop are not weighed, so not adjusted. Flaky salt (Maldon or a coarse sea-salt grind) has no amount: our estimate is 2 g for the batch (0.25 g per cookie), counted under the salt slug. The dough balls keep 5-6 weeks frozen.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "230 g (2 sticks) unsalted butter, room temperature",
+      "quantity": 230,
+      "unit": "g",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "two sticks or 230 G of room temperature butter",
+      "t": 28.56
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "100 g white sugar",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 G of white sugar",
+      "t": 32.599
+    },
+    {
+      "group": "Dough",
+      "ingredient": "brown-sugar",
+      "text": "200 g brown sugar",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of brown",
+      "t": 35.2
+    },
+    {
+      "group": "Dough",
+      "ingredient": "vanilla-extract",
+      "text": "5 g vanilla extract",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of vanilla extract two large eggs",
+      "t": 74.08
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg",
+      "text": "2 large eggs",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two large eggs",
+      "t": 74.08
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg-yolk",
+      "text": "1 large egg yolk",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one egg yolk",
+      "t": 76.88
+    },
+    {
+      "group": "Dough",
+      "ingredient": "baking-soda",
+      "text": "3 g baking soda",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 G of baking soda",
+      "t": 91.119
+    },
+    {
+      "group": "Dough",
+      "ingredient": "baking-powder",
+      "text": "3 g baking powder",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 G of baking powder",
+      "t": 91.119
+    },
+    {
+      "group": "Dough",
+      "ingredient": "kosher-salt",
+      "text": "7 g kosher salt",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 G of salt and 330 G of",
+      "t": 93.399
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "330 g bread flour",
+      "quantity": 330,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "330 G of bread flour",
+      "t": 93.399
+    },
+    {
+      "group": "Dough",
+      "ingredient": "chocolate-dark",
+      "text": "225 g 70% cacao baking chocolate, chopped and sifted",
+      "quantity": 225,
+      "unit": "g",
+      "preparation": "chopped into 1/4-1/2 inch chunks, dust sifted out",
+      "basis": "stated",
+      "evidence": "225 g of chopped 70% cacao baking chocolate",
+      "t": 133.959
+    },
+    {
+      "group": "Topping",
+      "ingredient": "salt",
+      "text": "Flaky salt, a liberal sprinkle on each cookie",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "liberal sprinkle of flaky salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card ('flaky salt'). Our estimate: about 0.25 g per cookie x 8 = 2 g (house rule 4).",
+      "t": 237.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 28,
+      "text": "Cream the room-temperature butter with the white and brown sugars in a stand mixer with the paddle on high for 5-6 minutes, scraping the bowl after a couple of minutes, until pale and frosting-like."
+    },
+    {
+      "t": 73,
+      "text": "Add the vanilla, eggs and yolk and mix on low just until absorbed, so the whites don't whip in air."
+    },
+    {
+      "t": 92,
+      "text": "Add the baking soda, baking powder, salt and bread flour and mix on low for a full 60 seconds to build a little gluten for chew."
+    },
+    {
+      "t": 130,
+      "text": "Chop the chocolate bars into 1/4-1/2 inch pieces, sift off the fine dust, then mix the chunks in on low for about 20 seconds plus one quick burst on high."
+    },
+    {
+      "t": 180,
+      "text": "Put a couple of reserved chocolate pieces in the bottom of a 4 oz scoop (or 1/2 cup measure), pack it with dough and drop eight balls onto a parchment-lined tray."
+    },
+    {
+      "t": 216,
+      "text": "Cover and freeze for at least 1 hour, ideally overnight."
+    },
+    {
+      "t": 230,
+      "text": "Set four frozen balls per parchment-lined sheet, top each with flaky salt and bake at 375 F for about 18-20 minutes, until browned at the edges and still a little soft in the middle."
+    }
+  ]
+}

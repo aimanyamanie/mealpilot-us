@@ -1,0 +1,337 @@
+{
+  "slug": "mapo-tofu-brian-lagerstrom",
+  "market": "US",
+  "title": "Mapo Tofu with Ground Beef",
+  "summary": "Blanched soft tofu simmered gently in a fiery, numbing sauce of browned ground beef, doubanjiang, gochugaru, Sichuan pepper, ginger, garlic and Thai chilies, thickened with a little cornstarch.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Qpf3kE8clNs.json"
+  },
+  "cuisine": "Chinese",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Insanely Delicious Chinese Dish that Rivals Chili' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The dish is mapo tofu. Written recipe: https://brianlagerstrom.com/recipes/mapo-tofu/ (serves 4; prep 20 min, cook 10 min). Every sauce amount is stated in grams in the video and matches the card. From the card: the tofu weight (video: one package of soft tofu; card 400 g) and the scallions (video 50-75 g; card 75 g). The tofu is blanched 2 minutes in about 3 quarts of well-salted water, which is drained (excluded, like pasta water). The 75 g of oil stays in the dish ('a sea of hot oil'), so it counts in full; entered as neutral canola (the card suggests avocado or peanut). Ground beef is the first-named option (ground pork works the same). MSG is optional on the card; he adds it, so it counts. Gochugaru (Korean) is his choice for fruity chili flavor; paprika is the sub. Substitutes he mentions, not counted: 2 g chili flakes for the Thai chilies, 3-4 g black pepper for Sichuan pepper, gochujang for doubanjiang, mirin, white wine or water for Shaoxing. Doubanjiang (captioned 'dough'), Sichuan pepper and gochugaru use proxy slugs (miso, black pepper, paprika). Soft tofu is a new slug. Not counted: extra stock to thin if needed, scallion-green garnish and the rice it is served with (no amounts).",
+  "ingredients": [
+    {
+      "group": "Tofu",
+      "ingredient": "tofu-soft",
+      "text": "1 package (400 g) soft block tofu, cut in 3/4-1-inch cubes",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one package of block tofu",
+      "amount_url": "https://brianlagerstrom.com/recipes/mapo-tofu/",
+      "amount_source": "creator_recipe",
+      "preparation": "cut in 3/4-1-inch cubes, blanched 2 minutes",
+      "amount_note": "Video: one package of soft (not silken) block tofu; card: 400 g soft tofu.",
+      "t": 28.72
+    },
+    {
+      "group": "Tofu",
+      "ingredient": "water",
+      "text": "About 3 quarts water, for blanching",
+      "quantity": 3,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "about three quarts of water",
+      "excluded_reason": "blanching water, drained",
+      "in_nutrition": false,
+      "t": 90.08
+    },
+    {
+      "group": "Tofu",
+      "ingredient": "kosher-salt",
+      "text": "A big grip of salt, for the blanching water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "drop in a big grip of salt",
+      "in_nutrition": false,
+      "excluded_reason": "salt in blanching water (like pasta water), drained",
+      "t": 93.52
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "ginger",
+      "text": "15 g ginger, grated (from a 3-inch knob)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "i need about 15 gram of ginger",
+      "preparation": "grated on a microplane",
+      "t": 160.959
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "garlic",
+      "text": "30 g garlic, pressed (7-8 large cloves)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 gram of garlic",
+      "preparation": "pressed",
+      "t": 163.04
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "green-onion",
+      "text": "50-75 g scallions, light green and white parts, thinly sliced (75 g used)",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 to 75 g of scallions",
+      "amount_url": "https://brianlagerstrom.com/recipes/mapo-tofu/",
+      "amount_source": "creator_recipe",
+      "preparation": "white and light green parts, thinly sliced",
+      "amount_note": "Video: 50-75 g; card: 75 g, which we use.",
+      "t": 174.959
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "red-chili",
+      "text": "10 g Thai chilies (4-5), thinly sliced",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "i'm using 10 g here",
+      "preparation": "thinly sliced",
+      "t": 186.0
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "sichuan-peppercorn",
+      "text": "2 g Sichuan peppercorns, ground",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about two grams of sichuan peppercorns",
+      "preparation": "ground in a mortar",
+      "t": 199.04
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "canola-oil",
+      "text": "75 g neutral high-smoke-point oil",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of neutral high smoke point oil",
+      "t": 316.24
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "beef-ground-80",
+      "text": "125 g 80/20 ground beef (or ground pork)",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 g of 80/20 ground beef",
+      "t": 319.28
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "doubanjiang",
+      "text": "40 g doubanjiang (Sichuan fermented chili bean paste)",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 g of dough",
+      "t": 351.52
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "gochugaru",
+      "text": "15 g gochugaru (or paprika, added later)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of gochug garu chili powder",
+      "t": 383.52
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "shaoxing-wine",
+      "text": "30 g Shaoxing cooking wine",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of shiao singh",
+      "t": 454.08
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chicken-broth",
+      "text": "300 g chicken stock",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of chicken stock",
+      "t": 473.84
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "soy-sauce",
+      "text": "10 g soy sauce",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of soy sauce",
+      "t": 475.84
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "3 g salt",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of salt",
+      "t": 475.84
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sugar",
+      "text": "5 g sugar",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of sugar",
+      "t": 475.84
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "msg",
+      "text": "1 g MSG",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 g of msg",
+      "t": 478.16
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sesame-oil",
+      "text": "5 g sesame oil",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of sesame oil",
+      "t": 478.16
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "cornstarch",
+      "text": "5 g cornstarch",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of starch",
+      "t": 529.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "water",
+      "text": "20 g water, for the slurry",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of water",
+      "t": 529.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chicken-broth",
+      "text": "A few splashes of chicken stock, if too thick",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a few splashes of chicken stock",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 546.08
+    },
+    {
+      "group": "To serve",
+      "ingredient": "green-onion",
+      "text": "Scallion greens, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "save those for garnishing",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 167.599
+    },
+    {
+      "group": "To serve",
+      "ingredient": "rice-white-cooked",
+      "text": "Steamed rice, to serve",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "unifies with the rice",
+      "in_nutrition": false,
+      "excluded_reason": "served alongside, amount not stated",
+      "t": 572.44
+    }
+  ],
+  "steps": [
+    {
+      "t": 63,
+      "text": "Slice the tofu into planks, then 3/4-1-inch cubes, and leave them on the board."
+    },
+    {
+      "t": 88,
+      "text": "Bring about 3 quarts of water to a boil, salt it well, slide the tofu in from the board and simmer 2 minutes. Lift out onto paper towels to drain."
+    },
+    {
+      "t": 152,
+      "text": "Grate the ginger, press the garlic, slice the scallion whites and light greens (save the greens), slice the Thai chilies and grind the Sichuan peppercorns."
+    },
+    {
+      "t": 313,
+      "text": "Heat a wok over high heat, add the oil and ground beef and break it up as it browns."
+    },
+    {
+      "t": 350,
+      "text": "Add the doubanjiang and stir-fry 30 seconds, then the gochugaru and Sichuan pepper and stir-fry about 1 minute, keeping everything moving."
+    },
+    {
+      "t": 413,
+      "text": "Add the scallions, chilies, ginger and garlic and stir-fry about 90 seconds until softened."
+    },
+    {
+      "t": 451,
+      "text": "Deglaze with the Shaoxing wine and scrape up the browned bits for about 30 seconds."
+    },
+    {
+      "t": 473,
+      "text": "Add the stock, soy sauce, salt, sugar, MSG and sesame oil and bring to a boil."
+    },
+    {
+      "t": 494,
+      "text": "Gently fold in the tofu and simmer 2 minutes, scraping the bottom once."
+    },
+    {
+      "t": 525,
+      "text": "Stir in the cornstarch slurry and simmer about 90 seconds until saucy and spoonable; thin with stock if it gets too thick. Serve over rice with scallion greens."
+    }
+  ]
+}

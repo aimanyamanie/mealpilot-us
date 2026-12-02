@@ -1,0 +1,151 @@
+{
+  "slug": "herby-compound-butter-brian-lagerstrom",
+  "market": "US",
+  "title": "Herby Garlic Compound Butter",
+  "summary": "A pound of soft butter spun smooth and green in a food processor with parsley, chives, thyme, rosemary, garlic, shallot, black pepper and salt, then rolled into a log to slice onto steak or fish.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/kw7s-23JjPE.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 36,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": null,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '15 Minute Pan Sauces That Will INSTANTLY Make you a Better Cook' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Sauce 4 of 5. Written recipe: https://brianlagerstrom.com/recipes/herby-compound-butter/ (makes a 1 lb log; prep 15 min, no cook time). Chilling: at least 4 hours, preferably overnight (not in the times); keeps in the freezer up to 3 months. Servings: the batch weighs about 532 g (454 g butter plus about 78 g of herbs, aromatics and seasoning); counted as 36 servings of about 15 g (1 Tbsp), a typical pat on a steak (house rule 14, estimated). Every amount is stated in the video. Where the video and card differ, the transcript wins: shallots 20 g (card 10 g), black pepper 2 g (card 4 g), and fresh rosemary 2-3 g (not on the card). Ranges: thyme '3 to 4 g' (card 3-4 g) and rosemary '2 to three grams'; we use the midpoints, 3.5 g and 2.5 g. Butter: 'one lb' in the video; the card says 454 g unsalted. Salt: 'salt' in the video; the card says kosher salt. He serves a thick pat melted on a seared filet (also sirloin, hanger, flat iron, flank), on seared salmon, halibut or trout, or in a baked potato; the steak is not given as a recipe, so this file is the butter only.",
+  "ingredients": [
+    {
+      "group": "Compound butter",
+      "ingredient": "butter-unsalted",
+      "text": "1 lb (454 g) unsalted butter, very soft",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "grab one lb ... of very softened butter",
+      "preparation": "very soft",
+      "t": 1051.28
+    },
+    {
+      "group": "Compound butter",
+      "ingredient": "parsley",
+      "text": "25 g parsley leaves, picked",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 grams ... of parsley",
+      "preparation": "leaves picked, stems discarded",
+      "t": 1088.64
+    },
+    {
+      "group": "Compound butter",
+      "ingredient": "chives",
+      "text": "10 g chives",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of ... chives",
+      "t": 1096.32
+    },
+    {
+      "group": "Compound butter",
+      "ingredient": "thyme-fresh",
+      "text": "3-4 g fresh thyme leaves (3.5 g used)",
+      "quantity": 3.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 to 4 g of fresh thyme leaves",
+      "preparation": "leaves picked",
+      "t": 1098.0
+    },
+    {
+      "group": "Compound butter",
+      "ingredient": "rosemary-fresh",
+      "text": "2-3 g fresh rosemary (2.5 g used)",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 to three grams of fresh rosemary",
+      "t": 1100.32
+    },
+    {
+      "group": "Compound butter",
+      "ingredient": "garlic",
+      "text": "10 g garlic, minced (2-3 large cloves)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g ... of minced garlic or about 2 or three ... large cloves",
+      "preparation": "minced",
+      "t": 1100.32
+    },
+    {
+      "group": "Compound butter",
+      "ingredient": "shallot",
+      "text": "20 g shallots, roughly chopped",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of shallots",
+      "preparation": "chopped into chunks",
+      "t": 1104.96
+    },
+    {
+      "group": "Compound butter",
+      "ingredient": "black-pepper",
+      "text": "2 g coarsely cracked black pepper",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of coarse ... crackback black pepper",
+      "t": 1111.2
+    },
+    {
+      "group": "Compound butter",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of salt",
+      "t": 1113.2
+    }
+  ],
+  "steps": [
+    {
+      "t": 1051,
+      "text": "Soften the butter until a finger presses in easily (near a warm oven for about 20 minutes if the kitchen is cold), spread out as separate sticks, and put it in a food processor."
+    },
+    {
+      "t": 1088,
+      "text": "Add the parsley leaves, chives, thyme, rosemary, garlic, shallot, pepper and salt."
+    },
+    {
+      "t": 1117,
+      "text": "Process until completely smooth and green, 3-5 minutes or longer, scraping down the sides as needed."
+    },
+    {
+      "t": 1181,
+      "text": "Spread the butter in a 14-16 inch line along two overlapping sheets of plastic wrap, roll it up into a tube, and twist and push the ends to tighten it into a firm log; prick any air pockets."
+    },
+    {
+      "t": 1246,
+      "text": "Roll it once more in a fresh sheet of plastic for an even cylinder, trim the excess wrap and chill at least 4 hours, ideally overnight."
+    },
+    {
+      "t": 1296,
+      "text": "Slice off 1/2 inch discs as needed and peel off the plastic. Rewrap the cut end; refrigerate, or freeze up to 3 months."
+    }
+  ]
+}

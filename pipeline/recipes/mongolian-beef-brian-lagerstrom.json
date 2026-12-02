@@ -1,0 +1,306 @@
+{
+  "slug": "mongolian-beef-brian-lagerstrom",
+  "market": "US",
+  "title": "Crispy Wok-Fried Mongolian Beef",
+  "summary": "Velveted flank steak tossed in cornstarch and shallow-fried in a wok until crisp, then glazed in a light brown-sugar soy sauce with dried chiles, ginger, garlic, bell peppers and scallions.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/oIrXVTyb5EE.json"
+  },
+  "cuisine": "Chinese-American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Epic Crispy Takeout Mongolian Beef at Home' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video shows a crispy wok version and a no-wok, non-fried version; this file is the wok version (the other is mongolian-beef-no-wok-brian-lagerstrom). Written recipe: https://brianlagerstrom.com/recipes/mongolian-beef/ (serves 4; prep 30 min, cook 20 min). Every marinade, aromatic and sauce amount is stated in grams in the video and matches the card, except: the baking soda (video: 1/4 tsp or a strong two-finger pinch; card 1 g), the flank (video: about 1 lb; card 450 g) and the bell peppers (video: two, no size; card 225 g, '2 medium', which we use). Bell pepper color is not stated in the video or on the card; red is assumed. The velveting marinade (soy, sesame oil, Shaoxing, baking soda, cornstarch, MSG) clings to the beef and is counted in full (house rule 3, a thick marinade that stays); he leaves any loose liquid in the bowl, which is small. Stir-fry oil: '2 to 3 tablespoons', we use 2 1/2 Tbsp; the 'touch more oil' before the peppers has no amount and is not counted. Dried chiles: 5-6, we use 5 1/2 (chile de árbol, 0.5 g each); they stay in the dish. The wok sauce is fully used to glaze the beef and is counted in full. Not counted: the optional 2:1 water-to-cornstarch slurry for a too-thin sauce (house rule 11) and the splash of water if the wok gets too dark (not added). Shaoxing wine is cooking alcohol (house rule 17); mirin is his substitute (not counted). Beef stock is store-bought (beef-broth). Flank steak is a new slug; top round is his cheaper substitute (not counted). Times are the card's; the beef marinates 10-15 minutes and rests 10 minutes after the dredge, while the vegetables and sauce are prepped (so the card's 30 minutes of prep overlaps those rests). Dredge (house rule 3): 'about a cup and a half' of cornstarch (card: 200 g), shaken off in a colander; 25% is counted, 3/8 cup. Frying: about 1 1/2 cups of peanut oil (a 6-7 second pour; card 360 ml) in the wok at 375-400°F, in three batches. The pot of oil is excluded; absorbed oil is 10% of the raw fried weight (house rule 2): beef 453.6 g + marinade 51.15 g (baking soda 1/4 tsp = 1.15 g at USDA 4.6 g/tsp) + counted cornstarch 48 g (3/8 cup at USDA 128 g/cup) = 552.7 g; x 10% = 55.3 g. He pours the oil off and keeps it for reuse.",
+  "ingredients": [
+    {
+      "group": "Beef",
+      "ingredient": "beef-flank-steak",
+      "text": "About 1 lb flank steak (or top round), sliced 1/4 inch against the grain",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "about 1 lb of flank steak",
+      "preparation": "cut into 3 strips with the grain, then 1/4-inch slices against the grain",
+      "t": 16.68
+    },
+    {
+      "group": "Marinade (stays on the beef)",
+      "ingredient": "soy-sauce",
+      "text": "10 g soy sauce",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of soy sauce",
+      "t": 55.0
+    },
+    {
+      "group": "Marinade (stays on the beef)",
+      "ingredient": "sesame-oil",
+      "text": "10 g sesame oil",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of sesame oil",
+      "t": 56.96
+    },
+    {
+      "group": "Marinade (stays on the beef)",
+      "ingredient": "shaoxing-wine",
+      "text": "15 g Shaoxing cooking wine (or mirin)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of shia cooking wine",
+      "t": 56.96
+    },
+    {
+      "group": "Marinade (stays on the beef)",
+      "ingredient": "baking-soda",
+      "text": "1/4 tsp baking soda (a strong two-finger pinch)",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/4 teaspoon of baking soda",
+      "t": 64.0
+    },
+    {
+      "group": "Marinade (stays on the beef)",
+      "ingredient": "cornstarch",
+      "text": "10 g cornstarch",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of cornstarch",
+      "t": 66.56
+    },
+    {
+      "group": "Marinade (stays on the beef)",
+      "ingredient": "msg",
+      "text": "5 g MSG",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of msg",
+      "t": 68.32
+    },
+    {
+      "group": "Cornstarch dredge (25% counted)",
+      "ingredient": "cornstarch",
+      "text": "About 1 1/2 cups (200 g) cornstarch, for dredging",
+      "quantity": "3/8",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "a cup and a half of plain corn starch",
+      "amount_source": "our_estimate",
+      "amount_note": "About 1 1/2 cups stated (card 200 g); 25% counted as dry dredge that sticks (house rule 3): 3/8 cup. He shakes off the excess in a colander.",
+      "t": 94.52
+    },
+    {
+      "group": "Frying",
+      "ingredient": "peanut-oil",
+      "text": "About 1 1/2 cups peanut oil, for frying",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "6 to 7 second glug of peanut oil or about 1 and 1/2 cups",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 256.519
+    },
+    {
+      "group": "Frying",
+      "ingredient": "peanut-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 55.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "6 to 7 second glug of peanut oil or about 1 and 1/2 cups",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule 2). Beef 1 lb = 453.6 g + marinade 51.15 g (10 soy + 10 sesame oil + 15 Shaoxing + 1.15 baking soda + 10 cornstarch + 5 MSG) + counted cornstarch dredge 3/8 cup = 48 g (USDA 128 g/cup) = 552.7 g; x 10% = 55.3 g.",
+      "t": 256.519
+    },
+    {
+      "group": "Stir-fry",
+      "ingredient": "peanut-oil",
+      "text": "A generous drizzle (2-3 Tbsp) peanut oil",
+      "quantity": "2 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a generous drizzle of peanut oil or about 2 to 3 tablespoons",
+      "amount_note": "Range in the video (2-3 Tbsp); we use the midpoint, 2 1/2 Tbsp.",
+      "t": 470.8
+    },
+    {
+      "group": "Stir-fry",
+      "ingredient": "dried-chili",
+      "text": "5-6 dried chiles de árbol",
+      "quantity": "5 1/2",
+      "unit": "pepper",
+      "basis": "stated",
+      "evidence": "5 to six dried chilies",
+      "amount_note": "Range 5-6 in the video and the card; we use the midpoint, 5 1/2.",
+      "t": 475.24
+    },
+    {
+      "group": "Stir-fry",
+      "ingredient": "green-onion",
+      "text": "75 g scallions (1 1/2 bunches), whites thinly sliced, greens cut in 2-inch lengths",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g or one and 1 half bunches of scallions",
+      "preparation": "whites thinly sliced; greens in 2-inch pieces, kept separate",
+      "t": 186.28
+    },
+    {
+      "group": "Stir-fry",
+      "ingredient": "ginger",
+      "text": "15 g ginger, grated (from a 3-inch knob)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of ginger",
+      "preparation": "microplaned, unpeeled",
+      "t": 491.199
+    },
+    {
+      "group": "Stir-fry",
+      "ingredient": "garlic",
+      "text": "25 g garlic (5-6 cloves), roughly minced",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of garlic",
+      "preparation": "smashed and roughly minced",
+      "t": 494.36
+    },
+    {
+      "group": "Stir-fry",
+      "ingredient": "peanut-oil",
+      "text": "A touch more peanut oil before the peppers",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a touch more oil goes in",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 507.52
+    },
+    {
+      "group": "Stir-fry",
+      "ingredient": "bell-pepper-red",
+      "text": "2 bell peppers (225 g), cut in 1/4-inch strips",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two bell pees",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/mongolian-beef/",
+      "preparation": "pith removed, 1/4-inch strips",
+      "amount_note": "Video: two bell peppers, no size or weight; card: 225 g bell peppers (2 medium). Color not stated in the video or card; red assumed.",
+      "t": 204.4
+    },
+    {
+      "group": "Wok sauce",
+      "ingredient": "brown-sugar",
+      "text": "60 g brown sugar",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 g of brown sugar",
+      "t": 230.959
+    },
+    {
+      "group": "Wok sauce",
+      "ingredient": "soy-sauce",
+      "text": "85 g soy sauce",
+      "quantity": 85,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "85 gr of soy sauce",
+      "t": 230.959
+    },
+    {
+      "group": "Wok sauce",
+      "ingredient": "beef-broth",
+      "text": "120 g store-bought beef stock",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "120 g of store bought beef stock",
+      "t": 233.959
+    },
+    {
+      "group": "Wok sauce",
+      "ingredient": "cornstarch",
+      "text": "5 g cornstarch",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 gr of corn starch",
+      "t": 236.319
+    }
+  ],
+  "steps": [
+    {
+      "t": 34,
+      "text": "Cut the flank into three long pieces with the grain, then slice each against the grain about 1/4 inch thick with a sharp knife."
+    },
+    {
+      "t": 52,
+      "text": "Toss the beef with the soy sauce, sesame oil, Shaoxing wine, baking soda, 10 g cornstarch and MSG, and marinate 10-15 minutes."
+    },
+    {
+      "t": 92,
+      "text": "Toss the beef in about 1 1/2 cups of cornstarch, leaving any loose marinade behind, until every piece is lightly coated. Shake off the excess in a colander or salad spinner, spread on a tray and rest 10 minutes so the starch hydrates."
+    },
+    {
+      "t": 154,
+      "text": "Meanwhile grate the ginger, roughly mince the garlic, slice the scallion whites thinly and cut the greens into 2-inch lengths (keep them apart), and cut the seeded, de-pithed bell peppers into 1/4-inch strips."
+    },
+    {
+      "t": 228,
+      "text": "Stir the brown sugar, soy sauce, beef stock and 5 g cornstarch together until the starch dissolves."
+    },
+    {
+      "t": 247,
+      "text": "Heat about 1 1/2 cups of peanut oil in a wok over medium heat to 375-400°F. Fry the beef in three batches, spread out, without touching it for 2 1/2-3 minutes, until crisp and starting to brown. Drain on paper towels."
+    },
+    {
+      "t": 451,
+      "text": "Pour off the frying oil, wipe the wok clean and heat it until very hot. Add 2-3 Tbsp peanut oil and the dried chiles and bloom 30 seconds."
+    },
+    {
+      "t": 485,
+      "text": "Add the scallion whites, then the ginger and garlic, and stir-fry about a minute over high heat, keeping everything moving."
+    },
+    {
+      "t": 507,
+      "text": "Add a little more oil and the bell peppers and stir-fry about 90 seconds; loosen any sticking with a splash of water if needed."
+    },
+    {
+      "t": 535,
+      "text": "Pour the sauce around the hot edge of the wok, bring to a simmer and cook 60-90 seconds until it thickens slightly."
+    },
+    {
+      "t": 553,
+      "text": "Add the crispy beef and toss right away so it is glazed but not swimming, fold in the scallion greens, and serve at once."
+    }
+  ]
+}

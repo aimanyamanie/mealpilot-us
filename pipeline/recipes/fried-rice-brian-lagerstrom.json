@@ -1,0 +1,184 @@
+{
+  "slug": "fried-rice-brian-lagerstrom",
+  "market": "US",
+  "title": "Egg and Scallion Fried Rice",
+  "summary": "Same-day jasmine rice cooked with less water and chilled on a tray, then wok-fried with soft-scrambled eggs, lots of scallions, and soy and oyster sauce poured around the hot edge.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/niYUYxe_HGc.json"
+  },
+  "cuisine": "Chinese-American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 25,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Real Chinese Takeout at Home' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes three dishes (fried rice, beef and broccoli, chow mein); each has its own written recipe and its own file. Written recipe: https://brianlagerstrom.com/recipes/fried-rice/ (serves 6; prep 10 min, cook 25 min, plus 30 min resting; the card files it as a side dish). The video does not give servings. Chilling the cooked rice on a tray takes 20-30 minutes (in notes, not in the times). Every amount except the oil is stated in the video and matches the card. Scallions: the video and card both say 75-100 g; we use the midpoint, 87.5 g. Part of them (the sliced greens) goes on at the end as garnish; the card's 75-100 g covers both, so there is no separate garnish line. Eggs: four in the video; the card says large. Oil: the video says a 'healthy drizzle' for the eggs and 'at least 2 tablespoons' for the rice; the card says about 2 Tbsp for each stage, so we count 2 Tbsp + 2 Tbsp. The 'little bit more oil' he adds while frying the rice has no amount and is not counted (this understates fat slightly). 'High smoke point oil' is entered as canola oil (neutral-oil proxy). Salt pinches are our estimates (house rule 4), calibrated on Brian's own statement in another video that two three-finger pinches of salt are about 10 g: a 'little pinch' = 0.5 g, a 'strong/generous pinch' = 3 g. Jasmine rice is entered dry, with its cooking water (no nutrients). He suggests frying the rice straight from the cooker if rushed (more broken grains); not a separate version.",
+  "ingredients": [
+    {
+      "group": "Fried rice",
+      "ingredient": "rice-long-grain-dry",
+      "text": "300 g jasmine rice, rinsed until the water runs clear",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "take 300 grams of jasmine rice",
+      "preparation": "rinsed well",
+      "t": 30.88
+    },
+    {
+      "group": "Fried rice",
+      "ingredient": "water",
+      "text": "270 g water, for cooking the rice (about 90% hydration)",
+      "quantity": 270,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "cook the rice with 270 gram of water",
+      "t": 59.68
+    },
+    {
+      "group": "Fried rice",
+      "ingredient": "egg",
+      "text": "4 large eggs, beaten",
+      "quantity": 4,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "crack four eggs",
+      "preparation": "beaten with the salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/fried-rice/",
+      "amount_note": "Video: four eggs; the card specifies 4 large eggs (size from the card).",
+      "t": 103.92
+    },
+    {
+      "group": "Fried rice",
+      "ingredient": "kosher-salt",
+      "text": "A little pinch of salt, beaten into the eggs",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a little pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "'A little pinch' (no weight given); counted as 0.5 g (house rule 4).",
+      "t": 105.36
+    },
+    {
+      "group": "Fried rice",
+      "ingredient": "green-onion",
+      "text": "75-100 g scallions, sliced, whites and greens separated (87.5 g used)",
+      "quantity": 87.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "chopping down some scallions ... 75 to maybe even 100 g",
+      "preparation": "thinly sliced, whites and greens separated",
+      "t": 87.04
+    },
+    {
+      "group": "Fried rice",
+      "ingredient": "canola-oil",
+      "text": "About 2 Tbsp high smoke point oil, for the eggs",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a healthy drizzle of high smoke point oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/fried-rice/",
+      "amount_note": "Video: 'a healthy drizzle'; card step 3: heat about 2 tbsp of oil for the eggs. Neutral oil entered as canola.",
+      "t": 174.16
+    },
+    {
+      "group": "Fried rice",
+      "ingredient": "canola-oil",
+      "text": "At least 2 Tbsp high smoke point oil, for the rice",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "at least 2 tablespoons of oil",
+      "t": 225.519
+    },
+    {
+      "group": "Fried rice",
+      "ingredient": "canola-oil",
+      "text": "A little more oil while frying the rice",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add in just a little bit more oil",
+      "excluded_reason": "amount not stated",
+      "in_nutrition": false,
+      "t": 247.92
+    },
+    {
+      "group": "Fried rice",
+      "ingredient": "soy-sauce",
+      "text": "50 g soy sauce",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 grams of soy sauce",
+      "t": 308.0
+    },
+    {
+      "group": "Fried rice",
+      "ingredient": "oyster-sauce",
+      "text": "25 g oyster sauce",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 grams of oyster sauce",
+      "t": 309.919
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "Rinse the jasmine rice, alternating between swishing it in a bowl of water and running it under the tap in a strainer, about three times, until the water runs clear."
+    },
+    {
+      "t": 59,
+      "text": "Cook the rice in a rice cooker with 270 g water, less than usual, so the grains come out firm."
+    },
+    {
+      "t": 85,
+      "text": "While it cooks, slice the scallions (keep the greens apart for the end) and beat the eggs with a little pinch of salt."
+    },
+    {
+      "t": 119,
+      "text": "Turn the cooked rice out onto a sheet tray, spread it gently into a thin layer, and chill it 20-30 minutes until cold."
+    },
+    {
+      "t": 171,
+      "text": "Heat a wok over medium-high with about 2 Tbsp oil, swirl, then pour in the eggs and tilt the wok to spread them thin. After about 20 seconds, scramble gently to about 85% done and set aside."
+    },
+    {
+      "t": 217,
+      "text": "Wipe the wok, add at least 2 Tbsp oil, then the cold rice. Keep it moving, breaking up clumps, for about 90 seconds, adding a little more oil if it looks dry."
+    },
+    {
+      "t": 278,
+      "text": "Add the scallions and fry about 60 seconds until softened, breaking up any last clumps."
+    },
+    {
+      "t": 294,
+      "text": "Return the eggs and break them into smaller pieces through the rice."
+    },
+    {
+      "t": 306,
+      "text": "Pour the soy and oyster sauce around the hot edge of the wok, toss until absorbed, and finish with the scallion greens."
+    }
+  ]
+}

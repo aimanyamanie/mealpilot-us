@@ -1,0 +1,156 @@
+{
+  "slug": "white-wine-butter-sauce-brian-lagerstrom",
+  "market": "US",
+  "title": "White Wine Butter Sauce with Lemon and Parsley",
+  "summary": "Shallots and plenty of garlic sweated soft, reduced with dry white wine and chicken stock, then mounted with cold butter and finished off the heat with lemon zest and parsley.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/kw7s-23JjPE.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '15 Minute Pan Sauces That Will INSTANTLY Make you a Better Cook' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Sauce 3 of 5. Written recipe: https://brianlagerstrom.com/recipes/lemon-butter-sauce/ ('White Wine Lemon Butter Sauce'; makes 1 cup of sauce; prep 10 min, cook 15 min). Servings: the card's 1 cup counted as 8 servings of 2 Tbsp (house rule 14, estimated). The video states the shallots, garlic, wine, stock, butter and parsley in grams. Chicken stock: 125 g in the video, 100 g on the card; the transcript wins. Olive oil: 'a nice squiggle', no amount in the video or on the card; our estimate is 1 Tbsp (it stays in the sauce). Salt: 'a little pinch' (card: small pinch kosher salt); our estimate 0.5 g (house rule 4). Lemon zest: 'half of a zest of one lemon' (card: zest of 1/2 lemon); converted by us to 3 g (USDA lemon peel is about 6 g per Tbsp, and one lemon gives about 1 Tbsp of zest). Butter: the video says only 'butter'; the card says unsalted. The optional splash of water to cool the pan, and the optional splash of cold water plus extra butter to re-emulsify a broken sauce, are not counted. Clam juice is his alternative to stock for seafood (not counted). He serves it over pounded, floured, pan-seared chicken cutlets, pan-roasted salmon, or shrimp scampi with pasta; none of those is described as a full recipe here, so this file is the sauce only.",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "A squiggle of olive oil (about 1 Tbsp)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a nice squiggle of ... olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a nice squiggle') or on the card ('olive oil'). 1 Tbsp is our estimate; it stays in the sauce.",
+      "t": 794.48
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "shallot",
+      "text": "100 g shallots, small dice",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of shallots",
+      "preparation": "small dice",
+      "t": 796.16
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "50 g garlic, minced (about 10 cloves)",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 ... g of minced garlic",
+      "preparation": "minced or pressed",
+      "t": 796.16
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "A little pinch of kosher salt",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a little ... pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little pinch'; card: small pinch kosher salt). 0.5 g is our estimate (house rule 4).",
+      "t": 801.279
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "white-wine",
+      "text": "250 g dry white wine (boxed Chardonnay or Pinot Grigio is fine)",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 gram of ... dry white wine",
+      "t": 850.88
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chicken-broth",
+      "text": "125 g store-bought chicken stock (or clam juice for seafood)",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 g of store-bought chicken ... stock",
+      "t": 902.32
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "butter-unsalted",
+      "text": "75 g cold unsalted butter, cubed",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 gram of cold cubed ... butter",
+      "preparation": "cold, cubed",
+      "t": 920.32
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 1/2 lemon",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "half of a zest of one ... lemon",
+      "amount_source": "our_estimate",
+      "amount_note": "Stated as the zest of 1/2 lemon (video and card). Our conversion: one lemon gives about 1 Tbsp zest, USDA lemon peel about 6 g per Tbsp, so about 3 g.",
+      "t": 972.32
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "parsley",
+      "text": "15 g parsley, very finely minced",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of very ... finely minced parsley",
+      "preparation": "very finely minced",
+      "t": 975.44
+    }
+  ],
+  "steps": [
+    {
+      "t": 772,
+      "text": "Heat a wide saucier over medium heat, add the olive oil, then the shallots, garlic and a pinch of salt."
+    },
+    {
+      "t": 807,
+      "text": "Sweat 5-6 minutes until soft and translucent; if the edges start to brown, add a splash of water to cool the pan."
+    },
+    {
+      "t": 850,
+      "text": "Add the white wine, bring it to a lively simmer and reduce until nearly dry, 2-3 minutes, when a spatula leaves a long trail."
+    },
+    {
+      "t": 902,
+      "text": "Add the chicken stock and reduce again to the same point, about a minute."
+    },
+    {
+      "t": 917,
+      "text": "Lower the heat and whisk in the cold butter constantly until the sauce is opaque and glossy. If it turns greasy, whisk in a splash of cold water and a little more cold butter."
+    },
+    {
+      "t": 970,
+      "text": "Turn off the heat and whisk in the lemon zest and parsley."
+    }
+  ]
+}

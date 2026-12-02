@@ -1,0 +1,456 @@
+{
+  "slug": "cheesy-stuffed-shells-brian-lagerstrom",
+  "market": "US",
+  "title": "Cheesy Stuffed Shells with Homemade Ricotta and Spicy Marinara",
+  "summary": "Jumbo pasta shells stuffed with fresh homemade ricotta, prosciutto, spinach, mozzarella and Parmesan, baked in a quick Calabrian-chili marinara until bubbling and browned.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/OdgOchwSifk.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 45,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Cheesy Stuffed Shells (Better Than Lasagna)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/cheesy-stuffed-shells/ (6 servings; prep 45 min, cook 30 min). Servings: the card says 6, and in the video he serves 3-4 of the 18-24 shells per person. Not in the times: the ricotta's 15-minute set and 20-30 minute drain (the drain overlaps the rest of the prep). Homemade ricotta: the milk (2,000 g), cream (200 g) and vinegar (100 g) are listed but not counted; the drained cheese is counted instead as 450 g whole-milk ricotta, the amount he gives for store-bought and the amount on the card. Because his ricotta is enriched with 200 g cream, USDA whole-milk ricotta probably understates its fat. Of the 15 g salt in the milk we count 2 g, the share held in the curds' moisture (arithmetic on the line). Pasta: he cooks the whole 340 g box (30-34 shells) but stuffs only 18-24; we count 21 of ~32 shells = 223 g. Olive oil: the two 3-second pours (frying the prosciutto, sweating the onion) are counted at about 1 Tbsp each and the oil tossed with the shells at 1 tsp; all our estimates (no amounts in the video or on the card). Salt: a strong pinch with the onion counted as 1 g (house rule 4); the pasta water and its salt are excluded. Black pepper: 20 cranks, about 0.6 g (our estimate). The crushed tomatoes are one 28 oz can (captions say '128 Oz'); the card says 800 g. Garlic: the card's 30 g, split 15 g + 15 g as in the video. Not counted (no amount): the 'liberal' Parmesan over the shells before baking, the Parmesan dusted on after baking and on each plate, the spicy finishing olive oil, and the splash of deglazing water; the Parmesan topping is a real part of the dish, so fat, protein and sodium are understated. Substitutions he mentions: a strong pinch of chili flakes if you can't find Calabrian chilies; store-bought ricotta (450 g). Calabrian chilies: the slug is a chilies-in-oil record. Parmesan (Parmigiano) uses animal rennet. Prosciutto is fried only briefly, not crisped.",
+  "ingredients": [
+    {
+      "group": "Fresh ricotta",
+      "ingredient": "milk-whole",
+      "text": "2,000 g (half gallon) whole milk",
+      "quantity": 2000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "pour 2,000 g or a half gallon of whole milk",
+      "in_nutrition": false,
+      "excluded_reason": "made into the ricotta; the drained ricotta is counted as the 450 g ricotta line",
+      "t": 23.199
+    },
+    {
+      "group": "Fresh ricotta",
+      "ingredient": "heavy-cream",
+      "text": "200 g heavy cream",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "along with 200 g of heavy cream",
+      "in_nutrition": false,
+      "excluded_reason": "made into the ricotta; the drained ricotta is counted as the 450 g ricotta line",
+      "t": 27.119
+    },
+    {
+      "group": "Fresh ricotta",
+      "ingredient": "kosher-salt",
+      "text": "15 g kosher salt, in the ricotta milk (most drains off with the whey)",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "15 g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "15 g stated, dissolved in 2,300 g of liquid (2,000 g milk + 200 g cream + 100 g vinegar) = 0.65% salt. Only the salt in the water the curds keep stays: about 450 g ricotta x ~72% water (USDA whole-milk ricotta) = ~324 g x 0.65% = ~2.1 g; we count 2 g. The rest leaves with the whey.",
+      "t": 29.199
+    },
+    {
+      "group": "Fresh ricotta",
+      "ingredient": "white-vinegar",
+      "text": "100 g white distilled vinegar",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 100 g of white distilled vinegar",
+      "in_nutrition": false,
+      "excluded_reason": "drains off with the whey",
+      "t": 49.399
+    },
+    {
+      "group": "Fresh ricotta",
+      "ingredient": "ricotta",
+      "text": "450 g fresh ricotta (the drained homemade batch; or 1 lb store-bought)",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "if you're using store-bought sub in 450 g or 1 lb worth",
+      "amount_note": "He makes his own ricotta from the milk, cream, salt and vinegar above and gives 450 g (1 lb) as the store-bought equivalent; the card's filling list also says 450 g ricotta. Counted as USDA whole-milk ricotta.",
+      "t": 470.4
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "water",
+      "text": "4-5 qt water, for boiling the pasta",
+      "quantity": "4 1/2",
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "four to 5 quarts of water",
+      "in_nutrition": false,
+      "excluded_reason": "pasta cooking water, drained",
+      "t": 137.599
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "kosher-salt",
+      "text": "A few handfuls of salt, for the pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a few handfuls of salt",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water",
+      "t": 143.04
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "One 340 g box jumbo pasta shells (30-34 shells; 18-24 are stuffed)",
+      "quantity": 223,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a large box of shell pasta ... box is 340 g ... 30 to 34 shells",
+      "amount_source": "our_estimate",
+      "amount_note": "340 g box stated (card: 340 g). He cooks the whole box (30-34 shells) because some tear, then stuffs 18-24 (card: 18-22). Counted share: 21 of about 32 shells = 66%; 340 x 21/32 = 223 g. The extra and torn shells are not part of the dish.",
+      "t": 145.12
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "olive-oil",
+      "text": "A little olive oil, tossed with the drained shells",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "hit these shells with a little bit of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a little bit') or on the card ('olive oil'). 1 tsp is our estimate for coating the drained shells.",
+      "t": 173.04
+    },
+    {
+      "group": "Prosciutto-spinach mix",
+      "ingredient": "prosciutto",
+      "text": "160 g sliced prosciutto (two 3 oz packages), minced",
+      "quantity": 160,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 3 oz packages or about 160 g of sliced pruto",
+      "preparation": "cut in 1/4-inch strips, then minced to bacon-bit size",
+      "t": 181.319
+    },
+    {
+      "group": "Prosciutto-spinach mix",
+      "ingredient": "olive-oil",
+      "text": "A 3-second squiggle of olive oil",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a 3 second squiggle of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount on the card ('a drizzle of olive oil'). A 3-second pour: about 1 Tbsp is our estimate.",
+      "t": 214.08
+    },
+    {
+      "group": "Prosciutto-spinach mix",
+      "ingredient": "garlic",
+      "text": "15 g garlic, minced",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 15 g of minced garlic",
+      "preparation": "minced",
+      "t": 238.0
+    },
+    {
+      "group": "Prosciutto-spinach mix",
+      "ingredient": "spinach",
+      "text": "One 8 oz (225 g) bag spinach",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "an 8 oz bag or 225 g of spinach",
+      "t": 248.04
+    },
+    {
+      "group": "Spicy marinara",
+      "ingredient": "olive-oil",
+      "text": "A 3-second squirt of olive oil",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a 3 second squirt of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount on the card ('a drizzle of olive oil'). A 3-second pour: about 1 Tbsp is our estimate.",
+      "t": 281.12
+    },
+    {
+      "group": "Spicy marinara",
+      "ingredient": "onion",
+      "text": "100 g onion, grated on the large holes of a box grater",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of grated onion",
+      "preparation": "grated (large holes)",
+      "t": 281.12
+    },
+    {
+      "group": "Spicy marinara",
+      "ingredient": "garlic",
+      "text": "15 g garlic, minced",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of garlic",
+      "preparation": "minced",
+      "t": 283.8
+    },
+    {
+      "group": "Spicy marinara",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the onions",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a strong pinch'; card: a pinch). 1 g of kosher salt is our estimate (house rule 4).",
+      "t": 283.8
+    },
+    {
+      "group": "Spicy marinara",
+      "ingredient": "calabrian-chili",
+      "text": "25 g chopped Calabrian chilies",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of chopped calabrian chilies",
+      "preparation": "chopped",
+      "t": 307.479
+    },
+    {
+      "group": "Spicy marinara",
+      "ingredient": "tomato-paste",
+      "text": "75 g (half a can) tomato paste",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g or a half can of tomato paste",
+      "t": 322.08
+    },
+    {
+      "group": "Spicy marinara",
+      "ingredient": "water",
+      "text": "A splash of water, to deglaze",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a splash of water to loosen up",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 335.4
+    },
+    {
+      "group": "Spicy marinara",
+      "ingredient": "tomatoes-crushed",
+      "text": "One 28 oz can crushed tomatoes",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "128 oz can of crushed tomatoes",
+      "amount_note": "The captions read '128 Oz can'; he means one 28 oz can. The card says 800 g (28 oz = 794 g); the video's 28 oz is used.",
+      "t": 338.8
+    },
+    {
+      "group": "Spicy marinara",
+      "ingredient": "kosher-salt",
+      "text": "7 g kosher salt",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 g of salt and 20 g of sugar",
+      "t": 341.12
+    },
+    {
+      "group": "Spicy marinara",
+      "ingredient": "sugar",
+      "text": "20 g sugar",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of sugar",
+      "t": 341.12
+    },
+    {
+      "group": "Spicy marinara",
+      "ingredient": "basil-fresh",
+      "text": "About 10 g fresh basil, cut in chiffonade",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10ish gams of chiffoned basil",
+      "preparation": "chiffonade",
+      "t": 412.44
+    },
+    {
+      "group": "Ricotta filling and topping",
+      "ingredient": "heavy-cream",
+      "text": "100 g heavy cream",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of heavy cream",
+      "t": 475.08
+    },
+    {
+      "group": "Ricotta filling and topping",
+      "ingredient": "mozzarella",
+      "text": "75 g shredded mozzarella",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of shredded m mozarella",
+      "preparation": "shredded",
+      "t": 478.039
+    },
+    {
+      "group": "Ricotta filling and topping",
+      "ingredient": "parmigiano-reggiano",
+      "text": "75 g grated Parmesan, for the filling",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of grated parmesan",
+      "preparation": "grated",
+      "t": 478.039
+    },
+    {
+      "group": "Ricotta filling and topping",
+      "ingredient": "black-pepper",
+      "text": "At least 20 cranks of fresh black pepper",
+      "quantity": 0.6,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "at least 20 cranks of fresh cracked black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "20 grinder cranks stated (card: 20 cranks). At about 0.03 g per crank, 0.6 g is our estimate (in line with the Steak Diane file's 0.5 g for 16-20 cranks).",
+      "t": 480.8
+    },
+    {
+      "group": "Ricotta filling and topping",
+      "ingredient": "egg",
+      "text": "1 large egg",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one large egg",
+      "t": 485.52
+    },
+    {
+      "group": "Ricotta filling and topping",
+      "ingredient": "parmigiano-reggiano",
+      "text": "A liberal amount of grated Parmesan, over the shells before baking",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a lib amount of grated parmesan",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 523.919
+    },
+    {
+      "group": "Ricotta filling and topping",
+      "ingredient": "parmigiano-reggiano",
+      "text": "More grated Parmesan, to finish and on each plate",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "dust this dish one more time with graded parm",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 567.48
+    },
+    {
+      "group": "Ricotta filling and topping",
+      "ingredient": "olive-oil",
+      "text": "Spicy finishing olive oil, drizzled on each plate",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "drip on some spicy finishing olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 578.68
+    }
+  ],
+  "steps": [
+    {
+      "t": 23,
+      "text": "For the ricotta, combine the whole milk, 200 g cream and 15 g salt in a saucepan. Warm over medium-low, stirring often so nothing scorches, until it reaches 190F (5-8 minutes)."
+    },
+    {
+      "t": 47,
+      "text": "Turn off the heat, pour the vinegar around the pot and stir it in very gently. Leave it undisturbed for 15 minutes to form curds; if it hasn't split cleanly, add a little more vinegar and reheat to 190F."
+    },
+    {
+      "t": 70,
+      "text": "Line a deep strainer with cheesecloth folded several times. Ladle the delicate curds in gently, pour in the rest, discard the whey and let the ricotta drain 20-30 minutes."
+    },
+    {
+      "t": 138,
+      "text": "Boil 4-5 quarts of well-salted water and cook the whole box of jumbo shells about 6 minutes, until just short of al dente. Drain, toss with a little olive oil and let cool."
+    },
+    {
+      "t": 184,
+      "text": "Stack the prosciutto, cut into 1/4-inch strips, then cross-cut into bacon-bit-sized pieces."
+    },
+    {
+      "t": 210,
+      "text": "In a Dutch oven over medium heat, add olive oil and the prosciutto and cook about 90 seconds to render some fat without crisping. Add 15 g garlic and cook a minute until fragrant."
+    },
+    {
+      "t": 248,
+      "text": "Add the spinach and cook about 2 minutes until wilted and most of the water is gone. Chop the mixture a few more times on a board and squeeze out excess water if you like."
+    },
+    {
+      "t": 273,
+      "text": "For the marinara, wipe out the pot, add olive oil, the grated onion, the other 15 g garlic and a pinch of salt, and sweat 5 minutes until soft."
+    },
+    {
+      "t": 307,
+      "text": "Stir in the Calabrian chilies and fry 2-3 minutes, then the tomato paste for about a minute until rusty orange."
+    },
+    {
+      "t": 335,
+      "text": "Loosen the bottom with a splash of water, add the crushed tomatoes, 7 g salt and the sugar, and simmer gently for 5 minutes."
+    },
+    {
+      "t": 411,
+      "text": "Turn off the heat and stir in the basil."
+    },
+    {
+      "t": 468,
+      "text": "In a bowl, mix the drained ricotta with the prosciutto-spinach mixture, 100 g cream, mozzarella, 75 g Parmesan, black pepper and the egg."
+    },
+    {
+      "t": 494,
+      "text": "Spoon 2-3 Tbsp of filling into each shell, press it in with your thumb and tuck it into a tight bundle. Nestle 18-24 stuffed shells into the sauce."
+    },
+    {
+      "t": 522,
+      "text": "Cover with grated Parmesan and bake at 425F with the lid on for 15 minutes, then uncovered for 15 more minutes until bubbling and browned."
+    },
+    {
+      "t": 567,
+      "text": "Dust with more Parmesan and serve 3-4 shells per person, finished with extra Parmesan and a drizzle of spicy olive oil."
+    }
+  ]
+}

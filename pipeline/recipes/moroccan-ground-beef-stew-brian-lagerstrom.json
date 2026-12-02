@@ -1,0 +1,347 @@
+{
+  "slug": "moroccan-ground-beef-stew-brian-lagerstrom",
+  "market": "US",
+  "title": "Moroccan-Spiced Ground Beef Stew with Chickpeas and Buttered Couscous",
+  "summary": "A 15-minute North African-style stew of ground beef, onion and garlic simmered with homemade ras el hanout, tomato paste and beef stock, finished with chickpeas and cilantro and served over buttered couscous.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/RS8yo3JEkoA.json"
+  },
+  "cuisine": "Moroccan",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Ways To Make Ground Beef Less Boring Under 30 Minutes' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Dish 4 of 5. He opens by saying each of the five dishes turns one pound of ground beef into dinner for four people, and that he uses 85/15 ground beef for every recipe in the video. Written recipe: https://www.brianlagerstrom.com/recipes/moroccan-stew (prep 10 min, cook 20 min; the card says 2 portions). Servings: 4, from the video's one-pound-for-four premise; the card's 2 portions disagrees. He calls it a 15-minute stew. Ras el hanout (batch rule): he adds 20 g of a homemade blend of 15 g smoked paprika, 3 g each turmeric, cumin and coriander, 1 g clove, 2 g cinnamon and a few shakes of cayenne (about 27.25 g, cayenne our estimate 0.25 g), so each spice counts 73.4% (20/27.25). Store-bought ras el hanout is his alternative (watch the salt). Smoked paprika uses the paprika slug (USDA has no smoked). Not counted: the card's extra 1 g ground cinnamon in the stew, which the video never mentions (cannot be quoted). Oil for browning: not mentioned for this dish in the video ('you guys know the drill'); counted at the card's 1 Tbsp olive oil. Brown sugar 5-10 g, midpoint 7.5 g. Chickpeas: one drained can = the card's 240 g. Buttered couscous: served in the video with the recipe 'in the description'; counted from the card (150 g couscous, 225 g water, 1 g salt, 15 g butter). The thinned Greek yogurt (with water, lemon juice and salt) and the cilantro garnish have no amounts and are not counted.",
+  "ingredients": [
+    {
+      "group": "Stew",
+      "ingredient": "olive-oil",
+      "text": "About 1 Tbsp olive oil, for browning the beef",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "you guys know the drill there",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/moroccan-stew",
+      "amount_note": "Video: he browns the beef 'you guys know the drill' (in the earlier dishes he adds oil first), no amount; card: 'a tbsp or so of olive oil'.",
+      "t": 825.44
+    },
+    {
+      "group": "Stew",
+      "ingredient": "beef-ground-85",
+      "text": "1 lb (450 g) 85/15 ground beef",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one pound of ground beef browned off",
+      "amount_note": "85/15: he says at 112 s that every recipe in the video uses 85/15.",
+      "t": 823.68
+    },
+    {
+      "group": "Stew",
+      "ingredient": "onion",
+      "text": "225 g onion, diced",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of diced onion",
+      "preparation": "diced",
+      "t": 831.44
+    },
+    {
+      "group": "Stew",
+      "ingredient": "garlic",
+      "text": "20 g garlic, pressed (4-5 cloves)",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of pressed garlic",
+      "preparation": "pressed",
+      "t": 833.92
+    },
+    {
+      "group": "Stew",
+      "ingredient": "flour-all-purpose",
+      "text": "15 g all-purpose flour (or gluten-free flour)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of allpurpose flour",
+      "t": 852.56
+    },
+    {
+      "group": "Ras el hanout (20 g of the blend used)",
+      "ingredient": "paprika",
+      "text": "15 g smoked paprika (in the ras el hanout blend)",
+      "quantity": 11.01,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "15 grams of smoked paprika ... 20 g of razal hanut spice blend",
+      "amount_note": "15 g stated for the blend. The blend is 15+3+3+3+1+2 = 27 g plus about 0.25 g cayenne = 27.25 g; he adds 20 g of it, so 20/27.25 = 73.4% counted: 15 x 0.734 = 11.01 g.",
+      "amount_source": "our_estimate",
+      "t": 867.199
+    },
+    {
+      "group": "Ras el hanout (20 g of the blend used)",
+      "ingredient": "turmeric",
+      "text": "3 g ground turmeric (in the ras el hanout blend)",
+      "quantity": 2.2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "three grams of turmeric ... 20 g of razal hanut spice blend",
+      "amount_note": "3 g stated for the blend. The blend is 15+3+3+3+1+2 = 27 g plus about 0.25 g cayenne = 27.25 g; he adds 20 g of it, so 20/27.25 = 73.4% counted: 3 x 0.734 = 2.2 g.",
+      "amount_source": "our_estimate",
+      "t": 869.12
+    },
+    {
+      "group": "Ras el hanout (20 g of the blend used)",
+      "ingredient": "cumin",
+      "text": "3 g ground cumin (in the ras el hanout blend)",
+      "quantity": 2.2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "three grams of cumin ... 20 g of razal hanut spice blend",
+      "amount_note": "3 g stated for the blend. The blend is 15+3+3+3+1+2 = 27 g plus about 0.25 g cayenne = 27.25 g; he adds 20 g of it, so 20/27.25 = 73.4% counted: 3 x 0.734 = 2.2 g.",
+      "qualifier": "ground",
+      "amount_source": "our_estimate",
+      "t": 869.12
+    },
+    {
+      "group": "Ras el hanout (20 g of the blend used)",
+      "ingredient": "coriander",
+      "text": "3 g ground coriander (in the ras el hanout blend)",
+      "quantity": 2.2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "three grams of coriander ... 20 g of razal hanut spice blend",
+      "amount_note": "3 g stated for the blend. The blend is 15+3+3+3+1+2 = 27 g plus about 0.25 g cayenne = 27.25 g; he adds 20 g of it, so 20/27.25 = 73.4% counted: 3 x 0.734 = 2.2 g.",
+      "amount_source": "our_estimate",
+      "t": 870.48
+    },
+    {
+      "group": "Ras el hanout (20 g of the blend used)",
+      "ingredient": "cloves",
+      "text": "1 g ground clove (in the ras el hanout blend)",
+      "quantity": 0.73,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "1 gram of ground clove ... 20 g of razal hanut spice blend",
+      "amount_note": "1 g stated for the blend. The blend is 15+3+3+3+1+2 = 27 g plus about 0.25 g cayenne = 27.25 g; he adds 20 g of it, so 20/27.25 = 73.4% counted: 1 x 0.734 = 0.73 g.",
+      "qualifier": "ground",
+      "amount_source": "our_estimate",
+      "t": 870.48
+    },
+    {
+      "group": "Ras el hanout (20 g of the blend used)",
+      "ingredient": "cinnamon",
+      "text": "2 g ground cinnamon (in the ras el hanout blend)",
+      "quantity": 1.47,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two grams of cinnamon ... 20 g of razal hanut spice blend",
+      "amount_note": "2 g stated for the blend. The blend is 15+3+3+3+1+2 = 27 g plus about 0.25 g cayenne = 27.25 g; he adds 20 g of it, so 20/27.25 = 73.4% counted: 2 x 0.734 = 1.47 g.",
+      "qualifier": "ground",
+      "amount_source": "our_estimate",
+      "t": 872.24
+    },
+    {
+      "group": "Ras el hanout (20 g of the blend used)",
+      "ingredient": "cayenne",
+      "text": "A few shakes of cayenne (in the ras el hanout blend)",
+      "quantity": 0.18,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a few shakes of cayenne pepper ... 20 g of razal hanut spice blend",
+      "amount_note": "'A few shakes' (card: 1 pinch); about 0.25 g in the blend is our estimate, and 73.4% of the blend is used: 0.25 x 0.734 = 0.18 g.",
+      "amount_source": "our_estimate",
+      "t": 874.0
+    },
+    {
+      "group": "Stew",
+      "ingredient": "tomato-paste",
+      "text": "About 35 g tomato paste",
+      "quantity": 35,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "tomato paste, about 35 g",
+      "t": 894.48
+    },
+    {
+      "group": "Stew",
+      "ingredient": "beef-base-paste",
+      "text": "15 g Better Than Bouillon beef base",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of better than bouan beef base",
+      "t": 897.36
+    },
+    {
+      "group": "Stew",
+      "ingredient": "beef-broth",
+      "text": "400 g beef stock",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 g of beeftock",
+      "t": 901.68
+    },
+    {
+      "group": "Stew",
+      "ingredient": "chickpeas-canned",
+      "text": "1 can chickpeas, drained (240 g)",
+      "quantity": 240,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a can of drained chickpeas",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/moroccan-stew",
+      "amount_note": "Video: one can, drained; card: 240 g chickpeas, drained, 1 can.",
+      "t": 913.279
+    },
+    {
+      "group": "Stew",
+      "ingredient": "brown-sugar",
+      "text": "5-10 g brown sugar",
+      "quantity": 7.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a little touch of brown sugar, like maybe 5 to 10 g",
+      "amount_note": "Range 5-10 g (video and card); midpoint 7.5 g.",
+      "t": 918.72
+    },
+    {
+      "group": "Stew",
+      "ingredient": "cilantro",
+      "text": "10 g fresh cilantro, chopped",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of chopped fresh cilantro",
+      "preparation": "chopped",
+      "t": 927.519
+    },
+    {
+      "group": "Buttered couscous",
+      "ingredient": "couscous-dry",
+      "text": "150 g couscous",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "some buttered moroccan couscous",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/moroccan-stew",
+      "amount_note": "Video: buttered couscous, 'recipe for this down in the description'; card buttered couscous: 150 g couscous.",
+      "t": 932.079
+    },
+    {
+      "group": "Buttered couscous",
+      "ingredient": "water",
+      "text": "225 g water",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "some buttered moroccan couscous",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/moroccan-stew",
+      "amount_note": "Card buttered couscous: 225 g water.",
+      "t": 932.079
+    },
+    {
+      "group": "Buttered couscous",
+      "ingredient": "kosher-salt",
+      "text": "1 g kosher salt",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "some buttered moroccan couscous",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/moroccan-stew",
+      "amount_note": "Card buttered couscous: 1 g kosher salt.",
+      "t": 932.079
+    },
+    {
+      "group": "Buttered couscous",
+      "ingredient": "butter-unsalted",
+      "text": "15 g butter",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "some buttered moroccan couscous",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/moroccan-stew",
+      "amount_note": "Card buttered couscous: 15 g butter (salted or unsalted not stated; unsalted used).",
+      "t": 932.079
+    },
+    {
+      "group": "To serve",
+      "ingredient": "yogurt-greek",
+      "text": "Greek yogurt thinned with water and lemon juice, seasoned with salt, to drizzle",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "drizzle on some greek yogurt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 939.12
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cilantro",
+      "text": "Chopped cilantro, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some chopped cilantro to bring some green",
+      "excluded_reason": "garnish with no amount",
+      "in_nutrition": false,
+      "t": 944.079
+    }
+  ],
+  "steps": [
+    {
+      "t": 823,
+      "text": "Brown the ground beef in a little oil in a 12-inch nonstick pan, breaking it into small crumbles."
+    },
+    {
+      "t": 831,
+      "text": "Add the onion and garlic and sauté over medium heat 4-5 minutes until the onion is translucent; don't use high heat or the garlic burns."
+    },
+    {
+      "t": 852,
+      "text": "Stir the spices for the ras el hanout together. Add the flour and 20 g of the blend to the pan and stir-fry about 60 seconds until the spices smell toasted and coat everything."
+    },
+    {
+      "t": 894,
+      "text": "Stir in the tomato paste, beef base and beef stock, bring to a simmer, and reduce about 10 minutes until it clings to the meat like a thin gravy."
+    },
+    {
+      "t": 913,
+      "text": "Add the drained chickpeas and simmer 2 minutes more, then stir in the brown sugar and the chopped cilantro."
+    },
+    {
+      "t": 932,
+      "text": "For the couscous: boil the water with the salt and butter, stir in the couscous, cover off the heat for 5 minutes, then fluff."
+    },
+    {
+      "t": 939,
+      "text": "Serve the stew over the couscous with a drizzle of Greek yogurt thinned with water, lemon juice and a pinch of salt, and more cilantro."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "chuck-eye-roast-brian-lagerstrom",
+  "market": "US",
+  "title": "Budget 'Prime Rib' Chuck Eye Roast",
+  "summary": "A boneless chuck eye roast, the rib-eye muscle's continuation into the shoulder, cooked exactly like prime rib: heavily salted and peppered, dry-brined overnight, seared hot and slow-roasted at 250°F until rosy.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/XufciNPDsv8.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 10,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 200,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Prime Rib Rules Every Home Cook Should Know' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video's main recipe is prime rib (prime-rib-brian-lagerstrom); this file is his budget 'poor man's prime rib', a whole 9-10 lb chuck eye roast cooked with the same method, which he roasts, slices and tastes in the video. Written recipe: https://brianlagerstrom.com/recipes/prime-rib/ covers only the prime rib; nothing on it is specific to the chuck eye. He gives no amounts for this roast beyond its size ('this whole 9 to 10 lb roast'), and says the process is exactly the same as the prime rib: salt and pepper heavily, refrigerate overnight, drizzle with oil, sear until golden, slow-roast at 250°F to 125°F inside. So every seasoning amount here is estimated from the prime rib version: salt 30 g (our estimate, as for the prime rib), black pepper 1/2 cup (the prime rib card's 'at least 1/2 cup'), and 2 Tbsp oil (our estimate; he only says 'drizzle with oil', and peanut is what he uses for the prime rib). Roast: we enter the midpoint, 9 1/2 lb, boneless, as bought. Servings: 6, estimated from the 1 1/2 lb per person he gives for prime rib (9.5 / 1.5 = 6.3, rounded down). Times are our estimate: about 15 minutes hands-on; cooking about 200 minutes (a 15-20 minute sear at 500°F as for the prime rib, then about 3 hours at 250°F, as he says for this roast). Not in the times (house rule 13): the overnight dry brine, the time to come to room temperature and any rest. He does not show the jus or horseradish sauce with this roast, so they are not included here (they are in the prime rib file). Chuck eye roast is a new slug. Lead change: servings set to 10, matching the prime rib card, instead of 6; 9.5 lb raw for 6 would be about 1.6 lb per serving.",
+  "ingredients": [
+    {
+      "group": "Roast",
+      "ingredient": "beef-chuck-eye-roast",
+      "text": "One whole 9-10 lb boneless chuck eye roast",
+      "quantity": "9 1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "whole 9 to 10 lb roast",
+      "amount_note": "Video: 9 to 10 lb; we use the midpoint, 9 1/2 lb. Boneless, as bought.",
+      "t": 473.879
+    },
+    {
+      "group": "Roast",
+      "ingredient": "kosher-salt",
+      "text": "Coarse kosher salt, very generously",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "salt and pepper the hell out of it",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount for this roast; he says to season it exactly like the prime rib. Our estimate 30 g, the same as the prime rib file (about 2 1/2 four-finger grips x 6 sides x 2 g).",
+      "t": 490.479
+    },
+    {
+      "group": "Roast",
+      "ingredient": "black-pepper",
+      "text": "Cracked black pepper, very generously (about 1/2 cup)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "salt and pepper the hell out of it",
+      "qualifier": "ground",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/prime-rib/",
+      "amount_note": "No amount for this roast. Scaled from the prime rib card ('at least a 1/2 cup, depending on roast size' for a 3-4.5 kg roast); this roast is about the same size, so 1/2 cup. Entered as ground pepper; cracked pepper is lighter per cup.",
+      "t": 490.479
+    },
+    {
+      "group": "Roast",
+      "ingredient": "peanut-oil",
+      "text": "A drizzle of oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "drizzle with oil sear until golden brown",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; our estimate 2 Tbsp, as for the prime rib (he uses peanut oil there; here he just says oil).",
+      "t": 496.28
+    }
+  ],
+  "steps": [
+    {
+      "t": 458,
+      "text": "Ask the butcher for a whole boneless chuck eye roast, the center of the rib-eye muscle where it runs into the shoulder."
+    },
+    {
+      "t": 488,
+      "text": "Season it very heavily with coarse kosher salt and cracked black pepper and refrigerate it uncovered overnight."
+    },
+    {
+      "t": 494,
+      "text": "Drizzle with oil, sear in a 500°F oven until golden brown, then slow-roast at 250°F until the center reads about 125°F, about 3 hours."
+    },
+    {
+      "t": 648,
+      "text": "Rest briefly, then slice; it should be rosy pink throughout, a little chewier than prime rib but very beefy."
+    }
+  ]
+}

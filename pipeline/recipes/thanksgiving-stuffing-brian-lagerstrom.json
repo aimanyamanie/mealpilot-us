@@ -1,0 +1,242 @@
+{
+  "slug": "thanksgiving-stuffing-brian-lagerstrom",
+  "market": "US",
+  "title": "Crispy-Edge Thanksgiving Stuffing with Golden Raisins",
+  "summary": "Oven-dried white bread cubes soaked in an eggy, bouillon-boosted chicken stock with buttery onion, celery and sage, plumped golden raisins and parsley, baked covered and then uncovered at high heat for crisp golden edges.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/vdH_3TWYpJI.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 90,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Thanksgiving Recipes You'll Come Back to Forever' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). One of seven dishes in the video. Written recipe: https://brianlagerstrom.com/recipes/thanksgiving-stuffing/ ('Crispy Edge Thanksgiving Stuffing'; 12 servings, 'a full 9x13 pan for 10-12 people'; prep 15 min, cook 1 hr 30 min). The raisin soak (15-20 min) overlaps the cooking. Amounts are stated in grams in the video and match the card, except: salt, which the video adds twice (5 g with the onion and celery, 5 g more with the parsley and seasonings) while the card lists 5 g once; the transcript wins, so 10 g in total. Ranges: poultry seasoning and black pepper '2 to three grams' each; we use the card's 3 g. Butter on top: '6 to eight very thin' pats; the card says six thin pads, which we use (USDA's pat weight may be a little high for 'very thin'). Butter: 'one stick' in the video; the card says 115 g unsalted. Bread: 'hardy white bread, crust and all' (card: hearty white bread), our white-bread slug. Better Than Bouillon: 50 g chicken base (card: chicken or turkey flavor); his alternative of half a ramen chicken packet is not counted. Not counted: the raisin soaking water (drained), the extra stock added only if the mix looks dry, and the butter for the pan (card only; no amount).",
+  "ingredients": [
+    {
+      "group": "Bread",
+      "ingredient": "white-bread",
+      "text": "750 g hearty white bread, crust on, in 1 1/2 inch cubes, dried",
+      "quantity": 750,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "750 gram of hardy white ... bread, crust and all",
+      "preparation": "1 1/2 inch cubes, oven-dried",
+      "t": 926.079
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "butter-unsalted",
+      "text": "1 stick (115 g) unsalted butter, melted",
+      "quantity": 1,
+      "unit": "stick",
+      "basis": "stated",
+      "evidence": "one stick of melted ... butter",
+      "t": 943.12
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "onion",
+      "text": "350 g onion, diced",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 gram of diced ... onion",
+      "preparation": "small dice",
+      "t": 945.04
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "celery",
+      "text": "250 g celery, diced",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 gram of diced celery",
+      "preparation": "small dice",
+      "t": 947.199
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "kosher-salt",
+      "text": "5 g coarse kosher salt, for the vegetables",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 gram of diced celery, and 5 g ... of salt",
+      "t": 947.199
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "sage-fresh",
+      "text": "5 g fresh sage, chopped",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of chopped fresh sage",
+      "preparation": "chopped",
+      "t": 981.68
+    },
+    {
+      "group": "Raisins",
+      "ingredient": "raisins-golden",
+      "text": "150 g golden raisins",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of golden ... raisin",
+      "t": 957.44
+    },
+    {
+      "group": "Raisins",
+      "ingredient": "water",
+      "text": "400-500 g water, to plump the raisins (drained)",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "cover it with about 4 ... to 500 g of water",
+      "in_nutrition": false,
+      "excluded_reason": "soaking water, drained",
+      "t": 959.6
+    },
+    {
+      "group": "Mix",
+      "ingredient": "parsley",
+      "text": "15 g parsley, finely minced",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of finely minced ... parsley",
+      "preparation": "finely minced",
+      "t": 1019.12
+    },
+    {
+      "group": "Mix",
+      "ingredient": "poultry-seasoning",
+      "text": "2-3 g poultry seasoning",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 to three grams of poultry ... seasoning",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/thanksgiving-stuffing/",
+      "amount_note": "Video: '2 to three grams'; the card's line gives 3 g poultry seasoning, which we use.",
+      "t": 1021.36
+    },
+    {
+      "group": "Mix",
+      "ingredient": "black-pepper",
+      "text": "2-3 g black pepper",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 to three grams of black ... pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/thanksgiving-stuffing/",
+      "amount_note": "Video: '2 to three grams'; the card's line gives 3 g black pepper, which we use.",
+      "t": 1022.959
+    },
+    {
+      "group": "Mix",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt, with the seasonings",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "pepper, 5 g of salt, then a whisked up",
+      "t": 1024.48
+    },
+    {
+      "group": "Mix",
+      "ingredient": "egg",
+      "text": "5 large eggs",
+      "quantity": 5,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "five large eggs",
+      "t": 1027.039
+    },
+    {
+      "group": "Mix",
+      "ingredient": "chicken-broth",
+      "text": "950 g chicken stock (plus more if dry)",
+      "quantity": 950,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "950 g of ... chicken stock",
+      "t": 1027.039
+    },
+    {
+      "group": "Mix",
+      "ingredient": "chicken-base-paste",
+      "text": "50 g Better Than Bouillon chicken base",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of Better Than ... Bon chicken base",
+      "t": 1029.679
+    },
+    {
+      "group": "Topping",
+      "ingredient": "butter-unsalted",
+      "text": "6-8 very thin pats of butter",
+      "quantity": 6,
+      "unit": "pat",
+      "basis": "stated",
+      "evidence": "top it with 6 ... to eight very thin ps of butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/thanksgiving-stuffing/",
+      "amount_note": "Video: '6 to eight very thin' pats; the card's method says six thin, evenly spaced pads of butter, which we use.",
+      "t": 1056.08
+    }
+  ],
+  "steps": [
+    {
+      "t": 924,
+      "text": "Cut the bread, crust and all, into 1 1/2 inch cubes, spread over two half sheet trays and dry at 275°F for 25-30 minutes (or leave out overnight) until firm and dry but not parched."
+    },
+    {
+      "t": 943,
+      "text": "Melt the butter in a large pan and cook the onion, celery and salt about 5 minutes, until their water is released and cooked off."
+    },
+    {
+      "t": 955,
+      "text": "Meanwhile cover the golden raisins with water, simmer 5 minutes, then leave them to soak off the heat 15-20 minutes and drain."
+    },
+    {
+      "t": 977,
+      "text": "Add the sage to the vegetables and cook another 4-5 minutes until fully tender, with no crunch left."
+    },
+    {
+      "t": 999,
+      "text": "In a very large bowl combine the bread, vegetables, drained raisins, parsley, poultry seasoning, pepper and salt."
+    },
+    {
+      "t": 1024,
+      "text": "Whisk the eggs, stock and chicken base together, pour over and toss until the bread is saturated; add a little more stock if it looks dry."
+    },
+    {
+      "t": 1050,
+      "text": "Press into a 9x13 pan, dot the top with thin pats of butter, cover with foil and bake at 375°F for about 45 minutes, until set."
+    },
+    {
+      "t": 1070,
+      "text": "Uncover, raise the oven to 450°F and bake 15-20 minutes more, until deeply golden with crisp edges."
+    }
+  ]
+}

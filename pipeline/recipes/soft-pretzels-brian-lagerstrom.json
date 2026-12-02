@@ -1,0 +1,178 @@
+{
+  "slug": "soft-pretzels-brian-lagerstrom",
+  "market": "US",
+  "title": "Salty Soft Pretzels",
+  "summary": "Eight classic twisted soft pretzels from the cold-fermented everything dough, dipped briefly in a boiling baking-soda bath, showered with flaky salt and baked deep brown.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/wiCEyvooYYI.json"
+  },
+  "cuisine": "German-American",
+  "course": "snack",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 20,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The 25 Minute No Knead Dough I Use to Make Everything' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video mixes one 'everything dough' and turns it into five breads: a large loaf, baguettes, pizza, bagels and soft pretzels. The dough is its own component recipe, and each bread is its own recipe that repeats the full dough. Written recipe: https://brianlagerstrom.com/recipes/everything-dough/ (no servings or times on the card; it gives the dough in grams and short methods for all five breads). Dough amounts are stated in grams in the video and match the card (450 g warm water at 86-90 F, 7 g instant yeast = one packet, 20 g sugar, 20 g olive oil, 15 g salt, 680 g all-purpose flour; about 1,192 g of dough). The card's 15 g salt = 2 1/2 tsp, a table-salt measure, so the salt slug is used. Active dry yeast works as a direct substitute. Fermentation (not in the times): 20-25 minutes covered at room temperature (about 50% rise), then overnight in the fridge (best at 24-48 hours, keeps up to 7 days), or 90 minutes more at room temperature for same-day use (weaker, less flavor). Eight 150 g pieces use the whole batch; servings = 8 pretzels (house rule 15). He bakes one tray of four and keeps four covered in the fridge for up to about three days. Times: cook 20 min (18-22 min at 425 F, video and card), stated; prep 25 min is our estimate (mixing, shaping, rolling 24-inch ropes, twisting, dipping). Not in the times: the fermentation above and the 10-minute rest. The soda bath (2,000 g water, about 225 g baking soda) is not counted: the pretzels spend only 10-20 seconds a side in it. Flaky salt: 'liberally', no amount; we count about 1 g per pretzel, 8 g in all (our estimate; salt slug, alias flaky salt). The dusting flour and the pan spray are not counted.",
+  "ingredients": [
+    {
+      "group": "Everything dough",
+      "ingredient": "water",
+      "text": "450 g warm water (86-90 F)",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 gram of warm water",
+      "t": 28.4
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "yeast-instant",
+      "text": "7 g instant yeast (one packet)",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 g of instant yeast",
+      "t": 39.2
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "sugar",
+      "text": "20 g sugar",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of sugar",
+      "t": 48.8
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "olive-oil",
+      "text": "20 g olive oil",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of olive oil",
+      "t": 51.039
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "salt",
+      "text": "15 g salt",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of salt",
+      "t": 51.039
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "flour-all-purpose",
+      "text": "680 g all-purpose flour",
+      "quantity": 680,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "680 g of allpurpose flour",
+      "t": 53.44
+    },
+    {
+      "group": "Shaping and baking",
+      "ingredient": "flour-all-purpose",
+      "text": "All-purpose flour, for dusting",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "dust the dough with a little flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 1114.64
+    },
+    {
+      "group": "Soda bath",
+      "ingredient": "water",
+      "text": "2 kg water, for the soda bath",
+      "quantity": 2,
+      "unit": "kg",
+      "basis": "stated",
+      "evidence": "2 kilos of water",
+      "in_nutrition": false,
+      "excluded_reason": "boiling bath, not eaten",
+      "t": 1128.559
+    },
+    {
+      "group": "Soda bath",
+      "ingredient": "baking-soda",
+      "text": "About 225 g baking soda, for the bath",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 grams of baking soda",
+      "in_nutrition": false,
+      "excluded_reason": "boiling bath, not eaten",
+      "t": 1133.919
+    },
+    {
+      "group": "Topping",
+      "ingredient": "salt",
+      "text": "Flaky salt, liberally",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "liberally with flaky salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('liberally... don't be shy'); about 1 g per pretzel is our estimate, x 8 = 8 g (house rule 4).",
+      "t": 1207.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 25,
+      "text": "Pour the warm water into a tall lidded container of about 6 quarts. Add the yeast, then the sugar, olive oil, salt and flour."
+    },
+    {
+      "t": 56,
+      "text": "Stir with a sturdy spoon about 15 seconds, until a shaggy mass forms, then wet your hand and squeeze the dough until no dry flour is left. Don't try to knead."
+    },
+    {
+      "t": 91,
+      "text": "Cover and leave at room temperature 20-25 minutes, until risen by about half."
+    },
+    {
+      "t": 114,
+      "text": "Refrigerate overnight (up to 7 days; 24-48 hours is the sweet spot), or for same-day use leave 90 minutes more at room temperature."
+    },
+    {
+      "t": 1103,
+      "text": "Cut the cold dough into eight 150 g pieces. Dust with flour, degas slightly, press into rectangles, fold toward you three or four times and roll into 8-inch cigars. Rest 10 minutes."
+    },
+    {
+      "t": 1128,
+      "text": "Bring 2 kg of water to a boil with about 225 g baking soda."
+    },
+    {
+      "t": 1146,
+      "text": "Roll each piece into a rope about 24 inches long, thicker (about 2 in) in the middle and about 1/2 in at the ends. Cross the ends, twist, and press them onto the sides of the loop. Set on sprayed sheet trays."
+    },
+    {
+      "t": 1170,
+      "text": "Boil two at a time about 10 seconds, flip, and 10-15 seconds more, then return them to a well-sprayed tray."
+    },
+    {
+      "t": 1205,
+      "text": "Sprinkle generously with flaky salt and bake at 425 F for 18-22 minutes, until deep brown."
+    }
+  ]
+}

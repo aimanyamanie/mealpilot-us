@@ -1,0 +1,190 @@
+{
+  "slug": "fettuccine-alfredo-e-pepe-brian-lagerstrom",
+  "market": "US",
+  "title": "Fettuccine Alfredo e Pepe",
+  "summary": "A cross between Alfredo and cacio e pepe: fettuccine tossed in a light half-and-half roux sauce with freshly grated pecorino and Parmesan and plenty of coarse black pepper.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/U4NZllj854o.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Restaurant Quality Pasta Sauces in 15 Minutes' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This file is the third of the five pasta dishes in the video (Alfredo e pepe with fettuccine); the others are separate files from the same transcript. Written recipe: https://brianlagerstrom.com/recipes/alfredo-e-pepe/ (serves 4; prep 5 min, cook 15 min). Every sauce amount is stated in grams in the video and matches the card (salt is kosher and butter unsalted per the card). He insists on grating the cheeses yourself. Garnish: the 'about a dozen cranks' of black pepper is a garnish with an amount, so it counts (house rule 8); about a dozen cranks per bowl over 4 bowls, about 1 g in total, is our estimate. Not counted: the extra grated cheese and the olive oil drizzle on top (no amounts), the salt in the pasta water (house rule 4), and the half cup of reserved pasta water.",
+  "ingredients": [
+    {
+      "group": "Cheese sauce",
+      "ingredient": "butter-unsalted",
+      "text": "50 g unsalted butter",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 gram of butter",
+      "t": 647.36
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "flour-all-purpose",
+      "text": "20 g all-purpose flour",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of allpurpose flour",
+      "t": 652.8
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "half-and-half",
+      "text": "500 g half-and-half",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "500 gram of half and half",
+      "t": 666.64
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "kosher-salt",
+      "text": "8 g kosher salt",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 g of salt",
+      "t": 722.079
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "black-pepper",
+      "text": "8 g coarsely cracked black pepper",
+      "quantity": 8,
+      "unit": "g",
+      "preparation": "coarsely cracked",
+      "basis": "stated",
+      "evidence": "8 g of black pepper",
+      "t": 722.079
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "pecorino-romano",
+      "text": "75 g pecorino, freshly grated",
+      "quantity": 75,
+      "unit": "g",
+      "preparation": "freshly grated",
+      "basis": "stated",
+      "evidence": "75 grams of grated pecorino cheese",
+      "t": 729.839
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "parmigiano-reggiano",
+      "text": "75 g Parmesan, freshly grated",
+      "quantity": 75,
+      "unit": "g",
+      "preparation": "freshly grated",
+      "basis": "stated",
+      "evidence": "75 grams of grated Parmesan cheese",
+      "t": 731.6
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "1 lb dried fettuccine",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one lb of fetuccini",
+      "t": 692.64
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "water",
+      "text": "About 1/2 cup reserved pasta water",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about a/2 cup of reserved pasta",
+      "in_nutrition": false,
+      "excluded_reason": "salted pasta-cooking water",
+      "t": 773.2
+    },
+    {
+      "group": "To serve",
+      "ingredient": "pecorino-romano",
+      "text": "More grated cheese, for serving",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a bunch more grated cheese",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 796.0
+    },
+    {
+      "group": "To serve",
+      "ingredient": "black-pepper",
+      "text": "About a dozen cranks of black pepper per bowl",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about a dozen cranks of black",
+      "amount_source": "our_estimate",
+      "amount_note": "About a dozen grinder cranks per bowl, 4 bowls: about 1 g in total is our estimate (garnish with an amount, house rule 8).",
+      "t": 798.16
+    },
+    {
+      "group": "To serve",
+      "ingredient": "olive-oil",
+      "text": "A drizzle of olive oil, for serving",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a drizzle of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 802.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 645,
+      "text": "Melt the butter in a warm pot, whisk in the flour until smooth, and cook it gently about 1 minute without browning."
+    },
+    {
+      "t": 666,
+      "text": "Whisk in the half-and-half and bring to a low simmer until thickened, then turn the heat to very low or off."
+    },
+    {
+      "t": 690,
+      "text": "Boil the fettuccine in salted water, stirring well in the first few minutes so the strands do not stick, and reserve some pasta water."
+    },
+    {
+      "t": 720,
+      "text": "Off the heat, whisk the salt, coarse black pepper, pecorino and Parmesan into the sauce until melted and smooth; add a touch of heat only if needed, as too much makes it grainy."
+    },
+    {
+      "t": 765,
+      "text": "When the pasta is just past al dente, drain it into the cheese sauce with about 1/2 cup of pasta water, toss and shake the pot until silky, keeping it slightly loose."
+    },
+    {
+      "t": 794,
+      "text": "Serve with more grated cheese, about a dozen cranks of black pepper and a drizzle of olive oil."
+    }
+  ]
+}

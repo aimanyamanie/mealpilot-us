@@ -1,0 +1,245 @@
+{
+  "slug": "shrimp-pesto-pasta-meal-prep-brian-lagerstrom",
+  "market": "US",
+  "title": "Smoky Shrimp Pesto Pasta with Garlicky Kale and Green Beans (Meal Prep)",
+  "summary": "Six meal-prep boxes of fusilli tossed with pesto and Parmesan, wok-charred green beans and kale steamed with garlic, and smoked-paprika shrimp seared in batches.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/n8dAvpqE0M4.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Healthy Meal Prep that ACTUALLY Tastes Good' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Meal 2 of 3. Written recipe: https://brianlagerstrom.com/recipes/healthy-meal-prep/ (one card for all three meals: 6 meals per recipe; prep 25 min, cook 30 min, which we use for each meal). Servings: 6, stated in the video (six 36 oz glass meal prep containers, three meals for two people) and on the card. They keep 3-5 days in the fridge. Video amounts win over the card: 2 lb shrimp (card 1 kg), 1 lb fusilli (card 450 g). Shrimp are 16/20 count, bought peeled and deveined with tails, which he pulls off (weight entered as bought). The salt-and-oil marinade stays on the shrimp and counts in full. Pasta water salt is excluded (house rule 4). Pasta is cooked slightly past al dente so it reheats well. Pesto is a store-bought fresh brand (captioned 'Sano'; new slug basil-pesto, contains Parmesan). Oil: the card has a single '10-15 g cooking oil' line; we count 12.5 g for the vegetables (stated, card) and our estimate of 12.5 g for each of the two shrimp batches (25 g). Salt for the vegetables: 'a little bit' and 'a strong pinch', our estimates 0.5 g and 1 g. Green beans are French haricots verts (green-beans slug). His swaps if you don't like the vegetables: broccolini and zucchini (not counted).",
+  "ingredients": [
+    {
+      "group": "Shrimp",
+      "ingredient": "shrimp",
+      "text": "2 lb peeled and deveined 16/20 shrimp, tails removed",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "2 lb of shrimp specifically a peeled in d vain 1620 count",
+      "preparation": "tails pulled off",
+      "amount_note": "Video: 2 lb (card: 1 kg). Bought peeled and deveined with tails on; he removes the tails, so the edible weight is slightly under 2 lb.",
+      "t": 403.8
+    },
+    {
+      "group": "Shrimp",
+      "ingredient": "paprika",
+      "text": "10 g smoked paprika",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of smoked paprika",
+      "t": 417.0
+    },
+    {
+      "group": "Shrimp",
+      "ingredient": "garlic-powder",
+      "text": "5 g garlic powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "five grams of garlic powder",
+      "t": 421.44
+    },
+    {
+      "group": "Shrimp",
+      "ingredient": "kosher-salt",
+      "text": "10 g kosher salt",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams of salt",
+      "t": 423.24
+    },
+    {
+      "group": "Shrimp",
+      "ingredient": "olive-oil",
+      "text": "25 g olive oil",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 grams of olive oil",
+      "t": 423.24
+    },
+    {
+      "group": "Shrimp",
+      "ingredient": "canola-oil",
+      "text": "Cooking oil for searing the shrimp in two batches",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "more oil goes in",
+      "amount_note": "No amount in the video. The card lists one '10-15 g cooking oil' line; we take 12.5 g per wok use, two shrimp batches = 25 g (our estimate).",
+      "amount_source": "our_estimate",
+      "t": 607.8
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "kosher-salt",
+      "text": "A strong grip of salt, for the pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a strong grip of salt",
+      "excluded_reason": "salt in pasta-cooking water",
+      "in_nutrition": false,
+      "t": 440.16
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "1 lb fusilli",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one pound of fusili",
+      "amount_note": "Video: 1 lb; card: 450 g.",
+      "t": 441.759
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "basil-pesto",
+      "text": "150 g store-bought basil pesto",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of tasty pre-made pesto",
+      "t": 490.639
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "parmigiano-reggiano",
+      "text": "30 g grated Parmesan",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of gra ated parmesan",
+      "preparation": "grated",
+      "t": 506.8
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "canola-oil",
+      "text": "Cooking oil, for the green beans and kale",
+      "quantity": 12.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "into some hot oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/healthy-meal-prep/",
+      "amount_note": "Video: 'some hot oil', no amount; card: 10-15 g cooking oil, midpoint 12.5 g.",
+      "t": 529.88
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "green-beans",
+      "text": "About 400 g French green beans (haricots verts), cut in 1-inch pieces",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "specifically french style hero ... in total i need about 400 g",
+      "preparation": "cut in 1-inch pieces",
+      "t": 471.0
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "kosher-salt",
+      "text": "A little salt, for the green beans",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a little bit of salt",
+      "amount_note": "No amount in the video; card: 'kosher salt for ... veggies'. 0.5 g is our estimate (house rule 4).",
+      "amount_source": "our_estimate",
+      "t": 531.68
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "kale",
+      "text": "About 300 g kale (2 bunches), stemmed and sliced in 1/2-inch strips",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two bunches of kale yields about 300 g",
+      "preparation": "stems removed, sliced in 1/2-inch strips",
+      "t": 466.319
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the kale",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "then a strong pinch of salt and",
+      "amount_note": "No amount in the video or on the card; 1 g is our estimate of a strong pinch (house rule 4).",
+      "amount_source": "our_estimate",
+      "t": 554.92
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "garlic",
+      "text": "15 g garlic, minced",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of minced garlic",
+      "preparation": "minced",
+      "t": 565.32
+    }
+  ],
+  "steps": [
+    {
+      "t": 396,
+      "text": "Put a large pot of water on to boil."
+    },
+    {
+      "t": 403,
+      "text": "Pull the tails off the shrimp and toss them in a bowl with the smoked paprika, garlic powder, salt and olive oil; let them sit while you cook."
+    },
+    {
+      "t": 438,
+      "text": "Salt the boiling water well and cook the fusilli until a little past al dente."
+    },
+    {
+      "t": 453,
+      "text": "Meanwhile stem the kale and slice it into 1/2-inch strips, and cut the green beans into 1-inch pieces."
+    },
+    {
+      "t": 487,
+      "text": "Drain the pasta, stir in the pesto and Parmesan, and divide it among six containers."
+    },
+    {
+      "t": 529,
+      "text": "Heat a wok over high heat with oil, add the green beans and a little salt, and char them about 2 minutes."
+    },
+    {
+      "t": 553,
+      "text": "Add the kale and a pinch of salt and toss about a minute until wilted. Add the garlic, stir 30 seconds, then cover and cook over medium heat 2 minutes until tender. Divide among the containers."
+    },
+    {
+      "t": 605,
+      "text": "Wipe out the wok, reheat it with more oil, and sear half the shrimp about 2 minutes until mostly opaque, then flip briefly to finish, keeping them slightly underdone for reheating. Repeat with the rest and divide among the containers."
+    }
+  ]
+}

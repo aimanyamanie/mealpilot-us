@@ -1,0 +1,324 @@
+{
+  "slug": "mexican-chicken-rajas-meal-prep-brian-lagerstrom",
+  "market": "US",
+  "title": "Mexican-Spiced Chicken with Light Rajas and Refried Black Beans (Meal Prep)",
+  "summary": "Six meal-prep boxes of chili-and-cumin roasted chicken thighs shredded in their pan juices, charred pepper-onion-corn rajas lightened with sour cream, and garlicky refried black beans.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/n8dAvpqE0M4.json"
+  },
+  "cuisine": "Mexican",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Healthy Meal Prep that ACTUALLY Tastes Good' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Meal 3 of 3. Written recipe: https://brianlagerstrom.com/recipes/healthy-meal-prep/ (one card for all three meals: 6 meals per recipe; prep 25 min, cook 30 min, which we use for each meal). Servings: 6, stated in the video (six 36 oz glass meal prep containers, three meals for two people) and on the card. They keep 3-5 days in the fridge. He says each box has about 50-55 g protein. Video amounts win over the card: 2 lb chicken thighs (card 1 kg), 300 g onion (card 400 g), 300-350 g peppers (midpoint 325 g; card 400 g), 10 g garlic in the rajas (card 15 g), 5-10 g garlic in the beans (midpoint 7.5 g; card 10 g). Peppers: New Mexico, Anaheim or poblano; New Mexico (first named) is counted with a proxy slug. Rajas salt: a strong pinch in the video, the card's 10 g counted. Beans (judgment call): the video uses three drained 15-oz cans (two pureed with cumin and salt, one stirred in whole). He says 'pinto or black' but uses black beans, which we count. The card's 1275 g 'drained' looks like 3 x 425 g net can weight, so we estimate drained beans at 255 g per can (765 g total). About 3 Tbsp reserved bean liquid loosens the puree; not counted (no matching ingredient, small). Oil for the rajas and the beans has no amount anywhere; our estimates 15 g and 10 g. Splashes of water (rajas, beans) are not listed; the 1/2 cup of water that deglazes the chicken pan is listed. The sour cream can be swapped for Greek yogurt (not counted). Chicken roasts 25 minutes at 425 F.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "2 lb boneless, skinless chicken thighs",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "2 lbs of boneless skinless chicken dyes",
+      "amount_note": "Video: 2 lb; card: 1 kg.",
+      "t": 678.6
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "olive-oil",
+      "text": "About 20 g olive oil",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a long ziggy of olive oil about 20 g worth",
+      "t": 683.079
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "kosher-salt",
+      "text": "10 g kosher salt",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "then 10 g of salt",
+      "t": 685.24
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "chili-powder",
+      "text": "10 g chili powder",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of chili powder",
+      "t": 685.24
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "cumin",
+      "text": "5 g ground cumin",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of ground cumin",
+      "qualifier": "ground",
+      "t": 688.36
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "oregano-dried",
+      "text": "1 g dried oregano",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 g of dried oregano",
+      "t": 688.36
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "onion-powder",
+      "text": "5 g onion powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of onion powder",
+      "t": 691.44
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "garlic-powder",
+      "text": "5 g garlic powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of garlic powder",
+      "t": 694.04
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "water",
+      "text": "1/2 cup water, to deglaze the sheet pan",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "pour in a/ cup of water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/healthy-meal-prep/",
+      "amount_note": "Caption garbled ('a/ cup'); card: 1/2 c (110 g) water.",
+      "t": 774.44
+    },
+    {
+      "group": "Rajas",
+      "ingredient": "canola-oil",
+      "text": "Oil, for charring the vegetables",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "back into some hot oil",
+      "amount_note": "No amount in the video or on the card ('preheat wok over high with oil'); 15 g (about 1 Tbsp) is our estimate.",
+      "amount_source": "our_estimate",
+      "t": 783.36
+    },
+    {
+      "group": "Rajas",
+      "ingredient": "onion",
+      "text": "300 g onion (1 large), thinly sliced pole to pole",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one large onion ... in total i want 300 g",
+      "preparation": "sliced pole to pole, no thicker than 1/4 inch",
+      "amount_note": "Video: 300 g; card: 400 g yellow onion. The transcript wins.",
+      "t": 717.279
+    },
+    {
+      "group": "Rajas",
+      "ingredient": "anaheim-pepper",
+      "text": "300-350 g New Mexico, Anaheim or poblano peppers (4-5), in 1/4-inch strips",
+      "quantity": 325,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "new mexico or anaheim or pablano peppers ... about 300 to 350 gams of peppers",
+      "preparation": "sliced in 1/4-inch strips",
+      "amount_note": "Video: 300-350 g, midpoint 325 g (card: 400 g). New Mexico, the first named, is counted (proxy in new_g9.csv).",
+      "t": 726.56
+    },
+    {
+      "group": "Rajas",
+      "ingredient": "kosher-salt",
+      "text": "10 g kosher salt (a strong pinch in the video)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "the peppers a strong pinch of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/healthy-meal-prep/",
+      "amount_note": "Video: 'a strong pinch of salt'; card rajas: 10 g kosher salt.",
+      "t": 785.16
+    },
+    {
+      "group": "Rajas",
+      "ingredient": "garlic",
+      "text": "10 g garlic, minced",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of minced garlic",
+      "preparation": "minced",
+      "amount_note": "Video: 10 g; card: 15 g. The transcript wins.",
+      "t": 819.0
+    },
+    {
+      "group": "Rajas",
+      "ingredient": "corn-frozen",
+      "text": "150 g frozen corn",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of frozen corn",
+      "t": 820.76
+    },
+    {
+      "group": "Rajas",
+      "ingredient": "sour-cream",
+      "text": "150 g sour cream (or Greek yogurt)",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g dup of sour cream",
+      "t": 835.48
+    },
+    {
+      "group": "Refried beans",
+      "ingredient": "black-beans-canned",
+      "text": "2 cans black (or pinto) beans, drained, pureed",
+      "quantity": 510,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two drained cans of pinto or black beans",
+      "amount_note": "Video: two drained cans (he says 'my pureed black beans' later). Our conversion: 255 g drained per 15-oz can x 2 = 510 g. The card's 1275 g 'drained' for all three cans equals 3 x 425 g, the net (undrained) weight of a 15-oz can, so we do not use it.",
+      "amount_source": "our_estimate",
+      "t": 737.959
+    },
+    {
+      "group": "Refried beans",
+      "ingredient": "cumin",
+      "text": "5 g ground cumin",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of cumin and 5 g of salt",
+      "qualifier": "ground",
+      "t": 740.519
+    },
+    {
+      "group": "Refried beans",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of cumin and 5 g of salt",
+      "t": 740.519
+    },
+    {
+      "group": "Refried beans",
+      "ingredient": "canola-oil",
+      "text": "Oil, for frying the garlic and beans",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "minced garlic in some oil",
+      "amount_note": "No amount in the video or on the card; 10 g is our estimate.",
+      "amount_source": "our_estimate",
+      "t": 863.079
+    },
+    {
+      "group": "Refried beans",
+      "ingredient": "garlic",
+      "text": "5-10 g garlic, minced",
+      "quantity": 7.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 to 10 g of minced garlic",
+      "preparation": "minced",
+      "amount_note": "Range 5-10 g, midpoint 7.5 g (card: 10 g).",
+      "t": 861.24
+    },
+    {
+      "group": "Refried beans",
+      "ingredient": "black-beans-canned",
+      "text": "1 can whole black beans, drained",
+      "quantity": 255,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a third can of drained whole black beans",
+      "amount_note": "Video: one drained can; our conversion: 255 g drained per 15-oz can (see the pureed-bean line).",
+      "amount_source": "our_estimate",
+      "t": 889.32
+    }
+  ],
+  "steps": [
+    {
+      "t": 678,
+      "text": "Heat the oven to 425 F. On a sheet pan, toss the chicken thighs with the olive oil, salt, chili powder, cumin, oregano, onion powder and garlic powder."
+    },
+    {
+      "t": 706,
+      "text": "Roast about 25 minutes until browned and cooked through."
+    },
+    {
+      "t": 715,
+      "text": "Meanwhile slice the onion thinly from pole to pole and cut the peppers into 1/4-inch strips."
+    },
+    {
+      "t": 736,
+      "text": "Puree two cans of drained beans in a food processor with the cumin and salt, adding about 3 Tbsp of the reserved bean liquid to loosen."
+    },
+    {
+      "t": 772,
+      "text": "When the chicken comes out, pour 1/2 cup water onto the hot sheet pan to soften the browned drippings, and let the chicken rest."
+    },
+    {
+      "t": 783,
+      "text": "Heat a wok over high heat with oil, add the onion, peppers and salt, and char 6-8 minutes until blistered and softened."
+    },
+    {
+      "t": 819,
+      "text": "Add the garlic and frozen corn and keep searing over the highest heat about 5 minutes until soft but not mushy."
+    },
+    {
+      "t": 835,
+      "text": "Stir in the sour cream and a splash of water and cook about 2 minutes until it coats the vegetables. Divide among six containers."
+    },
+    {
+      "t": 859,
+      "text": "Sizzle the garlic in a little oil over medium heat 30-60 seconds, add the bean puree (with a splash of water if the garlic browns), and fry 3-4 minutes."
+    },
+    {
+      "t": 887,
+      "text": "Stir in the third can of whole drained beans and cook about 3 minutes until thick. Divide among the containers."
+    },
+    {
+      "t": 904,
+      "text": "Scrape up the pan juices, shred the chicken on the sheet pan, toss it with the juices, and divide it among the containers."
+    }
+  ]
+}

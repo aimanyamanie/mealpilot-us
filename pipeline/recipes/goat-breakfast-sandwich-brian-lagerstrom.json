@@ -1,0 +1,158 @@
+{
+  "slug": "goat-breakfast-sandwich-brian-lagerstrom",
+  "market": "US",
+  "title": "Brioche Egg, Ham and American Cheese Breakfast Sandwich",
+  "summary": "A toasted brioche bun with a quick Dijon-mayo spread, thin-shaved ham and a fried egg whose yolk is broken and flipped so it sets jammy, topped with melted American cheese.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/IfLBNKsOGtw.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 1,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 5,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Effortless 15 Minute Breakfasts' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Breakfast 1 of 5 in the video (one file per breakfast). Written recipe: https://brianlagerstrom.com/recipes/best-quick-breakfast-sandwich/ ('GOAT Breakfast Sandwich'; 1 sandwich; prep 5 min, cook 5 min). The auto-style captions garble a few words: the bun is 'bio bun' (brioche, per the card) and the spread is 'DJese' made with 'don mustard' (Dijonnaise, Dijon mustard). Dijonnaise (house rule 10): he mixes 50 g mayonnaise and 25 g Dijon (card: same) and says it is more than the sandwich needs; he spreads 'a teaspoon or so' on the bottom bun. We take 1 tsp of the spread as about 5 g (our estimate), so 5 / 75 g = 6.7% of the batch is counted; the full batch stays in each line's text. Oil: 'a little squirt' to toast the bun and 'a touch more' for the egg, no amounts (card: 'a little bit of oil' / 'a small amount of oil'); we count 1 tsp and 1/2 tsp of neutral oil (canola slug), both our estimates. Salt on the egg ('a little bit'): 0.25 g kosher salt, our estimate (house rule 4). Ham: he states three very thin shaved slices; the card gives no amount. USDA's ham slice is a regular deli slice, heavier than shaved ham, so we enter grams: about 12 g per shaved slice, 36 g in all (our estimate). The card also says to warm the ham in the pan; in the video it goes on cold, so no extra step. Brioche bun count from the video and card (1); its weight is left to the USDA record.",
+  "ingredients": [
+    {
+      "group": "Dijonnaise (about 1 tsp of the batch used)",
+      "ingredient": "mayonnaise",
+      "text": "50 g mayonnaise",
+      "quantity": 3.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 grams of standard issue mayonnaise",
+      "amount_source": "our_estimate",
+      "amount_note": "50 g stated (full batch of 75 g). He spreads 'a teaspoon or so', about 5 g (our estimate), so 5 / 75 = 6.7% is counted (house rule 10): 50 x 0.067 = 3.3 g.",
+      "t": 33.68
+    },
+    {
+      "group": "Dijonnaise (about 1 tsp of the batch used)",
+      "ingredient": "dijon-mustard",
+      "text": "25 g Dijon mustard",
+      "quantity": 1.7,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 grams of don mustard",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (full batch of 75 g). 6.7% counted, as for the mayonnaise (house rule 10): 25 x 0.067 = 1.7 g.",
+      "t": 35.44
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "canola-oil",
+      "text": "A little neutral oil, to toast the bun",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "add in a little squirt of oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little squirt... nothing crazy'; card: a little bit of oil). 1 tsp is our estimate.",
+      "t": 75.04
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "brioche-bun",
+      "text": "1 soft brioche bun, toasted cut side down",
+      "quantity": 1,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "squishy bio bun",
+      "preparation": "split, toasted in oil",
+      "t": 78.56
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "canola-oil",
+      "text": "A touch more neutral oil, for the egg",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "just a touch more oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('just a touch more oil'). 1/2 tsp is our estimate.",
+      "t": 119.84
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "egg",
+      "text": "1 large egg",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "crack in a large egg",
+      "t": 121.439
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "kosher-salt",
+      "text": "A little salt, for the egg",
+      "quantity": 0.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "hit that with a little bit of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little bit of salt'). 0.25 g kosher salt is our estimate (house rule 4).",
+      "t": 131.039
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "american-cheese",
+      "text": "1 slice Kraft American cheese",
+      "quantity": 1,
+      "unit": "slice",
+      "basis": "stated",
+      "evidence": "one craft American single",
+      "t": 156.4,
+      "qualifier": "(3/4 oz)"
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "ham",
+      "text": "3 very thin shaved slices of ham",
+      "quantity": 36,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "three slices of very thinly shaved ham",
+      "amount_source": "our_estimate",
+      "amount_note": "3 slices stated. USDA's ham slice is a regular deli slice; shaved slices are much thinner, so we use about 12 g per slice (our estimate): 3 x 12 = 36 g.",
+      "t": 192.879
+    }
+  ],
+  "steps": [
+    {
+      "t": 33,
+      "text": "Stir the mayonnaise and Dijon together to make Dijonnaise. You only need a teaspoon or so; the rest keeps in the fridge for other sandwiches."
+    },
+    {
+      "t": 72,
+      "text": "Heat a 10-inch nonstick pan over medium with a little oil. Toast the brioche bun cut side down, sliding it around to coat, until golden, about 30 seconds. Set aside."
+    },
+    {
+      "t": 119,
+      "text": "Add a touch more oil, lower the heat to medium-low and crack in the egg. Salt it lightly and fry about 60 seconds, until the white sets underneath without crisping."
+    },
+    {
+      "t": 146,
+      "text": "Break the yolk, flip the egg and lay the American cheese on top. Cook about 45 seconds more, until the cheese just melts and the yolk is set at the edges but jammy in the middle."
+    },
+    {
+      "t": 183,
+      "text": "Spread about a teaspoon of Dijonnaise on the bottom bun, add the ham, then the cheesy egg and the bun top. Press gently and eat."
+    }
+  ]
+}

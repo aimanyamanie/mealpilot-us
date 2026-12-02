@@ -1,0 +1,300 @@
+{
+  "slug": "creamy-tuscan-chicken-pasta-brian-lagerstrom",
+  "market": "US",
+  "title": "Creamy Tuscan Chicken Pasta",
+  "summary": "Fusilli in a half-and-half sauce with onion, garlic and Calabrian chili, chopped spinach, artichokes and sun-dried tomatoes, finished with diced rotisserie chicken, butter and Parmesan.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/blIoTNj-dN0.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '30 Minute Meals That Start with a Rotisserie Chicken' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). One of five dishes in the video, each written up as its own recipe. Written recipe: https://www.brianlagerstrom.com/recipes/rotisserie-chicken-meals (one page with all five dishes). Note: on 2026-12-01 a direct request to that address returned 'page not found', but a web fetch of it returned the recipe cards used here and the Wayback Machine lists a 2025-12-10 snapshot; the page may since have been taken down. Rotisserie chicken (ingredient chicken-rotisserie-meat) is entered as cooked, picked meat (white and dark mixed), as the video weighs it: he standardizes one bird at 650 g of picked meat ('standardized at 650 g'; a whole bird gives 600-750 g). This dish uses half a bird: 325 g of meat. Card: 'Creamy Tuscan Chicken Pasta (4 servings)', no times; the video says it takes 'about 15 to 20 minutes' (the knife work happens while things cook), so cook 20 min and no separate prep time. Pasta boils 8-9 minutes; the sauce takes about 10. He says a double batch with a whole bird feeds 5-8. All main amounts are stated in grams in the video and match the card (card: unsalted butter; canned artichokes, not marinated). Olive oil has no amount (card: 'Olive oil, salt, pasta water & black pepper as needed'): our estimates are 1 Tbsp tossed with the drained pasta ('a long ziggy') and 2 Tbsp for the aromatics ('a long drizzle'; the same card page gives 30 g, 2 T, for the soup's 'long squeezer'). Salt: the pasta water is 'heavily' salted, not counted (house rule 4); a pinch with the aromatics (0.5 g) and a 'strong pinch' at the end (1 g) are our estimates. Sun-dried tomatoes: he asks for ones that 'aren't super tough and raisiny', so the oil-packed slug is used (our guess; the card just says sundried tomatoes). His substitute for the half-and-half (350 g cream + 200 g chicken stock) is listed but not counted (alternative). Not counted: the splash of reserved pasta water, the 'ton' of black pepper and the 'very strong grip' of extra Parmesan on top (no amounts; garnish). Parmesan is Parmigiano (animal rennet). Canned artichoke hearts are a new slug (drafts/new_g7.csv).",
+  "ingredients": [
+    {
+      "group": "Pasta",
+      "ingredient": "kosher-salt",
+      "text": "Salt, for the pasta water (heavily salted)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "heavily salt a big pot of water",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water",
+      "t": 728.72
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "225 g (1/2 lb) dried fusilli or rotini",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a half pound or 225 g of pasta",
+      "t": 730.72
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "olive-oil",
+      "text": "A drizzle of olive oil, to toss with the drained pasta",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "long ziggy of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a long ziggy'; card: olive oil as needed); 1 Tbsp is our estimate.",
+      "t": 779.279
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "A long drizzle of olive oil, for the aromatics",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a long drizzle of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a long drizzle'; card: olive oil as needed); 2 Tbsp is our estimate (the same card gives 2 T for the soup's 'long squeezer').",
+      "t": 788.56
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "onion",
+      "text": "125 g onion, small dice",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 gram of small diced onions",
+      "preparation": "small dice",
+      "t": 790.639
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "20 g garlic, minced",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of minced garlic",
+      "preparation": "minced",
+      "t": 793.2
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "calabrian-chili",
+      "text": "15 g Calabrian chilies, chopped",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of chopped calabrian chilies",
+      "preparation": "chopped",
+      "t": 793.2
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "A pinch of salt, for the aromatics",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "and a pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a pinch'); 0.5 g is our estimate (house rule 4).",
+      "t": 795.519
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "spinach",
+      "text": "225 g baby spinach (one bag), chopped",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 225 g worth",
+      "preparation": "chopped (knife run through 3-4 times)",
+      "t": 806.0
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "artichoke-hearts-canned",
+      "text": "100 g canned artichokes (not marinated), rough chopped",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of artichokes",
+      "preparation": "rough chopped",
+      "t": 820.16
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sun-dried-tomatoes-oil-packed",
+      "text": "75 g soft sun-dried tomatoes, rough chopped",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of sundried tomatoes",
+      "preparation": "rough chopped",
+      "t": 822.24
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "half-and-half",
+      "text": "550 g half-and-half",
+      "quantity": 550,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "550 g of half and half",
+      "t": 837.92
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "heavy-cream",
+      "text": "Or: 350 g heavy cream (with 200 g chicken stock) instead of the half-and-half",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 g of cream",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 848.959
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chicken-broth",
+      "text": "Or: 200 g chicken stock (with the 350 g cream)",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of chicken stock",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 848.959
+    },
+    {
+      "group": "To finish",
+      "ingredient": "chicken-rotisserie-meat",
+      "text": "325 g rotisserie chicken meat (half a bird), diced",
+      "quantity": 325,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "325 g or a half rotisserie chicken's worth",
+      "preparation": "diced or rough chopped",
+      "t": 872.8
+    },
+    {
+      "group": "To finish",
+      "ingredient": "butter-unsalted",
+      "text": "50 g unsalted butter",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "adding in 50 g of butter",
+      "t": 886.72
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parmigiano-reggiano",
+      "text": "50 g grated Parmesan",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of grated parmesan cheese",
+      "t": 886.72
+    },
+    {
+      "group": "To finish",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, to finish",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "this still needs a strong pinch",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a strong pinch'); 1 g is our estimate (house rule 4).",
+      "t": 912.959
+    },
+    {
+      "group": "To finish",
+      "ingredient": "water",
+      "text": "A splash of reserved pasta water, to loosen",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little splash of my reserved pasta water",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 918.639
+    },
+    {
+      "group": "To finish",
+      "ingredient": "black-pepper",
+      "text": "Lots of freshly cracked black pepper, on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "fresh cracked black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 923.6
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parmigiano-reggiano",
+      "text": "More grated Parmesan, on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a very strong grip of grated parmesan cheese",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 926.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 728,
+      "text": "Bring a big pot of heavily salted water to a boil and cook the fusilli 8-9 minutes, until done. Dice or rough chop the chicken meanwhile."
+    },
+    {
+      "t": 772,
+      "text": "Save a cup of pasta water, drain the pasta and toss it right away with a drizzle of olive oil so it doesn't stick."
+    },
+    {
+      "t": 788,
+      "text": "In the same pot, warm a drizzle of olive oil and add the onion, garlic, Calabrian chilies and a pinch of salt; sweat over medium heat 4-5 minutes."
+    },
+    {
+      "t": 803,
+      "text": "Meanwhile chop the spinach finely, and rough chop the artichokes and sun-dried tomatoes."
+    },
+    {
+      "t": 837,
+      "text": "Add the half-and-half and bring to a simmer. Stir in the spinach and cook about a minute until wilted, then add the artichokes and sun-dried tomatoes and simmer about 2 minutes more to reduce a little."
+    },
+    {
+      "t": 872,
+      "text": "Add the pasta and chicken and stir. Turn off the heat, add the butter and Parmesan, and toss vigorously until the sauce turns glossy and clings to the pasta."
+    },
+    {
+      "t": 907,
+      "text": "Taste and add salt; loosen with a splash of pasta water if it has thickened. Serve with plenty of black pepper and more Parmesan."
+    }
+  ]
+}

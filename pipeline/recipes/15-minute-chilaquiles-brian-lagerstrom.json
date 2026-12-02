@@ -1,0 +1,249 @@
+{
+  "slug": "15-minute-chilaquiles-brian-lagerstrom",
+  "market": "US",
+  "title": "15-Minute Chipotle Chilaquiles with a Fried Egg",
+  "summary": "Thick tortilla chips tossed in a quick blender chipotle-tomato sauce, layered with Chihuahua cheese and melted in a hot oven, then topped with a runny fried egg, crema and avocado. A single-portion weekday breakfast.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/IfLBNKsOGtw.json"
+  },
+  "cuisine": "Mexican",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 1,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Effortless 15 Minute Breakfasts' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Breakfast 2 of 5 in the video (one file per breakfast). Written recipe: https://brianlagerstrom.com/recipes/15-minute-chilaquiles (prep 5 min, cook 10 min; yield '4 servings' because the sauce makes enough for 4, while the chips, cheese and egg are listed per portion). Servings: the video builds one portion (he says every recipe in the video is designed for a single portion), so this file is 1 serving. Sauce (house rule 10): he blends a batch in the tomato-sauce can and uses 'about a 1/4 cup or so or maybe 2 oz' for this portion (card: about 60 g / 1/4 cup per portion). The transcript's 2 oz = 56.7 g is the share used. Batch = 325 g tomato sauce (a 425 g can with about 100 g poured off; card 325 g) + 45 g chipotle in adobo (he says 40-50 g; midpoint) + 3 g chili powder + 2 g salt + five optional pinches (paprika, cumin, garlic powder, onion powder, oregano; he does add them, house rule 11) at about 0.3 g each (our estimate) = 376.5 g. 56.7 / 376.5 = 15%, so each sauce line counts 15% of the batch; the full batch stays in the text. The card lists cumin, paprika, onion powder and garlic powder but not oregano; the video adds oregano. Salt in the sauce is kosher per the card. Cheese: about 1/4 cup in the video ('maybe 1/4 cup'); the card gives 30 g, which we use. Egg: one large egg, 'or two if you want a little bit of extra protein'; the first-named option (one) is counted (house rule 9). Oil for the egg ('a little ziggy'): 1 tsp neutral oil, our estimate; salt on the egg 0.25 g, our estimate (house rule 4). Not counted (no amount): the sour cream crema (he thins sour cream with a little milk and salt; the card says water and salt, plus lime if you have it) and the cubed avocado. He mentions Siete enchilada sauce as a store-bought shortcut; not used here. The card notes Oaxaca or low-moisture mozzarella can replace Chihuahua cheese.",
+  "ingredients": [
+    {
+      "group": "Chipotle sauce (about 2 oz of the batch used)",
+      "ingredient": "tomato-sauce",
+      "text": "One 425 g can tomato sauce, about 100 g poured off (325 g used)",
+      "quantity": 48.8,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "425 g can of basic tomato sauce ... dump out about 100 g",
+      "amount_source": "our_estimate",
+      "amount_note": "325 g in the batch (425 g can less about 100 g; card 325 g). 15% of the batch counted (house rule 10; arithmetic in notes): 325 x 0.15 = 48.8 g.",
+      "t": 283.36
+    },
+    {
+      "group": "Chipotle sauce (about 2 oz of the batch used)",
+      "ingredient": "chipotle-in-adobo",
+      "text": "40-50 g chipotle chiles in adobo (45 g used)",
+      "quantity": 6.8,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "40 to 50 g of chipotle chilis and adobo",
+      "amount_source": "our_estimate",
+      "amount_note": "40-50 g stated (card same); midpoint 45 g in the batch. 15% counted (house rule 10): 45 x 0.15 = 6.75 g.",
+      "t": 297.04
+    },
+    {
+      "group": "Chipotle sauce (about 2 oz of the batch used)",
+      "ingredient": "chili-powder",
+      "text": "3 g chili powder",
+      "quantity": 0.45,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "3 g of chili powder",
+      "amount_source": "our_estimate",
+      "amount_note": "3 g stated (full batch). 15% counted (house rule 10): 3 x 0.15 = 0.45 g.",
+      "t": 299.36
+    },
+    {
+      "group": "Chipotle sauce (about 2 oz of the batch used)",
+      "ingredient": "kosher-salt",
+      "text": "About 2 g kosher salt (one big pinch)",
+      "quantity": 0.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "Roughly 2 g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated (full batch; card: kosher salt). 15% counted (house rule 10): 2 x 0.15 = 0.3 g.",
+      "t": 301.52
+    },
+    {
+      "group": "Chipotle sauce (about 2 oz of the batch used)",
+      "ingredient": "paprika",
+      "text": "A little pinch of paprika (optional; added)",
+      "quantity": 0.05,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "little pinch of some paprika",
+      "amount_source": "our_estimate",
+      "amount_note": "Optional, but he adds it (house rule 11). A pinch is about 0.3 g (our estimate); 15% counted (house rule 10): 0.3 x 0.15 = 0.045 g.",
+      "t": 307.44
+    },
+    {
+      "group": "Chipotle sauce (about 2 oz of the batch used)",
+      "ingredient": "cumin",
+      "text": "A little pinch of ground cumin (optional; added)",
+      "quantity": 0.05,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a little pinch of some cumin",
+      "amount_source": "our_estimate",
+      "amount_note": "Optional, but he adds it (house rule 11). A pinch is about 0.3 g (our estimate); 15% counted (house rule 10): 0.3 x 0.15 = 0.045 g.",
+      "t": 307.44
+    },
+    {
+      "group": "Chipotle sauce (about 2 oz of the batch used)",
+      "ingredient": "garlic-powder",
+      "text": "A pinch of garlic powder (optional; added)",
+      "quantity": 0.05,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "some garlic powder",
+      "amount_source": "our_estimate",
+      "amount_note": "Optional, but he adds it (house rule 11). A pinch is about 0.3 g (our estimate); 15% counted (house rule 10): 0.3 x 0.15 = 0.045 g.",
+      "t": 310.16
+    },
+    {
+      "group": "Chipotle sauce (about 2 oz of the batch used)",
+      "ingredient": "onion-powder",
+      "text": "A pinch of onion powder (optional; added)",
+      "quantity": 0.05,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a little onion powder",
+      "amount_source": "our_estimate",
+      "amount_note": "Optional, but he adds it (house rule 11). A pinch is about 0.3 g (our estimate); 15% counted (house rule 10): 0.3 x 0.15 = 0.045 g.",
+      "t": 313.039
+    },
+    {
+      "group": "Chipotle sauce (about 2 oz of the batch used)",
+      "ingredient": "oregano-dried",
+      "text": "A pinch of dried oregano (optional; added)",
+      "quantity": 0.05,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "and some oregano",
+      "amount_source": "our_estimate",
+      "amount_note": "Optional, but he adds it (house rule 11); not on the card. A pinch is about 0.3 g (our estimate); 15% counted (house rule 10): 0.3 x 0.15 = 0.045 g.",
+      "t": 313.039
+    },
+    {
+      "group": "Chilaquiles",
+      "ingredient": "tortilla-chips",
+      "text": "75 g thick, hearty tortilla chips",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 grams of thick, hardy tortilla chips",
+      "t": 360.56
+    },
+    {
+      "group": "Chilaquiles",
+      "ingredient": "chihuahua-cheese",
+      "text": "30 g shredded Chihuahua cheese (about 1/4 cup), half tossed in and half on top",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "strong pinch of chihuahua cheese ... maybe 1/4 cup of cheese",
+      "preparation": "shredded",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/15-minute-chilaquiles",
+      "amount_note": "Video: two strong pinches, 'maybe 1/4 cup' in total; card per-portion line: 30 g Chihuahua cheese, shredded.",
+      "t": 386.8
+    },
+    {
+      "group": "Fried egg",
+      "ingredient": "canola-oil",
+      "text": "A little neutral oil, for the egg",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "little ziggy of oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little ziggy of oil'). 1 tsp is our estimate.",
+      "t": 418.88
+    },
+    {
+      "group": "Fried egg",
+      "ingredient": "egg",
+      "text": "1 large egg (or 2 for more protein)",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "crack in one large egg, or two",
+      "t": 422.4
+    },
+    {
+      "group": "Fried egg",
+      "ingredient": "kosher-salt",
+      "text": "A little salt, for the egg",
+      "quantity": 0.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "hit it with a little bit of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little bit of salt'). 0.25 g kosher salt is our estimate (house rule 4).",
+      "t": 426.8
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "sour-cream",
+      "text": "Crema (sour cream thinned with a little milk and salt), to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little squiggy of sour cream",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 485.759
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "avocado",
+      "text": "Cubed avocado, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "cubed up avocado",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 499.68
+    }
+  ],
+  "steps": [
+    {
+      "t": 259,
+      "text": "Turn the oven to 450°F. It only needs to be hot enough to melt cheese by the time the chips are ready."
+    },
+    {
+      "t": 283,
+      "text": "Pour about 100 g out of a 425 g can of tomato sauce. Add the chipotles in adobo, chili powder, salt and, if you like, a pinch each of paprika, cumin, garlic powder, onion powder and oregano. Blend in the can with an immersion blender for 15-20 seconds until smooth."
+    },
+    {
+      "t": 348,
+      "text": "Warm about 2 oz (1/4 cup) of the sauce in an oven-safe 10-inch nonstick pan over medium heat for a few seconds, then add the chips and stir until mostly coated. Leave a few dry spots so some chips stay crunchy."
+    },
+    {
+      "t": 384,
+      "text": "Toss in half the cheese, scatter the rest on top and put the pan in the oven for 4-5 minutes, until melted. (Or cover and melt over medium-low on the stove.)"
+    },
+    {
+      "t": 417,
+      "text": "Meanwhile, fry the egg in a little oil over medium with a pinch of salt for about 90 seconds, break the yolk, flip, turn off the heat and give it 30 seconds more."
+    },
+    {
+      "t": 476,
+      "text": "Slide the chilaquiles into a bowl, top with crema and cubed avocado, and set the egg on top."
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "slug": "grilled-piri-piri-chicken-brian-lagerstrom",
+  "market": "US",
+  "title": "Grilled Boneless Piri Piri Chicken Leg Quarters",
+  "summary": "Deboned, skin-on chicken leg quarters dry-brined and marinated overnight in a chunky homemade piri piri marinade, then grilled low and slow with repeated saucing and soaked in the reduced sauce as they rest.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/nNw1rkjuwwk.json"
+  },
+  "cuisine": "Portuguese",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Spicy Grilled Chicken You'll Ever Make' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes piri piri chicken two ways; this file is the grilled deboned leg quarters (house rule 6). Written recipe: https://brianlagerstrom.com/recipes/peri-peri-chicken/ ('Peri Peri Chicken', serves 6; grilled method about 30 min). Servings: the card's 6, one leg quarter each. Chicken weight from the card (2400 g for 6 leg quarters, bone-in, skin-on); the video gives only the count. He debones them himself to get boneless skin-on thighs; you can also halve them and grill bone-in. The dry brine (20 g salt, 10 g sugar) stays on the meat and counts in full. The piri piri marinade is one batch per version (he makes 'the same recipe' again for the grilled chicken); every amount is stated in grams in the video and matches the card (yield about 3 cups, roughly 780 g), except the lemon juice (video 45-50 g, card 50 g; we use 50 g). Zest of 2 lemons is our estimate of 4 tsp. Bell pepper color is not said in the video; the card says red. Thai bird's eye chilies use the red-chili slug; smoked paprika uses plain paprika (no USDA smoked). Share counted (house rule 10): the marinade goes on raw and is then brushed or dabbed on again during cooking, and the rest is boiled about 10 minutes into a sauce that is brushed on as the chicken rests. He does not say how much is left over, and some drips off in the oven or grill, so we count 75% of the batch in every marinade line (our estimate). Here: 3-4 Tbsp per piece goes on before the overnight rest (about 1 1/3 cups for six), then he dabs, 'heavily' sauces and sauces again on the grill, and soaks the pieces with the reduced sauce as they rest, so most of the batch is used but much drips off into the grill; 75% is our estimate. Times: about 30 min hands-on prep (deboning six quarters, the marinade) is our estimate; the card's 30 min grilling time is used for cook. Not in the times: 25 min dry brine and an overnight uncovered rest in the fridge. Grill at about 350-400F, skin side up first, flipping every 3-5 minutes, to about 180F inside. Not counted: oil or pan spray for the grates (no amount).",
+  "ingredients": [
+    {
+      "group": "Chicken and dry brine",
+      "ingredient": "chicken-leg-quarter",
+      "text": "6 chicken leg quarters (about 2400 g), deboned with skin on",
+      "quantity": 1752,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "six chicken leg quarters",
+      "amount_url": "https://brianlagerstrom.com/recipes/peri-peri-chicken/",
+      "amount_source": "creator_recipe",
+      "preparation": "deboned, skin on (or halved at the joint and grilled bone-in)",
+      "amount_note": "as bought, bone-in. Video: six leg quarters, no weight; card: 2400 g bone-in, skin-on leg quarters (6). He debones them; the bones are in this weight. As bought: 2400 g = 2400 g. Counted 1752 g after 27% bone, USDA SR28 refuse for NDB 05075 (leg, meat and skin, raw).",
+      "t": 518.159
+    },
+    {
+      "group": "Chicken and dry brine",
+      "ingredient": "kosher-salt",
+      "text": "20 g salt, for the dry brine",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of salt",
+      "t": 586.399
+    },
+    {
+      "group": "Chicken and dry brine",
+      "ingredient": "sugar",
+      "text": "10 g sugar, for the dry brine",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of sugar",
+      "t": 586.399
+    },
+    {
+      "group": "Piri piri marinade and sauce (75% of the batch counted)",
+      "ingredient": "onion",
+      "text": "150 g onion, rough chopped",
+      "quantity": 112.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "150 g of onion",
+      "amount_note": "150 g stated (full batch). 75% of the batch counted (house rule 10, our estimate): 150 x 0.75 = 112.5 g.",
+      "preparation": "rough chopped",
+      "amount_source": "our_estimate",
+      "t": 105.04
+    },
+    {
+      "group": "Piri piri marinade and sauce (75% of the batch counted)",
+      "ingredient": "bell-pepper-red",
+      "text": "250 g red bell pepper, rough chopped",
+      "quantity": 187.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "250 g of bell pepper",
+      "amount_note": "250 g stated (full batch). 75% of the batch counted (house rule 10, our estimate): 250 x 0.75 = 187.5 g.",
+      "preparation": "rough chopped",
+      "amount_source": "our_estimate",
+      "t": 107.2
+    },
+    {
+      "group": "Piri piri marinade and sauce (75% of the batch counted)",
+      "ingredient": "garlic",
+      "text": "30 g garlic",
+      "quantity": 22.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "30 g of garlic",
+      "amount_note": "30 g stated (full batch). 75% of the batch counted (house rule 10, our estimate): 30 x 0.75 = 22.5 g.",
+      "amount_source": "our_estimate",
+      "t": 112.96
+    },
+    {
+      "group": "Piri piri marinade and sauce (75% of the batch counted)",
+      "ingredient": "red-chili",
+      "text": "15 g Thai bird's eye chilies (or 2-3 habaneros, or Fresnos for less heat)",
+      "quantity": 11.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "15 g of thai chilies",
+      "amount_note": "15 g stated (full batch). 75% of the batch counted (house rule 10, our estimate): 15 x 0.75 = 11.25 g.",
+      "amount_source": "our_estimate",
+      "t": 114.56
+    },
+    {
+      "group": "Piri piri marinade and sauce (75% of the batch counted)",
+      "ingredient": "paprika",
+      "text": "10 g smoked paprika",
+      "quantity": 7.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 g of smoked paprika",
+      "amount_note": "10 g stated (full batch). 75% of the batch counted (house rule 10, our estimate): 10 x 0.75 = 7.5 g.",
+      "amount_source": "our_estimate",
+      "t": 138.319
+    },
+    {
+      "group": "Piri piri marinade and sauce (75% of the batch counted)",
+      "ingredient": "kosher-salt",
+      "text": "15 g salt",
+      "quantity": 11.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "15 g of salt",
+      "amount_note": "15 g stated (full batch). 75% of the batch counted (house rule 10, our estimate): 15 x 0.75 = 11.25 g.",
+      "amount_source": "our_estimate",
+      "t": 138.319
+    },
+    {
+      "group": "Piri piri marinade and sauce (75% of the batch counted)",
+      "ingredient": "sugar",
+      "text": "30 g sugar",
+      "quantity": 22.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "30 g of sugar",
+      "amount_note": "30 g stated (full batch). 75% of the batch counted (house rule 10, our estimate): 30 x 0.75 = 22.5 g.",
+      "amount_source": "our_estimate",
+      "t": 140.959
+    },
+    {
+      "group": "Piri piri marinade and sauce (75% of the batch counted)",
+      "ingredient": "olive-oil",
+      "text": "200 g olive oil",
+      "quantity": 150.0,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "200 g of olive oil",
+      "amount_note": "200 g stated (full batch). 75% of the batch counted (house rule 10, our estimate): 200 x 0.75 = 150 g.",
+      "amount_source": "our_estimate",
+      "t": 140.959
+    },
+    {
+      "group": "Piri piri marinade and sauce (75% of the batch counted)",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 2 lemons",
+      "quantity": 3.0,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "the zest of two lemons",
+      "amount_note": "Zest of 2 lemons; about 2 tsp each (4 tsp for the batch) is our estimate. 75% of the batch counted (house rule 10): 4 x 0.75 = 3 tsp.",
+      "amount_source": "our_estimate",
+      "t": 144.48
+    },
+    {
+      "group": "Piri piri marinade and sauce (75% of the batch counted)",
+      "ingredient": "lemon-juice",
+      "text": "Juice of 2 medium lemons, 45-50 g (50 g used)",
+      "quantity": 37.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "juice of two medium lemons, or about 45 to 50 g",
+      "amount_note": "Video: 45-50 g; card: 50 g, which we use for the full batch. 75% of the batch counted (house rule 10, our estimate): 50 x 0.75 = 37.5 g.",
+      "amount_source": "our_estimate",
+      "t": 149.76
+    },
+    {
+      "group": "Piri piri marinade and sauce (75% of the batch counted)",
+      "ingredient": "white-vinegar",
+      "text": "20 g white distilled vinegar",
+      "quantity": 15.0,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 g of white distilled vinegar",
+      "amount_note": "20 g stated (full batch). 75% of the batch counted (house rule 10, our estimate): 20 x 0.75 = 15 g.",
+      "amount_source": "our_estimate",
+      "t": 154.16
+    },
+    {
+      "group": "Grill",
+      "ingredient": "olive-oil",
+      "text": "Pan spray or olive oil, for the grates",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "pan spray or olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "oil for the grill grates, amount not stated",
+      "t": 633.2
+    }
+  ],
+  "steps": [
+    {
+      "t": 103,
+      "text": "Make the marinade: in a food processor, blend the onion, bell pepper, garlic, Thai chilies, smoked paprika, salt, sugar, olive oil, lemon zest, lemon juice and vinegar until broken down but still chunky and loose."
+    },
+    {
+      "t": 518,
+      "text": "Debone the leg quarters: slit along the drumstick and thigh bones, work the meat away from both bones, cut around the joint and lift the bones out, keeping the skin intact. (Or halve them at the joint and grill bone-in.)"
+    },
+    {
+      "t": 580,
+      "text": "Mix the salt and sugar and season both sides of the chicken."
+    },
+    {
+      "t": 594,
+      "text": "Coat each piece with 3-4 Tbsp of marinade, including the solids, and refrigerate uncovered overnight."
+    },
+    {
+      "t": 621,
+      "text": "Heat the grill to about 350-400F (medium to medium-low) and oil the grates well."
+    },
+    {
+      "t": 639,
+      "text": "Grill skin side up and dab with more marinade; cover and cook 3-5 minutes. Flip to the skin side, sauce the tops heavily and cook 3-4 minutes, moving pieces away from flare-ups."
+    },
+    {
+      "t": 687,
+      "text": "Sauce once more and keep grilling gently 10-15 minutes, flipping every 3-5 minutes, until the skin is rendered and the thighs are about 180F."
+    },
+    {
+      "t": 725,
+      "text": "While the chicken grills, simmer the leftover marinade about 10 minutes into a thick sauce (as for the oven version); soak the grilled chicken with it while it rests."
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "slug": "new-york-style-pizza-brian-lagerstrom",
+  "market": "US",
+  "title": "New York-Style Cheese Pizza",
+  "summary": "Large, thin New York cheese pies from a no-mixer, cold-fermented dough, topped with a half-blended crushed tomato sauce and a part-skim and whole-milk mozzarella blend, baked between two steels at 550°F and refired by the slice.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/g3CXC8DX4UU.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 16,
+  "servings_basis": "estimated",
+  "prep_minutes": 60,
+  "cook_minutes": 25,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make A Perfect New York Pizza Slice At Home' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/new-york-style-pizza/ (makes 4 pizzas; prep 1 day 1 hr, cook 25 min). This file makes the whole dough batch: four 385 g balls, four 14-inch-plus pies. Servings: the card's 4 (one whole large pizza each; the slice count is not stated). Times: prep is the hands-on hour of mixing, folding and shaping (the dough rests 20 + 20 + 15 min within it); not in the times: the 24-hour cold ferment, 45-60 min tempering the dough balls, and 45 min preheating the steels. Cook time is the card's 25 min for four pizzas (6-7 min each plus 90-120 s refiring each slice). Dough: every amount stated in the video; olive oil is 20 g in the video and 25 g on the card (transcript wins); salt is kosher per the card. Cheese: he grates 225 g each of part-skim and full-fat mozzarella, 'enough cheese for two big' pizzas, and says to double it for four; so 450 g of each for this batch (225 g per pizza; the card says 175-200 g of the blend per pizza). Sauce (house rule 10): the batch is one 800 g can of crushed tomatoes with 15 g sugar and 8 g salt (823 g). Each pizza gets one heaping 4 oz ladle, 'maybe about 5 ounces'; we read that as about 142 g (5 oz by weight; 5 fl oz would be about the same), so four pizzas use about 570 g, 70% of the batch, and each sauce line counts 70%. The card says ~200 g per pizza, which would use nearly the whole batch; the transcript wins. Flaky salt: 'a little bit of Malden salt' on each pizza (card: a pinch per pizza); our estimate is 0.5 g per pizza, 2 g in total (house rule 4). Not counted: the bench flour and the flour patted on the dough (dusting), the semolina on the peel (dusting), and the olive oil spray on the parchment and dough balls (no amount). Mozzarella: part-skim low-moisture from the regular cheese case, and a whole-milk block from the deli. Bianco DiNapoli crushed tomatoes are his brand. Lead change: servings set to 16 (2 slices of an 8-slice 14-inch pie each), as for the Joshua Weissman NY pizza, instead of a whole pie per serving; all amounts unchanged.",
+  "ingredients": [
+    {
+      "group": "Dough (4 x 385 g balls)",
+      "ingredient": "water",
+      "text": "575 g water, 68-70°F",
+      "quantity": 575,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "575 g of water",
+      "t": 14.08
+    },
+    {
+      "group": "Dough (4 x 385 g balls)",
+      "ingredient": "yeast-instant",
+      "text": "10 g instant yeast",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of ... instant yeast",
+      "t": 22.32
+    },
+    {
+      "group": "Dough (4 x 385 g balls)",
+      "ingredient": "olive-oil",
+      "text": "20 g extra-virgin olive oil",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of extra virgin olive ... oil",
+      "t": 30.88
+    },
+    {
+      "group": "Dough (4 x 385 g balls)",
+      "ingredient": "sugar",
+      "text": "25 g sugar",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of sugar",
+      "t": 33.04
+    },
+    {
+      "group": "Dough (4 x 385 g balls)",
+      "ingredient": "kosher-salt",
+      "text": "20 g kosher salt",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of ... salt",
+      "t": 33.04
+    },
+    {
+      "group": "Dough (4 x 385 g balls)",
+      "ingredient": "flour-all-purpose",
+      "text": "450 g all-purpose flour",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 g of allpurpose flour",
+      "t": 37.68
+    },
+    {
+      "group": "Dough (4 x 385 g balls)",
+      "ingredient": "bread-flour",
+      "text": "450 g bread flour",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 g ... of bread flour",
+      "t": 37.68
+    },
+    {
+      "group": "Dough (4 x 385 g balls)",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour, for the bench and for patting out the dough",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly dust my ... cutting board",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 286.4
+    },
+    {
+      "group": "Dough (4 x 385 g balls)",
+      "ingredient": "olive-oil",
+      "text": "Olive oil spray, for the parchment and dough balls",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly sprayed with olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 377.68
+    },
+    {
+      "group": "Sauce (70% of the batch used)",
+      "ingredient": "tomatoes-crushed",
+      "text": "One 800 g (28 oz) can crushed tomatoes (Bianco DiNapoli)",
+      "quantity": 560,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one 800 g, 28 oz can of Bianco ... Dapoli crushed tomatoes",
+      "amount_source": "our_estimate",
+      "amount_note": "800 g stated (full batch). Batch = 800 + 15 + 8 = 823 g; four pizzas x about 5 oz (142 g) = about 570 g = 70% (house rule 10): 800 x 0.70 = 560 g.",
+      "t": 731.44
+    },
+    {
+      "group": "Sauce (70% of the batch used)",
+      "ingredient": "sugar",
+      "text": "15 g sugar",
+      "quantity": 10.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "15 g of sugar and 8 g",
+      "amount_source": "our_estimate",
+      "amount_note": "15 g stated (full batch). 70% used (house rule 10): 15 x 0.70 = 10.5 g.",
+      "t": 737.36
+    },
+    {
+      "group": "Sauce (70% of the batch used)",
+      "ingredient": "kosher-salt",
+      "text": "8 g kosher salt",
+      "quantity": 5.6,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "8 g ... of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "8 g stated (full batch; card: kosher salt). 70% used (house rule 10): 8 x 0.70 = 5.6 g.",
+      "t": 737.36
+    },
+    {
+      "group": "Cheese (for 4 pizzas)",
+      "ingredient": "mozzarella",
+      "text": "450 g low-moisture part-skim mozzarella, grated (225 g per 2 pizzas, doubled)",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g ... each of mozzarella and full fat ... the parts scheme",
+      "preparation": "grated at home",
+      "amount_note": "225 g stated for two pizzas (654 s); at 718-724 s he says that is enough for two big pizzas and to double it for four, so 450 g for this four-pizza batch.",
+      "t": 654.24
+    },
+    {
+      "group": "Cheese (for 4 pizzas)",
+      "ingredient": "mozzarella-whole-milk",
+      "text": "450 g whole-milk (full-fat) mozzarella, grated (225 g per 2 pizzas, doubled)",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g ... each of mozzarella and full fat",
+      "preparation": "grated at home",
+      "amount_note": "225 g stated for two pizzas (654 s); at 718-724 s he says that is enough for two big pizzas and to double it for four, so 450 g for this four-pizza batch.",
+      "t": 654.24
+    },
+    {
+      "group": "To finish",
+      "ingredient": "semolina",
+      "text": "Semolina, for the peel",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "very generous dose of semolina flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 921.279
+    },
+    {
+      "group": "To finish",
+      "ingredient": "salt",
+      "text": "A pinch of flaky salt (Maldon) per pizza",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a little bit of Malden salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little bit'; card: pinch of flaky salt per pizza). 0.5 g per pizza x 4 = 2 g is our estimate (house rule 4).",
+      "t": 1002.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 14,
+      "text": "Dough: in a medium bowl, stir the yeast into 68-70°F water, then add the olive oil, sugar, salt and both flours and stir with a sturdy spoon into a shaggy mass."
+    },
+    {
+      "t": 90,
+      "text": "With a wet hand, squeeze the dough about 2 minutes until even, then knead lightly about a minute. It should be 76-78°F. Cover and rest 20 minutes."
+    },
+    {
+      "t": 199,
+      "text": "Do a set of stretch and folds (4-5 pulls and folds), flip and round it into a ball, cover and rest 20 minutes. Repeat once more, then rest 15 minutes."
+    },
+    {
+      "t": 284,
+      "text": "On a lightly floured board, divide into four 385 g pieces and shape each loosely into a ball."
+    },
+    {
+      "t": 373,
+      "text": "Set the balls two to a parchment-lined, oiled half sheet tray, mist with oil, cover and refrigerate 24 hours."
+    },
+    {
+      "t": 446,
+      "text": "The next day, let the dough warm up about 45 minutes while preheating the oven to its highest setting (ideally 550°F) with one steel in the middle and a second 6-8 inches above."
+    },
+    {
+      "t": 651,
+      "text": "Grate both mozzarellas. For the sauce, stir the sugar and salt into the crushed tomatoes, blend half of it smooth with an immersion blender and stir it back in."
+    },
+    {
+      "t": 810,
+      "text": "Flour a dough ball and set it parchment side up, pat out the bubbles, press a 1-inch rim and flatten the center to about 8 inches, flip and press to about 10 inches."
+    },
+    {
+      "t": 866,
+      "text": "Stretch over the back of your hand to a 12-13 inch round and lay it on a peel well dusted with semolina."
+    },
+    {
+      "t": 941,
+      "text": "Spread one heaping 4 oz ladle of sauce to the edges, add two big handfuls of cheese, stretch the pie out to 14 inches or more, and sprinkle with a little flaky salt."
+    },
+    {
+      "t": 1020,
+      "text": "Slide onto the bottom steel and bake 3 minutes, rotate 180 degrees, then bake 2-3 minutes more until browned. Cool on a wire rack."
+    },
+    {
+      "t": 1120,
+      "text": "To serve, refire individual slices on parchment directly on the steel for 90-120 seconds to recrisp the bottom and remelt the cheese."
+    }
+  ]
+}

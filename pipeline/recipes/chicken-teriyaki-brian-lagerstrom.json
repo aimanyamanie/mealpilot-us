@@ -1,0 +1,171 @@
+{
+  "slug": "chicken-teriyaki-brian-lagerstrom",
+  "market": "US",
+  "title": "Crispy-Skin Chicken Teriyaki",
+  "summary": "Deboned, scored skin-on chicken thighs cooked skin-down slowly under a weight in a nonstick pan until glassy and crisp, then brushed with a sticky pan-reduced glaze of soy, sake, mirin and sugar.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/gBI1_EJWr88.json"
+  },
+  "cuisine": "Japanese",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Very Good Chicken Teriyaki Recipe (Chef Tested)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/chicken-teriyaki/ (serves 2; prep 15 min, cook 20 min, plus a 5-minute rest). Chicken: two large bone-in, skin-on thighs, deboned at home with all the skin left on. The only weight is the 'seven to eight oz' he gives for the deboned thigh he is scoring, so we enter 2 x 7.5 oz = 15 oz of boneless, skin-on thigh (chicken-thigh slug, meat and skin) rather than an as-bought bone-in weight; USDA's own edible weight of one thigh with skin (193 g, about 6.8 oz) supports reading 7-8 oz as the deboned weight. Salt: 'just a little bit', on the flesh side only; the card's 2 g kosher salt is used. Pan oil: 'just a little bit' (card 5 g); not counted, because he wipes the pan out with the rendered fat before making the sauce (same treatment as the searing oil in our Steak Diane). Teriyaki sauce (house rule 10): 60 g soy, 60 g sake, 60 g mirin and 45 g sugar are reduced until sticky and brushed on as a glaze; the share used is not stated, so each sauce line counts 50% of the batch, with the full amount in the text. Sake is cooking alcohol, reduced, and counted (house rule 17); sake is a new slug (drafts/new_g8.csv). He uses aji-mirin (the mirin slug's record) and notes hon mirin is traditional. Not included: the medium-grain rice it is served on and the sesame seeds sprinkled on top (no amount).",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh",
+      "text": "2 large skin-on chicken thighs (7-8 oz each after deboning), bone removed, flesh scored",
+      "quantity": 15,
+      "unit": "oz",
+      "preparation": "deboned, skin left on, flesh side scored in a 1-inch crosshatch",
+      "basis": "stated",
+      "evidence": "for this 7 to 8 oz thigh",
+      "amount_note": "Two thighs ('two large skin-on chicken thighs'); he gives the deboned thigh he is scoring as 7-8 oz, so 2 x 7.5 oz = 15 oz boneless with skin. Bought bone-in (card: 2 large bone-in, skin-on thighs).",
+      "t": 110.88
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "kosher-salt",
+      "text": "2 g kosher salt, flesh side only",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "just a little bit of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-teriyaki/",
+      "amount_note": "Video: 'just a little bit of salt', flesh side only; card line: 2 g kosher salt.",
+      "t": 133.28
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "canola-oil",
+      "text": "5 g oil, for the pan",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "just a little bit of oil to lube things up",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-teriyaki/",
+      "amount_note": "Video: 'just a little bit of oil'; card line: 5 g oil.",
+      "in_nutrition": false,
+      "excluded_reason": "pan oil wiped out with the rendered chicken fat before the sauce",
+      "t": 197.44
+    },
+    {
+      "group": "Teriyaki sauce (half of the batch counted)",
+      "ingredient": "soy-sauce",
+      "text": "60 g soy sauce",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "60 g of soy sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "60 g stated (full batch). Glaze brushed on, share used not stated: 50% counted (house rule 10), 30 g.",
+      "t": 395.199
+    },
+    {
+      "group": "Teriyaki sauce (half of the batch counted)",
+      "ingredient": "sake",
+      "text": "60 g sake",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "60 g of sake",
+      "amount_source": "our_estimate",
+      "amount_note": "60 g stated (full batch). Glaze brushed on, share used not stated: 50% counted (house rule 10), 30 g.",
+      "t": 395.199
+    },
+    {
+      "group": "Teriyaki sauce (half of the batch counted)",
+      "ingredient": "mirin",
+      "text": "60 g mirin (aji-mirin)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "60 g of mirin",
+      "amount_source": "our_estimate",
+      "amount_note": "60 g stated (full batch). Glaze brushed on, share used not stated: 50% counted (house rule 10), 30 g.",
+      "t": 410.88
+    },
+    {
+      "group": "Teriyaki sauce (half of the batch counted)",
+      "ingredient": "sugar",
+      "text": "45 g sugar",
+      "quantity": 22.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "45 g ... of sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "45 g stated (full batch). Glaze brushed on, share used not stated: 50% counted (house rule 10), 22.5 g.",
+      "t": 410.88
+    },
+    {
+      "group": "To serve",
+      "ingredient": "sesame-seeds",
+      "text": "A little sesame seed, for garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of sesame seed",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 525.36
+    }
+  ],
+  "steps": [
+    {
+      "t": 56,
+      "text": "Debone the thighs with a paring knife: cut close along both sides of the bone, work along its top and bottom while keeping the blade against it, lift it out, and trim the cartilage at the thick end. Leave all the skin on."
+    },
+    {
+      "t": 103,
+      "text": "Score the flesh side about 1/2 inch deep every 1-1 1/2 inches in a crosshatch so the thigh lies flat."
+    },
+    {
+      "t": 131,
+      "text": "Salt the flesh side only, then turn the thighs skin-up and pat the skin dry."
+    },
+    {
+      "t": 141,
+      "text": "Heat a nonstick pan over medium-low (about 4 of 10), add a little oil and lay the thighs in skin-down. Press them flat with a heavy saucepan and cook 5-6 minutes, rotating the pan every couple of minutes."
+    },
+    {
+      "t": 236,
+      "text": "Remove the weight and keep cooking skin-down another 4-5 minutes, until the skin is deep golden and glassy-crisp."
+    },
+    {
+      "t": 352,
+      "text": "Flip, lower the heat to about 2 of 10 and cook 2 minutes to finish (170-180 F inside). Rest on a wire rack for 5 minutes."
+    },
+    {
+      "t": 384,
+      "text": "Wipe the excess fat from the pan, leaving the browned bits. Add the soy sauce, sake, mirin and sugar, stir to dissolve and boil over high about 5 minutes until glossy and sticky but not gluey."
+    },
+    {
+      "t": 478,
+      "text": "Brush the glaze over the rested chicken."
+    },
+    {
+      "t": 506,
+      "text": "Turn each thigh skin-down and cut it into 5-7 pieces, then serve on steamed medium-grain rice with a sprinkle of sesame seeds."
+    }
+  ]
+}

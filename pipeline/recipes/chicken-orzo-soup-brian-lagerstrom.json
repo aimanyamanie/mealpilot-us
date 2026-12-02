@@ -1,0 +1,219 @@
+{
+  "slug": "chicken-orzo-soup-brian-lagerstrom",
+  "market": "US",
+  "title": "Weeknight Chicken and Orzo Soup",
+  "summary": "A big pot of chicken soup built fast from frozen mirepoix, chicken base, store-bought stock and spices, with orzo and collard greens cooked right in and a whole rotisserie chicken's meat stirred in at the end.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/blIoTNj-dN0.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 25,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '30 Minute Meals That Start with a Rotisserie Chicken' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). One of five dishes in the video, each written up as its own recipe. Written recipe: https://www.brianlagerstrom.com/recipes/rotisserie-chicken-meals (one page with all five dishes). Note: on 2026-12-01 a direct request to that address returned 'page not found', but a web fetch of it returned the recipe cards used here and the Wayback Machine lists a 2025-12-10 snapshot; the page may since have been taken down. Rotisserie chicken (ingredient chicken-rotisserie-meat) is entered as cooked, picked meat (white and dark mixed), as the video weighs it: he standardizes one bird at 650 g of picked meat ('standardized at 650 g'; a whole bird gives 600-750 g). Card: 'Weeknight Chicken & Orzo Soup', no servings and no times. Servings: our estimate of 8. The pot holds about 4.8 kg (750 g mirepoix, 2,700 g stock, 100 g base, orzo swelling from 225 g, 200 g greens, 650 g chicken); he serves 'three to four ladles worth' in a deep bowl, about 550-600 g. Times: our estimate from the video: 5 min prep (stemming and chopping the greens), about 25 min cooking (5 min sauté, bringing 2.7 kg of stock to a boil, 8 min orzo and greens, warming the chicken). All amounts are stated in grams in the video and match the card, except the olive oil (video: 'a long squeezer'; card: 30 g, 2 T). Frozen mirepoix has no USDA record, so it is split into onion, carrot and celery (see the amount notes; our split). The stock is store-bought (three boxes, about 2,700 g). Better Than Bouillon chicken base (100 g) gives most of the salt; he says other bouillon can be used to taste. Orzo is dried pasta (pasta-dry slug). Collard greens are a new slug (kale or Swiss chard also fine, not counted). Salt to taste at the end is not counted (no amount; the base is salty). The crusty bread served alongside is not counted (no amount).",
+  "ingredients": [
+    {
+      "group": "Soup",
+      "ingredient": "olive-oil",
+      "text": "30 g (2 Tbsp) olive oil",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a long squeezer of olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/rotisserie-chicken-meals",
+      "amount_note": "Video: 'a long squeezer of olive oil'; card soup line: 30 g (2 T) olive oil.",
+      "t": 960.72
+    },
+    {
+      "group": "Soup",
+      "ingredient": "onion",
+      "text": "750 g frozen mirepoix: onion part (about 375 g)",
+      "quantity": 375,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "750 g of frozen mirror ... onion, carrot, and celery",
+      "amount_source": "our_estimate",
+      "amount_note": "750 g frozen mirepoix stated. Split by the ratio he gives for mirepoix ('2:1 onion to other stuff'): half onion, a quarter each carrot and celery: 375 g onion, 187.5 g carrot, 187.5 g celery. (His fresh substitute is 250 g onion, 250 g carrot and 125 g celery.)",
+      "t": 962.959
+    },
+    {
+      "group": "Soup",
+      "ingredient": "carrot",
+      "text": "750 g frozen mirepoix: carrot part (about 187.5 g)",
+      "quantity": 187.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "750 g of frozen mirror ... onion, carrot, and celery",
+      "amount_source": "our_estimate",
+      "amount_note": "750 g frozen mirepoix stated. Split by the ratio he gives for mirepoix ('2:1 onion to other stuff'): half onion, a quarter each carrot and celery: 375 g onion, 187.5 g carrot, 187.5 g celery. (His fresh substitute is 250 g onion, 250 g carrot and 125 g celery.)",
+      "t": 962.959
+    },
+    {
+      "group": "Soup",
+      "ingredient": "celery",
+      "text": "750 g frozen mirepoix: celery part (about 187.5 g)",
+      "quantity": 187.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "750 g of frozen mirror ... onion, carrot, and celery",
+      "amount_source": "our_estimate",
+      "amount_note": "750 g frozen mirepoix stated. Split by the ratio he gives for mirepoix ('2:1 onion to other stuff'): half onion, a quarter each carrot and celery: 375 g onion, 187.5 g carrot, 187.5 g celery. (His fresh substitute is 250 g onion, 250 g carrot and 125 g celery.)",
+      "t": 962.959
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-base-paste",
+      "text": "100 g Better Than Bouillon chicken base",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of better than bouan chicken base",
+      "t": 999.279
+    },
+    {
+      "group": "Soup",
+      "ingredient": "turmeric",
+      "text": "3 g ground turmeric",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of turmeric",
+      "t": 1006.32
+    },
+    {
+      "group": "Soup",
+      "ingredient": "garlic-powder",
+      "text": "5 g garlic powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of garlic powder",
+      "t": 1006.32
+    },
+    {
+      "group": "Soup",
+      "ingredient": "oregano-dried",
+      "text": "3 g dried oregano",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of oregano",
+      "t": 1008.24
+    },
+    {
+      "group": "Soup",
+      "ingredient": "black-pepper",
+      "text": "3 g black pepper",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of black pepper",
+      "t": 1008.24
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-broth",
+      "text": "2,700 g store-bought chicken stock (three boxes)",
+      "quantity": 2700,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three boxes of store-bought chicken stock ... about 2700 g",
+      "t": 1010.399
+    },
+    {
+      "group": "Soup",
+      "ingredient": "pasta-dry",
+      "text": "225 g orzo (or another small pasta)",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of orzo",
+      "t": 1022.16
+    },
+    {
+      "group": "Soup",
+      "ingredient": "collard-greens",
+      "text": "200 g collard greens (or kale or Swiss chard), stemmed and cut in spoon-size squares",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 gram of collared greens",
+      "preparation": "stems removed, cut in about 1 1/2 in squares",
+      "t": 1027.12
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-rotisserie-meat",
+      "text": "650 g rotisserie chicken meat (one bird), chopped",
+      "quantity": 650,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "650 g worth",
+      "t": 1061.44
+    },
+    {
+      "group": "Soup",
+      "ingredient": "kosher-salt",
+      "text": "Salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "give this a taste test for salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1065.919
+    },
+    {
+      "group": "To serve",
+      "ingredient": "french-bread",
+      "text": "A crusty piece of bread, on the side",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a crusty piece of bread",
+      "in_nutrition": false,
+      "excluded_reason": "served alongside, amount not stated",
+      "t": 1076.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 958,
+      "text": "Heat the olive oil in a large pot, add the frozen mirepoix and sauté about 5 minutes until thawed and softened."
+    },
+    {
+      "t": 997,
+      "text": "Stir in the chicken base, turmeric, garlic powder, oregano and black pepper, then the chicken stock. Bring to a lively simmer."
+    },
+    {
+      "t": 1018,
+      "text": "Lower the heat, add the orzo and the stemmed, chopped collard greens, return to a boil and cook about 8 minutes, until the greens are tender and the orzo has swelled."
+    },
+    {
+      "t": 1055,
+      "text": "Stir in the chopped rotisserie chicken to warm it through, then taste for salt (bouillon saltiness varies)."
+    },
+    {
+      "t": 1072,
+      "text": "Serve three or four ladles per deep bowl with crusty bread."
+    }
+  ]
+}

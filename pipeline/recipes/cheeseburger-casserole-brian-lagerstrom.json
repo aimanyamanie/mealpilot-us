@@ -1,0 +1,338 @@
+{
+  "slug": "cheeseburger-casserole-brian-lagerstrom",
+  "market": "US",
+  "title": "Cheeseburger Stroganoff Casserole",
+  "summary": "Large elbow macaroni baked in a creamy beef and mushroom stroganoff-style sauce with mozzarella and Parmesan, topped with crunchy fried onions.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/RwO10-czkLg.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 45,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Casserole Thats Actually Good. (2 Ways)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Casserole 2 of 2: a cross between cheeseburger macaroni and beef stroganoff. Written recipe: https://brianlagerstrom.com/recipes/cheeseburger-casserole/ (6 servings; prep 15 min, cook 45 min). Servings 6 (card; the video does not say). Times are the card's (bake 25 min at 425 F in the video, 20-25 on the card). Every sauce, pasta and cheese amount is stated in grams in the video and matches the card. Estimated: the oil tossed with the macaroni (1 Tbsp), three small salt pinches (0.5 + 0.25 + 0.25 g; the pasta-water salt is excluded, house rule 4), the store-bought crispy fried onions on top (75 g, about 1 1/3 cups; counted as a real topping, not a garnish, because it covers the dish) and the Parmesan dusted on top (10 g). The deglazing water and any splash of water to loosen have no amount (no nutrients). Ground beef is 90/10: new slug beef-ground-90 (the existing lean slug is 95/5). Baby bella = cremini. Shredded mozzarella: the low-moisture part-skim record is used (type not stated). Beef base: card says Better Than Bouillon, or 25 g powdered bouillon as a substitute (alternative, not counted). Crispy fried onions are a new slug (drafts/new_g11.csv).",
+  "ingredients": [
+    {
+      "group": "Pasta",
+      "ingredient": "water",
+      "text": "4-5 quarts water, for boiling",
+      "quantity": 4,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "four to five quarts of water",
+      "in_nutrition": false,
+      "excluded_reason": "pasta cooking water, drained",
+      "t": 460.24
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "kosher-salt",
+      "text": "A strong grip of salt, for the pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a strong grip of salt",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water",
+      "t": 464.08
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "340 g (12 oz) large elbow macaroni",
+      "quantity": 340,
+      "unit": "g",
+      "preparation": "boiled about 6 minutes, just short of al dente, drained",
+      "basis": "stated",
+      "evidence": "340 G or 12 ounces of large macaroni",
+      "t": 465.72
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "olive-oil",
+      "text": "A few drizzles of olive oil, tossed with the macaroni",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a few ziggies of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a few ziggies') or on the card ('coat them with olive oil'). Our estimate: 1 Tbsp.",
+      "t": 495.039
+    },
+    {
+      "group": "Beef and mushroom sauce",
+      "ingredient": "beef-ground-90",
+      "text": "1 lb 90/10 ground beef",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one lb of 9010 ground beef",
+      "t": 502.919
+    },
+    {
+      "group": "Beef and mushroom sauce",
+      "ingredient": "kosher-salt",
+      "text": "A pinch of salt, for the beef",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a pinch of salt grab my ground beef",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a pinch'). Our estimate: 0.5 g (house rule 4).",
+      "t": 505.759
+    },
+    {
+      "group": "Beef and mushroom sauce",
+      "ingredient": "onion",
+      "text": "125 g onion, diced",
+      "quantity": 125,
+      "unit": "g",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "125 G of diced onion",
+      "t": 539.16
+    },
+    {
+      "group": "Beef and mushroom sauce",
+      "ingredient": "garlic",
+      "text": "20 g garlic, minced",
+      "quantity": 20,
+      "unit": "g",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "20 G of minced garlic",
+      "t": 541.64
+    },
+    {
+      "group": "Beef and mushroom sauce",
+      "ingredient": "kosher-salt",
+      "text": "Another small pinch of salt, with the onions",
+      "quantity": 0.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "another small pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('another small pinch'). Our estimate: 0.25 g (house rule 4).",
+      "t": 544.24
+    },
+    {
+      "group": "Beef and mushroom sauce",
+      "ingredient": "mushroom-cremini",
+      "text": "450 g (about 1 lb) baby bella mushrooms, sliced 1/4 inch",
+      "quantity": 450,
+      "unit": "g",
+      "preparation": "sliced about 1/4 inch",
+      "basis": "stated",
+      "evidence": "450 G or about 1 lound of sliced baby bella mushrooms",
+      "t": 559.48
+    },
+    {
+      "group": "Beef and mushroom sauce",
+      "ingredient": "kosher-salt",
+      "text": "A small pinch of salt, with the mushrooms",
+      "quantity": 0.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a small pinch of salt by the way",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a small pinch'). Our estimate: 0.25 g (house rule 4).",
+      "t": 565.16
+    },
+    {
+      "group": "Beef and mushroom sauce",
+      "ingredient": "water",
+      "text": "A little water, to deglaze",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add in some water and loosen it up",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 585.32
+    },
+    {
+      "group": "Beef and mushroom sauce",
+      "ingredient": "tomato-paste",
+      "text": "25 g tomato paste",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a 25 G dup of tomato paste",
+      "t": 599.399
+    },
+    {
+      "group": "Beef and mushroom sauce",
+      "ingredient": "flour-all-purpose",
+      "text": "50 g all-purpose flour",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of allpurpose flour",
+      "t": 602.88
+    },
+    {
+      "group": "Beef and mushroom sauce",
+      "ingredient": "beef-broth",
+      "text": "300 g beef stock",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 G of beef stock",
+      "t": 614.6
+    },
+    {
+      "group": "Beef and mushroom sauce",
+      "ingredient": "worcestershire-sauce",
+      "text": "40 g Worcestershire sauce",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 G of worch",
+      "t": 616.48
+    },
+    {
+      "group": "Beef and mushroom sauce",
+      "ingredient": "beef-base-paste",
+      "text": "50 g Better Than Bouillon roasted beef base",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of better than buan roasted beef base",
+      "t": 616.48
+    },
+    {
+      "group": "Beef and mushroom sauce",
+      "ingredient": "dijon-mustard",
+      "text": "30 g Dijon mustard",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 G of Deon",
+      "t": 619.04
+    },
+    {
+      "group": "Beef and mushroom sauce",
+      "ingredient": "heavy-cream",
+      "text": "225 g heavy cream",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of heavy cream",
+      "t": 622.12
+    },
+    {
+      "group": "Beef and mushroom sauce",
+      "ingredient": "sour-cream",
+      "text": "75 g sour cream, stirred in off the heat",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 G of sour cream",
+      "t": 630.92
+    },
+    {
+      "group": "Cheese",
+      "ingredient": "mozzarella",
+      "text": "200 g shredded mozzarella",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of shredded mozzarella cheese",
+      "t": 651.44
+    },
+    {
+      "group": "Cheese",
+      "ingredient": "parmigiano-reggiano",
+      "text": "50 g grated Parmesan",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of grated parm",
+      "t": 653.68
+    },
+    {
+      "group": "Topping",
+      "ingredient": "fried-onions-crispy",
+      "text": "Store-bought crispy fried onions, roughly chopped",
+      "quantity": 75,
+      "unit": "g",
+      "preparation": "run through with a knife 3-4 times",
+      "basis": "estimated",
+      "evidence": "top with some crispy fried onions",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('some') or on the card. Our estimate for a 9x13 top: about 1 1/3 cups, at roughly 7 g per 2 Tbsp (typical French's label serving) = 75 g.",
+      "t": 675.04
+    },
+    {
+      "group": "Topping",
+      "ingredient": "parmigiano-reggiano",
+      "text": "A couple of grips of grated Parmesan, on top",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a couple of grips of grated parm",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a couple of grips') or on the card ('more parmesan'). Our estimate: about 5 g per grip, 10 g.",
+      "t": 701.2
+    }
+  ],
+  "steps": [
+    {
+      "t": 458,
+      "text": "Boil 4-5 quarts of water, salt it well and cook the large elbows about 6 minutes, just short of al dente. Drain into a large bowl and toss with a little olive oil."
+    },
+    {
+      "t": 501,
+      "text": "In a Dutch oven over medium-high, brown the ground beef with a pinch of salt, mashing it constantly for 5-6 minutes into rice-sized crumbles."
+    },
+    {
+      "t": 537,
+      "text": "Add the onion, garlic and a small pinch of salt and cook about 5 minutes, scraping up the browned bits, until the onion is soft."
+    },
+    {
+      "t": 557,
+      "text": "Add the mushrooms and a pinch of salt and cook 5-8 minutes until they soften and start to brown, deglazing with a splash of water when the bottom gets dark."
+    },
+    {
+      "t": 599,
+      "text": "Stir in the tomato paste and flour and cook briefly until no lumps remain."
+    },
+    {
+      "t": 612,
+      "text": "Add the beef stock, Worcestershire, beef base, Dijon and cream and simmer about 2 minutes."
+    },
+    {
+      "t": 630,
+      "text": "Off the heat stir in the sour cream (boiling would curdle it)."
+    },
+    {
+      "t": 645,
+      "text": "Scrape the sauce onto the macaroni, add the mozzarella and Parmesan and fold together, loosening with a splash of water if it looks pasty."
+    },
+    {
+      "t": 668,
+      "text": "Spread in a 9x13 dish, top with the chopped crispy fried onions and a dusting of Parmesan."
+    },
+    {
+      "t": 705,
+      "text": "Bake at 425 F for about 25 minutes, until melty and bubbling."
+    }
+  ]
+}

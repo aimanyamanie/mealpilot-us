@@ -1,0 +1,190 @@
+{
+  "slug": "rotisserie-chicken-enchiladas-brian-lagerstrom",
+  "market": "US",
+  "title": "Rotisserie Chicken Enchiladas Verdes (Sheet-Pan Style)",
+  "summary": "Shredded rotisserie chicken mixed with Monterey Jack and green enchilada sauce, rolled in warmed, sauce-brushed corn tortillas and baked in pairs on a sheet tray with more sauce and cheese until crisp-edged and bubbling.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/blIoTNj-dN0.json"
+  },
+  "cuisine": "Mexican-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 12,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '30 Minute Meals That Start with a Rotisserie Chicken' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). One of five dishes in the video, each written up as its own recipe. Written recipe: https://www.brianlagerstrom.com/recipes/rotisserie-chicken-meals (one page with all five dishes). Note: on 2026-12-01 a direct request to that address returned 'page not found', but a web fetch of it returned the recipe cards used here and the Wayback Machine lists a 2025-12-10 snapshot; the page may since have been taken down. Rotisserie chicken (ingredient chicken-rotisserie-meat) is entered as cooked, picked meat (white and dark mixed), as the video weighs it: he standardizes one bird at 650 g of picked meat ('standardized at 650 g'; a whole bird gives 600-750 g). Card: 'Rotisserie Chicken Enchiladas (4-6 servings)', no prep or cook time; bake at 450 F for 10-12 minutes (also in the video). Servings: we use 4, the low end of the card's 4-6, because the 16 enchiladas are baked and served as 8 pairs (2 pairs each); 6 would also fit the card. Times: cook 12 min is the stated bake; prep 15 min is our estimate (shredding, mixing, warming 16-18 tortillas 30 s per side, rolling); the video's frame is 'meals you can make in 30 minutes or less'. Cheese: the video puts all 300 g of Monterey Jack into the filling ('adding 300 g of shredded Monterey Jack cheese into my bowl') and adds 'a strong pinch' on each pair; the card lists 300 g 'divided' and says 200 g goes in the filling. The transcript wins for the filling (300 g); for the unmeasured topping we use the card's remaining 100 g, so the recipe counts 400 g in all. Sauce: 200 g in the filling is stated. Brushing: 'about a tablespoon of sauce, brushed on each side' is read as about 1 Tbsp per tortilla in total (16 Tbsp); if he means 1 Tbsp per side it is double. Topping: 2-3 Tbsp per pair, 2.5 used x 8 pairs = 20 Tbsp. The card only says 'plus extra for brushing/topping'. Tortillas: he warms 17-18 to allow for a torn one and fills 16; the type (corn) comes from the card. Filling: 650 + 300 + 200 = 1,150 g, about 72 g per enchilada; he says 'roughly 60 g or 3 tablespoons' per tortilla, so some filling may be left over; all of it is counted. Green enchilada sauce is store-bought (Siete brand in the video; he links his own recipe as an option); new slug enchilada-sauce-green (proxy named in drafts/new_g7.csv). Garnishes (shredded gem or romaine, crema or sour cream thinned with water, cilantro, queso fresco or feta) have no amounts in the video or on the card (listed there as 'Garnish'), so they are not counted (house rule 8). The first-named crema is listed with the sour-cream slug (excluded line).",
+  "ingredients": [
+    {
+      "group": "Filling",
+      "ingredient": "chicken-rotisserie-meat",
+      "text": "650 g rotisserie chicken meat (one bird), shredded",
+      "quantity": 650,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "standardized at 650 g",
+      "preparation": "shredded into pieces about 1 in long and 1/2 in wide",
+      "t": 32.0
+    },
+    {
+      "group": "Filling",
+      "ingredient": "monterey-jack",
+      "text": "300 g shredded Monterey Jack",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "adding 300 g of shredded monterey jack cheese",
+      "preparation": "pre-shredded",
+      "t": 45.6
+    },
+    {
+      "group": "Filling",
+      "ingredient": "enchilada-sauce-green",
+      "text": "200 g green enchilada sauce (store-bought)",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 200 g of green enchilada sauce",
+      "t": 53.76
+    },
+    {
+      "group": "Tortillas and topping",
+      "ingredient": "corn-tortilla",
+      "text": "16 corn tortillas (warm 17-18 in case some tear)",
+      "quantity": 16,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "eight pairs or 16 enchiladas",
+      "preparation": "warmed in a dry pan 30 seconds per side",
+      "t": 166.8
+    },
+    {
+      "group": "Tortillas and topping",
+      "ingredient": "enchilada-sauce-green",
+      "text": "About 1 Tbsp green enchilada sauce per tortilla, brushed on both sides",
+      "quantity": 16,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "got about a tablespoon of sauce, brushed on each side",
+      "amount_source": "our_estimate",
+      "amount_note": "We read 'about a tablespoon of sauce, brushed on each side' as about 1 Tbsp per tortilla in total: 1 x 16 tortillas = 16 Tbsp. If he means 1 Tbsp per side, it would be 32 Tbsp.",
+      "t": 145.92
+    },
+    {
+      "group": "Tortillas and topping",
+      "ingredient": "enchilada-sauce-green",
+      "text": "2-3 Tbsp green enchilada sauce on each of the 8 pairs",
+      "quantity": 20,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one large spoonful or about two to three tablespoons of my enchilada sauce",
+      "amount_note": "2-3 Tbsp per pair; midpoint 2.5 Tbsp x 8 pairs = 20 Tbsp.",
+      "t": 172.48
+    },
+    {
+      "group": "Tortillas and topping",
+      "ingredient": "monterey-jack",
+      "text": "A strong pinch of shredded Monterey Jack on each pair",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of shredded monterey jack on top",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/rotisserie-chicken-meals",
+      "amount_note": "Video: 'a strong pinch' per pair, no amount. Card: 300 g Monterey Jack, divided, 200 g of it in the filling, so about 100 g on top (12.5 g per pair). The video puts all 300 g in the filling, so the split differs; we use the card's 100 g for the topping.",
+      "t": 176.959
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "lettuce-romaine",
+      "text": "Finely shredded gem or romaine lettuce",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "finely shredded gem or romaine lettuce",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 218.799
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "sour-cream",
+      "text": "Crema or sour cream, thinned with a little water, drizzled",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a long drizzle of crema or sour cream",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 220.4
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "cilantro",
+      "text": "Fresh cilantro",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little fresh cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 226.4
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "queso-fresco",
+      "text": "Crumbled queso fresco (or feta)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "crumbly salty queso fresco",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 227.92
+    }
+  ],
+  "steps": [
+    {
+      "t": 19,
+      "text": "Pick all the meat from the rotisserie chicken (about 650 g) and shred it into pieces no bigger than about 1 in by 1/2 in."
+    },
+    {
+      "t": 43,
+      "text": "Filling: stir the chicken, 300 g Monterey Jack and 200 g green enchilada sauce together in a bowl until even, breaking up any large chunks."
+    },
+    {
+      "t": 94,
+      "text": "Warm the tortillas in a dry sauté pan over medium heat, 30 seconds per side, until floppy; keep them hot in a tortilla warmer or a damp towel. Warm 17-18 so you have spares."
+    },
+    {
+      "t": 133,
+      "text": "Brush a tortilla lightly with sauce on both sides, put about 60 g (3 Tbsp) of filling on the bottom quarter, roll it up tightly and set it seam-side down on a sheet tray. Make 16, laid out in 8 pairs."
+    },
+    {
+      "t": 168,
+      "text": "Spoon 2-3 Tbsp of sauce over each pair and top with a good pinch of Monterey Jack."
+    },
+    {
+      "t": 185,
+      "text": "Bake at 450 F for 10-12 minutes, until the cheese is browned and bubbling and the tortilla edges are crisp."
+    },
+    {
+      "t": 216,
+      "text": "Top with shredded lettuce, a drizzle of thinned crema or sour cream, cilantro and crumbled queso fresco."
+    }
+  ]
+}

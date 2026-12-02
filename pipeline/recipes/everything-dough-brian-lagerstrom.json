@@ -1,0 +1,108 @@
+{
+  "slug": "everything-dough-brian-lagerstrom",
+  "market": "US",
+  "title": "No-Knead Everything Dough",
+  "summary": "A five-minute, no-knead, mixer-free yeast dough of all-purpose flour, warm water, olive oil and a little sugar, briefly fermented and then cold-fermented in the fridge for up to a week; the base for loaves, baguettes, pizza, bagels and pretzels.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/wiCEyvooYYI.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": null,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The 25 Minute No Knead Dough I Use to Make Everything' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video mixes one 'everything dough' and turns it into five breads: a large loaf, baguettes, pizza, bagels and soft pretzels. The dough is its own component recipe, and each bread is its own recipe that repeats the full dough. Written recipe: https://brianlagerstrom.com/recipes/everything-dough/ (no servings or times on the card; it gives the dough in grams and short methods for all five breads). Dough amounts are stated in grams in the video and match the card (450 g warm water at 86-90 F, 7 g instant yeast = one packet, 20 g sugar, 20 g olive oil, 15 g salt, 680 g all-purpose flour; about 1,192 g of dough). The card's 15 g salt = 2 1/2 tsp, a table-salt measure, so the salt slug is used. Active dry yeast works as a direct substitute. Fermentation (not in the times): 20-25 minutes covered at room temperature (about 50% rise), then overnight in the fridge (best at 24-48 hours, keeps up to 7 days), or 90 minutes more at room temperature for same-day use (weaker, less flavor). Component (house rules 7 and 14): it is only eaten as one of the breads, each written up separately. Servings: 8, our estimate: the batch is about 1,192 g and his smallest division is eight 150 g pieces (bagels, pretzels); it also makes four 300 g pieces (baguettes, pizza) or one large loaf. Prep 5 min is the video's 'only takes five active minutes of work'; there is no cooking.",
+  "ingredients": [
+    {
+      "group": "Everything dough",
+      "ingredient": "water",
+      "text": "450 g warm water (86-90 F)",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 gram of warm water",
+      "t": 28.4
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "yeast-instant",
+      "text": "7 g instant yeast (one packet)",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 g of instant yeast",
+      "t": 39.2
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "sugar",
+      "text": "20 g sugar",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of sugar",
+      "t": 48.8
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "olive-oil",
+      "text": "20 g olive oil",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of olive oil",
+      "t": 51.039
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "salt",
+      "text": "15 g salt",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of salt",
+      "t": 51.039
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "flour-all-purpose",
+      "text": "680 g all-purpose flour",
+      "quantity": 680,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "680 g of allpurpose flour",
+      "t": 53.44
+    }
+  ],
+  "steps": [
+    {
+      "t": 25,
+      "text": "Pour the warm water into a tall lidded container of about 6 quarts. Add the yeast, then the sugar, olive oil, salt and flour."
+    },
+    {
+      "t": 56,
+      "text": "Stir with a sturdy spoon about 15 seconds, until a shaggy mass forms, then wet your hand and squeeze the dough until no dry flour is left. Don't try to knead."
+    },
+    {
+      "t": 91,
+      "text": "Cover and leave at room temperature 20-25 minutes, until risen by about half."
+    },
+    {
+      "t": 114,
+      "text": "Refrigerate overnight (up to 7 days; 24-48 hours is the sweet spot), or for same-day use leave 90 minutes more at room temperature."
+    }
+  ]
+}

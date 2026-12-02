@@ -1,0 +1,292 @@
+{
+  "slug": "falafel-brian-lagerstrom",
+  "market": "US",
+  "title": "Crispy Herb Falafel with Creamy Tahini Sauce",
+  "summary": "Soaked (never cooked) chickpeas pulsed to a chopped-garlic texture, mixed with a smooth paste of red onion, jalapeño, parsley, cilantro and warm spices, rolled into 40 g balls and deep-fried until dark and crisp, then drizzled with a lemony whipped tahini sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/fSUXX829K1U.json"
+  },
+  "cuisine": "Middle Eastern",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": 30,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The BEST Homemade Falafel Recipe' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/falafel-with-tahini/ (yield 15 balls; prep 780 min, cook 20 min). Servings: one serving is one falafel ball. The video says 15-17 balls of about 40 g and fries them in 'two eight-piece batches', so 16 balls; the card says 15. A typical plate is 4-5 balls. Times: the card's 780 min prep includes at least 12 hours' soaking (he prefers 24) and a 30-minute chill of the mix; hands-on prep is the remaining 30 min, and frying is 20 min (card), about 6-7 minutes per batch. Every falafel and sauce amount is stated in grams in the video and matches the card. Chickpeas are weighed dry (225 g) and soaked in about 1,000 g water, which is drained off (not counted). His no-soak shortcut (chickpeas into boiling water with 10 g baking soda, then 90 minutes in a 180°F oven) is an alternative and not counted; nor is the couple of tablespoons of chickpea flour he suggests if the mix turns out too soft. Salt in the mix is kosher per the card. Frying (house rule 2): about a quart of peanut oil (card: 2-3 L of any high-smoke-point oil), excluded; absorbed oil is counted at 10% of the raw weight of the balls: 16 x 40 g = 640 g, so 64 g of peanut oil. Tahini sauce: he makes it 'to serve on top of these balls' and finishes with 'a generous squeeze' over the pile, so it is drizzled, not on the side, and counts (house rule 1). He also says he uses it as a salad dressing and on vegetables and meat, and no share is stated, so 50% of the batch is counted (house rule 10); the full batch is in each line's text. Ranges: sauce salt 3-4 g (3.5 g used, so 1.75 g counted) and water 100-130 g (115 g used, so 57.5 g counted). The sauce garlic is 'one little garlic clove'; half a clove is counted. Lead change: servings set to 4 (4 balls each) instead of 16 single balls, so a serving is a meal; all amounts unchanged.",
+  "ingredients": [
+    {
+      "group": "Falafel",
+      "ingredient": "chickpeas-dried",
+      "text": "225 g dried chickpeas, soaked 12-24 hours and drained",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of dried chickpeas",
+      "preparation": "soaked 12-24 hours, drained, pulsed to a chopped-garlic texture",
+      "t": 32.079
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "water",
+      "text": "About 1,000 g (1 quart) water, for soaking",
+      "quantity": 1000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1,000 g of water, or one quart",
+      "in_nutrition": false,
+      "excluded_reason": "soaking water, drained",
+      "t": 36.399
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "baking-soda",
+      "text": "10 g baking soda (only for the no-soak shortcut)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of baking soda",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 61.68
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "onion-red",
+      "text": "100 g red onion, roughly chopped",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of red onion",
+      "preparation": "roughly chopped",
+      "t": 177.599
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "garlic",
+      "text": "10 g garlic",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of garlic",
+      "t": 179.68
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "jalapeno",
+      "text": "25 g jalapeño, roughly chopped",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of jalapeno",
+      "preparation": "roughly chopped",
+      "t": 179.68
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "kosher-salt",
+      "text": "12 g kosher salt",
+      "quantity": 12,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "12 g of salt",
+      "t": 185.84
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "cumin",
+      "text": "5 g ground cumin",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g cumin",
+      "t": 185.84
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "coriander",
+      "text": "2 g ground coriander",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g coriander",
+      "t": 188.159
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "turmeric",
+      "text": "2 g ground turmeric",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g turmeric",
+      "t": 188.159
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "parsley",
+      "text": "25 g parsley leaves, stems removed",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of parsley, stems removed",
+      "preparation": "stems removed",
+      "t": 188.159
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "cilantro",
+      "text": "25 g cilantro, stems and all",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of cilantro stems",
+      "t": 191.44
+    },
+    {
+      "group": "Frying",
+      "ingredient": "peanut-oil",
+      "text": "About 1 quart (2 inches deep) peanut or other high-smoke-point oil, heated to 350°F",
+      "quantity": 1,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "a quart or 2 in worth of high smoke point oil. I like peanut",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 366.0
+    },
+    {
+      "group": "Frying",
+      "ingredient": "peanut-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 64,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a quart or 2 in worth of high smoke point oil. I like peanut",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule 2). 16 balls (two batches of 8; video: 15-17 balls) x 40 g = 640 g raw, no coating; 640 x 10% = 64 g.",
+      "t": 366.0
+    },
+    {
+      "group": "Tahini sauce (half of the batch counted)",
+      "ingredient": "tahini",
+      "text": "150 g pourable tahini",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "150 g of tahini paste",
+      "amount_source": "our_estimate",
+      "amount_note": "150 g stated (full batch). Drizzled on top; no share stated, so 50% counted (house rule 10): 150 x 0.5 = 75 g.",
+      "t": 387.36
+    },
+    {
+      "group": "Tahini sauce (half of the batch counted)",
+      "ingredient": "lemon-juice",
+      "text": "20 g lemon juice",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 g of lemon juice, 3 to 4 g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g stated (full batch). 50% counted (house rule 10): 20 x 0.5 = 10 g.",
+      "t": 394.72
+    },
+    {
+      "group": "Tahini sauce (half of the batch counted)",
+      "ingredient": "kosher-salt",
+      "text": "3-4 g kosher salt",
+      "quantity": 1.75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 g of lemon juice, 3 to 4 g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "3-4 g stated (full batch; card: kosher); midpoint 3.5 g. 50% counted (house rule 10): 3.5 x 0.5 = 1.75 g.",
+      "t": 394.72
+    },
+    {
+      "group": "Tahini sauce (half of the batch counted)",
+      "ingredient": "garlic",
+      "text": "1 small garlic clove, cut in four",
+      "quantity": "1/2",
+      "unit": "clove",
+      "basis": "estimated",
+      "evidence": "one little garlic clove",
+      "amount_source": "our_estimate",
+      "amount_note": "1 small clove stated (full batch). 50% counted (house rule 10): 1/2 clove.",
+      "t": 396.96
+    },
+    {
+      "group": "Tahini sauce (half of the batch counted)",
+      "ingredient": "water",
+      "text": "100-130 g water, streamed in",
+      "quantity": 57.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "100 to 130 grams of water",
+      "amount_source": "our_estimate",
+      "amount_note": "100-130 g stated (full batch); midpoint 115 g. 50% counted (house rule 10): 115 x 0.5 = 57.5 g.",
+      "t": 410.16
+    }
+  ],
+  "steps": [
+    {
+      "t": 32,
+      "text": "Cover the dried chickpeas with about a quart of water and soak at least 12 hours, ideally 24. (Shortcut: add them to boiling water with 10 g baking soda, cover, and hold in a 180°F oven for 90 minutes.)"
+    },
+    {
+      "t": 86,
+      "text": "Drain the chickpeas in a colander for a minute or two, then pulse in a food processor 25-30 times, scraping down the sides about halfway, until they look like chopped garlic. Don't grind them to a paste."
+    },
+    {
+      "t": 172,
+      "text": "Move the chickpeas to a bowl. In the processor, blend the onion, garlic, jalapeño, salt, cumin, coriander, turmeric, parsley and cilantro for about a minute into a smooth green paste."
+    },
+    {
+      "t": 209,
+      "text": "Stir the herb paste into the chickpeas. Squeeze a handful: it should hold together. If it crumbles, pulse the mix 10-15 seconds more."
+    },
+    {
+      "t": 231,
+      "text": "Chill the mix for 30 minutes so the chickpeas absorb the herb juices."
+    },
+    {
+      "t": 259,
+      "text": "Divide into 15-17 balls of about 40 g, compacting each by passing it between your palms and squeezing gently, then rounding it off."
+    },
+    {
+      "t": 362,
+      "text": "Heat about 2 inches of peanut oil in a large heavy pot (no more than half full) over medium to about 350°F."
+    },
+    {
+      "t": 383,
+      "text": "For the tahini sauce, blend the tahini, lemon juice, salt and garlic with an immersion blender until it thickens, then stream in 100-130 g water until creamy and pourable."
+    },
+    {
+      "t": 433,
+      "text": "Lower the balls into the oil one at a time with a slotted spoon, in batches of 8 so they don't touch. Leave them 2 minutes, then nudge them loose and fry about 4-5 minutes more (6-7 in all), until a deep reddish golden brown with no green showing."
+    },
+    {
+      "t": 477,
+      "text": "Drain on a wire rack and fry the second batch the same way."
+    },
+    {
+      "t": 507,
+      "text": "Pile the falafel up and drizzle generously with the tahini sauce."
+    }
+  ]
+}

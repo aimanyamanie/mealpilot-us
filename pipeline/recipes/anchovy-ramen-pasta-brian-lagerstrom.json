@@ -1,0 +1,235 @@
+{
+  "slug": "anchovy-ramen-pasta-brian-lagerstrom",
+  "market": "US",
+  "title": "Anchovy Garlic Ramen with Toasted Panko",
+  "summary": "Instant ramen cooked like pasta in a garlicky anchovy, red onion and chili broth, emulsified with butter and Parmesan, then buried in crunchy olive-oil panko and lots of black pepper.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/QpvjxBKehlY.json"
+  },
+  "cuisine": "Fusion",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 1,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 12,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Shockingly Fast Noodle Dishes for Hungry Boys' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Dish 2 of three ramen dishes in the video (one file per dish, house rule 21). No written recipe: brianlagerstrom.com has no page for this video (searched the site for ramen, pad thai, anchovy, kimchi and bibim, December 2026). Each recipe makes one portion (he says so) and can be doubled or tripled. Ramen: one block of instant ramen without the seasoning packet. We enter 75 g (our estimate: a standard 3 oz / 85 g US pack less its seasoning packet); ramen-noodles-plain is a new slug for the block alone (ramen-noodles-instant includes the packet). He calls it anchovy pasta: a mashup of cacio e pepe, aglio e olio and puttanesca made with ramen. Stated: garlic about 15 g (5-6 large cloves), red onion about 30 g, 5-6 anchovy fillets (we use 5 1/2), 350 g water, about 20 g butter (salted or unsalted not said; unsalted entered), 10 g Parmesan in the sauce. Toasted panko: 100 g panko fried in olive oil he gives as '1/4 cup's worth or 30 g' (these disagree; we use 30 g), drained on paper towel. He says it is far more than one portion needs and keeps for a month, so we count a quarter of the crumbs and their oil (25 g panko, 7.5 g oil); our estimate. Our other estimates: 2 tsp oil for the aromatics, 0.25 g salt, 0.5 g chili flakes, 10 g extra Parmesan on top and 1 g black pepper. The tiny splash of water is not counted (no nutrients). Substitutes he mentions, not counted: tubed garlic, shallots for the red onion, rinsed capers for the anchovies (Parmigiano uses animal rennet, so not vegetarian either way). Times are our estimates (about 10 min prep, 12 min cook).",
+  "ingredients": [
+    {
+      "group": "Toasted panko (part of a larger batch)",
+      "ingredient": "olive-oil",
+      "text": "1/4 cup (30 g) olive oil, for frying the panko",
+      "quantity": 7.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "long drizzle of olive oil or about 1/4 cup's worth or 30 g",
+      "amount_note": "He says '1/4 cup's worth or 30 g' (1/4 cup of oil is about 54 g, so the two disagree; we use his gram figure, 30 g). The crumbs are a bigger batch than the dish needs ('way more panko than you need'); about a quarter goes on the noodles, so 25% is counted: 30 x 0.25 = 7.5 g (our estimate).",
+      "amount_source": "our_estimate",
+      "t": 451.039
+    },
+    {
+      "group": "Toasted panko (part of a larger batch)",
+      "ingredient": "panko",
+      "text": "100 g (about 1 cup) panko breadcrumbs",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "100 gram or a rough cup of panko",
+      "amount_note": "100 g stated for the batch; he says it is way more than the dish needs and keeps the rest. About a quarter (25 g, a generous topping) is our estimate.",
+      "amount_source": "our_estimate",
+      "t": 456.08
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "olive-oil",
+      "text": "A little drizzle of oil, for the aromatics",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a little drizzle of oil",
+      "amount_note": "'A little drizzle of oil' in the wiped-out wok; 2 tsp olive oil (the oil used just before) is our estimate.",
+      "amount_source": "our_estimate",
+      "t": 495.599
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "garlic",
+      "text": "5-6 large garlic cloves, sliced 1/8 inch thick (about 15 g)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "in total, we'll need about 15 g",
+      "preparation": "sliced 1/8 inch thick",
+      "t": 350.32
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "onion-red",
+      "text": "1/8 red onion, very finely diced (about 30 g)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a half of a half of a red onion ... i want about 30 g here",
+      "preparation": "very small dice",
+      "t": 352.24
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "anchovy",
+      "text": "5-6 anchovy fillets, roughly chopped (5 1/2 used)",
+      "quantity": "5 1/2",
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "five to six fillets of anchovi",
+      "preparation": "roughly chopped",
+      "t": 365.36
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "kosher-salt",
+      "text": "A little pinch of salt",
+      "quantity": 0.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "along with a little pinch of salt",
+      "amount_note": "No amount; 0.25 g is our estimate (house rule 4).",
+      "amount_source": "our_estimate",
+      "t": 499.36
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "chili-flakes",
+      "text": "A big pinch of chili flakes",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a big pinch of chili flake",
+      "amount_note": "No amount; 0.5 g is our estimate.",
+      "amount_source": "our_estimate",
+      "t": 512.399
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "water",
+      "text": "350 g water",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 g of water",
+      "t": 520.399
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "ramen-noodles-plain",
+      "text": "1 block instant ramen noodles, seasoning packet discarded",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "drop in one block for one",
+      "amount_note": "One block, no seasoning packet. 75 g is our estimate for the noodle block of a standard 3 oz (85 g) US pack.",
+      "amount_source": "our_estimate",
+      "t": 526.16
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "butter-unsalted",
+      "text": "About 20 g butter (a big pat)",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a big pad of butter. that's about 20 g",
+      "t": 551.839
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "water",
+      "text": "A tiny splash of water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a tiny splash of water",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 566.0
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "parmigiano-reggiano",
+      "text": "10 g finely grated Parmesan",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams of nice grated parmesan cheese",
+      "preparation": "finely grated",
+      "t": 566.0
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parmigiano-reggiano",
+      "text": "More grated Parmesan, to top",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a bunch more grated parm",
+      "amount_note": "'A bunch more grated parm'; 10 g (as much again as in the sauce) is our estimate.",
+      "amount_source": "our_estimate",
+      "t": 584.399
+    },
+    {
+      "group": "To finish",
+      "ingredient": "black-pepper",
+      "text": "Lots of freshly cracked black pepper",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a ton of black pepper",
+      "amount_note": "'A ton of black pepper'; about 1 g (10-15 grinder turns) is our estimate.",
+      "amount_source": "our_estimate",
+      "t": 590.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 337,
+      "text": "Slice the garlic about 1/8 inch thick, finely dice the red onion and roughly chop the anchovies."
+    },
+    {
+      "t": 449,
+      "text": "Heat the olive oil in a wok over medium heat and fry the panko about 2-3 minutes, stirring constantly, until evenly browned. Drain on paper towel (store the extra airtight)."
+    },
+    {
+      "t": 492,
+      "text": "Wipe out the wok, add a little oil, then the anchovies, onion, garlic and a pinch of salt, and saute over medium heat, stirring, until softened."
+    },
+    {
+      "t": 511,
+      "text": "Add a big pinch of chili flakes and fry 30 seconds more."
+    },
+    {
+      "t": 518,
+      "text": "Add the water and bring to a boil. Add the ramen block, cook about 1 minute, flip it open, then break it up and cook about 3 minutes until al dente and most of the liquid is absorbed."
+    },
+    {
+      "t": 549,
+      "text": "Turn off the heat and stir in the butter vigorously to make a creamy sauce. Add a tiny splash of water and the Parmesan and stir until glossy."
+    },
+    {
+      "t": 577,
+      "text": "Transfer to a bowl, cover generously with toasted panko and more Parmesan, and finish with lots of cracked black pepper."
+    }
+  ]
+}

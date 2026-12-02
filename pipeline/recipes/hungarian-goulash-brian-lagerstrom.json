@@ -1,0 +1,310 @@
+{
+  "slug": "hungarian-goulash-brian-lagerstrom",
+  "market": "US",
+  "title": "Hungarian Beef Goulash",
+  "summary": "Broiler-seared chuck braised in a paprika-heavy, onion-thickened sauce with Yukon Gold potatoes, carrots and bell peppers, rested overnight and served with sour cream and chives.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/b_BWnmk9nZI.json"
+  },
+  "cuisine": "Hungarian",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 180,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Iconic Stews Every Home Cook Should Master' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Stew 1 of 3 in the video (Hungarian goulash); the Irish beef stew and beef bourguignon are separate files from the same transcript. Written recipe: https://brianlagerstrom.com/recipes/hungarian-goulash/ (embeds this video; serves 6; prep 30 min, cook 3 hours). Servings and times are the card's. The overnight rest in the fridge (he says it makes the stew much better) and the 30 minutes of cooling are not in the times. Beef: he buys 3-3 1/2 lb and trims it to about 1,200 g (2 1/2 lb) of cubes, which we count; the card says 3 lb (1.5 kg). The trimmed hard fat is discarded. Where the video and card differ, the video wins: onion 750 g (card 600 g) and bell pepper about 250 g (card 150 g). Ranges: garlic 15-20 g and beef base 5-10 g; we use the card's 20 g and 5 g. Oil: about 3 Tbsp olive oil on the beef (stated) and 'copious' oil for the onions, which the card's method puts at about 3 Tbsp; the card lists only olive oil. Broiled-off fat and juices all go into the pot. Salt is only given as pinches: we estimate 12 g for the beef, 5 g for the onions and 2 g to finish (house rule 4). The card also lists black pepper, which the video does not mention; not included. Not subtracted: the next day he lifts off about 75% of the set fat; we cannot quantify it, so fat is overstated. Bay leaves are excluded (not eaten). Sour cream and chives are a garnish with no amount (excluded). Gelatin: 2 packets = 14 g per the card. The card's method mentions flour, but neither the card's ingredient list nor the video uses any; not included. Chicken stock is store-type stock (he says water also works).",
+  "ingredients": [
+    {
+      "group": "Beef",
+      "ingredient": "beef-chuck",
+      "text": "About 1,200 g (2 1/2 lb) boneless chuck roast, trimmed and cut in 1-inch cubes (from 3-3 1/2 lb as bought)",
+      "quantity": 1200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "i should have about 1,200 grams",
+      "preparation": "hard fat trimmed, 1-inch cubes",
+      "t": 82.88
+    },
+    {
+      "group": "Beef",
+      "ingredient": "olive-oil",
+      "text": "About 3 Tbsp olive oil, tossed with the beef",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "significant amount of olive oil, maybe...like 3 tablespoons",
+      "t": 104.64
+    },
+    {
+      "group": "Beef",
+      "ingredient": "kosher-salt",
+      "text": "Two strong three-finger pinches of kosher salt, for the beef",
+      "quantity": 12,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two strong three-finger pinches of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video; the card says kosher salt with no amount. 12 g (about 1% of the 1,200 g of trimmed beef) is our estimate; for comparison his Irish stew card gives 15 g for the same broiler-sear seasoning step (house rule 4).",
+      "t": 107.6
+    },
+    {
+      "group": "Goulash base",
+      "ingredient": "olive-oil",
+      "text": "About 3 Tbsp oil, for sweating the onions",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add in copious amounts of oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/hungarian-goulash/",
+      "amount_note": "Video: 'copious amounts of oil'; card method: 'heat about 3 tbsp of oil and sweat onions'. The card's only oil is olive oil, so olive oil.",
+      "t": 227.519
+    },
+    {
+      "group": "Goulash base",
+      "ingredient": "onion",
+      "text": "750 g yellow onion, roughly chopped",
+      "quantity": 750,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "slide in all 750 g",
+      "preparation": "rough chop",
+      "amount_note": "Video: 750 g (he calls it about double a normal stew). The card says 600 g (4 large); the video's amount wins.",
+      "t": 231.84
+    },
+    {
+      "group": "Goulash base",
+      "ingredient": "kosher-salt",
+      "text": "A very generous four-finger pinch of salt, for the onions",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "very generous pinch of salt, maybe like four fingers",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 5 g of kosher salt is our estimate of a very generous four-finger pinch (house rule 4).",
+      "t": 237.92
+    },
+    {
+      "group": "Goulash base",
+      "ingredient": "garlic",
+      "text": "15-20 g garlic, pressed (5-6 cloves)",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "put in my 15 to 20 g of garlic",
+      "preparation": "pressed",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/hungarian-goulash/",
+      "amount_note": "Video: 15-20 g (five or six cloves); the card gives 20 g (6 cloves), which we use.",
+      "t": 313.199
+    },
+    {
+      "group": "Goulash base",
+      "ingredient": "tomato-paste",
+      "text": "30 g tomato paste",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 grams of tomato paste",
+      "t": 329.28
+    },
+    {
+      "group": "Goulash base",
+      "ingredient": "paprika",
+      "text": "50 g sweet paprika",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 50 g of paprika",
+      "amount_note": "Card: sweet paprika.",
+      "t": 341.84
+    },
+    {
+      "group": "Goulash base",
+      "ingredient": "chicken-broth",
+      "text": "1,000 g chicken stock (water also works)",
+      "quantity": 1000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1,000 g of chicken stock",
+      "t": 359.199
+    },
+    {
+      "group": "Goulash base",
+      "ingredient": "gelatin",
+      "text": "2 packets powdered gelatin (14 g), whisked into the stock",
+      "quantity": 14,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two packets of powdered gelatin",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/hungarian-goulash/",
+      "amount_note": "Video: two packets; card: 2 packs gelatin (14 g).",
+      "t": 365.44
+    },
+    {
+      "group": "Goulash base",
+      "ingredient": "beef-base-paste",
+      "text": "5-10 g Better Than Bouillon beef base",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 5 to 10 grams of better than bouan beef base",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/hungarian-goulash/",
+      "amount_note": "Video: about 5-10 g (optional if you have no good bouillon; he adds it). Card: 5 g BTB beef base (1 heaping tsp), which we use.",
+      "t": 396.56
+    },
+    {
+      "group": "Goulash base",
+      "ingredient": "bay-leaf",
+      "text": "3 bay leaves",
+      "quantity": 3,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "3ish bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "bay leaves are not eaten",
+      "t": 403.12
+    },
+    {
+      "group": "Vegetables and finish",
+      "ingredient": "potato-yukon",
+      "text": "450 g Yukon Gold potatoes, at least 1-inch chunks",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 g of chunky yukon gold potatoes",
+      "preparation": "1-inch chunks",
+      "t": 469.12
+    },
+    {
+      "group": "Vegetables and finish",
+      "ingredient": "carrot",
+      "text": "300 g carrots, 1-inch chunks",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "same size for the carrots and i'm adding in 300 g",
+      "preparation": "1-inch chunks",
+      "t": 479.919
+    },
+    {
+      "group": "Vegetables and finish",
+      "ingredient": "bell-pepper-red",
+      "text": "About 250 g bell peppers, diced",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "diced bell peppers here, about 250 g",
+      "preparation": "diced",
+      "amount_note": "Video: about 250 g. The card says 150 g red bell peppers (2 large, large dice); the video's amount wins. Color from the card (red).",
+      "t": 484.879
+    },
+    {
+      "group": "Vegetables and finish",
+      "ingredient": "kosher-salt",
+      "text": "One more strong pinch of salt, to finish",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "needs one more strong pinch",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 2 g of kosher salt is our estimate of one strong pinch (house rule 4).",
+      "t": 655.519
+    },
+    {
+      "group": "Vegetables and finish",
+      "ingredient": "sour-cream",
+      "text": "A little dollop of sour cream, to serve",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little dollop of sour cream",
+      "in_nutrition": false,
+      "excluded_reason": "garnish with no amount",
+      "t": 666.079
+    },
+    {
+      "group": "Vegetables and finish",
+      "ingredient": "chives",
+      "text": "A big pinch of fresh chives, to serve",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a big pinch of fresh chives",
+      "in_nutrition": false,
+      "excluded_reason": "garnish with no amount",
+      "t": 667.839
+    }
+  ],
+  "steps": [
+    {
+      "t": 15,
+      "text": "Trim the large pieces of hard fat from about 3-3 1/2 lb of chuck roast and cut it along the seams into 1-inch cubes; you want roughly 1,200 g."
+    },
+    {
+      "t": 100,
+      "text": "Toss the beef with about 3 Tbsp olive oil and two good pinches of salt, spread it on a sheet tray and broil about 8 inches from the element for about 15 minutes, checking every 5 and turning the tray once, until well browned."
+    },
+    {
+      "t": 157,
+      "text": "While the beef broils, roughly chop the onions and press the garlic."
+    },
+    {
+      "t": 223,
+      "text": "In a Dutch oven over medium-high heat, add plenty of oil, the onions and a big pinch of salt. Cook slowly about 15 minutes until soft and melting but not caramelized, splashing in water if the pot browns too fast."
+    },
+    {
+      "t": 313,
+      "text": "Stir in the garlic for a minute or two, then the tomato paste for about a minute, lowering the heat."
+    },
+    {
+      "t": 341,
+      "text": "Turn off the heat and stir in the paprika so it blooms without burning."
+    },
+    {
+      "t": 359,
+      "text": "Add the chicken stock with the gelatin whisked in, bring to a lively simmer, then add the beef base and bay leaves."
+    },
+    {
+      "t": 412,
+      "text": "Add the broiled beef with all its juices and browned bits from the tray, return to a gentle simmer, cover and braise in a 300F oven for about 90 minutes."
+    },
+    {
+      "t": 441,
+      "text": "The beef should be only about halfway tender. Add the potatoes, carrots and bell peppers, cover and return to the oven for about 45 minutes more, stirring once halfway."
+    },
+    {
+      "t": 557,
+      "text": "After about 2 1/2 hours in total, check that the potatoes and carrots are tender and the beef pulls apart but holds together."
+    },
+    {
+      "t": 604,
+      "text": "Cool about 30 minutes, then refrigerate overnight."
+    },
+    {
+      "t": 635,
+      "text": "The next day, lift off most of the set fat, bring the stew back to a simmer and adjust the salt."
+    },
+    {
+      "t": 655,
+      "text": "Serve a mix of beef and vegetables with plenty of the sauce, topped with a little sour cream and chopped chives."
+    }
+  ]
+}

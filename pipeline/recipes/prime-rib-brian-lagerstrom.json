@@ -1,0 +1,260 @@
+{
+  "slug": "prime-rib-brian-lagerstrom",
+  "market": "US",
+  "title": "High-Low Roasted Boneless Prime Rib with Jus and Horseradish Cream",
+  "summary": "A boneless prime rib with a scored fat cap, dry-brined overnight under a heavy salt and pepper crust, seared at 500°F and slow-roasted at 250°F to medium, served with a gelatin-rich doctored beef jus and a sharp horseradish cream.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/XufciNPDsv8.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 10,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 210,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Prime Rib Rules Every Home Cook Should Know' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/prime-rib/ (prime rib only: serves 10; prep '1 day' (the dry brine), cook 3 hours 30 minutes). Roast: he asks the butcher for 'a 7 to 10 lb boneless prime rib' and says to plan on roughly 1 1/2 lb per person (hungry adults). We enter the midpoint, 8 1/2 lb, and 6 servings (8.5 / 1.5 = 5.7, rounded; estimated from his rule). The card says 3-4.5 kg boneless and 10 portions; with 10 servings each portion would be about 60% of ours. It is boneless (he skips bones because they make the roast cook unevenly), so no bone conversion is needed. He recommends USDA Prime grade (choice also works); the new beef-rib-roast slug asks for a whole-rib lean-and-fat record with fat cap, not the trimmed ribeye. Times: cook 210 min is the card's (15-20 min at 500°F plus 2 1/2-3 hours at 250°F to 125°F inside, for medium). Prep 15 min is our estimate of the hands-on part (scoring, seasoning, oiling). Not in the times (house rule 13): at least 4 hours and preferably overnight dry-brining in the fridge, about 4 hours out of the fridge before cooking, and a 30-minute rest under foil. Salt: no amount; our estimate 30 g kosher salt (see the line). Pepper: 'a similarly generous dose of precracked black pepper' in the video; the card says at least 1/2 cup, depending on roast size, which we count (entered as ground pepper; coarse cracked pepper is lighter per cup, so this may overstate it). Oil: '10 to 12 zigzags' of peanut oil (beef fat also fine), no amount; our estimate 2 Tbsp. Jus: every amount is stated in the video and matches the card (900 g store-bought beef stock, 50 g Worcestershire, 25 g Better Than Bouillon beef base, two packets of gelatin = the card's 14 g), reduced by 40-50%. He adds the roast's rendered drippings (2-3 Tbsp of fat, blotting off any excess); these come from the roast, whose raw weight already includes that fat, so they are not counted again. He adds a little more salt to taste: our estimate 1 g for the batch. He drizzles half a ladle over each slice. Horseradish sauce: 125 g sour cream (the card allows Greek yogurt), 75 g mayo, 75 g prepared horseradish, 10 g water, 3 g salt (kosher per the card); a dollop per plate. Sauce shares (house rule 10): neither the video nor the card says how much of either sauce is used, so 50% of each batch is counted; each line's text keeps the full batch. The video also cooks a budget 'poor man's prime rib' from a chuck eye roast with the same method; that is chuck-eye-roast-brian-lagerstrom. Lead change: servings set to the card's 10 portions instead of 6; his '1 1/2 lb per person' is a buying rule of thumb, and 1.4 lb of raw roast per serving is far above a usual portion.",
+  "ingredients": [
+    {
+      "group": "Roast",
+      "ingredient": "beef-rib-roast",
+      "text": "One 7-10 lb boneless prime rib roast (USDA Prime if possible), fat cap scored",
+      "quantity": "8 1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "a 7 to 10 lb boneless prime rip",
+      "preparation": "fat cap scored 1/8 inch deep in a 1-inch crosshatch",
+      "amount_note": "Video: 7 to 10 lb boneless (about 1 1/2 lb per person); we use the midpoint, 8 1/2 lb. Card: 3-4.5 kg boneless. Boneless, so no bone conversion.",
+      "t": 167.519
+    },
+    {
+      "group": "Roast",
+      "ingredient": "kosher-salt",
+      "text": "Coarse kosher salt, 2-3 four-finger grips per side",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two or three four finger grips of coarse kosher salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No weight in the video or card. He uses 'at least two or three four-finger grips of coarse kosher salt' on each side (card: 'you'll need a lot'); our estimate 30 g, about 2 1/2 grips x 6 sides x 2 g, roughly 0.75% of the roast weight.",
+      "t": 223.28
+    },
+    {
+      "group": "Roast",
+      "ingredient": "black-pepper",
+      "text": "At least 1/2 cup cracked black pepper",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "similarly generous dose of precracked black pepper",
+      "qualifier": "ground",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/prime-rib/",
+      "amount_note": "Video: 'a similarly generous dose' (to the salt), no amount. Card: 'cracked black pepper (you will need at least a 1/2 cup, depending on roast size)'. Entered as ground pepper; cracked pepper is lighter per cup.",
+      "t": 241.0
+    },
+    {
+      "group": "Roast",
+      "ingredient": "peanut-oil",
+      "text": "10-12 zigzags of peanut oil (or melted beef fat), rubbed on",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "10 to 12 ziggies of neutral oil i'm using peanut",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or card ('neutral oil'); our estimate 2 Tbsp, about 1/2 tsp per zigzag. Peanut is the oil he uses.",
+      "t": 271.84
+    },
+    {
+      "group": "Beef jus (half the batch counted)",
+      "ingredient": "beef-broth",
+      "text": "1 box (about 900 g) store-bought beef stock",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about 900 g worth",
+      "amount_source": "our_estimate",
+      "amount_note": "900 g stated (full batch). No stated share; 50% of a sauce made in a bigger batch is counted (house rule 10). 900 x 0.5 = 450 g.",
+      "t": 552.24
+    },
+    {
+      "group": "Beef jus (half the batch counted)",
+      "ingredient": "worcestershire-sauce",
+      "text": "50 g Worcestershire sauce",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 g of worser sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "50 g stated (full batch). No stated share; 50% of a sauce made in a bigger batch is counted (house rule 10). 50 x 0.5 = 25 g.",
+      "t": 554.8
+    },
+    {
+      "group": "Beef jus (half the batch counted)",
+      "ingredient": "beef-base-paste",
+      "text": "25 g Better Than Bouillon beef base",
+      "quantity": 12.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 g of better than buan beef base",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (full batch). No stated share; 50% of a sauce made in a bigger batch is counted (house rule 10). 25 x 0.5 = 12.5 g.",
+      "t": 554.8
+    },
+    {
+      "group": "Beef jus (half the batch counted)",
+      "ingredient": "gelatin",
+      "text": "2 packets powdered gelatin (14 g)",
+      "quantity": 1,
+      "unit": "package",
+      "basis": "estimated",
+      "evidence": "two packets of powdered gelatin",
+      "amount_source": "our_estimate",
+      "amount_note": "2 packets stated (full batch; card 14 g, 7 g each). No stated share; 50% of a sauce made in a bigger batch is counted (house rule 10). 2 x 0.5 = 1 packet.",
+      "t": 560.0
+    },
+    {
+      "group": "Beef jus (half the batch counted)",
+      "ingredient": "beef-tallow",
+      "text": "2-3 Tbsp rendered drippings from the roast",
+      "quantity": "2 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about 2 to 3 tablespoons of beef fat",
+      "in_nutrition": false,
+      "excluded_reason": "rendered from the roast; already counted in the raw roast",
+      "t": 581.959
+    },
+    {
+      "group": "Beef jus (half the batch counted)",
+      "ingredient": "kosher-salt",
+      "text": "A little more salt, to taste",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "it does need just a little bit more salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; our estimate 1 g for the batch (house rule 4). No stated share; 50% of a sauce made in a bigger batch is counted (house rule 10). 1 x 0.5 = 0.5 g.",
+      "t": 600.959
+    },
+    {
+      "group": "Horseradish sauce (half the batch counted)",
+      "ingredient": "sour-cream",
+      "text": "125 g sour cream (or Greek yogurt)",
+      "quantity": 62.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "125 g of sour cream",
+      "amount_source": "our_estimate",
+      "amount_note": "125 g stated (full batch). No stated share; 50% of a sauce made in a bigger batch is counted (house rule 10). 125 x 0.5 = 62.5 g. Greek yogurt is the card's alternative (not counted).",
+      "t": 624.92
+    },
+    {
+      "group": "Horseradish sauce (half the batch counted)",
+      "ingredient": "mayonnaise",
+      "text": "75 g mayonnaise",
+      "quantity": 37.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "75 g of mayo",
+      "amount_source": "our_estimate",
+      "amount_note": "75 g stated (full batch). No stated share; 50% of a sauce made in a bigger batch is counted (house rule 10). 75 x 0.5 = 37.5 g.",
+      "t": 627.44
+    },
+    {
+      "group": "Horseradish sauce (half the batch counted)",
+      "ingredient": "horseradish-prepared",
+      "text": "75 g prepared horseradish (refrigerated)",
+      "quantity": 37.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "75 g of prepared horseradish",
+      "amount_source": "our_estimate",
+      "amount_note": "75 g stated (full batch). No stated share; 50% of a sauce made in a bigger batch is counted (house rule 10). 75 x 0.5 = 37.5 g.",
+      "t": 627.44
+    },
+    {
+      "group": "Horseradish sauce (half the batch counted)",
+      "ingredient": "water",
+      "text": "10 g water",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 g of water",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (full batch). No stated share; 50% of a sauce made in a bigger batch is counted (house rule 10). 10 x 0.5 = 5 g.",
+      "t": 630.88
+    },
+    {
+      "group": "Horseradish sauce (half the batch counted)",
+      "ingredient": "kosher-salt",
+      "text": "3 g kosher salt",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "3 g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "3 g stated (full batch; card: kosher salt). No stated share; 50% of a sauce made in a bigger batch is counted (house rule 10). 3 x 0.5 = 1.5 g.",
+      "t": 630.88
+    }
+  ],
+  "steps": [
+    {
+      "t": 196,
+      "text": "Score the fat cap about 1/8 inch deep every inch or so, then again in the other direction, so the fat renders evenly."
+    },
+    {
+      "t": 214,
+      "text": "Shower every side with plenty of coarse kosher salt (two or three big four-finger grips per side), then an equally generous coat of cracked black pepper."
+    },
+    {
+      "t": 248,
+      "text": "Refrigerate the roast uncovered on a rack for at least 4 hours, preferably overnight, to dry-brine and dry the surface."
+    },
+    {
+      "t": 261,
+      "text": "Take it out about 4 hours before you plan to eat and heat the oven to 500°F. Drizzle the roast with peanut oil (or melted beef fat) and smear it on without knocking off the pepper."
+    },
+    {
+      "t": 289,
+      "text": "Set the roast on a rack over a foil-lined sheet tray and sear in the 500°F oven for 15-20 minutes, until golden and the fat cap starts to render."
+    },
+    {
+      "t": 349,
+      "text": "Insert a probe thermometer (two probes if you have them), swap out the burnt foil, and roast at 250°F until the center reads about 125°F for medium, about 2 1/2-3 hours."
+    },
+    {
+      "t": 535,
+      "text": "Tent loosely with foil and rest 30 minutes."
+    },
+    {
+      "t": 548,
+      "text": "Jus: simmer the beef stock, Worcestershire, beef base and gelatin in a saucepan for about 15 minutes, until reduced by 40-50%."
+    },
+    {
+      "t": 576,
+      "text": "Pour in the rendered fat and drippings from the sheet tray (only about 2-3 Tbsp of fat; blot off any excess), then salt the jus until it is on the salty side, since the roast is only seasoned outside."
+    },
+    {
+      "t": 622,
+      "text": "Horseradish sauce: whisk the sour cream, mayonnaise, prepared horseradish, water and salt until smooth."
+    },
+    {
+      "t": 698,
+      "text": "Slice the roast (the outer slice is the most seasoned). Serve a thick slice on a warmed plate with half a ladle of jus and a dollop of horseradish sauce."
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "slug": "thai-green-curry-brian-lagerstrom",
+  "market": "US",
+  "title": "Thai Green Chicken Curry with Homemade Paste",
+  "summary": "Dry-brined chicken thigh chunks simmered in coconut milk with a fresh blender paste of serranos, lemongrass, ginger, shallot, garlic and shrimp paste, plus quickly charred red pepper and snow peas.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/NSlqxrq6ca0.json"
+  },
+  "cuisine": "Thai",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'CURRY 3 WAYS - Thailand, Japan, India' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This file is the first of the three curries (Thai green curry); the Japanese and Indian curries are separate files from the same transcript. Written recipe: https://brianlagerstrom.com/recipes/thai-green-curry/ (serves 4; prep 20 min, cook 15 min). Captions are auto-generated; quotes keep their errors ('walk' for wok). Most amounts are stated in grams in the video; the card matches them. Chicken: '1 1/2 lb or about 650 g' (card 650 g). Snow peas: no amount in the video; the card's 100 g is used. Coconut milk: 'two cans' in the video; the card's 800 g full-fat coconut milk is used. Paste water: 50-75 g (card the same); 62.5 g, no nutrients. Oil: he adds 'a long squeezer' of high smoke point oil to stir-fry the vegetables and 'a long squiggle' to fry the paste; the card says 'a few tbsp' each time and to wipe out the wok in between (he does not wipe it in the video). We count 2 Tbsp each time, our estimate, as canola (unnamed neutral oil). Lime zest: 'the zest of two limes'; about 2 g of zest per lime is our estimate (4 g). The pinch of salt with the vegetables and the final seasoning ('a little bit more' fish sauce, brown sugar and salt) have no amounts; we count 0.5 g kosher salt, 5 g fish sauce (about 1 tsp), 4 g brown sugar (about 1 tsp) and 0.5 g kosher salt, all our estimates (house rule 4 for the salt). The 10 g salt tossed with the chicken is a dry brine that stays on the meat, so it is counted. Serranos use the green-chili slug (alias serrano); he suggests jalapenos or poblanos for less heat. Shrimp paste can be left out or replaced by two anchovy fillets (not counted). Not included: the steamed jasmine rice, fresh cilantro and lime wedges for serving (no amounts). He recommends thighs over breasts; shrimp is his leaner swap.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "650 g (1 1/2 lb) boneless, skinless chicken thighs, cut into about 1-inch chunks",
+      "quantity": 650,
+      "unit": "g",
+      "preparation": "halved lengthwise, cut into about 1-inch chunks",
+      "basis": "stated",
+      "evidence": "1 and 1/2 lbs or about 650 g",
+      "t": 20.88
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "kosher-salt",
+      "text": "10 g kosher salt, as a quick dry brine",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 10 g of salt",
+      "t": 46.719
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "bell-pepper-red",
+      "text": "200 g red bell pepper (about 2 medium), in bite-size pieces",
+      "quantity": 200,
+      "unit": "g",
+      "preparation": "cut into 1/2-inch strips, then 1-inch lengths",
+      "basis": "stated",
+      "evidence": "two medium red bell peppers ... looking for 200 g of",
+      "t": 55.68
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "snow-peas",
+      "text": "100 g snow peas, halved on the bias",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "halved on the bias",
+      "basis": "stated",
+      "evidence": "snow peas and cut those in half",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/thai-green-curry/",
+      "amount_note": "No amount in the video; card line: 100 g snow peas (halved on bias).",
+      "t": 67.76
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "canola-oil",
+      "text": "About 2 Tbsp high smoke point oil, for stir-frying the vegetables",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a long squeezer of high smoke point oil",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a long squeezer'; card: 'a few tbsp of oil'. We count 2 Tbsp.",
+      "t": 162.16
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "kosher-salt",
+      "text": "A pinch of salt, for the vegetables",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "my snow peas, my bell peppers, and a pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a pinch'); 0.5 g is our estimate (house rule 4).",
+      "t": 166.56
+    },
+    {
+      "group": "Green curry paste",
+      "ingredient": "green-chili",
+      "text": "75 g serrano chilies, rough chopped",
+      "quantity": 75,
+      "unit": "g",
+      "preparation": "rough chopped",
+      "basis": "stated",
+      "evidence": "75 g of Serrano chilis",
+      "t": 80.56
+    },
+    {
+      "group": "Green curry paste",
+      "ingredient": "shallot",
+      "text": "30 g shallot, rough chopped",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "rough chopped",
+      "basis": "stated",
+      "evidence": "30 g of shallot",
+      "t": 90.72
+    },
+    {
+      "group": "Green curry paste",
+      "ingredient": "ginger",
+      "text": "30 g fresh ginger, rough chopped",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "rough chopped",
+      "basis": "stated",
+      "evidence": "30 g of ginger",
+      "t": 90.72
+    },
+    {
+      "group": "Green curry paste",
+      "ingredient": "lemongrass",
+      "text": "30 g lemongrass, rough chopped",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "rough chopped",
+      "basis": "stated",
+      "evidence": "30 g of lemongrass",
+      "t": 90.72
+    },
+    {
+      "group": "Green curry paste",
+      "ingredient": "garlic",
+      "text": "30 g garlic (about 6 cloves), rough chopped",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "rough chopped",
+      "basis": "stated",
+      "evidence": "and 30 g of garlic",
+      "t": 93.28
+    },
+    {
+      "group": "Green curry paste",
+      "ingredient": "cumin",
+      "text": "3 g ground cumin",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of cumin",
+      "t": 98.56
+    },
+    {
+      "group": "Green curry paste",
+      "ingredient": "coriander",
+      "text": "3 g ground coriander",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of coriander",
+      "t": 98.56
+    },
+    {
+      "group": "Green curry paste",
+      "ingredient": "turmeric",
+      "text": "1 g ground turmeric",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 g of turmeric",
+      "t": 100.64
+    },
+    {
+      "group": "Green curry paste",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of salt",
+      "t": 100.64
+    },
+    {
+      "group": "Green curry paste",
+      "ingredient": "shrimp-paste",
+      "text": "15 g shrimp paste",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of shrimp paste",
+      "t": 103.04
+    },
+    {
+      "group": "Green curry paste",
+      "ingredient": "cilantro",
+      "text": "10 g fresh cilantro",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of fresh cilantro",
+      "t": 123.04
+    },
+    {
+      "group": "Green curry paste",
+      "ingredient": "lime-zest",
+      "text": "Zest of 2 limes",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "the zest of two limes",
+      "amount_source": "our_estimate",
+      "amount_note": "Zest of 2 limes stated (card the same); about 2 g of zest per lime is our conversion to grams.",
+      "t": 124.799
+    },
+    {
+      "group": "Green curry paste",
+      "ingredient": "water",
+      "text": "50-75 g water, streamed in to blend",
+      "quantity": 62.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 to 75 grams of water",
+      "t": 141.12
+    },
+    {
+      "group": "Curry",
+      "ingredient": "canola-oil",
+      "text": "About 2 Tbsp oil, for frying the paste",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a long squiggle of oil",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a long squiggle'; card: 'another few tbsp of oil'. We count 2 Tbsp.",
+      "t": 192.56
+    },
+    {
+      "group": "Curry",
+      "ingredient": "coconut-milk",
+      "text": "800 g (2 cans) full-fat coconut milk",
+      "quantity": 800,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two cans of coconut milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/thai-green-curry/",
+      "amount_note": "Video: 'two cans'; card line: 800 g full-fat coconut milk.",
+      "t": 212.48
+    },
+    {
+      "group": "Curry",
+      "ingredient": "fish-sauce",
+      "text": "30 g fish sauce",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 grams of fish sauce",
+      "t": 222.0
+    },
+    {
+      "group": "Curry",
+      "ingredient": "brown-sugar",
+      "text": "20 g brown sugar",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 gram of brown sugar",
+      "t": 223.68
+    },
+    {
+      "group": "Curry",
+      "ingredient": "fish-sauce",
+      "text": "A little more fish sauce, to taste",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a little bit more fish sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little bit more'); about 1 tsp (5 g) is our estimate.",
+      "t": 285.68
+    },
+    {
+      "group": "Curry",
+      "ingredient": "brown-sugar",
+      "text": "A little more brown sugar, to taste",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "bit more brown sugar to help balance",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little bit more'); about 1 tsp (4 g) is our estimate.",
+      "t": 289.6
+    },
+    {
+      "group": "Curry",
+      "ingredient": "kosher-salt",
+      "text": "A little more salt, to taste",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "i need a little bit more salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; 0.5 g is our estimate (house rule 4).",
+      "t": 291.199
+    }
+  ],
+  "steps": [
+    {
+      "t": 32,
+      "text": "Halve the chicken thighs lengthwise and cut each strip into chunks about 1 inch wide. Toss with the 10 g salt and set aside while you prep."
+    },
+    {
+      "t": 55,
+      "text": "Cut the bell peppers into bite-size squares and halve the snow peas on a diagonal."
+    },
+    {
+      "t": 78,
+      "text": "For the paste, put the rough-chopped chilies, shallot, ginger, lemongrass and garlic in a blender with the cumin, coriander, turmeric, salt, shrimp paste, cilantro and lime zest. Blend, streaming in just enough water for the blades to catch, then run 10-15 seconds more until no longer chunky."
+    },
+    {
+      "t": 160,
+      "text": "Heat a wok over high heat, add oil, then the snow peas, peppers and a pinch of salt. Stir-fry hard for 2-3 minutes until lightly charred but still crisp, then move to a bowl."
+    },
+    {
+      "t": 190,
+      "text": "Add more oil to the hot wok and fry the paste for about a minute, until its water has cooked off and it smells strongly of lemongrass."
+    },
+    {
+      "t": 212,
+      "text": "Stir in the coconut milk, bring to a lively simmer for 1 minute, then add the fish sauce, brown sugar and salted chicken, pushing the chicken under the sauce."
+    },
+    {
+      "t": 232,
+      "text": "Simmer over medium to medium-high for 7-8 minutes, stirring every couple of minutes so the coconut does not scorch, until the thighs are cooked a little past done and tender."
+    },
+    {
+      "t": 258,
+      "text": "Return the vegetables and simmer 1 minute more, letting the sauce reduce slightly so it is saucy rather than brothy."
+    },
+    {
+      "t": 280,
+      "text": "Taste and adjust with a little more fish sauce, brown sugar and salt."
+    },
+    {
+      "t": 299,
+      "text": "Serve in low bowls with steamed jasmine rice, fresh cilantro and lime."
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "slug": "chicken-thigh-orange-chicken-brian-lagerstrom",
+  "market": "US",
+  "title": "Weeknight Orange Chicken and Broccoli",
+  "summary": "Unbreaded chicken thigh pieces stir-fried in a wok, then glazed in a sticky orange sauce of stock, soy, mirin, zest and juice thickened with cornstarch, tossed with wok-fried broccoli and scallions.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/5tyfohd6rDg.json"
+  },
+  "cuisine": "Chinese-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Ways I Make Chicken Thighs into Dinner Under 25 Mins' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This is dish 2 of five in the video (one file per dish, house rule 21). Written recipe: https://brianlagerstrom.com/recipes/orange-chicken-thighs/ (serves 4; prep 15 min, cook 10 min). The sauce amounts are stated in grams in the video and match the card; the sauce is simmered onto the chicken, so it counts in full. Orange juice: 75-85 g in both; we use 80 g. From the card where the video gives no amount: broccoli 250 g ('a large floret'), 5 g kosher salt for the chicken ('a little bit'), about 2 Tbsp oil for the broccoli ('a generous squiggle'). Our estimates: zest of 1 large orange as 1 Tbsp, a small pinch of salt on the broccoli as 0.5 g, and 1 Tbsp oil for the chicken ('a little bit more oil'; the card adds none). The high-smoke-point oil is entered as canola. Ginger and garlic are tubed pastes; fresh slugs stand in. The scallions (75 g) are in the video but not on the card's list. Not counted: the steamed rice it is served on and the sesame-seed garnish (no amounts), so the nutrition is for the stir-fry alone.",
+  "ingredients": [
+    {
+      "group": "Orange sauce",
+      "ingredient": "chicken-broth",
+      "text": "125 g chicken stock",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 g of chicken",
+      "t": 334.96
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "soy-sauce",
+      "text": "50 g soy sauce",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of soy sauce",
+      "t": 336.88
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "sesame-oil",
+      "text": "10 g sesame oil",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of sesame",
+      "t": 336.88
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "mirin",
+      "text": "75 g mirin",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of mirin",
+      "t": 339.12
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "sugar",
+      "text": "50 g sugar",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of sugar",
+      "t": 339.12
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "ginger",
+      "text": "15 g ginger paste (tube), or grated ginger",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g each of ginger and garlic paste",
+      "preparation": "paste or grated",
+      "t": 339.12
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "garlic",
+      "text": "15 g garlic paste (tube), or grated garlic",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g each of ginger and garlic paste",
+      "preparation": "paste or grated",
+      "t": 339.12
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "orange-zest",
+      "text": "Zest of 1 large orange, chopped finer",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "rip the zest off of one large orange",
+      "amount_note": "Video and card: zest of 1 (large) orange. About 1 Tbsp of microplaned zest is our estimate.",
+      "amount_source": "our_estimate",
+      "t": 349.28
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "orange-juice",
+      "text": "75-85 g fresh orange juice (about 1 1/2 oranges; 80 g used)",
+      "quantity": 80,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "juice of three orange halves or about 75 to 85 g worth",
+      "amount_note": "Video and card both give 75-85 g; we use the midpoint.",
+      "t": 357.039
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "rice-vinegar",
+      "text": "25 g rice vinegar",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of rice vinegar",
+      "t": 360.0
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "cornstarch",
+      "text": "10 g cornstarch",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of cornstarch",
+      "t": 362.96
+    },
+    {
+      "group": "Chicken and broccoli",
+      "ingredient": "broccoli",
+      "text": "1 large head of broccoli, cut in 1 1/2-inch pieces (250 g)",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a large fuet of broccoli",
+      "amount_url": "https://brianlagerstrom.com/recipes/orange-chicken-thighs/",
+      "amount_source": "creator_recipe",
+      "preparation": "cut in 1 1/2-inch pieces",
+      "amount_note": "Video: 'a large floret' (crown) of broccoli; card: 250 g broccoli cut to 1 1/2-inch florets.",
+      "t": 367.52
+    },
+    {
+      "group": "Chicken and broccoli",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "1 lb boneless, skinless chicken thighs, cut in 1-inch pieces",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one pound of boneless, skinless",
+      "preparation": "cut in 1-inch pieces",
+      "t": 390.4
+    },
+    {
+      "group": "Chicken and broccoli",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt, for the chicken",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "hit it with a little bit of salt",
+      "amount_url": "https://brianlagerstrom.com/recipes/orange-chicken-thighs/",
+      "amount_source": "creator_recipe",
+      "amount_note": "Video: 'a little bit of salt'; card: 5 g kosher salt for the chicken.",
+      "t": 406.639
+    },
+    {
+      "group": "Chicken and broccoli",
+      "ingredient": "canola-oil",
+      "text": "About 2 Tbsp high-smoke-point oil, for the broccoli",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "generous squiggle of high smoke point oil",
+      "amount_url": "https://brianlagerstrom.com/recipes/orange-chicken-thighs/",
+      "amount_source": "creator_recipe",
+      "amount_note": "Video: 'a generous squiggle of high smoke point oil'; card instructions: about 2 tbsp of oil for the broccoli. Neutral oil (canola) stands in.",
+      "t": 418.88
+    },
+    {
+      "group": "Chicken and broccoli",
+      "ingredient": "kosher-salt",
+      "text": "A small pinch of salt, for the broccoli",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a small pinch of salt",
+      "amount_note": "No amount ('a small pinch'; card: a pinch). 0.5 g is our estimate (house rule 4).",
+      "amount_source": "our_estimate",
+      "t": 423.12
+    },
+    {
+      "group": "Chicken and broccoli",
+      "ingredient": "canola-oil",
+      "text": "A little more oil, for the chicken",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a little bit more oil for frying",
+      "amount_note": "Video: 'a little bit more oil'; the card adds none. 1 Tbsp is our estimate.",
+      "amount_source": "our_estimate",
+      "t": 451.199
+    },
+    {
+      "group": "Chicken and broccoli",
+      "ingredient": "green-onion",
+      "text": "75 g sliced scallions",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of sliced scallions",
+      "preparation": "sliced",
+      "t": 478.96
+    },
+    {
+      "group": "To serve",
+      "ingredient": "rice-white-cooked",
+      "text": "Steamed rice, to serve",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "steamed rice",
+      "in_nutrition": false,
+      "excluded_reason": "served alongside, amount not stated",
+      "t": 524.88
+    },
+    {
+      "group": "To serve",
+      "ingredient": "sesame-seeds",
+      "text": "Sesame seeds, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sesame seeds for garnish",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 526.8
+    }
+  ],
+  "steps": [
+    {
+      "t": 334,
+      "text": "Stir together the sauce: stock, soy sauce, sesame oil, mirin, sugar, ginger and garlic, the orange zest (chopped a little finer), orange juice, rice vinegar and cornstarch."
+    },
+    {
+      "t": 367,
+      "text": "Cut the broccoli into even pieces about 1 1/2 inches across, each with a flat side."
+    },
+    {
+      "t": 388,
+      "text": "Cut the chicken into roughly 1-inch pieces, toss with salt and let it stand a few minutes."
+    },
+    {
+      "t": 413,
+      "text": "Heat a wok over high heat with a generous amount of oil, add the broccoli and a small pinch of salt and stir-fry about 2 minutes until bright and crisp-tender. Set aside."
+    },
+    {
+      "t": 449,
+      "text": "Add a little more oil and the chicken and stir-fry 4-5 minutes, keeping it moving, until it takes on color."
+    },
+    {
+      "t": 478,
+      "text": "Add the scallions and stir-fry about 1 minute until wilted."
+    },
+    {
+      "t": 492,
+      "text": "Pour the sauce around the hot edge of the wok and boil hard until it thickens, reduces by about a quarter and starts to caramelize at the edges."
+    },
+    {
+      "t": 512,
+      "text": "Return the broccoli, toss to coat, and serve over steamed rice with sesame seeds."
+    }
+  ]
+}

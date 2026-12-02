@@ -1,0 +1,198 @@
+{
+  "slug": "mushroom-marsala-ravioli-brian-lagerstrom",
+  "market": "US",
+  "title": "Cheese Ravioli in Mushroom Marsala Cream Sauce",
+  "summary": "Store-bought cheese ravioli bathed in a cream sauce of gently sweated onion, garlic, mushrooms and thyme, deglazed with Marsala and reduced until it coats a spoon.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/U4NZllj854o.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 25,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Restaurant Quality Pasta Sauces in 15 Minutes' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This file is the fifth of the five pasta dishes in the video (mushroom Marsala sauce with ravioli); the others are separate files from the same transcript. Written recipe: https://brianlagerstrom.com/recipes/ravioli-with-marsala-cream-sauce/ (serves 4; prep 10 min, cook 25 min). The sauce amounts are stated in grams in the video and match the card. Oil: he never mentions oil in the video, but the card starts with 25 g olive oil (plus a little more with the mushrooms if needed, not counted); we count the card's 25 g. Mushrooms: '175 g of diced mushrooms', type not named; cremini is used as the closest common mushroom. Ravioli: 1 lb store-bought frozen cheese ravioli (card: 450 g frozen cheese ravioli), a new slug (drafts/new_g8.csv). Marsala (125 g) is cooking alcohol, reduced until nearly dry, and is counted (house rule 17); a new slug, marsala-wine, with the sweet dessert wine proxy. His non-alcoholic swap (100 g beef stock, 10 g Worcestershire, a touch of sugar) is not counted. Salt: a strong pinch with the onions (1 g), a little pinch with the mushrooms (0.5 g) and a little more before adding the pasta (0.5 g), our estimates (house rule 4). The small splash of water with the cream is not listed (no amount, no nutrients). Not counted: the Parmesan showered on top (no amount) and the salt in the pasta water (house rule 4).",
+  "ingredients": [
+    {
+      "group": "Marsala sauce",
+      "ingredient": "olive-oil",
+      "text": "25 g olive oil",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a medium heat Dutch oven",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/ravioli-with-marsala-cream-sauce/",
+      "amount_note": "Not mentioned in the video (he adds the onions to the medium-heat Dutch oven); card line: 25 g olive oil.",
+      "t": 999.04
+    },
+    {
+      "group": "Marsala sauce",
+      "ingredient": "onion",
+      "text": "125 g onion, small dice",
+      "quantity": 125,
+      "unit": "g",
+      "preparation": "small dice",
+      "basis": "stated",
+      "evidence": "125 g ... of small diced onions",
+      "t": 999.04
+    },
+    {
+      "group": "Marsala sauce",
+      "ingredient": "garlic",
+      "text": "20 g garlic, minced",
+      "quantity": 20,
+      "unit": "g",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "20 g of minced garlic",
+      "t": 1001.6
+    },
+    {
+      "group": "Marsala sauce",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the onions",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a strong pinch'); 1 g is our estimate (house rule 4).",
+      "t": 1003.68
+    },
+    {
+      "group": "Marsala sauce",
+      "ingredient": "mushroom-cremini",
+      "text": "175 g mushrooms, diced",
+      "quantity": 175,
+      "unit": "g",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "175 ... g of diced mushrooms",
+      "t": 1022.48
+    },
+    {
+      "group": "Marsala sauce",
+      "ingredient": "kosher-salt",
+      "text": "Another little pinch of salt, for the mushrooms",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "another little pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('another little pinch'); 0.5 g is our estimate (house rule 4).",
+      "t": 1025.12
+    },
+    {
+      "group": "Marsala sauce",
+      "ingredient": "thyme-fresh",
+      "text": "2 g fresh thyme, chopped",
+      "quantity": 2,
+      "unit": "g",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "2 g of chopped fresh thyme",
+      "t": 1032.0
+    },
+    {
+      "group": "Marsala sauce",
+      "ingredient": "marsala-wine",
+      "text": "125 g Marsala wine",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 g of Marsala wine",
+      "t": 1046.319
+    },
+    {
+      "group": "Marsala sauce",
+      "ingredient": "heavy-cream",
+      "text": "200 g heavy cream",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of heavy cream",
+      "t": 1063.84
+    },
+    {
+      "group": "Marsala sauce",
+      "ingredient": "kosher-salt",
+      "text": "A little more salt, before adding the pasta",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "add a little ... bit more salt in",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little bit more'); 0.5 g is our estimate (house rule 4).",
+      "t": 1103.12
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "cheese-ravioli-frozen",
+      "text": "1 lb frozen cheese ravioli",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one pound of frozen raviolis",
+      "t": 1079.36
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "Grated Parmesan, for serving",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "shower with some parmesan",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 1125.039
+    }
+  ],
+  "steps": [
+    {
+      "t": 996,
+      "text": "In a Dutch oven over medium heat, sweat the onion and garlic with a strong pinch of salt for about 5 minutes, until soft and clear with no browning."
+    },
+    {
+      "t": 1022,
+      "text": "Add the mushrooms and a little pinch of salt and cook about 5 minutes until they release their liquid."
+    },
+    {
+      "t": 1032,
+      "text": "Stir in the thyme and keep cooking 6-7 minutes over medium heat, until the mushrooms have shrunk by about half and just begin to brown."
+    },
+    {
+      "t": 1046,
+      "text": "Pour in the Marsala, scrape up the fond and reduce until the pan is nearly dry."
+    },
+    {
+      "t": 1061,
+      "text": "Add the cream and a small splash of water and simmer about 5 minutes, until the sauce coats a spoon and leaves a lazy trail. Season with a little more salt."
+    },
+    {
+      "t": 1077,
+      "text": "Meanwhile boil the frozen ravioli about 4 minutes, then lift them straight into the sauce and keep at a bare simmer, stirring gently to coat."
+    },
+    {
+      "t": 1120,
+      "text": "Serve the ravioli with grated Parmesan and a spoonful of extra mushrooms and sauce on top."
+    }
+  ]
+}

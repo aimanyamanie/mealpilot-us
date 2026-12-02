@@ -1,0 +1,200 @@
+{
+  "slug": "broccoli-cheddar-soup-brian-lagerstrom",
+  "market": "US",
+  "title": "Broccoli Cheddar Soup",
+  "summary": "Onion, carrot, fennel, Yukon Gold potato, garlic and broccoli sweated in olive oil, simmered in chicken stock and cream, partly blended for body, and finished off the heat with medium cheddar.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/ZWfs2T5rRN0.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 ICONIC SOUPS Every Home Cook Should Master' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes three soups (French onion, chicken noodle, broccoli cheddar); each has its own written recipe and its own file. Written recipe: https://brianlagerstrom.com/recipes/broccoli-cheddar-soup/ (serves 4; prep 20 min, cook 30 min). Every amount except salt is stated in grams in the video and matches the card. He uses medium cheddar (not sharp, which can turn grainy); entered with the cheddar slug (a sharp cheddar record; nutrients are close). Potatoes are Yukon Gold in the video (the card just says potatoes). He says cup-for-cup gluten-free flour also works (not counted). Salt pinches are our estimates (house rule 4), calibrated on Brian's own statement in another video that two three-finger pinches of salt are about 10 g: a 'big/strong/generous pinch' = 3 g. Final salt: 'one strong pinch ... maybe one and a half', counted as 4.5 g. Not counted: the black pepper the card lists for garnish (no amount, not shown for this soup in the video), the extra pinch of shredded cheese the card suggests for garnish, and the homemade bread bowl he serves it in (a separate bread recipe in the video description; not shown being made).",
+  "ingredients": [
+    {
+      "group": "Soup",
+      "ingredient": "olive-oil",
+      "text": "75 g olive oil",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of olive oil",
+      "t": 1006.399
+    },
+    {
+      "group": "Soup",
+      "ingredient": "onion",
+      "text": "350 g onion, diced",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 g of diced onion",
+      "preparation": "small dice",
+      "t": 1008.72
+    },
+    {
+      "group": "Soup",
+      "ingredient": "carrot",
+      "text": "125 g carrot, diced",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 g of diced carrot",
+      "preparation": "small dice",
+      "t": 1011.6
+    },
+    {
+      "group": "Soup",
+      "ingredient": "fennel-bulb",
+      "text": "125 g fennel, diced",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 g of diced fennel",
+      "preparation": "small dice",
+      "t": 1011.6
+    },
+    {
+      "group": "Soup",
+      "ingredient": "potato-yukon",
+      "text": "350 g Yukon Gold potatoes, medium dice",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 grams of medium diced yukon gold potatoes",
+      "preparation": "medium dice",
+      "t": 1018.56
+    },
+    {
+      "group": "Soup",
+      "ingredient": "garlic",
+      "text": "20 g garlic, minced",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 grams of minced garlic",
+      "preparation": "minced",
+      "t": 1022.88
+    },
+    {
+      "group": "Soup",
+      "ingredient": "broccoli",
+      "text": "400 g broccoli, cut into pieces just over 1/2 inch",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 gram of diced broccoli",
+      "preparation": "florets cut just over 1/2 in",
+      "t": 1024.959
+    },
+    {
+      "group": "Soup",
+      "ingredient": "kosher-salt",
+      "text": "A big pinch of salt, with the vegetables",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a big old pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "'A big old pinch' (no weight); counted as 3 g (house rule 4).",
+      "t": 1047.439
+    },
+    {
+      "group": "Soup",
+      "ingredient": "flour-all-purpose",
+      "text": "50 g all-purpose flour",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of allpurpose flour",
+      "t": 1069.2
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-broth",
+      "text": "1,500 g store-bought chicken stock",
+      "quantity": 1500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1,500 g of store-bought chicken stock",
+      "t": 1089.52
+    },
+    {
+      "group": "Soup",
+      "ingredient": "heavy-cream",
+      "text": "250 g heavy cream",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 g of heavy cream",
+      "t": 1092.08
+    },
+    {
+      "group": "Soup",
+      "ingredient": "cheddar",
+      "text": "225 g medium cheddar, grated",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of grated cheddar cheese",
+      "preparation": "grated",
+      "t": 1157.28
+    },
+    {
+      "group": "Soup",
+      "ingredient": "kosher-salt",
+      "text": "Salt to finish, 1 to 1 1/2 strong pinches",
+      "quantity": 4.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one strong pinch of salt should be good enough",
+      "amount_source": "our_estimate",
+      "amount_note": "'One strong pinch ... maybe one and a half' (no weight); counted as 1.5 x 3 g = 4.5 g (house rule 4).",
+      "t": 1190.88
+    }
+  ],
+  "steps": [
+    {
+      "t": 1006,
+      "text": "Heat the olive oil in a heavy pot and add the onion, carrot, fennel, potatoes, garlic and broccoli, all cut small enough to fit on a soup spoon."
+    },
+    {
+      "t": 1047,
+      "text": "Add a big pinch of salt and sweat everything 6-7 minutes until it loses its raw edge."
+    },
+    {
+      "t": 1069,
+      "text": "Stir in the flour and cook until lump-free and no longer raw, watching that the bottom doesn't catch."
+    },
+    {
+      "t": 1089,
+      "text": "Add the chicken stock and cream, bring to a bare simmer, and cook over low heat 10-15 minutes until the potatoes are just tender (err on the softer side)."
+    },
+    {
+      "t": 1126,
+      "text": "Scoop about 4 cups of soup, with a good mix of broth and vegetables, into a container and blend until smooth, then stir it back into the pot."
+    },
+    {
+      "t": 1155,
+      "text": "Turn off the heat, stir in the cheddar until melted, and season with one to one and a half strong pinches of salt."
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "slug": "gooey-chocolate-chip-cookies-brian-lagerstrom",
+  "market": "US",
+  "title": "Gooey Chocolate Chip Cookies",
+  "summary": "Tall, mall-style jumbo cookies made with less butter, cake flour and cornstarch, packed with chocolate morsels and baked hot from frozen so the centers stay almost doughy.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/5oR29gOLyPU.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 20,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Chocolate Chip Cookies (3 WAYS)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Gooey cookie, third of the three. Written recipe: https://brianlagerstrom.com/recipes/gooey-cookies/ (card yield '6 cookies'; prep 75 min including a 1-hour freeze, cook 20 min). Every dough amount is stated in grams in the video and matches the card (card: kosher salt, unsalted butter, 'large chocolate chips'). Servings: the video scoops 'eight big' cookies with a 4 oz scoop; the dough totals about 1.16 kg, so about 145 g each, which fits 8 (the card's 150 g balls would make about 7-8, so its '6' looks like the six per tray it bakes). We use the video's 8 (house rule 15). Times: prep 15 min is the card's 75 min less the 1-hour freeze (house rule 13; our adjustment; he prefers an overnight freeze); cook 20 min at 425 F is stated. Creaming: video 5-6 min, card 8 min. Chocolate chips: semisweet morsels assumed (he names 'chocolate chip morsels' only). Flaky salt has no amount: our estimate is 2 g for the batch.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "brown-sugar",
+      "text": "200 g brown sugar",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of brown sugar",
+      "t": 589.079
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "100 g white sugar",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 G of white sugar and one stick",
+      "t": 589.079
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "115 g (1 stick) unsalted butter",
+      "quantity": 115,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one stick or 1 15 G of butter",
+      "t": 591.32
+    },
+    {
+      "group": "Dough",
+      "ingredient": "vanilla-extract",
+      "text": "5 g vanilla extract",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 G of vanilla extract and one large egg",
+      "t": 620.16
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg",
+      "text": "1 large egg",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one large egg along with two egg yolks",
+      "t": 620.16
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg-yolk",
+      "text": "2 large egg yolks",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two egg yolks",
+      "t": 622.519
+    },
+    {
+      "group": "Dough",
+      "ingredient": "kosher-salt",
+      "text": "7 g kosher salt",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 G of salt 3 G of baking soda",
+      "t": 630.0
+    },
+    {
+      "group": "Dough",
+      "ingredient": "baking-soda",
+      "text": "3 g baking soda",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 G of baking soda 3 G of baking powder and 15",
+      "t": 630.0
+    },
+    {
+      "group": "Dough",
+      "ingredient": "baking-powder",
+      "text": "3 g baking powder",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 G of baking powder and 15 G of corn starch",
+      "t": 630.0
+    },
+    {
+      "group": "Dough",
+      "ingredient": "cornstarch",
+      "text": "15 g cornstarch",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of corn starch",
+      "t": 632.8
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "200 g all-purpose flour",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of allpurpose flour",
+      "t": 639.839
+    },
+    {
+      "group": "Dough",
+      "ingredient": "cake-flour",
+      "text": "130 g cake flour",
+      "quantity": 130,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "130 G of cake flour",
+      "t": 641.48
+    },
+    {
+      "group": "Dough",
+      "ingredient": "chocolate-chips-semisweet",
+      "text": "300 g chocolate chip morsels",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of chocolate chip morsels",
+      "t": 674.68
+    },
+    {
+      "group": "Topping",
+      "ingredient": "salt",
+      "text": "Flaky salt, a sprinkle on each cookie",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "sprinkle with some salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('some salt') or on the card ('flaky salt'). Our estimate: about 0.25 g per cookie x 8 = 2 g (house rule 4).",
+      "t": 715.36
+    }
+  ],
+  "steps": [
+    {
+      "t": 588,
+      "text": "Beat the brown sugar, white sugar and butter in a stand mixer with the paddle on high for 5-6 minutes; with less butter it will look sandy rather than fluffy."
+    },
+    {
+      "t": 620,
+      "text": "Add the vanilla, egg and yolks and mix in on medium-low."
+    },
+    {
+      "t": 628,
+      "text": "Add the salt, baking soda, baking powder, cornstarch, all-purpose flour and cake flour and mix on low about 1 minute, until no dry flour remains."
+    },
+    {
+      "t": 672,
+      "text": "Fold in the chocolate chip morsels for a few seconds."
+    },
+    {
+      "t": 697,
+      "text": "Scoop eight large balls with a 4 oz scoop (or 1/2 cup measure), wrap and freeze at least 1 hour, ideally overnight."
+    },
+    {
+      "t": 710,
+      "text": "Heat the oven to 425 F. Set four frozen balls per parchment-lined sheet, sprinkle with salt and bake about 20 minutes, until golden with a thin crust but soft inside."
+    }
+  ]
+}

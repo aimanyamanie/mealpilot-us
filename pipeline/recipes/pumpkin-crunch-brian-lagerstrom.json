@@ -1,0 +1,206 @@
+{
+  "slug": "pumpkin-crunch-brian-lagerstrom",
+  "market": "US",
+  "title": "Pumpkin Crunch",
+  "summary": "A dump-style holiday bake: a spiced pumpkin custard layer under a dry cake-mix topping soaked with melted butter and blanketed in pecans, baking into a pumpkin bar with a buttery, crunchy cookie-cake top.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Je1i3fU9EHE.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 60,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Pumpkin Desserts Easier Than Pie' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Second of three desserts (his mother-in-law's recipe). Written recipe: https://brianlagerstrom.com/recipes/pumpkin-crunch/ (one 9x13 casserole dish; no servings or times). Servings: not stated anywhere; our estimate is 12 squares from the 9x13 pan (it is rich: about 1.8 kg in all). Times: prep 15 min is our estimate; cook 60 min at 350 F is stated. It cools about 2 hours before cutting (video; card: at least 1 hour), not in the times. Every amount used is stated in grams in the video. Card differences: the card's custard also lists 35 g brown sugar, which the video does not add, so it is not included; the card's topping salt is 5 g, the video says 3 g (video used). Pecans: he lays on 125 g and says to go up to 150-175 g if needed to cover; he used 125 g. Salt type is not stated (card: 'salt'); entered as table salt. Butter is not specified as salted or unsalted; entered as unsalted. His 'dry mix' replaces the original recipe's box of vanilla cake mix (alternative, not counted). Pecans, pumpkin puree and pumpkin pie spice are new slugs (drafts/new_g11.csv).",
+  "ingredients": [
+    {
+      "group": "Pumpkin layer",
+      "ingredient": "pumpkin-puree",
+      "text": "400 g pumpkin puree",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 g of pumpkin puree",
+      "t": 269.199
+    },
+    {
+      "group": "Pumpkin layer",
+      "ingredient": "sweetened-condensed-milk",
+      "text": "450 g sweetened condensed milk",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 g of sweetened condensed milk",
+      "t": 272.16
+    },
+    {
+      "group": "Pumpkin layer",
+      "ingredient": "vanilla-extract",
+      "text": "15 g vanilla extract",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of vanilla extract",
+      "t": 272.16
+    },
+    {
+      "group": "Pumpkin layer",
+      "ingredient": "egg",
+      "text": "3 large eggs",
+      "quantity": 3,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "three large eggs",
+      "t": 275.199
+    },
+    {
+      "group": "Pumpkin layer",
+      "ingredient": "cinnamon",
+      "text": "2 g ground cinnamon",
+      "quantity": 2,
+      "unit": "g",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "2 g of cinnamon",
+      "t": 275.199
+    },
+    {
+      "group": "Pumpkin layer",
+      "ingredient": "pumpkin-pie-spice",
+      "text": "2 g pumpkin spice",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of pump spice",
+      "t": 277.52
+    },
+    {
+      "group": "Pumpkin layer",
+      "ingredient": "salt",
+      "text": "3 g salt",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of salt, and 30 g of melted butter",
+      "t": 277.52
+    },
+    {
+      "group": "Pumpkin layer",
+      "ingredient": "butter-unsalted",
+      "text": "30 g butter, melted",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "melted",
+      "basis": "stated",
+      "evidence": "30 g of melted butter",
+      "t": 280.4
+    },
+    {
+      "group": "Cake topping",
+      "ingredient": "flour-all-purpose",
+      "text": "200 g all-purpose flour",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of allpurpose flour",
+      "t": 290.4
+    },
+    {
+      "group": "Cake topping",
+      "ingredient": "sugar",
+      "text": "200 g sugar",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of sugar",
+      "t": 292.4
+    },
+    {
+      "group": "Cake topping",
+      "ingredient": "baking-powder",
+      "text": "10 g baking powder",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of baking powder",
+      "t": 292.4
+    },
+    {
+      "group": "Cake topping",
+      "ingredient": "salt",
+      "text": "3 g salt",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of baking powder, and 3 g of salt",
+      "t": 292.4
+    },
+    {
+      "group": "Cake topping",
+      "ingredient": "butter-unsalted",
+      "text": "230 g (2 sticks) butter, melted and spooned over",
+      "quantity": 230,
+      "unit": "g",
+      "preparation": "melted",
+      "basis": "stated",
+      "evidence": "two sticks or 230 g of butter",
+      "t": 312.16
+    },
+    {
+      "group": "Cake topping",
+      "ingredient": "pecans",
+      "text": "125 g pecans, chopped",
+      "quantity": 125,
+      "unit": "g",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "125 gram of chopped pecans",
+      "t": 375.919
+    }
+  ],
+  "steps": [
+    {
+      "t": 267,
+      "text": "Whisk the pumpkin puree, condensed milk, vanilla, eggs, cinnamon, pumpkin spice, salt and the 30 g melted butter in a bowl until smooth."
+    },
+    {
+      "t": 290,
+      "text": "In another bowl stir together the flour, sugar, baking powder and salt."
+    },
+    {
+      "t": 307,
+      "text": "Melt the two sticks of butter."
+    },
+    {
+      "t": 321,
+      "text": "Pour the pumpkin mixture into a 9x13 dish and sprinkle the dry mix evenly over the top without stirring it in."
+    },
+    {
+      "t": 339,
+      "text": "Spoon the melted butter over the dry layer and spread it gently into an even layer, keeping the layers separate."
+    },
+    {
+      "t": 373,
+      "text": "Cover the top edge to edge with the chopped pecans."
+    },
+    {
+      "t": 393,
+      "text": "Bake at 350 F for 60 minutes, then cool completely, about 2 hours, before cutting into squares."
+    }
+  ]
+}

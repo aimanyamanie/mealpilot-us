@@ -1,0 +1,325 @@
+{
+  "slug": "irish-beef-stew-brian-lagerstrom",
+  "market": "US",
+  "title": "Irish Beef and Stout Stew",
+  "summary": "Broiler-seared chuck braised in a roux-thickened Guinness and beef-stock gravy with par-cooked mushrooms, pearl onions, big carrot rounds and Yukon Gold potatoes, finished with peas.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/b_BWnmk9nZI.json"
+  },
+  "cuisine": "Irish",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 210,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 Iconic Stews Every Home Cook Should Master' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Stew 2 of 3 in the video (Irish beef and stout stew); the goulash and beef bourguignon are separate files from the same transcript. Written recipe: https://brianlagerstrom.com/recipes/irish-beef-stew/ (embeds this video; serves 6; prep 20 min, cook 3 1/2 hours). Servings and times are the card's; the cooling and the rest in the fridge (a few hours or overnight) are not in the times. The card's method differs from the video in places (500F oven sear instead of the broiler, uncovered 2 h + 1 h braise); the steps follow the video. Beef: he trims 3-3 1/2 lb as bought to 2 1/2-3 lb of cubes; we use the midpoint 2 3/4 lb (card: 3 1/2 lb left after trimming). The trimmed hard fat is discarded. From the card where the video gives no amount: 40 g olive oil for the beef (the card's single 40 g olive-oil line; we take it as the beef's share, as on his goulash card), 15 g kosher salt for the beef, 175 g cremini mushrooms, 21 g gelatin for 3 packets, 3 thyme sprigs (card 2-3). Ranges: frozen peas 90-100 g, we use the card's 90 g. The vegetable salt (a small pinch) is our estimate, 1 g (house rule 4). Guinness is cooking alcohol, braised for hours, and counts (house rule 17); the stout-beer slug is a regular-beer proxy. Pearl onions use the generic onion record. The thyme-and-bay sachet is optional; he adds it, but it is removed, so it is excluded. Not included: the card's black pepper (not in the video), the optional water to loosen the tray fond and the optional extra stock or water to keep things submerged (no nutrients), and the crusty bread he serves alongside. Not subtracted: the excess fat he skims off the next day (amount unknown), so fat is somewhat overstated.",
+  "ingredients": [
+    {
+      "group": "Beef",
+      "ingredient": "beef-chuck",
+      "text": "2 1/2-3 lb boneless chuck, trimmed of hard fat and cut in 1-1 1/2 inch cubes (from 3-3 1/2 lb as bought)",
+      "quantity": "2 3/4",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "about two and a half to three pounds of chuck",
+      "preparation": "hard fat trimmed, 1-1 1/2 inch cubes",
+      "amount_note": "Video: 2 1/2-3 lb after trimming; we use the midpoint, 2 3/4 lb. The card says 3 1/2 lb (about 1 1/2 kg) of meat left after trimming; the video's amount wins.",
+      "t": 788.079
+    },
+    {
+      "group": "Beef",
+      "ingredient": "olive-oil",
+      "text": "A generous drizzle of olive oil, tossed with the beef (about 40 g)",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "hit it with a signif amount of oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/irish-beef-stew/",
+      "amount_note": "Video: 'a signif[icant] amount of oil'. The card's only oil line is 40 g olive oil, with 'a generous amount of olive oil' for the beef and 'a generous glug' for the vegetables; we read 40 g as the beef's share (his goulash card gives the same 40 g / 3 Tbsp for the same step), and count the vegetables' 3 Tbsp separately from the video.",
+      "t": 793.36
+    },
+    {
+      "group": "Beef",
+      "ingredient": "kosher-salt",
+      "text": "A big four-finger pinch of kosher salt, for the beef (about 15 g)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "and then a nice four-finger pinch of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/irish-beef-stew/",
+      "amount_note": "Video: 'a nice four-finger pinch of salt'; card: 15 g kosher salt ('2 large pinches') for the beef.",
+      "t": 795.519
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "olive-oil",
+      "text": "About 3 Tbsp olive oil, for par-cooking the vegetables",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "start with some oil, maybe 3",
+      "amount_note": "Video: maybe 3 Tbsp; the card's method says a generous glug of olive oil.",
+      "t": 907.44
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "mushroom-cremini",
+      "text": "175 g cremini mushrooms, quartered",
+      "quantity": 175,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "cremeni mushrooms and just cut them into chunky quarters",
+      "preparation": "quartered",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/irish-beef-stew/",
+      "amount_note": "No amount in the video; card: 175 g cremini mushrooms, quartered.",
+      "t": 816.639
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "carrot",
+      "text": "About 250 g carrots, in very large rounds",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "carrots into big dumb pieces...in total, i want about 250 g",
+      "preparation": "very large rounds",
+      "t": 822.959
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "onion",
+      "text": "About 120 g pearl onions (about 40), peeled",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "pearl onions and break those down...in total, we need about 120 g",
+      "preparation": "ends trimmed, peeled",
+      "amount_note": "Pearl onions use the generic onion record (no separate USDA pearl-onion entry). He says frozen pearl onions also work.",
+      "t": 852.8
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "kosher-salt",
+      "text": "A small pinch of salt, for the vegetables",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "hit them with a small pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card ('pinch of salt'). 1 g is our estimate (house rule 4).",
+      "t": 913.68
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "potato-yukon",
+      "text": "About 300 g Yukon Gold potatoes (3 medium), in big chunks",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three mediumsized yukon...in total, i want about 300 grams",
+      "preparation": "big chunks",
+      "t": 836.72
+    },
+    {
+      "group": "Stout gravy",
+      "ingredient": "butter-unsalted",
+      "text": "75 g unsalted butter",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "drop in 75 gram of butter",
+      "amount_note": "Card: unsalted butter.",
+      "t": 969.759
+    },
+    {
+      "group": "Stout gravy",
+      "ingredient": "flour-all-purpose",
+      "text": "75 g all-purpose flour",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 gram of flour go in",
+      "t": 975.92
+    },
+    {
+      "group": "Stout gravy",
+      "ingredient": "beef-broth",
+      "text": "750 g store-bought beef stock",
+      "quantity": 750,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "750 gram of store-bought beeftock",
+      "t": 996.639
+    },
+    {
+      "group": "Stout gravy",
+      "ingredient": "stout-beer",
+      "text": "600 g Guinness or another mild Irish stout",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "600 g of guinness",
+      "amount_note": "Cooking alcohol, braised for hours (house rule 17).",
+      "t": 998.88
+    },
+    {
+      "group": "Stout gravy",
+      "ingredient": "gelatin",
+      "text": "3 packets powdered gelatin (21 g), whisked into the cold liquids",
+      "quantity": 21,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three packets of powdered gelatin",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/irish-beef-stew/",
+      "amount_note": "Video: three packets; card: 21 g powdered gelatin (21 g = 3 packets).",
+      "t": 1003.68
+    },
+    {
+      "group": "Stout gravy",
+      "ingredient": "beef-base-paste",
+      "text": "20 g Better Than Bouillon beef base",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of better than buon",
+      "t": 1016.32
+    },
+    {
+      "group": "Stout gravy",
+      "ingredient": "worcestershire-sauce",
+      "text": "20 g Worcestershire sauce",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of wir",
+      "t": 1019.839
+    },
+    {
+      "group": "Stout gravy",
+      "ingredient": "tomato-paste",
+      "text": "20 g tomato paste",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of tomato paste",
+      "t": 1019.839
+    },
+    {
+      "group": "Stout gravy",
+      "ingredient": "thyme-fresh",
+      "text": "A few sprigs fresh thyme, tied in a sachet (optional)",
+      "quantity": 3,
+      "unit": "sprig",
+      "basis": "stated",
+      "evidence": "a little sache of thyme",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/irish-beef-stew/",
+      "amount_note": "Video: a little sachet of thyme (he calls the sachet optional, and adds it); card: 2-3 sprigs thyme. We use 3.",
+      "in_nutrition": false,
+      "excluded_reason": "herb sachet removed; not eaten",
+      "t": 1063.6
+    },
+    {
+      "group": "Stout gravy",
+      "ingredient": "bay-leaf",
+      "text": "2 bay leaves, in the sachet (optional)",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "a couple of bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "herb sachet removed; not eaten",
+      "t": 1063.6
+    },
+    {
+      "group": "Finish",
+      "ingredient": "peas-frozen",
+      "text": "90-100 g frozen peas",
+      "quantity": 90,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 90 to 100 g...frozen peas",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/irish-beef-stew/",
+      "amount_note": "Video: about 90-100 g; card: 90 g frozen peas, which we use.",
+      "t": 1183.6
+    }
+  ],
+  "steps": [
+    {
+      "t": 764,
+      "text": "Trim the excess hard white fat from 3-3 1/2 lb of chuck and cut it into 1-1 1/2 inch cubes, about 2 1/2-3 lb in all."
+    },
+    {
+      "t": 792,
+      "text": "Toss the beef with a generous amount of olive oil and a big pinch of salt, spread it on a sheet tray and broil about 15 minutes until browned."
+    },
+    {
+      "t": 813,
+      "text": "Meanwhile, quarter the mushrooms, cut the carrots into very large rounds, cut the potatoes into big chunks, and trim and peel the pearl onions."
+    },
+    {
+      "t": 903,
+      "text": "In a Dutch oven over medium-high heat, add about 3 Tbsp oil, the mushrooms, pearl onions and carrots with a small pinch of salt, and saute 3-5 minutes to par-cook. Move them to a bowl."
+    },
+    {
+      "t": 967,
+      "text": "Melt the butter in the pot, whisk in the flour and cook, stirring constantly, until the roux smells toasty and is smooth."
+    },
+    {
+      "t": 994,
+      "text": "Whisk in the beef stock and stout (with the gelatin whisked in while still cold) and simmer about a minute to thicken."
+    },
+    {
+      "t": 1016,
+      "text": "Whisk in the beef base, Worcestershire and tomato paste and bubble another minute."
+    },
+    {
+      "t": 1030,
+      "text": "Add the broiled beef with all its fat, juices and browned bits (loosen stuck bits on the tray with a little water if needed). Return to a low simmer and tuck in a sachet of thyme and bay leaves, if using."
+    },
+    {
+      "t": 1088,
+      "text": "Cover and braise in a 300F oven for 90 minutes."
+    },
+    {
+      "t": 1100,
+      "text": "Stir in the potatoes and the par-cooked vegetables, keeping everything submerged (add a little stock or water if needed). Cover and return to the oven for another 45-60 minutes, stirring halfway."
+    },
+    {
+      "t": 1158,
+      "text": "After about 2 1/2 hours in total, check that the beef pulls apart but holds together and the carrots and potatoes are tender."
+    },
+    {
+      "t": 1181,
+      "text": "Stir in the frozen peas, cool about 30 minutes, then refrigerate a few hours or overnight."
+    },
+    {
+      "t": 1198,
+      "text": "Reheat, skim off the excess fat, and bring to a simmer, stirring gently so the beef and potatoes stay whole."
+    },
+    {
+      "t": 1217,
+      "text": "Serve two big ladlefuls in a shallow bowl with a piece of crusty bread."
+    }
+  ]
+}

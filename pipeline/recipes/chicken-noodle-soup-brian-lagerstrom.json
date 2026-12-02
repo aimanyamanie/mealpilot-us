@@ -1,0 +1,306 @@
+{
+  "slug": "chicken-noodle-soup-brian-lagerstrom",
+  "market": "US",
+  "title": "Chicken Noodle Soup with Roasted-Bone Stock",
+  "summary": "Boxed chicken stock pressure-cooked with roasted chicken backs and feet, then simmered with leeks, carrots and celery sweated in the skimmed chicken fat, gently poached shredded thighs, and egg noodles cooked separately.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/ZWfs2T5rRN0.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 105,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '3 ICONIC SOUPS Every Home Cook Should Master' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes three soups (French onion, chicken noodle, broccoli cheddar); each has its own written recipe and its own file. Written recipe: https://brianlagerstrom.com/recipes/chicken-noodle-soup/ (8 portions; prep 30 min, cook 1 h 45 min). The salted thighs rest about 30 minutes (not in the times). Stock: the full stock (first option, shown in full) is counted: three boxes of store-bought chicken stock (card: 2,700 g) pressure-cooked 45-60 minutes with 1,000 g chicken backs and 750 g chicken feet, roasted first at 425F about 25 minutes, plus about a cup of water used to deglaze the tray. The backs and feet are strained out and not counted (this understates protein, fat and collagen a little). The quick stock (3 boxes stock + 3 packets gelatin + 30 g chicken base) is listed as an excluded alternative (house rule 9). He also suggests three chopped leg quarters instead of backs and feet (not counted). Amounts from the card where the video gives none or only a count: the 3 boxes of stock (2,700 g), the chicken fat skimmed off the stock for sweating the vegetables ('a little bit', card 30 g chicken fat or oil), the thighs (video: four boneless skinless thighs; card 550 g), and the final salt (video: 'at least two more strong pinches'; card: 10 g, plus more to taste). Noodles: '225 to about 300 g' in the video; the card lists 300 g, which we use (dry wide egg noodles). Leeks are the first-named option ('leaks or onions'). Salt pinches are our estimates (house rule 4), calibrated on Brian's own statement in another video that two three-finger pinches of salt are about 10 g: a 'big/strong/generous pinch' = 3 g. Not counted: salt in the noodle-cooking water (house rule 4), the oil tossed with the drained noodles (no amount in the video or card), and the black pepper on top (garnish, no amount). The noodles are cooked separately and the soup is ladled over them; servings assume all 300 g of noodles are used.",
+  "ingredients": [
+    {
+      "group": "Stock",
+      "ingredient": "chicken-back",
+      "text": "1,000 g chicken backs, roasted",
+      "quantity": 1000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1,000 g of chicken backs",
+      "excluded_reason": "roasted and simmered for the stock, then strained out",
+      "in_nutrition": false,
+      "t": 620.32
+    },
+    {
+      "group": "Stock",
+      "ingredient": "chicken-feet",
+      "text": "750 g chicken feet, roasted",
+      "quantity": 750,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "750 g of chicken feet",
+      "excluded_reason": "roasted and simmered for the stock, then strained out",
+      "in_nutrition": false,
+      "t": 620.32
+    },
+    {
+      "group": "Stock",
+      "ingredient": "water",
+      "text": "About 1 cup water, to deglaze the roasting tray into the stock",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about a cup of water straight onto the sheet tray",
+      "t": 697.6
+    },
+    {
+      "group": "Stock",
+      "ingredient": "chicken-broth",
+      "text": "3 boxes (about 2,700 g) store-bought chicken stock",
+      "quantity": 2700,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "pour in three boxes of store-bought chicken stock",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-noodle-soup/",
+      "amount_note": "Video: three boxes of store-bought chicken stock; card full stock: 2,700 g.",
+      "t": 704.48
+    },
+    {
+      "group": "Quick stock (alternative)",
+      "ingredient": "chicken-broth",
+      "text": "3 boxes (2,700 g) store-bought chicken stock",
+      "quantity": 2700,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three boxes of store-bought",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-noodle-soup/",
+      "amount_note": "Card quick stock: 2,700 g chicken stock.",
+      "excluded_reason": "alternative",
+      "in_nutrition": false,
+      "t": 826.32
+    },
+    {
+      "group": "Quick stock (alternative)",
+      "ingredient": "gelatin",
+      "text": "3 packets powdered gelatin",
+      "quantity": 3,
+      "unit": "package",
+      "basis": "stated",
+      "evidence": "three packets of powdered gelatin",
+      "excluded_reason": "alternative",
+      "in_nutrition": false,
+      "t": 828.0
+    },
+    {
+      "group": "Quick stock (alternative)",
+      "ingredient": "chicken-base-paste",
+      "text": "30 g Better Than Bouillon chicken base",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 grams of better than buou chicken base",
+      "excluded_reason": "alternative",
+      "in_nutrition": false,
+      "t": 829.839
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "4 boneless skinless chicken thighs (about 550 g)",
+      "quantity": 550,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "four boneless, skinless chicken thighs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-noodle-soup/",
+      "amount_note": "Video: four boneless, skinless chicken thighs; card: 550 g boneless, skinless chicken thighs. We use the card's weight for the same four thighs.",
+      "t": 712.32
+    },
+    {
+      "group": "Soup",
+      "ingredient": "kosher-salt",
+      "text": "A generous pinch of salt on both sides of the thighs",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "season them on both sides with a generous pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "'A generous pinch' (no weight); counted as 3 g (house rule 4).",
+      "t": 716.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "leek",
+      "text": "200 g leeks (or onion), medium-small dice",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 gram of leaks or onions",
+      "preparation": "small side of medium dice",
+      "t": 671.839
+    },
+    {
+      "group": "Soup",
+      "ingredient": "carrot",
+      "text": "400 g carrots, medium-small dice",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 gram of carrots",
+      "preparation": "small side of medium dice",
+      "t": 671.839
+    },
+    {
+      "group": "Soup",
+      "ingredient": "celery",
+      "text": "300 g celery, medium-small dice",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 gram of celery",
+      "preparation": "small side of medium dice",
+      "t": 674.56
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-fat",
+      "text": "A little chicken fat skimmed from the stock (card: 30 g; or oil)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a little bit of the chicken fat",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-noodle-soup/",
+      "amount_note": "Video: 'a little bit of the chicken fat that I just pulled off the stock'; card: 30 g chicken fat (or oil).",
+      "t": 845.04
+    },
+    {
+      "group": "Soup",
+      "ingredient": "kosher-salt",
+      "text": "A nice big pinch of salt, with the vegetables",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a nice big pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "'A nice big pinch' (no weight); counted as 3 g (house rule 4).",
+      "t": 850.16
+    },
+    {
+      "group": "Soup",
+      "ingredient": "kosher-salt",
+      "text": "Salt to finish, at least two more strong pinches (card: 10 g)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "at least two more strong pinches",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-noodle-soup/",
+      "amount_note": "Video: 'at least two more strong pinches'; card: 10 g kosher salt added after the chicken goes back in, plus more to taste.",
+      "t": 957.04
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "egg-noodles-dry",
+      "text": "225-300 g dried short, wide egg noodles (300 g used)",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 to about 300 g of noodles",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-noodle-soup/",
+      "amount_note": "Video: 225 to about 300 g; card noodle list: 300 g egg noodles, which we use.",
+      "t": 742.88
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "kosher-salt",
+      "text": "A strong grip of salt, for the noodle water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "season the water with a strong grip of salt",
+      "excluded_reason": "salt in pasta-cooking water",
+      "in_nutrition": false,
+      "t": 741.36
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "canola-oil",
+      "text": "A little oil, tossed with the drained noodles",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of oil",
+      "excluded_reason": "amount not stated",
+      "in_nutrition": false,
+      "t": 764.56
+    },
+    {
+      "group": "To serve",
+      "ingredient": "black-pepper",
+      "text": "Lots of black pepper, on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "top with a ton of black pepper",
+      "excluded_reason": "garnish, amount not stated",
+      "in_nutrition": false,
+      "t": 962.8
+    }
+  ],
+  "steps": [
+    {
+      "t": 652,
+      "text": "Stock: roast the chicken backs and feet on a sheet tray at 425F for about 25 minutes, just until lightly browned."
+    },
+    {
+      "t": 668,
+      "text": "Meanwhile cut the leeks, carrots and celery into a small medium dice."
+    },
+    {
+      "t": 696,
+      "text": "Put the bones in a pressure cooker, deglaze the tray with about a cup of water and scrape it in, add the boxed stock, and pressure-cook 45-60 minutes."
+    },
+    {
+      "t": 712,
+      "text": "Season the chicken thighs on both sides with a generous pinch of salt and let them sit about 30 minutes."
+    },
+    {
+      "t": 735,
+      "text": "About 15 minutes before the stock is done, boil the noodles in well-salted water until tender, drain, and toss with a little oil so they don't stick."
+    },
+    {
+      "t": 803,
+      "text": "Strain the stock and skim off most of the fat, saving a little."
+    },
+    {
+      "t": 844,
+      "text": "In a large pot, sweat the leeks, carrots and celery in a little of the chicken fat with a big pinch of salt for about 5 minutes."
+    },
+    {
+      "t": 884,
+      "text": "Add the stock, bring to a low simmer, add the thighs one at a time, and poach on low for 15-17 minutes until they shred easily."
+    },
+    {
+      "t": 919,
+      "text": "Turn off the heat, shred the thighs, run a knife through the meat once or twice, and stir it back into the soup. Taste and add salt, likely two more strong pinches."
+    },
+    {
+      "t": 959,
+      "text": "Put noodles in a deep bowl, ladle the soup over, and top with plenty of black pepper."
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "slug": "halibut-meuniere-brian-lagerstrom",
+  "market": "US",
+  "title": "Seared Halibut with Brown Butter Caper Sauce (Meunière)",
+  "summary": "Salted, flour-dusted halibut fillets seared hard on one side, then sauced with a deeply browned butter boosted with milk powder, crisped capers, shallot, lemon and parsley.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/kw7s-23JjPE.json"
+  },
+  "cuisine": "French",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '15 Minute Pan Sauces That Will INSTANTLY Make you a Better Cook' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Sauce 2 of 5 (sauce meunière); it is a pan sauce built in the pan the fish was seared in, so this file is the whole dish, fish included. Written recipe: https://brianlagerstrom.com/recipes/sauce-muniere/ ('Brown Butter Caper Sauce'; serves 2; prep 10 min, cook 10 min). Halibut: the captions say 'two 6 pieces of skinless halibit' (the unit is lost); the card says 2 skinless fillets, ~170 g / 6 oz each, so 340 g in total. The sauce is made for the two fillets and spooned over them, so it counts in full (house rule 1). Salt for the fish: 'season both sides liberally', no amount (card: kosher salt, no amount); our estimate is 1.5 g for both fillets (house rule 4). Flour dredge: no amount in the video or on the card; we assume about 1/2 cup in the dredging dish and count 25% (2 Tbsp) as dredge that sticks (house rule 3). Searing oil: he adds 'a generous squiggle of olive oil' with no amount, and the video does not say whether he wipes the pan before the butter; the card says to wipe out the pan, so the searing oil is not counted (this understates fat slightly, as in the Steak Diane file). Lemon juice: '10 to 15 grams' in the video; we use the card's 10 g. Capers: the card says minced; he does not say in the video. The splash of water to soften the shallots and deglaze is listed but has no amount and no nutrients. Butter: the video says one stick or 115 g; the card says unsalted. Optional: salting the fish 10-15 minutes ahead (not in the times). He says any fish works (sole, salmon, scallops, trout); not counted.",
+  "ingredients": [
+    {
+      "group": "Fish",
+      "ingredient": "halibut",
+      "text": "2 skinless halibut fillets, about 6 oz (170 g) each",
+      "quantity": 340,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two 6 pieces of skinless halibit",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/sauce-muniere/",
+      "amount_note": "Captions: 'two 6 pieces' (unit lost). Card: 2 skinless fish fillets, ~170 g / 6 oz each = 340 g.",
+      "t": 297.36
+    },
+    {
+      "group": "Fish",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, liberally on both sides",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "season both sides liberally ... with salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 1.5 g for two 6 oz fillets, both sides, is our estimate (house rule 4).",
+      "t": 341.199
+    },
+    {
+      "group": "Fish",
+      "ingredient": "flour-all-purpose",
+      "text": "About 1/2 cup all-purpose flour, for dredging (our estimate)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "gently dredge them in some ... all-purpose flour",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card ('for dredging'). We assume about 1/2 cup in the dish; 25% counted as dredge that sticks (house rule 3): 2 Tbsp.",
+      "t": 355.199
+    },
+    {
+      "group": "Fish",
+      "ingredient": "olive-oil",
+      "text": "A generous squiggle of olive oil, for searing",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "generous squiggle of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "searing oil; card says to wipe out the pan before the sauce, and no amount is given",
+      "t": 410.8
+    },
+    {
+      "group": "Sauce meunière",
+      "ingredient": "butter-unsalted",
+      "text": "1 stick (115 g) unsalted butter",
+      "quantity": 115,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one ... whole stick of butter or 115 g worth",
+      "t": 500.319
+    },
+    {
+      "group": "Sauce meunière",
+      "ingredient": "nonfat-dry-milk",
+      "text": "3 g nonfat dry milk powder",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of nonfat dried ... milk powder",
+      "t": 513.279
+    },
+    {
+      "group": "Sauce meunière",
+      "ingredient": "capers",
+      "text": "25 g capers",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 25 g of capers",
+      "t": 539.6
+    },
+    {
+      "group": "Sauce meunière",
+      "ingredient": "shallot",
+      "text": "20 g shallot, very finely minced",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 gram of very finely minced ... shallots",
+      "preparation": "very finely minced",
+      "t": 556.0
+    },
+    {
+      "group": "Sauce meunière",
+      "ingredient": "water",
+      "text": "A splash of water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add in a splash of water at this",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 571.279
+    },
+    {
+      "group": "Sauce meunière",
+      "ingredient": "lemon-juice",
+      "text": "10-15 g fresh lemon juice",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "grab a lemon and squeeze ... in about 10 to 15 grams",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/sauce-muniere/",
+      "amount_note": "Video: '10 to 15 grams'; the card's line gives 10 g lemon juice, which we use.",
+      "t": 601.12
+    },
+    {
+      "group": "Sauce meunière",
+      "ingredient": "parsley",
+      "text": "5 g parsley, finely minced",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "parsley, which is about 5 g worth",
+      "preparation": "finely minced",
+      "t": 641.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 340,
+      "text": "Salt both sides of the fillets well, ideally 10-15 minutes ahead, then dust them lightly in flour."
+    },
+    {
+      "t": 399,
+      "text": "Heat a 10-inch stainless pan over high heat for several minutes, add the olive oil, and lay in the fish flat side down, pressing it with a spatula for the first 15-20 seconds."
+    },
+    {
+      "t": 439,
+      "text": "Sear about 3 minutes until crisp and golden, turn the heat to low, flip, and cook the second side only 30-45 seconds. Rest the fish 3-4 minutes."
+    },
+    {
+      "t": 483,
+      "text": "Bring the pan back to medium heat, add the butter and whisk in the milk powder once it foams."
+    },
+    {
+      "t": 538,
+      "text": "Add the capers and fry until crisp while the butter keeps browning."
+    },
+    {
+      "t": 554,
+      "text": "Add the shallot for 15-20 seconds, then a splash of water to soften it and lift the browned solids from the pan sides."
+    },
+    {
+      "t": 599,
+      "text": "When the butter is dark brown, turn off the heat and whisk in the lemon juice. Let the pan cool about a minute off the heat."
+    },
+    {
+      "t": 639,
+      "text": "Whisk in the parsley and spoon the sauce generously over the warm fish."
+    }
+  ]
+}

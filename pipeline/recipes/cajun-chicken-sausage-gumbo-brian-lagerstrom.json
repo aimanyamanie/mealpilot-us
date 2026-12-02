@@ -1,0 +1,376 @@
+{
+  "slug": "cajun-chicken-sausage-gumbo-brian-lagerstrom",
+  "market": "US",
+  "title": "Cajun Chicken and Andouille Gumbo",
+  "summary": "A Cajun-style gumbo built on a chocolate-dark peanut-oil roux, with a poblano trinity, okra, seared boneless chicken thighs and browned andouille simmered in gelatin-fortified chicken stock, spiced with paprika, cayenne and hot sauce and served over long-grain rice.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/UCnz1-YjyzY.json"
+  },
+  "cuisine": "Cajun",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 90,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'This Recipe Totally Changed My Mind About Gumbo' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/cajun-gumbo/ (serves 8; prep 30 min, cook 1 h 30 min). Servings: 8, from the card; the video gives none. The 10-15 min dry brine of the chicken is not in the times. Chicken: the video uses 2 lb boneless, skinless thighs; the card lists 900 g bone-in, skin-on thighs. The transcript wins, so 2 lb boneless skinless (chicken-thigh-boneless). Andouille: the video shows 'a big old rope' of Johnsonville andouille with no weight; we use the card's 380 g (about 13 oz). Andouille is a new slug proxied by a USDA smoked pork link sausage (see drafts/new_g1.csv). Okra is a new slug. Stock: the video's '15 g of store-bought stock' at about 263 s is a caption slip for the fortified stock (he later says 1500 g; the card says 1500 g); the fortified stock is 1500 g boxed chicken stock + 3 packets unflavored gelatin (7 g each, as entered by package) + 35 g Better Than Bouillon chicken base, all stated in the video. Searing oil: 'a little oil' in a 12-inch nonstick pan for the sausage and chicken, no amount (the card lists none and says the meats brown in the sausage fat); we count 1 Tbsp neutral oil (our estimate), because the pan is deglazed with water into the stock, so that fat ends up in the gumbo. The splash of deglazing water has no amount and no nutrients; listed, not counted. Roux: 225 g peanut oil + 225 g all-purpose flour, counted in full; he skims some roux oil and okra scum off the top at about 15 minutes, which we cannot quantify, so fat is slightly overstated. Salt (house rule 4, our estimates): 5 g kosher salt for the dry brine on 2 lb of chicken ('a quick season on both sides' plus 'a nice pinch' on the back), 2 g for the trinity ('a nice strong pinch of salt, maybe about three fingers worth'), and 0.5 g at the end ('one more pinch'). He says to taste and adjust salt at the end, which may vary with the sausage. Louisiana-style hot sauce uses the Frank's-style cayenne-vinegar hot sauce slug. Rice: he serves the gumbo over 'a big scoop of American long grain rice'; the card's serving section gives 300 g rice, 350 g water and 5 g salt for 8 servings (its body text says 400 g water), which we count (amounts from the card; the rice-cooking salt is absorbed, so it is counted). Scallions are a garnish with no amount; not counted. He mentions filé powder or cornstarch only as fixes for a thin gumbo; not used. He says a very dark roux may need 250 g each of oil and flour; we use the 225 g he and the card use.",
+  "ingredients": [
+    {
+      "group": "Meats",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "2 lb boneless, skinless chicken thighs",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "two lbs of boneless, skinless chicken thighs",
+      "preparation": "seared whole, then cut into 1-inch cubes",
+      "t": 25.519
+    },
+    {
+      "group": "Meats",
+      "ingredient": "kosher-salt",
+      "text": "Salt for the chicken (both sides, plus a nice pinch on the back)",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "give them a quick season on both sides ... nice pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 5 g kosher salt for 2 lb (907 g) of thighs, about 0.55%, is our estimate of a quick dry-brine seasoning (house rule 4).",
+      "t": 30.32
+    },
+    {
+      "group": "Meats",
+      "ingredient": "andouille-sausage",
+      "text": "380 g (about 13 oz) andouille sausage (Johnsonville), cut in 1-inch cubes",
+      "quantity": 380,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a big old ... rope of spicy and dewy sausage",
+      "preparation": "cut in 1-inch coins, then quartered",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/cajun-gumbo/",
+      "amount_note": "Video: 'a big old rope' of andouille, no weight; card gumbo list: andouille sausage, 380 g (about 13 oz).",
+      "t": 49.52
+    },
+    {
+      "group": "Meats",
+      "ingredient": "canola-oil",
+      "text": "A little neutral oil, for searing the sausage and chicken",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "add a little oil into a 12-in non-stick pan",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a little oil'); the card lists no searing oil. 1 Tbsp is our estimate; the pan is deglazed into the stock, so the fat stays in the dish.",
+      "t": 92.24
+    },
+    {
+      "group": "Meats",
+      "ingredient": "water",
+      "text": "A splash of water, to deglaze the chicken pan into the stock",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add in a splash of water",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 247.2
+    },
+    {
+      "group": "Roux",
+      "ingredient": "peanut-oil",
+      "text": "225 g peanut oil (or other neutral oil)",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of neutral oil. in this case, i'm using peanut oil",
+      "t": 353.12
+    },
+    {
+      "group": "Roux",
+      "ingredient": "flour-all-purpose",
+      "text": "225 g all-purpose flour",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of allpurpose flour",
+      "t": 358.32
+    },
+    {
+      "group": "Trinity and okra",
+      "ingredient": "onion",
+      "text": "400 g onion, medium-large dice",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 g of onion",
+      "preparation": "medium-large dice",
+      "t": 640.16
+    },
+    {
+      "group": "Trinity and okra",
+      "ingredient": "celery",
+      "text": "250 g celery, diced",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 gram of celery",
+      "preparation": "diced",
+      "t": 642.959
+    },
+    {
+      "group": "Trinity and okra",
+      "ingredient": "poblano",
+      "text": "250 g poblano peppers, diced",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 g of pablanos",
+      "preparation": "diced",
+      "t": 642.959
+    },
+    {
+      "group": "Trinity and okra",
+      "ingredient": "kosher-salt",
+      "text": "A strong three-finger pinch of salt, for the vegetables",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a nice strong pinch of salt, maybe about three fingers worth",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 2 g is our estimate of a strong three-finger pinch of kosher salt (house rule 4).",
+      "t": 646.64
+    },
+    {
+      "group": "Trinity and okra",
+      "ingredient": "garlic",
+      "text": "25 g garlic, minced",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 grams of minced",
+      "preparation": "minced",
+      "t": 694.72
+    },
+    {
+      "group": "Trinity and okra",
+      "ingredient": "okra",
+      "text": "200 g fresh okra, cut in chunky slices",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "finally 200 g of chunky okra",
+      "preparation": "chunky slices",
+      "t": 842.48
+    },
+    {
+      "group": "Fortified stock",
+      "ingredient": "chicken-broth",
+      "text": "1500 g store-bought boxed chicken stock",
+      "quantity": 1500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1500 grams of store-bought box chicken stock",
+      "t": 716.72
+    },
+    {
+      "group": "Fortified stock",
+      "ingredient": "gelatin",
+      "text": "3 packets unflavored powdered gelatin",
+      "quantity": 3,
+      "unit": "package",
+      "basis": "stated",
+      "evidence": "three packets of powdered gelatin",
+      "t": 720.56
+    },
+    {
+      "group": "Fortified stock",
+      "ingredient": "chicken-base-paste",
+      "text": "35 g Better Than Bouillon chicken base",
+      "quantity": 35,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "35 grams of better than buon",
+      "t": 722.48
+    },
+    {
+      "group": "Finishing",
+      "ingredient": "hot-sauce",
+      "text": "10 g Louisiana-style hot sauce",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams of louisiana hot sauce",
+      "t": 1002.399
+    },
+    {
+      "group": "Finishing",
+      "ingredient": "paprika",
+      "text": "10 g paprika",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams of paprika",
+      "t": 1005.44
+    },
+    {
+      "group": "Finishing",
+      "ingredient": "cayenne",
+      "text": "3 g cayenne pepper",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three grams of cayenne pepper",
+      "t": 1008.399
+    },
+    {
+      "group": "Finishing",
+      "ingredient": "black-pepper",
+      "text": "3 g ground black pepper",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of ground black pepper",
+      "t": 1010.48
+    },
+    {
+      "group": "Finishing",
+      "ingredient": "kosher-salt",
+      "text": "One more pinch of salt, to taste",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "adding one more pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('one more pinch'; card: salt to taste). 0.5 g is our estimate (house rule 4).",
+      "t": 1046.799
+    },
+    {
+      "group": "Rice, for serving",
+      "ingredient": "rice-long-grain-dry",
+      "text": "300 g American long-grain white rice (dry)",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "big scoop of american long grain rice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/cajun-gumbo/",
+      "amount_note": "Video: 'a big scoop of American long grain rice', no amount; card 'For serving' list: 300 g long-grain white rice for the 8 servings.",
+      "t": 1087.28
+    },
+    {
+      "group": "Rice, for serving",
+      "ingredient": "water",
+      "text": "350 g water, for cooking the rice",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "big scoop of american long grain rice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/cajun-gumbo/",
+      "amount_note": "Not in the video; card 'For serving' list: 350 g water (the page's body text says 400 g).",
+      "t": 1087.28
+    },
+    {
+      "group": "Rice, for serving",
+      "ingredient": "kosher-salt",
+      "text": "5 g salt, for cooking the rice",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "big scoop of american long grain rice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/cajun-gumbo/",
+      "amount_note": "Not in the video; card 'For serving' list: 5 g salt. Absorbed by the rice, so counted.",
+      "t": 1087.28
+    },
+    {
+      "group": "Rice, for serving",
+      "ingredient": "green-onion",
+      "text": "A few pieces of sliced scallion, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a few little pieces of scallion",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 1091.919
+    }
+  ],
+  "steps": [
+    {
+      "t": 25,
+      "text": "Season the chicken thighs with salt on both sides and let them dry-brine 10-15 minutes."
+    },
+    {
+      "t": 52,
+      "text": "Cut the andouille into 1-inch coins, then quarter them."
+    },
+    {
+      "t": 92,
+      "text": "Heat a little oil in a 12-inch nonstick pan over medium-high heat and brown the sausage about 5 minutes, until most pieces have dark color. Set aside."
+    },
+    {
+      "t": 157,
+      "text": "Brown the chicken thighs in the same pan, about 10 minutes on the first side and 5 on the second, until about 80% cooked. Rest them on a plate."
+    },
+    {
+      "t": 243,
+      "text": "Deglaze the pan with a splash of water, scraping up the browned bits, and pour it into the stock."
+    },
+    {
+      "t": 284,
+      "text": "Prep the vegetables: dice the onion, celery and poblanos, cut the okra into chunky pieces and mince the garlic."
+    },
+    {
+      "t": 332,
+      "text": "In a wide, heavy Dutch oven over medium heat, whisk the peanut oil and flour together."
+    },
+    {
+      "t": 381,
+      "text": "Cook the roux 30-45 minutes, stirring constantly and lowering the heat as it darkens, through peanut butter and mahogany to the color of melted dark chocolate. Start over if it scorches."
+    },
+    {
+      "t": 638,
+      "text": "Stir in the onion, celery, poblanos and a strong pinch of salt to stop the browning, scraping the corners. Sweat 5-7 minutes until softened."
+    },
+    {
+      "t": 693,
+      "text": "Add the garlic and cook about 2 minutes until fragrant."
+    },
+    {
+      "t": 712,
+      "text": "Whisk the chicken stock, gelatin and chicken base together, then add it to the pot a little at a time, stirring so the roux stays smooth. Bring to a simmer for about 3 minutes until it starts to thicken."
+    },
+    {
+      "t": 767,
+      "text": "Cut the seared chicken into 1-inch cubes. Add it to the pot with its juices, the sausage and the okra."
+    },
+    {
+      "t": 883,
+      "text": "Simmer gently for 25-30 minutes until the chicken and sausage are tender. Around 15 minutes in, skim off the oil and okra scum that collect at the edges."
+    },
+    {
+      "t": 1000,
+      "text": "Turn off the heat and stir in the hot sauce, paprika, cayenne and black pepper. Taste and add salt as needed."
+    },
+    {
+      "t": 1071,
+      "text": "Serve in bowls with plenty of the meats, vegetables and gravy, a scoop of cooked long-grain rice in the middle and a few slices of scallion."
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "slug": "shakshuka-brian-lagerstrom",
+  "market": "US",
+  "title": "One-Pan Shakshuka with Calabrian Chili and Feta",
+  "summary": "A big-batch shakshuka: onion, peppers and lots of garlic sweated slowly in plenty of olive oil, spiced and simmered with half-blended whole tomatoes until jammy, then six eggs baked in the pan and finished with feta and fresh herbs.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/sGRCDsI5qPQ.json"
+  },
+  "cuisine": "Middle Eastern",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 45,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best One-Pan Breakfast You Can Make' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/shakshuka/ (6 portions; prep 15 min, cook 45 min). The video gives no servings; we use the card's 6. Every sauce amount is stated in grams in the video and matches the card (water: video about 50 g, card 40-50 g). Bell peppers: 'two medium bell peppers', about 150 g, color not stated (card: 'bell peppers'); red bell pepper is our proxy. Olive oil: the video says 'at least a 6-second squeeze or five glugs, maybe even a little bit more'; the card says 5-6 Tbsp or more, and we use the midpoint, 5 1/2 Tbsp. He adds 'a little bit more oil' with the garlic (card: another splash if needed), which we count as 1 Tbsp (our estimate). The finishing 'long drizzle' of olive oil has no amount and is not counted. Salt: the pinch on the vegetables (0.5 g) and the tiny pinch on each egg (about 0.1 g each, 0.6 g) are our estimates (house rule 4); the 5 g in the spices is stated (kosher per the card). Tomatoes: one 28 oz can of whole peeled tomatoes (card: 800 g), 4-5 diced and the rest blended smooth; 225 g tomato sauce or puree on top. Eggs: 'six to seven' (card: 6-7 large eggs); we count 6, one per portion. Feta: he sprinkles 'a liberal amount' before resting and 'a bunch more' to finish, no grams; the card gives 100 g (to taste, about 75-100 g), which we count. Not counted (no amount): the chopped parsley and cilantro garnish (card: a handful each) and the sourdough fried in olive oil that he serves it with (card: crusty sourdough or pita, for serving; french-bread slug, as USDA's French/Vienna bread record includes sourdough). Times: the sauce reduces about 10 minutes and the eggs bake 10-15 minutes at 325°F, then rest 3 minutes under the lid with the feta.",
+  "ingredients": [
+    {
+      "group": "Aromatic base",
+      "ingredient": "olive-oil",
+      "text": "5-6 Tbsp olive oil (a very generous amount)",
+      "quantity": "5 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "signific amount of olive oil ... a 6second squeeze or five gugs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shakshuka/",
+      "amount_note": "Video: at least a 6-second squeeze or five glugs, maybe more; card first step: 5-6 Tbsp or more. Midpoint 5 1/2 Tbsp used.",
+      "t": 63.92
+    },
+    {
+      "group": "Aromatic base",
+      "ingredient": "onion",
+      "text": "1 large yellow onion (about 300 g), small dice",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "One large onion should yield me about 300 g",
+      "preparation": "small dice",
+      "t": 21.439
+    },
+    {
+      "group": "Aromatic base",
+      "ingredient": "bell-pepper-red",
+      "text": "2 medium bell peppers (about 150 g), white ribs removed, small dice",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two medium bell peppers should yield me about 150 g",
+      "preparation": "ribs removed, small dice",
+      "amount_note": "Color not stated; red bell pepper used as the proxy.",
+      "t": 45.04
+    },
+    {
+      "group": "Aromatic base",
+      "ingredient": "kosher-salt",
+      "text": "A small pinch of salt, for the vegetables",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a small pinch of salt to draw out",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a small pinch'). 0.5 g kosher salt is our estimate (house rule 4).",
+      "t": 72.799
+    },
+    {
+      "group": "Aromatic base",
+      "ingredient": "garlic",
+      "text": "50 g garlic (10-12 cloves), pressed or minced",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 grams of minced garlic",
+      "preparation": "pressed or minced",
+      "t": 113.92
+    },
+    {
+      "group": "Aromatic base",
+      "ingredient": "calabrian-chili",
+      "text": "20 g chopped Calabrian chilies",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 gram of chopped calabrian chilies",
+      "preparation": "chopped",
+      "t": 115.759
+    },
+    {
+      "group": "Aromatic base",
+      "ingredient": "olive-oil",
+      "text": "A little more olive oil, with the garlic",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "add a little bit more oil at this point",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a little bit more') or on the card ('another splash of oil if needed'). 1 Tbsp is our estimate.",
+      "t": 160.319
+    },
+    {
+      "group": "Aromatic base",
+      "ingredient": "water",
+      "text": "About 50 g water, sizzled off",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 50 gram of water",
+      "t": 168.4
+    },
+    {
+      "group": "Spices",
+      "ingredient": "cumin",
+      "text": "10 g ground cumin",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams cumin",
+      "t": 186.48
+    },
+    {
+      "group": "Spices",
+      "ingredient": "paprika",
+      "text": "10 g paprika",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 grams paprika",
+      "t": 186.48
+    },
+    {
+      "group": "Spices",
+      "ingredient": "coriander",
+      "text": "5 g ground coriander",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 grams coriander",
+      "t": 188.159
+    },
+    {
+      "group": "Spices",
+      "ingredient": "black-pepper",
+      "text": "3 g ground black pepper",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three grams black pepper",
+      "t": 188.159
+    },
+    {
+      "group": "Spices",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 grams of salt",
+      "t": 190.239
+    },
+    {
+      "group": "Spices",
+      "ingredient": "sugar",
+      "text": "10 g sugar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 gram of sugar",
+      "t": 192.239
+    },
+    {
+      "group": "Tomatoes",
+      "ingredient": "tomato-sauce",
+      "text": "225 g tomato sauce or tomato puree",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of tomato sauce or tomato puree",
+      "t": 202.48
+    },
+    {
+      "group": "Tomatoes",
+      "ingredient": "tomatoes-canned-whole",
+      "text": "One 28 oz can whole peeled tomatoes: 4-5 diced, the rest blended smooth",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "one 28 oz can of prepared whole peeled tomatoes",
+      "preparation": "4-5 tomatoes diced small, the rest blended with their juice",
+      "t": 205.68
+    },
+    {
+      "group": "Eggs",
+      "ingredient": "egg",
+      "text": "6-7 large eggs (6 counted)",
+      "quantity": 6,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "crack six to seven eggs",
+      "amount_note": "Video and card: 6-7 large eggs. We count 6, one per portion.",
+      "t": 371.36
+    },
+    {
+      "group": "Eggs",
+      "ingredient": "kosher-salt",
+      "text": "A tiny pinch of salt on each egg",
+      "quantity": 0.6,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "tiny pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a tiny pinch' per egg). About 0.1 g x 6 eggs = 0.6 g is our estimate (house rule 4).",
+      "t": 408.24
+    },
+    {
+      "group": "To finish",
+      "ingredient": "feta",
+      "text": "About 100 g crumbled feta, some before resting and more to finish",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "sprinkle a liberal amount of feta cheese",
+      "preparation": "crumbled",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shakshuka/",
+      "amount_note": "Video: 'a liberal amount', then 'a bunch more', no grams; card: 100 g feta (to taste, about 75-100 g / 1/2-3/4 cup crumbled).",
+      "t": 466.96
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parsley",
+      "text": "Chopped fresh parsley, a generous pinch",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "generous pinch of chopped fresh parsley",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 498.08
+    },
+    {
+      "group": "To finish",
+      "ingredient": "cilantro",
+      "text": "Chopped fresh cilantro",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some chopped fresh cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 500.639
+    },
+    {
+      "group": "To finish",
+      "ingredient": "olive-oil",
+      "text": "A long drizzle of olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "long sensual drizzle of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 504.72
+    },
+    {
+      "group": "To serve",
+      "ingredient": "french-bread",
+      "text": "Crusty sourdough, fried in olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "crusty sourdough fried off in a lot of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side; amount not stated",
+      "t": 421.039
+    }
+  ],
+  "steps": [
+    {
+      "t": 11,
+      "text": "Cut the onion into a small dice. Trim the bell peppers off their cores, leaving the white ribs behind, and cut them into a small dice too."
+    },
+    {
+      "t": 49,
+      "text": "Heat a wide 12-inch pan over medium-high and add a very generous amount of olive oil. Add the onion, peppers and a small pinch of salt and stir."
+    },
+    {
+      "t": 99,
+      "text": "Sweat over medium for 6-7 minutes, until soft but not browned."
+    },
+    {
+      "t": 113,
+      "text": "Add the garlic and Calabrian chilies and cook 5-6 minutes more, stirring, adding a little more oil if the pan looks dry, until everything is melty."
+    },
+    {
+      "t": 168,
+      "text": "Add the water and let it sizzle off to soften any last crunchy bits."
+    },
+    {
+      "t": 186,
+      "text": "Stir in the cumin, paprika, coriander, black pepper, salt and sugar and fry about a minute, until fragrant."
+    },
+    {
+      "t": 202,
+      "text": "Add the tomato sauce. Dice 4-5 of the canned whole tomatoes, blend the rest of the can smooth with an immersion blender, and stir both into the pan."
+    },
+    {
+      "t": 262,
+      "text": "Bring to a simmer, lower to medium and set a lid ajar to catch splatters while steam escapes. Heat the oven to 325°F. Reduce about 10 minutes, until the sauce has roughly halved and a spatula leaves a lazy trail."
+    },
+    {
+      "t": 362,
+      "text": "Off the heat, make 6-7 wells about 3 inches wide and crack an egg into each. Nudge a little sauce over the edges of the whites and give each egg a tiny pinch of salt."
+    },
+    {
+      "t": 412,
+      "text": "Cover and bake 10-15 minutes, checking at 10, until the whites are set with only a slight jiggle and no clear patches. Meanwhile, fry slices of sourdough in olive oil."
+    },
+    {
+      "t": 465,
+      "text": "Scatter feta over the top, cover again and let the pan's heat soften it for about 3 minutes."
+    },
+    {
+      "t": 496,
+      "text": "Garnish with parsley and cilantro, drizzle with olive oil and add more feta. Serve with the fried sourdough."
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "slug": "no-knead-crusty-loaf-brian-lagerstrom",
+  "market": "US",
+  "title": "No-Knead Crusty Dutch Oven Loaf",
+  "summary": "The whole batch of cold-fermented everything dough shaped into one big boule, proofed warm and baked in a preheated Dutch oven for a dark, crackly crust.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/wiCEyvooYYI.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 16,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 50,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The 25 Minute No Knead Dough I Use to Make Everything' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video mixes one 'everything dough' and turns it into five breads: a large loaf, baguettes, pizza, bagels and soft pretzels. The dough is its own component recipe, and each bread is its own recipe that repeats the full dough. Written recipe: https://brianlagerstrom.com/recipes/everything-dough/ (no servings or times on the card; it gives the dough in grams and short methods for all five breads). Dough amounts are stated in grams in the video and match the card (450 g warm water at 86-90 F, 7 g instant yeast = one packet, 20 g sugar, 20 g olive oil, 15 g salt, 680 g all-purpose flour; about 1,192 g of dough). The card's 15 g salt = 2 1/2 tsp, a table-salt measure, so the salt slug is used. Active dry yeast works as a direct substitute. Fermentation (not in the times): 20-25 minutes covered at room temperature (about 50% rise), then overnight in the fridge (best at 24-48 hours, keeps up to 7 days), or 90 minutes more at room temperature for same-day use (weaker, less flavor). The loaf uses the whole batch (about 1,192 g of dough). Servings: 16 slices, our estimate (the baked loaf is roughly 1 kg, so about 60 g per serving). Times: cook 50 min = 20 min lid on + 25-35 min lid off (card; he went about 32 min), stated; prep 15 min is our estimate (5 min mixing + about 10 min shaping). Not in the times: the fermentation above, proofing 45-75 minutes at about 80 F (his took about 1 hour 15 min), the 25-minute Dutch oven preheat at 480 F, and cooling. Dusting flour on the counter and basket and the semolina on the loaf and in the pot are not counted (dusting, house rule 15).",
+  "ingredients": [
+    {
+      "group": "Everything dough",
+      "ingredient": "water",
+      "text": "450 g warm water (86-90 F)",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 gram of warm water",
+      "t": 28.4
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "yeast-instant",
+      "text": "7 g instant yeast (one packet)",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 g of instant yeast",
+      "t": 39.2
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "sugar",
+      "text": "20 g sugar",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of sugar",
+      "t": 48.8
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "olive-oil",
+      "text": "20 g olive oil",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of olive oil",
+      "t": 51.039
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "salt",
+      "text": "15 g salt",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of salt",
+      "t": 51.039
+    },
+    {
+      "group": "Everything dough",
+      "ingredient": "flour-all-purpose",
+      "text": "680 g all-purpose flour",
+      "quantity": 680,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "680 g of allpurpose flour",
+      "t": 53.44
+    },
+    {
+      "group": "Shaping and baking",
+      "ingredient": "flour-all-purpose",
+      "text": "All-purpose flour, for dusting",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly flowered surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 209.2
+    },
+    {
+      "group": "Shaping and baking",
+      "ingredient": "flour-all-purpose",
+      "text": "More flour, for the proofing basket and loaf",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "generous dose of flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 257.359
+    },
+    {
+      "group": "Shaping and baking",
+      "ingredient": "semolina",
+      "text": "Semolina, for the loaf and the pot",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "hit this loaf with semolina flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 321.919
+    }
+  ],
+  "steps": [
+    {
+      "t": 25,
+      "text": "Pour the warm water into a tall lidded container of about 6 quarts. Add the yeast, then the sugar, olive oil, salt and flour."
+    },
+    {
+      "t": 56,
+      "text": "Stir with a sturdy spoon about 15 seconds, until a shaggy mass forms, then wet your hand and squeeze the dough until no dry flour is left. Don't try to knead."
+    },
+    {
+      "t": 91,
+      "text": "Cover and leave at room temperature 20-25 minutes, until risen by about half."
+    },
+    {
+      "t": 114,
+      "text": "Refrigerate overnight (up to 7 days; 24-48 hours is the sweet spot), or for same-day use leave 90 minutes more at room temperature."
+    },
+    {
+      "t": 205,
+      "text": "Turn the cold dough onto a lightly floured surface. Stretch the left and right sides out about 6 inches and fold them over, then repeat with the remaining corners."
+    },
+    {
+      "t": 234,
+      "text": "Flip it seam-side down and tuck-and-roll it against the board 20-30 times, turning as you go, until the skin is tight and smooth."
+    },
+    {
+      "t": 251,
+      "text": "Flour a proofing basket (or towel-lined 10-inch bowl) and the loaf, set the loaf in seam-side up and proof somewhere warm (80-86 F) for 45-75 minutes, until it rises 75-100% and springs back slowly when poked."
+    },
+    {
+      "t": 305,
+      "text": "Preheat a Dutch oven at 480 F for 25 minutes."
+    },
+    {
+      "t": 321,
+      "text": "Dust the loaf with semolina, sprinkle some in the pot, turn the loaf in seam-side down, brush off excess flour and snip six 1-inch-deep cuts with scissors."
+    },
+    {
+      "t": 349,
+      "text": "Bake lid on at 480 F for 20 minutes, then lid off 25-35 minutes more, until as dark as you like. Cool on a wire rack."
+    }
+  ]
+}

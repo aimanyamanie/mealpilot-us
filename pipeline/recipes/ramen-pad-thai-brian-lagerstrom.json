@@ -1,0 +1,242 @@
+{
+  "slug": "ramen-pad-thai-brian-lagerstrom",
+  "market": "US",
+  "title": "15-Minute Ramen Pad Thai",
+  "summary": "A pantry pad thai for one: a block of instant ramen simmered in a sweet-sour sauce of fish sauce, ketchup, brown sugar and peanut butter with ginger and garlic, then tossed with scrambled egg, peanuts and scallion greens.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/QpvjxBKehlY.json"
+  },
+  "cuisine": "Thai",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 1,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Shockingly Fast Noodle Dishes for Hungry Boys' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Dish 1 of three ramen dishes in the video (one file per dish, house rule 21). No written recipe: brianlagerstrom.com has no page for this video (searched the site for ramen, pad thai, anchovy, kimchi and bibim, December 2026). Each recipe makes one portion (he says so) and can be doubled or tripled. Ramen: one block of instant ramen without the seasoning packet. We enter 75 g (our estimate: a standard 3 oz / 85 g US pack less its seasoning packet); ramen-noodles-plain is a new slug for the block alone (ramen-noodles-instant includes the packet). He uses ketchup instead of tamarind paste. All sauce amounts are stated in grams, and the ginger and garlic pastes as about 10 g each. Our estimates: the oil (1 tsp for the egg, 2 tsp for the aromatics; type not named, entered as neutral canola), the pinches of salt and chili flakes (0.25 g each), the peanuts (a handful, about 25 g after sifting) and the scallion greens (2-3 scallions, about 20 g). Ginger and garlic are tubed pastes; fresh slugs stand in. In a saucepan instead of a wok he says to use 10-15% less water. Times are our estimates (about 5 min prep, 10 min cook).",
+  "ingredients": [
+    {
+      "group": "Pad thai sauce",
+      "ingredient": "fish-sauce",
+      "text": "15 g fish sauce",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add 15ish gram of fish sauce",
+      "t": 29.76
+    },
+    {
+      "group": "Pad thai sauce",
+      "ingredient": "rice-vinegar",
+      "text": "5 g rice vinegar",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of rice vinegar",
+      "t": 29.76
+    },
+    {
+      "group": "Pad thai sauce",
+      "ingredient": "ketchup",
+      "text": "10 g ketchup",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of ketchup",
+      "t": 33.2
+    },
+    {
+      "group": "Pad thai sauce",
+      "ingredient": "brown-sugar",
+      "text": "15 g brown sugar",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 15 g of brown sugar",
+      "t": 50.8
+    },
+    {
+      "group": "Pad thai sauce",
+      "ingredient": "peanut-butter",
+      "text": "5 g peanut butter",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g scoop of peanut butter",
+      "t": 50.8
+    },
+    {
+      "group": "To finish",
+      "ingredient": "peanuts-roasted",
+      "text": "A handful of peanuts, roughly chopped and sifted",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "peanuts. i'll grab a handful of those",
+      "preparation": "roughly chopped, dust sifted off",
+      "amount_note": "'A handful'; about 25 g after sifting off the dust is our estimate. Part is stirred in, the rest goes on top.",
+      "amount_source": "our_estimate",
+      "t": 58.32
+    },
+    {
+      "group": "To finish",
+      "ingredient": "green-onion",
+      "text": "Green parts of 2-3 scallions, thinly sliced on a bias",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "chop the whites off of two to three scallions",
+      "preparation": "greens only, thinly sliced on a bias",
+      "amount_note": "Greens of 2-3 scallions (whites not used); about 20 g is our estimate (a medium scallion is about 15 g, two thirds of it green). Part is stirred in, the rest goes on top.",
+      "amount_source": "our_estimate",
+      "t": 80.08
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "canola-oil",
+      "text": "A little oil, for the egg",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "little squiggle of oil",
+      "amount_note": "'A little squiggle of oil' (type not named); 1 tsp neutral oil is our estimate.",
+      "amount_source": "our_estimate",
+      "t": 108.799
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "egg",
+      "text": "1 egg, lightly beaten",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one egg that i've lightly scrambled",
+      "preparation": "lightly beaten",
+      "t": 110.64
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "kosher-salt",
+      "text": "A little pinch of salt, for the egg",
+      "quantity": 0.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a little pinch of salt",
+      "amount_note": "No amount; 0.25 g is our estimate (house rule 4).",
+      "amount_source": "our_estimate",
+      "t": 118.399
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "canola-oil",
+      "text": "A little more oil, for the aromatics",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a ziggy of oil",
+      "amount_note": "'A ziggy of oil'; 2 tsp neutral oil is our estimate.",
+      "amount_source": "our_estimate",
+      "t": 149.44
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "ginger",
+      "text": "About 10 g ginger paste (tube)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a little squirt of ginger paste or about 10 g worth",
+      "preparation": "paste",
+      "t": 151.599
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "garlic",
+      "text": "About 10 g garlic paste (tube)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "same amount of garlic paste",
+      "preparation": "paste",
+      "t": 157.04
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "chili-flakes",
+      "text": "A little pinch of chili flakes",
+      "quantity": 0.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a little pinch of chili flake",
+      "amount_note": "No amount; 0.25 g is our estimate.",
+      "amount_source": "our_estimate",
+      "t": 158.959
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "water",
+      "text": "350 g water (about 1 1/2 cups)",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 g of water",
+      "t": 213.12
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "ramen-noodles-plain",
+      "text": "1 block instant ramen noodles, seasoning packet discarded",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one block of ramen noodles without the powder packet",
+      "amount_note": "One block, no seasoning packet. 75 g is our estimate for the noodle block of a standard 3 oz (85 g) US pack.",
+      "amount_source": "our_estimate",
+      "t": 221.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 28,
+      "text": "Mix the sauce: fish sauce, rice vinegar, ketchup, brown sugar and peanut butter."
+    },
+    {
+      "t": 56,
+      "text": "Roughly chop a handful of peanuts and sift out the dust. Slice the scallion greens thinly on a bias."
+    },
+    {
+      "t": 106,
+      "text": "Heat a little oil in a wok or high-sided nonstick pan over medium-high heat, add the beaten egg and a pinch of salt, let it set 15 seconds, then scramble until about 90% cooked. Move it to your serving bowl."
+    },
+    {
+      "t": 147,
+      "text": "Over medium heat add a little more oil, the ginger and garlic pastes and a pinch of chili flakes, and saute about 30 seconds, stirring constantly."
+    },
+    {
+      "t": 209,
+      "text": "Add the sauce and the water, bring to a boil, and add the ramen block without its seasoning."
+    },
+    {
+      "t": 225,
+      "text": "Simmer about 1 minute, flip the block open, then separate the noodles and cook about 3 minutes more until tender and the sauce is a bubbly glaze."
+    },
+    {
+      "t": 258,
+      "text": "Return the egg, add some scallions and peanuts, and toss until saucy and sticky. Serve topped with the rest of the peanuts and scallions."
+    }
+  ]
+}

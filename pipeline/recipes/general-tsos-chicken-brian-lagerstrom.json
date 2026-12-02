@@ -1,0 +1,420 @@
+{
+  "slug": "general-tsos-chicken-brian-lagerstrom",
+  "market": "US",
+  "title": "Crispy General Tso's Chicken",
+  "summary": "Jaccarded chicken breast marinated with soy, mirin and baking soda, double-coated in a thin batter and craggy potato-starch crumbs, fried at 325F and tossed in a sticky, ginger-forward General Tso sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/XSKU-V9t6Bo.json"
+  },
+  "cuisine": "Chinese-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 20,
+  "times_basis": "estimated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'This General Tso's Chicken Ruins Takeout Forever' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/general-tsos-chicken/ (embeds this video; yield '2 generous portions'; prep 60 min, cook 20 min). Servings are the card's (2). Times: the card's 60 min of prep includes the 20 min marinade and the 20 min chill of the breaded chicken, which go here instead (house rule 13), so prep_minutes is 20 (card 60 minus 40) and cook is the card's 20; times_basis is estimated for that reason. Every amount is stated in grams in the video and matches the card, except the chicken (video: 1 lb or two medium breasts; card 450 g), scallions (video 40-50 g; card 40 g, used) and chiles de arbol (video 'a handful'; card 5-8, optional; he adds them; we use 6). Marinade: it clings to the chicken (he is careful not to wipe it off) and is not drained, so it counts in full. Coating (house rule 3): the dry mix makes both a thin dip batter and a craggy dredge. We count 50% of the dip batter and 25% of the dredge; worked through the 738 g dry mix and 300 g water, that is 30.39% of each dry-mix ingredient plus 122.7 g of the water (full arithmetic on each coating line; the text keeps the stated amounts). Salt in the dry mix is kosher salt (card). Frying: peanut oil 1 1/2-2 inches deep in a 7-quart pot is excluded; absorbed oil is 10% of the raw fried weight (chicken + marinade + counted coating = 894.6 g) = 89.5 g. The stir-fry oil ('a long squeezer') is our estimate, 1 Tbsp. Sauce: made for the dish and fully used (the chicken is tossed in it and the rest spooned over), so it counts in full (house rule 10). Sambal oelek is the first-named option (sriracha alternative). Not included: the scallion-green garnish (no amount) and the steamed rice the card suggests (not in the video).",
+  "ingredients": [
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "chicken-breast-boneless",
+      "text": "1 lb (2 medium) boneless skinless chicken breasts, jaccarded and cut in 3/4-inch cubes",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one pound or two medium chicken breasts",
+      "preparation": "jaccarded 10x per side, 3/4-inch cubes",
+      "amount_note": "Card: 450 g (2 breasts). He says thighs also work.",
+      "t": 21.199
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "soy-sauce",
+      "text": "30 g soy sauce",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 30 g of soy sauce",
+      "t": 89.759
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "mirin",
+      "text": "30 g mirin",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of mirin",
+      "t": 89.759
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "msg",
+      "text": "2 g MSG",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of msg",
+      "t": 92.159
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "baking-soda",
+      "text": "2 g baking soda",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of baking soda",
+      "t": 92.159
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "potato-starch",
+      "text": "30 g potato starch (or cornstarch)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "and 30 g of potato starch",
+      "amount_note": "Clinging marinade, not drained; counted in full (house rule 3).",
+      "t": 92.159
+    },
+    {
+      "group": "Coating (dip batter + craggy dredge; counted share)",
+      "ingredient": "flour-all-purpose",
+      "text": "350 g all-purpose flour",
+      "quantity": 106.36,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "350 g of allpurpose flour",
+      "amount_source": "our_estimate",
+      "amount_note": "350 g stated (whole dry mix); 30.39% counted as coating that sticks: 350 x 0.30389 = 106.36 g. Dry mix = 738 g (350 flour + 10 baking powder + 8 garlic powder + 20 salt + 350 potato starch). 250 g of it + 300 g water = 550 g batter; 200 g of that batter is rubbed into the remaining 488 g dry mix to make the craggy dredge, and the other 350 g is the dip batter. Dip batter counted at 50% (wet batter, house rule 3): 350 g holds 159.1 g dry mix + 190.9 g water -> 79.5 g + 95.5 g. Craggy dredge counted at 25% (dry dredge): 488 + 90.9 = 578.9 g dry mix + 109.1 g water -> 144.7 g + 27.3 g. Total counted: 224.3 g of the 738 g dry mix = 30.39% of each dry-mix ingredient, plus 122.7 g water.",
+      "t": 120.0
+    },
+    {
+      "group": "Coating (dip batter + craggy dredge; counted share)",
+      "ingredient": "baking-powder",
+      "text": "10 g baking powder",
+      "quantity": 3.04,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 g of baking powder",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (whole dry mix); 30.39% counted as coating that sticks: 10 x 0.30389 = 3.04 g. Dry mix = 738 g (350 flour + 10 baking powder + 8 garlic powder + 20 salt + 350 potato starch). 250 g of it + 300 g water = 550 g batter; 200 g of that batter is rubbed into the remaining 488 g dry mix to make the craggy dredge, and the other 350 g is the dip batter. Dip batter counted at 50% (wet batter, house rule 3): 350 g holds 159.1 g dry mix + 190.9 g water -> 79.5 g + 95.5 g. Craggy dredge counted at 25% (dry dredge): 488 + 90.9 = 578.9 g dry mix + 109.1 g water -> 144.7 g + 27.3 g. Total counted: 224.3 g of the 738 g dry mix = 30.39% of each dry-mix ingredient, plus 122.7 g water.",
+      "t": 122.159
+    },
+    {
+      "group": "Coating (dip batter + craggy dredge; counted share)",
+      "ingredient": "garlic-powder",
+      "text": "8 g garlic powder",
+      "quantity": 2.43,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "8 g of garlic powder",
+      "amount_source": "our_estimate",
+      "amount_note": "8 g stated (whole dry mix); 30.39% counted as coating that sticks: 8 x 0.30389 = 2.43 g. Dry mix = 738 g (350 flour + 10 baking powder + 8 garlic powder + 20 salt + 350 potato starch). 250 g of it + 300 g water = 550 g batter; 200 g of that batter is rubbed into the remaining 488 g dry mix to make the craggy dredge, and the other 350 g is the dip batter. Dip batter counted at 50% (wet batter, house rule 3): 350 g holds 159.1 g dry mix + 190.9 g water -> 79.5 g + 95.5 g. Craggy dredge counted at 25% (dry dredge): 488 + 90.9 = 578.9 g dry mix + 109.1 g water -> 144.7 g + 27.3 g. Total counted: 224.3 g of the 738 g dry mix = 30.39% of each dry-mix ingredient, plus 122.7 g water.",
+      "t": 124.159
+    },
+    {
+      "group": "Coating (dip batter + craggy dredge; counted share)",
+      "ingredient": "kosher-salt",
+      "text": "20 g kosher salt",
+      "quantity": 6.08,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g stated (whole dry mix); 30.39% counted as coating that sticks: 20 x 0.30389 = 6.08 g. Card: kosher salt. Dry mix = 738 g (350 flour + 10 baking powder + 8 garlic powder + 20 salt + 350 potato starch). 250 g of it + 300 g water = 550 g batter; 200 g of that batter is rubbed into the remaining 488 g dry mix to make the craggy dredge, and the other 350 g is the dip batter. Dip batter counted at 50% (wet batter, house rule 3): 350 g holds 159.1 g dry mix + 190.9 g water -> 79.5 g + 95.5 g. Craggy dredge counted at 25% (dry dredge): 488 + 90.9 = 578.9 g dry mix + 109.1 g water -> 144.7 g + 27.3 g. Total counted: 224.3 g of the 738 g dry mix = 30.39% of each dry-mix ingredient, plus 122.7 g water.",
+      "t": 124.159
+    },
+    {
+      "group": "Coating (dip batter + craggy dredge; counted share)",
+      "ingredient": "potato-starch",
+      "text": "350 g potato starch",
+      "quantity": 106.36,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "350 g of potato starch",
+      "amount_source": "our_estimate",
+      "amount_note": "350 g stated (whole dry mix); 30.39% counted as coating that sticks: 350 x 0.30389 = 106.36 g. Dry mix = 738 g (350 flour + 10 baking powder + 8 garlic powder + 20 salt + 350 potato starch). 250 g of it + 300 g water = 550 g batter; 200 g of that batter is rubbed into the remaining 488 g dry mix to make the craggy dredge, and the other 350 g is the dip batter. Dip batter counted at 50% (wet batter, house rule 3): 350 g holds 159.1 g dry mix + 190.9 g water -> 79.5 g + 95.5 g. Craggy dredge counted at 25% (dry dredge): 488 + 90.9 = 578.9 g dry mix + 109.1 g water -> 144.7 g + 27.3 g. Total counted: 224.3 g of the 738 g dry mix = 30.39% of each dry-mix ingredient, plus 122.7 g water.",
+      "t": 126.32
+    },
+    {
+      "group": "Coating (dip batter + craggy dredge; counted share)",
+      "ingredient": "water",
+      "text": "300 g water, mixed with 250 g of the dry mix into a thin batter",
+      "quantity": 122.73,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "300 g of water to make",
+      "amount_source": "our_estimate",
+      "amount_note": "300 g stated; 122.7 g counted as the water in the coating that sticks. Dry mix = 738 g (350 flour + 10 baking powder + 8 garlic powder + 20 salt + 350 potato starch). 250 g of it + 300 g water = 550 g batter; 200 g of that batter is rubbed into the remaining 488 g dry mix to make the craggy dredge, and the other 350 g is the dip batter. Dip batter counted at 50% (wet batter, house rule 3): 350 g holds 159.1 g dry mix + 190.9 g water -> 79.5 g + 95.5 g. Craggy dredge counted at 25% (dry dredge): 488 + 90.9 = 578.9 g dry mix + 109.1 g water -> 144.7 g + 27.3 g. Total counted: 224.3 g of the 738 g dry mix = 30.39% of each dry-mix ingredient, plus 122.7 g water.",
+      "t": 149.52
+    },
+    {
+      "group": "Frying",
+      "ingredient": "peanut-oil",
+      "text": "Peanut oil, 1 1/2-2 inches deep in a 7-quart Dutch oven, at 325F",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "i'm using peanut oil",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 407.68
+    },
+    {
+      "group": "Frying",
+      "ingredient": "peanut-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 89.46,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "i'm using peanut oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule 2). Chicken 1 lb = 453.6 g + marinade 94 g (30 soy + 30 mirin + 2 MSG + 2 baking soda + 30 potato starch) + counted coating 347.0 g (224.3 g dry mix + 122.7 g water) = 894.6 g; x 10% = 89.5 g.",
+      "t": 407.68
+    },
+    {
+      "group": "General Tso sauce",
+      "ingredient": "soy-sauce",
+      "text": "60 g soy sauce",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "combine 60 g of soy sauce",
+      "t": 343.44
+    },
+    {
+      "group": "General Tso sauce",
+      "ingredient": "sesame-oil",
+      "text": "30 g sesame oil",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of sesame oil",
+      "t": 343.44
+    },
+    {
+      "group": "General Tso sauce",
+      "ingredient": "mirin",
+      "text": "60 g mirin",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 g of mirin",
+      "t": 345.28
+    },
+    {
+      "group": "General Tso sauce",
+      "ingredient": "rice-vinegar",
+      "text": "45 g rice vinegar",
+      "quantity": 45,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "45 g of rice vinegar",
+      "t": 345.28
+    },
+    {
+      "group": "General Tso sauce",
+      "ingredient": "sambal-oelek",
+      "text": "30 g sambal oelek (or sriracha)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of sambbo",
+      "amount_note": "Sambal oelek is the first-named option (card: sambal oelek or sriracha); sriracha is the stand-in (house rule 9).",
+      "t": 347.84
+    },
+    {
+      "group": "General Tso sauce",
+      "ingredient": "ketchup",
+      "text": "20 g ketchup",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of ketchup",
+      "t": 350.08
+    },
+    {
+      "group": "General Tso sauce",
+      "ingredient": "sugar",
+      "text": "70 g sugar",
+      "quantity": 70,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "70 g of sugar",
+      "t": 351.68
+    },
+    {
+      "group": "General Tso sauce",
+      "ingredient": "brown-sugar",
+      "text": "10 g brown sugar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of brown sugar",
+      "t": 351.68
+    },
+    {
+      "group": "General Tso sauce",
+      "ingredient": "cornstarch",
+      "text": "10 g cornstarch",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of cornstarch",
+      "t": 353.919
+    },
+    {
+      "group": "General Tso sauce",
+      "ingredient": "msg",
+      "text": "1 g MSG",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 g of msg",
+      "t": 353.919
+    },
+    {
+      "group": "Stir-fry and finish",
+      "ingredient": "peanut-oil",
+      "text": "A long squeeze of high-smoke-point oil, for the stir-fry",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a long squeezer of high smoke point oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card ('a squeeze of oil'). 1 Tbsp is our estimate; peanut oil, as he uses for frying. Stays in the sauce, so counted.",
+      "t": 526.32
+    },
+    {
+      "group": "Stir-fry and finish",
+      "ingredient": "green-onion",
+      "text": "40-50 g scallions (whites and light greens), thinly sliced",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "thinly slice about 40",
+      "preparation": "thinly sliced; dark greens kept for garnish",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/general-tsos-chicken/",
+      "amount_note": "Video: about 40-50 g of scallions; card: 40 g scallion whites and light greens, which we use.",
+      "t": 362.639
+    },
+    {
+      "group": "Stir-fry and finish",
+      "ingredient": "dried-chili",
+      "text": "5-8 chiles de arbol, cracked and deseeded (optional)",
+      "quantity": 6,
+      "unit": "pepper",
+      "basis": "stated",
+      "evidence": "a handful of cracked deseeded arble chilies",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/general-tsos-chicken/",
+      "amount_note": "Video: 'a handful' (he adds them); card: 5-8 chiles de arbol, optional if spice sensitive. We use 6.",
+      "t": 545.44
+    },
+    {
+      "group": "Stir-fry and finish",
+      "ingredient": "ginger",
+      "text": "20 g ginger, grated",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of ginger",
+      "preparation": "grated to a pulp",
+      "t": 399.6
+    },
+    {
+      "group": "Stir-fry and finish",
+      "ingredient": "garlic",
+      "text": "20 g garlic (about 5 cloves), grated",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of garlic",
+      "preparation": "grated to a pulp",
+      "t": 401.44
+    },
+    {
+      "group": "Stir-fry and finish",
+      "ingredient": "green-onion",
+      "text": "Sliced scallion greens, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "save the green part for the garnish",
+      "in_nutrition": false,
+      "excluded_reason": "garnish with no amount",
+      "t": 364.96
+    }
+  ],
+  "steps": [
+    {
+      "t": 41,
+      "text": "Jaccard each chicken breast about 10 times per side (or pierce 20-30 times per side with a fork). Cut into long strips, then 3/4-inch cubes."
+    },
+    {
+      "t": 87,
+      "text": "Mix the chicken with the soy sauce, mirin, MSG, baking soda and potato starch, and marinate 20 minutes."
+    },
+    {
+      "t": 118,
+      "text": "Whisk the flour, baking powder, garlic powder, salt and potato starch into a dry mix. Weigh 250 g of it into another bowl and stir in 300 g water to make a thin batter."
+    },
+    {
+      "t": 164,
+      "text": "Whisk 200 g of the batter into the remaining dry mix, then rub it with your hands into lots of small craggy pebbles in a powdery base."
+    },
+    {
+      "t": 215,
+      "text": "Working in thirds, gently coat the chicken in the remaining batter, let the excess drip off, and tumble it in the craggy mix by lifting from the bottom. Shower each piece with more crags, squeeze gently and shake off the excess."
+    },
+    {
+      "t": 259,
+      "text": "Refrigerate the breaded chicken on a tray for 20 minutes so the coating sticks."
+    },
+    {
+      "t": 342,
+      "text": "Whisk together the sauce ingredients until the sugar and cornstarch dissolve. Slice the scallion whites (keep the greens for garnish) and grate the ginger and garlic."
+    },
+    {
+      "t": 401,
+      "text": "Heat 1 1/2-2 inches of peanut oil in a Dutch oven (never more than half full) to 325F."
+    },
+    {
+      "t": 429,
+      "text": "Fry the chicken in two batches: don't touch it for the first minute, then nudge it free and fry 6-7 minutes more, 7-8 minutes in total, until deep golden. Drain on a rack."
+    },
+    {
+      "t": 512,
+      "text": "Move the hot oil safely aside. Heat a wok or large nonstick pan over high heat, add a squeeze of oil and stir-fry the scallions for 60 seconds."
+    },
+    {
+      "t": 543,
+      "text": "Add the cracked chiles for about a minute, then the ginger and garlic for 30-60 seconds, stirring constantly."
+    },
+    {
+      "t": 562,
+      "text": "Pour the sauce around the hot edge of the wok and boil until it reduces by 15-20% and leaves a trail."
+    },
+    {
+      "t": 582,
+      "text": "Add the fried chicken and toss in the simmering sauce for a few seconds so some pieces soak up sauce and others stay crisp. Serve garnished with the scallion greens."
+    }
+  ]
+}

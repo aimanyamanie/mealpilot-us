@@ -1,0 +1,290 @@
+{
+  "slug": "jerk-chicken-brian-lagerstrom",
+  "market": "US",
+  "title": "Smoky Grilled Jamaican Jerk Chicken",
+  "summary": "Dry-brined chicken leg quarters slathered in a habanero, thyme, allspice and ginger paste, marinated a day, slow-grilled over wood smoke to 185F and finished with a drizzle of the simmered, blended jerk sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/CfqVPGlgO-M.json"
+  },
+  "cuisine": "Jamaican",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 55,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Chicken Recipe I've Made This Year' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The chicken is Jamaican jerk chicken (leg quarters, smoked on a two-zone gas grill). Written recipe: https://brianlagerstrom.com/recipes/jerk-chicken/ (embeds this video; serves 4; prep 265 min, cook 55 min). Servings are the card's (4). Times: the card's 265 min of prep is mostly the 15-20 min dry brine and the at-least-4-hour marinade (he does 24 hours), which go here instead (house rule 13); prep_minutes is our estimate of hands-on time, 25 min (butchering, picking thyme, blending), and cook is the card's 55 min. Chicken: four skin-on leg quarters; the weight (1,800 g) is from the card, entered as bought, bone-in (house rule 12); the backbone strip he trims off is discarded. Dry brine (30 g salt, 15 g sugar) stays on the chicken and counts in full. Marinade judgment: one batch of paste does three jobs. About half is a thick marinade that stays on the chicken (counts in full, house rule 3); the rest is brushed on during grilling (some is lost to the grates, he says) and simmered with 50 g water into a sauce he drizzles over, with no stated share. We count 50% of that second half (house rule 10), so 75% of each marinade ingredient and 50% of the sauce water; the text keeps the full batch amounts. The card calls the sauce optional; he makes and uses it in the video, so it counts (house rule 11). This may overstate somewhat, since part of the brushed marinade burns off or drips away. Ranges: habanero 50-75 g (card 75 g, used); black pepper 8-10 g (card 8-10 g; we use 9 g). Habanero is a new slug using the red hot chili, raw proxy (as Scotch bonnet does). For less heat he suggests about 30 g jalapeno instead of habaneros; not used. Not counted: the pan spray or olive oil on the grill grates (no amount), the wood chips, and the lime squeeze the card suggests for serving (not in the video).",
+  "ingredients": [
+    {
+      "group": "Chicken and dry brine",
+      "ingredient": "chicken-leg-quarter",
+      "text": "4 large skin-on chicken leg quarters (about 1,800 g), backbone trimmed off, split into thighs and drumsticks",
+      "quantity": 1314,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "four skin on chicken leg quarters",
+      "preparation": "backbone piece removed; split at the joint into 8 pieces",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/jerk-chicken/",
+      "amount_note": "As bought, bone-in. Video: four skin-on leg quarters, no weight; card: 1800 g skin-on chicken leg quarters (4 large). He cuts off and discards the strip of backbone attached to each quarter. As bought: 1800 g = 1800 g. Counted 1314 g after 27% bone, USDA SR28 refuse for NDB 05075 (leg, meat and skin, raw).",
+      "t": 18.56
+    },
+    {
+      "group": "Chicken and dry brine",
+      "ingredient": "kosher-salt",
+      "text": "30 g kosher salt, for the dry brine",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of salt",
+      "amount_note": "Card: kosher salt. Dry brine stays on the chicken (not rinsed), so it counts in full.",
+      "t": 71.119
+    },
+    {
+      "group": "Chicken and dry brine",
+      "ingredient": "sugar",
+      "text": "15 g sugar, for the dry brine",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of sugar",
+      "t": 71.119
+    },
+    {
+      "group": "Chicken and dry brine",
+      "ingredient": "olive-oil",
+      "text": "Pan spray or olive oil for the grill grates",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "pan spray onto the grill or brush on some olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "oil for the grill grates; amount not stated",
+      "t": 454.319
+    },
+    {
+      "group": "Jerk marinade and sauce (75% of the batch counted)",
+      "ingredient": "thyme-fresh",
+      "text": "About 25 g fresh thyme leaves, picked and chopped (from a 1 oz clamshell)",
+      "quantity": 18.75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "should yield me about 25 g. from here, i'll throw the thyme",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch stated (text). About half goes on the chicken as a thick paste marinade and counts in full (house rule 3); the rest is brushed on during grilling and simmered into the jerk sauce he drizzles over, a batch with no stated share, so 50% of it counts (house rule 10). 50% + 50% x 50% = 75% of the batch: 25 x 0.75 = 18.75 g.",
+      "t": 135.04
+    },
+    {
+      "group": "Jerk marinade and sauce (75% of the batch counted)",
+      "ingredient": "garlic",
+      "text": "50 g garlic (about 10 cloves)",
+      "quantity": 37.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 g of garlic",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch stated (text). About half goes on the chicken as a thick paste marinade and counts in full (house rule 3); the rest is brushed on during grilling and simmered into the jerk sauce he drizzles over, a batch with no stated share, so 50% of it counts (house rule 10). 50% + 50% x 50% = 75% of the batch: 50 x 0.75 = 37.5 g.",
+      "t": 138.879
+    },
+    {
+      "group": "Jerk marinade and sauce (75% of the batch counted)",
+      "ingredient": "green-onion",
+      "text": "50 g scallions",
+      "quantity": 37.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 g of scallions",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch stated (text). About half goes on the chicken as a thick paste marinade and counts in full (house rule 3); the rest is brushed on during grilling and simmered into the jerk sauce he drizzles over, a batch with no stated share, so 50% of it counts (house rule 10). 50% + 50% x 50% = 75% of the batch: 50 x 0.75 = 37.5 g.",
+      "t": 138.879
+    },
+    {
+      "group": "Jerk marinade and sauce (75% of the batch counted)",
+      "ingredient": "ginger",
+      "text": "50 g sliced ginger",
+      "quantity": 37.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 g of sliced ginger",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch stated (text). About half goes on the chicken as a thick paste marinade and counts in full (house rule 3); the rest is brushed on during grilling and simmered into the jerk sauce he drizzles over, a batch with no stated share, so 50% of it counts (house rule 10). 50% + 50% x 50% = 75% of the batch: 50 x 0.75 = 37.5 g.",
+      "preparation": "sliced",
+      "t": 141.12
+    },
+    {
+      "group": "Jerk marinade and sauce (75% of the batch counted)",
+      "ingredient": "habanero",
+      "text": "50-75 g habaneros, deseeded (Scotch bonnets in Jamaica)",
+      "quantity": 56.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 to 75 g of deseeded habaneros",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/jerk-chicken/",
+      "amount_note": "Video: 50-75 g; card: 75 g habanero peppers (1-3, deseeded, adjust to taste), which we use as the batch amount. Full batch stated (text). About half goes on the chicken as a thick paste marinade and counts in full (house rule 3); the rest is brushed on during grilling and simmered into the jerk sauce he drizzles over, a batch with no stated share, so 50% of it counts (house rule 10). 50% + 50% x 50% = 75% of the batch: 75 x 0.75 = 56.25 g.",
+      "preparation": "deseeded",
+      "t": 143.599
+    },
+    {
+      "group": "Jerk marinade and sauce (75% of the batch counted)",
+      "ingredient": "olive-oil",
+      "text": "100 g olive oil",
+      "quantity": 75.0,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "100 g of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch stated (text). About half goes on the chicken as a thick paste marinade and counts in full (house rule 3); the rest is brushed on during grilling and simmered into the jerk sauce he drizzles over, a batch with no stated share, so 50% of it counts (house rule 10). 50% + 50% x 50% = 75% of the batch: 100 x 0.75 = 75.0 g.",
+      "t": 172.16
+    },
+    {
+      "group": "Jerk marinade and sauce (75% of the batch counted)",
+      "ingredient": "soy-sauce",
+      "text": "75 g soy sauce",
+      "quantity": 56.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "75 g of soy",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch stated (text). About half goes on the chicken as a thick paste marinade and counts in full (house rule 3); the rest is brushed on during grilling and simmered into the jerk sauce he drizzles over, a batch with no stated share, so 50% of it counts (house rule 10). 50% + 50% x 50% = 75% of the batch: 75 x 0.75 = 56.25 g.",
+      "t": 172.16
+    },
+    {
+      "group": "Jerk marinade and sauce (75% of the batch counted)",
+      "ingredient": "brown-sugar",
+      "text": "50 g brown sugar",
+      "quantity": 37.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 g of brown sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch stated (text). About half goes on the chicken as a thick paste marinade and counts in full (house rule 3); the rest is brushed on during grilling and simmered into the jerk sauce he drizzles over, a batch with no stated share, so 50% of it counts (house rule 10). 50% + 50% x 50% = 75% of the batch: 50 x 0.75 = 37.5 g.",
+      "t": 175.92
+    },
+    {
+      "group": "Jerk marinade and sauce (75% of the batch counted)",
+      "ingredient": "allspice",
+      "text": "20 g ground allspice",
+      "quantity": 15.0,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 g of ground allspice",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch stated (text). About half goes on the chicken as a thick paste marinade and counts in full (house rule 3); the rest is brushed on during grilling and simmered into the jerk sauce he drizzles over, a batch with no stated share, so 50% of it counts (house rule 10). 50% + 50% x 50% = 75% of the batch: 20 x 0.75 = 15.0 g.",
+      "t": 175.92
+    },
+    {
+      "group": "Jerk marinade and sauce (75% of the batch counted)",
+      "ingredient": "cinnamon",
+      "text": "5 g ground cinnamon",
+      "quantity": 3.75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 g of cinnamon",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch stated (text). About half goes on the chicken as a thick paste marinade and counts in full (house rule 3); the rest is brushed on during grilling and simmered into the jerk sauce he drizzles over, a batch with no stated share, so 50% of it counts (house rule 10). 50% + 50% x 50% = 75% of the batch: 5 x 0.75 = 3.75 g.",
+      "t": 178.56
+    },
+    {
+      "group": "Jerk marinade and sauce (75% of the batch counted)",
+      "ingredient": "nutmeg",
+      "text": "5 g ground nutmeg",
+      "quantity": 3.75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 g of ground nutmeg",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch stated (text). About half goes on the chicken as a thick paste marinade and counts in full (house rule 3); the rest is brushed on during grilling and simmered into the jerk sauce he drizzles over, a batch with no stated share, so 50% of it counts (house rule 10). 50% + 50% x 50% = 75% of the batch: 5 x 0.75 = 3.75 g.",
+      "t": 180.959
+    },
+    {
+      "group": "Jerk marinade and sauce (75% of the batch counted)",
+      "ingredient": "black-pepper",
+      "text": "8-10 g ground black pepper (9 g used)",
+      "quantity": 6.75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "8 to 10 g of ground black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch stated (text). About half goes on the chicken as a thick paste marinade and counts in full (house rule 3); the rest is brushed on during grilling and simmered into the jerk sauce he drizzles over, a batch with no stated share, so 50% of it counts (house rule 10). 50% + 50% x 50% = 75% of the batch: 9 x 0.75 = 6.75 g.",
+      "qualifier": "ground",
+      "t": 183.519
+    },
+    {
+      "group": "Jerk marinade and sauce (75% of the batch counted)",
+      "ingredient": "lime-juice",
+      "text": "About 60 g fresh lime juice (2-3 limes)",
+      "quantity": 45.0,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "60 g of fresh lime juice",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch stated (text). About half goes on the chicken as a thick paste marinade and counts in full (house rule 3); the rest is brushed on during grilling and simmered into the jerk sauce he drizzles over, a batch with no stated share, so 50% of it counts (house rule 10). 50% + 50% x 50% = 75% of the batch: 60 x 0.75 = 45.0 g.",
+      "t": 185.92
+    },
+    {
+      "group": "Jerk sauce",
+      "ingredient": "water",
+      "text": "50 g water, simmered with the leftover marinade",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 gram of water",
+      "amount_source": "our_estimate",
+      "amount_note": "50 g stated (whole sauce). The sauce is a batch drizzled over with no stated share, so 50% counts (house rule 10): 25 g.",
+      "t": 524.08
+    }
+  ],
+  "steps": [
+    {
+      "t": 39,
+      "text": "Cut the strip of backbone off each leg quarter with a paring knife, then split each at the joint into thigh and drumstick, for 8 pieces."
+    },
+    {
+      "t": 67,
+      "text": "Mix the salt and sugar, season both sides of the chicken generously, and refrigerate 15-20 minutes."
+    },
+    {
+      "t": 106,
+      "text": "Strip the thyme leaves off the stems and run a knife through them. In a food processor, blend the thyme, garlic, scallions, ginger, habaneros, olive oil, soy sauce, brown sugar, allspice, cinnamon, nutmeg, black pepper and lime juice about 1 minute into a slightly rustic paste."
+    },
+    {
+      "t": 223,
+      "text": "Toss the chicken with about half the paste to coat it thickly, lay it skin side up on a sheet tray, brush any bare spots with more, and refrigerate uncovered about 24 hours. Refrigerate the leftover marinade."
+    },
+    {
+      "t": 366,
+      "text": "Set a gas grill up for two zones: high heat under a smoker box of dry wood chips (pimento, hickory or mesquite) on one side, low heat on the other, about 300F."
+    },
+    {
+      "t": 450,
+      "text": "Oil the grates well and lay the chicken skin side down over the low side. Grill about 10 minutes, flip, brush with marinade, cover and cook 10 minutes more."
+    },
+    {
+      "t": 516,
+      "text": "Meanwhile, simmer the leftover marinade with the water over medium heat about 5 minutes, then blend until smooth and put it in a squeeze bottle."
+    },
+    {
+      "t": 576,
+      "text": "Keep flipping the chicken every so often, moving pieces off hot spots, for at least 10 more minutes, until deep mahogany and the meat reaches at least 185F."
+    },
+    {
+      "t": 625,
+      "text": "Rest the chicken 10 minutes and serve with a long drizzle of the jerk sauce."
+    }
+  ]
+}

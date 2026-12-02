@@ -1,0 +1,251 @@
+{
+  "slug": "potato-gnocchi-brian-lagerstrom",
+  "market": "US",
+  "title": "Potato Gnocchi with Gorgonzola Cream Sauce",
+  "summary": "Light gnocchi from baked, riced russets cut together with egg yolks and flour using a bench scraper, rolled on a gnocchi board, boiled briefly and tossed in a quick gorgonzola and Parmesan cream sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/R21A9WbI8Y4.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 75,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'This 20 Min Gnocchi DESTROYS Store Bought' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/potato-gnocchi/ (serves 4; prep 30 min, cook 1 h 15 min, mostly baking the potatoes). The video also says the pan holds 'all four portions'. Every amount is stated in the video. Potatoes: three large russets (card: about 1,500 g raw) are baked 60-75 minutes at 425F and riced so the skins stay behind; the dough uses 500 g of the riced flesh, which is what we count, entered as baked potato flesh (new slug). Egg yolks: two large, 'about 45 g'. Sauce: 300 g heavy cream in the video; the card says 275 g; the video wins (house rule 16). Gorgonzola is entered with the blue cheese slug (USDA has no gorgonzola record; it is a blue cheese). Parmesan: grated parm, entered as Parmigiano (animal rennet). The sauce is all used (the gnocchi are tossed in it and the rest is spooned over), so it counts in full. Not counted: the flour for dusting the dough and the shaped gnocchi (house rule 15), the salt in the cooking water, the olive oil tossed with the boiled gnocchi (no amount in the video or card), the splash of water to loosen the sauce, and the Parmesan and black pepper on top (garnish, no amount). Shortcut not counted: 150 g instant mashed potato flakes stirred into 350 g simmering water instead of the baked potatoes (an alternative; he rates it lower). A fork can stand in for the gnocchi board; smooth gnocchi (no ridges) also work.",
+  "ingredients": [
+    {
+      "group": "Gnocchi",
+      "ingredient": "potato-baked-flesh",
+      "text": "500 g baked russet potato flesh, riced hot (from 3 large russets, about 1,500 g; skins discarded)",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "back to the 500 g of roasted potatoes that we just mashed",
+      "preparation": "baked, quartered, steamed 2 min, riced flesh-side down",
+      "t": 169.96
+    },
+    {
+      "group": "Gnocchi",
+      "ingredient": "egg-yolk",
+      "text": "2 large egg yolks (about 45 g)",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two large yolks, which is about 45 g worth",
+      "t": 174.12
+    },
+    {
+      "group": "Gnocchi",
+      "ingredient": "kosher-salt",
+      "text": "8 g salt",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 g of salt",
+      "t": 189.08
+    },
+    {
+      "group": "Gnocchi",
+      "ingredient": "flour-all-purpose",
+      "text": "175 g all-purpose flour",
+      "quantity": 175,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "175 g of all-purpose flour",
+      "t": 192.2
+    },
+    {
+      "group": "Gnocchi",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour, for dusting the dough and the shaped gnocchi",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "dust this dough up with a liberal amount of flour",
+      "excluded_reason": "dusting flour",
+      "in_nutrition": false,
+      "t": 341.8
+    },
+    {
+      "group": "Gnocchi",
+      "ingredient": "kosher-salt",
+      "text": "Two strong pinches of salt, for the cooking water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "two strong pinches of salt",
+      "excluded_reason": "salt in pasta-cooking water",
+      "in_nutrition": false,
+      "t": 481.52
+    },
+    {
+      "group": "Gnocchi",
+      "ingredient": "olive-oil",
+      "text": "Olive oil, tossed with the cooked gnocchi",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "hit them with some olive oil",
+      "excluded_reason": "amount not stated",
+      "in_nutrition": false,
+      "t": 499.08
+    },
+    {
+      "group": "Gorgonzola sauce",
+      "ingredient": "heavy-cream",
+      "text": "300 g heavy cream",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of heavy cream",
+      "t": 535.0
+    },
+    {
+      "group": "Gorgonzola sauce",
+      "ingredient": "blue-cheese",
+      "text": "65 g gorgonzola",
+      "quantity": 65,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "65 g of gorgonzola",
+      "t": 560.88
+    },
+    {
+      "group": "Gorgonzola sauce",
+      "ingredient": "parmigiano-reggiano",
+      "text": "20 g Parmesan, finely grated",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of grated parm",
+      "preparation": "finely grated",
+      "t": 563.12
+    },
+    {
+      "group": "Gorgonzola sauce",
+      "ingredient": "kosher-salt",
+      "text": "2 g salt",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of salt",
+      "t": 563.12
+    },
+    {
+      "group": "Gorgonzola sauce",
+      "ingredient": "black-pepper",
+      "text": "2 g black pepper",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of black pepper",
+      "qualifier": "ground",
+      "t": 565.68
+    },
+    {
+      "group": "Gorgonzola sauce",
+      "ingredient": "water",
+      "text": "A splash of water, if the sauce gets too thick",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add a serious splash of water",
+      "excluded_reason": "amount not stated",
+      "in_nutrition": false,
+      "t": 615.72
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "Parmesan, shaved over the top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "take a block of parm and shave it over top",
+      "excluded_reason": "garnish, amount not stated",
+      "in_nutrition": false,
+      "t": 633.0
+    },
+    {
+      "group": "To serve",
+      "ingredient": "black-pepper",
+      "text": "Fresh cracked black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "fresh cracks of black pepper",
+      "excluded_reason": "garnish, amount not stated",
+      "in_nutrition": false,
+      "t": 642.04
+    }
+  ],
+  "steps": [
+    {
+      "t": 24,
+      "text": "Bake three large russet potatoes at 425F for 60-75 minutes, until a tester meets no resistance at all."
+    },
+    {
+      "t": 74,
+      "text": "Cut them in quarters and let them steam off about 2 minutes."
+    },
+    {
+      "t": 96,
+      "text": "While hot, press the quarters flesh side down through a potato ricer into a bowl on a scale, leaving the skins behind, until you have 500 g."
+    },
+    {
+      "t": 174,
+      "text": "Stir in the egg yolks quickly while the potato is warm, then add the salt and flour and cut it in with a bench scraper for about a minute until pebbly."
+    },
+    {
+      "t": 239,
+      "text": "Squeeze the mix together by hand and give it 4-5 gentle half-kneads, just until smooth. Cover and rest 5 minutes."
+    },
+    {
+      "t": 325,
+      "text": "Bring a large pot of water to a boil. Flour the dough well and cut it into four pieces."
+    },
+    {
+      "t": 348,
+      "text": "Roll each piece into a rope about 24 inches long and 1 inch thick, cut it into 6-7 g pieces, and toss them in flour."
+    },
+    {
+      "t": 417,
+      "text": "Roll each piece into a ball, then press and roll it down a floured gnocchi board (or the back of a fork) with your thumb so it curls."
+    },
+    {
+      "t": 479,
+      "text": "Salt the boiling water and cook the gnocchi in three batches, about 90 seconds to 2 minutes each (30-45 seconds after they float). Spread on a tray and toss with olive oil."
+    },
+    {
+      "t": 527,
+      "text": "In a wide, preferably nonstick pan over medium-high, simmer the cream until it barely leaves a trail."
+    },
+    {
+      "t": 560,
+      "text": "Add the gorgonzola, Parmesan, salt and pepper and stir over medium-low until melted and smooth."
+    },
+    {
+      "t": 587,
+      "text": "Add the gnocchi and toss until coated and hot, loosening with water if the sauce gets thick."
+    },
+    {
+      "t": 625,
+      "text": "Spoon into bowls with the remaining sauce, then finish with finely grated Parmesan and black pepper."
+    }
+  ]
+}

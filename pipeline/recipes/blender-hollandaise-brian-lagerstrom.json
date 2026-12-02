@@ -1,0 +1,146 @@
+{
+  "slug": "blender-hollandaise-brian-lagerstrom",
+  "market": "US",
+  "title": "Blender Hollandaise with White Balsamic",
+  "summary": "A fast hollandaise made by streaming hot melted butter into egg yolks in a blender, sharpened with white balsamic, Dijon and Worcestershire, then thinned with water and held warm on the stove.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/kw7s-23JjPE.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 5,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '15 Minute Pan Sauces That Will INSTANTLY Make you a Better Cook' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Sauce 1 of 5 in the video; each sauce has its own file. Written recipe: https://brianlagerstrom.com/recipes/blender-hollandaise/ (serves 6 portions; prep 5 min, cook 5 min). The card's ingredients match the video. Every amount is stated in the video except the first water addition, which he gives as '25 to 30 g'; we use the card's 25 g. He then adds 'maybe 20 g' more water in the saucepan to thin it for eggs Benedict or steak (not on the card); we count it (water has no nutrients anyway). Butter: the video says only 'butter'; the card says unsalted, which we use. Cayenne: 'a tiny little pinch... maybe like a 16th of a teaspoon', entered as 1/16 tsp. White balsamic is a new slug with a dark balsamic proxy (see drafts/new_g4.csv); he says champagne vinegar or white distilled vinegar also work (not counted). Servings follow the card's 6 portions (component, house rule 14). He suggests serving it on eggs Benedict, roasted or grilled vegetables, steak, pork chops or fish; none of those is part of this file.",
+  "ingredients": [
+    {
+      "group": "Hollandaise",
+      "ingredient": "butter-unsalted",
+      "text": "140 g unsalted butter, melted to 175-180°F",
+      "quantity": 140,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "start with 140 g ... of butter, which is just under a stick",
+      "preparation": "melted to 175-180°F",
+      "t": 53.28
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "egg-yolk",
+      "text": "3 large egg yolks",
+      "quantity": 3,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "three ... large egg yolks",
+      "t": 70.159
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "white-balsamic-vinegar",
+      "text": "10 g white balsamic vinegar (or champagne or white distilled vinegar)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 gram of white ... balsamic vinegar",
+      "t": 73.439
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "kosher-salt",
+      "text": "3 g kosher salt",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of salt",
+      "t": 91.2
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "cayenne",
+      "text": "A tiny pinch of cayenne (about 1/16 tsp)",
+      "quantity": "1/16",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a tiny little pinch ... of cayenne pepper ... maybe like a 16th of a teaspoon",
+      "t": 91.2
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "worcestershire-sauce",
+      "text": "5 g Worcestershire sauce",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "five grams of woreser",
+      "t": 97.92
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "dijon-mustard",
+      "text": "5 g Dijon mustard",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "five grams of don mustard",
+      "t": 101.52
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "water",
+      "text": "25-30 g water, blended in to thin",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 to 30 g ... of water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/blender-hollandaise/",
+      "amount_note": "Video: '25 to 30 g'; the card's line gives 25 g water, which we use.",
+      "t": 129.119
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "water",
+      "text": "About 20 g more water, to thin in the saucepan",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "maybe 20 g of water",
+      "t": 198.159
+    }
+  ],
+  "steps": [
+    {
+      "t": 53,
+      "text": "Melt the butter gently in a small saucepan until it reaches about 175-180°F, without letting it sizzle, then set it aside."
+    },
+    {
+      "t": 70,
+      "text": "Put the yolks, white balsamic, salt, cayenne, Worcestershire and Dijon in a blender and blend until combined."
+    },
+    {
+      "t": 107,
+      "text": "Pour the hot butter into a spouted container and stream it into the running blender; it emulsifies within about 10 seconds."
+    },
+    {
+      "t": 129,
+      "text": "Add the first water and run the blender at high speed until the jar feels warm and the sauce reaches about 130°F, which thickens it slightly."
+    },
+    {
+      "t": 185,
+      "text": "For eggs Benedict or steak, move the sauce back into the butter pan, add the second water and hold it over the lowest heat at 130-140°F until serving; hotter risks curdling."
+    }
+  ]
+}

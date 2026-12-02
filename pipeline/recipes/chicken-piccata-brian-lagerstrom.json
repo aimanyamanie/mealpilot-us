@@ -1,0 +1,295 @@
+{
+  "slug": "chicken-piccata-brian-lagerstrom",
+  "market": "US",
+  "title": "Chicken Piccata",
+  "summary": "Thin, dry-brined chicken breast cutlets dredged in flour and pan-fried golden on one side, then covered in a silky lemon, caper and garlic pan sauce made with white wine and chicken stock and mounted with cold butter.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/g6r1gAztDtY.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Restaurant Worthy Chicken Piccata at Home' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/chicken-piccata/ (serves 2, two cutlets each; prep 15 min, cook 20 min). Not in the times: the 10-minute dry brine and the 5-minute rest after dredging. Servings: 2, from the card; the video serves the four cutlets family style without a count. Chicken: two medium-large boneless, skinless breasts, 'about 6 to 7 oz or 140 to 150 g' each; the ounces and grams disagree (6-7 oz is 170-198 g) and the card gives no weight. We use the ounces he says first, at the midpoint: 2 x 6.5 oz = 13 oz (368.5 g); the grams would give about 290 g. Dredge: he says the amount of flour 'doesn't really matter'; the card lists 30 g. We count 25% of 30 g = 7.5 g as dredge that sticks (house rule 3), covering both dredges. Frying oil: about 3 Tbsp of neutral oil, topped up during cooking; afterwards he wipes the pan out (the card says pour off the oil), so not all of it stays with the chicken. We treat it like frying oil: the pan oil is excluded and absorbed oil is counted at 10% of the raw weight of chicken plus counted dredge (rule 2 applied to a shallow fry; a judgment call, the alternative being to count the full 3 Tbsp, about 41 g). The card's frying oil is 'neutral or olive'; we use neutral (canola) as the first-named. Sauce oil: the video says 'a tablespoon or two' plus 'maybe a touch more' with the garlic; the card lists 30 g olive oil for the garlic, which we use (it matches the video's upper end plus a touch). Garlic: 20 g in the video, 25 g on the card; the transcript wins (20 g). Lemon zest: the zest of half a lemon in the sauce (the card says 1/6 lemon; the transcript wins); we estimate 1.5 g for half a lemon's microplaned zest. The extra zest grated over each cutlet at serving is a garnish with no amount; not counted. Salt (house rule 4, our estimates): a two-finger pinch per side on four cutlets, 'between liberal and generous', counted as 3 g kosher salt; a small two-finger pinch to finish the sauce, 0.3 g. Black pepper: a 'generous hit', 0.5 g (our estimate). Wine: dry white (he uses boxed Chardonnay or Pinot Grigio), reduced until nearly dry; counted as cooking alcohol (house rule 17). The splash of water he suggests if the pan grips, and the extra stock or water to thin the sauce, are only mentioned; not counted. Serving suggestions (angel hair, smashed potatoes, crusty bread) are not included.",
+  "ingredients": [
+    {
+      "group": "Cutlets",
+      "ingredient": "chicken-breast-boneless",
+      "text": "2 medium-large boneless, skinless chicken breasts (about 6-7 oz each)",
+      "quantity": 13,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "two medium large ... chicken breasts ... about 6 to 7 oz or 140 to 150 g",
+      "preparation": "halved horizontally into 4 cutlets, pounded to 1/4 inch",
+      "amount_note": "Video: 'about 6 to 7 oz or 140 to 150 g' each; we use 6.5 oz x 2 = 13 oz (see notes).",
+      "t": 20.56
+    },
+    {
+      "group": "Cutlets",
+      "ingredient": "kosher-salt",
+      "text": "Salt, a two-finger pinch per side",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "give it a little dose of salt on ... the back side. let's call it a ... two-finger pinch per side",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video; the card says a pinch. Four cutlets x two sides x a two-finger pinch, 'between liberal and generous': 3 g kosher salt in total is our estimate (house rule 4).",
+      "t": 228.879
+    },
+    {
+      "group": "Cutlets",
+      "ingredient": "black-pepper",
+      "text": "A generous hit of fresh black pepper",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a generous hit of black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 0.5 g for four cutlets is our estimate.",
+      "t": 232.4
+    },
+    {
+      "group": "Cutlets",
+      "ingredient": "flour-all-purpose",
+      "text": "30 g all-purpose flour, for dredging (twice)",
+      "quantity": 7.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "add in some all-purpose flour",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'it doesn't really matter how much'; card: 30 g for the dredge. 30 x 25% = 7.5 g counted as dredge that sticks (house rule 3).",
+      "t": 289.36
+    },
+    {
+      "group": "Cutlets",
+      "ingredient": "canola-oil",
+      "text": "About 3 Tbsp neutral oil, for pan-frying (topped up as needed)",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "probably about 3 ... tablespoon of oil",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 457.28
+    },
+    {
+      "group": "Cutlets",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 37.6,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "probably about 3 ... tablespoon of oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule 2, applied to this shallow fry): chicken 13 oz (368.5 g) + counted dredge 7.5 g = 376.0 g x 10% = 37.6 g. Less than the ~41 g of the stated 3 Tbsp; the rest is wiped out of the pan.",
+      "t": 457.28
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "30 g olive oil (a tablespoon or two, plus a touch more with the garlic)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "tablespoon or two of oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-piccata/",
+      "amount_note": "Video: 'a tablespoon or two of oil', then 'maybe a touch more oil' with the garlic; card sauce line: 30 g olive oil.",
+      "t": 865.04
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "capers",
+      "text": "30 g capers, drained and squeezed dry",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of capers",
+      "preparation": "drained, pressed dry on a paper towel",
+      "t": 866.88
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "20 g garlic, finely minced",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of finely minced garlic",
+      "preparation": "finely minced",
+      "t": 932.48
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "flour-all-purpose",
+      "text": "3 g all-purpose flour",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of allpurpose",
+      "t": 1005.759
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "white-wine",
+      "text": "200 g dry white wine (Chardonnay or Pinot Grigio)",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of dry white wine",
+      "t": 1050.799
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chicken-broth",
+      "text": "100 g chicken stock",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of chicken stock",
+      "t": 1128.559
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "lemon-juice",
+      "text": "About 10 g lemon juice (a soft squeeze of half a lemon)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 10 g of lemon juice",
+      "t": 1201.28
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "butter-unsalted",
+      "text": "75 g cold unsalted butter, cubed",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of butter",
+      "preparation": "cold, cubed",
+      "t": 1207.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "A small two-finger pinch of salt, to finish the sauce",
+      "quantity": 0.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "maybe ... a small two-finger pinch",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a small two-finger pinch'; card: a pinch). 0.3 g is our estimate (house rule 4).",
+      "t": 1316.799
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "parsley",
+      "text": "5 g flat-leaf parsley, very finely chopped",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of very finely minced parsley",
+      "preparation": "very finely chopped",
+      "t": 1343.28
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 1/2 lemon",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "the zest of ... half of a lemon",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: the zest of half a lemon (card: 1/6 lemon). No weight given; 1.5 g of microplaned zest for half a lemon is our estimate.",
+      "t": 1352.799
+    },
+    {
+      "group": "To serve",
+      "ingredient": "lemon-zest",
+      "text": "A little extra lemon zest over each cutlet",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of ... zest for each cutlet",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 1443.6
+    }
+  ],
+  "steps": [
+    {
+      "t": 57,
+      "text": "Slice each chicken breast horizontally into two thin, even pieces (or cut them in half crosswise if that is easier)."
+    },
+    {
+      "t": 124,
+      "text": "One at a time in an open freezer bag, tap the thicker end with a pot until each cutlet is an even 1/4 inch thick."
+    },
+    {
+      "t": 202,
+      "text": "Season both sides with salt and black pepper and let the cutlets dry-brine about 10 minutes."
+    },
+    {
+      "t": 284,
+      "text": "Dredge each cutlet in flour, pressing it on so every part is coated, shake off the excess and let them sit about 5 minutes so the flour hydrates."
+    },
+    {
+      "t": 413,
+      "text": "Heat a 12-inch stainless sauté pan over medium-plus heat for 2-3 minutes, then add about 3 tablespoons of oil and heat until it shimmers."
+    },
+    {
+      "t": 478,
+      "text": "Give each cutlet a quick second dredge, shake off the excess and lay it in the pan. Press each down briefly with a spatula and fry about 3-3 1/2 minutes, rotating the pan and adding oil if the edges stop sizzling, until deep golden."
+    },
+    {
+      "t": 659,
+      "text": "Flip, lower the heat to medium-low and cook 2-3 minutes more until just cooked through (he aims for 150-155°F). Rest the cutlets on a plate."
+    },
+    {
+      "t": 830,
+      "text": "Wipe out the pan, set it over medium-low heat and add a little oil. Pat the capers dry, add them and fry about a minute until they open and start to crisp."
+    },
+    {
+      "t": 930,
+      "text": "Add the garlic and a touch more oil and cook gently 90 seconds to 2 minutes until soft and fragrant, without browning; deglaze with a splash of water if the pan starts to stick."
+    },
+    {
+      "t": 1004,
+      "text": "Whisk in the flour, then raise the heat and add the wine. Reduce, scraping the pan, until nearly dry and the bubbles turn large."
+    },
+    {
+      "t": 1128,
+      "text": "Add the chicken stock and reduce by about half, 60-90 seconds."
+    },
+    {
+      "t": 1191,
+      "text": "Turn the heat to the lowest setting, add the lemon juice and whisk in the cold butter until the sauce is glossy and silky. Thin with a little stock or water if it is too thick."
+    },
+    {
+      "t": 1303,
+      "text": "Taste, add a small pinch of salt, then stir in the parsley and lemon zest."
+    },
+    {
+      "t": 1385,
+      "text": "Rewarm the sauce briefly, spoon plenty over each cutlet and finish with a little fresh lemon zest. Serve right away."
+    }
+  ]
+}

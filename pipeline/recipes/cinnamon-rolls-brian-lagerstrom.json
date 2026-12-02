@@ -1,0 +1,293 @@
+{
+  "slug": "cinnamon-rolls-brian-lagerstrom",
+  "market": "US",
+  "title": "Easy No-Mixer Cinnamon Rolls with Cream Cheese Icing",
+  "summary": "Hand-kneaded Greek-yogurt cinnamon rolls with a creamed brown-sugar cinnamon filling, baked in a jumbo muffin pan for crisp, caramelized edges and finished with a loose cream cheese icing.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/O0u8bFfWsgE.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 50,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easiest Actually Good Cinnamon Rolls (No Mixer!)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/easiest-cinnamon-rolls/ (yield 6 rolls; prep 1 hr 30 min, cook 1 hr). Servings: 6 rolls in a jumbo muffin pan, as stated in the video and on the card. The brownie-pan option (same ingredients, 9 rolls) is described in the steps; per-serving nutrition assumes the 6-roll version. Times: prep_minutes 30 is our estimate of hands-on time (mixing, two 3-minute kneads, filling, rolling and cutting); the card's 90 min prep includes the 15-minute rest and 75-minute rise, which are left out of prep (house rule 13). cook_minutes 50 is the bake he shows (45-50 min at 375F; card range 40-55 min, card cook time 1 hr). Add about 10 min cooling before icing. Milk: the captions say 'add in5 G of milk' (garbled); the card's 115 g is used, and whole milk is assumed (type not stated). Greek yogurt: fat level not stated; slug yogurt-greek (also proposed by other helpers; whole-milk Greek suggested). Salt: 'salt' in the video is kosher salt on the card; the icing's tiny pinch is counted as 0.2 g (house rule 4). Icing water: 'about 10 g of water or cream'; water (first-named, and the card's choice) is counted. All the icing goes on the rolls. Not counted: dusting flour for rolling (house rule 15) and the pan spray (no amount). Bob's Red Mill unbleached all-purpose flour is the sponsor's product; any all-purpose flour works.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "115 g (1 stick) unsalted butter, melted",
+      "quantity": 115,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "115 g or one whole stick of butter",
+      "preparation": "melted",
+      "t": 18.88
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yogurt-greek",
+      "text": "225 g plain Greek yogurt",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 g of plain greek yogurt",
+      "t": 27.8
+    },
+    {
+      "group": "Dough",
+      "ingredient": "milk-whole",
+      "text": "115 g milk",
+      "quantity": 115,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in5 g of milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/easiest-cinnamon-rolls/",
+      "amount_note": "The captions read 'add in5 G of milk' (the number is garbled). The card's dough list gives 115 g milk, which we use. Type of milk not stated; whole milk assumed.",
+      "t": 44.6
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "7 g (1 packet) instant yeast",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 g or one packets worth of instant yeast",
+      "t": 59.32
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "450 g all-purpose flour",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 g of allpurpose flour",
+      "t": 70.28
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "100 g sugar",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of sugar",
+      "t": 72.799
+    },
+    {
+      "group": "Dough",
+      "ingredient": "baking-soda",
+      "text": "2 g baking soda",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of baking soda",
+      "t": 72.799
+    },
+    {
+      "group": "Dough",
+      "ingredient": "kosher-salt",
+      "text": "8 g kosher salt",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 g of salt",
+      "t": 75.52
+    },
+    {
+      "group": "Cinnamon-sugar filling",
+      "ingredient": "butter-unsalted",
+      "text": "115 g (1 stick) unsalted butter, very soft",
+      "quantity": 115,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "115 g of a very soft butter",
+      "preparation": "very soft",
+      "t": 202.2
+    },
+    {
+      "group": "Cinnamon-sugar filling",
+      "ingredient": "brown-sugar",
+      "text": "150 g brown sugar",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of brown sugar",
+      "t": 206.84
+    },
+    {
+      "group": "Cinnamon-sugar filling",
+      "ingredient": "cinnamon",
+      "text": "20 g ground cinnamon",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g g of cinnamon",
+      "t": 206.84
+    },
+    {
+      "group": "Cinnamon-sugar filling",
+      "ingredient": "kosher-salt",
+      "text": "1 g kosher salt",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 g of salt",
+      "t": 210.28
+    },
+    {
+      "group": "Rolling and baking",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour, for the work surface",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly flowered work surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 349.8
+    },
+    {
+      "group": "Rolling and baking",
+      "ingredient": "canola-oil",
+      "text": "Pan spray, for the muffin pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some pan spray",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 534.56
+    },
+    {
+      "group": "Cream cheese icing",
+      "ingredient": "cream-cheese",
+      "text": "25 g cream cheese",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of cream cheese",
+      "t": 623.959
+    },
+    {
+      "group": "Cream cheese icing",
+      "ingredient": "heavy-cream",
+      "text": "75 g heavy cream",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of heavy cream",
+      "t": 626.36
+    },
+    {
+      "group": "Cream cheese icing",
+      "ingredient": "powdered-sugar",
+      "text": "150 g powdered sugar",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of powdered sugar",
+      "t": 633.44
+    },
+    {
+      "group": "Cream cheese icing",
+      "ingredient": "kosher-salt",
+      "text": "A tiny pinch of salt",
+      "quantity": 0.2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a tiny pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a tiny pinch'; card: 1 pinch kosher salt). 0.2 g is our estimate (house rule 4).",
+      "t": 635.76
+    },
+    {
+      "group": "Cream cheese icing",
+      "ingredient": "water",
+      "text": "About 10 g water (or cream), to loosen",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 10 g of water or cream",
+      "amount_note": "Water is the first-named option (house rule 9); card: 10 g water.",
+      "t": 643.959
+    }
+  ],
+  "steps": [
+    {
+      "t": 19,
+      "text": "Gently melt the 115 g butter in a saucepan, take it off the heat and stir in the yogurt and milk. Aim for 85-90F (75-80F if you will use a stand mixer)."
+    },
+    {
+      "t": 57,
+      "text": "Pour the mixture into a bowl and stir in the yeast until it is fully hydrated."
+    },
+    {
+      "t": 70,
+      "text": "Add the flour, sugar, baking soda and salt. Stir with a sturdy spoon, then switch to a wet hand and squeeze until it comes together."
+    },
+    {
+      "t": 97,
+      "text": "Knead in the bowl for about 3 minutes, round it into a ball, cover and rest 15 minutes."
+    },
+    {
+      "t": 131,
+      "text": "Knead another 3 minutes until it passes a tug test, round it again, cover and let it rise 75 minutes until about doubled. (Stand mixer: medium-high for 8-10 minutes instead.)"
+    },
+    {
+      "t": 200,
+      "text": "For the filling, mix the very soft butter with the brown sugar, cinnamon and 1 g salt until it looks like damp sand, then beat it hard with a spoon for about 60 seconds."
+    },
+    {
+      "t": 256,
+      "text": "Heat the oven to 375F. Turn the dough onto a lightly floured surface, press out large bubbles and roll it to a rectangle about 12 x 16-17 inches."
+    },
+    {
+      "t": 397,
+      "text": "Spread the filling edge to edge with light, flat strokes so the dough doesn't tear."
+    },
+    {
+      "t": 425,
+      "text": "Roll it up from the short end in small tuck-and-pull turns to keep the spiral tight, then seal the seam."
+    },
+    {
+      "t": 486,
+      "text": "Trim both ends, cut the log in half, then each half into 3 pieces for 6 rolls."
+    },
+    {
+      "t": 519,
+      "text": "Place the rolls in a sprayed 6-cup jumbo muffin pan and bake at 375F for 40-55 minutes (his took 45-50) until deep golden. Cool on a rack about 10 minutes."
+    },
+    {
+      "t": 583,
+      "text": "Brownie-pan option: roll the log to 18-20 inches, cut 9 pieces, bake in a sprayed 8-9 inch pan covered with foil for 35 minutes, then uncovered 10-15 minutes more."
+    },
+    {
+      "t": 622,
+      "text": "For the icing, whisk the cream cheese into the cream until smooth, then whisk in the powdered sugar and a tiny pinch of salt. Thin with about 10 g water."
+    },
+    {
+      "t": 648,
+      "text": "Drizzle the icing over the warm rolls, or smear it over the tops and sides and into the spirals."
+    }
+  ]
+}

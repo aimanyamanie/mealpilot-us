@@ -1,0 +1,212 @@
+{
+  "slug": "pesto-chicken-salad-sandwich-brian-lagerstrom",
+  "market": "US",
+  "title": "Pesto Chicken Salad Sandwich",
+  "summary": "Chopped rotisserie chicken mashed into a quick pine-nut basil pesto, mayonnaise and lemon, piled on toasted ciabatta with lightly dressed gem lettuce and a mayo-spread top.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/blIoTNj-dN0.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": null,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '30 Minute Meals That Start with a Rotisserie Chicken' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). One of five dishes in the video, each written up as its own recipe. Written recipe: https://www.brianlagerstrom.com/recipes/rotisserie-chicken-meals (one page with all five dishes). Note: on 2026-12-01 a direct request to that address returned 'page not found', but a web fetch of it returned the recipe cards used here and the Wayback Machine lists a 2025-12-10 snapshot; the page may since have been taken down. Rotisserie chicken (ingredient chicken-rotisserie-meat) is entered as cooked, picked meat (white and dark mixed), as the video weighs it: he standardizes one bird at 650 g of picked meat ('standardized at 650 g'; a whole bird gives 600-750 g). Card: 'Pesto Chicken Salad Sandwich (makes 4 servings)', no times. Prep: the video says it 'only took like 10 active minutes of prep'; no cooking beyond toasting the bread, so cook time is left empty. The chicken amount (650 g, a whole bird) comes from the video's standard and the card. The pesto, mayo and lemon amounts are stated in grams in the video and match the card, except the lemon juice: the video says 'a little bit of lemon juice... about half a lemon's worth', the card says 15 g (1 T), which we use. Salt: card says kosher salt. He says to drizzle in a little more olive oil if the pesto won't catch in the processor; that extra is not counted (conditional, no amount). Sandwich parts have no amounts in the video, so they are our estimates for 4 sandwiches: ciabatta (he uses a crusty roll; card: 'toasted ciabatta loaf') 4 rolls of about 85 g = 340 g; lettuce 3-4 gem or romaine leaves per sandwich (card) = about 14 leaves, about 110 g; the leaves are dressed with a pinch of salt (about 0.25 g per sandwich, 1 g total), a 'long squiggle' of olive oil (about 1 tsp per sandwich, 4 tsp) and a little lemon juice (about 1/2 tsp per sandwich, 2 tsp); extra mayo spread on the top bread, 'a big dollop' (about 1 Tbsp per sandwich, 4 Tbsp; card: '+ extra for bread'). Ciabatta is a new slug (USDA has no ciabatta; proxy named in drafts/new_g7.csv). Parmesan is Parmigiano (animal rennet). Mayo: he prefers Duke's. He suggests kettle chips and a soda on the side; not included.",
+  "ingredients": [
+    {
+      "group": "Pesto chicken salad",
+      "ingredient": "chicken-rotisserie-meat",
+      "text": "650 g rotisserie chicken meat (one bird), chopped",
+      "quantity": 650,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "another whole picked rotisserie chicken",
+      "preparation": "breast diced, thighs chopped, then all chopped together",
+      "amount_note": "650 g: in the intro he standardizes every recipe at 650 g of picked meat per bird; card: 650 g chopped rotisserie chicken.",
+      "t": 281.6
+    },
+    {
+      "group": "Pesto chicken salad",
+      "ingredient": "pine-nuts",
+      "text": "40 g untoasted pine nuts",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 g of untoasted pine nuts",
+      "t": 300.24
+    },
+    {
+      "group": "Pesto chicken salad",
+      "ingredient": "parmigiano-reggiano",
+      "text": "40 g grated Parmesan",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 g of grated parmesan cheese",
+      "t": 300.24
+    },
+    {
+      "group": "Pesto chicken salad",
+      "ingredient": "olive-oil",
+      "text": "40 g olive oil",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 g of olive oil",
+      "t": 303.12
+    },
+    {
+      "group": "Pesto chicken salad",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of salt",
+      "t": 305.68
+    },
+    {
+      "group": "Pesto chicken salad",
+      "ingredient": "basil-fresh",
+      "text": "40 g fresh basil leaves",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 g of fresh basil leaves",
+      "t": 305.68
+    },
+    {
+      "group": "Pesto chicken salad",
+      "ingredient": "mayonnaise",
+      "text": "160 g mayonnaise (Duke's preferred)",
+      "quantity": 160,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 160 g of nice mayo",
+      "t": 328.8
+    },
+    {
+      "group": "Pesto chicken salad",
+      "ingredient": "lemon-juice",
+      "text": "15 g lemon juice (about half a lemon)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about half a lemon's worth",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/rotisserie-chicken-meals",
+      "amount_note": "Video: 'a little bit of lemon juice... about half a lemon's worth'; card pesto chicken salad line: 15 g (1 T) lemon juice.",
+      "t": 342.56
+    },
+    {
+      "group": "Sandwiches",
+      "ingredient": "ciabatta",
+      "text": "4 crusty ciabatta rolls, toasted until crisp",
+      "quantity": 340,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "crusty chabatada roll",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video; card: 'toasted ciabatta loaf'. Our estimate: 4 sandwiches (card: 4 servings) x one roll of about 85 g = 340 g.",
+      "t": 374.0
+    },
+    {
+      "group": "Sandwiches",
+      "ingredient": "lettuce-romaine",
+      "text": "3-4 gem or romaine leaves per sandwich, ribs crushed",
+      "quantity": 110,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "three to four leaves of gem or romaine lettuce",
+      "amount_source": "our_estimate",
+      "amount_note": "3-4 leaves per sandwich (video and card) x 4 sandwiches = about 14 leaves; at about 8 g per gem leaf, 110 g is our estimate.",
+      "t": 379.52
+    },
+    {
+      "group": "Sandwiches",
+      "ingredient": "kosher-salt",
+      "text": "A pinch of salt, for the lettuce",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "adding in a pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a pinch'); about 0.25 g per sandwich x 4 = 1 g, our estimate (house rule 4).",
+      "t": 391.44
+    },
+    {
+      "group": "Sandwiches",
+      "ingredient": "olive-oil",
+      "text": "A drizzle of olive oil, for the lettuce",
+      "quantity": 4,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a long squiggle of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a long squiggle'); about 1 tsp per sandwich x 4 = 4 tsp, our estimate.",
+      "t": 393.039
+    },
+    {
+      "group": "Sandwiches",
+      "ingredient": "lemon-juice",
+      "text": "A little lemon juice, for the lettuce",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "then a little bit of lemon juice",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little bit'); about 1/2 tsp per sandwich x 4 = 2 tsp, our estimate.",
+      "t": 395.039
+    },
+    {
+      "group": "Sandwiches",
+      "ingredient": "mayonnaise",
+      "text": "A big dollop of mayonnaise per sandwich, spread on the top bread",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "more duke's mayo",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a big dollop'; card: '+ extra for bread'); about 1 Tbsp per sandwich x 4 = 4 Tbsp, our estimate.",
+      "t": 411.039
+    }
+  ],
+  "steps": [
+    {
+      "t": 281,
+      "text": "Pick the meat from a rotisserie chicken. Dice the breast, chop the thigh meat, then run the knife through everything once or twice more."
+    },
+    {
+      "t": 296,
+      "text": "Pesto: in a food chopper or small processor, blitz the pine nuts, Parmesan, olive oil, salt and basil into a rustic paste. If it won't catch on the blades, loosen it with a little more oil."
+    },
+    {
+      "t": 325,
+      "text": "Add the pesto, mayonnaise and lemon juice to the chicken and stir hard, mashing the chicken (a potato or meat masher helps) until the salad looks almost whipped, with a few small chunks left."
+    },
+    {
+      "t": 374,
+      "text": "Toast the ciabatta until crisp. Crush the rib of each lettuce leaf so it lies flat, and dress the leaves with a pinch of salt, a drizzle of olive oil and a squeeze of lemon."
+    },
+    {
+      "t": 403,
+      "text": "Lay a couple of leaves on the bottom bread, add two or three big dollops of chicken salad, spread mayo on the top bread and close the sandwich."
+    }
+  ]
+}

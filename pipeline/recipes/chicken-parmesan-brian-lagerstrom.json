@@ -1,0 +1,335 @@
+{
+  "slug": "chicken-parmesan-brian-lagerstrom",
+  "market": "US",
+  "title": "Crispy Chicken Thigh Parmesan with Thick Calabrian Marinara",
+  "summary": "Pounded boneless chicken thighs in a panko-Parmesan crust, chilled so the breading sticks, shallow-fried in olive oil, then topped with a thick, jammy Calabrian chili marinara, provolone, fresh mozzarella and Parmesan and broiled until well browned.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/R7xAJkoQL5k.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 30,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Restaurant Secrets for Perfect Chicken Parmesan' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/chicken-parm/ (serves 2; prep 50 min, cook 10 min). Times: the card's 50 min of prep includes the 10-minute rest after salting and the 30-minute chill after breading (house rule 13: rests go here, not in prep), leaving about 10 minutes hands-on; cooking is about 30 minutes, our estimate: the marinara (3-4 min garlic, 1 min paste, 15 min simmer, made during the chill) plus about 4 minutes frying and 3-4 minutes broiling (the card's 10). Chicken: two 6 oz thighs (boneless, skinless per the card's 340 g), pounded to about 7 x 3 x 1/2 inch. Salt for the thighs ('a generous pinch' on both sides) has no amount; we count 2 g kosher salt for both (our estimate, house rule 4). Breading (house rule 3): flour 'about one cup' (card 125 g) counted at 25% = 1/4 cup; two eggs counted at 50% = 1 large egg (card: large); the panko-Parmesan crumb mix (75 g panko, 75 g Parmesan, 2 g pepper, 2 g salt) is a dry dredge, counted at 25%. He packs the crumbs on hard, so 25% may understate the crust. Frying: 1 cup (200 g, about 3/4 inch) of olive oil in a large sauté pan at 350-375°F. The oil does not stay with the food, so it is treated as frying oil: excluded, with absorbed oil at 10% of the raw fried weight (house rule 2): 461.9 g x 10% = 46.2 g. Marinara (house rule 10): every amount is stated in the video ('a long squeeze, about 3 seconds' of olive oil = the card's ~15 g; one 28 oz can of crushed tomatoes = card 800 g). He says it is enough for six chicken parms, and he makes two, so 1/3 of the batch is counted (he spreads 'maybe about 1/4 cup' on each cutlet, which by volume would be an even smaller share of the reduced sauce; we follow his stated 'six parms'). Text keeps the full batch. Calabrian chilies are chopped, oil-packed (the record includes the oil); his substitute is 2-3 g dried chili flakes (not counted). Marinara salt: 10 g, 'salt' on the card (table salt record; weight is the same). Cheese: 1 slice provolone and 3 small slices fresh mozzarella per cutlet (the lead may need a slice weight for fresh mozzarella; USDA whole-milk mozzarella is the fresh-mozzarella stand-in, as in batch 1). Parmesan on top is 'a very generous handful'; the card gives 30 g, which we use. Pecorino is not used. Parmesan is Parmigiano-style (animal rennet). The 30-minute chill and broiling until well browned are the key steps; without a broiler, bake at the oven's highest setting.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "2 boneless, skinless chicken thighs, 6 oz each, pounded thin",
+      "quantity": 12,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "two 6 o chicken thighs",
+      "preparation": "pounded to about 7 x 3 x 1/2 inch",
+      "amount_note": "Two 6 oz thighs = 12 oz (card: 340 g boneless skinless).",
+      "t": 18.039
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "kosher-salt",
+      "text": "A generous pinch of salt on each side of the thighs",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a generous pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or card ('kosher salt'); our estimate 2 g for both thighs (house rule 4).",
+      "t": 29.32
+    },
+    {
+      "group": "Breading (dredge counted at 25%, egg wash at 50%)",
+      "ingredient": "flour-all-purpose",
+      "text": "About 1 cup (125 g) all-purpose flour, for dredging",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "about one cups worth of plain all-purpose flour",
+      "amount_source": "our_estimate",
+      "amount_note": "About 1 cup stated (card 125 g); 25% counted as dry dredge that sticks (house rule 3): 1/4 cup (about 31 g).",
+      "t": 75.4
+    },
+    {
+      "group": "Breading (dredge counted at 25%, egg wash at 50%)",
+      "ingredient": "egg",
+      "text": "2 large eggs, beaten",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "scramble up two eggs",
+      "amount_source": "our_estimate",
+      "amount_note": "2 eggs stated (large per the card); egg wash counted at 50% (house rule 3): 1 large egg.",
+      "t": 81.36
+    },
+    {
+      "group": "Breading (dredge counted at 25%, egg wash at 50%)",
+      "ingredient": "panko",
+      "text": "75 g panko breadcrumbs",
+      "quantity": 18.75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "75 g of pinko bread breadcrumbs",
+      "amount_source": "our_estimate",
+      "amount_note": "75 g stated; 25% counted as dry dredge that sticks (house rule 3): 18.75 g.",
+      "t": 88.28
+    },
+    {
+      "group": "Breading (dredge counted at 25%, egg wash at 50%)",
+      "ingredient": "parmigiano-reggiano",
+      "text": "75 g grated Parmesan, for the breading",
+      "quantity": 18.75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "75 g of grated parmesan",
+      "amount_source": "our_estimate",
+      "amount_note": "75 g stated; 25% counted as dry dredge that sticks (house rule 3): 18.75 g.",
+      "t": 88.28
+    },
+    {
+      "group": "Breading (dredge counted at 25%, egg wash at 50%)",
+      "ingredient": "black-pepper",
+      "text": "2 g black pepper, for the breading",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 g of black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated; 25% counted as dry dredge that sticks (house rule 3): 0.5 g.",
+      "t": 91.119
+    },
+    {
+      "group": "Breading (dredge counted at 25%, egg wash at 50%)",
+      "ingredient": "kosher-salt",
+      "text": "2 g kosher salt, for the breading",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "and 2 g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated (card: kosher salt); 25% counted as dry dredge that sticks (house rule 3): 0.5 g.",
+      "t": 93.84
+    },
+    {
+      "group": "Frying",
+      "ingredient": "olive-oil",
+      "text": "1 cup (200 g) olive oil, for shallow-frying (about 3/4 inch deep)",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add a lot of olive oil i'm talking about one cups worth or 200 g",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 423.4
+    },
+    {
+      "group": "Frying",
+      "ingredient": "olive-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 46.2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "add a lot of olive oil i'm talking about one cups worth or 200 g",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule 2). Chicken 12 oz = 340.2 g + salt 2 g + counted coating: flour 31.25 g (1/4 cup at 125 g/cup) + egg 50 g + panko 18.75 g + Parmesan 18.75 g + pepper 0.5 g + salt 0.5 g = 461.9 g; x 10% = 46.2 g.",
+      "t": 423.4
+    },
+    {
+      "group": "Marinara (1/3 of the batch used)",
+      "ingredient": "olive-oil",
+      "text": "About 15 g olive oil (a 3-second pour)",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a long squeezer of olive oil about 3 seconds",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-parm/",
+      "amount_note": "Video: 'about 3 seconds' of olive oil, no weight; the card's method says ~15 g. He says the sauce is enough for six chicken parms and makes two, so 1/3 of the batch is counted (house rule 10, stated share). 15 / 3 = 5 g.",
+      "t": 185.68
+    },
+    {
+      "group": "Marinara (1/3 of the batch used)",
+      "ingredient": "garlic",
+      "text": "30 g minced garlic (about 6 cloves)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "30 g of minced garlic",
+      "amount_source": "our_estimate",
+      "amount_note": "30 g stated (full batch). He says the sauce is enough for six chicken parms and makes two, so 1/3 of the batch is counted (house rule 10, stated share). 30 / 3 = 10 g.",
+      "t": 189.76
+    },
+    {
+      "group": "Marinara (1/3 of the batch used)",
+      "ingredient": "calabrian-chili",
+      "text": "25 g chopped Calabrian chilies (or 2-3 g dried chili flakes)",
+      "quantity": "8 1/3",
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 g of chopped calabrian chilies",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (full batch). He says the sauce is enough for six chicken parms and makes two, so 1/3 of the batch is counted (house rule 10, stated share). 25 / 3 = 8 1/3 g. The dried-flake substitute is not counted (house rule 9).",
+      "t": 191.56
+    },
+    {
+      "group": "Marinara (1/3 of the batch used)",
+      "ingredient": "tomato-paste",
+      "text": "75 g tomato paste",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "75 g dup of tomato paste",
+      "amount_source": "our_estimate",
+      "amount_note": "75 g stated (full batch). He says the sauce is enough for six chicken parms and makes two, so 1/3 of the batch is counted (house rule 10, stated share). 75 / 3 = 25 g.",
+      "t": 210.12
+    },
+    {
+      "group": "Marinara (1/3 of the batch used)",
+      "ingredient": "tomatoes-crushed",
+      "text": "One 28 oz can crushed tomatoes, briefly blended",
+      "quantity": "9 1/3",
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "one 28 o can of nice tasting crushed tomatoes",
+      "amount_source": "our_estimate",
+      "preparation": "blitzed 30 seconds with an immersion blender",
+      "amount_note": "One 28 oz can stated (full batch; card 800 g). He says the sauce is enough for six chicken parms and makes two, so 1/3 of the batch is counted (house rule 10, stated share). 28 / 3 = 9 1/3 oz.",
+      "t": 230.4
+    },
+    {
+      "group": "Marinara (1/3 of the batch used)",
+      "ingredient": "sugar",
+      "text": "20 g sugar",
+      "quantity": "6 2/3",
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 g of sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g stated (full batch). He says the sauce is enough for six chicken parms and makes two, so 1/3 of the batch is counted (house rule 10, stated share). 20 / 3 = 6 2/3 g.",
+      "t": 253.319
+    },
+    {
+      "group": "Marinara (1/3 of the batch used)",
+      "ingredient": "salt",
+      "text": "10 g salt",
+      "quantity": "3 1/3",
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (full batch). He says the sauce is enough for six chicken parms and makes two, so 1/3 of the batch is counted (house rule 10, stated share). 10 / 3 = 3 1/3 g.",
+      "t": 253.319
+    },
+    {
+      "group": "Marinara (1/3 of the batch used)",
+      "ingredient": "basil-fresh",
+      "text": "10 g fresh basil, cut in chiffonade",
+      "quantity": "3 1/3",
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 g of chopped fresh basil",
+      "amount_source": "our_estimate",
+      "preparation": "chiffonade, then cut once crosswise",
+      "amount_note": "10 g stated (full batch). He says the sauce is enough for six chicken parms and makes two, so 1/3 of the batch is counted (house rule 10, stated share). 10 / 3 = 3 1/3 g.",
+      "t": 352.4
+    },
+    {
+      "group": "Topping",
+      "ingredient": "provolone",
+      "text": "2 slices provolone (1 per cutlet)",
+      "quantity": 2,
+      "unit": "slice",
+      "basis": "stated",
+      "evidence": "one slice of provolone cheese on top of each",
+      "t": 501.8
+    },
+    {
+      "group": "Topping",
+      "ingredient": "mozzarella-whole-milk",
+      "text": "6 small slices fresh mozzarella (3 per cutlet)",
+      "quantity": 6,
+      "unit": "slice",
+      "basis": "stated",
+      "evidence": "three little slices of fresh mozzarella",
+      "amount_note": "Three per cutlet, two cutlets (card: 6 slices fresh mozzarella). No weight given.",
+      "t": 510.199
+    },
+    {
+      "group": "Topping",
+      "ingredient": "parmigiano-reggiano",
+      "text": "A very generous handful (30 g) grated Parmesan",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a very generous handful of grated parmesan",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chicken-parm/",
+      "amount_note": "Video: 'a very generous handful' over both cutlets; card: 30 g grated Parmesan for topping.",
+      "t": 517.76
+    }
+  ],
+  "steps": [
+    {
+      "t": 25,
+      "text": "Salt both sides of the chicken thighs well and let them sit for 10 minutes."
+    },
+    {
+      "t": 44,
+      "text": "Pound each thigh inside a freezer bag with a heavy saucepan, using many light hits, to about 7 by 3 inches and 1/2 inch thick."
+    },
+    {
+      "t": 75,
+      "text": "Set out three trays: about a cup of flour; two well-beaten eggs; and the panko mixed with the grated Parmesan, pepper and salt."
+    },
+    {
+      "t": 99,
+      "text": "Press each cutlet into the flour on both sides and shake off the excess, coat it fully in egg (spoon egg over any dry spots) and let it drain, then pack the crumb mixture on both sides until no chicken shows."
+    },
+    {
+      "t": 160,
+      "text": "Set the breaded cutlets on a wire rack and refrigerate for 30 minutes so the breading bonds to the meat."
+    },
+    {
+      "t": 181,
+      "text": "Marinara: heat a 3-4 quart saucier over medium heat, add a short pour of olive oil, the garlic and chopped Calabrian chilies, and sweat 3-4 minutes until the garlic softens."
+    },
+    {
+      "t": 210,
+      "text": "Stir in the tomato paste and fry about a minute until rusty, then add the crushed tomatoes (blitzed briefly so the sauce is smooth), sugar and salt. Bring to a simmer, then cook on low for about 15 minutes until thick enough to leave a trail."
+    },
+    {
+      "t": 350,
+      "text": "Cut the basil into a chiffonade, give it one cut crosswise, and stir it in off the heat. The batch covers about six cutlets; freeze the rest."
+    },
+    {
+      "t": 420,
+      "text": "Heat about 1 cup of olive oil (3/4 inch) in a large sauté pan to 350-375°F. Lay in the cutlets away from you; they should sizzle at once."
+    },
+    {
+      "t": 461,
+      "text": "Fry about 2 minutes, until golden, then flip and fry about 2 minutes more until cooked through. Drain on a wire rack."
+    },
+    {
+      "t": 491,
+      "text": "Spread about 1/4 cup of the thick marinara on each cutlet, then add a slice of provolone, three small slices of fresh mozzarella and a big handful of grated Parmesan."
+    },
+    {
+      "t": 529,
+      "text": "Broil on high for 3-4 minutes, watching closely, until the cheese is bubbling and well browned (or bake at the oven's highest setting)."
+    }
+  ]
+}

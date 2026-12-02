@@ -1,0 +1,261 @@
+{
+  "slug": "fusilli-alla-vodka-brian-lagerstrom",
+  "market": "US",
+  "title": "Spicy Fusilli alla Vodka",
+  "summary": "Fusilli in a creamy, gently spicy vodka sauce built on shallot, garlic and Calabrian chilies, a whole can of fried tomato paste, vodka and heavy cream, finished with butter and Parmesan.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/U4NZllj854o.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Restaurant Quality Pasta Sauces in 15 Minutes' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). This file is the first of the five pasta dishes in the video (vodka sauce with fusilli); amatriciana, Alfredo e pepe, pesto and mushroom Marsala ravioli are separate files from the same transcript. Each sauce is sized for 1 lb of pasta. Written recipe: https://brianlagerstrom.com/recipes/pasta-vodka/ (serves 4; prep 10 min, cook 20 min); its amounts match the video. Ranges in the video and on the card: Calabrian chilies 30-40 g (35 g used), chili flakes 2-3 g (2.5 g), Parmesan 50-75 g (62.5 g). Olive oil: 'a long squiggle ... or about 40 g', then 'a little bit more oil' with the chilies (card: a little more oil if needed); 2 tsp is our estimate for the second addition. Salt: 'a strong pinch' with the shallots (1 g) and 'a small pinch' to finish (0.5 g), our estimates (house rule 4). The pasta water is 'salted generously' with no amount; that salt is not counted (house rule 4), nor is the reserved cup of pasta water used to loosen the sauce. Vodka (100 g) is cooking alcohol, simmered off, and counted (house rule 17); he says water can replace it. Butter is unsalted per the card. Calabrian chilies use the calabrian-chili slug (chilies in oil); his sub is an extra pinch or two of chili flake. Not counted: the 'generous hit' of grated Parmesan and the cracked black pepper used as garnish (no amounts).",
+  "ingredients": [
+    {
+      "group": "Vodka sauce",
+      "ingredient": "olive-oil",
+      "text": "40 g olive oil (a long squiggle)",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a long squiggle of olive oil ... or about 40 grams worth",
+      "t": 33.04
+    },
+    {
+      "group": "Vodka sauce",
+      "ingredient": "shallot",
+      "text": "75 g shallots, very finely diced",
+      "quantity": 75,
+      "unit": "g",
+      "preparation": "minced (brunoise)",
+      "basis": "stated",
+      "evidence": "75 g of minced shallots",
+      "t": 35.04
+    },
+    {
+      "group": "Vodka sauce",
+      "ingredient": "garlic",
+      "text": "20 g garlic, minced",
+      "quantity": 20,
+      "unit": "g",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "20 g of minced garlic",
+      "t": 37.6
+    },
+    {
+      "group": "Vodka sauce",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a strong pinch'); 1 g is our estimate (house rule 4).",
+      "t": 39.68
+    },
+    {
+      "group": "Vodka sauce",
+      "ingredient": "calabrian-chili",
+      "text": "30-40 g Calabrian chilies, chopped",
+      "quantity": 35,
+      "unit": "g",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "30 to 40 grams of chopped calabrian chilies",
+      "t": 58.96
+    },
+    {
+      "group": "Vodka sauce",
+      "ingredient": "chili-flakes",
+      "text": "2-3 g chili flakes",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 to three grams of chili flakes",
+      "t": 60.96
+    },
+    {
+      "group": "Vodka sauce",
+      "ingredient": "olive-oil",
+      "text": "A little more olive oil, with the chilies",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a little bit more oil to keep things sizzling",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a little bit more'); card: 'a little more oil if needed'. 2 tsp is our estimate.",
+      "t": 63.12
+    },
+    {
+      "group": "Vodka sauce",
+      "ingredient": "tomato-paste",
+      "text": "170 g tomato paste (1 small can)",
+      "quantity": 170,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one whole can of tomato paste, which is about 170 gram",
+      "t": 79.6
+    },
+    {
+      "group": "Vodka sauce",
+      "ingredient": "vodka",
+      "text": "100 g vodka",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "vodka. 100 g worth",
+      "t": 99.68
+    },
+    {
+      "group": "Vodka sauce",
+      "ingredient": "heavy-cream",
+      "text": "350 g heavy cream",
+      "quantity": 350,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "350 g of heavy cream",
+      "t": 125.2
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "1 lb dried fusilli",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one lb of fusili",
+      "t": 140.08
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "water",
+      "text": "About 1 cup reserved pasta water, to loosen",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a cup's worth of pasta water",
+      "in_nutrition": false,
+      "excluded_reason": "salted pasta-cooking water, used only as needed",
+      "t": 157.519
+    },
+    {
+      "group": "To finish",
+      "ingredient": "butter-unsalted",
+      "text": "75 g unsalted butter",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of butter",
+      "t": 188.08
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parmigiano-reggiano",
+      "text": "50-75 g grated Parmesan",
+      "quantity": 62.5,
+      "unit": "g",
+      "preparation": "grated",
+      "basis": "stated",
+      "evidence": "50 to 75 g of grated parmesan",
+      "t": 188.08
+    },
+    {
+      "group": "To finish",
+      "ingredient": "kosher-salt",
+      "text": "A small pinch of salt, to finish",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a small pinch of ... salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a small pinch'); 0.5 g is our estimate (house rule 4).",
+      "t": 211.68
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parmigiano-reggiano",
+      "text": "More grated Parmesan, for serving",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a generous hit of grated Parmesan cheese",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 223.68
+    },
+    {
+      "group": "To finish",
+      "ingredient": "black-pepper",
+      "text": "Freshly cracked black pepper, for serving",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "fresh cracked black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 227.84
+    }
+  ],
+  "steps": [
+    {
+      "t": 23,
+      "text": "Put a big pot of water on to boil for the pasta. Heat a heavy pot of at least 4 quarts over medium heat."
+    },
+    {
+      "t": 33,
+      "text": "Add the olive oil, shallots, garlic and a strong pinch of salt and sweat about 5 minutes until translucent and soft."
+    },
+    {
+      "t": 58,
+      "text": "Add the Calabrian chilies, chili flakes and a little more oil and cook about 2 minutes, until the oil smells of chili."
+    },
+    {
+      "t": 79,
+      "text": "Stir in the tomato paste and fry about 2 minutes, until it turns slightly rusty and glazes the pot."
+    },
+    {
+      "t": 98,
+      "text": "Deglaze with the vodka and let it bubble about 30 seconds into a thick paste."
+    },
+    {
+      "t": 125,
+      "text": "Stir in the cream and keep it at a lazy simmer over low heat for about 5 minutes, until it coats a spoon."
+    },
+    {
+      "t": 140,
+      "text": "Meanwhile boil the fusilli in well-salted water until just past al dente, about 9 minutes, scooping out a cup of pasta water a minute before it is done."
+    },
+    {
+      "t": 184,
+      "text": "Drain the pasta into the sauce, add the butter and Parmesan, and stir off the heat until melted, smooth and clinging."
+    },
+    {
+      "t": 204,
+      "text": "Taste, add a small pinch of salt if needed, and loosen with a splash of pasta water."
+    },
+    {
+      "t": 219,
+      "text": "Serve in low bowls topped with more grated Parmesan and cracked black pepper."
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "slug": "15-minute-shakshuka-brian-lagerstrom",
+  "market": "US",
+  "title": "15-Minute Single-Serving Shakshuka",
+  "summary": "A fast one-person shakshuka: jarred roasted red peppers, tomato sauce and store-bought salsa cooked down with warm spices into a thick sauce, then two eggs baked or simmered in it and finished with feta.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/IfLBNKsOGtw.json"
+  },
+  "cuisine": "Middle Eastern",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 1,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Effortless 15 Minute Breakfasts' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Breakfast 3 of 5 in the video (one file per breakfast). Written recipe: https://brianlagerstrom.com/recipes/15-minute-shakshuka/ (1 serving; prep 5 min, cook 10 min). The video says it is designed for a single portion in an 8-inch pan (card: 6-inch). Every sauce amount is stated in grams in the video and matches the card, except salt: video 'maybe 2 to three g', card 2 g kosher salt, which we use. Tomato puree is his named alternative to the tomato sauce (not counted separately). Olive oil for the peppers: 'a pretty generous ziggy', no amount on the card; 1 Tbsp is our estimate. Eggs: the video shows two wells and eggs dropped in one at a time without a count; the card gives 2 eggs. Salt on the eggs ('just a little bit'): 0.25 g, our estimate (house rule 4). Not counted (no amount, garnish): the feta ('a generous hit'; optional on the card), the finishing drizzle of olive oil, and the optional fresh herbs (card: parsley and cilantro) or his zero-effort substitutes, dried oregano or za'atar. The piece of toasted sourdough he serves it with is not counted (served alongside, no amount; french-bread slug, as USDA's French/Vienna bread record includes sourdough). Cooking: either 2 minutes on medium then about 3 minutes covered with foil on low, or about 5 minutes in a 400°F oven (his preference).",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "A generous drizzle of olive oil, for the peppers",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "pretty generous ziggy of oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a pretty generous ziggy') or on the card ('olive oil'). 1 Tbsp is our estimate.",
+      "t": 650.0
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "roasted-red-peppers-jarred",
+      "text": "75 g jarred roasted red peppers, small dice",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of roasted red bell peppers",
+      "preparation": "small dice",
+      "t": 651.92
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomato-sauce",
+      "text": "200 g tomato sauce (or tomato puree)",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of tomato sauce",
+      "t": 676.48
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "salsa",
+      "text": "75 g chunky store-bought salsa, medium heat",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of chunky standard issue salsa",
+      "t": 680.64
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "2 g kosher salt (a little pinch)",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "Maybe 2 to three g worth",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/15-minute-shakshuka/",
+      "amount_note": "Video: 'maybe 2 to 3 g'; card: 2 g kosher salt, which we use.",
+      "t": 689.68
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sugar",
+      "text": "5 g sugar",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "five grams of sugar",
+      "t": 691.76
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "paprika",
+      "text": "2 g paprika",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two grams of paprika",
+      "t": 695.279
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "cumin",
+      "text": "2 g ground cumin",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two grams of ground cumin",
+      "t": 697.2
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "coriander",
+      "text": "1 g ground coriander",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one gram of coriander",
+      "t": 697.2
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic-powder",
+      "text": "2 g garlic powder",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two grams of garlic powder",
+      "t": 699.76
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "black-pepper",
+      "text": "About 1 g ground black pepper (a strong pinch)",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "strong pinch of black pepper or about a gram's worth",
+      "t": 701.68
+    },
+    {
+      "group": "Eggs",
+      "ingredient": "egg",
+      "text": "2 eggs",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "a couple of 2-in wide wells ... drop in my eggs one at a time",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/15-minute-shakshuka/",
+      "amount_note": "The video shows two wells but does not say a count; card: 2 eggs.",
+      "t": 761.279
+    },
+    {
+      "group": "Eggs",
+      "ingredient": "kosher-salt",
+      "text": "A little salt, for the eggs",
+      "quantity": 0.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "season the eggs with just a little bit of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('just a little bit of salt'). 0.25 g kosher salt is our estimate (house rule 4).",
+      "t": 769.92
+    },
+    {
+      "group": "To finish",
+      "ingredient": "feta",
+      "text": "Crumbled feta, a generous handful (optional on the card)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "generous hit of crumbly, salty feta cheese",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 860.32
+    },
+    {
+      "group": "To finish",
+      "ingredient": "olive-oil",
+      "text": "A drizzle of olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of olive oil because always more oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 867.04
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parsley",
+      "text": "Fresh herbs such as parsley and cilantro (optional; or dried oregano or za'atar)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "strong pinch of herbs if you have them",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 870.079
+    },
+    {
+      "group": "To serve",
+      "ingredient": "french-bread",
+      "text": "A piece of toasted sourdough, for dipping",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "piece of toasty sourdough bread",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side; amount not stated",
+      "t": 892.8
+    }
+  ],
+  "steps": [
+    {
+      "t": 623,
+      "text": "Heat a small (6-8 inch) nonstick pan over medium; a small pan keeps the sauce deep enough to cook the eggs. In a 10-inch pan, make a double batch."
+    },
+    {
+      "t": 648,
+      "text": "Add a generous drizzle of olive oil and the diced roasted peppers and cook about a minute, stirring, until their moisture cooks off."
+    },
+    {
+      "t": 674,
+      "text": "Add the tomato sauce, salsa, salt, sugar, paprika, cumin, coriander, garlic powder and black pepper. Simmer 3-4 minutes until thick enough that a spatula leaves a sturdy trail."
+    },
+    {
+      "t": 757,
+      "text": "Turn the heat to low, make two wells about 2 inches wide and crack an egg into each. Salt the eggs lightly and, if you like, spoon a little sauce over the whites."
+    },
+    {
+      "t": 792,
+      "text": "Either cook on medium about 2 minutes until the whites set underneath, then cover with foil and cook on low about 3 minutes more; or bake uncovered in a 400°F oven for about 5 minutes, until the whites are fully set."
+    },
+    {
+      "t": 856,
+      "text": "While hot, top with crumbled feta, a drizzle of olive oil and fresh herbs (or dried oregano or za'atar). Serve with toasted sourdough."
+    }
+  ]
+}

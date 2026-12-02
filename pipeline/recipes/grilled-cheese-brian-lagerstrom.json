@@ -1,0 +1,134 @@
+{
+  "slug": "grilled-cheese-brian-lagerstrom",
+  "market": "US",
+  "title": "Four-Layer Grilled Cheese on Texas Toast",
+  "summary": "Thick Texas toast spread with a butter-mayo blend and layered with American, shaved Gruyère and aged provolone, then fried slowly in a nonstick pan until deeply browned and fully melted.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Ss5gLToS9o0.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 1,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 7,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to ABSOLUTELY NAIL Grilled Cheese & Tomato Soup' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes the tomato soup and two grilled cheese sandwiches; this file is one sandwich (the soup is tomato-soup-brian-lagerstrom). Written recipe: https://brianlagerstrom.com/recipes/grilled-cheese-tomato-soup/ (one card for both; serves 4, prep 15 min, cook 30 min overall, which fits the soup). The card's grilled cheese list is one sandwich (2 pieces Texas toast, 2 slices American, 1 piece aged provolone, Gruyère to cover), so this file is one sandwich = 1 serving (our estimate). Times are our estimate from the video: about 3-4 minutes to knead the mayo butter plus building (prep 5) and 'about 7 minutes of slow frying' (cook 7); the optional 5 minutes in a 300°F oven is not included. Mayo butter (house rule 10): he kneads 1 stick of butter (card: 115 g) with 75 g mayo (the card says 60 g; the transcript wins) and spreads 'roughly a tablespoon or 15 g worth' onto the two slices. We read that as 15 g per slice, 30 g per sandwich (the card says to spread it on one side of each piece), which is 15.9% of the 188.4 g batch; if he meant 15 g for both slices, the fat here is doubled. The rest of the batch is left over. Texas toast: he says it is almost twice as thick as regular white bread; we enter 45 g a slice (our estimate; a regular USDA white bread slice is about 25 g), as white-bread. Gruyère: 'five to six thin slices' shaved with a peeler; the card says 'to cover' with no weight; we estimate 20 g (about 3-4 g a shaving). Provolone: one thin slice of aged deli provolone; entered as 1 slice (the provolone record's slice is 1 oz, 28 g, which may overstate a thin deli slice). American: 2 slices (21 g each per the ingredient record). He tested other single flavor cheeses with two slices of American (cheddar 6/10, Swiss 8/10, gouda 5/10, plain provolone 6/10); Swiss is his next-best option. Not used here. No extra fat goes in the pan; the mayo butter is the frying fat.",
+  "ingredients": [
+    {
+      "group": "Mayo butter (30 g of the batch used)",
+      "ingredient": "butter-unsalted",
+      "text": "1 stick (115 g) unsalted butter, softened",
+      "quantity": 18.06,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one stick of butter",
+      "amount_source": "our_estimate",
+      "amount_note": "1 stick stated (full batch; USDA 113.4 g, card 115 g). Batch = 1 stick butter (113.4 g) + 75 g mayo = 188.4 g. He spreads about 1 Tbsp (15 g) on each of the two slices, so 30 g per sandwich = 15.9% of the batch (house rule 10, stated share). 113.4 x 30 / 188.4 = 18.06 g.",
+      "t": 396.919
+    },
+    {
+      "group": "Mayo butter (30 g of the batch used)",
+      "ingredient": "mayonnaise",
+      "text": "75 g mayonnaise",
+      "quantity": 11.94,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "75 g of mayo",
+      "amount_source": "our_estimate",
+      "amount_note": "75 g stated (full batch; the card says 60 g, the transcript wins). Batch = 1 stick butter (113.4 g) + 75 g mayo = 188.4 g. He spreads about 1 Tbsp (15 g) on each of the two slices, so 30 g per sandwich = 15.9% of the batch (house rule 10, stated share). 75 x 30 / 188.4 = 11.94 g.",
+      "t": 415.759
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "white-bread",
+      "text": "2 slices Texas toast",
+      "quantity": 90,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two slices of texas toast",
+      "amount_source": "our_estimate",
+      "amount_note": "2 slices stated. Converted at 45 g a slice (our estimate): he says Texas toast is almost twice as thick as regular white bread, whose USDA slice is about 25 g.",
+      "t": 445.44
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "american-cheese",
+      "text": "2 slices American cheese (first and last layer)",
+      "quantity": 2,
+      "unit": "slice",
+      "basis": "stated",
+      "evidence": "layer one is a slice of american cheese",
+      "preparation": "one slice on each side of the stack",
+      "t": 480.8,
+      "qualifier": "(3/4 oz)"
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "gruyere",
+      "text": "5-6 thin slices Gruyère, shaved with a peeler",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "five to six thin slices of guer",
+      "amount_source": "our_estimate",
+      "preparation": "shaved with a vegetable peeler",
+      "amount_note": "Video: five to six thin peeler shavings; card: 'to cover'. We estimate 20 g (about 3-4 g a shaving).",
+      "t": 485.159
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "provolone",
+      "text": "1 thin slice aged provolone, from the deli counter",
+      "quantity": 1,
+      "unit": "slice",
+      "basis": "stated",
+      "evidence": "a thin slice of aged provolone",
+      "t": 504.56
+    }
+  ],
+  "steps": [
+    {
+      "t": 396,
+      "text": "Mash a stick of softened butter with a fork for about 30 seconds (slice it thin first if it is cold), then work in the mayonnaise until it is one smooth spread."
+    },
+    {
+      "t": 441,
+      "text": "Spread about a tablespoon of the mayo butter over one side of each slice of Texas toast with the back of a spoon, right into the corners."
+    },
+    {
+      "t": 480,
+      "text": "On the unbuttered side of one slice, stack a slice of American, the shaved Gruyère, a thin slice of aged provolone and a second slice of American."
+    },
+    {
+      "t": 585,
+      "text": "Heat a large nonstick pan over medium-low (about 300-315°F; the butter should sizzle within a couple of seconds). Lay in the cheese-topped slice buttered side down and press it flat with a spatula."
+    },
+    {
+      "t": 631,
+      "text": "Fry about 3 minutes, turning the sandwich a quarter turn every 30 seconds. Put the second slice on top, buttered side up, check the underside, then flip and press for about 30 seconds."
+    },
+    {
+      "t": 653,
+      "text": "Fry the second side about 2 1/2 minutes, still rotating every 30 seconds, until deeply browned (about 7 minutes in all)."
+    },
+    {
+      "t": 673,
+      "text": "Optional: bake the sandwich in a 300°F oven for 5 minutes so the cheese melts through and the edges crisp more. Serve with the tomato soup for dipping."
+    }
+  ]
+}

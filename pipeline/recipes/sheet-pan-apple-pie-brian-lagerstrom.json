@@ -1,0 +1,279 @@
+{
+  "slug": "sheet-pan-apple-pie-brian-lagerstrom",
+  "market": "US",
+  "title": "Sheet Pan Apple Pie with Pecan Streusel",
+  "summary": "A flaky grated-butter crust pressed into a half sheet tray, filled with cinnamon-spiced Granny Smith cubes and covered edge to edge with a brown sugar pecan streusel.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/vdH_3TWYpJI.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 16,
+  "servings_basis": "stated",
+  "prep_minutes": 40,
+  "cook_minutes": 50,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Thanksgiving Recipes You'll Come Back to Forever' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). One of seven dishes in the video. Written recipe: https://brianlagerstrom.com/recipes/sheet-pan-apple-pie/ (16 slices; prep 1 hr 40 min, cook 50 min). Servings: the card's 16 slices (house rule 15). Times: prep is the card's 1 hr 40 min less its 1 hour chill (house rule 13); the video chills the dough about 30 minutes and then rests it 15 minutes before rolling; cooling is not included. Every amount except the apples is stated in grams in the video and matches the card. Apples: 'eight Granny Smith apples', peeled and cut in 1-inch cubes; the card gives 1200 g ('8 whole'), which we use; the card does not say whether 1200 g is before or after peeling and coring, so the weight may be slightly high for peeled fruit. Nutmeg: 'a couple cranks' (card: a small pinch), not counted. Butter: he suggests a higher-fat butter such as Kerrygold; the card says unsalted, which we use for the crust and streusel. Salt: kosher salt per the card. Not counted: the flour for dusting the counter and dough (house rule 15), and the butter for greasing the half sheet tray (no amount). The video does not mention the card's tip to add the juices from the apple bowl.",
+  "ingredients": [
+    {
+      "group": "Crust",
+      "ingredient": "flour-all-purpose",
+      "text": "400 g all-purpose flour",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 gram allpurpose flour",
+      "t": 387.759
+    },
+    {
+      "group": "Crust",
+      "ingredient": "sugar",
+      "text": "40 g sugar",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 g of ... sugar",
+      "t": 387.759
+    },
+    {
+      "group": "Crust",
+      "ingredient": "kosher-salt",
+      "text": "6 g kosher salt",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "6 g of salt",
+      "t": 389.759
+    },
+    {
+      "group": "Crust",
+      "ingredient": "butter-unsalted",
+      "text": "300 g unsalted butter, frozen and grated (higher-fat butter if possible)",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of grated ... butter in a food processor",
+      "preparation": "frozen, grated on the large holes",
+      "t": 389.759
+    },
+    {
+      "group": "Crust",
+      "ingredient": "water",
+      "text": "About 130 g ice-cold water",
+      "quantity": 130,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 130 g of ice ... cold water",
+      "t": 419.599
+    },
+    {
+      "group": "Crust",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour, for dusting",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "dust everything liberally with flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 546.32
+    },
+    {
+      "group": "Crust",
+      "ingredient": "butter-unsalted",
+      "text": "Butter, for greasing the half sheet tray",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "well buttered half",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated (greasing the tray)",
+      "t": 597.519
+    },
+    {
+      "group": "Apple filling",
+      "ingredient": "apple-granny-smith",
+      "text": "8 Granny Smith apples (about 1200 g), peeled and cut in 1-inch cubes",
+      "quantity": 1200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "eight Granny ... Smith apples, peel them",
+      "preparation": "peeled, 1-inch cubes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/sheet-pan-apple-pie/",
+      "amount_note": "Video: 8 Granny Smith apples, peeled. Card apple-filling line: 1200 g granny smith apples, med-large diced, 8 whole (same 8 apples, in grams).",
+      "t": 480.479
+    },
+    {
+      "group": "Apple filling",
+      "ingredient": "brown-sugar",
+      "text": "125 g brown sugar",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 grams brown sugar",
+      "t": 496.4
+    },
+    {
+      "group": "Apple filling",
+      "ingredient": "cinnamon",
+      "text": "6 g ground cinnamon",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 grams brown sugar, 6 g cinnamon",
+      "t": 496.4
+    },
+    {
+      "group": "Apple filling",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g salt, 50 g cornstarch",
+      "t": 499.44
+    },
+    {
+      "group": "Apple filling",
+      "ingredient": "cornstarch",
+      "text": "50 g cornstarch",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g cornstarch",
+      "t": 499.44
+    },
+    {
+      "group": "Apple filling",
+      "ingredient": "lemon-juice",
+      "text": "15 g lemon juice (about 1/2 lemon)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g lemon ... juice, which is about half of a lemon",
+      "t": 499.44
+    },
+    {
+      "group": "Apple filling",
+      "ingredient": "nutmeg",
+      "text": "A couple of grates of fresh nutmeg",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a couple cranks of nutmeg",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 504.0
+    },
+    {
+      "group": "Streusel",
+      "ingredient": "flour-all-purpose",
+      "text": "375 g all-purpose flour",
+      "quantity": 375,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "375 gram ... of all-purpose flour",
+      "t": 511.44
+    },
+    {
+      "group": "Streusel",
+      "ingredient": "brown-sugar",
+      "text": "225 g brown sugar",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "225 gram of brown ... sugar",
+      "t": 513.519
+    },
+    {
+      "group": "Streusel",
+      "ingredient": "cinnamon",
+      "text": "6 g ground cinnamon",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "sugar, 6 g cinnamon, 5 g salt, and 75",
+      "t": 515.76
+    },
+    {
+      "group": "Streusel",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "6 g cinnamon, 5 g salt, and 75",
+      "t": 515.76
+    },
+    {
+      "group": "Streusel",
+      "ingredient": "pecans",
+      "text": "75 g chopped pecans (small pre-chopped pieces)",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 ... gram of chopped pecans",
+      "preparation": "finely chopped",
+      "t": 515.76
+    },
+    {
+      "group": "Streusel",
+      "ingredient": "butter-unsalted",
+      "text": "230 g unsalted butter, melted",
+      "quantity": 230,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "230 g ... of melted butter",
+      "preparation": "melted",
+      "t": 524.399
+    }
+  ],
+  "steps": [
+    {
+      "t": 385,
+      "text": "Crust: put the flour, sugar, salt and frozen grated butter in a food processor and pulse 5-6 times, just until the butter is in small even flakes."
+    },
+    {
+      "t": 419,
+      "text": "Pulse in the ice water in short bursts, adding only as much as needed for the dough to hold when squeezed."
+    },
+    {
+      "t": 440,
+      "text": "Tip it into a bowl and squeeze it into one mass without kneading, then shape it on plastic wrap into an 8x12 inch rectangle and chill about 30 minutes."
+    },
+    {
+      "t": 480,
+      "text": "Filling: peel the apples, cut them into 1-inch cubes and toss with the brown sugar, cinnamon, salt, cornstarch, lemon juice and nutmeg."
+    },
+    {
+      "t": 509,
+      "text": "Streusel: mix the flour, brown sugar, cinnamon, salt and pecans, pour in the melted butter and fluff with a fork into 1/2-inch crumbs."
+    },
+    {
+      "t": 538,
+      "text": "Let the dough sit 15 minutes, then flour it well and roll it into a rectangle an inch or two larger than a half sheet tray. Mark the tray outline and trim about 1/2 inch outside it."
+    },
+    {
+      "t": 590,
+      "text": "Roll the dough onto the pin, unroll it onto a buttered half sheet tray, tuck it into the corners, crimp the edges and dock the bottom with a fork."
+    },
+    {
+      "t": 619,
+      "text": "Spread the apples evenly, top edge to edge with the streusel and bake at 375°F for 45-50 minutes. Cool before slicing."
+    }
+  ]
+}

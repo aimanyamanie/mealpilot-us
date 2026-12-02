@@ -1,0 +1,203 @@
+{
+  "slug": "roasted-turkey-gravy-brian-lagerstrom",
+  "market": "US",
+  "title": "Make-Ahead Roasted Turkey Gravy",
+  "summary": "A rich gravy built ahead from store-bought stock fortified with roasted turkey wings, neck and vegetables, thickened with a butter roux and finished with the drippings from the roast turkey.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/mcb4R6wRSzQ.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": 85,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Greatest Roast Turkey Recipe of All Time (The GOAT)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Gravy part of the roast turkey video; the turkey itself is roast-turkey-brian-lagerstrom. Written recipe: https://brianlagerstrom.com/recipes/make-ahead-turkey-gravy/ (12 servings; cook 85 min). Component (house rule 7): servings 12 from the card (stated), matching the turkey's 12; he says it makes over a quart and a half, so about 1/2 cup each. Times: cook 85 min (card; video: 20 min roasting the bones, 45 min simmering, 5-10 min thickening); prep left null. Stock: the wing pieces and neck (weight not stated), onion, celery, carrot, thyme and bay are roasted or simmered and strained out, so they are excluded; what they leave in the stock (gelatin, some fat and flavor) is not counted, which understates the gravy slightly. Vegetable weights on those excluded lines are the card's. The store-bought stock is chicken stock per the card (video: 'store-bought stock'). Flour: the captions say 15 g, the card 100 g. We use 100 g (see the line note): 15 g could not give the thick gravy shown. This is a judgment call against the transcript-wins rule and is flagged for review. The gravy is unsalted on purpose: on the day he whisks in about 3/4 of the salty pan drippings from the brined turkey, tastes, and adds more; the drippings have no amount and are not counted, so fat and especially sodium are understated. The final straining is optional. The drippings line uses the water slug as a placeholder (not counted).",
+  "ingredients": [
+    {
+      "group": "Roasted stock (solids strained out)",
+      "ingredient": "turkey-whole",
+      "text": "Turkey neck and both wings, hacked into 10-12 chunks",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a big old neck and two Wings to help me make the most flavorful gravy",
+      "in_nutrition": false,
+      "excluded_reason": "bones strained out of the stock; weight not stated",
+      "t": 91.6
+    },
+    {
+      "group": "Roasted stock (solids strained out)",
+      "ingredient": "onion",
+      "text": "1/2 onion, in large chunks",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "half an onion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/make-ahead-turkey-gravy/",
+      "amount_note": "Video: half an onion; card: 150 g onion, roughly chopped.",
+      "in_nutrition": false,
+      "excluded_reason": "strained out of the stock",
+      "t": 280.6
+    },
+    {
+      "group": "Roasted stock (solids strained out)",
+      "ingredient": "celery",
+      "text": "A couple of celery stalks, in large chunks",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "couple stocks of celery",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/make-ahead-turkey-gravy/",
+      "amount_note": "Video: a couple of stalks; card: 120 g celery, roughly chopped.",
+      "in_nutrition": false,
+      "excluded_reason": "strained out of the stock",
+      "t": 282.4
+    },
+    {
+      "group": "Roasted stock (solids strained out)",
+      "ingredient": "carrot",
+      "text": "1 large carrot, in large chunks",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one large carrot",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/make-ahead-turkey-gravy/",
+      "amount_note": "Video: one large carrot; card: 120 g carrots, roughly chopped.",
+      "in_nutrition": false,
+      "excluded_reason": "strained out of the stock",
+      "t": 282.4
+    },
+    {
+      "group": "Roasted stock (solids strained out)",
+      "ingredient": "water",
+      "text": "About 1 cup water, to deglaze the sheet tray",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about one cups worth of water",
+      "t": 463.08
+    },
+    {
+      "group": "Roasted stock (solids strained out)",
+      "ingredient": "chicken-broth",
+      "text": "1,500 g store-bought chicken stock",
+      "quantity": 1500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1500 G of store-bought stock",
+      "t": 475.12
+    },
+    {
+      "group": "Roasted stock (solids strained out)",
+      "ingredient": "thyme-fresh",
+      "text": "A couple of thyme sprigs",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a couple sprigy thme",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/make-ahead-turkey-gravy/",
+      "amount_note": "Video: a couple of sprigs; card: 3 g fresh thyme.",
+      "in_nutrition": false,
+      "excluded_reason": "strained out of the stock",
+      "t": 477.28
+    },
+    {
+      "group": "Roasted stock (solids strained out)",
+      "ingredient": "bay-leaf",
+      "text": "2-3 bay leaves",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "two to three bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "strained out of the stock",
+      "t": 479.919
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "butter-unsalted",
+      "text": "115 g unsalted butter",
+      "quantity": 115,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "115 G of butter",
+      "t": 509.72
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "flour-all-purpose",
+      "text": "100 g all-purpose flour",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 G of allpurpose flour",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/make-ahead-turkey-gravy/",
+      "amount_note": "Captions say '15 G'; the card says 100 g all-purpose flour. 15 g of flour cannot thicken about 1.7 L of stock to the spoon-coating gravy he shows after only a 10% reduction, so we read the captions as a mis-hearing and use the card's 100 g. Flagged for review.",
+      "t": 516.36
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "water",
+      "text": "Turkey pan drippings (about 3/4 of them, to taste)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "pour the drippings into the pre-made gravy",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated (pan drippings)",
+      "t": 1017.519
+    }
+  ],
+  "steps": [
+    {
+      "t": 262,
+      "text": "Cut the wing tips off, hack the wing flats and the neck into 10-12 chunks with the heel of a heavy knife."
+    },
+    {
+      "t": 277,
+      "text": "Spread the turkey pieces on a sheet tray with the onion, celery and carrot in large chunks and roast at 500 F for about 20 minutes, until well browned."
+    },
+    {
+      "t": 455,
+      "text": "Move the bones and vegetables to a saucepan. Pour about a cup of water onto the hot tray over low heat and scrape up the browned bits, then add it to the pan."
+    },
+    {
+      "t": 478,
+      "text": "Add the store-bought stock, thyme and bay leaves, bring to a simmer and cook 45 minutes. Strain."
+    },
+    {
+      "t": 506,
+      "text": "In the saucepan melt the butter until foaming, whisk in the flour until smooth, then whisk in all of the stock."
+    },
+    {
+      "t": 530,
+      "text": "Simmer 5-10 minutes, until reduced by about 10%, with no raw flour taste, and thick enough to coat a spoon. Do not salt it. Cool and refrigerate until the day."
+    },
+    {
+      "t": 931,
+      "text": "On the day, warm the gravy gently. Whisk in about three quarters of the turkey drippings, taste, and add more if needed."
+    },
+    {
+      "t": 1037,
+      "text": "Reduce further if it is thin, and strain through a fine-mesh sieve for a smoother gravy if you like."
+    }
+  ]
+}

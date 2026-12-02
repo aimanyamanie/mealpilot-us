@@ -1,0 +1,173 @@
+{
+  "slug": "danbing-brian-lagerstrom",
+  "market": "US",
+  "title": "Quick Taiwanese Dan Bing (Egg Pancake Rolls)",
+  "summary": "A fast take on Taiwanese breakfast dan bing: flour tortillas pan-fried until crisp, fused to scallion eggs, rolled up, sliced and drizzled with a sweet-salty oyster-soy sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/IfLBNKsOGtw.json"
+  },
+  "cuisine": "Taiwanese",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 1,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 5,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Effortless 15 Minute Breakfasts' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Breakfast 5 of 5 in the video (one file per breakfast). Written recipe: https://brianlagerstrom.com/recipes/15-minute-danbing/ (yield '2 portions'; prep 5 min, cook 5 min). Servings: he makes two rolls, 'two portions here in total to make a nice hearty breakfast for one', and says every recipe in the video is a single portion, so this file is 1 serving (the card's '2 portions' are the two rolls). Sauce (house rule 10): stated in the video as 25-30 g oyster sauce (card 25 g, which we use), 10 g soy sauce (the caption says 'about 1 tspoon'; the card says 1 Tbsp, which fits 10 g), 3 g sesame oil and 10 g water, about 48 g in all. He drizzles 'some' of it on the sliced rolls and says it suits almost any food, so it is a batch larger than what goes on; no share is stated, so 50% is counted (house rule 10). The full batch stays in each line's text. Scallions: 'maybe 5 g ... per egg', so 10 g for two eggs (card: 10 g). Oil (shallow pan oil that stays with the food, counted): 'maybe a tablespoon and a half or more' for the first tortilla, then 'another splash' for the second and 'a touch more' for the second egg. The card says 2 Tbsp, adding more if needed. We count the stated 1 1/2 Tbsp plus 1/2 Tbsp (our estimate) for the later additions, which matches the card's 2 Tbsp. The fried tortillas are drained briefly on paper towels, so this may overstate the oil a little. Salt for the eggs ('a little bit'; card: 1 pinch kosher salt): 0.4 g, our estimate (house rule 4). Flour tortilla size is not stated ('whole' uses USDA's standard tortilla). The oil is neutral (canola slug).",
+  "ingredients": [
+    {
+      "group": "Sweet soy sauce (half of the batch counted)",
+      "ingredient": "oyster-sauce",
+      "text": "25-30 g oyster sauce (about 2 Tbsp)",
+      "quantity": 12.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 to 30 g of oyster sauce or 2 tablespoons",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 25-30 g; card: 25 g, used as the batch amount. 50% counted (house rule 10, drizzled, share not stated): 25 x 0.5 = 12.5 g.",
+      "t": 1207.44
+    },
+    {
+      "group": "Sweet soy sauce (half of the batch counted)",
+      "ingredient": "soy-sauce",
+      "text": "10 g soy sauce (about 1 Tbsp)",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 g of soy sauce, or about 1 tspoon",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (full batch). 50% counted (house rule 10): 10 x 0.5 = 5 g.",
+      "t": 1210.0
+    },
+    {
+      "group": "Sweet soy sauce (half of the batch counted)",
+      "ingredient": "sesame-oil",
+      "text": "3 g toasted sesame oil (about 1/2 tsp)",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "3 g of sesame oil",
+      "amount_source": "our_estimate",
+      "amount_note": "3 g stated (full batch). 50% counted (house rule 10): 3 x 0.5 = 1.5 g.",
+      "t": 1212.16
+    },
+    {
+      "group": "Sweet soy sauce (half of the batch counted)",
+      "ingredient": "water",
+      "text": "10 g water (about 1 Tbsp)",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 g of water, which is also about a tablespoon",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (full batch). 50% counted (house rule 10): 10 x 0.5 = 5 g.",
+      "t": 1216.64
+    },
+    {
+      "group": "Dan bing",
+      "ingredient": "egg",
+      "text": "2 large eggs",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "crack two largies",
+      "t": 1253.919
+    },
+    {
+      "group": "Dan bing",
+      "ingredient": "kosher-salt",
+      "text": "A little kosher salt, for the eggs",
+      "quantity": 0.4,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "hit it with just a little bit of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('just a little bit'; card: 1 pinch kosher salt). 0.4 g is our estimate (house rule 4).",
+      "t": 1255.919
+    },
+    {
+      "group": "Dan bing",
+      "ingredient": "green-onion",
+      "text": "10 g thinly sliced scallions (about 5 g per egg)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of chopped scallions per egg",
+      "preparation": "sliced very thin",
+      "amount_note": "5 g per egg x 2 eggs = 10 g (card: 10 g).",
+      "t": 1260.799
+    },
+    {
+      "group": "Dan bing",
+      "ingredient": "canola-oil",
+      "text": "About 1 1/2 Tbsp neutral oil, for frying the first tortilla",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "Maybe a tablespoon and a half or more",
+      "t": 1294.88
+    },
+    {
+      "group": "Dan bing",
+      "ingredient": "flour-tortilla",
+      "text": "2 flour tortillas",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "drop in a flour tortilla",
+      "amount_note": "One tortilla per egg, two in all (video and card).",
+      "t": 1302.64
+    },
+    {
+      "group": "Dan bing",
+      "ingredient": "canola-oil",
+      "text": "A splash more oil for the second tortilla and a touch for the second egg",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "another splash of oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('another splash', 'just a touch more'). 1/2 Tbsp in all is our estimate, bringing the total to the card's 2 Tbsp.",
+      "t": 1340.32
+    }
+  ],
+  "steps": [
+    {
+      "t": 1205,
+      "text": "Stir together the oyster sauce, soy sauce, sesame oil and water (by volume roughly 2 parts oyster sauce to 1 soy, 1 water and 1/2 sesame oil)."
+    },
+    {
+      "t": 1252,
+      "text": "Beat the eggs loosely with a little salt and the thinly sliced scallions."
+    },
+    {
+      "t": 1286,
+      "text": "Heat a nonstick pan over medium-high with about 1 1/2 Tbsp oil. Fry a flour tortilla 25-30 seconds per side, until puffed, crisp and deep golden. Drain on paper towels, add a splash more oil and fry the second tortilla."
+    },
+    {
+      "t": 1366,
+      "text": "Pour half the egg mixture into the middle of the pan. When it is just barely set, press a fried tortilla on top so they fuse, cook about 10 seconds, flip and cook about 15 seconds more until the egg is cooked through."
+    },
+    {
+      "t": 1408,
+      "text": "Roll it into a loose tube with a spatula and fork. Add a touch more oil and repeat with the rest of the egg and the second tortilla."
+    },
+    {
+      "t": 1461,
+      "text": "Cut the rolls into bite-size pieces, stack them on a plate and drizzle with some of the sweet soy sauce."
+    }
+  ]
+}

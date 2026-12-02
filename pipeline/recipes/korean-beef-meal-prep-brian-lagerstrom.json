@@ -1,0 +1,244 @@
+{
+  "slug": "korean-beef-meal-prep-brian-lagerstrom",
+  "market": "US",
+  "title": "Korean Beef Rice Bowls (Meal Prep)",
+  "summary": "Six meal-prep bowls of medium-grain rice, ground beef glazed in a gochujang, soy, sesame and ginger-garlic sauce, and wok-seared broccolini and red pepper.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/n8dAvpqE0M4.json"
+  },
+  "cuisine": "Korean",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Healthy Meal Prep that ACTUALLY Tastes Good' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Meal 1 of 3. Written recipe: https://brianlagerstrom.com/recipes/healthy-meal-prep/ (one card for all three meals: 6 meals per recipe; prep 25 min, cook 30 min, which we use for each meal). Servings: 6, stated in the video (six 36 oz glass meal prep containers, three meals for two people) and on the card. They keep 3-5 days in the fridge. Ground beef: 2 lb of 90/10 in the video (card 1 kg); the transcript wins. Rice salt: 6-8 g, midpoint 7 g. Oil: 15 g olive oil for the beef (video; card says cooking oil) and 15 g cooking oil for the vegetables (card; video 'another squirt'). Vegetable salt: a moderate pinch, our estimate 1 g. Stock: beef stock (first named) or water. Gochujang substitute (not counted): 25 g sriracha + 25 g miso + about 15 g extra sugar. He sometimes tops it with chili crisp or chopped kimchi; not added in the video, not counted.",
+  "ingredients": [
+    {
+      "group": "Rice",
+      "ingredient": "rice-medium-grain-dry",
+      "text": "375 g medium-grain (sushi) rice",
+      "quantity": 375,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "then add in 375 g of rice i'm using medium grain sushi",
+      "t": 28.16
+    },
+    {
+      "group": "Rice",
+      "ingredient": "water",
+      "text": "500 g water",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "500 g of water",
+      "t": 38.16
+    },
+    {
+      "group": "Rice",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt (6-8 g)",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "usually about 6 to 8 g",
+      "amount_note": "Range 6-8 g (video and card); midpoint 7 g.",
+      "t": 42.48
+    },
+    {
+      "group": "Beef",
+      "ingredient": "olive-oil",
+      "text": "About 15 g olive oil",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a long squiggle of olive oil about 15 g worth",
+      "t": 66.68
+    },
+    {
+      "group": "Beef",
+      "ingredient": "beef-ground-90",
+      "text": "2 lb 90/10 ground beef",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "2 lb cla of ground beef i'm using 9010",
+      "amount_note": "Video: 2 lb; card: 1 kg. The transcript wins.",
+      "t": 70.799
+    },
+    {
+      "group": "Beef",
+      "ingredient": "garlic",
+      "text": "10 g garlic (4-5 cloves), pressed",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "in total i need 10 g of garlic",
+      "preparation": "pressed",
+      "t": 148.68
+    },
+    {
+      "group": "Beef",
+      "ingredient": "ginger",
+      "text": "20 g ginger (a couple of inches), grated",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of ginger",
+      "preparation": "grated",
+      "t": 151.2
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "soy-sauce",
+      "text": "75 g soy sauce",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of soy sauce",
+      "t": 184.08
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sesame-oil",
+      "text": "15 g sesame oil",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of sesame oil",
+      "t": 184.08
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "beef-broth",
+      "text": "50 g beef stock or water",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of beef stock or water",
+      "t": 186.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "rice-vinegar",
+      "text": "25 g rice vinegar",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of rice vinegar",
+      "t": 189.0
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "brown-sugar",
+      "text": "25 g brown sugar",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of brown sugar",
+      "t": 189.0
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "gochujang",
+      "text": "75 g gochujang",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of goou jong",
+      "t": 191.76
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "canola-oil",
+      "text": "15 g cooking oil, for the vegetables",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "give it another squirt of oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/healthy-meal-prep/",
+      "amount_note": "Video: 'another squirt of oil'; card Korean beef: second line of 15 g cooking oil.",
+      "t": 261.68
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "broccolini",
+      "text": "About 400 g broccolini (1 lb), cut in 1-inch pieces",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "in total i need about 400 g of chopped broccolini",
+      "preparation": "woody ends trimmed, cut in 1-inch pieces",
+      "t": 117.36
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "bell-pepper-red",
+      "text": "200 g red bell pepper (2 large), in 1/4 x 1 inch strips",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two large red bell peppers ... in total i want 200 g of peppers",
+      "preparation": "sliced 1/4 inch, cut in 1-inch lengths",
+      "t": 122.159
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "kosher-salt",
+      "text": "A moderate pinch of salt, for the vegetables",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a moderate pinch of salt",
+      "amount_note": "No amount in the video; card: 'kosher salt for vegetables'. 1 g is our estimate (house rule 4).",
+      "amount_source": "our_estimate",
+      "t": 265.56
+    }
+  ],
+  "steps": [
+    {
+      "t": 26,
+      "text": "Put the rice, water and salt in a rice cooker and cook on the white rice setting."
+    },
+    {
+      "t": 64,
+      "text": "Heat a large wok (or a 12-inch nonstick pan over medium-high) until very hot, add the olive oil and the ground beef, and break it up. Keep mashing every minute or two for about 10 minutes while you prep the vegetables, until browned into small crumbles."
+    },
+    {
+      "t": 110,
+      "text": "Trim the broccolini and cut it in 1-inch pieces; slice the peppers into thin strips about 1 inch long; press the garlic and grate the ginger."
+    },
+    {
+      "t": 158,
+      "text": "Add the garlic and ginger to the beef and stir-fry about 60 seconds."
+    },
+    {
+      "t": 182,
+      "text": "Add the soy sauce, sesame oil, stock, rice vinegar, brown sugar and gochujang, and stir until the liquid reduces to a glaze. Divide the beef among six containers."
+    },
+    {
+      "t": 257,
+      "text": "Wipe out the wok, heat it again over high with a little more oil, add the broccolini, peppers and a pinch of salt, and stir-fry 5-6 minutes, tossing often, until tender but still snappy."
+    },
+    {
+      "t": 302,
+      "text": "Divide the rice and then the vegetables among the containers, cover and refrigerate for up to 3-5 days."
+    }
+  ]
+}

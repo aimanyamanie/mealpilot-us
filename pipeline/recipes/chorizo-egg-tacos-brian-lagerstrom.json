@@ -1,0 +1,146 @@
+{
+  "slug": "chorizo-egg-tacos-brian-lagerstrom",
+  "market": "US",
+  "title": "Chorizo and Egg Breakfast Tacos",
+  "summary": "Mexican chorizo seared hard and crumbled, then scrambled together with pre-salted eggs into small curds and piled into double-stacked warm tortillas with tomatillo salsa, queso fresco and cilantro.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/IfLBNKsOGtw.json"
+  },
+  "cuisine": "Mexican",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 1,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 5,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '5 Effortless 15 Minute Breakfasts' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Breakfast 4 of 5 in the video (one file per breakfast). Written recipe: https://brianlagerstrom.com/recipes/chorizo-egg-taco/ (yield '2 tacos'; prep 5 min, cook 5 min). (An older card, https://brianlagerstrom.com/recipes/fast-chorizo-taco/, belongs to a different video and was not used.) Servings: the video says every recipe in it is designed for a single portion, and the two tacos are one breakfast, so 1 serving (the card's yield is 2 tacos, not 2 servings). Stated in the video: 2 large eggs, 75 g Mexican chorizo, two tacos on double-layered tortillas (4 tortillas). From the card: the tortillas are corn (the video does not say) and the oil is olive oil (the video just says oil). Our estimates: salt for the eggs ('a small pinch') 0.3 g kosher salt (house rule 4); oil ('a medium squeeze') 2 tsp. Tortilla size is not stated; 'whole' uses USDA's standard corn tortilla. Not counted (no amount): the store-bought tomatillo salsa (he likes Herdez; any hot sauce works), the crumbled queso fresco (or feta) and the optional chopped cilantro. The chorizo renders its own fat, which stays in the eggs; no fat is drained.",
+  "ingredients": [
+    {
+      "group": "Chorizo eggs",
+      "ingredient": "egg",
+      "text": "2 large eggs",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two large eggs",
+      "t": 944.959
+    },
+    {
+      "group": "Chorizo eggs",
+      "ingredient": "kosher-salt",
+      "text": "A small pinch of kosher salt, for the eggs",
+      "quantity": 0.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "small pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a small pinch'; card: small pinch of kosher salt). 0.3 g is our estimate (house rule 4).",
+      "t": 949.92
+    },
+    {
+      "group": "Chorizo eggs",
+      "ingredient": "olive-oil",
+      "text": "A medium squeeze of olive oil",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "medium squeeze of oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a medium squeeze of oil') or on the card (which names olive oil). 2 tsp is our estimate.",
+      "t": 994.24
+    },
+    {
+      "group": "Chorizo eggs",
+      "ingredient": "chorizo-mexican",
+      "text": "75 g fresh Mexican chorizo",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of Mexican chorizo",
+      "preparation": "out of its casing",
+      "t": 996.079
+    },
+    {
+      "group": "Tacos",
+      "ingredient": "corn-tortilla",
+      "text": "4 corn tortillas, warmed and stacked two per taco",
+      "quantity": 4,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "two double layered tortillas",
+      "amount_note": "Video: two tacos, each on a double layer of tortillas (4 in all); card: 4 corn tortillas. Size not stated.",
+      "t": 1112.88
+    },
+    {
+      "group": "Tacos",
+      "ingredient": "salsa-verde",
+      "text": "Store-bought tomatillo salsa (or hot sauce), to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "store-bought toatio salsa",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1126.24
+    },
+    {
+      "group": "Tacos",
+      "ingredient": "queso-fresco",
+      "text": "Crumbled queso fresco (or feta), to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "queso fresco. I've got queso fresco here",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1139.919
+    },
+    {
+      "group": "Tacos",
+      "ingredient": "cilantro",
+      "text": "Chopped cilantro, optional",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of chopped cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1144.559
+    }
+  ],
+  "steps": [
+    {
+      "t": 943,
+      "text": "Crack the eggs into a bowl, add a small pinch of salt and beat with a fork until uniform. Salting a few minutes ahead keeps the curds more tender."
+    },
+    {
+      "t": 1114,
+      "text": "Warm the tortillas before you start cooking and keep them hot in a tortilla warmer or a clean towel."
+    },
+    {
+      "t": 990,
+      "text": "Heat a nonstick pan over high heat with a squeeze of oil. Add the chorizo, press it flat like a smash patty, then break it into pea-sized crumbles. Sear about 2 minutes until deeply browned and sizzling in its own fat."
+    },
+    {
+      "t": 1055,
+      "text": "Pour in the eggs and stir constantly for 45-60 seconds, until they are cooked through in small curds mixed evenly with the chorizo."
+    },
+    {
+      "t": 1111,
+      "text": "Stack the tortillas two per taco, fill with the chorizo eggs and top with tomatillo salsa, crumbled queso fresco and cilantro if you have it."
+    }
+  ]
+}

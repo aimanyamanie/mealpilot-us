@@ -1,0 +1,152 @@
+{
+  "slug": "beurre-rouge-brian-lagerstrom",
+  "market": "US",
+  "title": "Ruby Port Beurre Rouge",
+  "summary": "Ruby port and water infused with shallot, garlic, herbs and peppercorns, strained and reduced to a syrup with a little gelatin, then mounted with two sticks of butter into a glossy red butter sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/kw7s-23JjPE.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 5,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: '15 Minute Pan Sauces That Will INSTANTLY Make you a Better Cook' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Sauce 5 of 5. Written recipe: https://brianlagerstrom.com/recipes/beurre-rouge/ (makes 1 cup of sauce; prep 15 min, cook 5 min; in the video the two reductions take noticeably longer, roughly 15-20 minutes in all). Servings: the card's 1 cup counted as 8 servings of 2 Tbsp (house rule 14, estimated). Aromatics: the shallot (25-30 g; card 30 g), the couple of garlic cloves (not on the card), the thyme and rosemary sprigs and about 10 peppercorns only infuse the port and are strained out and pressed, so they are listed but not counted. Port: 300 g ruby port, reduced by half and then to a syrup; counted as cooking alcohol (house rule 17) with the fortified-wine slug, so energy from alcohol is overstated. Gelatin: 1 g, counted. Butter: 'two full sticks' in the video; the card gives 226 g cold unsalted butter. Salt: the card adds 5 g kosher salt at the end, but salt is never mentioned in the video, so it is not counted (this understates sodium if you follow the card). The card's '15 g black peppercorns, ~10' is internally inconsistent (10 peppercorns weigh well under 1 g); the line is excluded anyway. He serves it with pan-roasted steaks (filet, New York strip) or with salmon or halibut; not part of this file.",
+  "ingredients": [
+    {
+      "group": "Infusion (strained out)",
+      "ingredient": "shallot",
+      "text": "25-30 g shallot, roughly chopped",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add 25 to ... 30 g of rough chopped shallot",
+      "in_nutrition": false,
+      "excluded_reason": "infusion aromatic, strained out",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/beurre-rouge/",
+      "amount_note": "Video: '25 to 30 g'; card: 30 g shallots, chopped. Strained out, not counted.",
+      "t": 1407.6
+    },
+    {
+      "group": "Infusion (strained out)",
+      "ingredient": "garlic",
+      "text": "A couple of garlic cloves",
+      "quantity": 2,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "couple of ... cloves of garlic",
+      "in_nutrition": false,
+      "excluded_reason": "infusion aromatic, strained out",
+      "t": 1409.84
+    },
+    {
+      "group": "Infusion (strained out)",
+      "ingredient": "thyme-fresh",
+      "text": "A couple of thyme sprigs",
+      "quantity": 2,
+      "unit": "sprig",
+      "basis": "stated",
+      "evidence": "a couple ... of sprigies of thyme",
+      "in_nutrition": false,
+      "excluded_reason": "infusion aromatic, strained out",
+      "t": 1412.0
+    },
+    {
+      "group": "Infusion (strained out)",
+      "ingredient": "rosemary-fresh",
+      "text": "A couple of rosemary sprigs",
+      "quantity": 2,
+      "unit": "sprig",
+      "basis": "stated",
+      "evidence": "couple sprigies of ... rosemary",
+      "in_nutrition": false,
+      "excluded_reason": "infusion aromatic, strained out",
+      "t": 1413.76
+    },
+    {
+      "group": "Infusion (strained out)",
+      "ingredient": "black-pepper",
+      "text": "About 10 black peppercorns",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "couple of 10 ... peppercorns or so",
+      "in_nutrition": false,
+      "excluded_reason": "infusion aromatic, strained out",
+      "t": 1415.919
+    },
+    {
+      "group": "Reduction",
+      "ingredient": "water",
+      "text": "150 g water",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 150 g of water",
+      "t": 1420.48
+    },
+    {
+      "group": "Reduction",
+      "ingredient": "fortified-wine",
+      "text": "300 g ruby port",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of ruby ... port",
+      "t": 1420.48
+    },
+    {
+      "group": "Reduction",
+      "ingredient": "gelatin",
+      "text": "1 g powdered gelatin",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one ... gram of powdered gelatin",
+      "t": 1436.64
+    },
+    {
+      "group": "Butter",
+      "ingredient": "butter-unsalted",
+      "text": "2 sticks (226 g) cold unsalted butter, cubed",
+      "quantity": 2,
+      "unit": "stick",
+      "basis": "stated",
+      "evidence": "two full sticks of ... butter",
+      "preparation": "cold, cubed",
+      "t": 1510.64
+    }
+  ],
+  "steps": [
+    {
+      "t": 1407,
+      "text": "In a small saucepan combine the shallot, garlic, thyme, rosemary, peppercorns, water and port, then whisk in the gelatin."
+    },
+    {
+      "t": 1446,
+      "text": "Bring to a lively simmer and reduce by about half while the aromatics infuse."
+    },
+    {
+      "t": 1480,
+      "text": "Strain, pressing the aromatics to get all the liquid out, then return it to high heat and reduce to a sticky syrup that leaves a lazy trail."
+    },
+    {
+      "t": 1510,
+      "text": "Whisk in the cold butter a few cubes at a time, in three or four additions, until the sauce is silky and coats a spoon."
+    }
+  ]
+}

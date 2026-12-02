@@ -1,0 +1,241 @@
+{
+  "slug": "cookie-dough-ice-cream-brian-lagerstrom",
+  "market": "US",
+  "title": "Chocolate Chip Cookie Dough Ice Cream (Ninja Creami)",
+  "summary": "Vanilla bean custard ice cream with frozen marbles of egg-free, safe-to-eat chocolate chip cookie dough mixed in on the Creami's mix-in setting.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/M2-pn0bzGWE.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "servings_basis": "estimated",
+  "prep_minutes": 25,
+  "cook_minutes": 15,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Rich Creamy Ice Cream at Home (6 Ways)' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes three custard bases for the Ninja Creami (vanilla, chocolate, strawberry) and three mix-in versions (cookie dough and snickerdoodle 'cookies and cream' on vanilla, brownie on chocolate); each is its own recipe. Written recipe for the base: https://brianlagerstrom.com/recipes/vanilla-ice-cream/ (yield 2 pints; prep 1 day, cook 15 min); the cookie dough is only in the video (no written recipe). The base lines repeat the vanilla recipe. Servings: the card yields 2 pints; we count 6 servings (3 per pint, about 2/3 cup each, the US label reference amount for ice cream); estimated. Times: prep is our estimate (the video's 15 active minutes for the base plus about 10 min for the cookie dough); cook 15 min is the card's. Not in the times: 30 min chilling, at least 20-24 hours freezing, freezing the dough balls, and the two Creami spins. Salt: the video says 'a small pinch of salt, which is about half of an eighth of a teaspoon' (1/16 tsp); the card says 0.25 g kosher salt (small pinch). The transcript amount is used; kosher salt per the card. Cookie dough: every amount is stated in the video; he uses 75 g per pint and balls up about 150 g, so this recipe covers both pints and counts 25% of each dough line (see the amount notes). He says the dough uses water instead of raw egg and flour baked at 300 F for 15 minutes so it is safe raw. The butter is 'one very well-tempered stick' (unsalted assumed; not stated). Salt in the dough: '5 g pinch of salt', kosher assumed (his usual). The chips are mini chocolate chips (semisweet assumed). The alternative vanilla bean paste is listed but not counted.",
+  "ingredients": [
+    {
+      "group": "Custard base",
+      "ingredient": "heavy-cream",
+      "text": "600 g heavy cream",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "600 g of heavy cream",
+      "t": 38.48
+    },
+    {
+      "group": "Custard base",
+      "ingredient": "milk-whole",
+      "text": "300 g whole milk",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 g of whole milk",
+      "t": 40.399
+    },
+    {
+      "group": "Custard base",
+      "ingredient": "egg-yolk",
+      "text": "7 large egg yolks",
+      "quantity": 7,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "seven large yolks in a",
+      "t": 75.439
+    },
+    {
+      "group": "Custard base",
+      "ingredient": "sugar",
+      "text": "120 g sugar",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "120 g of sugar",
+      "t": 77.36
+    },
+    {
+      "group": "Custard base",
+      "ingredient": "kosher-salt",
+      "text": "A small pinch of kosher salt (about 1/16 tsp)",
+      "quantity": "1/16",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half of an eighth of a teaspoon",
+      "amount_note": "Video: 'a small pinch of salt, which is about half of an eighth of a teaspoon' = 1/16 tsp; card: 0.25 g kosher salt. Transcript used.",
+      "t": 79.84
+    },
+    {
+      "group": "Custard base",
+      "ingredient": "vanilla-bean",
+      "text": "Scraped seeds and pulp of 1 vanilla bean (about 3 g)",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one full vanilla beans worth of pulp ... about 3 g of fresh vanilla paste",
+      "preparation": "split lengthwise, seeds and paste scraped out",
+      "t": 235.44
+    },
+    {
+      "group": "Custard base",
+      "ingredient": "vanilla-bean-paste",
+      "text": "Or: 20 g vanilla bean paste instead of the bean",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "sub in 20 g worth",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 279.199
+    },
+    {
+      "group": "Cookie dough (about 150 g of the batch used)",
+      "ingredient": "butter-unsalted",
+      "text": "1 stick (113 g) butter, very soft",
+      "quantity": 0.25,
+      "unit": "stick",
+      "basis": "estimated",
+      "evidence": "one very well-tempered stick of butter",
+      "amount_source": "our_estimate",
+      "amount_note": "1 stick stated for the whole cookie-dough batch (1 stick butter 113 g + 50 + 100 + 5 + 165 + 65 + 3 + 100 = about 601 g). He balls up about 150 g of it for the ice cream (75 g per pint, 2 pints) and keeps the rest for snacking: 150 / 601 = 25% counted (house rule 10, share stated).",
+      "t": 468.88
+    },
+    {
+      "group": "Cookie dough (about 150 g of the batch used)",
+      "ingredient": "sugar",
+      "text": "50 g white sugar",
+      "quantity": 12.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 g of white sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "50 g stated for the whole cookie-dough batch (1 stick butter 113 g + 50 + 100 + 5 + 165 + 65 + 3 + 100 = about 601 g). He balls up about 150 g of it for the ice cream (75 g per pint, 2 pints) and keeps the rest for snacking: 150 / 601 = 25% counted (house rule 10, share stated).",
+      "t": 472.4
+    },
+    {
+      "group": "Cookie dough (about 150 g of the batch used)",
+      "ingredient": "brown-sugar",
+      "text": "100 g brown sugar",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "100 g of brown sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "100 g stated for the whole cookie-dough batch (1 stick butter 113 g + 50 + 100 + 5 + 165 + 65 + 3 + 100 = about 601 g). He balls up about 150 g of it for the ice cream (75 g per pint, 2 pints) and keeps the rest for snacking: 150 / 601 = 25% counted (house rule 10, share stated).",
+      "t": 474.639
+    },
+    {
+      "group": "Cookie dough (about 150 g of the batch used)",
+      "ingredient": "kosher-salt",
+      "text": "5 g salt",
+      "quantity": 1.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a 5 g pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated for the whole cookie-dough batch (1 stick butter 113 g + 50 + 100 + 5 + 165 + 65 + 3 + 100 = about 601 g). He balls up about 150 g of it for the ice cream (75 g per pint, 2 pints) and keeps the rest for snacking: 150 / 601 = 25% counted (house rule 10, share stated).",
+      "t": 474.639
+    },
+    {
+      "group": "Cookie dough (about 150 g of the batch used)",
+      "ingredient": "flour-all-purpose",
+      "text": "165 g all-purpose flour, baked at 300 F for 15 min and cooled",
+      "quantity": 41.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "165 g of allpurpose flour",
+      "preparation": "heat-treated: baked at 300 F for 15 minutes",
+      "amount_source": "our_estimate",
+      "amount_note": "165 g stated for the whole cookie-dough batch (1 stick butter 113 g + 50 + 100 + 5 + 165 + 65 + 3 + 100 = about 601 g). He balls up about 150 g of it for the ice cream (75 g per pint, 2 pints) and keeps the rest for snacking: 150 / 601 = 25% counted (house rule 10, share stated).",
+      "t": 483.039
+    },
+    {
+      "group": "Cookie dough (about 150 g of the batch used)",
+      "ingredient": "water",
+      "text": "65 g water",
+      "quantity": 16.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "65 g of water",
+      "amount_source": "our_estimate",
+      "amount_note": "65 g stated for the whole cookie-dough batch (1 stick butter 113 g + 50 + 100 + 5 + 165 + 65 + 3 + 100 = about 601 g). He balls up about 150 g of it for the ice cream (75 g per pint, 2 pints) and keeps the rest for snacking: 150 / 601 = 25% counted (house rule 10, share stated).",
+      "t": 485.44
+    },
+    {
+      "group": "Cookie dough (about 150 g of the batch used)",
+      "ingredient": "vanilla-extract",
+      "text": "3 g vanilla extract",
+      "quantity": 0.75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "3 g of vanilla extract",
+      "amount_source": "our_estimate",
+      "amount_note": "3 g stated for the whole cookie-dough batch (1 stick butter 113 g + 50 + 100 + 5 + 165 + 65 + 3 + 100 = about 601 g). He balls up about 150 g of it for the ice cream (75 g per pint, 2 pints) and keeps the rest for snacking: 150 / 601 = 25% counted (house rule 10, share stated).",
+      "t": 487.52
+    },
+    {
+      "group": "Cookie dough (about 150 g of the batch used)",
+      "ingredient": "chocolate-chips-semisweet",
+      "text": "100 g mini chocolate chips",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "100 g of mini chocolate chips",
+      "amount_source": "our_estimate",
+      "amount_note": "100 g stated for the whole cookie-dough batch (1 stick butter 113 g + 50 + 100 + 5 + 165 + 65 + 3 + 100 = about 601 g). He balls up about 150 g of it for the ice cream (75 g per pint, 2 pints) and keeps the rest for snacking: 150 / 601 = 25% counted (house rule 10, share stated).",
+      "t": 510.319
+    }
+  ],
+  "steps": [
+    {
+      "t": 36,
+      "text": "Whisk the cream and milk together in a deep saucepan and heat gently (no higher than medium) to about 190 F, 2-3 minutes."
+    },
+    {
+      "t": 60,
+      "text": "Separate the yolks into a bowl and whisk in the sugar and salt."
+    },
+    {
+      "t": 91,
+      "text": "Temper: whisk a ladle of the hot dairy into the yolks, repeat until about half is in, then whisk in the rest."
+    },
+    {
+      "t": 139,
+      "text": "Return the custard to the saucepan over medium-low heat and stir constantly with a spatula, 3-4 minutes, until it thickens and reaches 195 F. (A double boiler is gentler but takes 15-20 minutes.)"
+    },
+    {
+      "t": 228,
+      "text": "Pour it straight into a metal bowl to stop the cooking and whisk in the scraped vanilla pulp."
+    },
+    {
+      "t": 297,
+      "text": "Chill uncovered in the fridge about 30 minutes, then pour into two Creami pint containers, lid them and freeze at least 20 hours, ideally 24-30."
+    },
+    {
+      "t": 468,
+      "text": "Cookie dough: mash the soft butter with the white sugar, brown sugar and salt until smooth, then stir in the heat-treated flour, water and vanilla. Fold in the mini chocolate chips."
+    },
+    {
+      "t": 514,
+      "text": "Roll about 150 g of the dough into marble-size pieces and freeze them on a plate; keep the rest for snacking."
+    },
+    {
+      "t": 529,
+      "text": "Spin each frozen pint of vanilla base on the ice cream setting, add 75 g of the frozen dough pieces and run the mix-in setting."
+    }
+  ]
+}
