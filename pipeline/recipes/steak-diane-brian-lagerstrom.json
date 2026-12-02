@@ -1,0 +1,316 @@
+{
+  "slug": "steak-diane-brian-lagerstrom",
+  "market": "US",
+  "title": "Steak Diane with Mushroom Cognac Cream Sauce",
+  "summary": "Filet mignon medallions pounded thin and hard-seared, then bathed in a one-pan sauce of finely diced mushrooms, shallot and garlic flambéed with cognac and finished with beef stock, Dijon, Worcestershire, cream, butter and fresh herbs.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/RPhDq2_WOg0.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The 15 Minute Steak Dish Everyone Forgot About' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/steak-diane (serves 2; prep 20 min, cook 15 min). The video also gives two 4 1/2 oz portions from one 9 oz filet. The sauce amounts are stated in grams in the video and match the card. Garlic: the video says '5 to 10 g' during prep and '5 to 8 g' when adding; we use the card's 8 g. Oil for the aromatics: he adds 'a scoch more oil' without an amount; the card says about 1 Tbsp more if the pan looks dry, which we count. The 'tiny bit more oil' he adds to the mushrooms beyond the stated 2 Tbsp is not counted (no amount; card says 1-2 Tbsp for the mushrooms, so 2 Tbsp already covers it). Searing oil (3 Tbsp): not counted, because he wipes the pan out after searing to remove the burnt oil; the thin film that clings to the steaks is not counted either (no house rule for it; this understates fat slightly). Salt is given only as pinches (steak, mushrooms, shallots, final seasoning of the sauce); we count small estimated amounts of kosher salt (house rule 4): 2 g for the steaks, 0.5 g with the mushrooms, 0.25 g with the shallots, 0.5 g to finish. Black pepper ('four or five cranks', 'pretty heavy'): our estimate 0.5 g. Cognac: 125 g, flambéed and reduced until dry; counted as cooking alcohol (house rule 17; the brandy slug is a distilled-spirits proxy, so energy is overstated). He mentions dry sherry or brandy as substitutes, or about 40 g apple or white grape juice without alcohol; not counted. The steak resting juices go into the sauce (not listed). The 1 tsp water added to loosen the sauce is listed (no nutrients). He suggests serving it over mashed potatoes or angel hair; not included. Sirloin, pierced with a fork or jaccard, is his budget substitute for the filet.",
+  "ingredients": [
+    {
+      "group": "Steak",
+      "ingredient": "beef-tenderloin",
+      "text": "One 9 oz center-cut filet mignon, halved into two medallions and pounded to 3/4 inch",
+      "quantity": 9,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "one chunky fillet minion ... preferably something that's closer to like nine",
+      "preparation": "halved horizontally, pounded to 3/4 inch",
+      "t": 20.64
+    },
+    {
+      "group": "Steak",
+      "ingredient": "kosher-salt",
+      "text": "A strong three-finger pinch of kosher salt",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a strong three-finger pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video; the card says to taste. 2 g (both medallions, both sides) is our estimate of a strong three-finger pinch of coarse kosher salt (house rule 4).",
+      "t": 104.159
+    },
+    {
+      "group": "Steak",
+      "ingredient": "black-pepper",
+      "text": "Freshly cracked black pepper, four or five cranks per side",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "four or five cranks of black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount on the card ('to taste'). 4-5 grinder cranks per side, 'pretty heavy': about 0.5 g in total is our estimate.",
+      "t": 109.84
+    },
+    {
+      "group": "Steak",
+      "ingredient": "canola-oil",
+      "text": "3 Tbsp neutral oil, for searing (wiped out afterwards)",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "let's call it 3 tablespoons",
+      "in_nutrition": false,
+      "excluded_reason": "searing oil wiped out of the pan before the sauce",
+      "t": 307.52
+    },
+    {
+      "group": "Diane sauce",
+      "ingredient": "canola-oil",
+      "text": "About 2 Tbsp neutral oil, for the mushrooms",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about 2 tbsp of neutral oil",
+      "t": 457.919
+    },
+    {
+      "group": "Diane sauce",
+      "ingredient": "mushroom-cremini",
+      "text": "85 g cremini mushrooms, stemmed, medium-small dice",
+      "quantity": 85,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "85 grams of diced mushrooms",
+      "preparation": "stems removed, medium-small dice",
+      "t": 181.92
+    },
+    {
+      "group": "Diane sauce",
+      "ingredient": "kosher-salt",
+      "text": "A two-finger pinch of salt, for the mushrooms",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two-finger pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card ('a pinch'). 0.5 g is our estimate (house rule 4).",
+      "t": 468.88
+    },
+    {
+      "group": "Diane sauce",
+      "ingredient": "canola-oil",
+      "text": "About 1 Tbsp more neutral oil, for the aromatics",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "i'm going to add just a scoch more oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/steak-diane",
+      "amount_note": "Video: 'just a scoch more oil'; card oil line: about 1 Tbsp more for the aromatics if the pan looks dry.",
+      "t": 644.64
+    },
+    {
+      "group": "Diane sauce",
+      "ingredient": "shallot",
+      "text": "60 g shallot, finely diced (brunoise)",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 g of brunwis shallot",
+      "preparation": "finely diced (brunoise)",
+      "t": 649.04
+    },
+    {
+      "group": "Diane sauce",
+      "ingredient": "garlic",
+      "text": "8 g garlic, pressed or minced",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "then 5 to eight gram of garlic",
+      "preparation": "pressed or minced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/steak-diane",
+      "amount_note": "Video: '5 to 8 g' (earlier '5 and 10 g'); card Diane sauce line: 8 g garlic, minced.",
+      "t": 651.44
+    },
+    {
+      "group": "Diane sauce",
+      "ingredient": "kosher-salt",
+      "text": "A tiny pinch of salt, for the shallots",
+      "quantity": 0.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a tiny bit of salt right on top of the shallots",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a tiny bit'; card: a small pinch). 0.25 g is our estimate (house rule 4).",
+      "t": 653.76
+    },
+    {
+      "group": "Diane sauce",
+      "ingredient": "brandy",
+      "text": "125 g cognac, flambéed and reduced until dry",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "this conac. in total, i'm going to add in 125",
+      "t": 701.92
+    },
+    {
+      "group": "Diane sauce",
+      "ingredient": "beef-broth",
+      "text": "175 g store-bought beef stock",
+      "quantity": 175,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "175 g of store-bought beefto",
+      "t": 766.56
+    },
+    {
+      "group": "Diane sauce",
+      "ingredient": "dijon-mustard",
+      "text": "15 g Grey Poupon Dijon mustard",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of gray pupan don mustard",
+      "t": 769.68
+    },
+    {
+      "group": "Diane sauce",
+      "ingredient": "worcestershire-sauce",
+      "text": "10 g Worcestershire sauce",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of wirch",
+      "t": 773.279
+    },
+    {
+      "group": "Diane sauce",
+      "ingredient": "heavy-cream",
+      "text": "60 g heavy cream",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 g of heavy cream",
+      "t": 776.72
+    },
+    {
+      "group": "Diane sauce",
+      "ingredient": "butter-unsalted",
+      "text": "30 g unsalted butter",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 30 g of butter",
+      "t": 838.24
+    },
+    {
+      "group": "Diane sauce",
+      "ingredient": "water",
+      "text": "About 1 tsp water, to loosen",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "add maybe a teaspoon of water",
+      "t": 863.839
+    },
+    {
+      "group": "Diane sauce",
+      "ingredient": "thyme-fresh",
+      "text": "1 g fresh thyme, chopped (about 3 sprigs)",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "my 1 g of chopped thyme",
+      "preparation": "leaves chopped",
+      "t": 883.68
+    },
+    {
+      "group": "Diane sauce",
+      "ingredient": "parsley",
+      "text": "2 g fresh parsley, chopped",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "roughly 2 g of chopped parsley",
+      "preparation": "chopped",
+      "t": 885.839
+    },
+    {
+      "group": "Diane sauce",
+      "ingredient": "kosher-salt",
+      "text": "A little salt to finish the sauce",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "it does need a little bit of sprinkle",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little bit of sprinkle'; card: a pinch more if needed). 0.5 g is our estimate (house rule 4).",
+      "t": 918.079
+    }
+  ],
+  "steps": [
+    {
+      "t": 48,
+      "text": "Cut the filet horizontally into two even medallions. Inside a freezer bag, tap each one a few times with a heavy pot until about 3/4 inch thick."
+    },
+    {
+      "t": 104,
+      "text": "Season both sides generously with kosher salt and plenty of black pepper and set aside."
+    },
+    {
+      "t": 124,
+      "text": "Prep the sauce: stem the mushrooms and cut them into a fine, pea-sized dice; finely dice the shallot, press the garlic, and chop the parsley and thyme leaves. Measure out the liquids and butter."
+    },
+    {
+      "t": 213,
+      "text": "Pat the steaks dry until matte. Heat a 10-inch stainless skillet over high heat until a drop of water skates, then add the oil."
+    },
+    {
+      "t": 324,
+      "text": "Lay in the steaks away from you and press them flat with a weight. Sear about 2 minutes, flip, and sear the second side for a total of 3 1/2-4 minutes (about 4 1/2 for medium-well). Rest them on a plate."
+    },
+    {
+      "t": 450,
+      "text": "Wipe out the pan, add fresh oil over medium heat, then the mushrooms and a pinch of salt. Sauté 6-7 minutes, until golden and about half their size."
+    },
+    {
+      "t": 646,
+      "text": "Add a little more oil, the shallot, garlic and a tiny pinch of salt, lower the heat and sweat about 2 minutes until translucent, without browning."
+    },
+    {
+      "t": 702,
+      "text": "Off the heat, add the cognac, return the pan to the burner and let it ignite; cover with a lid to put out the flame. Uncover and reduce until the pan is nearly dry, about 1 1/2 minutes."
+    },
+    {
+      "t": 767,
+      "text": "Stir in the beef stock, Dijon, Worcestershire, cream and any resting juices. Boil 2-3 minutes until a spatula leaves a lazy trail."
+    },
+    {
+      "t": 835,
+      "text": "Turn the heat to very low and swirl in the butter until glossy. Loosen with a teaspoon of water if it is too thick, then stir in the thyme and parsley."
+    },
+    {
+      "t": 907,
+      "text": "Taste and add a little salt. Return the steaks to the pan and spoon the sauce over them to rewarm."
+    },
+    {
+      "t": 963,
+      "text": "Serve each medallion on a warmed plate with half the sauce, ideally with mashed potatoes or angel hair to soak it up."
+    }
+  ]
+}

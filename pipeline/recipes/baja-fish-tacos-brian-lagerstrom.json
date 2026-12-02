@@ -1,0 +1,382 @@
+{
+  "slug": "baja-fish-tacos-brian-lagerstrom",
+  "market": "US",
+  "title": "Beer-Battered Baja Fish Tacos",
+  "summary": "Atlantic cod planks dredged, dipped in a light beer batter made crisp with rice flour, deep-fried, and tucked into small flour tortillas with spicy mayo, a lettuce-tomato salad slaw and pickled red onion.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/K5yXFYVtDGY.json"
+  },
+  "cuisine": "Mexican",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 45,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'This Taco Recipe Tastes Like Vacation' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The same video is also listed as 'The Crispy Taco Recipe I Wish I Knew Sooner'. Written recipe: https://brianlagerstrom.com/recipes/baja-fish-tacos/ (serves 4, prep 45 min, cook 20 min; makes about 20 tacos from 16-20 fish planks). In the video he says 2 lb of cod feeds four to six adults; we use the card's 4 servings. Fish: 2 lb of fillet as bought; he cuts about 16 planks of about 1 1/2 oz and says the trim and straggler pieces are good to batter and fry too, so the full 2 lb is counted. Amounts from the video: cod, batter, slaw, mayo. Beer: he used about 10-10 1/2 oz of a 12 oz bottle (the card lists 12 oz); we use 10 1/4 fl oz, the midpoint of what he says he used. From the card: dredge 25 g each of rice flour and all-purpose flour (the video says '25 g of rice flour and all-purpose flour'), sambal 60 g (the video says 50-75 g), the pickled red onion (1 red onion, 200 g white vinegar, 200 g water, 40 g sugar, 4 g salt) and 20 small flour tortillas. The page's body text gives a half batch of spicy mayo (100 g mayo + 30 g sambal); the card and the video say 200 g mayo, and the mayo is spread on every taco, so the full card amount is counted (house rule 10, sauce made for the dish and used). Spicy mayo: he names 'sriracha or sambal' and prefers sambal; the card lists sambal first, so sambal is counted and sriracha is excluded as the alternative. Coatings (house rule 3): dredge counted at 25%, wet batter at 50%. Deep frying (house rule 2): the pot of peanut oil (about 1 quart) is excluded; absorbed oil is 10% of the fried weight (arithmetic on that line). Our estimates: salt on the fish, 4 g (a light pinch on each side of about 16 pieces; neither source gives an amount); tortilla weight, 4-inch tortillas at about 14.2 g each (USDA's 6-inch flour tortilla is 32 g, scaled by area), 20 x 14.2 = 284 g. Pickled red onion: the onion is counted (a little on every taco; the card's batch is 1 onion); the pickling brine (vinegar, water, sugar, salt) is poured off and not counted. The slaw is drained a little before it goes on; counted in full. Little gem lettuce uses the USDA romaine record (proxy). The jalapeño in the slaw is called optional, but he adds it, so it counts. Gluten-free and alcohol-free variants (cup-for-cup GF flour, club soda instead of beer) are mentioned but not used. Fish is pre-salted and chilled while the toppings and batter are made; the pickled onions are best made the day before (about 10 minutes of work).",
+  "ingredients": [
+    {
+      "group": "Fish",
+      "ingredient": "cod",
+      "text": "2 lb fresh Atlantic cod fillet (or haddock), cut into about 16 planks 4 in x 1 in",
+      "quantity": 2,
+      "unit": "lb",
+      "preparation": "cut into planks about 4 in long and 1 in wide",
+      "basis": "stated",
+      "evidence": "2 lb of fresh atlantic cod",
+      "t": 19.0
+    },
+    {
+      "group": "Fish",
+      "ingredient": "salt",
+      "text": "Salt, a light pinch on each side of each piece",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "light little pinch on each side",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. About 1/8 g per side x 2 sides x 16 pieces = 4 g (about 0.45% of the fish).",
+      "t": 324.8
+    },
+    {
+      "group": "Dredge",
+      "ingredient": "rice-flour",
+      "text": "25 g white rice flour",
+      "quantity": 6.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 g of rice flour and all-purpose flour",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (the card gives 25 g each of rice flour and all-purpose flour); 25% counted as dredge that sticks (house rule) = 6.25 g.",
+      "t": 998.4
+    },
+    {
+      "group": "Dredge",
+      "ingredient": "flour-all-purpose",
+      "text": "25 g all-purpose flour",
+      "quantity": 6.25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 g of rice flour and all-purpose flour",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (the card gives 25 g each of rice flour and all-purpose flour); 25% counted as dredge that sticks (house rule) = 6.25 g.",
+      "t": 998.4
+    },
+    {
+      "group": "Beer batter",
+      "ingredient": "flour-all-purpose",
+      "text": "75 g all-purpose flour",
+      "quantity": 37.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "75 g of all-purpose flour",
+      "amount_source": "our_estimate",
+      "amount_note": "75 g stated; 50% counted as wet batter that sticks (house rule) = 37.5 g.",
+      "t": 364.0
+    },
+    {
+      "group": "Beer batter",
+      "ingredient": "rice-flour",
+      "text": "75 g white rice flour",
+      "quantity": 37.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "75 g of rice flour",
+      "amount_source": "our_estimate",
+      "amount_note": "75 g stated; 50% counted as wet batter that sticks (house rule) = 37.5 g.",
+      "t": 366.36
+    },
+    {
+      "group": "Beer batter",
+      "ingredient": "salt",
+      "text": "2 g salt",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated; 50% counted as wet batter that sticks (house rule) = 1 g.",
+      "t": 391.64
+    },
+    {
+      "group": "Beer batter",
+      "ingredient": "baking-powder",
+      "text": "2 g baking powder",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 g of baking powder",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated; 50% counted as wet batter that sticks (house rule) = 1 g.",
+      "t": 393.84
+    },
+    {
+      "group": "Beer batter",
+      "ingredient": "beer",
+      "text": "About 10-10 1/2 oz cold lager beer, added until the batter is like loose pancake batter",
+      "quantity": "5 1/8",
+      "unit": "fl oz",
+      "basis": "estimated",
+      "evidence": "about two gulps of beer left in this bottle, so that means i probably used about 10 to 10 and 1/2 oz",
+      "amount_source": "our_estimate",
+      "amount_note": "He says he used about 10-10 1/2 oz of a 12 oz bottle (the card lists 12 oz; the video wins); midpoint 10 1/4 fl oz. 50% counted as wet batter that sticks (house rule) = 5 1/8 fl oz.",
+      "t": 487.16
+    },
+    {
+      "group": "Frying",
+      "ingredient": "peanut-oil",
+      "text": "Peanut oil, about 3 inches deep (about 1 quart in a 6 1/2-quart Dutch oven), heated to 375°F",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "about a quart of oil ... peanut oil",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 962.88
+    },
+    {
+      "group": "Frying",
+      "ingredient": "peanut-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 115,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about a quart of oil ... peanut oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule). Cod 907.2 g (2 lb) + salt 4 g + counted dredge 12.5 g + counted batter 228.6 g (37.5 + 37.5 g flours, 1 g salt, 1 g baking powder, 5 1/8 fl oz beer = 151.6 g at about 1.0 g/ml) = 1152.3 g x 10% = 115.2 g, rounded to 115 g.",
+      "t": 962.88
+    },
+    {
+      "group": "Salad slaw",
+      "ingredient": "lettuce-romaine",
+      "text": "200 g little gem (or romaine) lettuce, very finely shaved",
+      "quantity": 200,
+      "unit": "g",
+      "preparation": "cut into strips, then shaved about 1/16 in thin",
+      "basis": "stated",
+      "evidence": "200 g of little gem or romaine lettuce",
+      "t": 680.88
+    },
+    {
+      "group": "Salad slaw",
+      "ingredient": "tomato",
+      "text": "200 g tomatoes (about 2 medium), small diced with their juice",
+      "quantity": 200,
+      "unit": "g",
+      "preparation": "small to medium dice, seeds and juice kept",
+      "basis": "stated",
+      "evidence": "200 g of juicy tomatoes",
+      "t": 708.28
+    },
+    {
+      "group": "Salad slaw",
+      "ingredient": "cilantro",
+      "text": "10 g cilantro, chopped",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of chopped cilantro",
+      "t": 713.4
+    },
+    {
+      "group": "Salad slaw",
+      "ingredient": "jalapeno",
+      "text": "10 g jalapeño, small diced (optional)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "optional 10 g of small diced jalapeno",
+      "t": 716.04
+    },
+    {
+      "group": "Salad slaw",
+      "ingredient": "lime-juice",
+      "text": "Juice of 1/2 lime",
+      "quantity": "1/2",
+      "unit": "lime",
+      "qualifier": "yields",
+      "basis": "stated",
+      "evidence": "half of a lime",
+      "t": 723.52
+    },
+    {
+      "group": "Salad slaw",
+      "ingredient": "salt",
+      "text": "2 g salt",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of salt, which is about a three-finger pinch",
+      "t": 746.08
+    },
+    {
+      "group": "Spicy mayo",
+      "ingredient": "mayonnaise",
+      "text": "200 g mayonnaise",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of good-tasting mayo",
+      "t": 1489.12
+    },
+    {
+      "group": "Spicy mayo",
+      "ingredient": "sambal-oelek",
+      "text": "60 g sambal (he names 50-75 g, to taste)",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 and 75 g of sriracha or sambal",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/baja-fish-tacos/",
+      "amount_note": "The video gives a range of 50-75 g; the card's spicy mayo lists 60 g sambal (or sriracha) with 200 g mayonnaise.",
+      "t": 1494.4
+    },
+    {
+      "group": "Spicy mayo",
+      "ingredient": "sriracha",
+      "text": "Sriracha, instead of sambal",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "50 and 75 g of sriracha or sambal",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 1494.4
+    },
+    {
+      "group": "Pickled red onion",
+      "ingredient": "onion-red",
+      "text": "1 red onion, thinly sliced and pickled",
+      "quantity": 1,
+      "unit": "whole",
+      "preparation": "thinly sliced",
+      "basis": "stated",
+      "evidence": "pickled red onion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/baja-fish-tacos/",
+      "amount_note": "The video shows no pickling recipe; the card's pickled red onion uses 1 red onion. All of it is counted as eaten on the tacos.",
+      "t": 1529.0
+    },
+    {
+      "group": "Pickled red onion",
+      "ingredient": "white-vinegar",
+      "text": "200 g white distilled vinegar, for the pickling brine",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "pickled red onion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/baja-fish-tacos/",
+      "amount_note": "Card, pickled red onion: 200 g white distilled vinegar.",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off",
+      "t": 1529.0
+    },
+    {
+      "group": "Pickled red onion",
+      "ingredient": "water",
+      "text": "200 g water, for the pickling brine",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "pickled red onion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/baja-fish-tacos/",
+      "amount_note": "Card, pickled red onion: 200 g water.",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off",
+      "t": 1529.0
+    },
+    {
+      "group": "Pickled red onion",
+      "ingredient": "sugar",
+      "text": "40 g sugar, for the pickling brine",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "pickled red onion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/baja-fish-tacos/",
+      "amount_note": "Card, pickled red onion: 40 g sugar.",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off",
+      "t": 1529.0
+    },
+    {
+      "group": "Pickled red onion",
+      "ingredient": "salt",
+      "text": "4 g salt, for the pickling brine",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "pickled red onion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/baja-fish-tacos/",
+      "amount_note": "Card, pickled red onion: 4 g salt.",
+      "in_nutrition": false,
+      "excluded_reason": "pickling brine, poured off",
+      "t": 1529.0
+    },
+    {
+      "group": "To assemble",
+      "ingredient": "flour-tortilla",
+      "text": "20 small (4-inch) flour tortillas, warmed",
+      "quantity": 284,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "4-in flour tortillas",
+      "amount_source": "our_estimate",
+      "amount_note": "Count from the card: 20 small flour tortillas (the video shows 4-inch tortillas). Our weight: USDA's 6-inch flour tortilla is 32 g; scaled by area to 4 inches = 14.2 g; 20 x 14.2 g = 284 g.",
+      "t": 1473.48
+    }
+  ],
+  "steps": [
+    {
+      "t": 93,
+      "text": "Cut the cod lengthwise into two strips, then into planks about 4 inches long and 1 inch wide (about 1 1/2 oz each), trimming torn or thin bits. If using thawed frozen cod, pat it very dry."
+    },
+    {
+      "t": 318,
+      "text": "Season each piece lightly with salt on both sides and refrigerate while you make the batter and toppings."
+    },
+    {
+      "t": 362,
+      "text": "Whisk the all-purpose flour, rice flour, salt and baking powder, then whisk in cold lager a little at a time until the batter is like loose pancake batter (about 10 oz of beer). Refrigerate it."
+    },
+    {
+      "t": 534,
+      "text": "Slaw: cut the lettuce into strips and shave it very thin. Add the diced tomatoes with their juice, cilantro, jalapeño, lime juice and salt, stir, and refrigerate."
+    },
+    {
+      "t": 951,
+      "text": "In a wide, heavy pot with no long handle, heat about 3 inches of peanut oil slowly over medium-low heat to 375°F."
+    },
+    {
+      "t": 998,
+      "text": "Mix the dredge flours on a tray and coat each piece of fish on all sides; let it sit 5-10 minutes while the oil heats."
+    },
+    {
+      "t": 1220,
+      "text": "Dip each piece in the cold batter, let the excess drip off, and lower it gently into the oil, letting go after a second. Fry about six at a time, nudging them free of the bottom, for about 4 minutes until golden. Drain on a rack (hold in a 200°F oven if needed)."
+    },
+    {
+      "t": 1477,
+      "text": "Stir the mayonnaise and sambal together. Spread on warm flour tortillas, add a piece of fish, a spoonful of drained slaw and some pickled red onion, and serve right away."
+    }
+  ]
+}

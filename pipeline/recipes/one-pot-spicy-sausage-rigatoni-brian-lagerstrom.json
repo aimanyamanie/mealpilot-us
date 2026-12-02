@@ -1,0 +1,302 @@
+{
+  "slug": "one-pot-spicy-sausage-rigatoni-brian-lagerstrom",
+  "market": "US",
+  "title": "One-Pot Spicy Sausage Rigatoni",
+  "summary": "Rigatoni baked right in a spicy sausage, Calabrian chili and crushed tomato sauce in one Dutch oven, then finished with cream, Parmesan and basil.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/yKWWRlh8qeE.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 35,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best One Pot Pasta I've Made All Year...' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/spicy-sausage-rigatoni/ (One Pot Spicy Sausage Rigatoni; embeds this video; serves 6, prep 20 min, cook 35 min). The 10-15 minute rest before serving is not in the times. The video states every amount and the card matches (sausage 1 1/2 lb = 680 g, tomatoes one 28-oz can = 794 g). Salt: 15 g in two equal additions (he says 'about 7 or 8 g' each); the final two- or three-finger pinch he adds after tasting is our estimate of 1 g. Hot Italian pork sausage uses the generic raw Italian pork sausage record. Calabrian chilies (jarred, chopped, in oil) have no USDA record; the proposed slug uses a hot red chili proxy, so their oil is not captured. Not counted: olive oil for browning the sausage ('a long squeeze', no amount on the card either), and the serving garnishes with no amounts (extra Parmesan, black pepper, chili flakes, olive oil drizzle). Alternatives not counted: spicy Italian chicken sausage, about 3 g chili flakes or 25-30 g sambal oelek instead of the Calabrian chilies, and 2-3 g dried basil instead of fresh. If the pasta is still firm and dry after 20 minutes he adds 100-150 g more water; he did not need it here.",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "Olive oil, a long squeeze for browning",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a long squeezer of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 38.72
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "italian-sausage",
+      "text": "1 1/2 lb (680 g) hot Italian sausage, casings removed",
+      "quantity": "1 1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "1 and 1/2 lb of spicy italian sausage",
+      "t": 42.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "onion",
+      "text": "250 g onion (1 large), grated",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "grated",
+      "basis": "stated",
+      "evidence": "250 g of grated onion",
+      "t": 181.239
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "20 g garlic (5-6 cloves), minced",
+      "quantity": 20,
+      "unit": "g",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "20 g of minced garlic",
+      "t": 184.08
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "calabrian-chili",
+      "text": "50 g Calabrian chilies, chopped",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "50 g of calabrian chilies",
+      "t": 184.08
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chili-flakes",
+      "text": "About 3 g chili flakes, instead of the Calabrian chilies",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "big pinch of chili flake ... maybe about 3 g",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 248.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sambal-oelek",
+      "text": "25-30 g sambal oelek, instead of the Calabrian chilies",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "sambal paste ... like 25 or 30",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 262.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "salt",
+      "text": "About 7-8 g salt (first half), with the aromatics",
+      "quantity": "7 1/2",
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "half of the salt that's in the recipe, which is about 7 or 8 g",
+      "t": 187.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomatoes-crushed",
+      "text": "1 can (28 oz) crushed tomatoes",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "one 28-oz can of good-tasting crushed tomatoes",
+      "t": 300.32
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sugar",
+      "text": "5 g sugar",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of sugar",
+      "t": 310.52
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "salt",
+      "text": "About 7-8 g salt (second half), with the tomatoes",
+      "quantity": "7 1/2",
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "other 7 to 8 g of salt",
+      "t": 316.08
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "water",
+      "text": "1000 g water",
+      "quantity": 1000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1,000 g of water",
+      "t": 320.64
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "1 lb dried rigatoni",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "1 lb of rigatoni",
+      "t": 370.8
+    },
+    {
+      "group": "Finish",
+      "ingredient": "heavy-cream",
+      "text": "100 g heavy cream",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of heavy cream",
+      "t": 766.24
+    },
+    {
+      "group": "Finish",
+      "ingredient": "parmigiano-reggiano",
+      "text": "50 g aged Parmesan, grated",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "grated",
+      "basis": "stated",
+      "evidence": "50 g of grated parmesan cheese",
+      "t": 766.24
+    },
+    {
+      "group": "Finish",
+      "ingredient": "basil-fresh",
+      "text": "10 g fresh basil, chopped",
+      "quantity": 10,
+      "unit": "g",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "10 g of chopped fresh basil",
+      "t": 785.36
+    },
+    {
+      "group": "Finish",
+      "ingredient": "salt",
+      "text": "A two- or three-finger pinch of salt, to taste",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two or three-finger pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "He adds a small pinch after tasting; we estimate 1 g (house rule 4: small estimated salt is counted).",
+      "t": 866.64
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "More grated Parmesan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "shower of that gravelly 24-month parmesan cheese",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 954.76
+    },
+    {
+      "group": "To serve",
+      "ingredient": "black-pepper",
+      "text": "Freshly cracked black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "fresh cracked black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 961.08
+    },
+    {
+      "group": "To serve",
+      "ingredient": "chili-flakes",
+      "text": "A few chili flakes",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a couple of chili flakes",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 964.92
+    },
+    {
+      "group": "To serve",
+      "ingredient": "olive-oil",
+      "text": "A drizzle of olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little drizzle of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 972.88
+    }
+  ],
+  "steps": [
+    {
+      "t": 20,
+      "text": "Heat the oven to 425°F. Heat a large Dutch oven (about 5-7 qt) over medium-high heat."
+    },
+    {
+      "t": 39,
+      "text": "Add a good squeeze of olive oil and the sausage. Press it flat to brown, then keep mashing it into fine crumbs for 4-6 minutes, adding a splash of water if the bottom starts to scorch."
+    },
+    {
+      "t": 179,
+      "text": "Add the grated onion, garlic, Calabrian chilies and half the salt. Cook over medium heat, stirring, 5-6 minutes until soft and the oil turns deep red."
+    },
+    {
+      "t": 300,
+      "text": "Stir in the crushed tomatoes, sugar, the rest of the salt and the water, and bring to a low simmer."
+    },
+    {
+      "t": 371,
+      "text": "Stir in the rigatoni until it is submerged. Turn off the heat."
+    },
+    {
+      "t": 425,
+      "text": "Bake uncovered about 20 minutes, taking the pot out every 5 minutes to scrape the bottom, stir and press the pasta back under the sauce. Stop when the pasta is just al dente; if it is still firm and the pot is dry, add 100-150 g water and bake 3-5 minutes more."
+    },
+    {
+      "t": 765,
+      "text": "Gently fold in the cream, Parmesan and basil. Taste and add a small pinch of salt if needed."
+    },
+    {
+      "t": 875,
+      "text": "Rest 10-15 minutes so the pasta absorbs the sauce and cools slightly."
+    },
+    {
+      "t": 941,
+      "text": "Serve in shallow bowls with sauce from the edges on top, more Parmesan, black pepper, a few chili flakes and a drizzle of olive oil."
+    }
+  ]
+}

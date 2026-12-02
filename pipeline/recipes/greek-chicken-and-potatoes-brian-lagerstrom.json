@@ -1,0 +1,244 @@
+{
+  "slug": "greek-chicken-and-potatoes-brian-lagerstrom",
+  "market": "US",
+  "title": "One-Pan Greek Chicken and Potatoes",
+  "summary": "Dry-brined bone-in chicken thighs and chunky russet wedges tossed in a garlicky olive oil, oregano and lemon marinade, slow-roasted over a little chicken stock until the potatoes soak up the reduced juices, finished with a quick Dijon pan sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/ymeBjJQtWjQ.json"
+  },
+  "cuisine": "Greek",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 90,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The One Pan Dinner I Wish I Knew Sooner' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The one-pan dinner is Greek-style chicken and potatoes. Written recipe for the same video (the page embeds it): https://brianlagerstrom.com/recipes/greek-chicken-and-potatoes/ (serves 4; prep 15 min, cook 1 h 30 min, dry brine 45 min). Servings 4 and times are from the page (the video also says about 15 minutes of active prep and a 70-90 minute bake); the 45-60 minute dry brine and the 15-30 minute rest are not in the times. Chicken: 'just over 2 lbs' of bone-in, skin-on thighs (about 4 large), entered as 2 lb as bought with bone (house rule 12; the page lists 900 g); excess skin and fat trimmed off before cooking are not subtracted. From the written recipe because the video gives no gram amount or only a range: salt 10 g (video: a light two-finger pinch per thigh per side), dried thyme 2 g (video: 2 to 3 g), lemon juice 25 g (video: juice of half the lemon, about 20 to 30 g), russet potatoes 750 g (video: about 2.5 large russets, 2-3 is right), and pan-sauce stock 50 g (video: about 50 to 75 g). Lemon zest: zest of one large lemon, entered as 1 Tbsp (our estimate). Mustard: the video says about 3 g of Dijon (Grey Poupon); the page says 5 g; the video wins. The pan sauce is spooned over the dish, so it is counted in full (house rule 1). The chicken stock is store-bought boxed broth. Not counted: chopped parsley and a little lemon on top (garnish, no amount); the page's pan spray or oil for the baking pan, which the video does not mention. Substitute he mentions and we do not count: 10 g garlic powder for the 45 g fresh garlic.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-bone-in",
+      "text": "Just over 2 lb bone-in, skin-on chicken thighs (about 4 large), excess skin and fat trimmed",
+      "quantity": 735,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "just over 2 lbs of bonein skin on chicken thighs",
+      "amount_note": "As bought, bone-in. He says 'just over 2 lbs'; the written recipe lists 900 g. As bought: 2 lb = 907 g. Counted 735 g after 19% bone, USDA SR28 refuse for NDB 05092 (thigh, fried, batter); the raw thigh record prints 0% (boneless sample).",
+      "t": 16.64
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "salt",
+      "text": "Salt, a light two-finger pinch per thigh per side (about 10 g)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a quick seasoning with salt. just a light little two-finger pinch per thigh, per side",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/greek-chicken-and-potatoes/",
+      "amount_note": "The video gives only pinches; the written recipe's card line '10 g salt' (same video, same 4 thighs) is used.",
+      "t": 92.24
+    },
+    {
+      "group": "Greek marinade",
+      "ingredient": "olive-oil",
+      "text": "50 g extra-virgin olive oil",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 grams of extra virgin olive oil",
+      "t": 158.72
+    },
+    {
+      "group": "Greek marinade",
+      "ingredient": "oregano-dried",
+      "text": "5 g dried oregano",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "five grams of dried oregano",
+      "t": 160.959
+    },
+    {
+      "group": "Greek marinade",
+      "ingredient": "black-pepper",
+      "text": "5 g ground black pepper",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of ground black pepper",
+      "t": 167.36
+    },
+    {
+      "group": "Greek marinade",
+      "ingredient": "thyme-dried",
+      "text": "2-3 g dried thyme",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 to 3 g of dried thyme",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/greek-chicken-and-potatoes/",
+      "amount_note": "The video gives a range, 2 to 3 g; the written recipe's card line '2 g dried thyme' resolves it.",
+      "t": 167.36
+    },
+    {
+      "group": "Greek marinade",
+      "ingredient": "garlic",
+      "text": "45 g garlic cloves, pressed",
+      "quantity": 45,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "45 g of garlic cloves",
+      "t": 175.68
+    },
+    {
+      "group": "Greek marinade",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 1 large lemon",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "take a large lemon and rip the zest off",
+      "amount_source": "our_estimate",
+      "amount_note": "He zests one large lemon (the page: zest of 1 lemon). Our estimate: one large lemon gives about 1 Tbsp of zest.",
+      "t": 230.959
+    },
+    {
+      "group": "Greek marinade",
+      "ingredient": "lemon-juice",
+      "text": "Juice of 1/2 large lemon (20-30 g)",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "the juice of half of that lemon, which is about 20 to",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/greek-chicken-and-potatoes/",
+      "amount_note": "The video gives about 20 to 30 g; the written recipe's card line '25 g fresh lemon juice' resolves it.",
+      "t": 251.84
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "potato-russet",
+      "text": "2-3 large russet potatoes (about 2 1/2), peeled and cut into big 2-inch wedges",
+      "quantity": 750,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "this is about 2.5 russetss actually",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/greek-chicken-and-potatoes/",
+      "amount_note": "The video says 2 to 3 large russets, about 2.5 in his pan; the written recipe's card line '750 g russet potatoes (2.5 large)' gives the weight.",
+      "t": 502.479
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "chicken-broth",
+      "text": "150 g store-bought chicken stock, poured into the pan",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of store-bought box chicken stock",
+      "t": 525.279
+    },
+    {
+      "group": "Pan sauce",
+      "ingredient": "chicken-broth",
+      "text": "50-75 g store-bought chicken stock, to deglaze",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "maybe about 50 to 75 g of store-bought chicken stock",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/greek-chicken-and-potatoes/",
+      "amount_note": "The video gives about 50 to 75 g; the written recipe's card line '50 g additional chicken stock, for the pan sauce' resolves it.",
+      "t": 839.519
+    },
+    {
+      "group": "Pan sauce",
+      "ingredient": "dijon-mustard",
+      "text": "About 3 g Dijon mustard (Grey Poupon)",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "maybe like 3 g",
+      "amount_note": "The video says about 3 g; the written recipe says 5 g. The video wins.",
+      "t": 915.199
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parsley",
+      "text": "Fresh chopped parsley, for the top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some fresh chopped parsley on top",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 1015.44
+    },
+    {
+      "group": "To serve",
+      "ingredient": "lemon-juice",
+      "text": "A little fresh lemon, squeezed on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a tiny tiny bit of lemon on top",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 1024.48
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "Trim excess skin and loose fat from the edges and underside of the chicken thighs. Salt both sides lightly and refrigerate about 45-60 minutes (or overnight)."
+    },
+    {
+      "t": 150,
+      "text": "In a medium bowl whisk the olive oil, dried oregano, black pepper, dried thyme, pressed garlic, the zest of the lemon and the juice of half of it."
+    },
+    {
+      "t": 296,
+      "text": "Peel the russets, halve them through the widest part, and cut into large wedges about 2 inches thick so they cook at the same pace as the chicken."
+    },
+    {
+      "t": 378,
+      "text": "Toss the potatoes and the salted chicken in the marinade, pushing the garlic toward the skin side. Do this no more than about an hour before baking."
+    },
+    {
+      "t": 440,
+      "text": "Lay the potatoes in flat rows in a 9x13 metal baking pan, set the thighs on top skin side up without overlapping, and pour the stock evenly into the pan."
+    },
+    {
+      "t": 580,
+      "text": "Bake at 350°F without convection (on a pizza steel if you have one) for 70-90 minutes, until the thighs read about 185°F inside."
+    },
+    {
+      "t": 735,
+      "text": "Rest 15-30 minutes so the potatoes firm up. Move the potatoes to a platter and the chicken to a plate, and keep both warm in a 175°F oven."
+    },
+    {
+      "t": 836,
+      "text": "Pour the extra stock into the hot pan and scrape up the browned bits. Transfer to a small saucepan, whisk in the Dijon, and boil about 2-3 minutes until it leaves a trail when whisked."
+    },
+    {
+      "t": 990,
+      "text": "Set the chicken on the potatoes, spoon the pan sauce over, and finish with chopped parsley and a little squeeze of lemon."
+    }
+  ]
+}

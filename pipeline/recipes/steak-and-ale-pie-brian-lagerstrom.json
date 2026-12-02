@@ -1,0 +1,449 @@
+{
+  "slug": "steak-and-ale-pie-brian-lagerstrom",
+  "market": "US",
+  "title": "Steak and Ale Pie",
+  "summary": "Individual pub-style pies of broiled, braised chuck and carrots in a thick Guinness and red wine gravy, baked in a tender cream cheese crust.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/uSROE-AoMkk.json"
+  },
+  "cuisine": "British",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 90,
+  "cook_minutes": 240,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The British Pub Food We’ve Been Missing Out On' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe (linked in the video description): https://brianlagerstrom.com/recipes/steak-and-ale-pie/ (6 servings; prep 1 h 30 min, cook 4 h, overnight chill 8 h). The video states nearly every amount in grams and matches the card. Servings: 6 individual pies in 7-oz ramekins (card and video). Times are the card's; the overnight chill (or 30 minutes of cooling for a same-day pie), the 90-minute braise and the rests are not hands-on. Estimates: salt for the beef (2 strong pinches) and onions (a big grip) at 3 g per strong pinch of coarse kosher salt, and 1 g to finish the gravy; none are weighed in the video or on the card. Beef: the 1,300 g trimmed weight he targets is counted, not the 2,000 g bought; the trimmed fat is discarded. Not subtracted, and so likely overstated: (1) the next day he spoons off 75-80% of the solidified fat from the stew, weight not given; (2) he says the filling 'overshoots' 6 x 200 g a bit, leaving some excess, amount not given; all of it is counted in the 6 servings; (3) rolling and cutting leaves 'a decent amount' of dough scrap, which house rule 15 still counts in full. Egg wash counted at 50% (house rule 3); he says about 1 Tbsp cream in it, while the card's steps say 2 Tbsp. Pot oil: the video says 2 Tbsp, the card 2-3 Tbsp; the video wins. Red wine and Guinness are cooking alcohol reduced in the braise and count (house rule 17). The thyme-bay sachet (optional, but he adds it) is removed before serving and not counted; dusting flour and pan spray are not counted. Proxies: Guinness uses regular beer (new slug stout-beer); Better Than Bouillon beef base is a new slug (beef-base-paste) that needs a label record. He once says 'sour cream' while handling the dough; the dough uses cream cheese.",
+  "ingredients": [
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "beef-chuck",
+      "text": "4 1/2-5 lb (about 2,000 g) beef chuck roast, trimmed of large fat seams to about 1,300 g, in 1/2-inch cubes",
+      "quantity": 1300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "4 and 1/2 to 5 lbs of beef chuck roast ... up with about 1300 g of diced beef",
+      "preparation": "trimmed, 1/2-inch cubes",
+      "amount_note": "Trimmed weight. He starts with about 2,000 g of chuck, expects to trim off 500-700 g of fat, and targets about 1,300 g of diced beef (later 'between 1,200 and 13[00] g'); the card says 2,000 g chuck trimmed to 1,200-1,300 g. The trimmed fat is discarded, so the 1,300 g he targets is counted.",
+      "t": 14.559
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "olive-oil",
+      "text": "2-3 Tbsp olive oil, to toss the beef",
+      "quantity": "2 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "of olive oil. let's call it 2 to 3 tablespoons",
+      "amount_note": "He says 2-3 Tbsp (card: 2-3 tablespoons); midpoint used.",
+      "t": 64.4
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "kosher-salt",
+      "text": "2 strong three-finger pinches coarse kosher salt, for the beef",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two strong three finger pinches of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No weight in the video or on the card ('2 strong pinches of salt'). 3 g per strong pinch of coarse kosher salt is our estimate: 2 x 3 g = 6 g.",
+      "t": 67.68
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "olive-oil",
+      "text": "2 Tbsp olive oil, for the pot",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a long ziggy of olive oil. let's call it two tablespoons",
+      "amount_note": "The video says 2 Tbsp; the card's steps say 2-3 Tbsp. The video wins.",
+      "t": 112.24
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "onion",
+      "text": "500 g onion, medium-small dice",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "500 gram of medium to small diced onions",
+      "preparation": "medium-small dice",
+      "t": 114.24
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "kosher-salt",
+      "text": "A big grip of coarse kosher salt, for the onions",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a big old grip of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. 3 g (one strong pinch of coarse kosher salt) is our estimate.",
+      "t": 117.04
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "garlic",
+      "text": "25 g garlic, minced",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of minced garlic",
+      "preparation": "minced",
+      "t": 173.68
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "tomato-paste",
+      "text": "40 g tomato paste",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 g of tomato paste",
+      "t": 217.12
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "butter-unsalted",
+      "text": "60 g unsalted butter",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 g of butter",
+      "t": 217.12
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "flour-all-purpose",
+      "text": "60 g all-purpose flour",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 g of allpurpose flour",
+      "t": 262.32
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "red-wine",
+      "text": "330 g dry red wine (he uses boxed Cabernet)",
+      "quantity": 330,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "330 g of dry red wine",
+      "t": 288.479
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "stout-beer",
+      "text": "440 ml Guinness (one can)",
+      "quantity": 440,
+      "unit": "ml",
+      "basis": "stated",
+      "evidence": "440 mls of guinness",
+      "amount_note": "One 440 ml can. He also says 'maybe three cups', which does not match 440 ml (about 1 3/4 cups); the 440 ml (also on the card) is used.",
+      "t": 298.24
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "beef-base-paste",
+      "text": "15 g Better Than Bouillon beef base",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of better than bouan beef base",
+      "t": 345.52
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "worcestershire-sauce",
+      "text": "15 g Worcestershire sauce",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of wirch",
+      "t": 347.199
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "beef-broth",
+      "text": "1,250 g store-bought beef stock, room temperature",
+      "quantity": 1250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1250 g of store-bought beeftock",
+      "t": 350.0
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "gelatin",
+      "text": "3 packets (21 g) unflavored powdered gelatin, bloomed in the stock",
+      "quantity": 3,
+      "unit": "package",
+      "basis": "stated",
+      "evidence": "bloomed three packets of powdered gelatin",
+      "amount_note": "Three packets; the card lists 21 g, which matches 7 g per envelope.",
+      "t": 354.88
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "carrot",
+      "text": "400 g carrots, medium dice",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 g of medium diced carrot",
+      "preparation": "medium dice",
+      "t": 402.16
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "thyme-fresh",
+      "text": "6 sprigs fresh thyme, tied in a cheesecloth sachet",
+      "quantity": 6,
+      "unit": "sprig",
+      "basis": "stated",
+      "evidence": "optional sache of thyme and bay leaf",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/steak-and-ale-pie/",
+      "amount_note": "No count in the video; the card's ingredient list gives 6 sprigs thyme (its steps say 5-6).",
+      "in_nutrition": false,
+      "excluded_reason": "tied in a sachet and removed before serving",
+      "t": 416.56
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "bay-leaf",
+      "text": "3 bay leaves, in the sachet",
+      "quantity": 3,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "optional sache of thyme and bay leaf",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/steak-and-ale-pie/",
+      "amount_note": "No count in the video; the card's ingredient list gives 3 bay leaves (its steps say 3-4).",
+      "in_nutrition": false,
+      "excluded_reason": "tied in a sachet and removed before serving",
+      "t": 416.56
+    },
+    {
+      "group": "Beef and ale filling",
+      "ingredient": "kosher-salt",
+      "text": "A tiny bit of salt, to finish the reduced gravy",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "i do think you could use like a tiny bit of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "He adds 'a tiny bit... nothing crazy'; 1 g is our estimate.",
+      "t": 980.56
+    },
+    {
+      "group": "Cream cheese pie dough",
+      "ingredient": "flour-all-purpose",
+      "text": "575 g all-purpose flour",
+      "quantity": 575,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "575 grams of all-purpose flour",
+      "t": 556.8
+    },
+    {
+      "group": "Cream cheese pie dough",
+      "ingredient": "sugar",
+      "text": "35 g sugar",
+      "quantity": 35,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "35 gram of sugar",
+      "t": 558.959
+    },
+    {
+      "group": "Cream cheese pie dough",
+      "ingredient": "kosher-salt",
+      "text": "10 g coarse kosher salt",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "and then 10 g of salt",
+      "t": 566.0
+    },
+    {
+      "group": "Cream cheese pie dough",
+      "ingredient": "cream-cheese",
+      "text": "165 g cold cream cheese, in strips",
+      "quantity": 165,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "165 g of cream cheese",
+      "t": 574.16
+    },
+    {
+      "group": "Cream cheese pie dough",
+      "ingredient": "butter-unsalted",
+      "text": "245 g cold unsalted butter, diced",
+      "quantity": 245,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "245 g of butter",
+      "t": 615.04
+    },
+    {
+      "group": "Cream cheese pie dough",
+      "ingredient": "water",
+      "text": "100 g cold water",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of water",
+      "t": 635.12
+    },
+    {
+      "group": "Cream cheese pie dough",
+      "ingredient": "egg",
+      "text": "1 large egg (about 70 g with the yolk below)",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "70 g of eggs, which is one whole egg",
+      "t": 639.92
+    },
+    {
+      "group": "Cream cheese pie dough",
+      "ingredient": "egg-yolk",
+      "text": "1 large egg yolk",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one whole egg plus one yolk",
+      "t": 642.72
+    },
+    {
+      "group": "Assembly and egg wash",
+      "ingredient": "flour-all-purpose",
+      "text": "All-purpose flour, for dusting the counter and pin",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "flour my work surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 1039.28
+    },
+    {
+      "group": "Assembly and egg wash",
+      "ingredient": "canola-oil",
+      "text": "Pan spray, for the ramekins",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "hit my ramkin with a little pan spray",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1163.28
+    },
+    {
+      "group": "Assembly and egg wash",
+      "ingredient": "egg",
+      "text": "Egg wash: 1 egg (beaten with the cream below), brushed thin",
+      "quantity": "1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "this is one whole egg mixed with",
+      "amount_source": "our_estimate",
+      "amount_note": "1 egg stated for the wash; brushed on thinly, so 50% is counted (house rule 3).",
+      "t": 1263.6
+    },
+    {
+      "group": "Assembly and egg wash",
+      "ingredient": "heavy-cream",
+      "text": "Egg wash: about 1 Tbsp heavy cream",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "about a tablespoon of cream",
+      "qualifier": "fluid",
+      "amount_source": "our_estimate",
+      "amount_note": "About 1 Tbsp stated (the card's ingredient list also says 1 T; its steps say 2 Tbsp cream or milk). Egg wash, so 50% is counted (house rule 3).",
+      "t": 1265.28
+    }
+  ],
+  "steps": [
+    {
+      "t": 14,
+      "text": "Cut the large seams of fat out of the chuck, then cut the meat into 1/2-inch cubes, trimming or discarding any piece that is mostly fat. Aim for about 1,300 g of diced beef."
+    },
+    {
+      "t": 62,
+      "text": "Toss the beef with the oil and two strong pinches of salt, spread it in a single layer on a parchment-lined sheet tray, and broil about 6 inches from the element for 6-10 minutes (check often; broilers vary) until well browned. Keep the juices."
+    },
+    {
+      "t": 106,
+      "text": "Meanwhile, heat the oil in a large heavy pot over medium heat, add the onions and a pinch of salt, and sweat 5-6 minutes until soft and translucent."
+    },
+    {
+      "t": 173,
+      "text": "Add the garlic and cook about 90 seconds, then the tomato paste and butter; fry briefly until the paste darkens, without letting it burn."
+    },
+    {
+      "t": 259,
+      "text": "Stir in the flour for 20-30 seconds to make a roux, then deglaze with the red wine and Guinness. Bring to a strong simmer and cook about 2 minutes, stirring."
+    },
+    {
+      "t": 345,
+      "text": "Add the beef base, Worcestershire, and the stock with the gelatin already bloomed in it (bloom it in room-temperature stock, never hot). Bring to a boil."
+    },
+    {
+      "t": 390,
+      "text": "Add the broiled beef with all its juices, the carrots, and the thyme and bay sachet. Cover, turn off the burner, and braise in a 300°F oven for about 90 minutes, until the beef shreds with some pressure but still has bite."
+    },
+    {
+      "t": 491,
+      "text": "Cool about 30 minutes, then refrigerate overnight with the lid ajar (or carry on the same day)."
+    },
+    {
+      "t": 552,
+      "text": "Dough: pulse the flour, sugar and salt in a food processor. Add the cream cheese and pulse 10-15 times, then the cold butter and pulse 10-15 times more to pebble-size pieces. Add the water and the egg and yolk around the edge, pulse a few times, scrape down and pulse again just until evenly hydrated."
+    },
+    {
+      "t": 690,
+      "text": "Divide the dough into six 190-200 g pieces, press each into a rectangle about 1 inch thick, wrap and chill while the filling finishes."
+    },
+    {
+      "t": 835,
+      "text": "Next day, spoon off most (75-80%) of the solid fat, rewarm over medium about 5 minutes until liquid, squeeze out and discard the sachet, and lift the beef and carrots into a bowl."
+    },
+    {
+      "t": 917,
+      "text": "Reduce the liquid over medium-high, stirring every few minutes, 15-20 minutes until reduced by about 80% and a spatula leaves a slow trail. Season, then gently fold the beef and carrots back in."
+    },
+    {
+      "t": 1037,
+      "text": "On a floured surface, roll each dough piece to about 10 x 8 inches. Cut a circle 1-1 1/2 inches wider than a 7-oz ramekin all round for the base, and a lid the size of the ramekin."
+    },
+    {
+      "t": 1161,
+      "text": "Spray the ramekin, line it with the base, add 200 g of filling and press out gaps, add the lid and pinch the edges, tucking them to or below the rim. Twist a spoon in the center for a vent and brush lightly with the egg wash."
+    },
+    {
+      "t": 1293,
+      "text": "Bake on a sheet tray at 425°F for about 30 minutes until deep golden. Rest 5 minutes, unmold, and rest 10-15 minutes more before eating."
+    }
+  ]
+}

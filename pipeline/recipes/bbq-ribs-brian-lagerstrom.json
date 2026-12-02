@@ -1,0 +1,276 @@
+{
+  "slug": "bbq-ribs-brian-lagerstrom",
+  "market": "US",
+  "title": "Oven-to-Grill BBQ Ribs with Onion BBQ Sauce",
+  "summary": "Dry-brined St. Louis ribs baked low and slow in foil, then charred on a hot grill and glazed in layers with a quick homemade onion barbecue sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/rlIL9KcdhM0.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 195,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'I Fixed Your Dad's Rib Recipe' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/dad-ribs (Dad Ribs; serves 4, prep 30 min, cook 3 h 15 min). Not in prep time: the dry brine (at least 2 hours, ideally 12-18 hours, uncovered in the fridge) and the 20-minute rest after the oven. The video states every rub and sauce amount in grams, and the card matches. Ribs: he uses two large racks of St. Louis-style ribs and neither source gives a weight, so we estimate 3 lb per rack (6 lb), entered as bought, bone-in, with a proposed bone-in pork sparerib slug; the lead converts to edible weight. Baby back ribs are his named alternative (not counted). The dry brine (salt, pepper, garlic powder) is all pressed onto the meat and counted in full. BBQ sauce: it is brushed on as a glaze in two or three layers plus a final glaze, but neither the video nor the card says how much of the batch goes on the ribs, so 50% of each sauce ingredient is counted (house rule 10, glaze default); the full batch is in each line's text. The splash of oil for the sauce, the pan spray (or olive oil) on the grill and ribs, and the molasses substitute (brown sugar) have no amounts or are alternatives and are not counted. He gives a broiler alternative for indoor cooking; same ingredients.",
+  "ingredients": [
+    {
+      "group": "Ribs and dry brine",
+      "ingredient": "pork-spareribs-bone-in",
+      "text": "2 large racks St. Louis-style pork ribs (about 6 lb), membrane removed, each cut in half",
+      "quantity": 1905,
+      "unit": "g",
+      "preparation": "membrane removed; each rack cut in half",
+      "basis": "estimated",
+      "evidence": "two large racks of st. louis style ribs",
+      "amount_source": "our_estimate",
+      "amount_note": "As bought, bone-in. No weight in the video or on the card ('2 full slabs'); a St. Louis-cut rack usually weighs 2.5-3.5 lb, and he calls these large, so 3 lb x 2 = 6 lb (our estimate). As bought: 6 lb = 2722 g. Counted 1905 g after 30% bone (refuse for USDA's raw spareribs record, NDB 10088, as reported by CalorieKing).",
+      "t": 24.36
+    },
+    {
+      "group": "Ribs and dry brine",
+      "ingredient": "kosher-salt",
+      "text": "30 g coarse kosher salt",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of salt",
+      "t": 157.84
+    },
+    {
+      "group": "Ribs and dry brine",
+      "ingredient": "garlic-powder",
+      "text": "15 g garlic powder",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of garlic powder",
+      "t": 157.84
+    },
+    {
+      "group": "Ribs and dry brine",
+      "ingredient": "black-pepper",
+      "text": "15 g ground black pepper",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of ground black pepper",
+      "t": 161.32
+    },
+    {
+      "group": "Ribs and dry brine",
+      "ingredient": "canola-oil",
+      "text": "Pan spray (or olive oil), for the grill grates and the ribs",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sprayed liberally with pan spray",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 757.6
+    },
+    {
+      "group": "Onion BBQ sauce (glaze)",
+      "ingredient": "canola-oil",
+      "text": "A splash of neutral oil, for sautéing",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add a splash of oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 544.48
+    },
+    {
+      "group": "Onion BBQ sauce (glaze)",
+      "ingredient": "onion",
+      "text": "100 g onion (about 1/2), grated to a pulp",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "grated",
+      "basis": "estimated",
+      "evidence": "100 g of onion grated",
+      "amount_source": "our_estimate",
+      "amount_note": "100 g stated (full sauce batch). Share on the ribs not stated, so 50% is counted (house rule 10, glaze).",
+      "t": 521.76
+    },
+    {
+      "group": "Onion BBQ sauce (glaze)",
+      "ingredient": "garlic",
+      "text": "15 g garlic (about 4 cloves), minced",
+      "quantity": "7 1/2",
+      "unit": "g",
+      "preparation": "minced",
+      "basis": "estimated",
+      "evidence": "15 g of minced garlic",
+      "amount_source": "our_estimate",
+      "amount_note": "15 g stated (full sauce batch). Share on the ribs not stated, so 50% is counted (house rule 10, glaze).",
+      "t": 550.96
+    },
+    {
+      "group": "Onion BBQ sauce (glaze)",
+      "ingredient": "ketchup",
+      "text": "250 g ketchup",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "250 g of ketchup",
+      "amount_source": "our_estimate",
+      "amount_note": "250 g stated (full sauce batch). Share on the ribs not stated, so 50% is counted (house rule 10, glaze).",
+      "t": 607.24
+    },
+    {
+      "group": "Onion BBQ sauce (glaze)",
+      "ingredient": "molasses",
+      "text": "100 g molasses",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "100 g of molasses",
+      "amount_source": "our_estimate",
+      "amount_note": "100 g stated (full sauce batch). Share on the ribs not stated, so 50% is counted (house rule 10, glaze).",
+      "t": 610.04
+    },
+    {
+      "group": "Onion BBQ sauce (glaze)",
+      "ingredient": "brown-sugar",
+      "text": "Brown sugar, instead of molasses",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sub in brown sugar",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 615.12
+    },
+    {
+      "group": "Onion BBQ sauce (glaze)",
+      "ingredient": "worcestershire-sauce",
+      "text": "30 g Worcestershire sauce",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "30 g of werch",
+      "amount_source": "our_estimate",
+      "amount_note": "30 g stated (full sauce batch). Share on the ribs not stated, so 50% is counted (house rule 10, glaze).",
+      "t": 619.4
+    },
+    {
+      "group": "Onion BBQ sauce (glaze)",
+      "ingredient": "hot-sauce",
+      "text": "20 g hot sauce, preferably Frank's",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 g of hot sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g stated (full sauce batch). Share on the ribs not stated, so 50% is counted (house rule 10, glaze).",
+      "t": 619.4
+    },
+    {
+      "group": "Onion BBQ sauce (glaze)",
+      "ingredient": "apple-cider-vinegar",
+      "text": "20 g apple cider vinegar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 g of apple cider vinegar",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g stated (full sauce batch). Share on the ribs not stated, so 50% is counted (house rule 10, glaze).",
+      "t": 622.48
+    },
+    {
+      "group": "Onion BBQ sauce (glaze)",
+      "ingredient": "mustard-yellow",
+      "text": "20 g yellow mustard",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 g of yellow mustard",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g stated (full sauce batch). Share on the ribs not stated, so 50% is counted (house rule 10, glaze).",
+      "t": 622.48
+    },
+    {
+      "group": "Onion BBQ sauce (glaze)",
+      "ingredient": "chili-powder",
+      "text": "5 g chili powder",
+      "quantity": "2 1/2",
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 g of chili powder",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated (full sauce batch). Share on the ribs not stated, so 50% is counted (house rule 10, glaze).",
+      "t": 626.2
+    },
+    {
+      "group": "Onion BBQ sauce (glaze)",
+      "ingredient": "cayenne",
+      "text": "1 g cayenne pepper",
+      "quantity": "1/2",
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "1 g of cayenne pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "1 g stated (full sauce batch). Share on the ribs not stated, so 50% is counted (house rule 10, glaze).",
+      "t": 629.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 78,
+      "text": "Peel the silver-skin membrane off the bone side of each rack: work a dull knife under it near one end, lift a flap, grip it with a paper towel and pull it off. Cut each rack in half."
+    },
+    {
+      "t": 156,
+      "text": "Mix the salt, garlic powder and black pepper. Divide it among the four rib sections and press it on all sides, pressing the meat into any rub that falls onto the tray."
+    },
+    {
+      "t": 236,
+      "text": "Set the ribs on a wire rack and dry-brine uncovered in the fridge for at least 2 hours, ideally 12-18 hours."
+    },
+    {
+      "t": 282,
+      "text": "Heat the oven to 275°F. Wrap each section meat side down in a double layer of foil, sealing all edges so bones cannot poke through."
+    },
+    {
+      "t": 356,
+      "text": "Bake for 3 hours. The meat should pull apart under a fork but the bones should not slide out. Close the packets back up and rest at least 20 minutes."
+    },
+    {
+      "t": 489,
+      "text": "Sauce: grate the onion to a pulp. In a small saucepan over medium heat, soften the onion and garlic in a splash of oil for about 3 minutes."
+    },
+    {
+      "t": 607,
+      "text": "Stir in the ketchup, molasses, Worcestershire, hot sauce, cider vinegar, mustard, chili powder and cayenne. Simmer gently, partly covered to limit spatter, about 10 minutes until reduced by about a fifth. It thickens further as it cools."
+    },
+    {
+      "t": 756,
+      "text": "Heat a grill to high and oil or spray the grates. Spray the ribs lightly and grill meat side down without sauce for about 1 1/2-2 minutes to char."
+    },
+    {
+      "t": 820,
+      "text": "Brush sauce on the upward side, close the lid and cook about a minute. Flip onto the sauced side, leave it at least a minute so it releases, sauce the new top and cook with the lid closed about 90 seconds until the sugar chars in spots. Finish with one more generous layer on the meaty side and let it cook down until sticky. Keep total grilling to about 7-8 minutes."
+    },
+    {
+      "t": 1049,
+      "text": "Brush on a final glaze off the grill. Turn the ribs bone side up and slice between the bones to serve."
+    }
+  ]
+}

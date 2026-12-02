@@ -1,0 +1,381 @@
+{
+  "slug": "chili-oil-wontons-brian-lagerstrom",
+  "market": "US",
+  "title": "Sichuan-Style Chili Oil Pork Wontons",
+  "summary": "Juicy whipped pork-ginger wontons folded into little purses, gently poached and bathed in a sweet, garlicky, numbing chili oil loosened with starchy cooking water.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/E03dDMwVqP4.json"
+  },
+  "cuisine": "Chinese (Sichuan-style)",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 6,
+  "servings_basis": "estimated",
+  "prep_minutes": 60,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'These Chili Oil Wontons Destroy Takeout' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/chili-oil-wontons (Chili Oil Pork Wontons; yield '34 wontons', prep 1 h, cook 15 min). The 30-60 minutes the folded wontons rest in the fridge are not in the times. Servings: the card's '34 wontons' is a piece count, not portions. He cooks one portion of 6 wontons (two lots of three) and says the batch makes 33-36 (he folds 36 and suggests freezing half), so we use 6 servings of 6 wontons (estimated). Wrappers: one per wonton, 36 per the video; the card says 30-40. Each square wrapper is about 8 g (our estimate, matching USDA's 3 1/2-inch wonton wrapper). The video states every amount and the card matches, except white pepper: the video says 3-5 g and the card says 4 g, which we use. Chili oil: he says the batch is about 50% more than the dumplings need and keeps the extra as a condiment, so 2/3 of each chili-oil ingredient is counted (stated share, house rule 10); the full batch is in each line's text. The 10 g of gochugaru fried in the oil is strained out before the oil is poured over the bowl, so it is not counted; the other 10 g stays in the oil. The starchy cooking water (about 50-60 g; card 60 g) is whisked into the whole chili-oil batch and shares the same 2/3. Gochugaru has no USDA record; the proposed slug uses paprika as a proxy. Peanut oil is the neutral oil he uses. Salt in the cooking water is not counted. Alternatives not counted: 2 g ground black pepper instead of Sichuan peppercorns, balsamic or rice vinegar instead of Chinese black vinegar, 3 g salt instead of MSG, black pepper instead of white pepper, and ground chicken thigh instead of pork.",
+  "ingredients": [
+    {
+      "group": "Chili oil (2/3 of the batch counted)",
+      "ingredient": "gochugaru",
+      "text": "10 g gochugaru (Korean chili flakes), in the bowl",
+      "quantity": "6 2/3",
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 g of goaru chili flakes",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (full batch). He says the batch is about 50% more than the dumplings need, so 1/1.5 = 2/3 is counted (house rule 10, stated share).",
+      "t": 33.36
+    },
+    {
+      "group": "Chili oil (2/3 of the batch counted)",
+      "ingredient": "chili-flakes",
+      "text": "10 g crushed red pepper flakes",
+      "quantity": "6 2/3",
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "10 g of crushed red pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "10 g stated (full batch). He says the batch is about 50% more than the dumplings need, so 1/1.5 = 2/3 is counted (house rule 10, stated share).",
+      "t": 35.12
+    },
+    {
+      "group": "Chili oil (2/3 of the batch counted)",
+      "ingredient": "sesame-seeds",
+      "text": "15 g sesame seeds",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "15 g of sesame seeds",
+      "amount_source": "our_estimate",
+      "amount_note": "15 g stated (full batch). He says the batch is about 50% more than the dumplings need, so 1/1.5 = 2/3 is counted (house rule 10, stated share).",
+      "t": 41.68
+    },
+    {
+      "group": "Chili oil (2/3 of the batch counted)",
+      "ingredient": "garlic",
+      "text": "20 g garlic, minced",
+      "quantity": "13 1/3",
+      "unit": "g",
+      "preparation": "minced",
+      "basis": "estimated",
+      "evidence": "20 g of minced garlic",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g stated (full batch). He says the batch is about 50% more than the dumplings need, so 1/1.5 = 2/3 is counted (house rule 10, stated share).",
+      "t": 43.92
+    },
+    {
+      "group": "Chili oil (2/3 of the batch counted)",
+      "ingredient": "sichuan-peppercorn",
+      "text": "2 g Sichuan peppercorns, coarsely ground",
+      "quantity": "1 1/3",
+      "unit": "g",
+      "preparation": "coarsely ground",
+      "basis": "estimated",
+      "evidence": "2 g of sichuan peppercorns",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated (full batch). He says the batch is about 50% more than the dumplings need, so 1/1.5 = 2/3 is counted (house rule 10, stated share).",
+      "t": 46.8
+    },
+    {
+      "group": "Chili oil (2/3 of the batch counted)",
+      "ingredient": "black-pepper",
+      "text": "2 g ground black pepper, instead of Sichuan peppercorns",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "sub in 2 g of ground black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 58.96
+    },
+    {
+      "group": "Chili oil (2/3 of the batch counted)",
+      "ingredient": "peanut-oil",
+      "text": "400 g peanut oil (or other neutral oil)",
+      "quantity": "266 2/3",
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "400 g of neutral oil ... i'm using peanut oil here",
+      "amount_source": "our_estimate",
+      "amount_note": "400 g stated (full batch). He says the batch is about 50% more than the dumplings need, so 1/1.5 = 2/3 is counted (house rule 10, stated share).",
+      "t": 76.64
+    },
+    {
+      "group": "Chili oil (2/3 of the batch counted)",
+      "ingredient": "gochugaru",
+      "text": "10 g gochugaru, fried in the oil and strained out",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 more g of goaru flakes",
+      "in_nutrition": false,
+      "excluded_reason": "strained out of the oil",
+      "t": 82.08
+    },
+    {
+      "group": "Chili oil (2/3 of the batch counted)",
+      "ingredient": "black-vinegar",
+      "text": "15 g Chinese black vinegar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "15 grams of chinese black vinegar",
+      "amount_source": "our_estimate",
+      "amount_note": "15 g stated (full batch). He says the batch is about 50% more than the dumplings need, so 1/1.5 = 2/3 is counted (house rule 10, stated share).",
+      "t": 245.28
+    },
+    {
+      "group": "Chili oil (2/3 of the batch counted)",
+      "ingredient": "soy-sauce",
+      "text": "30 g soy sauce",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "30 g of soy sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "30 g stated (full batch). He says the batch is about 50% more than the dumplings need, so 1/1.5 = 2/3 is counted (house rule 10, stated share).",
+      "t": 252.959
+    },
+    {
+      "group": "Chili oil (2/3 of the batch counted)",
+      "ingredient": "msg",
+      "text": "2 g MSG",
+      "quantity": "1 1/3",
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 g of msg",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated (full batch). He says the batch is about 50% more than the dumplings need, so 1/1.5 = 2/3 is counted (house rule 10, stated share).",
+      "t": 252.959
+    },
+    {
+      "group": "Chili oil (2/3 of the batch counted)",
+      "ingredient": "salt",
+      "text": "3 g salt, instead of MSG",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "sub in 3 g of salt",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 256.72
+    },
+    {
+      "group": "Chili oil (2/3 of the batch counted)",
+      "ingredient": "honey",
+      "text": "50 g honey",
+      "quantity": "33 1/3",
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 g of honey",
+      "amount_source": "our_estimate",
+      "amount_note": "50 g stated (full batch). He says the batch is about 50% more than the dumplings need, so 1/1.5 = 2/3 is counted (house rule 10, stated share).",
+      "t": 266.4
+    },
+    {
+      "group": "Chili oil (2/3 of the batch counted)",
+      "ingredient": "water",
+      "text": "50-60 g hot starchy wonton cooking water, whisked in before serving",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about 2 oz of my starchy dumpling water, about 50 or 60 g",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chili-oil-wontons",
+      "amount_note": "Video says 50-60 g; card, Chili Oil: '60 g hot wonton poaching water'. 60 g x 2/3 (his stated share of the chili oil, house rule 10) = 40 g.",
+      "t": 1033.6
+    },
+    {
+      "group": "Wonton filling",
+      "ingredient": "pork-ground",
+      "text": "1 lb (450 g) ground pork, about 80/20",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one lb of ground pork",
+      "t": 335.759
+    },
+    {
+      "group": "Wonton filling",
+      "ingredient": "ginger",
+      "text": "10 g ginger, grated (skin on)",
+      "quantity": 10,
+      "unit": "g",
+      "preparation": "grated",
+      "basis": "stated",
+      "evidence": "10 g of grated ginger",
+      "t": 362.0
+    },
+    {
+      "group": "Wonton filling",
+      "ingredient": "garlic",
+      "text": "10 g garlic, minced",
+      "quantity": 10,
+      "unit": "g",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "10 grams of minced garlic",
+      "t": 369.52
+    },
+    {
+      "group": "Wonton filling",
+      "ingredient": "green-onion",
+      "text": "25 g scallions, very finely minced",
+      "quantity": 25,
+      "unit": "g",
+      "preparation": "very finely minced",
+      "basis": "stated",
+      "evidence": "25 gram of very finely minced scallions",
+      "t": 372.8
+    },
+    {
+      "group": "Wonton filling",
+      "ingredient": "salt",
+      "text": "10 g salt",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of salt",
+      "t": 379.28
+    },
+    {
+      "group": "Wonton filling",
+      "ingredient": "sugar",
+      "text": "5 g sugar",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of sugar",
+      "t": 379.28
+    },
+    {
+      "group": "Wonton filling",
+      "ingredient": "white-pepper",
+      "text": "3-5 g white pepper (card: 4 g)",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 to 5 g of white pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/chili-oil-wontons",
+      "amount_note": "Video gives a range of 3-5 g; card, Wonton Filling: '4 g white pepper', inside that range.",
+      "t": 381.84
+    },
+    {
+      "group": "Wonton filling",
+      "ingredient": "soy-sauce",
+      "text": "10 g soy sauce",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of soy sauce",
+      "t": 385.12
+    },
+    {
+      "group": "Wonton filling",
+      "ingredient": "sesame-oil",
+      "text": "10 g sesame oil",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of sesame oil",
+      "t": 387.28
+    },
+    {
+      "group": "Wonton filling",
+      "ingredient": "egg",
+      "text": "1 large egg",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one large egg",
+      "t": 390.479
+    },
+    {
+      "group": "Wontons",
+      "ingredient": "wonton-wrapper",
+      "text": "36 square wonton wrappers (about 3 1/2 inch)",
+      "quantity": 288,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "makes about 33 to 36 dumplings ... grab one of my wantton skins",
+      "amount_source": "our_estimate",
+      "amount_note": "36 wrappers, one per wonton (he folds 36; card: 30-40). 36 x 8 g per 3 1/2-inch square wrapper (our conversion, as USDA's wonton wrapper portion) = 288 g.",
+      "t": 651.92
+    },
+    {
+      "group": "Wontons",
+      "ingredient": "salt",
+      "text": "Two four-finger pinches of salt, for the cooking water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "two four-finger pinches of salt",
+      "in_nutrition": false,
+      "excluded_reason": "salt in the cooking water",
+      "t": 914.48
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "Chili oil: in a heatproof bowl, mix half the gochugaru with the crushed red pepper, sesame seeds, garlic and ground Sichuan peppercorns."
+    },
+    {
+      "t": 74,
+      "text": "In a small pot over medium-high heat, heat the peanut oil with the other half of the gochugaru for 3-4 minutes, to about 350°F, until the flakes sizzle and turn brick red. Turn off the heat."
+    },
+    {
+      "t": 157,
+      "text": "Pour the hot oil through a small strainer over the bowl, discarding the fried flakes. Let cool about 10 minutes, to hot-coffee temperature."
+    },
+    {
+      "t": 234,
+      "text": "Stir in the black vinegar, soy sauce, MSG and honey. Set aside; the batch makes more than you need."
+    },
+    {
+      "t": 336,
+      "text": "Filling: put the pork in a bowl with the ginger, garlic, scallions, salt, sugar, white pepper, soy sauce, sesame oil and egg. Mix, then beat it hard by hand for 3-4 minutes until sticky and paste-like."
+    },
+    {
+      "t": 637,
+      "text": "Keep the wrappers under a damp paper towel. Put about 15 g (1 Tbsp) of filling in the center of a wrapper, wet the edges, fold into a triangle and press out all the air while sealing."
+    },
+    {
+      "t": 708,
+      "text": "Pleat the top edge into about six firm folds and pinch them together into a small purse. (Simpler: cross the two side corners of the triangle and press them together.) Repeat to make about 36."
+    },
+    {
+      "t": 862,
+      "text": "Cover the tray and refrigerate 30-60 minutes so the wrappers bond to the filling. Freeze any you won't cook on the tray, then bag them."
+    },
+    {
+      "t": 911,
+      "text": "Bring about 4 quarts of water to a boil and salt it well. Lower the wontons in a few at a time, holding each batch a few seconds so they don't stick, then turn the heat to low and poach just below a simmer about 4 minutes."
+    },
+    {
+      "t": 976,
+      "text": "Lift the wontons out, blot off excess water and put about six in each warm bowl."
+    },
+    {
+      "t": 1032,
+      "text": "Whisk about 60 g of the hot cooking water into the chili oil until slightly emulsified. Spoon it generously over each portion, scooping up the flakes, garlic and seeds from the bottom, and serve."
+    }
+  ]
+}

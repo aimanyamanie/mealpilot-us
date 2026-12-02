@@ -1,0 +1,143 @@
+{
+  "slug": "restaurant-style-salsa-brian-lagerstrom",
+  "market": "US",
+  "title": "Quick Restaurant-Style Tomato Salsa",
+  "summary": "A no-cook, cantina-style salsa: onion, jalapeño, garlic and cilantro pulsed with lime and vinegar, then pulsed briefly with tomato sauce and fire-roasted diced tomatoes.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/f_h6XNKqYJE.json"
+  },
+  "cuisine": "Mexican",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 16,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 0,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Stop Buying Salsa. Make These Instead.' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes three salsas; this file is salsa 1 of 3. Written recipe: https://www.brianlagerstrom.com/recipes/restaurant-style-tomato-salsa ('Quick Restaurant Style Tomato Salsa'; yield 2 cups, prep 10 min, no cooking). Servings: a component (house rule 14); the card's 2 cups = 16 servings of 2 Tbsp (estimated; the stated ingredients weigh about 590 g, a little more than 2 cups). All amounts are from the video except the onion: he says half a white onion and the card weighs it at 100 g, so the card's 100 g is used. The jalapeño is about 50 g (one pepper), ribs removed; poblano (milder) or serrano (hotter) are substitutes he mentions, not used. Fire-roasted diced tomatoes have no USDA record; they use the plain canned diced tomato record (proxy). Keeps 4-5 days in the fridge; best on days 1-2.",
+  "ingredients": [
+    {
+      "group": "Salsa",
+      "ingredient": "onion",
+      "text": "1/2 white onion (100 g), medium-small chop",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "half of a white onion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/restaurant-style-tomato-salsa",
+      "amount_note": "The video says half of a white onion; the card weighs it at 100 g.",
+      "preparation": "medium-small chop",
+      "t": 29.08
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "jalapeno",
+      "text": "1 jalapeño (about 50 g), ribs removed",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one jalapeño, or about 50 g worth",
+      "preparation": "top cut off, flesh cut away from the ribs",
+      "t": 66.92
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "garlic",
+      "text": "10 g garlic, cloves halved",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of garlic",
+      "t": 110.68
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "cilantro",
+      "text": "10 g fresh cilantro",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of fresh cilantro",
+      "t": 117.2
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "lime-juice",
+      "text": "10 g fresh lime juice (about 1/2 lime)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10-g of fresh lime juice",
+      "t": 117.2
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "white-vinegar",
+      "text": "5 g white distilled vinegar",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5-g of white distilled vinegar",
+      "t": 126.72
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "salt",
+      "text": "5 g salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5-g of salt",
+      "t": 149.0
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "tomato-sauce",
+      "text": "200 g canned tomato sauce (or tomato purée)",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200-g of tomato sauce",
+      "t": 198.76
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "tomatoes-canned-diced",
+      "text": "200 g canned fire-roasted diced tomatoes",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200-g of diced fire roasted tomatoes",
+      "t": 208.68
+    }
+  ],
+  "steps": [
+    {
+      "t": 29,
+      "text": "Cut the onion into a medium-small dice and cut the jalapeño flesh away from the ribs, so they break down evenly in the processor."
+    },
+    {
+      "t": 110,
+      "text": "Put the onion, jalapeño, halved garlic cloves, cilantro, lime juice, vinegar and salt in a food processor and pulse 30-45 seconds, scraping down, then about 15 seconds more until coarse."
+    },
+    {
+      "t": 198,
+      "text": "Add the tomato sauce and fire-roasted diced tomatoes and pulse 15-20 seconds, just until combined but still a little chunky."
+    },
+    {
+      "t": 287,
+      "text": "Taste for salt and serve with thin, salty tortilla chips, or chill."
+    }
+  ]
+}

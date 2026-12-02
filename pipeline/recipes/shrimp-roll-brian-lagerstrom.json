@@ -1,0 +1,225 @@
+{
+  "slug": "shrimp-roll-brian-lagerstrom",
+  "market": "US",
+  "title": "Argentine Red Shrimp Roll",
+  "summary": "A lobster-roll stand-in: gently poached Argentine red shrimp, chopped and dressed with mayo, lemon and chives, piled into toasted split-top brioche buns.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/43faOzwh7nc.json"
+  },
+  "cuisine": "American (New England)",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Skip the $40 Lobster Roll. Make This Instead.' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The 'budget lobster roll' is a shrimp roll made with wild Argentine red shrimp, which he says taste and eat like lobster. Written recipe: https://brianlagerstrom.com/recipes/shrimp-roll (Shrimp Roll (The Easier Cheaper Lobster Roll); embeds this video; 4 rolls, prep 15 min, cook 10 min, plus 20 min chilling, which is not in the times). Servings: 4 rolls per the card. The video builds one roll with 'about 3 oz' of salad plus a few more shrimp; the full salad (600 g raw shrimp plus about 160 g dressing) is roughly 150 g per roll for 4 rolls, so the card's 4 is used. The video states the poach, shrimp and dressing amounts and the card matches. Poaching liquid (3000 g water, 120 g salt, 90 g sugar, 1 lemon) is drained off and not counted. Shrimp: 600 g raw, peeled and deveined, 21/25 size; Argentine red shrimp have no USDA record, so generic raw shrimp is used. Chives: 20 g in all, about 15 g in the salad and the rest on top, all counted. Lemon zest of 1 lemon is our estimate of 1 Tbsp. From the card: 4 split-top brioche buns and 1 Tbsp oil for toasting (video: 'a little bit of oil'). The brioche-bun slug's 71 g bun is a burger bun; split-top hot dog buns are probably lighter, so bread may be overstated. Not counted: the mayo spread inside each bun and the cracked black pepper (no amounts), and Old Bay, which he only suggests. He names wild Gulf shrimp or farmed white shrimp as alternatives.",
+  "ingredients": [
+    {
+      "group": "Poach (drained off)",
+      "ingredient": "water",
+      "text": "3000 g water",
+      "quantity": 3000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3,000 g of water",
+      "in_nutrition": false,
+      "excluded_reason": "poaching liquid, drained off",
+      "t": 37.04
+    },
+    {
+      "group": "Poach (drained off)",
+      "ingredient": "kosher-salt",
+      "text": "120 g coarse kosher salt",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "120 g of salt",
+      "in_nutrition": false,
+      "excluded_reason": "poaching liquid, drained off",
+      "t": 44.719
+    },
+    {
+      "group": "Poach (drained off)",
+      "ingredient": "sugar",
+      "text": "90 g granulated sugar",
+      "quantity": 90,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "90 g of sugar",
+      "in_nutrition": false,
+      "excluded_reason": "poaching liquid, drained off",
+      "t": 47.68
+    },
+    {
+      "group": "Poach (drained off)",
+      "ingredient": "lemon-juice",
+      "text": "1 lemon, halved, juiced into the pot with the halves",
+      "quantity": 1,
+      "unit": "lemon",
+      "basis": "stated",
+      "evidence": "two halves of a whole lemon",
+      "in_nutrition": false,
+      "excluded_reason": "poaching liquid, drained off",
+      "t": 47.68
+    },
+    {
+      "group": "Shrimp salad",
+      "ingredient": "shrimp",
+      "text": "600 g raw Argentine red shrimp (21/25), peeled and deveined",
+      "quantity": 600,
+      "unit": "g",
+      "preparation": "poached, chilled, cut into 1/2-inch pieces and patted dry",
+      "basis": "stated",
+      "evidence": "600 grams of red argentinian shrimp",
+      "t": 83.119
+    },
+    {
+      "group": "Shrimp salad",
+      "ingredient": "mayonnaise",
+      "text": "120 g mayonnaise (he likes Duke's)",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "120 g of mayonnaise",
+      "t": 441.68
+    },
+    {
+      "group": "Shrimp salad",
+      "ingredient": "salt",
+      "text": "3 g salt",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of salt",
+      "t": 446.96
+    },
+    {
+      "group": "Shrimp salad",
+      "ingredient": "chives",
+      "text": "20 g chives, finely cut (about 15 g in the salad, the rest on top)",
+      "quantity": 20,
+      "unit": "g",
+      "preparation": "finely cut",
+      "basis": "stated",
+      "evidence": "20 gram of minced chives ... about 15 grams or so",
+      "t": 449.759
+    },
+    {
+      "group": "Shrimp salad",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 1 lemon",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "one whole lemon ... rip off the zest",
+      "amount_source": "our_estimate",
+      "amount_note": "Zest of 1 lemon stated; we take it as 1 Tbsp of grated peel.",
+      "t": 455.919
+    },
+    {
+      "group": "Shrimp salad",
+      "ingredient": "lemon-juice",
+      "text": "15 g lemon juice (about 1/4 lemon)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g worth of juice",
+      "t": 477.44
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "brioche-bun",
+      "text": "4 split-top brioche hot dog buns",
+      "quantity": 4,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "brios style hot dog buns",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shrimp-roll",
+      "amount_note": "Card, Assembly: '4 brioche buns, split-top'. The video shows one roll and gives no count.",
+      "t": 593.12
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "canola-oil",
+      "text": "1 Tbsp neutral oil, for toasting the buns",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add a little bit of oil into my pan",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shrimp-roll",
+      "amount_note": "Card, Assembly: '1 tbsp oil, for toasting buns'. The video says only 'a little bit of oil'.",
+      "t": 627.6
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "mayonnaise",
+      "text": "Mayonnaise, a thin layer inside each bun",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "slather on a little bit of mayo",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 682.8
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "black-pepper",
+      "text": "Freshly cracked black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a couple cracks of fresh pepper",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 707.44
+    }
+  ],
+  "steps": [
+    {
+      "t": 37,
+      "text": "In a deep stockpot, combine the water, salt and sugar. Squeeze in the lemon halves, drop them in, and bring to a strong simmer."
+    },
+    {
+      "t": 143,
+      "text": "Turn off the heat and add all the shrimp at once; the water drops to about 190-200°F. Stir once and poach for 3 minutes, until they curl into a C and are almost opaque in the center (add 30-45 seconds for larger shrimp)."
+    },
+    {
+      "t": 255,
+      "text": "Lift the shrimp onto a tray and chill in the fridge about 20 minutes."
+    },
+    {
+      "t": 373,
+      "text": "Cut the cold shrimp into roughly 1/2-inch pieces, about the size of a peanut M&M. Blot them in a bowl with paper towel until dry."
+    },
+    {
+      "t": 439,
+      "text": "Add the mayonnaise, salt and most of the chives, then zest the lemon over and add the lemon juice. Fold gently and taste for salt and lemon. Dress just before serving."
+    },
+    {
+      "t": 626,
+      "text": "Heat the oil in a pan over medium heat. Open the split-top buns and toast them cut side down about 90 seconds, until evenly golden."
+    },
+    {
+      "t": 681,
+      "text": "Spread a little mayo inside each bun, pile in the shrimp salad, and finish with a little cracked pepper and the remaining chives. Press the bun closed around the filling and serve."
+    }
+  ]
+}

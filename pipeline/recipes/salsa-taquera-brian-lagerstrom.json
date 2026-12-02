@@ -1,0 +1,199 @@
+{
+  "slug": "salsa-taquera-brian-lagerstrom",
+  "market": "US",
+  "title": "Salsa Taquera (Fried Dried-Chile Salsa)",
+  "summary": "Toasted and soaked guajillo, árbol and ancho chiles blended with roasted and broiled tomato, tomatillo, onion and garlic, then fried briefly in hot oil for a deep, smoky, spicy red salsa.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/f_h6XNKqYJE.json"
+  },
+  "cuisine": "Mexican",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 16,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Stop Buying Salsa. Make These Instead.' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes three salsas; this file is salsa 3 of 3. Written recipe: https://brianlagerstrom.com/recipes/salsa-taquera/ (print card: https://brianlagerstrom.com/wprm_print/salsa-taquera-dried-chile-salsa; 'Salsa Taquera (Dried Chile Salsa)'; yield 2 cups, prep 15 min, cook 30 min). Servings: a component (house rule 14); the card's 2 cups = 16 servings of 2 Tbsp (estimated). All amounts are from the video; the card agrees except the árbol (card 1-2 g, its instructions 2-3 g; the video's 2 g is used). Guajillo and árbol use the USDA sun-dried hot chile record (dried-chili). The chiles soak in about 1 quart of water that is poured off (not counted); 120 g of that soaking liquid goes into the salsa (counted as water). Frying oil: he says 2-3 Tbsp of oil and the card says 2-3 Tbsp neutral oil; we count the midpoint, 2 1/2 Tbsp, all of which stays in the salsa (our estimate). The frying step is optional in his words but he does it, so the oil counts. Not in the times: 10-15 minutes soaking and 10 minutes steaming in the blender, then cooling.",
+  "ingredients": [
+    {
+      "group": "Salsa",
+      "ingredient": "dried-chili",
+      "text": "20 g guajillo chiles (about 3), stemmed, seeded and torn",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "exactly 20 g",
+      "preparation": "stemmed, seeded, torn into pieces",
+      "t": 991.12
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "dried-chili",
+      "text": "2 g chiles de árbol (4-6), stemmed and seeded",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g worth",
+      "preparation": "stemmed, seeded",
+      "t": 1012.8
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "ancho-chili",
+      "text": "5 g ancho chile, stemmed, seeded and torn",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of ancho chili",
+      "preparation": "stemmed, seeded, torn",
+      "t": 1051.56
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "water",
+      "text": "About 1 quart water, for soaking the toasted chiles",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "quart's worth of water",
+      "in_nutrition": false,
+      "excluded_reason": "soaking water, poured off (120 g added back below)",
+      "t": 1122.92
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "tomato",
+      "text": "200 g ripe tomatoes, halved",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of fresh tomatoes",
+      "preparation": "halved",
+      "t": 1148.72
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "tomatillo",
+      "text": "275 g tomatillos, husked and halved",
+      "quantity": 275,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "275 g of those",
+      "preparation": "husked, halved",
+      "t": 1159.48
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "onion",
+      "text": "50 g white onion",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of white onion",
+      "t": 1162.16
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "garlic",
+      "text": "3 garlic cloves (about 10 g)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three cloves of garlic, about 10 g",
+      "t": 1170.24
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "white-vinegar",
+      "text": "10 g white distilled vinegar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of white distilled vinegar",
+      "t": 1266.16
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "sugar",
+      "text": "2 g sugar (a strong two-finger pinch)",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 2 g of sugar",
+      "t": 1268.8
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "salt",
+      "text": "8 g salt",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 g of salt",
+      "t": 1273.28
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "water",
+      "text": "120 g chile soaking liquid (or fresh water if it tastes bitter)",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "120 g of chili liquid",
+      "t": 1313.84
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "canola-oil",
+      "text": "2-3 Tbsp neutral oil, for frying the salsa",
+      "quantity": "2 1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "2 to 3 tbsp of oil",
+      "amount_source": "our_estimate",
+      "amount_note": "He says 2-3 Tbsp and the card says 2-3 Tbsp neutral oil; we count the midpoint, 2 1/2 Tbsp. The salsa is fried in it and keeps all of it.",
+      "t": 1404.88
+    }
+  ],
+  "steps": [
+    {
+      "t": 953,
+      "text": "Stem and seed the guajillo, árbol and ancho chiles and tear them into small pieces."
+    },
+    {
+      "t": 1063,
+      "text": "Toast the chiles in a dry pot over medium heat, stirring constantly, 2-3 minutes until fragrant. Take off the heat, cover with about a quart of water and soak 10-15 minutes."
+    },
+    {
+      "t": 1143,
+      "text": "Spread the tomatoes, tomatillos, onion and garlic (tucked under) on a parchment-lined tray and roast at 450°F for 15-18 minutes, then broil about 2 minutes for some char."
+    },
+    {
+      "t": 1234,
+      "text": "Scrape the vegetables and juices into a blender, add the drained chiles, vinegar, sugar and salt, cover and let steam about 10 minutes. Taste the soaking liquid and keep 120 g of it if it isn't bitter."
+    },
+    {
+      "t": 1310,
+      "text": "Add the 120 g of soaking liquid and blend on medium about 15 seconds, until the skins break down but the salsa keeps a little texture."
+    },
+    {
+      "t": 1390,
+      "text": "Heat the oil in the empty pot over medium-high until it shimmers, add the salsa (it spits) and fry, stirring, 90 seconds to 2 minutes until it thickens."
+    },
+    {
+      "t": 1466,
+      "text": "Spread in a shallow bowl and chill. Serve with thick tortilla chips or on tacos."
+    }
+  ]
+}

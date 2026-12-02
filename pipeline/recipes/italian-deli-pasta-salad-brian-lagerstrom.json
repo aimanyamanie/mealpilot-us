@@ -1,0 +1,359 @@
+{
+  "slug": "italian-deli-pasta-salad-brian-lagerstrom",
+  "market": "US",
+  "title": "Italian Deli Pasta Salad with Blended Italian Dressing",
+  "summary": "Extra-tender rotini seasoned with vinegar while hot, then folded with Genoa salami, fresh mozzarella, Kalamata olives, pepperoncini, sun-dried tomatoes, bell pepper and coarse aged Parmesan in an emulsified, red-pepper-spiked Italian dressing.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/lo2pf0pYB9U.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 12,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'I Broke Italy's #1 Pasta Rule For Perfect Pasta Salad' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). (YouTube also lists it as 'Fully Loaded Italian Pasta Salad With Homemade Dressing'.) Written recipe: https://brianlagerstrom.com/recipes/italian-deli-pasta-salad/ (serves 6; prep 30 min, cook 12 min, plus 15 min cooling). Servings: in the video he says it 'makes about eight portions', though hungry eaters may make it five or six; we use the video's 8 (it is a side dish), the card says 6. Cooling (10-15 min) is not in the times. Every amount is stated in grams in the video except: the rotini (video: 225-235 g; we use the card's 235 g), the oil tossed with the hot pasta (video: 'a nice squirt'; card: 2 tsp 'olive oil or neutral oil', so olive oil, the first-named option), and the red bell pepper and salami, which he gives as ranges. Bell pepper: '60 to 75 g' while prepping, '65 to 75 g' when adding (card 60-75 g); we use 70 g. Salami: '100 to 115 g' while prepping and '100 g' when adding; we use the 100 g he adds (card 110 g). Mozzarella: 100 g in the video (card 100-150 g). Dressing (house rule 10): the full batch is listed in each line's text; he adds 150 g, 'about half of what we made', and keeps the rest for later. By weight the batch is about 356.5 g (355 g of weighed ingredients plus about 1.5 g of dried herbs and spices), so 150 g is 42%, and each dressing line counts 42% of the batch. Not counted: the pasta water and its 45 g salt (house rule 4), the extra dressing and Parmesan the card suggests for serving (not in the video). He uses peanut oil in the dressing (canola or avocado also fine; not olive oil). Grainy mustard, Kalamata olives, pepperoncini, Genoa salami, oil-packed sun-dried tomatoes and dried basil are new slugs (proxies, if any, named in drafts/new_h2.csv). Mozzarella is a firm fresh cow's-milk ball, so USDA whole-milk mozzarella. Aged Parmesan is coarsely grated, weighed (Parmigiano: animal rennet).",
+  "ingredients": [
+    {
+      "group": "Pasta",
+      "ingredient": "water",
+      "text": "About 2,000 g (2 qt) water, for boiling",
+      "quantity": 2000,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "roughly 2,000 g of water, or about 2 qt",
+      "in_nutrition": false,
+      "excluded_reason": "pasta cooking water, drained",
+      "t": 23.12
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "kosher-salt",
+      "text": "45 g kosher salt, for the pasta water",
+      "quantity": 45,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 45 g of salt",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water",
+      "t": 29.52
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "235 g dried rotini or fusilli",
+      "quantity": 235,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "somewhere between 225 and 235 g of rotini or fusilli",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/italian-deli-pasta-salad/",
+      "amount_note": "Video: 225-235 g; the card's pasta salad list gives 235 g, which we use.",
+      "t": 284.84
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "white-vinegar",
+      "text": "25 g white distilled vinegar, tossed with the hot pasta",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add 25 g of white distilled vinegar",
+      "t": 375.04
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "olive-oil",
+      "text": "2 tsp olive oil or neutral oil, tossed with the hot pasta",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a nice squirt of oil so that things don't stick together",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/italian-deli-pasta-salad/",
+      "amount_note": "Video: 'a nice squirt of oil'; card: 2 tsp olive oil or neutral oil. Olive oil is the first-named option (house rule 9).",
+      "t": 377.8
+    },
+    {
+      "group": "Dressing (150 g of the batch used)",
+      "ingredient": "onion-red",
+      "text": "20 g red onion, chopped and rinsed",
+      "quantity": 8.4,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "20 g of rinsed red onion",
+      "amount_source": "our_estimate",
+      "amount_note": "20 g stated (full batch). He adds 150 g of a ~356.5 g batch = 42% (house rule 10): 20 x 0.42 = 8.4 g.",
+      "t": 51.88
+    },
+    {
+      "group": "Dressing (150 g of the batch used)",
+      "ingredient": "garlic",
+      "text": "1 garlic clove (about 5 g)",
+      "quantity": 2.1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "one garlic clove, which is somewhere in the ballpark of about 5 g",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated (full batch). 42% of the batch used (house rule 10): 5 x 0.42 = 2.1 g.",
+      "t": 60.44
+    },
+    {
+      "group": "Dressing (150 g of the batch used)",
+      "ingredient": "bell-pepper-red",
+      "text": "15 g red bell pepper, chopped",
+      "quantity": 6.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "15 g of chopped red bell pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "15 g stated (full batch). 42% of the batch used (house rule 10): 15 x 0.42 = 6.3 g.",
+      "t": 65.6
+    },
+    {
+      "group": "Dressing (150 g of the batch used)",
+      "ingredient": "mustard-whole-grain",
+      "text": "25 g grainy mustard",
+      "quantity": 10.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 g of grainy mustard",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (full batch). 42% of the batch used (house rule 10): 25 x 0.42 = 10.5 g.",
+      "t": 84.84
+    },
+    {
+      "group": "Dressing (150 g of the batch used)",
+      "ingredient": "red-wine-vinegar",
+      "text": "25 g red wine vinegar",
+      "quantity": 10.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 g of red wine vinegar",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated (full batch). 42% of the batch used (house rule 10): 25 x 0.42 = 10.5 g.",
+      "t": 93.84
+    },
+    {
+      "group": "Dressing (150 g of the batch used)",
+      "ingredient": "white-vinegar",
+      "text": "45 g white distilled vinegar",
+      "quantity": 18.9,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "45 g of white distilled",
+      "amount_source": "our_estimate",
+      "amount_note": "45 g stated (full batch). 42% of the batch used (house rule 10): 45 x 0.42 = 18.9 g.",
+      "t": 96.24
+    },
+    {
+      "group": "Dressing (150 g of the batch used)",
+      "ingredient": "oregano-dried",
+      "text": "1/4 tsp dried oregano",
+      "quantity": 0.105,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "1/4 tsp of dried oregano",
+      "amount_source": "our_estimate",
+      "amount_note": "1/4 tsp stated (full batch). 42% of the batch used (house rule 10): 0.25 x 0.42 = 0.105 tsp.",
+      "t": 113.24,
+      "qualifier": "leaves"
+    },
+    {
+      "group": "Dressing (150 g of the batch used)",
+      "ingredient": "basil-dried",
+      "text": "1/4 tsp dried basil",
+      "quantity": 0.105,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "1/4 tsp of dried basil",
+      "amount_source": "our_estimate",
+      "amount_note": "1/4 tsp stated (full batch). 42% of the batch used (house rule 10): 0.25 x 0.42 = 0.105 tsp.",
+      "t": 114.96,
+      "qualifier": "leaves"
+    },
+    {
+      "group": "Dressing (150 g of the batch used)",
+      "ingredient": "chili-flakes",
+      "text": "1/4 tsp red pepper flakes",
+      "quantity": 0.105,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a 1/4 tsp each of red pepper flake",
+      "amount_source": "our_estimate",
+      "amount_note": "1/4 tsp stated (full batch). 42% of the batch used (house rule 10): 0.25 x 0.42 = 0.105 tsp.",
+      "t": 117.6
+    },
+    {
+      "group": "Dressing (150 g of the batch used)",
+      "ingredient": "black-pepper",
+      "text": "1/4 tsp ground black pepper",
+      "quantity": 0.105,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a 1/4 tsp each of red pepper flake and ground black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "1/4 tsp stated (full batch). 42% of the batch used (house rule 10): 0.25 x 0.42 = 0.105 tsp.",
+      "t": 117.6,
+      "qualifier": "ground"
+    },
+    {
+      "group": "Dressing (150 g of the batch used)",
+      "ingredient": "sugar",
+      "text": "15 g sugar",
+      "quantity": 6.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "15 g of sugar and 5 g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "15 g stated (full batch). 42% of the batch used (house rule 10): 15 x 0.42 = 6.3 g.",
+      "t": 119.24
+    },
+    {
+      "group": "Dressing (150 g of the batch used)",
+      "ingredient": "kosher-salt",
+      "text": "5 g kosher salt",
+      "quantity": 2.1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated (full batch; card: kosher salt). 42% of the batch used (house rule 10): 5 x 0.42 = 2.1 g.",
+      "t": 121.92
+    },
+    {
+      "group": "Dressing (150 g of the batch used)",
+      "ingredient": "peanut-oil",
+      "text": "200 g neutral oil (peanut used; canola or avocado also fine)",
+      "quantity": 84,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "200 g of neutral oil. i'm using peanut oil here",
+      "amount_source": "our_estimate",
+      "amount_note": "200 g stated (full batch). Batch = 20+5+15+25+25+45+15+5+200 = 355 g weighed + about 1.5 g dried herbs and spices = 356.5 g; he adds 150 g, so 150 / 356.5 = 42% (house rule 10). 200 x 0.42 = 84 g.",
+      "t": 173.44
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "kalamata-olives",
+      "text": "100 g pitted Kalamata olives, cut in 2-3 pieces",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of kalamata olives",
+      "preparation": "pitted, cut in 2-3 pieces",
+      "t": 507.24
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "bell-pepper-red",
+      "text": "60-75 g red bell pepper, medium-small dice (70 g used)",
+      "quantity": 70,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "65 to 75 g of chopped red bell pepper",
+      "preparation": "medium-small dice",
+      "t": 741.52
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "pepperoncini",
+      "text": "50 g pepperoncini, chopped",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of pepperoncini dogs",
+      "preparation": "chopped",
+      "t": 744.2
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "salami-genoa",
+      "text": "100 g thin-sliced Genoa salami, cut in ribbons or squares",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of my chopped salami",
+      "preparation": "cut in ribbons or small squares",
+      "t": 747.4
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "mozzarella-whole-milk",
+      "text": "100 g firm fresh cow's-milk mozzarella, small dice",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of my milky fresh mozzarella",
+      "preparation": "medium-small dice",
+      "t": 738.32
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "sun-dried-tomatoes-oil-packed",
+      "text": "100 g oil-packed sun-dried tomatoes, chopped",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 100 g of chopped oil-packed",
+      "preparation": "blotted, chopped",
+      "t": 724.76
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "parmigiano-reggiano",
+      "text": "75 g aged Parmesan, coarsely grated",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of nice-tasting aged parmesan",
+      "preparation": "coarsely grated",
+      "t": 790.24
+    }
+  ],
+  "steps": [
+    {
+      "t": 23,
+      "text": "Bring about 2 quarts of water to a hard boil in a medium saucepan and add the salt."
+    },
+    {
+      "t": 50,
+      "text": "Dressing: put the rinsed red onion, garlic, red bell pepper, grainy mustard, both vinegars, oregano, basil, pepper flakes, black pepper, sugar and salt in a tall container and blend with an immersion blender until smooth."
+    },
+    {
+      "t": 173,
+      "text": "With the blender running, stream in the neutral oil slowly until the dressing is thick and fully emulsified. It keeps refrigerated for weeks."
+    },
+    {
+      "t": 285,
+      "text": "Boil the rotini about 25% longer than the package says (about 11-11 1/2 minutes) so it is softer than al dente; it firms up as it cools."
+    },
+    {
+      "t": 352,
+      "text": "Drain without rinsing, then gently fold the hot pasta with the vinegar and a little oil. Leave it to cool to about room temperature."
+    },
+    {
+      "t": 507,
+      "text": "Meanwhile cut the olives into two or three pieces, dice the bell pepper, chop the pepperoncini, cut the salami into ribbons or small squares and separate them, dice the mozzarella, and chop the sun-dried tomatoes."
+    },
+    {
+      "t": 732,
+      "text": "Add the sun-dried tomatoes, mozzarella, olives, bell pepper, pepperoncini, salami and Parmesan to the pasta with about 150 g of the dressing, and fold gently with a spatula until evenly combined. Taste and add more dressing only if needed; keep the rest for serving."
+    }
+  ]
+}

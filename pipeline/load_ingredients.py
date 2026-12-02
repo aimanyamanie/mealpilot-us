@@ -1,10 +1,12 @@
 """units.csv + ingredients.csv + extra_portions.csv + USDA records -> database.
 
     python load_ingredients.py
+    python load_ingredients.py --only calabrian-chili peas-frozen   # just these slugs (faster)
 
 Safe to re-run: upserts by slug. USDA records are cached in data/usda/.
 """
 import csv
+import sys
 from fractions import Fraction
 
 import usda
@@ -50,6 +52,12 @@ def usda_portions(food, units):
 def main():
     units = load_units()
     rows = read_csv("ingredients.csv")
+    if "--only" in sys.argv:
+        only = set(sys.argv[sys.argv.index("--only") + 1:])
+        missing = only - {r["slug"] for r in rows}
+        if missing:
+            raise SystemExit(f"not in ingredients.csv: {sorted(missing)}")
+        rows = [r for r in rows if r["slug"] in only]
     extras = read_csv("extra_portions.csv")
     foods = usda.get_foods(sorted({int(r["fdc_id"]) for r in rows}))
 

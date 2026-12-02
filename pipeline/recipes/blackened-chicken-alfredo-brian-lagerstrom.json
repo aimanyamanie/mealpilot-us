@@ -1,0 +1,315 @@
+{
+  "slug": "blackened-chicken-alfredo-brian-lagerstrom",
+  "market": "US",
+  "title": "Blackened Chicken Fettuccine Alfredo",
+  "summary": "Thin egg fettuccine in a stabilized butter-Parmesan Alfredo sauce, topped with diced chicken breast seared in a homemade smoky blackening spice.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/G05hqkITvCQ.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 40,
+  "cook_minutes": 25,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Your Guilty Pleasure Pasta Just Got a SERIOUS Upgrade' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe (linked in the video description): https://brianlagerstrom.com/recipes/blackened-chicken-alfredo/ (4 servings; prep 40 min, cook 25 min). Servings: 4 (card); the video does not say. Times are the card's; its 40 min prep probably includes the 20-30 minute cure in the fridge, which is not hands-on. Seasoning: the blend makes 117 g (the card says about 115-117 g); he uses half, 'about 50 to 60 g', for the chicken and keeps the rest; we count the card's 50 g share (42.7% of each spice; house rule 10). All 50 g is counted as staying on the chicken, though the card says to shake off the excess, so salt and spices may be slightly overstated. Chicken: the video says 400-500 g; the card's 500 g is used. Oil: the video says 2-3 Tbsp; the card's 30 g is used. Butter for basting is our estimate (2 Tbsp; 'a big pat'). Pasta water: the video's 200 g wins over the card's 150 g; extra splashes are unmeasured water. Salt to taste is our estimate (1.5 g). Not counted: salt in the pasta water (card: 45 g for 4 quarts), and the finishing Parmesan pinches and olive oil drizzle (garnish, no amount). The pasta is De Cecco dried egg fettuccine nests, entered as a new slug (egg-noodles-dry) rather than plain dried pasta. Smoked paprika uses USDA paprika.",
+  "ingredients": [
+    {
+      "group": "Blackened seasoning (share used on the chicken)",
+      "ingredient": "paprika",
+      "text": "25 g smoked paprika",
+      "quantity": 10.68,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "25 g of smoked paprika",
+      "amount_source": "our_estimate",
+      "amount_note": "25 g stated for the full batch of seasoning (117 g in all). He moves half, 'about 50 to 60 g', to a bowl for the chicken and keeps the rest; the card uses 50 g. Counted share 50/117 = 42.7% (house rule 10): 25 g x 0.427 = 10.68 g.",
+      "t": 16.4
+    },
+    {
+      "group": "Blackened seasoning (share used on the chicken)",
+      "ingredient": "black-pepper",
+      "text": "8 g ground black pepper",
+      "quantity": 3.42,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "8 g of black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "8 g stated for the full batch of seasoning (117 g in all). He moves half, 'about 50 to 60 g', to a bowl for the chicken and keeps the rest; the card uses 50 g. Counted share 50/117 = 42.7% (house rule 10): 8 g x 0.427 = 3.42 g.",
+      "t": 26.6
+    },
+    {
+      "group": "Blackened seasoning (share used on the chicken)",
+      "ingredient": "garlic-powder",
+      "text": "15 g garlic powder",
+      "quantity": 6.41,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "15 g of garlic powder",
+      "amount_source": "our_estimate",
+      "amount_note": "15 g stated for the full batch of seasoning (117 g in all). He moves half, 'about 50 to 60 g', to a bowl for the chicken and keeps the rest; the card uses 50 g. Counted share 50/117 = 42.7% (house rule 10): 15 g x 0.427 = 6.41 g.",
+      "t": 28.6
+    },
+    {
+      "group": "Blackened seasoning (share used on the chicken)",
+      "ingredient": "onion-powder",
+      "text": "30 g onion powder",
+      "quantity": 12.82,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "g of onion powder",
+      "amount_source": "our_estimate",
+      "amount_note": "30 g stated for the full batch of seasoning (117 g in all). He moves half, 'about 50 to 60 g', to a bowl for the chicken and keeps the rest; the card uses 50 g. Counted share 50/117 = 42.7% (house rule 10): 30 g x 0.427 = 12.82 g.",
+      "t": 31.4
+    },
+    {
+      "group": "Blackened seasoning (share used on the chicken)",
+      "ingredient": "oregano-dried",
+      "text": "3 g dried oregano",
+      "quantity": 1.28,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "3 g of dried oregano",
+      "amount_source": "our_estimate",
+      "amount_note": "3 g stated for the full batch of seasoning (117 g in all). He moves half, 'about 50 to 60 g', to a bowl for the chicken and keeps the rest; the card uses 50 g. Counted share 50/117 = 42.7% (house rule 10): 3 g x 0.427 = 1.28 g.",
+      "t": 31.4
+    },
+    {
+      "group": "Blackened seasoning (share used on the chicken)",
+      "ingredient": "thyme-dried",
+      "text": "3 g dried thyme",
+      "quantity": 1.28,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "3 g of dried thyme",
+      "amount_source": "our_estimate",
+      "amount_note": "3 g stated for the full batch of seasoning (117 g in all). He moves half, 'about 50 to 60 g', to a bowl for the chicken and keeps the rest; the card uses 50 g. Counted share 50/117 = 42.7% (house rule 10): 3 g x 0.427 = 1.28 g.",
+      "t": 34.4
+    },
+    {
+      "group": "Blackened seasoning (share used on the chicken)",
+      "ingredient": "kosher-salt",
+      "text": "30 g coarse kosher salt",
+      "quantity": 12.82,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "30 g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "30 g stated for the full batch of seasoning (117 g in all). He moves half, 'about 50 to 60 g', to a bowl for the chicken and keeps the rest; the card uses 50 g. Counted share 50/117 = 42.7% (house rule 10): 30 g x 0.427 = 12.82 g.",
+      "t": 34.4
+    },
+    {
+      "group": "Blackened seasoning (share used on the chicken)",
+      "ingredient": "cayenne",
+      "text": "3 g cayenne pepper (less if you are sensitive to heat)",
+      "quantity": 1.28,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "3 g of cayenne pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "3 g stated for the full batch of seasoning (117 g in all). He moves half, 'about 50 to 60 g', to a bowl for the chicken and keeps the rest; the card uses 50 g. Counted share 50/117 = 42.7% (house rule 10): 3 g x 0.427 = 1.28 g.",
+      "t": 37.9
+    },
+    {
+      "group": "Blackened chicken",
+      "ingredient": "chicken-breast-boneless",
+      "text": "2 large boneless, skinless chicken breasts (400-500 g), cut into 6 even pieces and pounded 1/2-3/4 inch thick",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two large chicken breasts, which happens to be about 400 to 500 g",
+      "preparation": "cut into 6 pieces, pounded 1/2-3/4 inch thick",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/blackened-chicken-alfredo/",
+      "amount_note": "The video says two large breasts, about 400-500 g; the card lists 500 g, which is used.",
+      "t": 122.292
+    },
+    {
+      "group": "Blackened chicken",
+      "ingredient": "canola-oil",
+      "text": "2-3 Tbsp (30 g) neutral oil, for searing",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about a two to three tablespoon squeezer of oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/blackened-chicken-alfredo/",
+      "amount_note": "The video says about 2-3 Tbsp; the card lists 30 g neutral oil (about 2 Tbsp), which is used. Shallow pan oil poured over the chicken with the butter, so it is counted.",
+      "t": 339.094
+    },
+    {
+      "group": "Blackened chicken",
+      "ingredient": "butter-unsalted",
+      "text": "A big pat of butter, for basting",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a big pat of butter",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card ('a large pad of extra butter'). 2 Tbsp is our estimate; it is all poured over the chicken.",
+      "t": 532.997
+    },
+    {
+      "group": "Fettuccine Alfredo",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt for the pasta water (2 strong 3-4 finger pinches; card: 45 g for 4 quarts)",
+      "quantity": 45,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "strong three or four finger pinches of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/blackened-chicken-alfredo/",
+      "amount_note": "The card lists 45 g kosher salt for 4 liters/quarts of pasta water.",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water",
+      "t": 786.099
+    },
+    {
+      "group": "Fettuccine Alfredo",
+      "ingredient": "egg-noodles-dry",
+      "text": "1 box (250 g) dried egg fettuccine nests (De Cecco No. 103 or similar)",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one whole box of de cecco egg fettuccine",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/blackened-chicken-alfredo/",
+      "amount_note": "The video says one whole box; the card gives the box as 250 g.",
+      "t": 810.699
+    },
+    {
+      "group": "Fettuccine Alfredo",
+      "ingredient": "half-and-half",
+      "text": "150 g half-and-half",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of half-and-half",
+      "t": 953.701
+    },
+    {
+      "group": "Fettuccine Alfredo",
+      "ingredient": "water",
+      "text": "200 g starchy pasta water, plus splashes more to loosen",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of my pasta water",
+      "amount_note": "The video says 200 g (the card says 150 g); the video wins. The later splashes are unmeasured; pasta water is counted as plain water.",
+      "t": 957.301
+    },
+    {
+      "group": "Fettuccine Alfredo",
+      "ingredient": "butter-unsalted",
+      "text": "75 g unsalted butter, cubed",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "then 75 g of butter",
+      "t": 962.001
+    },
+    {
+      "group": "Fettuccine Alfredo",
+      "ingredient": "parmigiano-reggiano",
+      "text": "75 g Parmesan, finely grated",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of grated parmesan cheese",
+      "t": 1092.202
+    },
+    {
+      "group": "Fettuccine Alfredo",
+      "ingredient": "kosher-salt",
+      "text": "Salt to taste, to finish the pasta",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "add stt, salt to [music] taste",
+      "amount_source": "our_estimate",
+      "amount_note": "He adds salt to taste, then 'maybe a tiny bit more'; 1.5 g (about two small pinches) is our estimate, counted under house rule 4.",
+      "t": 1201.003
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parmigiano-reggiano",
+      "text": "Grated Parmesan, a strong pinch under and over the chicken",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a strong pinch of grated parmesan",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, no amount",
+      "t": 1282.905
+    },
+    {
+      "group": "To finish",
+      "ingredient": "olive-oil",
+      "text": "A little olive oil, drizzled on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "maybe a little bit of olive oil on top",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, no amount",
+      "t": 1294.205
+    }
+  ],
+  "steps": [
+    {
+      "t": 14,
+      "text": "Blend the paprika, pepper, garlic and onion powders, oregano, thyme, salt and cayenne on high 30-40 seconds to a fine powder (a paper towel under the lid keeps the dust in). Put about 50 g in a bowl for the chicken and store the rest."
+    },
+    {
+      "t": 122,
+      "text": "Cut each breast into even pieces (about six in all), splitting the thick end horizontally, and pound the thick ones gently to 1/2-3/4 inch."
+    },
+    {
+      "t": 215,
+      "text": "Press each piece firmly into the seasoning on both sides, then refrigerate 20-30 minutes so the salt penetrates and the spices bond to the meat."
+    },
+    {
+      "t": 292,
+      "text": "Bring a large pot of water to a rolling boil."
+    },
+    {
+      "t": 310,
+      "text": "Heat a 12-inch stainless pan over medium to medium-high (about 6.5-7 of 10), add the oil, and lay in the chicken. Press it flat, then leave it alone 3-3 1/2 minutes until the crust is very dark golden but not black; add the butter in the last minute."
+    },
+    {
+      "t": 542,
+      "text": "Flip, turn off the heat, and baste in the butter 30-45 seconds until about 155°F inside. Pour the pan butter over the chicken and set aside."
+    },
+    {
+      "t": 783,
+      "text": "Salt the boiling water and cook the egg fettuccine per the package (about 5 minutes) to al dente. Save at least a cup of pasta water, then drain and let the noodles hang in the strainer."
+    },
+    {
+      "t": 950,
+      "text": "In the pot over medium heat, combine the half-and-half, 200 g pasta water and butter, stirring until emulsified. Add the pasta and spread it gently with tongs; add a splash more water if it looks dry."
+    },
+    {
+      "t": 1087,
+      "text": "Off the heat, scatter the Parmesan evenly and fold gently from the edges until it melts into a glossy sauce. Loosen with a little more pasta water (keep it slightly wet), then salt to taste."
+    },
+    {
+      "t": 1214,
+      "text": "Dice the chicken. Twirl pasta into bowls, add a pinch of Parmesan, top with chicken and more Parmesan, and finish with a little olive oil."
+    }
+  ]
+}

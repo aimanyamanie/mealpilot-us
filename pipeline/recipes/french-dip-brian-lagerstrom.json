@@ -1,0 +1,280 @@
+{
+  "slug": "french-dip-brian-lagerstrom",
+  "market": "US",
+  "title": "French Dip Sandwiches with Quick Beef Jus",
+  "summary": "Toasted soft hoagie rolls with melted provolone, premium deli roast beef warmed in a quick gelatin-enriched beef jus, slow-caramelized onions and a sharp horseradish sauce, served with hot jus for dipping.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/CnlEYRYp6j0.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 70,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'A Great French Dip Sandwich is MUCH Easier Than You Think' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/french-dip/ (serves 4; prep 15 min, cook 1 hr 10 min). The video says the recipe makes four sandwiches, about 6 oz of roast beef each. Most of the cook time is the 40-50 minutes of onion caramelizing. Jus (house rule 1): the jus is served hot in a ramekin on the side for dipping each bite (about a quarter of the batch per sandwich), and the beef is only swirled in it for 20-30 seconds to warm. How much is eaten varies, so every jus line is excluded with the reason 'served on the side'. This leaves out the jus's sodium (5 g added salt plus more to taste, 30 g beef base, 50 g Worcestershire and 900 g store-bought stock, reduced by 30-40%), which is a large share of the sandwich's real sodium; energy from the jus is small (gelatin, Worcestershire, base). Caramelized onions: he says the batch ('just over two cups') is about double what the sandwiches need and suggests freezing half, so 50% of each onion line is counted (his stated share, as in house rule 10). Horsey sauce: spread on the top bun, so it counts, but he uses only 'two little dollops' per sandwich and gives no share; we count 50% of the batch (house rule 10 default for a sauce made in a bigger batch). The onion deglazing water (3-4 Tbsp at a time, a dozen or so times) evaporates and is not listed. Amounts from the written recipe: 14 g gelatin (video: 'two packets'). Rolls: two soft 12-14 inch bakery hoagie rolls, tips trimmed and cut into four 6-7 inch pieces; no weight is given, so 320 g (about 80 g per piece) is our estimate (new slug hoagie-roll). Provolone: two slices per sandwich in the video, 8 slices on the card. Roast beef is premium medium-rare deli roast beef (he uses Dietz & Watson London broil; Boar's Head also fine), new slug roast-beef-deli. Better Than Bouillon beef base is a paste (new slug beef-base-paste); it is in the excluded jus. Not written as a separate version: his shortcut onions (about 250 g onion sautéed hard in about 2 Tbsp oil for 5-10 minutes, which he describes but does not make). Card substitutions (Dijon mayo for the horseradish sauce; mozzarella or Swiss for the provolone) are not included.",
+  "ingredients": [
+    {
+      "group": "Caramelized onions (half the batch used)",
+      "ingredient": "onion",
+      "text": "1,000 g onions, julienned (2 very big or 3 large)",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "1,000 g of julienned onion",
+      "preparation": "julienned",
+      "amount_source": "our_estimate",
+      "amount_note": "1,000 g stated (full batch). He says the batch is about double what the sandwiches need, so 50% is counted: 500 g.",
+      "t": 26.4
+    },
+    {
+      "group": "Caramelized onions (half the batch used)",
+      "ingredient": "butter-unsalted",
+      "text": "50 g unsalted butter",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "snug in 50 g of butter",
+      "amount_source": "our_estimate",
+      "amount_note": "50 g stated (full batch). Half the onion batch is used, so 50% is counted: 25 g.",
+      "t": 35.76
+    },
+    {
+      "group": "Caramelized onions (half the batch used)",
+      "ingredient": "water",
+      "text": "50 g water",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "add in 50 g of water",
+      "amount_source": "our_estimate",
+      "amount_note": "50 g stated (full batch). Half the onion batch is used, so 50% is counted: 25 g (evaporates; no nutrients).",
+      "t": 38.04
+    },
+    {
+      "group": "Caramelized onions (half the batch used)",
+      "ingredient": "salt",
+      "text": "About 8 g salt (a solid pinch)",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "we're probably looking at like 8 g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "8 g stated (full batch). Half the onion batch is used, so 50% is counted: 4 g.",
+      "t": 43.84
+    },
+    {
+      "group": "Beef jus (served on the side)",
+      "ingredient": "beef-broth",
+      "text": "1 box (about 900 g) store-bought beef stock",
+      "quantity": 900,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one box of store-bought beef stock, which is approximately 900 g",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 328.32
+    },
+    {
+      "group": "Beef jus (served on the side)",
+      "ingredient": "gelatin",
+      "text": "2 packets (14 g) unflavored powdered gelatin",
+      "quantity": 14,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two packets of powdered gelatin",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/french-dip/",
+      "amount_note": "Video: 'two packets'; card jus line: 14 g powdered gelatin.",
+      "t": 332.96
+    },
+    {
+      "group": "Beef jus (served on the side)",
+      "ingredient": "beef-base-paste",
+      "text": "30 g Better Than Bouillon beef base",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of better than bouillon beef base",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 334.48
+    },
+    {
+      "group": "Beef jus (served on the side)",
+      "ingredient": "worcestershire-sauce",
+      "text": "50 g Worcestershire sauce",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of worcestershire",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 337.12
+    },
+    {
+      "group": "Beef jus (served on the side)",
+      "ingredient": "salt",
+      "text": "5 g salt, to start",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "and 5 g of salt",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 339.88
+    },
+    {
+      "group": "Beef jus (served on the side)",
+      "ingredient": "salt",
+      "text": "More salt to taste, until almost salty",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "it needs a little bit more sparkle",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side; amount not stated",
+      "t": 871.12
+    },
+    {
+      "group": "Horsey sauce (half the batch used)",
+      "ingredient": "mayonnaise",
+      "text": "75 g mayonnaise",
+      "quantity": 37.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "75 g of nice-tasting mayo",
+      "amount_source": "our_estimate",
+      "amount_note": "75 g stated (full batch). He spreads only two small dollops per sandwich and gives no share, so 50% is counted (house rule 10): 37.5 g.",
+      "t": 522.24
+    },
+    {
+      "group": "Horsey sauce (half the batch used)",
+      "ingredient": "sour-cream",
+      "text": "75 g sour cream",
+      "quantity": 37.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "75 g of sour cream",
+      "amount_source": "our_estimate",
+      "amount_note": "75 g stated (full batch). 50% counted (house rule 10): 37.5 g.",
+      "t": 525.6
+    },
+    {
+      "group": "Horsey sauce (half the batch used)",
+      "ingredient": "horseradish-prepared",
+      "text": "50 g prepared horseradish",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "50 g of prepared horseradish",
+      "amount_source": "our_estimate",
+      "amount_note": "50 g stated (full batch). 50% counted (house rule 10): 25 g.",
+      "t": 525.6
+    },
+    {
+      "group": "Horsey sauce (half the batch used)",
+      "ingredient": "salt",
+      "text": "3 g salt",
+      "quantity": 1.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "and 3 g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "3 g stated (full batch). 50% counted (house rule 10): 1.5 g.",
+      "t": 528.8
+    },
+    {
+      "group": "Sandwiches",
+      "ingredient": "hoagie-roll",
+      "text": "2 soft 12-14 inch bakery hoagie rolls, tips trimmed, cut into four 6-7 inch pieces and split",
+      "quantity": 320,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "standard-issue dumb grocery store hoagie",
+      "amount_source": "our_estimate",
+      "amount_note": "Count from the card (2 rolls, 12-14 in) and the video (four 6-7 inch pieces); no weight given. Our estimate: about 80 g per 6-7 inch trimmed piece x 4 = 320 g.",
+      "t": 574.68
+    },
+    {
+      "group": "Sandwiches",
+      "ingredient": "provolone",
+      "text": "8 slices provolone (2 per sandwich)",
+      "quantity": 8,
+      "unit": "slice",
+      "basis": "stated",
+      "evidence": "drop two slices of provolone cheese",
+      "t": 769.4
+    },
+    {
+      "group": "Sandwiches",
+      "ingredient": "roast-beef-deli",
+      "text": "24 oz thinly sliced premium deli roast beef (about 6 oz per sandwich)",
+      "quantity": 24,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "about 24 oz of roast beef here, which is about 6 oz for each sandwich",
+      "preparation": "warmed briefly in the jus",
+      "t": 741.04
+    }
+  ],
+  "steps": [
+    {
+      "t": 26,
+      "text": "Put the julienned onions in a heavy pot with the butter, water and salt. Cover and cook over medium to medium-high about 10-15 minutes, until they collapse and soften."
+    },
+    {
+      "t": 82,
+      "text": "Uncover, lower the heat to medium-low and cook 40-50 minutes, stirring often. Whenever a brown layer builds on the bottom, add 3-4 Tbsp of water and scrape it up with a wooden spoon, until the onions are deep golden brown. Cool; you will use about half."
+    },
+    {
+      "t": 326,
+      "text": "Jus: in a saucier, combine the beef stock, gelatin, beef base, Worcestershire and salt and whisk while still cold so the gelatin dissolves. Simmer about 10 minutes to reduce by 30-40%, then let it cool to about 140°F."
+    },
+    {
+      "t": 519,
+      "text": "Horsey sauce: stir together the mayonnaise, sour cream, prepared horseradish and salt."
+    },
+    {
+      "t": 711,
+      "text": "Trim the rounded tips off the hoagie rolls, cut each into two 6-7 inch pieces and split them all the way through. Toast cut sides up at 400°F for 5 minutes."
+    },
+    {
+      "t": 766,
+      "text": "Lay two slices of provolone on each bottom half and return to the 400°F oven for 3-5 minutes, until melted."
+    },
+    {
+      "t": 804,
+      "text": "Warm the jus over medium to 130-140°F and swirl a few slices of roast beef in it for 20-30 seconds, just to take the chill off. Then bring the jus up to a simmer and season it until almost salty."
+    },
+    {
+      "t": 913,
+      "text": "Ribbon about 6 oz of beef onto each cheesy bottom half in folded layers, spread a thin, even layer of caramelized onions over it, and add two small dollops of horsey sauce to the top half."
+    },
+    {
+      "t": 986,
+      "text": "Close the sandwich, tuck in the edges, press it firmly and cut through with medium pressure."
+    },
+    {
+      "t": 1053,
+      "text": "Warm small ramekins in the oven, fill each with about a quarter of the hot jus, and serve alongside for dipping each bite."
+    }
+  ]
+}

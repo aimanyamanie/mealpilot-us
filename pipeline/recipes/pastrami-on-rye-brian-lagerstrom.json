@@ -1,0 +1,164 @@
+{
+  "slug": "pastrami-on-rye-brian-lagerstrom",
+  "market": "US",
+  "title": "Homemade Pastrami on Rye",
+  "summary": "Store-bought corned beef flat crusted in toasted coriander and black pepper, smoked on a gas grill with a smoker box, then steamed in foil in the oven until tender and sliced thick onto rye with spicy brown mustard.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/omkK5JAZCBg.json"
+  },
+  "cuisine": "American (New York deli)",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": 420,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Your Next Sandwich Project...' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe for the same video (the page embeds it): https://brianlagerstrom.com/recipes/pastrami-on-rye/ (no servings given; prep 9 h, cook 7 h, total 16 h). No dedicated smoker: he smokes on a gas grill with a smoker box over one burner. Servings: he slices 'a half of a piece per sandwich, or about 8 ounces' and starts with two 2 1/2 lb pieces, so the batch makes 4 sandwiches; we use 4 servings (from his stated portion; the page gives none). Times: cook 7 h is the page's figure (video: 90 min smoking plus about 5 h in a 300°F oven, then a 45 min rest). prep_minutes is left null because the page's 9 h prep is mostly the 12-24 h uncovered fridge rest that forms the pellicle (8-24 h on the page), not hands-on work; the optional overnight chill and 350°F reheat to 135°F is also not counted. Corned beef: 5 lb store-bought corned beef brisket flat (two 2 1/2 lb pieces), entered raw as bought; it uses a raw cured corned beef record. The packaged curing brine is poured off and the meat rinsed and dried (written recipe), so the brine is not counted (house rule 3, liquid brine poured off); the cure already in the meat is in the USDA record. He trims a little of the fat cap when building the sandwich; not subtracted. Rub: all amounts stated in the video in grams; it is a dry rub pressed on and dried into a crust, so it is counted in full. Sandwich: the page lists rye bread and mustard without amounts. Bread is his stated two slices per sandwich (Pepperidge Farm Jewish rye), 8 slices for 4 sandwiches, using a plain rye bread record. Mustard is our estimate: 1 Tbsp per sandwich (he spreads 'a spoonful' on both slices), 4 Tbsp for 4; spicy brown mustard uses USDA prepared yellow mustard as a proxy. Not counted: liquid smoke, which he offers only as an alternative to smoking for people without a grill; wood chips (not food).",
+  "ingredients": [
+    {
+      "group": "Pastrami",
+      "ingredient": "corned-beef-brisket",
+      "text": "5 lb store-bought corned beef brisket flat (two 2 1/2 lb pieces), brine poured off, rinsed and dried",
+      "quantity": 5,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "two 2 and 1/2 lb pieces or about 5 lbs of store-bought corned beef",
+      "amount_note": "Raw, as bought. The packaged brine is poured off and rinsed away (written recipe) and is not counted (house rule 3).",
+      "t": 21.6
+    },
+    {
+      "group": "Spice rub",
+      "ingredient": "coriander",
+      "text": "30 g whole coriander seeds, toasted and coarsely ground",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of coriander seeds",
+      "t": 64.32
+    },
+    {
+      "group": "Spice rub",
+      "ingredient": "black-pepper",
+      "text": "30 g whole black peppercorns, toasted and coarsely ground",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of black pepperc corns",
+      "t": 66.88
+    },
+    {
+      "group": "Spice rub",
+      "ingredient": "sugar",
+      "text": "30 g granulated sugar",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of white sugar",
+      "t": 219.36
+    },
+    {
+      "group": "Spice rub",
+      "ingredient": "garlic-powder",
+      "text": "5 g garlic powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of garlic powder",
+      "t": 219.36
+    },
+    {
+      "group": "Spice rub",
+      "ingredient": "chili-flakes",
+      "text": "2 g chili flakes",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of chili flake",
+      "t": 222.159
+    },
+    {
+      "group": "Spice rub",
+      "ingredient": "liquid-smoke",
+      "text": "Liquid smoke, brushed on before the rub (only if you can't smoke it)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "take some liquid smoke and brush it on the outside of the corn beef",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 865.12
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "rye-bread",
+      "text": "8 slices Jewish-style rye bread (2 per sandwich)",
+      "quantity": 8,
+      "unit": "slice",
+      "basis": "stated",
+      "evidence": "two pieces of jewish style rye",
+      "amount_note": "He uses two slices per sandwich; 4 sandwiches = 8 slices.",
+      "t": 1215.12,
+      "qualifier": "regular"
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "mustard-spicy-brown",
+      "text": "Spicy brown mustard, spread on both slices (about 1 Tbsp per sandwich)",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a spoonful of spicy brown mustard to both sides",
+      "amount_source": "our_estimate",
+      "amount_note": "He spreads 'a spoonful' on both slices; the written recipe says 'plenty' with no amount. Our estimate: 1 Tbsp per sandwich x 4 sandwiches = 4 Tbsp.",
+      "t": 1229.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 62,
+      "text": "Drain the corned beef, rinse off the brine and pat it very dry. Toast the coriander seeds and peppercorns in a dry pan over medium-low for 3-4 minutes, until golden and just smoking."
+    },
+    {
+      "t": 122,
+      "text": "Grind the toasted spices to a medium-coarse texture, between cracked and fine (a blender on low with a paper towel under the lid, a spice grinder or a mortar). Mix with the sugar, garlic powder and chili flakes."
+    },
+    {
+      "t": 243,
+      "text": "Press half the rub onto each piece of corned beef until every side is covered. Set on a rack over a tray and refrigerate uncovered 12-24 hours so the surface dries into a tacky pellicle."
+    },
+    {
+      "t": 400,
+      "text": "Set up a gas grill for indirect heat: one burner on high with a smoker box of wood chips on it, the other burners off. When the chips smolder and the grill sits around 225-250°F, put the meat on the unlit side."
+    },
+    {
+      "t": 565,
+      "text": "Smoke with the lid closed for 90 minutes, adding fresh chips about every 30 minutes, until the crust is a deep reddish mahogany."
+    },
+    {
+      "t": 825,
+      "text": "Wrap each piece tightly in a double layer of foil and cook in a 300°F oven about 4 1/2-5 hours. Check around 3 1/2 hours: once it is 200-205°F inside, keep going until two forks can pull it apart easily but it doesn't fall apart."
+    },
+    {
+      "t": 1095,
+      "text": "Rest about 45 minutes in the foil (or cool, refrigerate overnight and reheat at 350°F to about 135°F inside). Slice against the grain about 1/4 inch thick."
+    },
+    {
+      "t": 1213,
+      "text": "For each sandwich, spread spicy brown mustard edge to edge on two slices of rye, shingle about 8 oz of pastrami evenly on top, trimming excess fat cap, close and press down gently, then cut."
+    }
+  ]
+}

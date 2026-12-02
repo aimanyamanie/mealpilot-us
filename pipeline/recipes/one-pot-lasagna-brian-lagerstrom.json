@@ -1,0 +1,334 @@
+{
+  "slug": "one-pot-lasagna-brian-lagerstrom",
+  "market": "US",
+  "title": "One-Pot Lasagna",
+  "summary": "A weeknight lasagna built in one Dutch oven: beef and sausage tomato sauce with no-boil noodles pressed in, topped with dollops of ricotta, mozzarella and Parmesan and baked until bubbling.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/8h9GlC-5sbk.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 50,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'I Made Lasagna The Wrong Way, Im NOT Going Back!' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/one-pot-lasagna/ (not linked in the video description; found by search; the page embeds this video). It gives 8 servings, prep 20 min, cook 50 min, rest 20 min. Servings: 8 (card); the video does not say. Times are the card's; the 20-30 minute rest is not included. Where the video and the card differ, the video wins: noodles 9 oz (card 225 g / 8 oz); crushed tomatoes one 28 oz can (card 800 g). Olive oil: 'a tablespoon or two', midpoint 1 1/2 Tbsp (the card gives no amount). Sugar: the video says 7-8 g; the card's 8 g is used. Estimates: two strong pinches of salt in the sauce at 3 g each, and a 2-3 finger pinch of extra sugar at 2 g. Not counted: the optional splash of water to deglaze and the few tablespoons of water if the noodles look dry (water, and not clearly added). Proxies: spicy Italian sausage uses the mild pork Italian sausage record; no-boil lasagna noodles use plain dried pasta; Better Than Bouillon beef base is a new slug (beef-base-paste) that needs a label record. Shredded mozzarella uses the low-moisture part-skim record (the type is not stated).",
+  "ingredients": [
+    {
+      "group": "Meat sauce",
+      "ingredient": "olive-oil",
+      "text": "1-2 Tbsp olive oil",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon or two of olive oil",
+      "amount_note": "He says a tablespoon or two (the card: 'a squiggle', no amount); midpoint used.",
+      "t": 23.4
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "beef-ground-80",
+      "text": "1 lb 80/20 ground beef (90/10 also works)",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "1 lb of ground beef. i'm using 80/20",
+      "t": 26.72
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "italian-sausage",
+      "text": "1/2 lb spicy (hot) Italian sausage, casings removed",
+      "quantity": "1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "a half pound of spicy italian sausage",
+      "t": 31.32
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "onion",
+      "text": "200 g yellow onion, grated on the large holes of a box grater",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of onions",
+      "preparation": "grated",
+      "t": 118.04
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "garlic",
+      "text": "6-7 large garlic cloves (about 20 g), pressed",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "six or seven large garlic cloves, which is about 20 g worth",
+      "preparation": "pressed",
+      "t": 126.479
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of coarse kosher salt, with the onions",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "add in a strong pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No weight in the video or on the card. 3 g per strong pinch of coarse kosher salt is our estimate.",
+      "t": 144.44
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "tomato-paste",
+      "text": "75 g tomato paste",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of tomato paste",
+      "t": 210.76
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "tomatoes-crushed",
+      "text": "1 can (28 oz) crushed tomatoes",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "one 28 oz can of nice tasting crushed tomatoes",
+      "amount_note": "One 28 oz can (794 g); the card rounds to 800 g.",
+      "t": 231.16
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "water",
+      "text": "550 g water, swirled in the tomato can (or beef stock in place of water and base)",
+      "quantity": 550,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "550 g of tap water",
+      "t": 255.16
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "oregano-dried",
+      "text": "1 g dried oregano",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 g each of dried oregano and chili flake",
+      "t": 260.239
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "chili-flakes",
+      "text": "1 g red chili flakes",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 g each of dried oregano and chili flake",
+      "t": 260.239
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "sugar",
+      "text": "7-8 g granulated sugar",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "roughly 7 to 8 g of sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/one-pot-lasagna/",
+      "amount_note": "The video says roughly 7-8 g; the card lists 8 g, which is used.",
+      "t": 264.64
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "beef-base-paste",
+      "text": "15 g Better Than Bouillon beef base",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of better than bouillon beef base",
+      "t": 267.24
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "kosher-salt",
+      "text": "Another strong pinch of salt, after tasting",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "i'm going to add another strong pinch",
+      "amount_source": "our_estimate",
+      "amount_note": "No weight given. 3 g per strong pinch of coarse kosher salt is our estimate.",
+      "t": 535.6
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "sugar",
+      "text": "A 2-3 finger pinch more sugar, after tasting (if the tomatoes are tart)",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "just like a two or three finger pinch",
+      "amount_source": "our_estimate",
+      "amount_note": "No weight given; 2 g for a two- or three-finger pinch of sugar is our estimate.",
+      "t": 553.56
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "basil-fresh",
+      "text": "10 g fresh basil, chopped",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of chopped fresh basil",
+      "preparation": "chopped",
+      "t": 559.6
+    },
+    {
+      "group": "Ricotta mixture",
+      "ingredient": "ricotta",
+      "text": "1 lb whole-milk ricotta",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "1 lb of whole milk rigout",
+      "t": 398.8
+    },
+    {
+      "group": "Ricotta mixture",
+      "ingredient": "parmigiano-reggiano",
+      "text": "50 g Parmesan, grated",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of grated parm",
+      "t": 437.12
+    },
+    {
+      "group": "Ricotta mixture",
+      "ingredient": "kosher-salt",
+      "text": "5 g coarse kosher salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of salt",
+      "t": 438.84
+    },
+    {
+      "group": "Ricotta mixture",
+      "ingredient": "black-pepper",
+      "text": "2 g ground black pepper",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of ground black pepper",
+      "t": 438.84
+    },
+    {
+      "group": "Ricotta mixture",
+      "ingredient": "egg",
+      "text": "1 large egg",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one large egg",
+      "t": 441.919
+    },
+    {
+      "group": "Noodles and cheese topping",
+      "ingredient": "pasta-dry",
+      "text": "1 box (9 oz) no-boil lasagna noodles, broken into roughly 2-inch pieces",
+      "quantity": 9,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "a box of no-boil lasagna, which in this case is 9 oz",
+      "amount_note": "The video uses a 9 oz box, added in three 3 oz rounds; the card says 225 g (8 oz). The video wins.",
+      "t": 466.12
+    },
+    {
+      "group": "Noodles and cheese topping",
+      "ingredient": "mozzarella",
+      "text": "150 g shredded mozzarella",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of shredded mozzarella",
+      "t": 707.6
+    },
+    {
+      "group": "Noodles and cheese topping",
+      "ingredient": "parmigiano-reggiano",
+      "text": "About 50 g grated Parmesan, for the top",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "copious amounts of grated parmesan right on top, probably about 50 g or so",
+      "t": 730.56
+    }
+  ],
+  "steps": [
+    {
+      "t": 17,
+      "text": "Heat a large heavy pot (a 5.5-7 quart Dutch oven) over medium-high, add the oil, then the beef and sausage. Mash and stir 8-10 minutes until browned and broken into lentil-size crumbles."
+    },
+    {
+      "t": 116,
+      "text": "Add the grated onion, pressed garlic and a pinch of salt and sweat about 3 minutes, scraping up the browned bits (a splash of water helps if they darken too fast)."
+    },
+    {
+      "t": 208,
+      "text": "Stir in the tomato paste and fry about 90 seconds until rusty red."
+    },
+    {
+      "t": 231,
+      "text": "Add the crushed tomatoes, the water swirled through the can, oregano, chili flakes, sugar and beef base. Bring to a simmer and cook about 5 minutes with the lid ajar; keep it loose, since the noodles need the liquid."
+    },
+    {
+      "t": 397,
+      "text": "Stir the ricotta, Parmesan, salt, pepper and egg together in a bowl."
+    },
+    {
+      "t": 466,
+      "text": "Break the no-boil noodles into rough 2-inch pieces."
+    },
+    {
+      "t": 523,
+      "text": "Taste the sauce and adjust with a pinch more salt, and a little sugar if the tomatoes are tart. Stir in the basil."
+    },
+    {
+      "t": 580,
+      "text": "Add the noodles in three rounds of about 3 oz, pressing each layer down under the sauce. If the top layer will not submerge, swirl in a few tablespoons of water."
+    },
+    {
+      "t": 672,
+      "text": "Drop about 15 dollops of the ricotta mixture over the top, scatter the mozzarella into the gaps, and cover with the Parmesan. Wipe the inside edge of the pot clean."
+    },
+    {
+      "t": 766,
+      "text": "Bake covered at 400°F for 15 minutes, uncover, raise the oven to 450°F and bake 15 minutes more until browned and bubbling."
+    },
+    {
+      "t": 828,
+      "text": "Rest at least 20 minutes, ideally 30, before cutting."
+    }
+  ]
+}

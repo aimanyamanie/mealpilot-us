@@ -1,0 +1,263 @@
+{
+  "slug": "drunken-noodles-brian-lagerstrom",
+  "market": "US",
+  "title": "Drunken Noodles (Pad Kee Mao) with Chicken",
+  "summary": "Soaked extra-wide dried rice noodles wok-fried with salted chicken thigh, wok-seared gai lan, garlic, shallot and Thai chiles in an oyster, fish and soy sauce glaze, finished with Thai basil and scallion tops.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/UhOk2SkdD6s.json"
+  },
+  "cuisine": "Thai",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Thai Noodles AREN'T Pad Thai' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). (YouTube also lists it as 'The 25 Minute Noodles I'd Choose Over Pad Thai'.) Written recipe: https://brianlagerstrom.com/recipes/drunken-noodles (serves 2; prep 15 min, cook 10 min; the noodles soak 15 minutes, overlapping the prep). The video gives no serving count. Nearly every amount is stated in grams in the video. From the written recipe: the oil for the second (chicken) round (video: 'once the oil's in', no amount; card: 20 g neutral oil divided, and the video's first round is 10 g, so 10 g), the chicken salt (video: 'roughly 2 to 3 g'; card 2 g) and the Thai chiles (video: '5 to 8 g'; card 5 g). Our estimate: 0.5 g for the 'very small pinch' of salt on the gai lan (house rule 4). The stir-fry sauce is fully used (reduced into a glaze on the noodles), so it counts in full; he says to use 15 g each of fish and soy sauce if you want it less salty, but uses 20 g. Chicken is boneless thigh (card: boneless, skinless), 225 g, two large thighs. Noodles are extra-wide dried rice noodles, weighed dry (175 g), soaked in boiling water and drained; the soaking water (about 3 quarts) is not listed. Thai basil uses the fresh-basil record; Thai bird's eye chile uses the red-chili record. Gai lan is a new slug (175 g, trimmed); he says broccolini is a fine substitute. Scallion tops are optional in his words, but he adds them, so they count (house rule 11). Not included: the fried egg or chili crisp he suggests serving on top, and the extra basil and scallion the card suggests for garnish.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "225 g (1/2 lb) boneless chicken thighs (2 large), cut in 1/4-inch slices",
+      "quantity": 225,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two large chicken thighs, which is about a half pound or ... 225 g",
+      "preparation": "cut in 1/4-inch slices about 1 inch long",
+      "t": 25.4
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "salt",
+      "text": "2-3 g salt",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "roughly 2 to 3 g of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/drunken-noodles",
+      "amount_note": "Video: 'roughly 2 to 3 g'; card chicken line: 2 g salt.",
+      "t": 82.36
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "rice-noodles",
+      "text": "175 g extra-wide dried rice noodles, soaked in boiling water 15 minutes",
+      "quantity": 175,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "175 g of xl or wide rice noodles",
+      "preparation": "soaked, halved with scissors, rinsed cool",
+      "t": 102.16
+    },
+    {
+      "group": "Gai lan",
+      "ingredient": "canola-oil",
+      "text": "10 g neutral oil",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 10 g of oil",
+      "t": 504.64
+    },
+    {
+      "group": "Gai lan",
+      "ingredient": "gai-lan",
+      "text": "175 g gai lan (Chinese broccoli), trimmed, greens chopped and stems sliced thin on a bias",
+      "quantity": 175,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "175 g of gai lan",
+      "preparation": "woody ends trimmed; greens chopped, stems in thin bias coins",
+      "t": 229.48
+    },
+    {
+      "group": "Gai lan",
+      "ingredient": "salt",
+      "text": "A very small pinch of salt",
+      "quantity": 0.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a very small pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card ('a pinch'). 0.5 g is our estimate (house rule 4).",
+      "t": 515.4
+    },
+    {
+      "group": "Stir-fry",
+      "ingredient": "canola-oil",
+      "text": "10 g neutral oil, for the chicken",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "once the oil's in",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/drunken-noodles",
+      "amount_note": "No amount in the video for this round; card cooking-oil line: 20 g neutral oil, divided (the first round in the video is 10 g), so 10 g.",
+      "t": 623.2
+    },
+    {
+      "group": "Stir-fry",
+      "ingredient": "garlic",
+      "text": "30 g garlic, minced",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of minced garlic",
+      "preparation": "large-minced",
+      "t": 690.72
+    },
+    {
+      "group": "Stir-fry",
+      "ingredient": "shallot",
+      "text": "75 g shallots, chopped (or red onion)",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of chopped shallots",
+      "preparation": "chopped",
+      "t": 690.72
+    },
+    {
+      "group": "Stir-fry",
+      "ingredient": "red-chili",
+      "text": "5-8 g Thai bird's eye chiles, chopped",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 to 8 g of thai bird's eye",
+      "preparation": "roughly chopped",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/drunken-noodles",
+      "amount_note": "Video: '5 to 8 g'; card aromatics line: 5 g Thai chile.",
+      "t": 697.08
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "oyster-sauce",
+      "text": "75 g oyster sauce",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of oyster sauce",
+      "t": 797.16
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "brown-sugar",
+      "text": "10 g brown sugar",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of brown sugar",
+      "t": 797.16
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "water",
+      "text": "50 g water",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of water",
+      "t": 799.56
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "fish-sauce",
+      "text": "20 g fish sauce",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g each of fish sauce and soy sauce",
+      "t": 799.56
+    },
+    {
+      "group": "Stir-fry sauce",
+      "ingredient": "soy-sauce",
+      "text": "20 g soy sauce",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g each of fish sauce and soy sauce",
+      "t": 799.56
+    },
+    {
+      "group": "Finish",
+      "ingredient": "basil-fresh",
+      "text": "10 g Thai basil leaves",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of basil. i'm using thai basil here",
+      "t": 833.12
+    },
+    {
+      "group": "Finish",
+      "ingredient": "green-onion",
+      "text": "15 g scallion tops",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of scallion top",
+      "preparation": "cut in 1-2 inch pieces",
+      "t": 839.28
+    }
+  ],
+  "steps": [
+    {
+      "t": 18,
+      "text": "Bring about 3 quarts of water to a rolling boil."
+    },
+    {
+      "t": 32,
+      "text": "Cut the chicken thighs into quarters, then into 1/4-inch slices about an inch long. Toss with the salt and set aside."
+    },
+    {
+      "t": 102,
+      "text": "Pour the boiling water over the dried noodles and stir right away so they don't stick. After a few minutes, snip them in half with scissors and fluff again; soak about 15 minutes in all."
+    },
+    {
+      "t": 229,
+      "text": "Trim the woody ends of the gai lan, chop the leafy tops, and slice the stems thinly on a bias. Mince the garlic, chop the shallot and chiles, and stir together the oyster sauce, brown sugar, water, fish sauce and soy sauce."
+    },
+    {
+      "t": 339,
+      "text": "Drain the noodles and rinse them gently under cold water for 15-20 seconds, without stirring them much."
+    },
+    {
+      "t": 503,
+      "text": "Heat a wok until very hot. Add half the oil, the gai lan and a small pinch of salt and stir-fry about 2-2 1/2 minutes, until seared in spots and just tender with some snap. Set aside and wipe out the wok."
+    },
+    {
+      "t": 623,
+      "text": "Over high heat, add the rest of the oil and the chicken in a spread-out layer. Leave it about a minute to brown, then stir-fry about 2 minutes more."
+    },
+    {
+      "t": 689,
+      "text": "Add the garlic, shallot and chiles and stir constantly about 2 minutes, until the shallots soften and the garlic starts to color."
+    },
+    {
+      "t": 770,
+      "text": "Return the gai lan for about 20 seconds, then add the noodles and pour the sauce around the edge of the wok. Scrape the bottom and let it bubble about 30 seconds into a sticky glaze, tossing only gently."
+    },
+    {
+      "t": 832,
+      "text": "Off the heat, add the basil and scallion tops and stir vigorously for 10-12 seconds, breaking the noodles into 2-3 inch pieces. Taste and serve right away in low bowls."
+    }
+  ]
+}

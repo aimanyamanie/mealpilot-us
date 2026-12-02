@@ -1,0 +1,249 @@
+{
+  "slug": "key-lime-pie-brian-lagerstrom",
+  "market": "US",
+  "title": "Key Lime Pie with Milk-Powder Graham Crust",
+  "summary": "A firm, extra-yolky key lime custard made with bottled key lime juice and sour cream, baked in a crunchy cinnamon graham crust enriched with milk powder and cream, then topped with vanilla whipped cream and fresh lime zest.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/R3RPfHkV-sQ.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Key Lime Pie Has a Store-Bought Secret' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe for the same video (the page embeds it): https://brianlagerstrom.com/recipes/key-lime-pie/ (8 slices; prep 30 min, cook 30 min, overnight chill 12 h). Servings 8 and times are from the page; the chill (overnight, or at least 2-4 h) is not in the times. The video states every amount in grams except the sweetened condensed milk, which he gives as one can, 'about 400 g or 14 oz'; we enter 14 oz (the page lists 396 g). Key lime juice is Nellie & Joe's bottled key lime juice; it uses the generic lime juice record (bottled key lime juice is nutritionally close). He says fresh lime juice can be used at 20-30 g less with a pinch of vanilla; that alternative is not counted. Butter is unsalted per the page (the video just says butter). Egg yolks are entered as a bare count (no size stated). Not counted: pan spray for the pie dish (amount not stated, a thin film) and the fresh lime zest on top (garnish, no amount). The whipped-cream salt is his 'half a gram' pinch. He says Cool Whip can replace the homemade whipped cream; not counted.",
+  "ingredients": [
+    {
+      "group": "Graham cracker crust",
+      "ingredient": "butter-unsalted",
+      "text": "65 g unsalted butter, just melted",
+      "quantity": 65,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "melt 65 g of butter",
+      "t": 21.199
+    },
+    {
+      "group": "Graham cracker crust",
+      "ingredient": "graham-cracker",
+      "text": "230 g cinnamon graham crackers (about 14 sheets)",
+      "quantity": 230,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "230 g of graham",
+      "t": 43.28
+    },
+    {
+      "group": "Graham cracker crust",
+      "ingredient": "sugar",
+      "text": "30 g sugar",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 gram of sugar",
+      "t": 54.48
+    },
+    {
+      "group": "Graham cracker crust",
+      "ingredient": "nonfat-dry-milk",
+      "text": "25 g nonfat dry milk powder",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 gram of non-fat dried milk powder",
+      "t": 54.48
+    },
+    {
+      "group": "Graham cracker crust",
+      "ingredient": "salt",
+      "text": "4 g salt",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "4 g of salt",
+      "t": 65.28
+    },
+    {
+      "group": "Graham cracker crust",
+      "ingredient": "heavy-cream",
+      "text": "65 g heavy cream",
+      "quantity": 65,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "65 g of heavy cream",
+      "t": 103.439
+    },
+    {
+      "group": "Graham cracker crust",
+      "ingredient": "canola-oil",
+      "text": "Pan spray or oil, for the pie dish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some pan spray",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 165.44
+    },
+    {
+      "group": "Key lime custard",
+      "ingredient": "sweetened-condensed-milk",
+      "text": "1 can (14 oz, about 400 g) sweetened condensed milk",
+      "quantity": 14,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "one can of sweetened condensed milk, which is about 400 g or 14 oz",
+      "amount_note": "He says one can, about 400 g or 14 oz; we enter 14 oz (397 g). The written recipe lists 396 g.",
+      "t": 428.639
+    },
+    {
+      "group": "Key lime custard",
+      "ingredient": "egg-yolk",
+      "text": "7 egg yolks",
+      "quantity": 7,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "seven egg yolks",
+      "t": 436.639
+    },
+    {
+      "group": "Key lime custard",
+      "ingredient": "sour-cream",
+      "text": "75 g full-fat sour cream",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 grams of sour cream",
+      "t": 443.84
+    },
+    {
+      "group": "Key lime custard",
+      "ingredient": "salt",
+      "text": "2 g salt",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of salt",
+      "t": 456.24
+    },
+    {
+      "group": "Key lime custard",
+      "ingredient": "lime-juice",
+      "text": "120 g bottled key lime juice (Nellie & Joe's)",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "120 g of nelly and joe's storebought key lime pie juice",
+      "t": 459.759
+    },
+    {
+      "group": "Whipped cream topping",
+      "ingredient": "heavy-cream",
+      "text": "250 g cold heavy cream",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 g of heavy cream",
+      "t": 856.16
+    },
+    {
+      "group": "Whipped cream topping",
+      "ingredient": "salt",
+      "text": "A very small pinch of salt (about 0.5 g)",
+      "quantity": "1/2",
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a really small pinch of salt, maybe like a half a gram",
+      "t": 889.519
+    },
+    {
+      "group": "Whipped cream topping",
+      "ingredient": "powdered-sugar",
+      "text": "50 g powdered sugar",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of powdered sugar",
+      "t": 917.519
+    },
+    {
+      "group": "Whipped cream topping",
+      "ingredient": "vanilla-extract",
+      "text": "5 g vanilla extract",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of vanilla extract",
+      "t": 917.519
+    },
+    {
+      "group": "Whipped cream topping",
+      "ingredient": "lime-zest",
+      "text": "Fresh lime zest, for the top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "put a little bit of fresh lime zest on top",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 1056.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 17,
+      "text": "Heat the oven to 375°F. Melt the butter over very low heat, taking it off as soon as it turns liquid so it stays only warm."
+    },
+    {
+      "t": 42,
+      "text": "Process the graham crackers, sugar, milk powder and salt for 30-45 seconds to fine crumbs. Add the melted butter and cream and pulse about 15 seconds, scrape, and pulse 5 more, until it looks like damp sand that holds when squeezed. (No processor: crush the crackers in a bag and mix in a bowl.)"
+    },
+    {
+      "t": 163,
+      "text": "Coat a pie dish with pan spray. Spread the crumbs evenly over the bottom and up the sides, then pack them down hard with your fingers and the bottom and side of a measuring cup until the crust is about 1/4 inch thick, pressing it slightly over the rim so the sides don't slump. Tidy the edge with a butter knife."
+    },
+    {
+      "t": 406,
+      "text": "Set the dish on a sheet tray and bake the crust at 375°F for 12-14 minutes, until golden and toasty."
+    },
+    {
+      "t": 420,
+      "text": "Meanwhile whisk the condensed milk, egg yolks, sour cream, salt and key lime juice until smooth."
+    },
+    {
+      "t": 690,
+      "text": "Let the crust cool 5-10 minutes and lower the oven to 325°F. Pour in the custard, scraping the bowl, and shake gently to level it."
+    },
+    {
+      "t": 720,
+      "text": "Bake without convection about 18-20 minutes, until the edges are set and only the center inch still wobbles slightly. It is better slightly over than under."
+    },
+    {
+      "t": 805,
+      "text": "Cool to room temperature, then cover and refrigerate overnight (or at least 2-4 hours) until cold and fully set."
+    },
+    {
+      "t": 853,
+      "text": "Whip the cold heavy cream with the tiny pinch of salt on medium-high to stiff peaks, 3-5 minutes. Add the powdered sugar and vanilla and mix in on low just until combined."
+    },
+    {
+      "t": 975,
+      "text": "Spread the whipped cream over the chilled pie in an even, swirly layer without smearing the crust, and chill a little longer for cleaner slices. Zest fresh lime over the top, slice and serve."
+    }
+  ]
+}

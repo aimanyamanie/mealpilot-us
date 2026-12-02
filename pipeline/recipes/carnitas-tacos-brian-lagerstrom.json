@@ -1,0 +1,253 @@
+{
+  "slug": "carnitas-tacos-brian-lagerstrom",
+  "market": "US",
+  "title": "Crispy Carnitas Tacos",
+  "summary": "Cured pork shoulder cubes slow-roasted at 250°F with orange, cinnamon and bay until they half-braise, half-confit in their own fat, chilled overnight, then shredded, dressed with the gelatinous cooking juices and pan-crisped for flour tortilla tacos.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/BY_vl4vfVKw.json"
+  },
+  "cuisine": "Mexican-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 200,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Crispy Succulent Fried Pork Tacos' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/perfect-carnitas/ (Perfect Carnitas; embeds this video; 8 portions, prep 30 min, cook 3 h 20 min). The dish is carnitas: not deep-fried, but crisped in a nonstick pan in the pork's own rendered fat with no added fat, so no absorbed-oil line. Not in prep time: the 1-hour cure in the fridge, about 1 hour of covered rest after roasting, and at least 4 hours (preferably overnight) in the fridge; the card's header lists a 12-hour cure, but its method and the video say 1 hour. The video states every cure and braise amount, and the card agrees except bay leaves (video 'four to five', card 4; excluded anyway). The 5 lb of pork shoulder is cut into cubes (the card says remove any bone), so it is entered as boneless. Counting: the raw pork shoulder is counted in full, including all of its fat, although some rendered fat stays behind in the pot and he discards pure-fat pieces, so fat and calories are somewhat overstated. The 150 g of rendered pork fat the card adds back is not counted: it comes from the pork already counted, and in the video he adds none because enough fat came out with the meat. The 150 g of 'pork gold' (the gelatinous cooking juices) that is mixed back in, and the optional final splash of it, are not counted separately: they are juices from the pork, stock, orange and salt already counted. Salt: all 50 g is counted, although he says much of it ends up in the cooking juices and only part of those go back on the meat, so sodium is likely overstated. Chicken stock is counted as the first-named option (he says stock or water). Orange: he squeezes the juice of one quartered orange into the pot and roasts the peels, which are later discarded; we count the juice only, at USDA's 86 g juice per orange (our estimate). The cinnamon stick and bay leaves are aromatics that are not eaten. Tortillas: neither the video nor the card gives a number; we estimate 3 small (about 6-inch) flour tortillas per serving, 24 in all, at about 32 g each. Salsa (his salsa taquera, a separate recipe), white onion and cilantro have no amounts and are not counted. He mentions a broiler alternative for crisping a big batch on a sheet tray; same ingredients.",
+  "ingredients": [
+    {
+      "group": "Cure",
+      "ingredient": "pork-shoulder",
+      "text": "5 lb pork shoulder, cut into 2-3 inch cubes",
+      "quantity": 5,
+      "unit": "lb",
+      "preparation": "cut into 2-3 inch cubes; bone removed if any",
+      "basis": "stated",
+      "evidence": "grab 5 lbs of nice tasting pork shoulder",
+      "t": 22.16
+    },
+    {
+      "group": "Cure",
+      "ingredient": "salt",
+      "text": "50 g salt",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 50 g of salt",
+      "t": 115.68
+    },
+    {
+      "group": "Cure",
+      "ingredient": "oregano-dried",
+      "text": "2 g dried oregano",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of dried oregano",
+      "t": 119.28
+    },
+    {
+      "group": "Cure",
+      "ingredient": "onion-powder",
+      "text": "10 g onion powder",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of onion powder",
+      "t": 121.04
+    },
+    {
+      "group": "Cure",
+      "ingredient": "garlic",
+      "text": "30 g garlic (7-8 cloves), pressed",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "pressed or minced",
+      "basis": "stated",
+      "evidence": "press in 30 g of garlic",
+      "t": 125.6
+    },
+    {
+      "group": "Braise",
+      "ingredient": "chicken-broth",
+      "text": "100 g chicken stock (or water)",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of chicken stock or water",
+      "t": 333.919
+    },
+    {
+      "group": "Braise",
+      "ingredient": "cinnamon",
+      "text": "1 cinnamon stick",
+      "quantity": 1,
+      "unit": "stick",
+      "basis": "stated",
+      "evidence": "one cinnamon stick",
+      "in_nutrition": false,
+      "excluded_reason": "whole aromatic, not eaten",
+      "t": 353.84
+    },
+    {
+      "group": "Braise",
+      "ingredient": "bay-leaf",
+      "text": "4-5 bay leaves",
+      "quantity": 4,
+      "unit": null,
+      "basis": "stated",
+      "evidence": "four to five bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "whole aromatic, not eaten",
+      "t": 361.44
+    },
+    {
+      "group": "Braise",
+      "ingredient": "orange-juice",
+      "text": "1 orange, quartered, juice squeezed into the pot and peels added",
+      "quantity": 86,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "take one whole orange that i've quartered ... squeeze out the juice",
+      "amount_source": "our_estimate",
+      "amount_note": "Juice of 1 orange counted at 86 g (USDA's juice yield of one orange, orange juice raw). The peels cook with the pork and are discarded, so they are not counted.",
+      "t": 363.039
+    },
+    {
+      "group": "Finish",
+      "ingredient": "lard",
+      "text": "150 g rendered pork fat, reserved from cooking (he added none)",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of additional pork fat",
+      "in_nutrition": false,
+      "excluded_reason": "rendered from the pork shoulder already counted; none added in the video",
+      "t": 1047.839
+    },
+    {
+      "group": "Finish",
+      "ingredient": "pork-stock",
+      "text": "150 g pork gold (the gelatinous cooking juices), plus an optional splash in the pan",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "measure in, let's call it 150 g",
+      "in_nutrition": false,
+      "excluded_reason": "cooking juices from the pork, stock, orange and salt already counted",
+      "t": 1068.48
+    },
+    {
+      "group": "To serve",
+      "ingredient": "flour-tortilla",
+      "text": "24 small (about 6-inch) flour tortillas, warmed",
+      "quantity": 768,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "fresh and floppy flour tortillas",
+      "amount_source": "our_estimate",
+      "amount_note": "No count in the video or on the card. 8 servings x 3 tacos = 24 tortillas x 32 g (a typical 6-inch flour tortilla; our estimate) = 768 g.",
+      "t": 1166.4
+    },
+    {
+      "group": "To serve",
+      "ingredient": "salsa",
+      "text": "Salsa taquera or another spicy salsa",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "put on a little bit of salsa",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1419.679
+    },
+    {
+      "group": "To serve",
+      "ingredient": "onion",
+      "text": "White onion, finely diced and rinsed",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "raw white onion that i very finely diced",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 1439.76
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cilantro",
+      "text": "Fresh cilantro",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some just fresh cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 1451.84
+    }
+  ],
+  "steps": [
+    {
+      "t": 76,
+      "text": "Cut the pork shoulder into rough 2-3 inch cubes, removing any bone. The pieces need not be even; they only need to shred later."
+    },
+    {
+      "t": 115,
+      "text": "In a bowl, toss the pork with the salt, oregano, onion powder and pressed garlic until evenly coated. Refrigerate for 1 hour so the salt dissolves and is drawn back into the meat."
+    },
+    {
+      "t": 256,
+      "text": "Heat the oven to 250°F. Pack the cubes tightly in a single layer in a heavy Dutch oven (about 6-7 qt) so the gaps fill with fat and juice as they cook."
+    },
+    {
+      "t": 332,
+      "text": "Add the stock, cinnamon stick and bay leaves. Squeeze the juice of the quartered orange over the pork and tuck in the peels."
+    },
+    {
+      "t": 385,
+      "text": "Cover and roast for about 3 hours in total, turning every piece over at the 90-minute mark and pressing them back into the liquid."
+    },
+    {
+      "t": 652,
+      "text": "Test a piece with two forks: it should be shreddable with some effort but not falling apart. If not, roast 30 minutes more. Push the pork back into the fat and juices, cover, and rest about an hour until warm."
+    },
+    {
+      "t": 781,
+      "text": "Refrigerate in the pot for at least 4 hours, ideally overnight, so the juices set and the meat firms up."
+    },
+    {
+      "t": 856,
+      "text": "Lift the pork out, discarding the orange pieces. Separate the solid fat from the jellied juices (pork gold) underneath and save both."
+    },
+    {
+      "t": 945,
+      "text": "Shred the pork into a mix of chunks and thin threads, discarding pieces that are only fat. Mix in about 150 g of the pork gold, and some reserved fat only if the meat looks dry, until glossy but not swimming."
+    },
+    {
+      "t": 1157,
+      "text": "Have warm flour tortillas, salsa, onion and cilantro ready. Heat a large nonstick pan over medium-high heat until wisps of smoke appear."
+    },
+    {
+      "t": 1199,
+      "text": "Add a thin layer of pork with no extra fat, press it flat, and leave it about 90 seconds to crisp. Flip, press again, and cook another 90 seconds, until heated through with roughly a third of it browned. Add a small splash of pork gold at the end if you like."
+    },
+    {
+      "t": 1384,
+      "text": "Pile the pork onto tortillas and top with salsa, onion and cilantro. Serve at once."
+    }
+  ]
+}

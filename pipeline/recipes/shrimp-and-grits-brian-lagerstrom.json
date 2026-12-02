@@ -1,0 +1,413 @@
+{
+  "slug": "shrimp-and-grits-brian-lagerstrom",
+  "market": "US",
+  "title": "Shrimp and Grits with Bacon Sauce",
+  "summary": "Slow-cooked old-fashioned white grits enriched with butter, sharp cheddar and Parmesan, topped with halved red Argentinian shrimp simmered in a spicy bacon, trinity and tomato-paste sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/9nkXR8crtE4.json"
+  },
+  "cuisine": "Southern American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 100,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'I Didn't Know Southern Cooking Could Taste THIS Good' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/shrimp-and-grits (serves 4; prep 25 min, cook 1 hr 40 min; the video does not give a serving count). The grits need about 90 minutes on low, mostly unattended with a stir every 5-10 minutes. The shrimp rest salted in the fridge about 60 minutes (not in prep time). Almost every amount is stated in grams in the video. From the written recipe: the oil for rendering the bacon (video: 'a little bit of fat'; card: 2-3 Tbsp oil; we use 3 Tbsp, the upper end, because he says 'maybe three tablespoons' in the same breath, though that may refer to the water), the pinch of salt on the vegetables (card: 2 g), and the garnish (card: about 5 g chives and about 10 g lemon juice). Bacon: the video uses 150 g; the card says 150-175 g. Garlic, butter, cheese and stock amounts match the card. Our estimates: the splash of stock stirred into the finished grits (he adds it but gives no amount; we count 60 g, about 1/4 cup). Not counted: the extra water for the grits (he says to add about half a cup if they get stiff; card 100 g as needed; not shown being added), the deglazing water on the card (30 g as needed; not used in the video), and the final salt adjustment of the sauce (to taste). The rendering water (3 Tbsp) is listed; it evaporates and has no nutrients. Bacon is raw cured bacon; all its rendered fat stays in the sauce. Shrimp are 21/25 red Argentinian shrimp, thawed, weighed raw and peeled (USDA raw shrimp); he says white or wild Gulf shrimp also work. Better Than Bouillon chicken base is a paste; it has a new slug (chicken-base-paste) rather than the dry bouillon powder, which has about twice the sodium per gram. Grits are old-fashioned white corn grits, weighed dry (new slug corn-grits). Pressure-cooker option (not written as a separate version): same liquid but all chicken stock, 15 minutes at pressure plus 20 minutes natural release.",
+  "ingredients": [
+    {
+      "group": "Grits",
+      "ingredient": "milk-whole",
+      "text": "600 g whole milk",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "600 gram of whole milk",
+      "t": 29.359
+    },
+    {
+      "group": "Grits",
+      "ingredient": "chicken-broth",
+      "text": "600 g chicken stock",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "and 600 gram of chicken stock",
+      "t": 29.359
+    },
+    {
+      "group": "Grits",
+      "ingredient": "salt",
+      "text": "10 g salt",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "whisk in 10 gram of salt",
+      "t": 33.2
+    },
+    {
+      "group": "Grits",
+      "ingredient": "corn-grits",
+      "text": "200 g old-fashioned white grits",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of old-fashioned white grits",
+      "t": 76.799
+    },
+    {
+      "group": "Grits",
+      "ingredient": "water",
+      "text": "About 1/2 cup (100 g) water, only if the grits get stiff",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "don't be shy about adding in another half cup or so",
+      "in_nutrition": false,
+      "excluded_reason": "as needed; not added in the video",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shrimp-and-grits",
+      "amount_note": "Video: 'another half cup or so' if stiff; card: 100 g water as needed.",
+      "t": 824.88
+    },
+    {
+      "group": "Grits",
+      "ingredient": "butter-unsalted",
+      "text": "40 g unsalted butter",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "40 g of butter, 100 g of shredded sharp white cheddar cheese",
+      "t": 1066.48
+    },
+    {
+      "group": "Grits",
+      "ingredient": "cheddar",
+      "text": "100 g sharp white cheddar, shredded",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of shredded sharp white cheddar cheese",
+      "preparation": "shredded",
+      "t": 1066.48
+    },
+    {
+      "group": "Grits",
+      "ingredient": "parmigiano-reggiano",
+      "text": "30 g Parmesan, finely grated",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of parmesan",
+      "preparation": "finely grated",
+      "t": 1072.88
+    },
+    {
+      "group": "Grits",
+      "ingredient": "chicken-broth",
+      "text": "A splash of chicken stock to loosen the finished grits",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "add in a little bit of stock. this is optional",
+      "amount_source": "our_estimate",
+      "amount_note": "He adds it in the video but gives no amount; the card says 'a little extra stock if needed'. 60 g (about 1/4 cup) is our estimate.",
+      "t": 1059.84
+    },
+    {
+      "group": "Shrimp",
+      "ingredient": "shrimp",
+      "text": "450 g raw 21/25 red Argentinian shrimp, thawed, halved lengthwise",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "450 grams of thawed 2125 red argentinian shrimp",
+      "preparation": "thawed, peeled, cut in half lengthwise",
+      "t": 271.52
+    },
+    {
+      "group": "Shrimp",
+      "ingredient": "salt",
+      "text": "5 g salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of salt and 2 g of ground black pepper",
+      "t": 345.12
+    },
+    {
+      "group": "Shrimp",
+      "ingredient": "black-pepper",
+      "text": "2 g ground black pepper",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of ground black pepper",
+      "t": 345.12
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "canola-oil",
+      "text": "3 Tbsp neutral oil, to start the bacon",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add in a little bit of fat",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shrimp-and-grits",
+      "amount_note": "Video: 'a little bit of fat, a little bit of water, maybe three tablespoons'. Card: 2-3 Tbsp oil; we use the upper end, 3 Tbsp, matching the spoken amount.",
+      "t": 531.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "water",
+      "text": "3 Tbsp water, to start the bacon (evaporates)",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a little bit of water, maybe three tablespoons",
+      "t": 531.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "bacon",
+      "text": "150 g bacon, cut in 3/4-1 inch pieces",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 grams of my bacon",
+      "preparation": "cut in 3/4-1 inch pieces",
+      "t": 535.68
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "onion",
+      "text": "200 g onion, small diced",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of very small diced onion",
+      "preparation": "small diced (about 1/4 inch)",
+      "t": 671.279
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "bell-pepper-green",
+      "text": "150 g green bell pepper, small diced",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 green bell pepper",
+      "preparation": "small diced",
+      "t": 671.279
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "celery",
+      "text": "100 g celery, finely diced",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 finely diced celery",
+      "preparation": "finely diced",
+      "t": 675.12
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "salt",
+      "text": "A strong pinch of salt (2 g) for the vegetables",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a nice strong pinch of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shrimp-and-grits",
+      "amount_note": "Video: 'a nice strong pinch'; card: 2 g salt, plus more to taste.",
+      "t": 678.16
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "20 g garlic, minced",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of minced garlic",
+      "preparation": "minced",
+      "t": 777.68
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "butter-unsalted",
+      "text": "40 g unsalted butter",
+      "quantity": 40,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add in 40 g of butter",
+      "t": 790.399
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomato-paste",
+      "text": "30 g tomato paste",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of tomato paste",
+      "t": 793.6
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "flour-all-purpose",
+      "text": "20 g all-purpose flour",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of allpurpose flour",
+      "t": 840.959
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "paprika",
+      "text": "5 g paprika",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of paprika and 2 g of cayenne",
+      "t": 843.199
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "cayenne",
+      "text": "2 g cayenne",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of cayenne",
+      "t": 843.199
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chicken-broth",
+      "text": "550 g chicken stock",
+      "quantity": 550,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "550 g of chicken stock",
+      "t": 863.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chicken-base-paste",
+      "text": "20 g Better Than Bouillon chicken base",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of better than buon chicken base",
+      "t": 868.639
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "salt",
+      "text": "Salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "taste the sauce for salt level",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1028.24
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "chives",
+      "text": "A pinch of minced chives (about 5 g)",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a nice pinch of minced chives",
+      "preparation": "finely minced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shrimp-and-grits",
+      "amount_note": "Video: 'a nice pinch'; card garnish line: finely minced chives, about 5 g.",
+      "t": 1153.84
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "lemon-juice",
+      "text": "A light squeeze of lemon (about 10 g juice)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "take a lemon and give it a light squeeze",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/shrimp-and-grits",
+      "amount_note": "Video: 'a light squeeze'; card garnish line: lemon juice, about 10 g total.",
+      "t": 1160.4
+    }
+  ],
+  "steps": [
+    {
+      "t": 25,
+      "text": "In a 3-quart saucier over medium heat, whisk the milk, chicken stock and salt together and bring to a simmer over 3-4 minutes, staying close so the milk does not scorch or boil over."
+    },
+    {
+      "t": 72,
+      "text": "Lower the heat to medium-low and stream in the grits while stirring. Keep stirring for a few minutes until they come back to a simmer and start to thicken like porridge."
+    },
+    {
+      "t": 168,
+      "text": "Cover and cook on low for about 90 minutes, stirring and scraping the bottom every 5-10 minutes. If the grits get stiff before they are tender, loosen them with a little water."
+    },
+    {
+      "t": 294,
+      "text": "Halve the shrimp lengthwise, toss with the salt and pepper, and refrigerate for about an hour."
+    },
+    {
+      "t": 452,
+      "text": "Trim the bacon of excess end fat and cut it into roughly 3/4-1 inch pieces. Dice the onion, green pepper and celery small and mince the garlic."
+    },
+    {
+      "t": 529,
+      "text": "Heat a Dutch oven over medium. Add the oil, the water and the bacon and cook 7-12 minutes, stirring, until the fat is rendered and the bacon is reddish golden brown but not crisp. Lift out the bacon."
+    },
+    {
+      "t": 668,
+      "text": "Add the onion, bell pepper, celery and a pinch of salt to the bacon fat, scraping up the fond. Sauté over fairly high heat 7-10 minutes until browned and reduced by about half."
+    },
+    {
+      "t": 778,
+      "text": "Add the garlic for about 90 seconds, then the butter and tomato paste, and fry the paste about a minute."
+    },
+    {
+      "t": 841,
+      "text": "Lower the heat to medium, stir in the flour, paprika and cayenne until no lumps remain, then whisk in the stock and chicken base. Simmer 3-5 minutes to thicken slightly and soften the vegetables, and return the bacon."
+    },
+    {
+      "t": 936,
+      "text": "Spread the shrimp in the sauce, cover and cook on low about 3 minutes, stirring once, until opaque. Season the sauce with salt and keep it warm."
+    },
+    {
+      "t": 1058,
+      "text": "When the grits are fully tender, loosen them with a splash of stock and stir in the butter, cheddar and Parmesan over low heat until they look like a loose mashed potato. Taste for salt."
+    },
+    {
+      "t": 1119,
+      "text": "Spoon the grits into low bowls, make a well in the middle and ladle in the shrimp and sauce. Finish with chives and a light squeeze of lemon."
+    }
+  ]
+}

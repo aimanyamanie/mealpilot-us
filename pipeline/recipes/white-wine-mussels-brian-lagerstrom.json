@@ -1,0 +1,304 @@
+{
+  "slug": "white-wine-mussels-brian-lagerstrom",
+  "market": "US",
+  "title": "Mussels in Garlicky White Wine Butter Broth",
+  "summary": "Brined, cleaned mussels steamed in a few minutes over shallot, garlic, chili and tomato paste with white wine, then finished with cold butter swirled into a silky broth and parsley, with crusty bread for dipping.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/bXMshtOVeok.json"
+  },
+  "cuisine": "French",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Easiest \"Fancy Dinner\" You Can Make at Home' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe (embeds this video): https://www.brianlagerstrom.com/recipes/white-wine-mussels ('Mussels in White Wine Sauce'; serves 2, prep 45 min, cook 10 min, total 55 min). Servings: the card says 2; in the video he calls 1 lb an entree for one or an appetizer for two. We use the card's 2. Times: the card's 45 min prep includes the 30-minute brine/purge, which goes in notes (house rule 13), so prep is 15 min; cook 10 min from the card. Mussels: 1 lb as bought, live in the shell; entered at the as-bought weight like bone-in meat (house rule 12 by analogy) so the lead can convert to meat weight with USDA's refuse for mussels in shell. He discards 2-3 dead or cracked mussels per pound. Brine: 1500 g water, 60 g salt and 500 g ice for a 30-minute purge, poured off and not counted (house rule 3). Amounts from the video: mussels, shallot, tomato paste, wine, butter, chili flakes (a pinch). From the card where the video gives a range or no number: olive oil 3 Tbsp (video: 'about 2 to 3 tablespoons'), garlic 30 g (video: six to seven large cloves, consistent with 30 g), parsley 10 g (video: 'a healthy amount'). The white wine is a cooking wine that is part of the broth and counts (house rule 17); he only brings it to a boil, so little alcohol cooks off. The card says 'cold butter'; unsalted is assumed because he seasons the broth to taste at the end. Our estimate: the 'strong pinch' of salt with the aromatics, 1 g (house rule 4). Not counted: black pepper and the final salt (to taste, no amounts), a splash of water to cool the pan, the finishing drizzle of olive oil (garnish, no amount), the crusty baguette (served alongside for dipping; neither source gives an amount), and clam juice or chicken stock (optional, only if the broth is short; not added). Scaling: the recipe doubles or triples; for 3 lb use a 5-7 quart Dutch oven.",
+  "ingredients": [
+    {
+      "group": "Mussels and brine",
+      "ingredient": "mussel",
+      "text": "1 lb live black mussels, in the shell",
+      "quantity": 136,
+      "unit": "g",
+      "preparation": "brined, wiped clean and debearded; dead or cracked ones discarded",
+      "basis": "stated",
+      "evidence": "one lb of standardisssue black muscles",
+      "amount_note": "As bought, in the shell (treated like bone-in meat, house rule 12): the lead converts to meat weight with USDA's refuse for mussels. As bought: 1 lb = 454 g. Counted 136 g as meat: 30% of the in-shell weight (our estimate of blue mussel meat yield; we found no USDA refuse figure to check).",
+      "t": 14.32
+    },
+    {
+      "group": "Mussels and brine",
+      "ingredient": "water",
+      "text": "1500 g water, for the brine",
+      "quantity": 1500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1500 gram of water",
+      "in_nutrition": false,
+      "excluded_reason": "brine, poured off",
+      "t": 134.0
+    },
+    {
+      "group": "Mussels and brine",
+      "ingredient": "salt",
+      "text": "60 g salt, for the brine",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 gram of salt",
+      "in_nutrition": false,
+      "excluded_reason": "brine, poured off",
+      "t": 137.28
+    },
+    {
+      "group": "Mussels and brine",
+      "ingredient": "water",
+      "text": "500 g ice, for the brine",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "500 gram of ice",
+      "in_nutrition": false,
+      "excluded_reason": "brine, poured off",
+      "t": 137.28
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "olive-oil",
+      "text": "3 Tbsp olive oil (he says about 2-3 Tbsp)",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 to three tablespoons of olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/white-wine-mussels",
+      "amount_note": "The video gives 'about 2 to 3 tablespoons'; the card lists 3 Tbsp olive oil.",
+      "t": 780.72
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "shallot",
+      "text": "30 g shallot, brunoise (very finely diced)",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "brunoise",
+      "basis": "stated",
+      "evidence": "30 g of brunwash shallots",
+      "t": 286.479
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "garlic",
+      "text": "30 g garlic (6-7 large cloves), pressed",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "pressed",
+      "basis": "stated",
+      "evidence": "six to seven large garlic cloves",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/white-wine-mussels",
+      "amount_note": "The video says six to seven large cloves; the card weighs the garlic at 30 g (about 4-5 g per large clove, consistent).",
+      "t": 292.0
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "salt",
+      "text": "A strong pinch of salt",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "strong pinch salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No weight in the video or on the card; a strong pinch is about 1 g.",
+      "t": 790.48
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "water",
+      "text": "A small splash of water, to cool the pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "tiny splash of water",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 851.519
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "chili-flakes",
+      "text": "A pinch of chili flakes",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "pinch of chili flakes",
+      "t": 868.639
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, a few cranks",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little bit of black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 873.279
+    },
+    {
+      "group": "Broth",
+      "ingredient": "tomato-paste",
+      "text": "15 g tomato paste",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of tomato paste",
+      "t": 903.519
+    },
+    {
+      "group": "Broth",
+      "ingredient": "white-wine",
+      "text": "100 g dry white wine (Sauvignon Blanc, unoaked Chardonnay or Pinot Grigio)",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of white wine",
+      "t": 949.759
+    },
+    {
+      "group": "Broth",
+      "ingredient": "butter-unsalted",
+      "text": "60 g cold butter, cubed",
+      "quantity": 60,
+      "unit": "g",
+      "preparation": "cold, cubed",
+      "basis": "stated",
+      "evidence": "60 g of cold cubed butter",
+      "t": 1133.12
+    },
+    {
+      "group": "Broth",
+      "ingredient": "salt",
+      "text": "Salt, to taste at the end",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "maybe just like a touch",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1244.559
+    },
+    {
+      "group": "Broth",
+      "ingredient": "parsley",
+      "text": "10 g parsley, finely chopped",
+      "quantity": 10,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "healthy amount of finely chopped parsley",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/white-wine-mussels",
+      "amount_note": "The video says 'a healthy amount'; the card lists 10 g fresh parsley.",
+      "t": 1330.559
+    },
+    {
+      "group": "Broth",
+      "ingredient": "chicken-broth",
+      "text": "Clam juice or chicken stock, a splash if the broth is short (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "clam juice or storebought chicken stock",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 1342.88
+    },
+    {
+      "group": "To serve",
+      "ingredient": "olive-oil",
+      "text": "Olive oil, a little drizzle to finish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "maybe a little olive oil just to chef it up",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 1395.2
+    },
+    {
+      "group": "To serve",
+      "ingredient": "french-bread",
+      "text": "Crusty baguette, crisped in the oven, for dipping",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "couple of pieces of my crusty bread",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side; amount not stated",
+      "t": 1403.52
+    }
+  ],
+  "steps": [
+    {
+      "t": 134,
+      "text": "Stir the water, salt and ice together until the salt dissolves, add the mussels and refrigerate 30 minutes to brine and purge grit."
+    },
+    {
+      "t": 246,
+      "text": "Meanwhile, cut the shallot into a very fine dice and press the garlic."
+    },
+    {
+      "t": 559,
+      "text": "Wipe each mussel clean (scrub if gritty), pull the beard toward the hinge, and discard any that are cracked or stay open when squeezed."
+    },
+    {
+      "t": 696,
+      "text": "Crisp the baguette in a 425°F oven while you cook."
+    },
+    {
+      "t": 735,
+      "text": "Heat a deep, lidded saucier over medium heat. Add the olive oil, shallot, garlic and a strong pinch of salt and sweat over medium-low about 5 minutes without browning, adding a splash of water if the pan gets too hot."
+    },
+    {
+      "t": 863,
+      "text": "Add the chili flakes and black pepper and cook about 2 minutes more to bloom them."
+    },
+    {
+      "t": 903,
+      "text": "Stir in the tomato paste and sizzle about 60 seconds, then add the white wine, scrape the bottom and bring to a boil without reducing."
+    },
+    {
+      "t": 985,
+      "text": "Add the mussels, return to a hard boil over high heat, cover and steam 2 1/2-3 minutes, shaking the pan now and then, until nearly all are open."
+    },
+    {
+      "t": 1128,
+      "text": "Turn the heat to low and swirl in the cold butter until the broth turns creamy and opaque. Taste and add salt if needed."
+    },
+    {
+      "t": 1256,
+      "text": "Discard any mussels that stay fully closed. Swirl in the parsley."
+    },
+    {
+      "t": 1352,
+      "text": "Arrange the mussels in a bowl with the openings up, pour the broth over them, add a little olive oil if you like, and serve with the crusty bread for dipping."
+    }
+  ]
+}

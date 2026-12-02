@@ -1,0 +1,361 @@
+{
+  "slug": "drop-biscuit-chicken-pot-pie-brian-lagerstrom",
+  "market": "US",
+  "title": "Drop Biscuit Chicken Pot Pie",
+  "summary": "Roasted chicken thighs, sweated vegetables and peas in a creamy roux-thickened sauce, baked in a cast-iron skillet under buttermilk drop biscuits.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/qNpphONUjJU.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 5,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 45,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The FASTER, Better Way to Make Chicken Pot Pie' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe (linked in the video description): https://brianlagerstrom.com/recipes/drop-biscuit-chicken-pot-pie/ (5 servings; prep 15 min, cook 45 min). Servings: 5 (card). It agrees with the video: 14-15 biscuits, with 'about three biscuits' to a hearty portion. Times are the card's. Ranges, midpoint used: leek and fennel 60-75 g each (67.5 g). Card amounts used: salt on the chicken 9 g (card 8-10 g; the video says 'a generous pinch'), chicken base 10 g (video 10-15 g). Estimates: a strong pinch of salt on the vegetables and two strong pinches after tasting, at 3 g per strong pinch of coarse kosher salt. Leek and fennel are optional, but he adds them, so they count (house rule 11). White wine (75 g) is not counted: he says it is the one ingredient to leave out and that you can skip it, so it is treated as optional alcohol (house rule 11), although he adds it and the card lists it without saying optional. All the biscuit dough goes on the pie (scraps fill the gaps), so it counts in full (house rule 15). New slugs: fennel-bulb, poultry-seasoning, peas-frozen, and chicken-base-paste for Better Than Bouillon chicken base (needs a label record).",
+  "ingredients": [
+    {
+      "group": "Roast chicken",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "About 650 g boneless, skinless chicken thighs (6 thighs)",
+      "quantity": 650,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "roughly 650 g of boneless, skinless",
+      "t": 19.76
+    },
+    {
+      "group": "Roast chicken",
+      "ingredient": "kosher-salt",
+      "text": "A generous pinch of salt on both sides (card: 8-10 g)",
+      "quantity": 9,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "with a generous pinch of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/drop-biscuit-chicken-pot-pie/",
+      "amount_note": "The video gives no weight; the card says to season both sides with 8-10 g salt. Midpoint 9 g used.",
+      "t": 33.84
+    },
+    {
+      "group": "Filling",
+      "ingredient": "canola-oil",
+      "text": "About 2 Tbsp neutral oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "ziggy of oil, maybe about 2 tbsp",
+      "t": 191.2
+    },
+    {
+      "group": "Filling",
+      "ingredient": "onion",
+      "text": "200 g onion, small dice",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of onion",
+      "preparation": "small dice",
+      "t": 84.6
+    },
+    {
+      "group": "Filling",
+      "ingredient": "carrot",
+      "text": "100 g carrot, small dice",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g each of carrot and celery",
+      "preparation": "small dice",
+      "t": 87.28
+    },
+    {
+      "group": "Filling",
+      "ingredient": "celery",
+      "text": "100 g celery, small dice",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g each of carrot and celery",
+      "preparation": "small dice",
+      "t": 87.28
+    },
+    {
+      "group": "Filling",
+      "ingredient": "garlic",
+      "text": "10 g garlic (2 large cloves), minced",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of minced garlic or two",
+      "preparation": "minced",
+      "t": 89.16
+    },
+    {
+      "group": "Filling",
+      "ingredient": "leek",
+      "text": "60-75 g leek, white and light green, small dice (optional)",
+      "quantity": 67.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 to 75 g each of leeks and fennel",
+      "preparation": "small dice",
+      "amount_note": "He says 60-75 g; midpoint used. Optional, but he adds it in the video, so it is counted (house rule 11).",
+      "t": 93.68
+    },
+    {
+      "group": "Filling",
+      "ingredient": "fennel-bulb",
+      "text": "60-75 g fennel bulb, cored, small dice (optional)",
+      "quantity": 67.5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 to 75 g each of leeks and fennel",
+      "preparation": "cored, small dice",
+      "amount_note": "He says 60-75 g; midpoint used. Optional, but he adds it in the video, so it is counted (house rule 11).",
+      "t": 93.68
+    },
+    {
+      "group": "Filling",
+      "ingredient": "kosher-salt",
+      "text": "A strong pinch of salt, for the vegetables",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "strong pinch of salt to",
+      "amount_source": "our_estimate",
+      "amount_note": "No weight in the video or on the card ('a strong pinch'). 3 g per strong pinch of coarse kosher salt is our estimate.",
+      "t": 203.2
+    },
+    {
+      "group": "Filling",
+      "ingredient": "butter-unsalted",
+      "text": "75 g unsalted butter",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of butter",
+      "t": 330.32
+    },
+    {
+      "group": "Filling",
+      "ingredient": "flour-all-purpose",
+      "text": "75 g all-purpose flour",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of all-purpose flour",
+      "t": 349.2
+    },
+    {
+      "group": "Filling",
+      "ingredient": "poultry-seasoning",
+      "text": "1 g poultry seasoning",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 g of poultry seasoning",
+      "t": 351.44
+    },
+    {
+      "group": "Filling",
+      "ingredient": "white-wine",
+      "text": "75 g dry white wine (optional; he says it is the one ingredient to skip)",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of white wine",
+      "optional": true,
+      "in_nutrition": false,
+      "excluded_reason": "optional alcohol",
+      "t": 480.8
+    },
+    {
+      "group": "Filling",
+      "ingredient": "chicken-broth",
+      "text": "750 g store-bought chicken stock",
+      "quantity": 750,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "750 g of store-bought chicken stock",
+      "t": 511.32
+    },
+    {
+      "group": "Filling",
+      "ingredient": "chicken-base-paste",
+      "text": "10-15 g Better Than Bouillon chicken base",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 to 15 g of better than bouillon chicken base",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/drop-biscuit-chicken-pot-pie/",
+      "amount_note": "The video says 10-15 g; the card lists 10 g, which is used.",
+      "t": 515.24
+    },
+    {
+      "group": "Filling",
+      "ingredient": "heavy-cream",
+      "text": "75 g heavy cream",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "75 g of heavy cream",
+      "t": 710.84
+    },
+    {
+      "group": "Filling",
+      "ingredient": "peas-frozen",
+      "text": "150 g frozen peas",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of peas",
+      "t": 713.56
+    },
+    {
+      "group": "Filling",
+      "ingredient": "kosher-salt",
+      "text": "Two strong pinches of salt, after tasting",
+      "quantity": 6,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "going to give it two strong pinches",
+      "amount_source": "our_estimate",
+      "amount_note": "No weight in the video or on the card ('a strong pinch or two'). 3 g per strong pinch of coarse kosher salt is our estimate: 2 x 3 g = 6 g.",
+      "t": 751.48
+    },
+    {
+      "group": "Drop biscuits",
+      "ingredient": "flour-all-purpose",
+      "text": "275 g all-purpose flour",
+      "quantity": 275,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "275 g of all purpose flour",
+      "t": 788.56
+    },
+    {
+      "group": "Drop biscuits",
+      "ingredient": "sugar",
+      "text": "20 g granulated sugar",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of sugar",
+      "t": 790.8
+    },
+    {
+      "group": "Drop biscuits",
+      "ingredient": "kosher-salt",
+      "text": "8 g kosher salt",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 g of salt",
+      "t": 790.8
+    },
+    {
+      "group": "Drop biscuits",
+      "ingredient": "baking-powder",
+      "text": "12 g baking powder",
+      "quantity": 12,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "12 g of baking powder",
+      "t": 794.56
+    },
+    {
+      "group": "Drop biscuits",
+      "ingredient": "baking-soda",
+      "text": "5 g baking soda",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of baking soda",
+      "t": 794.56
+    },
+    {
+      "group": "Drop biscuits",
+      "ingredient": "butter-unsalted",
+      "text": "220 g unsalted butter, cubed and frozen",
+      "quantity": 220,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "220 g of frozen cubed butter",
+      "preparation": "cubed, frozen",
+      "t": 803.32
+    },
+    {
+      "group": "Drop biscuits",
+      "ingredient": "buttermilk",
+      "text": "250 g cold buttermilk (or 225 g whole milk + 25 g sour cream)",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "250 g of buttermilk",
+      "t": 841.68
+    }
+  ],
+  "steps": [
+    {
+      "t": 18,
+      "text": "Season the thighs on both sides with salt, set them on a wire rack over a sheet tray, and roast at 425°F for 20-25 minutes, to about 175°F. Let them rest."
+    },
+    {
+      "t": 82,
+      "text": "While the chicken roasts, cut the onion, carrot, celery, leek and fennel into a small dice and mince the garlic."
+    },
+    {
+      "t": 161,
+      "text": "Heat a 12-inch cast-iron pan over medium with the oil. Add everything but the garlic plus a pinch of salt, and sweat 10-12 minutes, stirring often, until soft and translucent without browning."
+    },
+    {
+      "t": 280,
+      "text": "Stir in the garlic for 1-2 minutes."
+    },
+    {
+      "t": 330,
+      "text": "Melt in the butter (a splash of water stops any browning), then stir in the flour and poultry seasoning and cook to a smooth paste."
+    },
+    {
+      "t": 476,
+      "text": "Deglaze with the white wine if using, then add the stock and chicken base, stirring until it simmers and thickens, about a minute. Keep it on the lowest heat."
+    },
+    {
+      "t": 589,
+      "text": "Shred the chicken by hand and chop it into roughly 1-inch pieces."
+    },
+    {
+      "t": 706,
+      "text": "Gently stir the chicken, cream and peas into the sauce. Taste and add salt (this is the last chance), then let it cool slightly."
+    },
+    {
+      "t": 786,
+      "text": "Biscuits: pulse the flour, sugar, salt, baking powder and baking soda in a food processor, add the frozen butter and pulse about 20 times to lentil-size bits. Tip into a bowl and fluff in the buttermilk just until evenly moistened."
+    },
+    {
+      "t": 887,
+      "text": "With two large spoons, drop 14-15 rough biscuits of 50-55 g close together over the filling, working from the edge in, and use the scraps to fill gaps. Rough up the tops with the spoon."
+    },
+    {
+      "t": 996,
+      "text": "Set the pan on a sheet tray and bake at 400°F for 22-28 minutes until the biscuits are golden and crisp. Rest about 5 minutes; serve about three biscuits per portion."
+    }
+  ]
+}

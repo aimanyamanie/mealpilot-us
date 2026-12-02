@@ -184,3 +184,19 @@ Then list the paths of your new-ingredient CSVs.
     dusting the counter is excluded ("dusting flour"). Servings come from the
     pieces the recipe makes (e.g. 12 cookies = 12 servings, or the website's
     servings).
+
+16. **Gram amounts from the written recipe:** when the transcript gives no
+    amount, use the recipe card's amount (often in `g`) with `basis: stated`,
+    `amount_source: creator_recipe`, `amount_url` and an `amount_note` naming
+    the card line. If the card's version differs from the video's, the line is
+    `estimated` + `creator_recipe` and the note says how it was scaled. The
+    transcript wins wherever it states an amount.
+17. **Cooking alcohol** (wine, cognac, beer reduced in a sauce or braise) that
+    is part of the recipe counts as stated. Only optional alcohol is excluded
+    (rule 11).
+18. **Auto captions** (`language: asr-en`): quote them as they appear, errors
+    included.
+19. **Bone-in pork ribs and shellfish in the shell** follow rule 12: enter the
+    as-bought weight; the lead converts it (spareribs less 30% bone, mussels
+    30% meat; see `docs/decisions/2026-12-01-brian-lagerstrom-batch-1.md`).
+

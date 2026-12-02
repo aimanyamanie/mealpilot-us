@@ -1,0 +1,225 @@
+{
+  "slug": "neapolitan-pizza-brian-lagerstrom",
+  "market": "US",
+  "title": "Neapolitan Margherita Pizza for a Home Pizza Oven",
+  "summary": "A 68%-hydration 00-flour dough fermented overnight with a tiny amount of yeast, balled and cold-proofed, then topped with salted crushed tomatoes, buffalo mozzarella, basil, olive oil and flaky salt and baked about 90 seconds in a very hot pizza oven.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/7CM2VU0e1ks.json"
+  },
+  "cuisine": "Italian",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 40,
+  "cook_minutes": 2,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How To Make Your Best Homemade Pizza Yet' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe (embeds this video): https://brianlagerstrom.com/recipes/neapolitan-pizza-for-a-home-pizza-oven/ (print card: https://brianlagerstrom.com/wprm_print/neapolitan-pizza-for-a-home-pizza-oven-recipe); yield 4 pizzas, prep 40 min, cook 2 min, fermenting/resting 23 hours. Servings: 4, one 12-inch pizza each. Times: the card's 40 min prep and 2 min cook (about 90 seconds per pizza); not in prep: 30 + 30 min between folds, about 10 hours bulk ferment at room temperature, 5-10 min uncovered chill and then at least 2 hours (ideally about 8 hours, up to 3 days) cold proof, 1 hour out of the fridge before baking, and about 60 minutes of oven preheat. Dough: all amounts from the video (same as the card). The whole dough is counted; he divides it into four balls of about 275 g (an even split is about 283 g) and expects a little to stick to hands and bowl. 00 flour has no USDA record; it uses USDA unenriched all-purpose flour as a proxy (bread flour is his named substitute). Sauce: 28 oz can of Bianco DiNapoli crushed tomatoes (can size from the card) + 7 g salt (video), blended. The card says the sauce makes enough for 8 pizzas; he uses about 70 g per pizza (card: 75 g, instructions 70-80 g; the video wins), so 280 g of the 800.8 g batch, a 34.97% share, is counted (house rule 10; arithmetic on the lines). Our estimates (neither source gives these amounts): buffalo mozzarella, about 10 thumb-sized pieces per pizza at about 8 g each = 80 g per pizza, 320 g in all, using USDA whole-milk mozzarella as a proxy for buffalo-milk mozzarella; basil, 6-7 leaves per pizza (26 leaves) at USDA's 0.5 g per leaf = 13 g; olive oil, 'a little bit' over the basil, 1 tsp per pizza = 4 tsp; flaky salt, a small two-finger pinch per pizza = 4 pinches. Not counted: dusting flour for the counter and the peel (house rule 15), and pan spray on the dough-ball tray (thin film, no amount). He bakes in a gas pizza oven (Gozney Dome XL) at about 850°F air and 900°F floor; he says a home oven cannot make this style.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "450 g water at 73-76°F",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "exactly 450 g worth",
+      "t": 37.32
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "0.7 g instant yeast (about 1/4 tsp minus a quarter)",
+      "quantity": 0.7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "0.7 g of instant yeast",
+      "t": 72.84
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "18 g salt",
+      "quantity": 18,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "18 g of salt",
+      "t": 85.2
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-00",
+      "text": "665 g 00 flour (or bread flour)",
+      "quantity": 665,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "665 g of double zero flour",
+      "t": 96.32
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-00",
+      "text": "Flour, for dusting the counter, dough and peel",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly floured surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 456.28
+    },
+    {
+      "group": "Dough",
+      "ingredient": "canola-oil",
+      "text": "Pan spray, for the dough-ball tray",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "pan spray",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 550.88
+    },
+    {
+      "group": "Tomato sauce",
+      "ingredient": "tomatoes-crushed",
+      "text": "28 oz can crushed tomatoes (Bianco DiNapoli), blended",
+      "quantity": 277.6,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "bianco di napoli crushed tomatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/neapolitan-pizza-for-a-home-pizza-oven/",
+      "amount_note": "Can size from the card: 28 oz = 793.8 g. Sauce batch 793.8 g + 7 g salt = 800.8 g, enough for 8 pizzas per the card. He uses about 70 g per pizza (video; card 75 g), 4 x 70 = 280 g, share 280 / 800.8 = 34.97% (house rule 10). 793.8 g x 34.97% = 277.6 g.",
+      "t": 925.56
+    },
+    {
+      "group": "Tomato sauce",
+      "ingredient": "salt",
+      "text": "7 g salt, for the sauce",
+      "quantity": 2.4,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "crushed tomatoes with 7 g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "7 g stated for the whole sauce batch; 34.97% share used on 4 pizzas (see the tomato line, house rule 10) = 2.45 g, entered as 2.4 g.",
+      "t": 927.64
+    },
+    {
+      "group": "Toppings (4 pizzas)",
+      "ingredient": "mozzarella-whole-milk",
+      "text": "Fresh buffalo-milk mozzarella, torn into about 10 thumb-sized pieces per pizza",
+      "quantity": 320,
+      "unit": "g",
+      "preparation": "torn into thumb-sized pieces and flattened",
+      "basis": "estimated",
+      "evidence": "about 10 spots that are about the size of my thumb",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. About 10 thumb-sized pieces of about 8 g = 80 g per pizza; x 4 = 320 g. USDA whole-milk mozzarella stands in for buffalo mozzarella.",
+      "t": 1305.6
+    },
+    {
+      "group": "Toppings (4 pizzas)",
+      "ingredient": "basil-fresh",
+      "text": "Fresh basil, 6-7 good-sized leaves per pizza",
+      "quantity": 13,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "six or seven nice-sized pieces",
+      "amount_source": "our_estimate",
+      "amount_note": "6-7 leaves per pizza stated; midpoint 6.5 x 4 pizzas = 26 leaves; our conversion at USDA's 0.5 g per leaf (5 leaves = 2.5 g) = 13 g.",
+      "t": 1318.56
+    },
+    {
+      "group": "Toppings (4 pizzas)",
+      "ingredient": "olive-oil",
+      "text": "Extra-virgin olive oil, a little over the basil on each pizza",
+      "quantity": 4,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "little bit of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('a little bit') or on the card ('a drizzle'). Our estimate: 1 tsp per pizza x 4 = 4 tsp.",
+      "t": 1327.84
+    },
+    {
+      "group": "Toppings (4 pizzas)",
+      "ingredient": "salt",
+      "text": "Flaky salt (Maldon), a small two-finger pinch per pizza",
+      "quantity": 4,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "small two-fingered pinch of flaky salt",
+      "amount_source": "our_estimate",
+      "amount_note": "One small pinch per pizza stated, no weight given; 4 pizzas = 4 pinches.",
+      "t": 1340.24
+    }
+  ],
+  "steps": [
+    {
+      "t": 31,
+      "text": "Weigh 450 g of water at 73-76°F into a bowl. Add the yeast and salt and stir to mostly dissolve, then add the 00 flour and stir with a sturdy spoon into a shaggy mass."
+    },
+    {
+      "t": 142,
+      "text": "With a wet hand, squeeze and claw the dough for about 30 seconds until no dry clumps remain. Cover and rest 30 minutes."
+    },
+    {
+      "t": 246,
+      "text": "With a wet hand, stretch a section of dough up until it resists and fold it over; repeat 5-6 times around the bowl, then flip and tuck it into a ball. Cover, rest 30 minutes and repeat the folds once more (a third round if it is still sticky)."
+    },
+    {
+      "t": 366,
+      "text": "Cover and ferment at room temperature about 10 hours (overnight), until roughly doubled."
+    },
+    {
+      "t": 444,
+      "text": "Turn the dough onto a lightly floured surface and cut into four pieces of about 275 g. Degas each lightly, fold into a tight ball and set on a lightly sprayed tray or container."
+    },
+    {
+      "t": 636,
+      "text": "Chill the balls uncovered 5-10 minutes, then cover and refrigerate (best used the same evening, good up to 3 days). Take them out 1 hour before baking."
+    },
+    {
+      "t": 770,
+      "text": "Preheat the pizza oven on high about 60 minutes, then let it settle to about 850°F air and 900°F on the stone."
+    },
+    {
+      "t": 925,
+      "text": "Sauce: blend the crushed tomatoes with the salt briefly with an immersion blender, keeping some texture."
+    },
+    {
+      "t": 956,
+      "text": "Flour a dough ball, set it on a floured board, degas it gently and pop any big bubbles. Press from the center outward with your fingertips into an 8-9 inch disc, leaving a 1/2-1 inch rim."
+    },
+    {
+      "t": 1062,
+      "text": "Stretch it over the back of your hand, pulling and turning about 45 degrees at a time, to 10-11 inches. Lay it on a well-floured perforated peel and shimmy to check it moves."
+    },
+    {
+      "t": 1199,
+      "text": "Spread about 70 g of sauce almost to the rim. Add about 10 flattened thumb-sized pieces of mozzarella and 6-7 basil leaves, drizzle a little olive oil over the basil and sprinkle a small pinch of flaky salt. Stretch to about 12 inches."
+    },
+    {
+      "t": 1399,
+      "text": "Slide the pizza into the oven, turn the flame up, and turn it every 15-20 seconds so no part burns; bake about 90 seconds until the crust is spotted and the cheese melted."
+    },
+    {
+      "t": 1558,
+      "text": "Rest the pizza on a wire rack about a minute before slicing. Repeat with the remaining dough balls."
+    }
+  ]
+}

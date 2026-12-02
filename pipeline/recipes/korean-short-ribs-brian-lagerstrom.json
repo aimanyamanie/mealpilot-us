@@ -1,0 +1,237 @@
+{
+  "slug": "korean-short-ribs-brian-lagerstrom",
+  "market": "US",
+  "title": "Grilled Korean Short Ribs (Galbi)",
+  "summary": "Flanken-cut beef short ribs marinated overnight in a blended soy, sesame, Asian pear and kiwi marinade, then grilled hot and brushed with the leftover marinade until sticky and charred.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/PP49u03HkWk.json"
+  },
+  "cuisine": "Korean",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Only Meat That Doesn't Care How Bad You Are at Grilling' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe for the same video (the page embeds it): https://brianlagerstrom.com/recipes/korean-short-ribs/ (serves 6; prep 20 min, cook 20 min, overnight marinade). Servings: he says the plate 'probably serves six hungry adults', and the page says 6. Times are from the page; the video's grilling is 10-12 minutes. Marinating time (12-24 h in the video, at least 4 h if rushed; 12-18 h on the page) is not in the times. Short ribs: the video says 3 to 4 lb; we use the page's 3.5 lb, the as-bought weight with bone (flanken cut, about 1/4 inch thick), entered as bought; the lead converts it to edible weight. Note that the ingredients.csv pick_note for beef-short-rib-bone-in still says recipes enter edible weight (as bought less 33%); this file follows the batch instruction to enter the as-bought weight instead, so the 33% must be applied once, by the lead. Marinade: every amount is stated in the video in grams. It is a thick blended paste (fruit, onion, garlic, ginger) that coats the ribs; the rest is brushed on during grilling and he tries to use all of it, so it is counted in full (house rule 3, thick marinade that stays on the meat). Some drips off and burns onto the grates; we do not subtract it. Salt is listed as 'salt' (no type), so the table-salt record is used; amount is by weight. Not counted: pan spray or olive oil for the grill grates (amount not stated, mostly stays on the grill); optional toppings he mentions (sesame seeds, chili flakes, scallions, reserved marinade) with no amounts; and the suggested sides (kimchi, rice, Korean potato salad), which are not part of the recipe. Substitutes he mentions and we do not count: skirt or flank steak or pork ribs for the short ribs; Bartlett pear for Asian pear; 1-2 g meat tenderizer or 25 g pineapple for the kiwi.",
+  "ingredients": [
+    {
+      "group": "Short ribs",
+      "ingredient": "beef-short-rib-bone-in",
+      "text": "3-4 lb flanken-cut (Korean-style) beef short ribs, about 1/4 inch thick, rinsed of bone dust",
+      "quantity": 1064,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 to four lbs of koreanstyle beef short ribs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/korean-short-ribs/",
+      "amount_note": "As bought, bone-in. The video gives a range, 3 to 4 lb; the written recipe's card line '3.5 lb short ribs, flanken cut' resolves it. As bought: 3 1/2 lb = 1588 g. Counted 1064 g after 33% bone (our estimate; USDA gives no short-rib bone yield).",
+      "t": 21.439
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "soy-sauce",
+      "text": "100 g soy sauce",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 gram of soy sauce",
+      "t": 106.0
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "salt",
+      "text": "10 g salt",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 gram of salt",
+      "t": 108.0
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "black-pepper",
+      "text": "3 g ground black pepper",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of black pepper",
+      "t": 108.0
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "brown-sugar",
+      "text": "50 g brown sugar",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 gram of brown sugar",
+      "t": 111.439
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "sesame-oil",
+      "text": "25 g toasted sesame oil",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of sesame oil",
+      "t": 111.439
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "mirin",
+      "text": "25 g mirin",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of mirin",
+      "t": 115.04
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "garlic",
+      "text": "30 g garlic cloves (about 6-8)",
+      "quantity": 30,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "30 g of garlic cloves",
+      "t": 115.04
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "ginger",
+      "text": "10 g fresh ginger, sliced (unpeeled)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of sliced ginger",
+      "t": 119.04
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "onion",
+      "text": "100 g onion, chopped",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "100 g of chopped onion",
+      "t": 124.96
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "kiwi",
+      "text": "50 g kiwi (about 1), peeled and chopped",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "50 g of peeled and chopped kiwi",
+      "t": 127.759
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "asian-pear",
+      "text": "150 g Asian pear (about 1), peeled and chopped",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of asian pear",
+      "t": 130.239
+    },
+    {
+      "group": "Grilling",
+      "ingredient": "canola-oil",
+      "text": "Pan spray or olive oil, for the grill grates",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "spray it liberally with pan spray",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; greases the grill grates",
+      "t": 486.24
+    },
+    {
+      "group": "To serve (optional)",
+      "ingredient": "sesame-seeds",
+      "text": "Sesame seeds, optional",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "throw some sesame seeds on here",
+      "optional": true,
+      "in_nutrition": false,
+      "excluded_reason": "optional garnish, amount not stated",
+      "t": 872.88
+    },
+    {
+      "group": "To serve (optional)",
+      "ingredient": "chili-flakes",
+      "text": "Chili flakes, optional",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some chili flakes",
+      "optional": true,
+      "in_nutrition": false,
+      "excluded_reason": "optional garnish, amount not stated",
+      "t": 874.48
+    },
+    {
+      "group": "To serve (optional)",
+      "ingredient": "green-onion",
+      "text": "Chopped scallions, optional",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some chopped scallions",
+      "optional": true,
+      "in_nutrition": false,
+      "excluded_reason": "optional garnish, amount not stated",
+      "t": 876.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 60,
+      "text": "If the flanken-cut ribs are dusty from the band saw, rinse them under cold water and pat them very dry."
+    },
+    {
+      "t": 103,
+      "text": "Blend the soy sauce, salt, pepper, brown sugar, sesame oil, mirin, garlic, ginger, onion, kiwi and Asian pear on high for about a minute, until completely smooth."
+    },
+    {
+      "t": 253,
+      "text": "Spread some marinade in a 9x13 pan, lay in a layer of ribs, brush with more marinade, then add the second layer and the rest of the marinade so every piece is well coated. Cover and refrigerate 12-24 hours (at least 4 hours if rushed)."
+    },
+    {
+      "t": 465,
+      "text": "Preheat the grill very hot (500-600°F) and grease the grates generously with pan spray or an oiled paper towel."
+    },
+    {
+      "t": 500,
+      "text": "Lay the ribs on quickly, letting excess marinade drip off, keeping the leftover marinade close. Close the lid and sear over medium-high for 3-4 minutes until charred and released."
+    },
+    {
+      "t": 600,
+      "text": "Flip, brush with marinade, and lower to medium. Keep flipping and brushing every couple of minutes, 3-4 more times, moving any piece in a hot spot, until the fat is rendered and the sugar is caramelized, about 10-12 minutes in all."
+    },
+    {
+      "t": 840,
+      "text": "Rest briefly, then cut between the bones with scissors into bite-size pieces. Top with sesame seeds, chili flakes or scallions if you like and serve with rice and kimchi."
+    }
+  ]
+}

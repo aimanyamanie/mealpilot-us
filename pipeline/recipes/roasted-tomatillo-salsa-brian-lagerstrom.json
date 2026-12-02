@@ -1,0 +1,120 @@
+{
+  "slug": "roasted-tomatillo-salsa-brian-lagerstrom",
+  "market": "US",
+  "title": "Roasted Tomatillo and Poblano Salsa",
+  "summary": "Tomatillos, onion, poblano and garlic roasted until soft and lightly browned, steamed in the food processor, then pulsed with salt into a jammy, tart green salsa.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/f_h6XNKqYJE.json"
+  },
+  "cuisine": "Mexican",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 16,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Stop Buying Salsa. Make These Instead.' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The video makes three salsas; this file is salsa 2 of 3. Written recipe: https://www.brianlagerstrom.com/recipes/roasted-tomatillo-salsa ('Roasted Tomatillo Salsa'; yield 2 cups, prep 10 min, cook 20 min). Servings: a component (house rule 14); the card's 2 cups = 16 servings of 2 Tbsp (estimated). From the video: 450 g tomatillos (weighed after husking and halving; buy about 500-525 g with husks), 200 g poblano, 20 g garlic, 8 g salt. From the card: onion 150 g (the video says half a white onion). Poblano has no USDA record; it uses the USDA green hot chili record (proxy). For more heat he swaps 100 g of the poblano for jalapeño (not used). Cilantro is optional and not added in the video, so it is not counted (house rule 11). No oil is used for roasting. Not in the times: 10 minutes steaming in the closed processor and 30-45 minutes chilling. He often makes a double batch; it keeps in the fridge (the card says 7-10 days).",
+  "ingredients": [
+    {
+      "group": "Salsa",
+      "ingredient": "tomatillo",
+      "text": "450 g tomatillos, husked and halved (from about 500-525 g with husks)",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "recipe will call for about 450",
+      "preparation": "husked, halved",
+      "t": 394.04
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "onion",
+      "text": "1/2 white onion (150 g), medium-small dice",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "half of a white onion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://www.brianlagerstrom.com/recipes/roasted-tomatillo-salsa",
+      "amount_note": "The video says half of a white onion; the card weighs it at 150 g.",
+      "preparation": "medium-small dice",
+      "t": 440.04
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "poblano",
+      "text": "200 g poblano peppers, roughly chopped",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of poblano peppers",
+      "preparation": "stemmed, seeded, roughly chopped",
+      "t": 452.88
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "garlic",
+      "text": "20 g garlic cloves",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "20 g of garlic",
+      "t": 501.32
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "salt",
+      "text": "8 g salt",
+      "quantity": 8,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "8 g of salt",
+      "t": 686.6
+    },
+    {
+      "group": "Salsa",
+      "ingredient": "cilantro",
+      "text": "Cilantro, stirred in at the end (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "type of person who loves cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 795.52
+    }
+  ],
+  "steps": [
+    {
+      "t": 399,
+      "text": "Husk and halve the tomatillos and spread them on a parchment-lined quarter sheet tray with the diced onion and chopped poblano. Tuck the garlic cloves in among the vegetables so they don't burn."
+    },
+    {
+      "t": 507,
+      "text": "Roast at 450°F for 15-20 minutes, until everything is soft and browned in spots."
+    },
+    {
+      "t": 665,
+      "text": "Scrape everything, with the juices, into a food processor, add the salt, cover and let it steam 10 minutes."
+    },
+    {
+      "t": 743,
+      "text": "Pulse 15-20 times (or run 30-45 seconds for smoother), keeping some texture. Remove any big onion pieces."
+    },
+    {
+      "t": 834,
+      "text": "Chill 30-45 minutes before serving with thick tortilla chips or on tacos."
+    }
+  ]
+}

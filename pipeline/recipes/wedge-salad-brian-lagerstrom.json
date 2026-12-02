@@ -1,0 +1,253 @@
+{
+  "slug": "wedge-salad-brian-lagerstrom",
+  "market": "US",
+  "title": "Classic Wedge Salad with Blue Cheese Dressing",
+  "summary": "Ice-cold iceberg quarters, hollowed slightly to hold more, bathed in a herby buttermilk-ranch blue cheese dressing and topped with diced seeded tomato, rinsed red onion, crisp oven bacon and extra blue cheese.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/oy9CX9bvpAI.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Salad Has No Business Being THIS Good' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The salad is a wedge salad with blue cheese dressing. Written recipe for the same video (the page embeds it): https://brianlagerstrom.com/recipes/wedge-salad/ (serves 4; prep 10 min, cook 30 min). Servings: one head of iceberg makes four wedges ('one head here, which is four portions'), and the page says 4. Times are from the page; the 10-15 minute freezer chill for the lettuce is not in the times. Batch share: he says the dressing and bacon are enough for 8 to 10 wedges while he builds only four, so 50% of every dressing ingredient and of the bacon is counted (house rule 10, using his lower figure of 8 wedges, his stated share; text keeps the full batch). Bacon: he uses one 12 oz package of thin-sliced bacon (the page lists 450 g; the transcript wins) and keeps about 2 1/2 strips for breakfast. Because the fat is rendered off and drained, the bacon is counted as cooked crisp bacon by estimated cooked weight (arithmetic on the line). Herbs: the video says 8 to 10 g each of chives and dill; the page's 8 g is used before the 50% share. Blue cheese: all 35 g goes into the dressing; he then crumbles about 15 to 20 small extra pieces on each wedge (the page: 'extra bleu cheese crumbles, for topping'), which we count as an estimate of 7 g per wedge (about 0.4 g per small crumble), 28 g for four. Vegetables: half a red onion for four wedges and about one small-to-medium tomato per two wedges (the transcript wins over the page's 1 red onion and 1 small tomato); the tomato seeds and gel he scrapes away are not subtracted. Lettuce: one head of iceberg; the outer leaves, part of the core and the inner 3-4 layers of each quarter that he pulls out are not subtracted (small calorie effect). Not counted: the extra chopped chives and dill on top (garnish, no amount). Substitutes he mentions and we do not count: 30 g sour cream plus 100 g milk for the buttermilk; about 2 g each of dried herbs for the fresh; Little Gem or romaine hearts for iceberg.",
+  "ingredients": [
+    {
+      "group": "Bacon",
+      "ingredient": "bacon-cooked",
+      "text": "12 oz (one package) thin-sliced bacon, oven-baked until very crisp, drained and diced",
+      "quantity": 44,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "12 oz or one standard package of thin sliced bacon",
+      "amount_source": "our_estimate",
+      "amount_note": "12 oz = 340 g raw, less about 2 1/2 strips he keeps back (about 47 g at our estimate of 18 slices per 12 oz thin-sliced pack) = 293 g raw baked. Cooked crisp yield about 30% of raw (our estimate; a cooked baked slice is about 8 g from a raw slice of roughly 28 g) = 88 g cooked. He says the batch is enough for 8-10 wedges and builds 4, so 50% counted (house rule 10) = 44 g cooked bacon.",
+      "t": 21.76
+    },
+    {
+      "group": "Blue cheese dressing",
+      "ingredient": "buttermilk",
+      "text": "85 g buttermilk",
+      "quantity": 42.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "85 g of buttermilk",
+      "amount_source": "our_estimate",
+      "amount_note": "85 g stated (full batch). He says the dressing is enough for 8-10 wedges and dresses 4, so 50% is counted (house rule 10).",
+      "t": 109.92
+    },
+    {
+      "group": "Blue cheese dressing",
+      "ingredient": "sour-cream",
+      "text": "35 g sour cream",
+      "quantity": 17.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "i'm going to add in 35 g of that",
+      "amount_source": "our_estimate",
+      "amount_note": "35 g stated (full batch). 50% counted for 4 of 8-10 wedges (house rule 10).",
+      "t": 120.0
+    },
+    {
+      "group": "Blue cheese dressing",
+      "ingredient": "mayonnaise",
+      "text": "150 g mayonnaise (Duke's)",
+      "quantity": 75,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "150 g of mayonnaise",
+      "amount_source": "our_estimate",
+      "amount_note": "150 g stated (full batch). 50% counted for 4 of 8-10 wedges (house rule 10).",
+      "t": 121.92
+    },
+    {
+      "group": "Blue cheese dressing",
+      "ingredient": "garlic-powder",
+      "text": "5 g garlic powder",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 g of garlic powder",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated (full batch). 50% counted for 4 of 8-10 wedges (house rule 10).",
+      "t": 136.16
+    },
+    {
+      "group": "Blue cheese dressing",
+      "ingredient": "onion-powder",
+      "text": "5 g onion powder",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "5 g of onion powder",
+      "amount_source": "our_estimate",
+      "amount_note": "5 g stated (full batch). 50% counted for 4 of 8-10 wedges (house rule 10).",
+      "t": 136.16
+    },
+    {
+      "group": "Blue cheese dressing",
+      "ingredient": "salt",
+      "text": "2 g salt",
+      "quantity": 1,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "2 g of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "2 g stated (full batch). 50% counted for 4 of 8-10 wedges (house rule 10).",
+      "t": 156.08
+    },
+    {
+      "group": "Blue cheese dressing",
+      "ingredient": "chives",
+      "text": "8-10 g fresh chives, chopped",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "8 to 10 g of fresh chopped chives",
+      "amount_source": "our_estimate",
+      "amount_note": "The video gives 8 to 10 g; the written recipe's card line '8 g fresh chives, sliced' resolves it (https://brianlagerstrom.com/recipes/wedge-salad/). 50% of 8 g counted for 4 of 8-10 wedges (house rule 10).",
+      "t": 156.08
+    },
+    {
+      "group": "Blue cheese dressing",
+      "ingredient": "dill-fresh",
+      "text": "8-10 g fresh dill, chopped",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "8 to 10 g of fresh chopped dill",
+      "amount_source": "our_estimate",
+      "amount_note": "The video gives 8 to 10 g; the written recipe's card line '8 g fresh dill, chopped' resolves it (https://brianlagerstrom.com/recipes/wedge-salad/). 50% of 8 g counted for 4 of 8-10 wedges (house rule 10).",
+      "t": 159.599
+    },
+    {
+      "group": "Blue cheese dressing",
+      "ingredient": "blue-cheese",
+      "text": "35 g firm blue cheese (Point Reyes), finely chopped",
+      "quantity": 17.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "slide all 35 grams in with my herby ranch dressing",
+      "amount_source": "our_estimate",
+      "amount_note": "35 g stated (full batch). 50% counted for 4 of 8-10 wedges (house rule 10).",
+      "t": 297.52
+    },
+    {
+      "group": "Salad",
+      "ingredient": "lettuce-iceberg",
+      "text": "1 head iceberg lettuce, trimmed and quartered",
+      "quantity": 1,
+      "unit": "head",
+      "basis": "stated",
+      "evidence": "i've only cut up one head here, which is four portions",
+      "amount_note": "Trimmings (outer leaves, part of the core, inner 3-4 layers of each quarter) are not subtracted.",
+      "t": 425.599,
+      "qualifier": "medium"
+    },
+    {
+      "group": "Salad",
+      "ingredient": "onion-red",
+      "text": "1/2 red onion, finely diced and rinsed",
+      "quantity": "1/2",
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "for four wedge salads, i think a half of a red onion is good",
+      "amount_note": "The written recipe lists 1 red onion; the video's half onion for four wedges wins.",
+      "t": 712.399
+    },
+    {
+      "group": "Salad",
+      "ingredient": "tomato",
+      "text": "2 small-to-medium tomatoes, seeded and finely diced",
+      "quantity": 2,
+      "unit": "small",
+      "basis": "stated",
+      "evidence": "about one small to medium tomato for every two wedges",
+      "amount_note": "One small-to-medium tomato per two wedges, so 2 for four; we use the first-named size (small). The written recipe lists 1 small tomato; the video wins. Seeds and gel removed are not subtracted.",
+      "t": 719.04
+    },
+    {
+      "group": "Salad",
+      "ingredient": "blue-cheese",
+      "text": "Extra blue cheese, about 15-20 small crumbles per wedge",
+      "quantity": 28,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "maybe 15 to 20 small pieces of blue cheese",
+      "amount_source": "our_estimate",
+      "amount_note": "He crumbles about 15-20 small pieces onto each wedge. Our estimate: about 0.4 g per small crumble, so about 7 g per wedge x 4 = 28 g.",
+      "t": 980.32
+    },
+    {
+      "group": "Salad",
+      "ingredient": "chives",
+      "text": "Extra finely minced chives, for the top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some finely minced chives",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 953.199
+    },
+    {
+      "group": "Salad",
+      "ingredient": "dill-fresh",
+      "text": "Extra picked and chopped dill, for the top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some nice pieces of dill",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 956.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 17,
+      "text": "Lay the thin-sliced bacon flat on a half sheet tray, overlapping slightly, and bake at 350°F for 18-25 minutes, until deep brown and shatteringly crisp. Prop one end of the tray so the fat runs away from the bacon as it cools."
+    },
+    {
+      "t": 105,
+      "text": "Dressing: stir together the buttermilk, sour cream, mayonnaise, garlic powder, onion powder, salt, chives and dill. Finely chop the blue cheese, stir it in and mash some of it, keeping the dressing a little chunky. Refrigerate."
+    },
+    {
+      "t": 393,
+      "text": "Peel off any wilted outer leaves of the iceberg, trim the core, and cut the head into quarters. Pull out the innermost 3-4 layers of each quarter to make a flatter pocket, and trim the back so each wedge sits flat."
+    },
+    {
+      "t": 530,
+      "text": "Put the wedges on a plate, cover with a double layer of damp paper towels, and freeze 10-15 minutes (no longer) to get them ice cold and extra crisp."
+    },
+    {
+      "t": 673,
+      "text": "Meanwhile finely dice the red onion and rinse it in a strainer. Dice the tomatoes small, about 1/3 inch, leaving the seeds and gel behind. Blot the bacon and cut it into small pieces."
+    },
+    {
+      "t": 868,
+      "text": "Build each salad in a bowl: set in a wedge, spoon plenty of dressing into the middle and over the sides, and work it into the layers. Top with tomato, about half as much onion, plenty of bacon, a little more dressing, chives, dill and small crumbles of blue cheese."
+    },
+    {
+      "t": 990,
+      "text": "Spread a spoonful of dressing on each plate, lift the wedge onto it, and tuck any fallen toppings back on. Serve right away."
+    }
+  ]
+}

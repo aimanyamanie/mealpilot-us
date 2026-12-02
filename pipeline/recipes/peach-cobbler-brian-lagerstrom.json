@@ -1,0 +1,269 @@
+{
+  "slug": "peach-cobbler-brian-lagerstrom",
+  "market": "US",
+  "title": "Fresh Peach Cobbler with Buttermilk Drop Biscuits",
+  "summary": "Ripe peach chunks macerated with sugar, cooked down and thickened into a jammy filling, then topped with flaky buttermilk drop biscuits and demerara sugar and baked hot in a cast iron pan.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/j7SX8FD9tUA.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 40,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Pie WISHES It Was This Good' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). The same video is also listed as 'Skip The Pie. Make This Instead.' Written recipe: https://brianlagerstrom.com/wprm_print/fresh-peach-cobbler-with-buttermilk-biscuits-recipe ('Fresh Peach Cobbler with Buttermilk Biscuits'; serves 8, prep 25 min, cook 40 min). The video states every amount in grams except the slurry water and the demerara sugar. Where the video and the card differ, the video wins: biscuit sugar 150 g (card 145 g); filling salt 5 g (the card lists 5 g but its method says 4 g). From the card: 20 g water for the cornstarch slurry (he says only 'just enough water'). Our estimate: demerara sugar, a 'strong pinch' on each of 10-11 biscuits, about 2 g each = 20 g; demerara is entered as granulated sugar (both are essentially sucrose; USDA has no demerara record). Peaches: 950 g is the stated weight of cut, pitted peaches (from about 2 1/2 lb whole). Butter: the card says unsalted; he uses Kerrygold. The biscuit dough is about 620 g and he scoops 50 g mounds for 10-11 biscuits; all of it is counted. Not counted: the pan spray for the cast iron (a thin film, no amount) and the vanilla ice cream (one scoop per plate in the video, from his separate homemade ice cream recipe; the card lists it under 'to serve' with no amount, so we treat it as a serving suggestion). Not used: his tips for under-ripe peaches (add 100-150 g water and about 10% more sugar), frozen peaches (thaw, strain and reduce the juice), canned peaches (drain, cut sugar about 30%) and a buttermilk substitute (110 g milk + 15 g sour cream). Times: the card's 25 + 40 min; the cobbler then cools about 45 minutes before serving. A 9x13 baking dish works the same as the 12-inch cast iron pan. Do not use convection.",
+  "ingredients": [
+    {
+      "group": "Peach filling",
+      "ingredient": "peach",
+      "text": "950 g ripe peaches, pitted and cut into 2-inch chunks (from about 2 1/2 lb whole)",
+      "quantity": 950,
+      "unit": "g",
+      "preparation": "pitted, cut into about 2-inch chunks",
+      "basis": "stated",
+      "evidence": "950 g of cut peaches",
+      "t": 133.84
+    },
+    {
+      "group": "Peach filling",
+      "ingredient": "brown-sugar",
+      "text": "60 g brown sugar",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 g of brown sugar",
+      "t": 188.319
+    },
+    {
+      "group": "Peach filling",
+      "ingredient": "sugar",
+      "text": "60 g granulated sugar",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "60 g of white sugar",
+      "t": 193.04
+    },
+    {
+      "group": "Peach filling",
+      "ingredient": "salt",
+      "text": "5 g salt",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of salt",
+      "t": 193.04
+    },
+    {
+      "group": "Peach filling",
+      "ingredient": "cornstarch",
+      "text": "25 g cornstarch",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of cornstarch",
+      "t": 353.199
+    },
+    {
+      "group": "Peach filling",
+      "ingredient": "water",
+      "text": "20 g cold water, for the slurry",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "just enough water to to make a slurry",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/wprm_print/fresh-peach-cobbler-with-buttermilk-biscuits-recipe",
+      "amount_note": "The video says only 'just enough water'; the card's filling list gives 25 g cornstarch mixed with 20 g cold water.",
+      "t": 355.52
+    },
+    {
+      "group": "Peach filling",
+      "ingredient": "lemon-juice",
+      "text": "25 g lemon juice",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of lemon juice",
+      "t": 425.52
+    },
+    {
+      "group": "Peach filling",
+      "ingredient": "vanilla-extract",
+      "text": "5 g vanilla extract",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of vanilla extract",
+      "t": 427.44
+    },
+    {
+      "group": "Peach filling",
+      "ingredient": "canola-oil",
+      "text": "Pan spray, for the cast iron pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of pan spray",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 447.52
+    },
+    {
+      "group": "Buttermilk biscuit topping",
+      "ingredient": "butter-unsalted",
+      "text": "155 g unsalted butter, cut into 1/2-inch cubes and frozen",
+      "quantity": 155,
+      "unit": "g",
+      "preparation": "cut into 1/2-inch cubes, frozen",
+      "basis": "stated",
+      "evidence": "155 g of butter",
+      "t": 66.72
+    },
+    {
+      "group": "Buttermilk biscuit topping",
+      "ingredient": "flour-all-purpose",
+      "text": "180 g all-purpose flour",
+      "quantity": 180,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "180 g of allpurpose flour",
+      "t": 612.48
+    },
+    {
+      "group": "Buttermilk biscuit topping",
+      "ingredient": "sugar",
+      "text": "150 g granulated sugar",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "150 g of white sugar",
+      "t": 614.8
+    },
+    {
+      "group": "Buttermilk biscuit topping",
+      "ingredient": "baking-soda",
+      "text": "3 g baking soda",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g of baking soda",
+      "t": 617.92
+    },
+    {
+      "group": "Buttermilk biscuit topping",
+      "ingredient": "baking-powder",
+      "text": "7 g baking powder",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 g of baking ... powder",
+      "t": 617.92
+    },
+    {
+      "group": "Buttermilk biscuit topping",
+      "ingredient": "salt",
+      "text": "7 g salt",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "7 g of salt",
+      "t": 641.92
+    },
+    {
+      "group": "Buttermilk biscuit topping",
+      "ingredient": "buttermilk",
+      "text": "120 g buttermilk",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "120 g of buttermilk",
+      "t": 701.12
+    },
+    {
+      "group": "Buttermilk biscuit topping",
+      "ingredient": "sugar",
+      "text": "Demerara sugar, a strong pinch on each biscuit (about 20 g)",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "strong pinch of derera sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. A strong pinch of coarse demerara is about 2 g; 10-11 biscuits = about 20 g. Entered as granulated sugar (proxy).",
+      "t": 914.079
+    },
+    {
+      "group": "To serve",
+      "ingredient": "vanilla-ice-cream",
+      "text": "Vanilla ice cream, one scoop per serving",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "mediumsized scoop of my freshly spun ice cream",
+      "in_nutrition": false,
+      "excluded_reason": "serving suggestion; separate recipe, no amount on the card",
+      "t": 1144.96
+    }
+  ],
+  "steps": [
+    {
+      "t": 26,
+      "text": "Heat the oven to 425°F. Cut the butter into 1/2-inch cubes and keep it in the freezer until the biscuit dough."
+    },
+    {
+      "t": 90,
+      "text": "Halve and pit the peaches and cut them into roughly 2-inch chunks."
+    },
+    {
+      "t": 182,
+      "text": "Toss the peaches with both sugars and the salt and let them sit about 5 minutes until juicy."
+    },
+    {
+      "t": 252,
+      "text": "Cook the peaches in a medium saucepan over medium-high heat for 5-10 minutes, until slightly soft and the released juice has reduced by about a third."
+    },
+    {
+      "t": 353,
+      "text": "Stir the cornstarch into the water, then stir the slurry into the peaches and simmer 30-60 seconds, stirring, until thick. Take off the heat and stir in the lemon juice and vanilla."
+    },
+    {
+      "t": 443,
+      "text": "Lightly spray a 12-inch cast iron pan (or a 9x13 dish), spread the filling in it and let it cool on the stove while you make the biscuits."
+    },
+    {
+      "t": 609,
+      "text": "Pulse the flour, sugar, baking soda, baking powder and salt in a food processor, add the frozen butter and pulse 20-30 times until the butter is in lentil-sized pieces."
+    },
+    {
+      "t": 697,
+      "text": "Move the mixture to a bowl, add the buttermilk and toss with a fork just until no dry flour remains and flecks of butter still show."
+    },
+    {
+      "t": 802,
+      "text": "Drop tall mounds of dough (about 50 g each, 10-11 in all) over the warm filling, about 2 inches apart. Sprinkle each with a good pinch of demerara sugar."
+    },
+    {
+      "t": 944,
+      "text": "Bake at 425°F (not convection) about 25 minutes, until the biscuits are deep golden and crisp and the filling bubbles."
+    },
+    {
+      "t": 1014,
+      "text": "Let the cobbler cool about 45 minutes, then scoop out biscuits with filling and serve warm, with vanilla ice cream if you like."
+    }
+  ]
+}

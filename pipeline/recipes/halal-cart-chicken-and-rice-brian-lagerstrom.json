@@ -1,0 +1,400 @@
+{
+  "slug": "halal-cart-chicken-and-rice-brian-lagerstrom",
+  "market": "US",
+  "title": "Halal Cart Chicken and Rice",
+  "summary": "NYC street-cart style: yogurt-spiced chicken thighs seared hard and diced over buttery turmeric pilaf, with lettuce, tomato, garlicky white sauce and a sriracha red sauce.",
+  "chef": {
+    "slug": "brian-lagerstrom",
+    "name": "Brian Lagerstrom",
+    "youtube_channel_id": "UCn5fhcGRrCvrmFibPbT6q1A",
+    "youtube_url": "https://www.youtube.com/channel/UCn5fhcGRrCvrmFibPbT6q1A",
+    "website_url": "https://brianlagerstrom.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/VsyM8UbF4D0.json"
+  },
+  "cuisine": "Middle Eastern-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 45,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'I Finally Made NYC's Famous Halal Cart Chicken & Rice' on Brian Lagerstrom's channel (UCn5fhcGRrCvrmFibPbT6q1A). Written recipe: https://brianlagerstrom.com/recipes/halal-cart-chicken-and-rice/ (not linked in the video description; found by search). Every gram amount on it matches the video. It gives 4 servings, prep 15 min, cook 45 min. Servings: 4 (card); the video makes 5 thighs and does not say how many it serves. Times are the card's; the 30-minute marinade, the rice's 15 minutes of resting off the heat and the 10-minute rest of the chicken are not hands-on. Sauces: both are drizzled over the plate, not served on the side, so both count (house rule 1). White sauce: made for this dish and drizzled 'generously over everything' (card), so all 268 g is counted. Red sauce: not homemade; the card gives 120 g sriracha + 60 g Louisiana hot sauce (2:1). He uses 'about half as much' red as white, so 134 g of the 180 g is counted (74.4%; house rule 10, stated share). If the white sauce share is changed, the red share should follow. Estimates: searing oil 2 Tbsp ('a liberal amount'); lettuce 2 little gem heads at 125 g each; tomato 150 g. Rice oil: the video says 3-4 Tbsp; the card's 3 Tbsp is used. The yogurt marinade is thick and stays on the meat, so it counts in full; he discards about 1/2 tsp of scorched marinade from the pan, which is ignored. Proxies: plain yogurt uses whole-milk yogurt (the fat level is not stated); Louisiana hot sauce uses the Frank's-style hot sauce record; little gem uses romaine (new slug lettuce-romaine); Better Than Bouillon chicken base is a new slug (chicken-base-paste) that needs a label record. He does not serve pita with it.",
+  "ingredients": [
+    {
+      "group": "Chicken and yogurt marinade",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "600 g boneless, skinless chicken thighs (about 5 large)",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "600 g of boneless, skinless chicken thighs",
+      "t": 18.48
+    },
+    {
+      "group": "Chicken and yogurt marinade",
+      "ingredient": "kosher-salt",
+      "text": "10 g kosher salt",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of salt",
+      "t": 37.56
+    },
+    {
+      "group": "Chicken and yogurt marinade",
+      "ingredient": "cumin",
+      "text": "5 g ground cumin",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of cumin",
+      "t": 37.56
+    },
+    {
+      "group": "Chicken and yogurt marinade",
+      "ingredient": "coriander",
+      "text": "3 g ground coriander",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g coriander",
+      "t": 39.84
+    },
+    {
+      "group": "Chicken and yogurt marinade",
+      "ingredient": "black-pepper",
+      "text": "3 g ground black pepper",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g black pepper",
+      "t": 39.84
+    },
+    {
+      "group": "Chicken and yogurt marinade",
+      "ingredient": "oregano-dried",
+      "text": "2 g dried oregano",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of dried oregano",
+      "t": 43.04
+    },
+    {
+      "group": "Chicken and yogurt marinade",
+      "ingredient": "onion-powder",
+      "text": "3 g onion powder",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g each of onion powder and garlic powder",
+      "t": 43.04
+    },
+    {
+      "group": "Chicken and yogurt marinade",
+      "ingredient": "garlic-powder",
+      "text": "3 g garlic powder",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 g each of onion powder and garlic powder",
+      "t": 43.04
+    },
+    {
+      "group": "Chicken and yogurt marinade",
+      "ingredient": "yogurt-whole",
+      "text": "25 g plain yogurt (not Greek)",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of plain not greek yogurt",
+      "t": 45.72
+    },
+    {
+      "group": "Chicken and yogurt marinade",
+      "ingredient": "lemon-juice",
+      "text": "15 g lemon juice (about half a lemon)",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g lemon juice",
+      "t": 49.28
+    },
+    {
+      "group": "Chicken and yogurt marinade",
+      "ingredient": "olive-oil",
+      "text": "15 g olive oil",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of olive oil",
+      "t": 54.2
+    },
+    {
+      "group": "Yellow rice",
+      "ingredient": "rice-long-grain-dry",
+      "text": "200 g basmati rice, rinsed until the water runs clear",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "200 g of long grain",
+      "preparation": "rinsed",
+      "t": 100.96
+    },
+    {
+      "group": "Yellow rice",
+      "ingredient": "olive-oil",
+      "text": "3-4 Tbsp olive oil, for toasting the rice",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a generous squiggle of olive oil ... let's call it like three or four",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://brianlagerstrom.com/recipes/halal-cart-chicken-and-rice/",
+      "amount_note": "The video says 3-4 Tbsp; the card's ingredient list gives 3 T (its steps say 3-4), which is used.",
+      "t": 136.532
+    },
+    {
+      "group": "Yellow rice",
+      "ingredient": "turmeric",
+      "text": "2 g ground turmeric",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 g of turmeric",
+      "t": 228.012
+    },
+    {
+      "group": "Yellow rice",
+      "ingredient": "butter-unsalted",
+      "text": "15 g unsalted butter",
+      "quantity": 15,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "15 g of butter",
+      "t": 228.012
+    },
+    {
+      "group": "Yellow rice",
+      "ingredient": "chicken-base-paste",
+      "text": "25 g Better Than Bouillon chicken base",
+      "quantity": 25,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "25 g of better than bouillon chicken base",
+      "t": 254.854
+    },
+    {
+      "group": "Yellow rice",
+      "ingredient": "chicken-broth",
+      "text": "400 g boxed chicken stock",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "400 g of boxed chicken stock",
+      "t": 257.134
+    },
+    {
+      "group": "Yellow rice",
+      "ingredient": "garlic-powder",
+      "text": "5 g garlic powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g each of garlic powder and onion powder",
+      "t": 261.934
+    },
+    {
+      "group": "Yellow rice",
+      "ingredient": "onion-powder",
+      "text": "5 g onion powder",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g each of garlic powder and onion powder",
+      "t": 261.934
+    },
+    {
+      "group": "White sauce (drizzled)",
+      "ingredient": "mayonnaise",
+      "text": "125 g mayonnaise",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 g of nice tasting mayo",
+      "t": 327.374
+    },
+    {
+      "group": "White sauce (drizzled)",
+      "ingredient": "yogurt-whole",
+      "text": "125 g plain yogurt (Greek works, thicker)",
+      "quantity": 125,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "125 g of yogurt",
+      "t": 331.094
+    },
+    {
+      "group": "White sauce (drizzled)",
+      "ingredient": "lemon-juice",
+      "text": "10 g lemon juice (rest of the half lemon)",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "10 g of lemon juice",
+      "t": 337.014
+    },
+    {
+      "group": "White sauce (drizzled)",
+      "ingredient": "kosher-salt",
+      "text": "3 g kosher salt",
+      "quantity": 3,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "then 3 g of salt",
+      "t": 342.094
+    },
+    {
+      "group": "White sauce (drizzled)",
+      "ingredient": "garlic",
+      "text": "5 g garlic, pressed and finely minced",
+      "quantity": 5,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 g of garlic",
+      "preparation": "pressed, then minced fine",
+      "t": 342.094
+    },
+    {
+      "group": "Searing and pan jus",
+      "ingredient": "olive-oil",
+      "text": "A liberal amount of olive oil (or neutral oil), for searing",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "add in a liberal amount of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card ('a generous amount'). 2 Tbsp for a 12-inch pan is our estimate; the oil and rendered fat are deglazed into the jus the chicken is bathed in, so it is counted.",
+      "t": 589.097
+    },
+    {
+      "group": "Searing and pan jus",
+      "ingredient": "water",
+      "text": "A couple of tablespoons of water, to deglaze the pan into a jus",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add in a couple tablespoons",
+      "t": 951.021
+    },
+    {
+      "group": "Lettuce and tomato",
+      "ingredient": "lettuce-romaine",
+      "text": "2 heads little gem lettuce (or romaine or iceberg), in 1/2-inch dice",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "chopping up two heads for these five",
+      "preparation": "1/2-inch dice",
+      "amount_source": "our_estimate",
+      "amount_note": "He chops 2 little gem heads for the 5 thighs; the card gives no amount. 125 g per little gem head is our estimate: 2 x 125 g = 250 g.",
+      "t": 1040.582
+    },
+    {
+      "group": "Lettuce and tomato",
+      "ingredient": "tomato",
+      "text": "Ripe tomato, in 1/4-1/3-inch dice",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "do the same for some ripe tomato",
+      "preparation": "1/4-1/3-inch dice",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card; he spoons 'a couple of spoonfuls' onto each plate. 150 g (about 35-40 g per plate) is our estimate.",
+      "t": 1042.542
+    },
+    {
+      "group": "Red sauce (drizzled)",
+      "ingredient": "sriracha",
+      "text": "120 g sriracha",
+      "quantity": 89.3,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about half as much of that ... two-to-one mix of sriracha and louisiana hot sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "120 g stated for the batch on the card (120 g sriracha + 60 g Louisiana hot sauce = 180 g). He drizzles 'about half as much' red sauce as white sauce; the whole white sauce (268 g) is counted, so 134 g of red sauce is counted, a share of 134/180 = 74.4% (house rule 10, stated share): 120 g x 0.744 = 89.3 g.",
+      "t": 1177.423
+    },
+    {
+      "group": "Red sauce (drizzled)",
+      "ingredient": "hot-sauce",
+      "text": "60 g Louisiana-style hot sauce",
+      "quantity": 44.7,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about half as much of that ... two-to-one mix of sriracha and louisiana hot sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "60 g stated for the batch on the card (120 g sriracha + 60 g Louisiana hot sauce = 180 g). He drizzles 'about half as much' red sauce as white sauce; the whole white sauce (268 g) is counted, so 134 g of red sauce is counted, a share of 134/180 = 74.4% (house rule 10, stated share): 60 g x 0.744 = 44.7 g.",
+      "t": 1177.423
+    }
+  ],
+  "steps": [
+    {
+      "t": 34,
+      "text": "Stir the salt, cumin, coriander, pepper, oregano, onion and garlic powders, yogurt, lemon juice and olive oil together. Toss the thighs in it until evenly coated and refrigerate about 30 minutes. Preheat the oven to 425°F."
+    },
+    {
+      "t": 100,
+      "text": "Rinse the basmati in a fine strainer until the water runs clear."
+    },
+    {
+      "t": 134,
+      "text": "In a 3-quart saucier over medium-high heat, fry the rice in the olive oil, stirring almost constantly, 3-5 minutes until the grains turn opaque, beige and smell toasty."
+    },
+    {
+      "t": 228,
+      "text": "Stir in the turmeric and butter, then the chicken base, stock, and garlic and onion powders. Bring to a simmer."
+    },
+    {
+      "t": 287,
+      "text": "Turn the heat to low (about 2 of 10), cover, and cook 15 minutes without stirring. Then turn off the heat and leave it covered 15 minutes more before fluffing with a fork."
+    },
+    {
+      "t": 324,
+      "text": "White sauce: whisk the mayonnaise, yogurt, lemon juice, salt and finely minced garlic until smooth and a little looser than bottled ranch. Chill."
+    },
+    {
+      "t": 545,
+      "text": "Heat a 12-inch stainless pan over high (8-9 of 10) with the fan on, add the oil and the thighs, and press them with a weight. Sear about 5 minutes, turning the pan halfway, until deeply browned. Turn off the heat and flip."
+    },
+    {
+      "t": 796,
+      "text": "Roast in the 425°F oven 7-8 minutes, to at least 175-185°F inside (higher is fine for thighs). Rest on a plate about 10 minutes."
+    },
+    {
+      "t": 929,
+      "text": "Scoop any blackened bits from the pan, add a couple of tablespoons of water, and scrape up the browned bits into a jus."
+    },
+    {
+      "t": 991,
+      "text": "Cut the lettuce into 1/2-inch dice and the tomato a little smaller."
+    },
+    {
+      "t": 1056,
+      "text": "Dip each thigh in the pan jus on both sides, then dice it and pour any remaining juices over."
+    },
+    {
+      "t": 1144,
+      "text": "Plate rice, chicken, lettuce and tomato. Criss-cross with white sauce, then about half as much red sauce (a 2:1 mix of sriracha and Louisiana hot sauce)."
+    }
+  ]
+}
