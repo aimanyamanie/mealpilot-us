@@ -14,6 +14,7 @@
     "kind": "youtube_transcript",
     "transcript_file": "data/transcripts/89PRK8OpwHA.json"
   },
+  "written_recipe_url": "https://www.joshuaweissman.com/recipes/ultimate-movie-theater-popcorn-recipe",
   "extracted_by": "Claude (Opus 5.5), from the transcript",
   "cuisine": "American",
   "course": "snack",

@@ -14,6 +14,7 @@
     "kind": "youtube_transcript",
     "transcript_file": "data/transcripts/aMRw-v7tO7I.json"
   },
+  "written_recipe_url": "https://brianlagerstrom.com/recipes/mediterranean-summer-menu",
   "cuisine": "Mediterranean",
   "course": "main",
   "meal_slots": [

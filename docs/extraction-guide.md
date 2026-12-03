@@ -47,6 +47,10 @@ another helper owns. Don't touch any database.
 - `chef`: copy it exactly from an example file. It uses the main channel ID on
   purpose.
 - `source`: `{"kind": "youtube_transcript", "transcript_file": "data/transcripts/<id>.json"}`.
+- `written_recipe_url`: the creator's written recipe page for this dish (the
+  page any `amount_url` points to, or the page that matches the video), else
+  `null` when none exists or none matches. Required key; the loader rejects a
+  null here if any line has `amount_url`.
 - `cuisine`.
 - `course`: one of `breakfast | main | side | snack | dessert | drink | component`.
 - `meal_slots`: a subset of `breakfast, lunch, dinner, snack`.

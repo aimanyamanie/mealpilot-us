@@ -14,6 +14,7 @@
     "kind": "youtube_transcript",
     "transcript_file": "data/transcripts/TR6wp5pB1CQ.json"
   },
+  "written_recipe_url": null,
   "cuisine": "Italian",
   "course": "dessert",
   "meal_slots": [

@@ -14,6 +14,7 @@
     "kind": "youtube_transcript",
     "transcript_file": "data/transcripts/UE_P1b56k_s.json"
   },
+  "written_recipe_url": "https://preppykitchen.com/bolognese/",
   "cuisine": "Italian-American",
   "course": "main",
   "meal_slots": [

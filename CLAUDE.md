@@ -41,6 +41,8 @@ up in `docs/decisions/YYYY-MM-DD-topic.md`.
      not in the transcript within 20 s of `t`.
    - Write down every guess and why in `notes`: servings, times, ambiguous
      amounts, what was left out.
+   - `written_recipe_url`: the creator's written recipe page for the dish, or
+     `null` if none matches. The loader also stores the video link in `recipes.video_url`.
    - Steps are in our own words, with `t` as the video jump point.
    - Lines that don't end up eaten (pasta-water salt, garnish with no amount)
      set `in_nutrition: false` and an `excluded_reason`.

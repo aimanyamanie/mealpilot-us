@@ -14,6 +14,7 @@
     "kind": "youtube_transcript",
     "transcript_file": "data/transcripts/JcW96dhhbu4.json"
   },
+  "written_recipe_url": null,
   "cuisine": "French-American",
   "course": "breakfast",
   "meal_slots": [

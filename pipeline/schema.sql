@@ -114,6 +114,8 @@ create table recipes (
     market          text not null default 'US',
     chef_id         integer not null references chefs,
     source_id       integer references sources,
+    video_url       text,                             -- the YouTube video (= sources.url)
+    written_recipe_url text,                          -- creator's written recipe page; null if none matches
     title           text not null,
     summary         text,                             -- our words
     cuisine         text,
@@ -138,7 +140,10 @@ create table recipes (
     reviewed_by     text,
     reviewed_at     timestamptz,
     constraint recipes_component_not_plannable
-        check (course is distinct from 'component' or meal_slots = '{}')
+        check (course is distinct from 'component' or meal_slots = '{}'),
+    constraint recipes_urls_are_http check (
+        (video_url is null or video_url ~ '^https://') and
+        (written_recipe_url is null or written_recipe_url ~ '^https?://'))
 );
 
 create table recipe_ingredients (

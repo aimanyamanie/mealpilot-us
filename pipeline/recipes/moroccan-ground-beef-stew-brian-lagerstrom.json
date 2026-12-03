@@ -14,6 +14,7 @@
     "kind": "youtube_transcript",
     "transcript_file": "data/transcripts/RS8yo3JEkoA.json"
   },
+  "written_recipe_url": "https://www.brianlagerstrom.com/recipes/moroccan-stew",
   "cuisine": "Moroccan",
   "course": "main",
   "meal_slots": [

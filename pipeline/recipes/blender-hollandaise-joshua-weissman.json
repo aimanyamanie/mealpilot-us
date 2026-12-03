@@ -14,6 +14,7 @@
     "kind": "youtube_transcript",
     "transcript_file": "data/transcripts/gymeXnsDsSM.json"
   },
+  "written_recipe_url": null,
   "cuisine": "French",
   "course": "component",
   "meal_slots": [],

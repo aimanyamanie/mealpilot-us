@@ -11,6 +11,7 @@
     "website_url": "https://www.joshuaweissman.com"
   },
   "source": {"kind": "youtube_transcript", "transcript_file": "data/transcripts/6-m_u_8r81o.json"},
+  "written_recipe_url": "https://www.joshuaweissman.com/post/perfect-fettuccine-alfredo",
   "cuisine": "Italian-American",
   "course": "main",
   "meal_slots": ["lunch", "dinner"],

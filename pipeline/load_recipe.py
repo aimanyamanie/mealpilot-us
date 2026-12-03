@@ -88,6 +88,19 @@ def check_sources(lines):
     return errors
 
 
+def check_written_url(rec):
+    """written_recipe_url: the creator's written recipe page for this dish, or null.
+    The key must be present; it must be set whenever a line took amounts from a page."""
+    if "written_recipe_url" not in rec:
+        return ["written_recipe_url is missing (use null when no written recipe matches)"]
+    url = rec["written_recipe_url"]
+    if url is not None and not (isinstance(url, str) and url.startswith(("https://", "http://"))):
+        return [f"written_recipe_url {url!r} is not an http(s) URL"]
+    if url is None and any(ln.get("amount_url") for ln in rec["ingredients"]):
+        return ["written_recipe_url is null but some lines use amount_url"]
+    return []
+
+
 def main(paths, write=True):
     units = load_units()
     conn = connect()
@@ -110,6 +123,7 @@ def main(paths, write=True):
 
         problems = check_evidence(rec["ingredients"], tr["transcript"])
         problems += check_sources(rec["ingredients"])
+        problems += check_written_url(rec)
         lines, unknown = [], 0
         for pos, ln in enumerate(rec["ingredients"], 1):
             iid = ing.get(ln["ingredient"])
@@ -149,6 +163,7 @@ def main(paths, write=True):
         chef_id = cur.fetchone()[0]
 
         md = tr["metadata"]
+        video_url = f"https://www.youtube.com/watch?v={tr['video_id']}"
         cur.execute("""insert into sources (chef_id, kind, video_id, title, url, thumbnail_url,
                 length_seconds, language, transcript, transcript_sha256)
             values (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
@@ -158,17 +173,20 @@ def main(paths, write=True):
                 transcript_sha256=excluded.transcript_sha256
             returning id""",
                     (chef_id, rec["source"]["kind"], tr["video_id"], md["title"],
-                     f"https://www.youtube.com/watch?v={tr['video_id']}", md.get("thumbnail_url"),
+                     video_url, md.get("thumbnail_url"),
                      tr.get("length_seconds"), tr.get("language"), json.dumps(tr),
                      hashlib.sha256(traw).hexdigest()))
         source_id = cur.fetchone()[0]
 
-        cur.execute("""insert into recipes (slug, market, chef_id, source_id, title, summary, cuisine,
+        cur.execute("""insert into recipes (slug, market, chef_id, source_id, video_url,
+                written_recipe_url, title, summary, cuisine,
                 course, meal_slots, servings, servings_basis, prep_minutes, cook_minutes,
                 times_basis, difficulty, notes, status, extracted_by)
-            values (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
+            values (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
             on conflict (slug) do update set market=excluded.market, chef_id=excluded.chef_id,
-                source_id=excluded.source_id, title=excluded.title, summary=excluded.summary,
+                source_id=excluded.source_id, video_url=excluded.video_url,
+                written_recipe_url=excluded.written_recipe_url,
+                title=excluded.title, summary=excluded.summary,
                 cuisine=excluded.cuisine, course=excluded.course, meal_slots=excluded.meal_slots,
                 servings=excluded.servings, servings_basis=excluded.servings_basis,
                 prep_minutes=excluded.prep_minutes, cook_minutes=excluded.cook_minutes,
@@ -176,7 +194,8 @@ def main(paths, write=True):
                 notes=excluded.notes, status=excluded.status, extracted_by=excluded.extracted_by,
                 extracted_at=now(), reviewed_by=null, reviewed_at=null
             returning id""",
-                    (rec["slug"], rec["market"], chef_id, source_id, rec["title"], rec.get("summary"),
+                    (rec["slug"], rec["market"], chef_id, source_id, video_url,
+                     rec["written_recipe_url"], rec["title"], rec.get("summary"),
                      rec.get("cuisine"), rec.get("course"), rec.get("meal_slots", []),
                      dec(to_fraction(rec["servings"])), rec["servings_basis"], rec.get("prep_minutes"),
                      rec.get("cook_minutes"), rec.get("times_basis"), rec.get("difficulty"),

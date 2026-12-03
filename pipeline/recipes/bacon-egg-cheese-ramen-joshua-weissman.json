@@ -14,6 +14,7 @@
     "kind": "youtube_transcript",
     "transcript_file": "data/transcripts/ka28U1wXYQE.json"
   },
+  "written_recipe_url": null,
   "extracted_by": "Claude (Opus 5.5), from the transcript",
   "cuisine": "Asian fusion",
   "course": "breakfast",

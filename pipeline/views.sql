@@ -106,7 +106,7 @@ from x;
 create view v_recipe_card as
 select r.slug, r.market, r.title, r.summary, r.cuisine, r.course, r.meal_slots,
        c.name as chef, c.slug as chef_slug,
-       s.video_id, s.url as video_url, s.thumbnail_url,
+       s.video_id, r.video_url, r.written_recipe_url, s.thumbnail_url,
        r.servings, r.servings_basis,
        r.prep_minutes, r.cook_minutes, r.prep_minutes + r.cook_minutes as total_minutes,
        r.times_basis, r.difficulty, r.fridge_days, r.freezer_days, r.reheat,
