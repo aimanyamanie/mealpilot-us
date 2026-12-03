@@ -1,0 +1,323 @@
+{
+  "slug": "bolognese-preppy-kitchen",
+  "market": "US",
+  "title": "Easy Bolognese with Pappardelle",
+  "summary": "An Americanized beef bolognese: soffritto, browned ground beef, white wine and tomatoes simmered for about three hours, finished with milk and tossed with wide egg pasta.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/UE_P1b56k_s.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 190,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Bolognese Sauce Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/bolognese/ (6 servings; prep 20 min, cook 3 hr 10 min). The card matches the video and includes the pasta and Parmesan, so this is a main dish rather than a sauce component. Carrots and celery: the video gives no counts; the card gives 2 carrots (no size, entered as medium) and 1 celery stalk (converted at 40 g, USDA's medium stalk). Onion: one onion, 'size up to you'; entered as medium. Ground beef: 1 1/2 lb from the video; 80/20 from the card. Wine: he offers dry white wine, red wine or beef broth; we count the first-named, dry white wine (the card's choice too), and list the other two as excluded alternatives. Milk: whole milk counted; half-and-half or heavy cream are mentioned as alternatives and not counted. Pasta: 1 lb pappardelle or tagliatelle; we use the dry egg-noodle record because both are usually sold as dried egg pasta (proxy). Parmesan: he garnishes with Parmesan but gives no amount; the card's 1/2 cup (43 g) is counted. Not counted: the bay leaf (removed), parsley garnish (no amount, not on the card), the pasta-water salt (at least 1 Tbsp), and the half teaspoon of chili powder he says he usually adds to tomato sauces; it is not on the card and the video does not clearly show it going in. Simmer: 2 hours partly covered, then about 1 hour uncovered until thick. Storage from the video: sauce keeps up to 4 days in the fridge (best stored apart from the pasta) and up to 3 months frozen without the pasta.",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "2 tablespoons olive oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "tablespoons of olive oil, about",
+      "t": 105.81
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "carrot",
+      "text": "2 carrots, chopped",
+      "quantity": 2,
+      "unit": "medium",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "chop our carrots, celery and onion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/bolognese/",
+      "amount_note": "No count in the video. Card: '2 carrots, chopped'; no size given, entered as medium.",
+      "t": 7.65
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "celery",
+      "text": "1 celery stalk, chopped (about 40 g)",
+      "quantity": 40,
+      "unit": "g",
+      "preparation": "chopped",
+      "basis": "estimated",
+      "evidence": "chop our carrots, celery and onion",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video. Card (https://preppykitchen.com/bolognese/): '1 celery stalk, chopped'. Converted at 40 g, USDA 169988 medium stalk.",
+      "t": 7.65
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "onion",
+      "text": "1 onion, chopped",
+      "quantity": 1,
+      "unit": "medium",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "grab one onion",
+      "t": 58.89
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "6 cloves garlic, minced",
+      "quantity": 6,
+      "unit": "clove",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "six or so cloves of garlic",
+      "t": 92.58
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "beef-ground-80",
+      "text": "1 1/2 lb ground beef (80/20)",
+      "quantity": "1 1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "time to add one...and a half pounds of ground beef in",
+      "amount_note": "Amount from the video; 80/20 from the card ('1½ pounds (675g) ground beef, 80/20').",
+      "t": 221.37
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "white-wine",
+      "text": "1 cup dry white wine",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup of either a dry white wine",
+      "t": 258.78
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "red-wine",
+      "text": "or 1 cup red wine",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a nice red wine or beef broth",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 263.61
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "beef-broth",
+      "text": "or 1 cup beef broth",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a nice red wine or beef broth",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 263.61
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomatoes-canned-whole",
+      "text": "1 can (28 oz) whole peeled tomatoes, crushed",
+      "quantity": 28,
+      "unit": "oz",
+      "preparation": "crushed by hand or with a spoon",
+      "basis": "stated",
+      "evidence": "add a 28-ounce can...of whole peeled tomatoes",
+      "t": 291.93
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomato-paste",
+      "text": "1 can (6 oz) tomato paste",
+      "quantity": 6,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "6-ounce...can of tomato paste",
+      "t": 314.82
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "bay-leaf",
+      "text": "1 or 2 bay leaves",
+      "quantity": 1,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "one or two bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "removed before serving",
+      "t": 326.704
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "milk-whole",
+      "text": "1 cup whole milk",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "grab one cup of...milk",
+      "t": 438.96
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "salt",
+      "text": "2 teaspoons salt",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "add two teaspoons of salt",
+      "t": 481.5
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "black-pepper",
+      "text": "1 teaspoon ground black pepper",
+      "quantity": 1,
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "one teaspoon of black pepper",
+      "t": 494.85
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chili-powder",
+      "text": "About 1/2 teaspoon chili powder (optional)",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "i almost always add like a half teaspoon...of chili powder",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 508.92
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "salt",
+      "text": "At least 1 tablespoon salt for the pasta water",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "at least a tablespoon",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water (house rule)",
+      "t": 414.78
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "egg-noodles-dry",
+      "text": "1 lb pappardelle or tagliatelle",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one pound of pappardelle or tagliatelle",
+      "t": 467.91
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "1/2 cup (43 g) freshly grated Parmesan",
+      "quantity": 43,
+      "unit": "g",
+      "preparation": "freshly grated",
+      "basis": "stated",
+      "evidence": "garnish your bolognese with some parmesan",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/bolognese/",
+      "amount_note": "No amount in the video. Card: '½ cup (43g) freshly grated parmesan cheese'.",
+      "t": 573.45
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parsley",
+      "text": "Parsley, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "and parsley and just like that",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 575.22
+    }
+  ],
+  "steps": [
+    {
+      "t": 7,
+      "text": "Chop the carrots, celery and onion into small, even pieces (or use store-bought mirepoix). Mince or press the garlic."
+    },
+    {
+      "t": 103,
+      "text": "Heat the olive oil in a large heavy pot over medium-high heat until it shimmers."
+    },
+    {
+      "t": 140,
+      "text": "Add the onion, celery and carrots and cook, stirring now and then, about 7 minutes until softened."
+    },
+    {
+      "t": 180,
+      "text": "Add the garlic and cook about 1 minute, pulling the pot off the heat briefly if it is very hot so the garlic doesn't burn."
+    },
+    {
+      "t": 221,
+      "text": "Add the ground beef and cook about 5 minutes, breaking it up, until browned."
+    },
+    {
+      "t": 258,
+      "text": "Pour in the wine and scrape up the browned bits from the bottom; let it bubble briefly."
+    },
+    {
+      "t": 291,
+      "text": "Add the tomatoes, breaking them up, then stir in the tomato paste and add the bay leaf."
+    },
+    {
+      "t": 334,
+      "text": "Turn the heat to low, partly cover and simmer 2 hours, stirring occasionally."
+    },
+    {
+      "t": 358,
+      "text": "Uncover and simmer up to about 1 hour more, until thick. Remove the bay leaf."
+    },
+    {
+      "t": 394,
+      "text": "Bring a large pot of generously salted water to a boil for the pasta."
+    },
+    {
+      "t": 425,
+      "text": "Stir the milk into the sauce and keep it on the lowest heat to warm through."
+    },
+    {
+      "t": 464,
+      "text": "Cook the pasta until al dente, slightly under if anything."
+    },
+    {
+      "t": 481,
+      "text": "Season the sauce with the salt and pepper, tasting as you go."
+    },
+    {
+      "t": 531,
+      "text": "Drain the pasta, add it to the sauce and toss gently to coat."
+    },
+    {
+      "t": 573,
+      "text": "Serve topped with grated Parmesan and parsley."
+    }
+  ]
+}

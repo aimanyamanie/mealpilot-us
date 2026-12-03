@@ -1,0 +1,319 @@
+{
+  "slug": "lemon-blueberry-cake-preppy-kitchen",
+  "market": "US",
+  "title": "Lemon Blueberry Layer Cake",
+  "summary": "Three 6-inch layers of reverse-creamed lemon cake studded with blueberries, filled with buttercream tinted by a strained blueberry reduction and finished in a thin coat of lemon buttercream with frosted blueberries on top.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/HNjVhieip7Q.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 10,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 35,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Lemon Blueberry Cake Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/blueberry-lemon-cake/ ('Lemon Blueberry Cake'; 'Servings: 10 slices'; prep 30 minutes, cook 35 minutes, cool 35 minutes, total 1 hour 40 minutes; three 6-inch round pans, 350°F). Servings and times are the card's; the video bakes about 30 minutes and simmers the reduction 5-7 minutes. Not in the times: cooling the layers and chilling the finished cake. The video states every cake amount except the blueberries folded into the batter, which come from the card (1 1/3 cups, 180 g). Lemon juice in the batter: he first says '3 tspoons' and then 'measure out 3 tablespoons'; the card says 3 tablespoons, so 3 Tbsp is used. Blueberry reduction: the video says 1 cup of fresh blueberries; the card says 1 1/2 cups (200 g); the transcript wins. The reduction is strained to remove the skins; the blueberries are counted in full (the skins are a small loss). He says blueberry jam could replace the reduction (not used). Buttercream: counted at the full batch (house rule 27). He covers the cake only with a thin, almost naked coat plus dollops and says the recipe makes enough to coat this cake fully, but he never says any is left over; flagged as a judgment call. About 3/4 cup of the buttercream is flavored with the reduction for the filling (the card says about 1 cup); the rest is lemon buttercream. He says the powdered sugar can be cut to 5 cups or increased; the stated 6 cups is used (card: 720 g). Decoration: the 1/2 cup of blueberries frozen for the top has an amount and goes on the cake, so it is counted (house rule 8). Not counted: the butter and flour for the pans (no amount) and the parchment rounds. He says 8-inch pans also work.",
+  "ingredients": [
+    {
+      "group": "Cake",
+      "ingredient": "flour-all-purpose",
+      "text": "2 cups (240 g) all-purpose flour",
+      "quantity": 240,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 cups or 240 G of allpurpose flour",
+      "t": 13.88
+    },
+    {
+      "group": "Cake",
+      "ingredient": "sugar",
+      "text": "1 2/3 cups (333 g) granulated sugar",
+      "quantity": 333,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 and 2/3 cups of granulated sugar that's 333 G",
+      "t": 23.72
+    },
+    {
+      "group": "Cake",
+      "ingredient": "kosher-salt",
+      "text": "1/4 tsp kosher salt",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/4 teaspoon of kosher salt",
+      "t": 36.12
+    },
+    {
+      "group": "Cake",
+      "ingredient": "baking-powder",
+      "text": "1 1/2 tsp baking powder",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 and 1/2 teaspoons of baking powder",
+      "t": 38.8
+    },
+    {
+      "group": "Cake",
+      "ingredient": "butter-unsalted",
+      "text": "3/4 cup (170 g) unsalted butter, softened",
+      "quantity": 170,
+      "unit": "g",
+      "preparation": "softened",
+      "basis": "stated",
+      "evidence": "3/4 of a cup or 170 G ... of very nice softened butter",
+      "t": 81.479
+    },
+    {
+      "group": "Cake",
+      "ingredient": "sour-cream",
+      "text": "1/2 cup (120 ml) sour cream",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a/2 cup or 120 MLS of sour cream",
+      "t": 205.28
+    },
+    {
+      "group": "Cake",
+      "ingredient": "milk-whole",
+      "text": "1/2 cup whole milk",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half a cup of whole milk",
+      "t": 220.4
+    },
+    {
+      "group": "Cake",
+      "ingredient": "lemon-zest",
+      "text": "1 Tbsp lemon zest (about 2 lemons)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "preparation": "finely grated",
+      "basis": "stated",
+      "evidence": "you want about a tablespoon which is two lemons worth",
+      "t": 230.04
+    },
+    {
+      "group": "Cake",
+      "ingredient": "lemon-juice",
+      "text": "3 Tbsp fresh lemon juice",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "measure Out 3 tablespoons",
+      "amount_note": "He first says '3 tspoons' and then measures 3 tablespoons; the card also says 3 tablespoons.",
+      "t": 254.0
+    },
+    {
+      "group": "Cake",
+      "ingredient": "egg-white",
+      "text": "3 egg whites (from large eggs)",
+      "quantity": 3,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "I'm adding three egg whites",
+      "t": 261.759
+    },
+    {
+      "group": "Cake",
+      "ingredient": "vanilla-extract",
+      "text": "1 Tbsp vanilla extract",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add in a tablespoon of vanilla",
+      "t": 282.52
+    },
+    {
+      "group": "Cake",
+      "ingredient": "blueberries",
+      "text": "1 1/3 cups (180 g) fresh blueberries",
+      "quantity": 180,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "combine our tablespoon of reserved dry mixture with our blueberries",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/blueberry-lemon-cake/",
+      "amount_note": "No amount in the video. Card: '1⅓ cups (180 g) fresh blueberries' for the cake; the card's grams are used.",
+      "t": 302.68
+    },
+    {
+      "group": "Blueberry reduction",
+      "ingredient": "blueberries",
+      "text": "1 cup fresh blueberries",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup of fresh blueberries",
+      "amount_note": "Video: 1 cup. The card says 1 1/2 cups (200 g); the transcript wins. Strained after cooking; counted in full.",
+      "t": 476.479
+    },
+    {
+      "group": "Blueberry reduction",
+      "ingredient": "water",
+      "text": "1 Tbsp water",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of water",
+      "t": 476.479
+    },
+    {
+      "group": "Blueberry reduction",
+      "ingredient": "lemon-juice",
+      "text": "1 Tbsp lemon juice",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "water a tablespoon of lemon",
+      "t": 481.039
+    },
+    {
+      "group": "Blueberry reduction",
+      "ingredient": "sugar",
+      "text": "1 Tbsp granulated sugar",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "I also want one tblspoon of sugar",
+      "t": 502.039
+    },
+    {
+      "group": "Lemon buttercream",
+      "ingredient": "butter-unsalted",
+      "text": "1 1/2 cups (340 g) unsalted butter, softened",
+      "quantity": 340,
+      "unit": "g",
+      "preparation": "softened",
+      "basis": "stated",
+      "evidence": "1 and 1/2 cups or 340 G of softened unsalted butter",
+      "t": 638.48
+    },
+    {
+      "group": "Lemon buttercream",
+      "ingredient": "powdered-sugar",
+      "text": "6 cups powdered sugar",
+      "quantity": 6,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "six cups of powdered sugar",
+      "amount_note": "Video: 6 cups (he says 5 or a little more also work). The card says 6 cups (720 g), which matches the 120 g plain cup.",
+      "t": 675.639
+    },
+    {
+      "group": "Lemon buttercream",
+      "ingredient": "lemon-juice",
+      "text": "3 Tbsp fresh lemon juice",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "I want about 3 tbspoon of lemon juice",
+      "t": 665.959
+    },
+    {
+      "group": "Lemon buttercream",
+      "ingredient": "kosher-salt",
+      "text": "1/4 tsp kosher salt",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a/4 teaspoon of kosher salt",
+      "t": 692.0
+    },
+    {
+      "group": "Decoration",
+      "ingredient": "blueberries",
+      "text": "1/2 cup blueberries, frozen",
+      "quantity": "1/2",
+      "unit": "cup",
+      "preparation": "spread on a plate and frozen",
+      "basis": "stated",
+      "evidence": "grab a half a cup of blueberries",
+      "amount_note": "Decoration with a stated amount; counted (house rule 8).",
+      "t": 456.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 5,
+      "text": "Heat the oven to 350°F. Butter and flour three 6-inch round pans and line the bottoms with parchment."
+    },
+    {
+      "t": 12,
+      "text": "Whisk the flour, sugar, kosher salt and baking powder in a large bowl. Set aside 1 tablespoon of this mixture."
+    },
+    {
+      "t": 79,
+      "text": "Beat the soft butter briefly, then add the dry mixture and mix on medium-low until it looks like damp sand with no butter lumps (reverse creaming)."
+    },
+    {
+      "t": 201,
+      "text": "In another bowl, whisk the sour cream, milk, lemon zest, 3 Tbsp lemon juice, egg whites and vanilla until smooth."
+    },
+    {
+      "t": 300,
+      "text": "Toss the blueberries with the reserved tablespoon of dry mixture."
+    },
+    {
+      "t": 319,
+      "text": "With the mixer on low, drizzle in the wet mixture until combined, then gently fold in the blueberries by hand."
+    },
+    {
+      "t": 385,
+      "text": "Divide the batter evenly among the pans, weighing if you like, and wrap with damp cake strips if you have them."
+    },
+    {
+      "t": 443,
+      "text": "Bake about 30 minutes, until the centers spring back. Let the layers cool in the pans."
+    },
+    {
+      "t": 456,
+      "text": "Spread 1/2 cup blueberries on a small plate and freeze them for the decoration."
+    },
+    {
+      "t": 476,
+      "text": "For the reduction, cook 1 cup blueberries with the water, lemon juice and sugar over medium-low heat, mashing them with a fork. Once it boils, simmer until reduced by half and jammy, about 5-7 minutes."
+    },
+    {
+      "t": 597,
+      "text": "Press the reduction through a sieve to remove the skins and let it cool."
+    },
+    {
+      "t": 638,
+      "text": "For the buttercream, beat the soft butter briefly, then add the powdered sugar a couple of cups at a time on low, adding the lemon juice and salt as you go. Beat on high for 1 minute."
+    },
+    {
+      "t": 765,
+      "text": "Move about 3/4 cup of the buttercream to another bowl and beat in the cooled reduction a tablespoon at a time until it tastes and looks right."
+    },
+    {
+      "t": 834,
+      "text": "Stack the layers, piping a ring of lemon buttercream around the edge of each and filling the center with blueberry buttercream."
+    },
+    {
+      "t": 891,
+      "text": "Give the outside a thin coat of lemon buttercream so the berries show, smooth it, and pipe dollops around the top."
+    },
+    {
+      "t": 972,
+      "text": "Chill to set the frosting, then top with the frozen blueberries just before serving."
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "slug": "vanilla-cake-preppy-kitchen",
+  "market": "US",
+  "title": "Classic Vanilla Layer Cake with Buttercream",
+  "summary": "A two-layer 8-inch vanilla butter cake made with buttermilk and plenty of vanilla, filled and covered with a simple vanilla buttercream and finished with a few confetti sprinkles.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/EYXQmbZNhy8.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Most AMAZING Vanilla Cake Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/1448-2/ ('The Best Vanilla Cake Recipe'; 12 servings; two 8-inch round pans; 350°F; prep 15 min, cook 30 min, cool 2 hours). The card's cake matches the video except the flour: the video says '2 1/2 cups or 280 grams', the card '2½ cups (300 g)'; the transcript wins, so 280 g. He says three 6-inch pans also work; about 600 g batter per 8-inch pan. Cake strips are optional equipment. Frosting: he makes 'a batch of my simple vanilla buttercream' off camera while the cake cools and uses it to fill, coat and decorate the whole cake, so the card's frosting counts in full (house rule 27; he does not mention leftovers): 1½ cups (340 g) unsalted butter, ¼ tsp salt, 5 cups (600 g) powdered sugar, ¼ cup (60 mL) heavy cream or whole milk 'plus more as needed', 2 tsp vanilla. These are marked stated + creator_recipe because the video gives no frosting amounts. Heavy cream is the first-named option (house rule 9); whole milk is the alternative and only the listed 1/4 cup is counted. Buttermilk: the card allows whole or low-fat; the catalogue's buttermilk row is cultured low-fat. Not counted: the butter and parchment for the pans, and the confetti sprinkles on the edge (decoration with no amount; optional on the card).",
+  "ingredients": [
+    {
+      "group": "Cake",
+      "ingredient": "flour-all-purpose",
+      "text": "2 1/2 cups (280 g) all-purpose flour",
+      "quantity": 280,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 1/2 cups ... or 280 grams of all-purpose flour",
+      "amount_note": "Video: 280 g. The card says 2½ cups (300 g); the transcript wins.",
+      "t": 38.37
+    },
+    {
+      "group": "Cake",
+      "ingredient": "salt",
+      "text": "3/4 tsp salt",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "3/4 of a teaspoon of salt",
+      "t": 54.04
+    },
+    {
+      "group": "Cake",
+      "ingredient": "baking-powder",
+      "text": "2 1/4 tsp baking powder",
+      "quantity": "2 1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 1/4 teaspoons of baking powder",
+      "t": 57.45
+    },
+    {
+      "group": "Cake",
+      "ingredient": "butter-unsalted",
+      "text": "3/4 cup (170 g) unsalted butter, room temperature",
+      "quantity": 170,
+      "unit": "g",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "3/4 of a cup ... or 170 grams of room temperature unsalted butter",
+      "t": 74.56
+    },
+    {
+      "group": "Cake",
+      "ingredient": "sugar",
+      "text": "1 2/3 cups (333 g) granulated sugar",
+      "quantity": 333,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 2/3 cups of granulated sugar ... that's 333 grams",
+      "t": 113.59
+    },
+    {
+      "group": "Cake",
+      "ingredient": "egg",
+      "text": "3 eggs, room temperature",
+      "quantity": 3,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "crack three eggs into a small bowl",
+      "t": 91.44
+    },
+    {
+      "group": "Cake",
+      "ingredient": "vanilla-extract",
+      "text": "1 Tbsp (15 ml) vanilla extract",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon or 15 ML of a nice vanilla",
+      "t": 150.96
+    },
+    {
+      "group": "Cake",
+      "ingredient": "buttermilk",
+      "text": "1 cup buttermilk, room temperature",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup of buttermilk",
+      "t": 178.7
+    },
+    {
+      "group": "Cake",
+      "ingredient": "butter-unsalted",
+      "text": "Butter, for the pans",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "give the sides a nice bit of butter",
+      "in_nutrition": false,
+      "excluded_reason": "pan grease",
+      "t": 23.8
+    },
+    {
+      "group": "Vanilla buttercream",
+      "ingredient": "butter-unsalted",
+      "text": "1 1/2 cups (340 g) unsalted butter, softened",
+      "quantity": 340,
+      "unit": "g",
+      "preparation": "softened",
+      "basis": "stated",
+      "evidence": "a batch of my simple vanilla buttercream",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/1448-2/",
+      "amount_note": "Frosting made off camera; no amounts in the video. Card frosting: 1½ cups unsalted butter, softened (340 g).",
+      "t": 299.54
+    },
+    {
+      "group": "Vanilla buttercream",
+      "ingredient": "salt",
+      "text": "1/4 tsp salt",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a batch of my simple vanilla buttercream",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/1448-2/",
+      "amount_note": "Frosting made off camera; no amounts in the video. Card frosting: ¼ tsp salt.",
+      "t": 299.54
+    },
+    {
+      "group": "Vanilla buttercream",
+      "ingredient": "powdered-sugar",
+      "text": "5 cups (600 g) powdered sugar",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a batch of my simple vanilla buttercream",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/1448-2/",
+      "amount_note": "Frosting made off camera; no amounts in the video. Card frosting: 5 cups powdered sugar (600 g).",
+      "t": 299.54
+    },
+    {
+      "group": "Vanilla buttercream",
+      "ingredient": "heavy-cream",
+      "text": "1/4 cup (60 ml) heavy cream (or whole milk), plus more as needed",
+      "quantity": "1/4",
+      "unit": "cup",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "a batch of my simple vanilla buttercream",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/1448-2/",
+      "amount_note": "Frosting made off camera; no amounts in the video. Card frosting: ¼ cup heavy cream or whole milk, plus more as needed (60 mL); first-named option and listed amount counted.",
+      "t": 299.54
+    },
+    {
+      "group": "Vanilla buttercream",
+      "ingredient": "vanilla-extract",
+      "text": "2 tsp vanilla extract",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a batch of my simple vanilla buttercream",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/1448-2/",
+      "amount_note": "Frosting made off camera; no amounts in the video. Card frosting: 2 tsp vanilla extract.",
+      "t": 299.54
+    },
+    {
+      "group": "Decoration",
+      "ingredient": "sprinkles",
+      "text": "Confetti sprinkles, for the edge",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a sprinkle of sprinkles",
+      "in_nutrition": false,
+      "excluded_reason": "decoration, amount not stated",
+      "t": 376.26
+    }
+  ],
+  "steps": [
+    {
+      "t": 16,
+      "text": "Heat the oven to 350°F. Butter two 8-inch round pans and line the bottoms with parchment circles (three 6-inch pans also work)."
+    },
+    {
+      "t": 38,
+      "text": "Sift and whisk the flour, salt and baking powder; set aside."
+    },
+    {
+      "t": 75,
+      "text": "In a stand mixer, beat the room-temperature butter until smooth. Add the sugar while mixing, then beat on high for about 3 minutes until fluffy, scraping the bowl."
+    },
+    {
+      "t": 136,
+      "text": "Beat in the eggs one at a time, letting each blend in, then add the vanilla."
+    },
+    {
+      "t": 171,
+      "text": "On the lowest speed, add the dry mix and the room-temperature buttermilk alternately in thirds, stopping while a few streaks remain. Finish folding by hand so the batter is not overmixed."
+    },
+    {
+      "t": 263,
+      "text": "Divide the batter between the pans (about 600 g each) and tap them to release big air bubbles."
+    },
+    {
+      "t": 288,
+      "text": "Bake at 350°F for about 30 minutes (cake strips help the layers bake flat). Cool completely."
+    },
+    {
+      "t": 300,
+      "text": "Make the vanilla buttercream (written recipe: beat the butter with salt, then the powdered sugar, cream and vanilla until fluffy). Press out air bubbles with a spatula and fill a piping bag."
+    },
+    {
+      "t": 319,
+      "text": "Fix the first layer to a cake plate with a dot of buttercream, cover it generously, add the second layer, then coat the whole cake in one layer of buttercream and smooth it."
+    },
+    {
+      "t": 363,
+      "text": "Make a spiral on top with a round-tipped spatula on a turntable, and finish with a few confetti sprinkles around the edge."
+    }
+  ]
+}

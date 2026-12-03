@@ -1,0 +1,169 @@
+{
+  "slug": "no-bake-cheesecake-preppy-kitchen",
+  "market": "US",
+  "title": "No-Bake Cheesecake",
+  "summary": "A pressed graham cracker crust filled with a smooth cream cheese, sour cream and lemon filling lightened with whipped cream, set in the fridge instead of the oven.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/fZ13nRpZIAU.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 0,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Amazing No Bake Cheesecake Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/no-bake-cheesecake/ ('Servings: 12'; prep 15 minutes, chill 6 hours, total 6 hours 15 minutes; 9-inch springform pan). Servings and prep time are the card's; nothing is cooked. Not in the times: the chill, at least 2 hours up to overnight in the video (the card says at least 6 hours), plus freezing the crust while the filling is made. Every amount is stated in the video. Where the card differs, the video wins: graham cracker crumbs 2 cups, 260 g (card 234 g); heavy cream 1/2 cup (card 1 cup); powdered sugar 1 cup, 120 g (card 1 to 1 1/2 cups, 120-180 g, to taste). Lemon juice: 1 Tbsp, which he eyeballs. No garnish or topping is made in the video. Variations he mentions but does not use: other cookies for the crust (shortbread, ginger snaps, Biscoff, Oreos), ground pecans, walnuts or macadamias in the crust, spices (cinnamon, allspice, nutmeg, cardamom), and brown sugar instead of granulated in the crust.",
+  "ingredients": [
+    {
+      "group": "Crust",
+      "ingredient": "graham-cracker",
+      "text": "2 cups (260 g) graham cracker crumbs",
+      "quantity": 260,
+      "unit": "g",
+      "preparation": "finely crushed",
+      "basis": "stated",
+      "evidence": "we want two cups ... or 260 grams of graham cracker crumbs",
+      "amount_note": "Video: 260 g; the card says 2 cups (234 g). The transcript wins.",
+      "t": 7.74
+    },
+    {
+      "group": "Crust",
+      "ingredient": "sugar",
+      "text": "1/4 cup (50 g) granulated sugar",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1/4 cup or 50 grams of granulated sugar",
+      "t": 49.77
+    },
+    {
+      "group": "Crust",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 cup unsalted butter, melted",
+      "quantity": "1/2",
+      "unit": "cup",
+      "preparation": "melted",
+      "basis": "stated",
+      "evidence": "1/2 a cup of melted butter",
+      "amount_note": "Unsalted per the card ('½ cup unsalted butter, melted (113 g)').",
+      "t": 59.52
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cream-cheese",
+      "text": "4 blocks (908 g) cream cheese, softened",
+      "quantity": 908,
+      "unit": "g",
+      "preparation": "softened",
+      "basis": "stated",
+      "evidence": "four blocks of cream cheese ... that's 908 grams",
+      "t": 223.68
+    },
+    {
+      "group": "Filling",
+      "ingredient": "sour-cream",
+      "text": "1/3 cup (79 g) sour cream",
+      "quantity": 79,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1/3 of a cup ... or 79 grams of sour cream",
+      "t": 262.02
+    },
+    {
+      "group": "Filling",
+      "ingredient": "lemon-juice",
+      "text": "1 Tbsp lemon juice",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of lemon juice",
+      "t": 288.21
+    },
+    {
+      "group": "Filling",
+      "ingredient": "powdered-sugar",
+      "text": "1 cup (120 g) powdered sugar",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one cup or 120 grams of powdered sugar",
+      "amount_note": "Video: 1 cup (120 g). The card says 1 to 1 1/2 cups (120-180 g), adding the rest to taste.",
+      "t": 312.63
+    },
+    {
+      "group": "Filling",
+      "ingredient": "vanilla-extract",
+      "text": "1 Tbsp vanilla extract",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of vanilla extract",
+      "t": 325.08
+    },
+    {
+      "group": "Filling",
+      "ingredient": "heavy-cream",
+      "text": "1/2 cup cold heavy cream, whipped to stiff peaks",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "fluid",
+      "preparation": "cold, whipped to stiff peaks",
+      "basis": "stated",
+      "evidence": "1/2 a cup of cold heavy cream",
+      "amount_note": "Video: 1/2 cup (said twice). The card now says 1 cup (240 ml). The transcript wins. Measured liquid before whipping.",
+      "t": 369.769
+    }
+  ],
+  "steps": [
+    {
+      "t": 6,
+      "text": "Crush the graham crackers to fine crumbs in a food processor (or in a bag with a rolling pin) and tip them into a large bowl."
+    },
+    {
+      "t": 48,
+      "text": "Stir in the sugar, then the melted butter, by hand until the crumbs look like wet sand."
+    },
+    {
+      "t": 104,
+      "text": "Tip the crumbs into a 9-inch springform pan, push some up the sides to form a low wall and press the base down firmly with a flat-bottomed glass or measuring cup, twisting as you lift. Freeze the crust while you make the filling."
+    },
+    {
+      "t": 217,
+      "text": "With the paddle, beat the softened cream cheese with the sour cream and lemon juice on medium for about 30 seconds."
+    },
+    {
+      "t": 312,
+      "text": "Add the powdered sugar and vanilla, scrape the bowl and the beater well, and beat on medium 1-2 minutes until completely smooth."
+    },
+    {
+      "t": 382,
+      "text": "In a medium bowl, whisk the cold cream by hand to stiff peaks, about a minute."
+    },
+    {
+      "t": 433,
+      "text": "Fold the whipped cream into the cream cheese mixture by hand until even."
+    },
+    {
+      "t": 459,
+      "text": "Spread the filling into the frozen crust, working out air pockets, and smooth the top."
+    },
+    {
+      "t": 491,
+      "text": "Cover and chill at least 2 hours, up to overnight, until set. Run a knife around the edge, release the pan and slice."
+    }
+  ]
+}

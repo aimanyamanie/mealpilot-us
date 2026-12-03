@@ -1,0 +1,183 @@
+{
+  "slug": "sauteed-shrimp-preppy-kitchen",
+  "market": "US",
+  "title": "Garlic Lemon Sautéed Shrimp",
+  "summary": "Shrimp tossed with garlic, paprika, black pepper and chili flakes, seared for a few minutes in hot olive oil and finished with lemon juice, zest and parsley.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/JlxZ4gksILU.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 4,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Sauteed Shrimp' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/sauteed-shrimp/ ('Sautéed Shrimp'; 'Servings: 4'; prep 5 minutes, cook 4 minutes). The card matches the video's dish and amounts. Servings: 4, the card's. Times: cook 4 minutes is the card's (the video says about 3 minutes); prep 20 minutes is our estimate, because in the video he peels 1 1/2 lb of easy-peel shrimp, mincing 5-7 cloves of garlic and zesting a lemon, while the card's 5 minutes assumes peeled shrimp; so times_basis is estimated. Not in the times: thawing frozen shrimp in a water bath. Shrimp: he buys 1 1/2 lb of easy-peel (shell-on, already deveined) shrimp and peels them, leaving the tails on; the card lists 1 1/2 lb peeled and deveined (675 g). The video's 1 1/2 lb is the as-bought, in-the-shell weight, so it is entered with the shell-on slug for the lead to convert (house rule 21; judgment call, since the card's weight is peeled). Garlic: 'five or so cloves'; his are big, so he uses six or seven; we count 5 cloves (the card also says 5). Red pepper flakes: 1/4 tsp 'or more'; optional on the card, but he adds them, so counted (house rule 11). Black pepper: freshly cracked, counted with the ground-pepper portion. Lemon zest: the zest of 1 lemon, about 1 tbsp (our estimate). Parsley: 'a little parsley' in the video; the card's 1 tbsp chopped is counted (a garnish with an amount, house rule 8). Served with pasta in the video (he also suggests polenta, lemon herb rice or cauliflower mash); no amount, so not counted.",
+  "ingredients": [
+    {
+      "group": "Shrimp",
+      "ingredient": "shrimp-shell-on",
+      "text": "1 1/2 lb easy-peel shrimp (shell on, deveined), peeled with tails left on",
+      "quantity": 578,
+      "unit": "g",
+      "preparation": "peeled, tails on, deveined, patted dry",
+      "basis": "stated",
+      "evidence": "grab 1 1/2 pounds of shrimp",
+      "amount_note": "As bought, in the shell (easy-peel, deveined); the lead converts to edible weight. The card says 1 1/2 lb peeled and deveined (675 g); the transcript's shell-on shrimp are used. As bought: 1 1/2 lb = 680 g. Counted 578 g as peeled meat: 85% of the shell-on weight (our estimate of peeled yield).",
+      "t": 6.51
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "garlic",
+      "text": "5 or so garlic cloves, minced (he uses 6-7)",
+      "quantity": 5,
+      "unit": "clove",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "You'll want five or so cloves of garlic",
+      "amount_note": "He says five or so, and uses six or seven because his are big; 5 counted (the card also says 5).",
+      "t": 83.257
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "chili-flakes",
+      "text": "1/4 tsp (or more) crushed red pepper flakes",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/4 teaspoon or more ... of crushed red pepper flakes",
+      "t": 199.44
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "salt",
+      "text": "3/4 tsp salt",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "3/4 teaspoon of salt",
+      "t": 204.09
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "paprika",
+      "text": "3/4 tsp paprika (or smoked paprika)",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "3/4 teaspoon of paprika",
+      "t": 206.49
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "black-pepper",
+      "text": "1/2 tsp cracked black pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "half a teaspoon of cracked black pepper",
+      "t": 211.59
+    },
+    {
+      "group": "Cooking",
+      "ingredient": "olive-oil",
+      "text": "2 tbsp olive oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two tablespoons ... of olive oil right in there",
+      "t": 257.16
+    },
+    {
+      "group": "Finish",
+      "ingredient": "lemon-juice",
+      "text": "Juice of 1 lemon",
+      "quantity": 1,
+      "unit": "lemon",
+      "qualifier": "yields",
+      "basis": "stated",
+      "evidence": "I want the juice of the lemon that I zested",
+      "t": 307.2
+    },
+    {
+      "group": "Finish",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 1 lemon",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "I'm gonna give my lemon a zest",
+      "amount_source": "our_estimate",
+      "amount_note": "Zest of 1 lemon stated; 1 tbsp of zest per lemon is our estimate.",
+      "t": 145.41
+    },
+    {
+      "group": "Finish",
+      "ingredient": "parsley",
+      "text": "1 tbsp chopped parsley",
+      "quantity": 1,
+      "unit": "tbsp",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "Grab a little parsley, give it a chop",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/sauteed-shrimp/",
+      "amount_note": "Video: 'a little parsley'. Card: '1 tablespoon chopped parsley, for garnish'.",
+      "t": 326.64
+    }
+  ],
+  "steps": [
+    {
+      "t": 7,
+      "text": "Thaw the shrimp if frozen. Peel them, leaving the tails on if you like, and check that each is deveined; if not, slit the back about 1/4 inch deep and pull out the vein."
+    },
+    {
+      "t": 83,
+      "text": "Smash, peel and mince the garlic."
+    },
+    {
+      "t": 145,
+      "text": "Zest the lemon and set the zest aside, then cut the lemon for juicing."
+    },
+    {
+      "t": 186,
+      "text": "Spread the shrimp on paper towels and pat them dry."
+    },
+    {
+      "t": 199,
+      "text": "Mix the red pepper flakes, salt, paprika and black pepper. Put the shrimp in a bowl with the garlic, sprinkle over the spices and toss until evenly coated."
+    },
+    {
+      "t": 250,
+      "text": "Heat the olive oil in a large heavy pan over medium-high heat until it shimmers."
+    },
+    {
+      "t": 267,
+      "text": "Add the shrimp and garlic in a single layer. Cook for about 3 minutes, tossing after the first minute, until pink on both sides and just opaque in the middle."
+    },
+    {
+      "t": 305,
+      "text": "Take the pan off the heat, squeeze over the lemon juice and sprinkle in the zest."
+    },
+    {
+      "t": 327,
+      "text": "Scatter chopped parsley over the shrimp, give a final toss and serve, for example with pasta."
+    }
+  ]
+}

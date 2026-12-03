@@ -1,0 +1,393 @@
+{
+  "slug": "mini-pumpkin-cakes-preppy-kitchen",
+  "market": "US",
+  "title": "Mini Pumpkin Cakes",
+  "summary": "Spiced pumpkin mini bundt cakes sandwiched in pairs with cream cheese frosting, coated in orange buttercream and shaped into little pumpkins.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Xko6V36TMtk.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 18,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Pumpkin Cakes' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/pumpkin-mini-cakes/ ('Mini Pumpkin Cake'); the card gives no servings line, no times and no grams. It bakes at 350°F for about 20 minutes in buttered and floured mini bundt pans. From the card because the video gives no separate amount: ginger and allspice (1/4 tsp each; he names them right after '2 teaspoons of ground cinnamon'), and the pumpkin puree (one 15 oz can). Buttercream: the video's batch (1 lb unsalted butter, 2 lb confectioners' sugar) is exactly double the card's (1 cup salted butter, 1 lb sugar), so the milk (card 1/4 cup) and vanilla (card 1 tsp) are doubled to 1/2 cup and 2 tsp, estimated + creator_recipe. Salt 'a very healthy pinch', 1/4 tsp, our estimate. Whole milk assumed. The whole buttercream batch is counted (house rule 27): he says most of what he pipes comes off while shaping, but that is scraped back for the next pumpkins and he does not say any is left over. The cream cheese filling is counted in full. Cloves are called optional but he adds the pinch, so it is counted. Servings: he says the batter makes 18 mini bundt cakes, and each pumpkin is two stacked cakes, so 9 pumpkin cakes = 9 servings (estimated; each is large and could be shared by two). Times: cook 20 minutes as he says (about 17-20 at 350°F); prep is not stated and left empty. Cooling, two chills and the shaping are not in the times. Not counted: baking spray for the pans; food coloring (a drop or two each of orange and brown); the trimmed cake tops he eats as a snack (a little goes back into the center; not subtracted); the decorative real pumpkin stem (not eaten). Lead change: 18 servings (half a stacked pumpkin, i.e. one mini bundt each) instead of 9, since he says each pumpkin is large enough for two.",
+  "ingredients": [
+    {
+      "group": "Cake",
+      "ingredient": "flour-all-purpose",
+      "text": "3 cups (360 g) all-purpose flour",
+      "quantity": 360,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three cups or ... 360 grams of all purpose flour",
+      "t": 25.323
+    },
+    {
+      "group": "Cake",
+      "ingredient": "baking-soda",
+      "text": "1 tsp baking soda",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a teaspoon of baking soda",
+      "t": 48.94
+    },
+    {
+      "group": "Cake",
+      "ingredient": "baking-powder",
+      "text": "1 tsp baking powder",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a teaspoon of baking powder",
+      "t": 50.46
+    },
+    {
+      "group": "Cake",
+      "ingredient": "cinnamon",
+      "text": "2 tsp ground cinnamon",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of ground cinnamon",
+      "t": 52.13
+    },
+    {
+      "group": "Cake",
+      "ingredient": "ginger-ground",
+      "text": "1/4 tsp ground ginger",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "ground ginger, all spice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/pumpkin-mini-cakes/",
+      "amount_note": "He lists 'two teaspoons of ground cinnamon, ground ginger, all spice' with no separate amount for the ginger. Card: '1/4 tsp ginger'.",
+      "t": 54.26
+    },
+    {
+      "group": "Cake",
+      "ingredient": "allspice",
+      "text": "1/4 tsp ground allspice",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "ground ginger, all spice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/pumpkin-mini-cakes/",
+      "amount_note": "He lists 'two teaspoons of ground cinnamon, ground ginger, all spice' with no separate amount for the allspice. Card: '1/4 tsp allspice'.",
+      "t": 54.26
+    },
+    {
+      "group": "Cake",
+      "ingredient": "cloves",
+      "text": "A pinch of ground cloves (optional)",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "a pinch of cloves which is optional",
+      "amount_note": "Optional in the video, but he says he doesn't mind cloves and adds the pinch with the other spices, so it is counted (card: '1 pinch ground cloves').",
+      "t": 56.41
+    },
+    {
+      "group": "Cake",
+      "ingredient": "nutmeg",
+      "text": "A healthy pinch of nutmeg",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "a nice pinch of nutmeg",
+      "t": 60.83
+    },
+    {
+      "group": "Cake",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of salt",
+      "t": 64.53
+    },
+    {
+      "group": "Cake",
+      "ingredient": "canola-oil",
+      "text": "1/4 cup vegetable oil",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one quarter cup of vegetable oil",
+      "t": 75.483
+    },
+    {
+      "group": "Cake",
+      "ingredient": "coconut-oil",
+      "text": "1/2 cup melted coconut oil (or more vegetable oil)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "preparation": "melted",
+      "basis": "stated",
+      "evidence": "half a cup of melted coconut oil",
+      "amount_note": "He says 3/4 cup vegetable oil in total can replace the two oils.",
+      "t": 78.47
+    },
+    {
+      "group": "Cake",
+      "ingredient": "brown-sugar",
+      "text": "1/4 cup brown sugar, lightly packed",
+      "quantity": "1/4",
+      "unit": "cup",
+      "qualifier": "packed",
+      "basis": "stated",
+      "evidence": "a quarter cup of brown sugar",
+      "amount_note": "Card: '1/4 cup brown sugar lightly packed'; the packed cup is used.",
+      "t": 86.36
+    },
+    {
+      "group": "Cake",
+      "ingredient": "sugar",
+      "text": "2 cups granulated sugar",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two hunkin cups of regular",
+      "t": 88.49
+    },
+    {
+      "group": "Cake",
+      "ingredient": "yogurt-whole",
+      "text": "1/3 cup plain yogurt",
+      "quantity": "1/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one third of a cup of plain yogurt",
+      "t": 92.59
+    },
+    {
+      "group": "Cake",
+      "ingredient": "egg",
+      "text": "3 large eggs",
+      "quantity": 3,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "adding in three ... eggs, one at a time",
+      "amount_note": "He says 'three eggs' (no size); card: '3 large eggs'.",
+      "t": 105.07
+    },
+    {
+      "group": "Cake",
+      "ingredient": "pumpkin-puree",
+      "text": "1 can (15 oz) pumpkin puree",
+      "quantity": 15,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "the pumpkin puree",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/pumpkin-mini-cakes/",
+      "amount_note": "No amount in the video. Card: '1 can pumpkin puree 15 oz'.",
+      "t": 136.05
+    },
+    {
+      "group": "Pans",
+      "ingredient": "canola-oil",
+      "text": "Baking spray (oil with flour) for the mini bundt pans",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "i'm just gonna use baking spray",
+      "in_nutrition": false,
+      "excluded_reason": "greasing the pans; amount not stated",
+      "t": 167.98
+    },
+    {
+      "group": "Orange buttercream",
+      "ingredient": "butter-unsalted",
+      "text": "4 sticks (1 lb) unsalted butter, room temperature",
+      "quantity": 1,
+      "unit": "lb",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "four sticks ... or one pound of unsalted ... butter at room temperature",
+      "amount_note": "Video: unsalted; the card's (half-size) buttercream uses salted butter. The transcript wins.",
+      "t": 239.163
+    },
+    {
+      "group": "Orange buttercream",
+      "ingredient": "powdered-sugar",
+      "text": "2 lb confectioners' sugar",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "pouring in two pounds ... of confectioner sugar",
+      "amount_note": "Video: 2 lb; the card's buttercream is a half batch ('1 lb confectioners' sugar'). The transcript wins.",
+      "t": 248.58
+    },
+    {
+      "group": "Orange buttercream",
+      "ingredient": "milk-whole",
+      "text": "About 1/2 cup milk, added slowly",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "pour in some ... of that milk right now",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/pumpkin-mini-cakes/",
+      "amount_note": "The card's buttercream is half the video's batch ('1 lb confectioners' sugar', '1 cup salted butter'); the video uses 1 lb butter and 2 lb sugar, so the card amount is doubled. Card: '1/4 cup milk add in slowly until you achieve desired consistency'; doubled to 1/2 cup. Whole milk assumed.",
+      "t": 273.74
+    },
+    {
+      "group": "Orange buttercream",
+      "ingredient": "vanilla-extract",
+      "text": "A splash of vanilla extract (about 2 tsp)",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "my little splash of vanilla",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/pumpkin-mini-cakes/",
+      "amount_note": "The card's buttercream is half the video's batch ('1 lb confectioners' sugar', '1 cup salted butter'); the video uses 1 lb butter and 2 lb sugar, so the card amount is doubled. Card: '1 tsp vanilla extract'; doubled to 2 tsp.",
+      "t": 305.31
+    },
+    {
+      "group": "Orange buttercream",
+      "ingredient": "salt",
+      "text": "A very healthy pinch of salt",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a good very healthy pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "'A good very healthy pinch' (the card has no salt); about 1/4 tsp estimated.",
+      "t": 309.41
+    },
+    {
+      "group": "Orange buttercream",
+      "ingredient": "food-coloring-orange",
+      "text": "A drop or two of orange food coloring",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a drop or two of orange",
+      "in_nutrition": false,
+      "excluded_reason": "food coloring; amount negligible",
+      "t": 327.59
+    },
+    {
+      "group": "Orange buttercream",
+      "ingredient": "food-coloring-brown",
+      "text": "A drop or two of brown food coloring",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "an actual drop or two a brown",
+      "in_nutrition": false,
+      "excluded_reason": "food coloring; amount negligible",
+      "t": 330.34
+    },
+    {
+      "group": "Cream cheese filling",
+      "ingredient": "cream-cheese",
+      "text": "8 oz cream cheese, room temperature",
+      "quantity": 8,
+      "unit": "oz",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "one eight ounce package of ... room temperature cream cheese",
+      "t": 365.08
+    },
+    {
+      "group": "Cream cheese filling",
+      "ingredient": "powdered-sugar",
+      "text": "2 cups confectioners' sugar",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "then two cups of confectioner sugar",
+      "t": 369.76
+    },
+    {
+      "group": "Cream cheese filling",
+      "ingredient": "vanilla-extract",
+      "text": "1 tsp vanilla extract",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "add in a teaspoon of ... vanilla",
+      "t": 383.31
+    }
+  ],
+  "steps": [
+    {
+      "t": 24,
+      "text": "Whisk the flour, baking soda, baking powder, cinnamon, ginger, allspice, cloves, nutmeg and salt, sift together and set aside."
+    },
+    {
+      "t": 75,
+      "text": "In a mixer, beat the vegetable oil, melted coconut oil, brown sugar, granulated sugar and yogurt until creamy."
+    },
+    {
+      "t": 104,
+      "text": "Beat in the eggs one at a time on low, scraping the bowl."
+    },
+    {
+      "t": 129,
+      "text": "Add the dry mixture and the pumpkin puree alternately in about three additions, then scrape and mix briefly."
+    },
+    {
+      "t": 158,
+      "text": "Coat mini bundt pans with baking spray (or butter and flour). Pipe the batter in, filling each cavity about halfway; the batter makes 18 mini cakes."
+    },
+    {
+      "t": 213,
+      "text": "Bake at 350°F for about 17-20 minutes, until the centers are set. Unmold right away and cool to room temperature."
+    },
+    {
+      "t": 238,
+      "text": "For the buttercream, beat the butter with the paddle, then add the confectioners' sugar in batches (cover the bowl with a towel), alternating with milk, until stiff. Add vanilla and a good pinch of salt."
+    },
+    {
+      "t": 315,
+      "text": "Tint the buttercream with a drop or two each of orange and brown coloring; it darkens as it sets."
+    },
+    {
+      "t": 359,
+      "text": "For the filling, beat the cream cheese, then the confectioners' sugar in two additions and the vanilla. Put it in a piping bag."
+    },
+    {
+      "t": 441,
+      "text": "Trim the domed tops of the cooled cakes flat. Pipe cream cheese frosting on one, set a second on top to make a pumpkin, fill the center with a bit of cake trim and more frosting."
+    },
+    {
+      "t": 488,
+      "text": "Set the pumpkin on a parchment square and pipe a thick coat of orange buttercream all over."
+    },
+    {
+      "t": 540,
+      "text": "Cut a V-shaped scraper from a plastic yogurt container and drag it upward around the cake to form ribs; smooth the centers with a rounded scraper."
+    },
+    {
+      "t": 635,
+      "text": "Chill until firm, then smooth and shape the ribs with clean, wet fingers."
+    },
+    {
+      "t": 749,
+      "text": "Top with a real pumpkin stem snipped from a small pumpkin (not eaten), chill again until firm, and serve."
+    }
+  ]
+}

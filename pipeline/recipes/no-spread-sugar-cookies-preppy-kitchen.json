@@ -1,0 +1,150 @@
+{
+  "slug": "no-spread-sugar-cookies-preppy-kitchen",
+  "market": "US",
+  "title": "No-Spread Cut-Out Sugar Cookies",
+  "summary": "Butter sugar cookies with cornstarch in the dough, so cut-out shapes keep sharp straight edges and bake up crisp outside and tender inside after only a short chill.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/hvFNVAOvOXk.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 36,
+  "servings_basis": "estimated",
+  "prep_minutes": 30,
+  "cook_minutes": 12,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy No Spread Sugar Cookies' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/sugar-cookies/ (yield 36 cookies; prep 30 minutes, cook 10 minutes, chill 2 hours; roll 1/4 inch thick, 2 1/2-inch cutters, 375°F for 10-12 minutes). The card is a later version of this dough: same flour (4 cups, 480 g), butter (1 cup, 227 g), sugar (1 cup, 200 g), 2 eggs and 2 tsp vanilla, but it has 3/4 tsp salt and 3/4 tsp baking powder and no cornstarch (a commenter asks why the cornstarch was removed). Every amount here is from the video, which uses 1/2 tsp salt and 1/3 cup cornstarch and no baking powder. Servings: 36 cookies from the card; the video does not count the cookies or give a cutter size (he cuts circles and pigs and re-rolls the scraps), so we call it estimated (judgment call). Times: prep 30 minutes from the card; cook 12 minutes as he says (375°F for about 12 minutes per batch, one sheet at a time). Not in the times: the chill, about 20 minutes rolled flat between plastic in the fridge (the card chills 2 hours; his dough was made the night before and warmed on the counter about 5 minutes). Not counted: the flour for dusting the mat and rolling pin. Flavor swaps he mentions but does not use: almond extract or lemon zest in place of vanilla. No icing is made in the video.",
+  "ingredients": [
+    {
+      "group": "Dry ingredients",
+      "ingredient": "flour-all-purpose",
+      "text": "4 cups (480 g) all-purpose flour",
+      "quantity": 480,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "i'm adding four cups ... or 480 grams of all purpose flour",
+      "t": 25.2
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of salt",
+      "amount_note": "Video: 1/2 tsp. The card's later version has 3/4 tsp salt.",
+      "t": 33.58
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "cornstarch",
+      "text": "1/3 cup cornstarch",
+      "quantity": "1/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/3 of a cup of cornstarch",
+      "amount_note": "Video only; the card's later version has no cornstarch (3/4 tsp baking powder instead).",
+      "t": 35.39
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup (226 g) unsalted butter, room temperature",
+      "quantity": 226,
+      "unit": "g",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "226 grams or one cup ... of unsalted room temperature butter",
+      "t": 68.07
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "1 cup (200 g) granulated sugar",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one cup or 200 grams of granulated sugar",
+      "t": 78.217
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg",
+      "text": "2 large eggs, room temperature",
+      "quantity": 2,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "two room temperature eggs",
+      "amount_note": "Size from the card: '2 large eggs, room temperature'.",
+      "t": 127.53
+    },
+    {
+      "group": "Dough",
+      "ingredient": "vanilla-extract",
+      "text": "2 tsp vanilla extract",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a couple teaspoons ... of vanilla",
+      "amount_note": "He says 'a couple teaspoons' and eyeballs it; the card says 2 tsp.",
+      "t": 160.87
+    },
+    {
+      "group": "Rolling",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour for dusting the mat and rolling pin",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "dust that surface really well",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 297.43
+    }
+  ],
+  "steps": [
+    {
+      "t": 25,
+      "text": "Sift the flour, salt and cornstarch into a bowl, whisk and set aside."
+    },
+    {
+      "t": 65,
+      "text": "In a stand mixer with the paddle, briefly cream the butter, then add the sugar and beat until pale and fluffy, scraping the bowl."
+    },
+    {
+      "t": 127,
+      "text": "Beat in the eggs one at a time, scraping the bowl, then mix in the vanilla."
+    },
+    {
+      "t": 175,
+      "text": "Add the flour mixture all at once and mix on low until a smooth, non-sticky dough forms, scraping the bowl once more."
+    },
+    {
+      "t": 266,
+      "text": "Roll the dough out between two sheets of plastic wrap, keep it fully covered, and chill it flat for about 20 minutes."
+    },
+    {
+      "t": 297,
+      "text": "On a well-floured mat with a floured rolling pin, roll the dough out and cut shapes. Re-roll the scraps for more cookies and move the cutouts to a baking sheet."
+    },
+    {
+      "t": 404,
+      "text": "Bake at 375°F for about 12 minutes, until the edges are just about to brown."
+    }
+  ]
+}

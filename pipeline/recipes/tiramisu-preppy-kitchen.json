@@ -1,0 +1,185 @@
+{
+  "slug": "tiramisu-preppy-kitchen",
+  "market": "US",
+  "title": "Classic Rum Tiramisu",
+  "summary": "A no-bake tiramisu of ladyfingers dipped in rum-spiked strong coffee, layered with a mascarpone cream built on a warm egg-yolk zabaglione and whipped cream, then dusted with cocoa and chilled overnight.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/87V4nizNJiE.json"
+  },
+  "cuisine": "Italian",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Tiramisu' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/easy-tiramisu/ (12 servings; 9x13-inch dish; prep 30 min, cook 10 min, chill 8 hours). The card matches the video: 1½ cups (360 ml) strong espresso or coffee, ¾ cup dark rum split between the coffee and the mascarpone (the video: 1/2 cup + 1/4 cup), 16 oz mascarpone, 6 egg yolks, ⅔ cup sugar, 2 cups heavy cream, 2 tsp vanilla. Two amounts the video never gives come from the card: 40 ladyfingers and ⅓ cup (33 g) unsweetened cocoa powder for the generous dusting he does (house rule 17). Chilling (not in the times): overnight in the video; the card says at least 6 hours, ideally overnight (8 hours). Rum: he says it can be left out (with the coffee swapped for decaf) when making it for kids, but he adds it and the card lists it as a regular ingredient, so it is counted as part of the recipe (judgment call; if it should be treated as optional alcohol under house rule 11, exclude both rum lines). Dark rum uses the catalogue's 80-proof rum row (same alcohol and calories). Coffee: made in a moka pot ('kind of like a hybrid between coffee and espresso'), entered as brewed espresso. Dipping liquid: the ladyfingers get only about 2 seconds a side, so some of the rum-coffee may be left; it is counted in full, as in the other tiramisu files, because 40 ladyfingers take up much of 2 cups and the leftover cannot be measured. Ladyfingers are entered as a count (USDA: 1 ladyfinger = 11 g); the count comes from the card, so packages with lighter savoiardi would weigh less. The six egg whites are reserved for another use and not counted.",
+  "ingredients": [
+    {
+      "group": "Dipping liquid",
+      "ingredient": "rum",
+      "text": "1/2 cup dark rum",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one half of a cup of dark rum",
+      "amount_note": "Counted in full; see notes on the rum and on dipping-liquid leftovers.",
+      "t": 40.65
+    },
+    {
+      "group": "Dipping liquid",
+      "ingredient": "espresso",
+      "text": "1 1/2 cups strong coffee or espresso (moka pot), cooled",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one and a half cups of my dark coffee",
+      "amount_note": "Counted in full although some may be left after dipping; brewed coffee is nearly calorie-free.",
+      "t": 56.69
+    },
+    {
+      "group": "Mascarpone cream",
+      "ingredient": "mascarpone",
+      "text": "16 oz mascarpone, room temperature",
+      "quantity": 16,
+      "unit": "oz",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "16 ounces ... of room temperature mascarpone cheese",
+      "t": 67.07
+    },
+    {
+      "group": "Mascarpone cream",
+      "ingredient": "rum",
+      "text": "1/4 cup dark rum",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a quarter cup of dark rum",
+      "t": 87.53
+    },
+    {
+      "group": "Mascarpone cream",
+      "ingredient": "egg-yolk",
+      "text": "6 egg yolks",
+      "quantity": 6,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "separate six egg whites from the yolks",
+      "t": 98.3
+    },
+    {
+      "group": "Mascarpone cream",
+      "ingredient": "sugar",
+      "text": "2/3 cup granulated sugar",
+      "quantity": "2/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two thirds of a cup of sugar",
+      "t": 107.73
+    },
+    {
+      "group": "Mascarpone cream",
+      "ingredient": "heavy-cream",
+      "text": "2 cups cold heavy cream",
+      "quantity": 2,
+      "unit": "cup",
+      "qualifier": "fluid",
+      "preparation": "cold",
+      "basis": "stated",
+      "evidence": "two cups of cold, heavy cream",
+      "t": 178.24
+    },
+    {
+      "group": "Mascarpone cream",
+      "ingredient": "vanilla-extract",
+      "text": "2 tsp vanilla extract",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons up a nice vanilla",
+      "t": 185.74
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "ladyfingers",
+      "text": "40 ladyfingers",
+      "quantity": 40,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "dipping your ladyfingers",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/easy-tiramisu/",
+      "amount_note": "No count in the video (two layers in the dish). Card: 40 ladyfingers.",
+      "t": 278.79
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "cocoa-powder",
+      "text": "1/3 cup (33 g) unsweetened cocoa powder, for a generous dusting",
+      "quantity": 33,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "generously dust the top with cocoa powder",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/easy-tiramisu/",
+      "amount_note": "No amount in the video ('generously dust'). Card: ⅓ cup (33 g) unsweetened cocoa powder.",
+      "t": 333.15
+    }
+  ],
+  "steps": [
+    {
+      "t": 19,
+      "text": "Brew a big batch of espresso or very strong coffee, and bring a pot of water to a simmer for a double boiler."
+    },
+    {
+      "t": 36,
+      "text": "For the dipping liquid, stir the coffee into 1/2 cup dark rum and set aside to cool to about room temperature."
+    },
+    {
+      "t": 67,
+      "text": "In a large bowl, whisk the room-temperature mascarpone with 1/4 cup rum by hand until smooth."
+    },
+    {
+      "t": 98,
+      "text": "Separate the eggs, keeping the whites for another recipe. Whisk the yolks with the sugar over the simmering water until thick and pale and the sugar has dissolved."
+    },
+    {
+      "t": 140,
+      "text": "Stir the yolk mixture into the mascarpone until combined, then chill it while you whip the cream."
+    },
+    {
+      "t": 176,
+      "text": "Whip the cold cream with the vanilla to fairly stiff peaks (finish by hand so it doesn't turn to butter), then fold it into the mascarpone custard."
+    },
+    {
+      "t": 260,
+      "text": "Dip each ladyfinger very briefly, about 2 seconds a side, and lay them in a row in the dish to make the first layer."
+    },
+    {
+      "t": 300,
+      "text": "Spread half the cream over the ladyfingers and level it. Add a second layer of dipped ladyfingers and cover completely with the rest of the cream."
+    },
+    {
+      "t": 330,
+      "text": "Dust the top generously with cocoa and wipe the edges of the dish with a damp paper towel."
+    },
+    {
+      "t": 355,
+      "text": "Refrigerate overnight to set, then cut with a sharp knife."
+    }
+  ]
+}

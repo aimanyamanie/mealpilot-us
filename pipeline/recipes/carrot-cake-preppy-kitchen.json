@@ -1,0 +1,406 @@
+{
+  "slug": "carrot-cake-preppy-kitchen",
+  "market": "US",
+  "title": "Spiced Carrot Cake with Cream Cheese Frosting",
+  "summary": "A three-layer carrot cake with pecans, cardamom and allspice, kept moist with sour cream and applesauce, covered in cream cheese frosting and topped with piped buttercream carrots.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/zoyhs-EiJxE.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 16,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": 40,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Amazing Carrot Cake Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: none found on preppykitchen.com for this version. https://preppykitchen.com/carrot-cake/ now redirects to Carrot Cake Cookies, and the site's layer cake, https://preppykitchen.com/carrot-and-walnut-cake/ ('Carrot Cake Recipe', page title 'Easy Carrot Cake Recipe'; 'Servings: 16 slices'; prep 20, cook 30-35 minutes; two 9-inch pans), is a different recipe (more oil, brown sugar, 4 eggs, no sour cream, applesauce, cardamom or allspice). No amount is taken from it. Every amount in the cake and frosting is stated in the video. Servings: 16, estimated: the video's cake (about 1,920 g of batter in three 8-inch layers) is close in size to the site's two-layer 9-inch cake (about 1,700 g of batter), which serves 16 slices. Times: cook 40 minutes at 350°F as he says; prep is not stated and left empty. Cooling the layers (the site says 1 hour 30 minutes) is not in the times. Guesses: flour for tossing the pecans ('some flour') estimated at 1 Tbsp and counted; frosting vanilla 'a splash or a teaspoon or two', 1 1/2 tsp used; 'a drop' of vanilla in the carrot paste, 1/8 tsp. Applesauce assumed unsweetened. Carrot weight is as grated, peeled or not unstated. Frosting: the full cream cheese frosting is counted (he covers the whole cake). Buttercream carrots: the whole paste (1/2 cup butter + about 2 cups powdered sugar) is counted per house rule 27, since he does not say any is left over, although only a dozen or so carrots are piped, so this probably overstates. Excluded: butter and flour for the pans; the pecan skirt around the bottom (no amount); food coloring. He says plain full-fat yogurt can replace the sour cream.",
+  "ingredients": [
+    {
+      "group": "Batter",
+      "ingredient": "flour-all-purpose",
+      "text": "300 g (2 1/2 cups) all-purpose flour",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 grams or two and half cups ... of all purpose flour",
+      "t": 106.57
+    },
+    {
+      "group": "Batter",
+      "ingredient": "baking-soda",
+      "text": "2 tsp baking soda",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of baking soda",
+      "t": 112.69
+    },
+    {
+      "group": "Batter",
+      "ingredient": "baking-powder",
+      "text": "2 tsp baking powder",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of baking powder",
+      "t": 115.33
+    },
+    {
+      "group": "Batter",
+      "ingredient": "salt",
+      "text": "1 1/2 tsp salt",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one and a half teaspoons of salt",
+      "t": 117.68
+    },
+    {
+      "group": "Batter",
+      "ingredient": "cinnamon",
+      "text": "A generous 1/2 tsp ground cinnamon",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a generous half teaspoon of cinnamon",
+      "t": 119.71
+    },
+    {
+      "group": "Batter",
+      "ingredient": "ginger-ground",
+      "text": "1/4 tsp ground ginger",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a quarter teaspoon of ginger",
+      "t": 121.79
+    },
+    {
+      "group": "Batter",
+      "ingredient": "cardamom",
+      "text": "1/2 tsp ground cardamom",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of cardamom",
+      "t": 123.51
+    },
+    {
+      "group": "Batter",
+      "ingredient": "allspice",
+      "text": "1/2 tsp ground allspice",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of all-spice",
+      "t": 126.31
+    },
+    {
+      "group": "Batter",
+      "ingredient": "sour-cream",
+      "text": "3/4 cup sour cream (or plain full-fat yogurt)",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "three quarters of a cup ... of sour cream",
+      "t": 144.18
+    },
+    {
+      "group": "Batter",
+      "ingredient": "canola-oil",
+      "text": "3/4 cup (180 ml) vegetable oil",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "three quarters of a ... cup or 180ml of vegetable oil",
+      "t": 152.7
+    },
+    {
+      "group": "Batter",
+      "ingredient": "applesauce-unsweetened",
+      "text": "1/2 cup applesauce",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half a cup of apple sauce",
+      "amount_note": "He says 'apple sauce' without saying sweetened or not; unsweetened is assumed.",
+      "t": 157.51
+    },
+    {
+      "group": "Batter",
+      "ingredient": "sugar",
+      "text": "1 2/3 cups granulated sugar",
+      "quantity": "1 2/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one and two thirds cups of sugar",
+      "t": 169.065
+    },
+    {
+      "group": "Batter",
+      "ingredient": "vanilla-extract",
+      "text": "About 2 tsp vanilla extract",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "about two teaspoons of vanilla",
+      "t": 176.99
+    },
+    {
+      "group": "Batter",
+      "ingredient": "egg",
+      "text": "3 large eggs, room temperature",
+      "quantity": 3,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "three whole eggs, room temperature please",
+      "amount_note": "He says 'three whole eggs' (no size); entered as large (house convention).",
+      "t": 179.7
+    },
+    {
+      "group": "Batter",
+      "ingredient": "pecans",
+      "text": "1 cup (121 g) toasted chopped pecans",
+      "quantity": 121,
+      "unit": "g",
+      "preparation": "toasted and chopped",
+      "basis": "stated",
+      "evidence": "one cup of toasted ... chopped pecans",
+      "t": 199.97
+    },
+    {
+      "group": "Batter",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour for tossing the pecans",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "tossing them with some flour",
+      "amount_source": "our_estimate",
+      "amount_note": "'Some flour', no amount; about 1 Tbsp estimated. It stays on the nuts in the batter, so it is counted.",
+      "t": 204.76
+    },
+    {
+      "group": "Batter",
+      "ingredient": "carrot",
+      "text": "1 lb carrots, finely grated",
+      "quantity": 1,
+      "unit": "lb",
+      "preparation": "finely grated",
+      "basis": "stated",
+      "evidence": "we want one pound",
+      "amount_note": "'Exactly one pound' weighed as he grates; not said whether peeled. Entered as raw carrot by weight.",
+      "t": 76.79
+    },
+    {
+      "group": "Pans",
+      "ingredient": "butter-unsalted",
+      "text": "Butter for greasing three 8-inch pans",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "i already buttered my ... three eight-inch pans",
+      "in_nutrition": false,
+      "excluded_reason": "greasing the pans; amount not stated",
+      "t": 26.21
+    },
+    {
+      "group": "Pans",
+      "ingredient": "flour-all-purpose",
+      "text": "1 Tbsp flour for dusting the pan sides",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "take a tablespoon of flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 54.92
+    },
+    {
+      "group": "Cream cheese frosting",
+      "ingredient": "butter-unsalted",
+      "text": "3 sticks (1 1/2 cups, 339 g) unsalted butter, room temperature",
+      "quantity": 339,
+      "unit": "g",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "three sticks of room temperature butter ... that is 113 grams times three",
+      "t": 333.29
+    },
+    {
+      "group": "Cream cheese frosting",
+      "ingredient": "cream-cheese",
+      "text": "16 oz (two 8-oz blocks) cream cheese, room temperature",
+      "quantity": 16,
+      "unit": "oz",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "16 ounces, ... that's two blocks of room ... temperature cream cheese",
+      "t": 340.53
+    },
+    {
+      "group": "Cream cheese frosting",
+      "ingredient": "powdered-sugar",
+      "text": "About 1 3/4 lb confectioners' sugar",
+      "quantity": "1 3/4",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "about one and three quarter pounds ... of confectioners sugar",
+      "amount_note": "He says you can use less for a softer frosting; the full amount is counted.",
+      "t": 407.67
+    },
+    {
+      "group": "Cream cheese frosting",
+      "ingredient": "vanilla-extract",
+      "text": "A splash, or 1-2 tsp, vanilla extract",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "add a splash or a teaspoon or two of vanilla",
+      "amount_source": "our_estimate",
+      "amount_note": "'A splash or a teaspoon or two': range 1-2 tsp; the midpoint, 1 1/2 tsp, is used.",
+      "t": 468.29
+    },
+    {
+      "group": "Buttercream carrots",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 cup (113 g) unsalted butter",
+      "quantity": 113,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one half of a cup, ... or 113 grams of butter",
+      "t": 494.36
+    },
+    {
+      "group": "Buttercream carrots",
+      "ingredient": "powdered-sugar",
+      "text": "About 2 cups powdered sugar, plus more if needed",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "i'm using about two cups of sugar now",
+      "amount_note": "'About two cups of sugar now', a little more if needed, mixed by hand into a stiff piping paste. Counted in full (house rule 27: he does not say any is left over), though only about a dozen small carrots are piped, so this likely overstates.",
+      "t": 532.74
+    },
+    {
+      "group": "Buttercream carrots",
+      "ingredient": "vanilla-extract",
+      "text": "A drop of vanilla extract",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "add a drop of vanilla",
+      "amount_source": "our_estimate",
+      "amount_note": "'A drop'; about 1/8 tsp estimated.",
+      "t": 552.445
+    },
+    {
+      "group": "Buttercream carrots",
+      "ingredient": "food-coloring-orange",
+      "text": "A couple of drops orange food coloring, for most of the paste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a couple drops of orange",
+      "in_nutrition": false,
+      "excluded_reason": "food coloring; amount negligible",
+      "t": 594.43
+    },
+    {
+      "group": "Buttercream carrots",
+      "ingredient": "food-coloring-green",
+      "text": "Green food coloring, for the smaller portion",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "nice and green",
+      "in_nutrition": false,
+      "excluded_reason": "food coloring; amount not stated",
+      "t": 636.08
+    },
+    {
+      "group": "Decoration",
+      "ingredient": "pecans",
+      "text": "Toasted chopped pecans, pressed around the bottom of the cake",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a skirt of ... toasted, chopped pecans",
+      "in_nutrition": false,
+      "excluded_reason": "decoration; amount not stated",
+      "t": 712.17
+    }
+  ],
+  "steps": [
+    {
+      "t": 24,
+      "text": "Butter three 8-inch cake pans, line the bottoms with parchment rounds and dust the buttered sides with a tablespoon of flour."
+    },
+    {
+      "t": 72,
+      "text": "Finely grate 1 lb of carrots by hand or in a food processor."
+    },
+    {
+      "t": 103,
+      "text": "Sift the flour, baking soda, baking powder, salt, cinnamon, ginger, cardamom and allspice into a large bowl and whisk to distribute."
+    },
+    {
+      "t": 144,
+      "text": "In another bowl whisk the sour cream, oil, applesauce, sugar, vanilla and eggs until smooth."
+    },
+    {
+      "t": 199,
+      "text": "Toss the toasted chopped pecans with a little flour so they don't sink."
+    },
+    {
+      "t": 221,
+      "text": "Pour the wet ingredients into the dry and mix until almost combined, then fold in the pecans and grated carrot until no flour remains, scraping the bottom."
+    },
+    {
+      "t": 274,
+      "text": "Divide the batter evenly among the pans (about 640 g each), wrap with cake strips if you have them, and bake at 350°F for about 40 minutes. Cool completely."
+    },
+    {
+      "t": 329,
+      "text": "For the frosting, beat the butter and cream cheese with the paddle until smooth, keeping them on the cool side of room temperature."
+    },
+    {
+      "t": 404,
+      "text": "Beat in the confectioners' sugar (less makes a softer frosting), then the vanilla. Put it in a piping bag."
+    },
+    {
+      "t": 494,
+      "text": "For the carrots, mash the butter by hand with about 2 cups powdered sugar and a drop of vanilla into a stiff, pipeable paste."
+    },
+    {
+      "t": 586,
+      "text": "Split the paste: tint the smaller part green and the larger part orange."
+    },
+    {
+      "t": 643,
+      "text": "Stack the layers with frosting between them, cover the cake and smooth the top and sides, ideally on a turntable."
+    },
+    {
+      "t": 712,
+      "text": "Press toasted chopped pecans around the bottom edge."
+    },
+    {
+      "t": 739,
+      "text": "Pipe orange carrots of different sizes on top with a 1A round tip, then add green tops with a grass tip (233), squeezing to form a base before lifting."
+    }
+  ]
+}

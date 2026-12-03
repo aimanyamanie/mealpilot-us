@@ -1,0 +1,341 @@
+{
+  "slug": "lemon-meringue-pie-preppy-kitchen",
+  "market": "US",
+  "title": "Lemon Meringue Pie with Italian Meringue",
+  "summary": "A blind-baked butter pie crust filled with a tangy cornstarch-thickened lemon filling enriched with yolks and butter, chilled, then piled with a cooked-syrup Italian meringue and torched.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/lh54oX52ld0.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 60,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The BEST Lemon Meringue Pie' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/lemon-meringue-pie/ ('Lemon Meringue Pie (That Won't Weep)'; 'Servings: 8'; prep 25 minutes, cook 1 hour, chill 4 hours 20 minutes, total 5 hours 45 minutes; one 9-inch pie crust). Servings and times are the card's. The card is a later version of the recipe (5 yolks, 250 g sugar, 48 g cornstarch, a French meringue of 4 whites and 100 g sugar); the video's own amounts are used throughout, since he states nearly all of them. Not in the times: chilling the dough, and chilling the filled pie at least 3-4 hours or overnight before topping (he recommends making the filled pie the night before). Crust: he runs through his pie crust (300 g flour, 1/2 tsp salt, 1/4 cup sugar, 226 g butter, 1/4 cup ice water with 1 tbsp vodka). Those are double-crust amounts: his pie crust page (https://preppykitchen.com/classic-pastry-crust/) makes '2 (9-inch) pie crusts' from a similar batch, and the meringue pie card calls for one 9-inch crust, so 50% of every crust line is counted (our estimate, judgment call; he uses a deep-dish tin in the video, which may take somewhat more). The vodka in the crust is part of the recipe and is counted (rule 18) at the same 50%. Lemon zest: the video says two lemons; the card's '2 tablespoons lemon zest' is used as the amount (estimated, since the card's version differs); it stays in the filling. Cornstarch: he says 'four tablespoons or 1/4 cup', 'that's 50 grams' while weighing it on a zeroed scale; the 50 g is entered (4 tbsp of cornstarch would usually weigh about 32 g; the card has 6 tbsp, 48 g). Salt in the filling is 'a generous 1/4 teaspoon' of kosher salt, entered as 1/4 tsp. Egg yolks: 4, size not stated, entered as large. Meringue: 200 g sugar boiled to 240°F with 1/3 cup water, plus 1/3 cup sugar beaten into 160 g egg whites (about four extra-large); the whole meringue is counted as it all goes on the pie. Not counted: the egg wash on the blind-baked crust (no amount), the splash of vanilla in the meringue (no amount), extra flour for rolling (dusting flour), and the alternative toppings he mentions (whipped cream, powdered sugar, strawberries).",
+  "ingredients": [
+    {
+      "group": "Pie crust (50% of a two-crust batch counted)",
+      "ingredient": "flour-all-purpose",
+      "text": "2 1/2 cups (300 g) all-purpose flour",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "Add 2 1/2 cups or 300 grams of all purpose flour",
+      "amount_source": "our_estimate",
+      "amount_note": "300 g stated for the crust batch; it makes two 9-inch crusts (his pie crust page) and the pie uses one, so 50% counted: 150 g.",
+      "t": 311.05
+    },
+    {
+      "group": "Pie crust (50% of a two-crust batch counted)",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "1/2 a teaspoon of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 tsp stated for the crust batch; 50% counted (one crust of two): 1/4 tsp.",
+      "t": 313.967
+    },
+    {
+      "group": "Pie crust (50% of a two-crust batch counted)",
+      "ingredient": "sugar",
+      "text": "1/4 cup granulated sugar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "1/4 cup of sugar and give it a nice whiz",
+      "amount_source": "our_estimate",
+      "amount_note": "1/4 cup stated for the crust batch; 50% counted (one crust of two): 2 tbsp.",
+      "t": 317.607
+    },
+    {
+      "group": "Pie crust (50% of a two-crust batch counted)",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup (226 g) cold unsalted butter, cubed",
+      "quantity": 113,
+      "unit": "g",
+      "preparation": "cold, cubed",
+      "basis": "estimated",
+      "evidence": "one full cup or 226 grams of cold cubed butter",
+      "amount_source": "our_estimate",
+      "amount_note": "226 g stated for the crust batch; 50% counted (one crust of two): 113 g. Unsalted per his pie crust page.",
+      "t": 322.33
+    },
+    {
+      "group": "Pie crust (50% of a two-crust batch counted)",
+      "ingredient": "water",
+      "text": "1/4 cup ice water",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "Drizzle in a 1/4 cup of ice water",
+      "amount_source": "our_estimate",
+      "amount_note": "1/4 cup stated for the crust batch; 50% counted (one crust of two): 2 tbsp.",
+      "t": 335.24
+    },
+    {
+      "group": "Pie crust (50% of a two-crust batch counted)",
+      "ingredient": "vodka",
+      "text": "1 tbsp vodka, mixed into the ice water",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "Add a tablespoon of vodka to that ice water",
+      "amount_source": "our_estimate",
+      "amount_note": "1 tbsp stated for the crust batch; 50% counted (one crust of two): 1/2 tbsp. Baked into the crust; counted as part of the recipe (rule 18).",
+      "t": 341.156
+    },
+    {
+      "group": "Pie crust (50% of a two-crust batch counted)",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour for rolling out",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "once it's chilled, you're gonna roll it out",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 352.38
+    },
+    {
+      "group": "Pie crust (50% of a two-crust batch counted)",
+      "ingredient": "egg",
+      "text": "Egg wash for the blind-baked crust",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "Give it an egg wash",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 376.47
+    },
+    {
+      "group": "Lemon filling",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 2 lemons (about 2 tbsp)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "I'm zesting two lemons",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/lemon-meringue-pie/",
+      "amount_note": "Video: zest of two lemons, no measure. Card (a later version of the filling): '2 tablespoons lemon zest'; used as the amount.",
+      "t": 13.53
+    },
+    {
+      "group": "Lemon filling",
+      "ingredient": "lemon-juice",
+      "text": "3/4 cup fresh lemon juice (about 5 small lemons)",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3/4 of a cup ... of fresh lemon juice",
+      "t": 45.15
+    },
+    {
+      "group": "Lemon filling",
+      "ingredient": "sugar",
+      "text": "1 1/3 cups (266 g) granulated sugar",
+      "quantity": 266,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 1/3 cups of sugar, that's 266 grams",
+      "amount_note": "Card (later version): 250 g. The transcript wins.",
+      "t": 78.13
+    },
+    {
+      "group": "Lemon filling",
+      "ingredient": "water",
+      "text": "1 1/4 cups water",
+      "quantity": "1 1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1 1/4 cups of water",
+      "t": 92.064
+    },
+    {
+      "group": "Lemon filling",
+      "ingredient": "kosher-salt",
+      "text": "A generous 1/4 tsp kosher salt",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "A generous 1/4 teaspoon of kosher salt",
+      "t": 94.46
+    },
+    {
+      "group": "Lemon filling",
+      "ingredient": "cornstarch",
+      "text": "1/4 cup (4 tbsp, weighed as 50 g) cornstarch",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "four tablespoons or 1/4 cup of corn starch, that's 50 grams",
+      "amount_note": "He weighs it on a zeroed scale and says 50 g; 4 tbsp of cornstarch would usually be about 32 g. Card (later version): 6 tbsp (48 g). The 50 g is entered.",
+      "t": 105.873
+    },
+    {
+      "group": "Lemon filling",
+      "ingredient": "egg-yolk",
+      "text": "4 egg yolks",
+      "quantity": 4,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "So I have four egg yolks",
+      "amount_note": "Size not stated; entered as large.",
+      "t": 171.73
+    },
+    {
+      "group": "Lemon filling",
+      "ingredient": "butter-unsalted",
+      "text": "4 tbsp unsalted butter",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add in four tablespoons ... of unsalted butter",
+      "t": 270.09
+    },
+    {
+      "group": "Italian meringue",
+      "ingredient": "sugar",
+      "text": "1 cup (200 g) granulated sugar, for the syrup",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one cup or 200 grams of sugar",
+      "t": 487.92
+    },
+    {
+      "group": "Italian meringue",
+      "ingredient": "water",
+      "text": "1/3 cup water, for the syrup",
+      "quantity": "1/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/3 of a cup of water",
+      "t": 491.191
+    },
+    {
+      "group": "Italian meringue",
+      "ingredient": "egg-white",
+      "text": "160 g egg whites (about 4 extra-large)",
+      "quantity": 160,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "160 grams or like four",
+      "t": 494.75
+    },
+    {
+      "group": "Italian meringue",
+      "ingredient": "salt",
+      "text": "Pinch of salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "Pinch of salt",
+      "t": 507.38
+    },
+    {
+      "group": "Italian meringue",
+      "ingredient": "cream-of-tartar",
+      "text": "1/4 tsp cream of tartar",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/4 teaspoon of cream of tartar",
+      "t": 508.56
+    },
+    {
+      "group": "Italian meringue",
+      "ingredient": "sugar",
+      "text": "1/3 cup granulated sugar, beaten into the whites",
+      "quantity": "1/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "add in 1/3 of a cup of sugar",
+      "t": 540.45
+    },
+    {
+      "group": "Italian meringue",
+      "ingredient": "vanilla-extract",
+      "text": "A splash of vanilla extract",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a splash of vanilla",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 583.97
+    }
+  ],
+  "steps": [
+    {
+      "t": 311,
+      "text": "For the crust, pulse the flour, salt and sugar in a food processor, then pulse in the cold cubed butter until the pieces are lentil-sized. Drizzle in the ice water mixed with vodka while pulsing, press into a disc, wrap and chill."
+    },
+    {
+      "t": 352,
+      "text": "Roll out the dough, fit it into the pie tin and finish the edge. Line with parchment and foil, fill with pie weights or beans and bake at 425°F for about 15 minutes."
+    },
+    {
+      "t": 371,
+      "text": "Remove the weights and liner, brush with egg wash, shield the edge and bake 15 minutes more at 425°F, then lower to 375°F and bake until golden brown."
+    },
+    {
+      "t": 14,
+      "text": "For the filling, zest two lemons and juice them to get 3/4 cup of juice."
+    },
+    {
+      "t": 76,
+      "text": "In a heavy saucepan, whisk the sugar, lemon juice and zest, water, salt and cornstarch until no lumps remain."
+    },
+    {
+      "t": 135,
+      "text": "Separate the eggs, keeping the whites for the meringue, and whisk the yolks."
+    },
+    {
+      "t": 194,
+      "text": "Cook the lemon mixture over medium-high heat, stirring constantly, until it suddenly thickens and turns glossy. Take it off the heat."
+    },
+    {
+      "t": 225,
+      "text": "Whisk about a third of the hot mixture into the yolks to temper them, then whisk the yolks back into the pot and cook over medium heat for 2 minutes, whisking."
+    },
+    {
+      "t": 270,
+      "text": "Stir in the butter until silky. Cool for a minute, pour into the baked crust and smooth the top."
+    },
+    {
+      "t": 416,
+      "text": "Cover and chill at least 3-4 hours, ideally overnight, before adding the meringue."
+    },
+    {
+      "t": 486,
+      "text": "For the Italian meringue, combine the 1 cup sugar and water in a small pot and heat over medium-high toward 240°F. Meanwhile start beating the egg whites with the salt and cream of tartar, low then high."
+    },
+    {
+      "t": 539,
+      "text": "When the whites are foamy, slowly add the 1/3 cup sugar. When they reach soft peaks and the syrup reaches 240°F, pour the hot syrup in carefully with the mixer running, add a splash of vanilla and beat until thick, glossy and close to room temperature."
+    },
+    {
+      "t": 604,
+      "text": "Pile the meringue on the chilled pie, swirl it into peaks and toast it with a kitchen torch."
+    }
+  ]
+}

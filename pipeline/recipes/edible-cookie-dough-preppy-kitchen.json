@@ -1,0 +1,137 @@
+{
+  "slug": "edible-cookie-dough-preppy-kitchen",
+  "market": "US",
+  "title": "Eggless Edible Chocolate Chip Cookie Dough",
+  "summary": "Spoonable, egg-free chocolate chip cookie dough made with oven-toasted flour, half-melted butter, brown sugar and a splash of milk, loaded with bittersweet chips.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/y0y7VeF9JI4.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 14,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Edible Cookie Dough Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/edible-cookie-dough/ (14 servings; prep 15 min, total 15 min; flour heat-treated in the microwave to 165°F, or in the oven at 350°F for 12 minutes). The card is a revised version: 2¼ cups (270 g) flour, 1 cup (227 g) butter, 1¼ cups packed light brown sugar plus ¼ cup granulated sugar, 2 tsp vanilla, 1 tsp salt, 2 Tbsp milk, one 10 oz (284 g) bag of mini semisweet chips (about 2 cups). The video's amounts are used: 240 g flour (he says '240 grams or two and 1/4 cups'), 230 g butter, 1 1/2 cups golden brown sugar and no white sugar, about 1 Tbsp vanilla (he says 2 tsp, pours a little extra and says it is about a tablespoon), a generous 1 tsp salt, 2 Tbsp milk, about 2 cups bittersweet chips. Servings: 14 is our estimate taken from the card, whose batch is about the same size (the video's is a little heavier). Times: 10 min toasting the flour at 350°F (video) and 15 min prep (card); chilling in the fridge is optional and not timed. Brown sugar: 'golden brown sugar' (light brown) entered as packed cups, as on the card; he says regular brown sugar works too. Milk: he says whole milk, cream or anything works; whole milk (first named) is counted. Chocolate chips: he uses bittersweet chips (catalogue row: dark chocolate 60-69%), about two cups; that row has no cup weight, so the card's own weight for 'about 2 cups' of chips (284 g) is used and marked estimated. He mentions milk chocolate chips and toasted walnuts as alternatives (not counted). He bakes one cookie from the dough to test it; this recipe is the raw dough.",
+  "ingredients": [
+    {
+      "group": "Cookie dough",
+      "ingredient": "flour-all-purpose",
+      "text": "240 g (2 1/4 cups) all-purpose flour, toasted to heat-treat",
+      "quantity": 240,
+      "unit": "g",
+      "preparation": "toasted at 350°F for 10 minutes, cooled",
+      "basis": "stated",
+      "evidence": "240 grams or two and 1/4 cups of flour",
+      "amount_note": "Video: 240 g. The card says 2¼ cups (270 g); the transcript wins.",
+      "t": 38.09
+    },
+    {
+      "group": "Cookie dough",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup (230 g) unsalted butter, about half melted",
+      "quantity": 230,
+      "unit": "g",
+      "preparation": "half melted",
+      "basis": "stated",
+      "evidence": "one cup or 230 grams of unsalted butter",
+      "t": 61.633
+    },
+    {
+      "group": "Cookie dough",
+      "ingredient": "brown-sugar",
+      "text": "1 1/2 cups golden (light) brown sugar",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "qualifier": "packed",
+      "basis": "stated",
+      "evidence": "One and 1/2 cups of golden brown sugar",
+      "amount_note": "He does not say packed; entered as packed cups as on the card ('light brown sugar, packed').",
+      "t": 89.27
+    },
+    {
+      "group": "Cookie dough",
+      "ingredient": "vanilla-extract",
+      "text": "About 1 Tbsp vanilla extract",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of a nice vanilla ... It's about a tablespoon",
+      "amount_note": "He measures 2 tsp, pours a little extra and says it is about a tablespoon; the amount he adds is counted (card: 2 tsp).",
+      "t": 94.17
+    },
+    {
+      "group": "Cookie dough",
+      "ingredient": "milk-whole",
+      "text": "2 Tbsp milk (whole milk or cream)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two tablespoons of milk",
+      "t": 104.16
+    },
+    {
+      "group": "Cookie dough",
+      "ingredient": "salt",
+      "text": "1 generous tsp salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a generous teaspoon of salt",
+      "t": 139.72
+    },
+    {
+      "group": "Cookie dough",
+      "ingredient": "chocolate-dark-60",
+      "text": "About 2 cups bittersweet chocolate chips",
+      "quantity": 284,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about two cups ... these are bittersweet chocolate chips",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/edible-cookie-dough/",
+      "amount_note": "Video: 'about two cups' of bittersweet chips. The card's line '1 (10 oz / 284 g) bag ... about 2 cups' gives the weight used here (the card's chips are mini semisweet); estimated because it is a conversion.",
+      "t": 216.03
+    }
+  ],
+  "steps": [
+    {
+      "t": 24,
+      "text": "Spread the flour on a baking sheet and toast it at 350°F for about 10 minutes to kill any bacteria. Let it cool, and sift out any lumps."
+    },
+    {
+      "t": 62,
+      "text": "Warm the soft butter in the microwave (about 30 seconds at 40% power) until roughly half melted."
+    },
+    {
+      "t": 81,
+      "text": "In a stand mixer, beat the butter with the brown sugar, vanilla and milk until smooth and glossy."
+    },
+    {
+      "t": 140,
+      "text": "Mix in the salt, then the cooled flour, scraping the bowl, until combined."
+    },
+    {
+      "t": 213,
+      "text": "Mix in the chocolate chips."
+    },
+    {
+      "t": 254,
+      "text": "Eat by the spoonful, or move it to a bowl and chill it in the fridge."
+    }
+  ]
+}

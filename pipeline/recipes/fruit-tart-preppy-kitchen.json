@@ -1,0 +1,352 @@
+{
+  "slug": "fruit-tart-preppy-kitchen",
+  "market": "US",
+  "title": "Fresh Fruit Tarts with Pastry Cream",
+  "summary": "Crisp sweet-pastry tart shells baked in perforated rings, filled with vanilla bean pastry cream, topped with mixed fresh fruit and brushed with an apricot-brandy glaze.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/tsAFoUyTsrk.json"
+  },
+  "cuisine": "French",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 40,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The BEST Fruit Tart Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/fruit-tart/ ('Fruit Tart'; 'Servings: 8'; prep 15 minutes, cook 40 minutes, total 55 minutes; shells baked at 320°F for about 12-15 minutes). Servings and times are the card's; the card does not say how many tarts the dough makes (one large tart or several small ones). In the video he makes round, square and small rectangular tarts from the batch. Not in the times: chilling the pastry cream (1-2 hours or overnight), chilling the rolled dough (30-60 minutes) and freezing the formed shells before baking. The whole dough and pastry-cream batches are counted (rule 15), although trimmed dough scraps may not all be used. The video states every pastry cream and shell amount. Video vs card: 1 vanilla bean (card 1/2), about 1/4 tsp salt in the dough (card 1/2 tsp), a pinch of salt in the pastry cream (not on the card); the transcript wins. The card adds 1 tbsp cold butter to the pastry cream, which he does not add in the video, so it is left out. Glaze: 1/2 cup apricot preserves, 1 tbsp water and 1 tbsp brandy are warmed, strained and brushed on the fruit; nobody says how much is used, so 50% is counted (house rule 10, glaze made in a bigger batch); the brandy is not cooked off and counts as part of the recipe (rule 18). Fruit: the card says '3 cups assorted fruit'; he uses preserved (canned) peaches, strawberries, kiwi, blackberries and raspberries. The split is ours: 3/5 cup of each of the five fruits, converted to grams with approximate USDA cup weights (sliced strawberries 166 g, sliced kiwi 180 g, raspberries 123 g, blackberries 144 g, drained canned peach slices about 155 g). The preserved peaches are a new slug (peach-canned, syrup-packed, drained). Not counted: the light flour for rolling the dough (dusting flour) and the optional mint sprig garnish (no amount).",
+  "ingredients": [
+    {
+      "group": "Pastry cream",
+      "ingredient": "vanilla-bean",
+      "text": "1 vanilla bean, split and scraped",
+      "quantity": 1,
+      "unit": "whole",
+      "preparation": "split lengthwise, seeds scraped",
+      "basis": "stated",
+      "evidence": "taking a vanilla bean",
+      "amount_note": "Video: 'a vanilla bean'; the card says '1/2 vanilla bean'. The transcript wins (0 kcal either way).",
+      "t": 39.42
+    },
+    {
+      "group": "Pastry cream",
+      "ingredient": "milk-whole",
+      "text": "2 cups whole milk",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two cups of milk ... whole please",
+      "t": 46.96
+    },
+    {
+      "group": "Pastry cream",
+      "ingredient": "egg-yolk",
+      "text": "6 large egg yolks",
+      "quantity": 6,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "take six egg yolks",
+      "t": 63.11
+    },
+    {
+      "group": "Pastry cream",
+      "ingredient": "sugar",
+      "text": "2/3 cup (135 g) sugar",
+      "quantity": "2/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two-thirds of a cup of sugar",
+      "amount_note": "He says you could use a little more; counted as stated. Card: '2/3 cup sugar (135 g)'.",
+      "t": 63.11
+    },
+    {
+      "group": "Pastry cream",
+      "ingredient": "salt",
+      "text": "Pinch of salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "pinch of salt, and give it a nice whisk",
+      "t": 70.54
+    },
+    {
+      "group": "Pastry cream",
+      "ingredient": "cornstarch",
+      "text": "1/4 cup (32 g) cornstarch, sifted",
+      "quantity": "1/4",
+      "unit": "cup",
+      "preparation": "sifted",
+      "basis": "stated",
+      "evidence": "a quarter cup of corn starch",
+      "t": 79.49
+    },
+    {
+      "group": "Tart shell",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup (226 g) unsalted butter, room temperature",
+      "quantity": 226,
+      "unit": "g",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "a cup or 226 grams of unsalted butter",
+      "t": 163.273
+    },
+    {
+      "group": "Tart shell",
+      "ingredient": "powdered-sugar",
+      "text": "1 2/3 cups (160 g) confectioners' sugar",
+      "quantity": 160,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a cup and two-thirds or a 160 grams of confectioner sugar",
+      "t": 167.78
+    },
+    {
+      "group": "Tart shell",
+      "ingredient": "salt",
+      "text": "About 1/4 tsp salt (a healthy pinch)",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a healthy pinch or about a quarter teaspoon ... of salt",
+      "amount_note": "Video: about 1/4 tsp; the card says '1/2 tsp salt (3 g)'. The transcript wins.",
+      "t": 172.6
+    },
+    {
+      "group": "Tart shell",
+      "ingredient": "vanilla-extract",
+      "text": "1 tsp vanilla extract",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a teaspoon of vanilla extract",
+      "t": 175.52
+    },
+    {
+      "group": "Tart shell",
+      "ingredient": "egg-yolk",
+      "text": "6 large egg yolks",
+      "quantity": 6,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "our six egg yolks",
+      "t": 194.73
+    },
+    {
+      "group": "Tart shell",
+      "ingredient": "flour-all-purpose",
+      "text": "1 lb (450 g) all-purpose flour",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a pound of flour, 450 grams",
+      "t": 207.13
+    },
+    {
+      "group": "Tart shell",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour for dusting the parchment",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "very lightly floured parchment paper",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 222.27
+    },
+    {
+      "group": "Glaze",
+      "ingredient": "apricot-jam",
+      "text": "1/2 cup apricot preserves",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "half a cup of apricot preserves",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 cup stated for the glaze batch; 50% counted as brushed onto the fruit (house rule 10, share not stated).",
+      "t": 642.413
+    },
+    {
+      "group": "Glaze",
+      "ingredient": "water",
+      "text": "1 tbsp water",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a tablespoon of water to thin it out",
+      "amount_source": "our_estimate",
+      "amount_note": "1 tbsp stated for the glaze batch; 50% counted (house rule 10).",
+      "t": 645.63
+    },
+    {
+      "group": "Glaze",
+      "ingredient": "brandy",
+      "text": "1 tbsp brandy",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a tablespoon of brandy to make it interesting",
+      "amount_source": "our_estimate",
+      "amount_note": "1 tbsp stated for the glaze batch; 50% counted (house rule 10). Part of the recipe, not optional (rule 18).",
+      "t": 647.89
+    },
+    {
+      "group": "Fruit",
+      "ingredient": "peach-canned",
+      "text": "Preserved (canned) peach slices, drained, about 3/5 cup",
+      "quantity": 93,
+      "unit": "g",
+      "preparation": "sliced, drained",
+      "basis": "estimated",
+      "evidence": "i'm using some preserved peaches",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/fruit-tart/",
+      "amount_note": "Card: '3 cups assorted fruit'. Our split: 3/5 cup each of the five fruits he uses; 0.6 x about 155 g per cup of drained slices = 93 g.",
+      "t": 713.29
+    },
+    {
+      "group": "Fruit",
+      "ingredient": "strawberry",
+      "text": "Strawberries, sliced, about 3/5 cup",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "sliced",
+      "basis": "estimated",
+      "evidence": "strawberries, kiwi slices",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/fruit-tart/",
+      "amount_note": "Card: '3 cups assorted fruit'. Our split: 3/5 cup each of five fruits; 0.6 x 166 g (USDA cup, sliced) = 100 g.",
+      "t": 718.46
+    },
+    {
+      "group": "Fruit",
+      "ingredient": "kiwi",
+      "text": "Kiwi slices, about 3/5 cup",
+      "quantity": 108,
+      "unit": "g",
+      "preparation": "peeled and sliced",
+      "basis": "estimated",
+      "evidence": "kiwi slices",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/fruit-tart/",
+      "amount_note": "Card: '3 cups assorted fruit'. Our split: 3/5 cup each of five fruits; 0.6 x 180 g (USDA cup, sliced) = 108 g.",
+      "t": 718.46
+    },
+    {
+      "group": "Fruit",
+      "ingredient": "blackberry",
+      "text": "Blackberries, about 3/5 cup",
+      "quantity": 86,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "blackberries, raspberries, the works",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/fruit-tart/",
+      "amount_note": "Card: '3 cups assorted fruit'. Our split: 3/5 cup each of five fruits; 0.6 x 144 g (USDA cup) = 86 g.",
+      "t": 721.19
+    },
+    {
+      "group": "Fruit",
+      "ingredient": "raspberry",
+      "text": "Raspberries, about 3/5 cup",
+      "quantity": 74,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "raspberries, the works",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/fruit-tart/",
+      "amount_note": "Card: '3 cups assorted fruit'. Our split: 3/5 cup each of five fruits; 0.6 x 123 g (USDA cup) = 74 g.",
+      "t": 721.19
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "mint-fresh",
+      "text": "Mint sprig (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little sprig of mint",
+      "in_nutrition": false,
+      "excluded_reason": "garnish with no amount; optional",
+      "t": 746.57
+    }
+  ],
+  "steps": [
+    {
+      "t": 22,
+      "text": "Make the pastry cream ahead (the day before is fine): split the vanilla bean, scrape the seeds into a saucepan with the milk and heat over medium until just simmering, then set aside."
+    },
+    {
+      "t": 63,
+      "text": "Whisk the egg yolks, sugar and salt until pale yellow, then sift in the cornstarch and whisk until smooth."
+    },
+    {
+      "t": 88,
+      "text": "Temper the yolks by whisking in about 1/2 cup of the hot milk in a thin stream, then whisk in the rest."
+    },
+    {
+      "t": 112,
+      "text": "Strain the mixture into a clean pot and whisk hard over medium heat until the bubbles subside and it thickens evenly with no lumps."
+    },
+    {
+      "t": 140,
+      "text": "Move the pastry cream to a glass bowl, press plastic wrap onto the surface and chill for 1-2 hours or overnight."
+    },
+    {
+      "t": 162,
+      "text": "For the shells, beat the butter, confectioners' sugar, salt and vanilla to a smooth paste, then beat in the egg yolks, scraping the bowl."
+    },
+    {
+      "t": 205,
+      "text": "Add the flour and mix about 40 seconds, just until shaggy."
+    },
+    {
+      "t": 217,
+      "text": "Divide the dough into about three pieces and roll each to 1/8 inch (3 mm) between sheets of lightly floured parchment. Chill on a baking sheet for 30-60 minutes, wrapped if longer."
+    },
+    {
+      "t": 273,
+      "text": "Lightly flour the chilled dough so it releases cleanly from the paper."
+    },
+    {
+      "t": 356,
+      "text": "Cut bases with perforated tart rings, then cut strips for the walls, press them into the ring's perforations and seal them to the base and at the overlap. Trim the excess flush."
+    },
+    {
+      "t": 425,
+      "text": "Freeze the formed shells until firm."
+    },
+    {
+      "t": 566,
+      "text": "Bake the frozen shells on a perforated silicone mat at 320°F for about 12-15 minutes, pressing in any sagging sides after the first few minutes. Cool."
+    },
+    {
+      "t": 639,
+      "text": "For the glaze, microwave the apricot preserves with the water and brandy until warm, stir and strain out the fruit pieces."
+    },
+    {
+      "t": 673,
+      "text": "Whisk the cold pastry cream until smooth enough to pipe."
+    },
+    {
+      "t": 705,
+      "text": "Pipe a layer of pastry cream into the cooled shells and arrange the sliced fruit and berries on top."
+    },
+    {
+      "t": 732,
+      "text": "Brush the fruit with the warm apricot glaze and add a mint sprig if you like."
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "slug": "light-and-creamy-cheesecake-preppy-kitchen",
+  "market": "US",
+  "title": "Big Creamy Cheesecake with Graham-Pecan Crust",
+  "summary": "A tall, smooth cheesecake of cream cheese, sour cream, a little flour and whole eggs plus yolks, baked without a water bath in a graham cracker and toasted pecan crust.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/ZYoYffXWiwk.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 16,
+  "servings_basis": "estimated",
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Light and Creamy Cheesecake Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). No matching written recipe found on preppykitchen.com. Searched the site: the current cheesecake pages are https://preppykitchen.com/cheesecake-recipe/ ('Classic Cheesecake Recipe (No Water Bath)': 12 servings, 9-inch springform, prep 10 min, cook 1 hour, 1 1/2 cups graham crumbs with 4-6 tbsp butter and 2 tbsp sugar; 3 blocks cream cheese, 1 cup sugar, 1/4 tsp salt, 2 tsp vanilla, 1 tsp lemon juice, 3 eggs, 1/2 cup sour cream; no flour, no yolks, no pecans) and https://preppykitchen.com/cheesecake/, which now redirects to Cheesecake Bars (8x8 pan, 16 squares). Neither is the video's bigger version (36 oz cream cheese, pecans in the crust, flour, eggs plus extra yolks), so no card amounts are used. Servings: 16, our estimate: the video's 36 oz of cream cheese is 1.5 times the classic card's 24 oz, which serves 12 (scaled to 18); he calls it a big, tall cheesecake and saves a little extra batter for cheesecake cupcakes, so we round down to 16. The pan size is not stated (a deep springform is implied). Times: our estimates from the video: cook 60 minutes = the crust's 'just under 10 minutes' at 350°F plus 10 minutes at 350°F and 40 minutes at 300°F for the filling; prep 30 minutes (crust, filling and assembly). Not in the times: cooling the crust, and chilling the baked cheesecake (not stated in the video; the classic card cools 2 hours and chills at least 6). Crust: graham crackers '16 to 18', midpoint 17; we read his 'crackers' as the square halves of a full sheet (USDA 7 g each), because 17 full sheets (14 g each) plus a cup of pecans would be far too dry for 5 tbsp of butter (judgment call); 17 x 7 g = 119 g. Pecans: 1 cup, toasted, before processing (USDA cup of halves). Crust sugar: captions read 'One 1/4 cup of granulated sugar'; read as one quarter cup, since he adds that sweet cookies need no sugar at all (judgment call). Butter: melted, unsalted assumed; he says 'about five tablespoons' and adds no more. Filling: every amount is stated except the eggs. He adds 'the eggs and yolks one at a time' with no count; we estimate 4 large eggs plus 2 large yolks, scaled from the classic card (3 eggs per 24 oz) to his 36 oz and in line with New York-style cheesecakes that add 2 yolks (our estimate). The extra batter he bakes as cupcakes is not subtracted (small). Toppings are only suggested (berries, whipped cream, canned cherry pie filling; he eats it with whipped cream); no amounts, so none are counted.",
+  "ingredients": [
+    {
+      "group": "Crust",
+      "ingredient": "graham-cracker",
+      "text": "About 16-18 graham crackers",
+      "quantity": 119,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "I'm gonna use about 16 ... to 18 of these crackers",
+      "amount_source": "our_estimate",
+      "amount_note": "Range 16-18, midpoint 17 crackers, read as square halves of a full sheet at USDA's 7 g each = 119 g (our conversion).",
+      "t": 41.9
+    },
+    {
+      "group": "Crust",
+      "ingredient": "pecans",
+      "text": "1 cup toasted pecans",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "halves",
+      "preparation": "toasted",
+      "basis": "stated",
+      "evidence": "And a cup of toasted pecans",
+      "t": 48.807
+    },
+    {
+      "group": "Crust",
+      "ingredient": "sugar",
+      "text": "1/4 cup granulated sugar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "One 1/4 cup of granulated sugar",
+      "amount_note": "Caption 'One 1/4 cup' read as one quarter cup (judgment call).",
+      "t": 57.019
+    },
+    {
+      "group": "Crust",
+      "ingredient": "butter-unsalted",
+      "text": "About 5 tbsp butter, melted",
+      "quantity": 5,
+      "unit": "tbsp",
+      "preparation": "melted",
+      "basis": "stated",
+      "evidence": "Go for about five tablespoons",
+      "amount_note": "Salted or unsalted not said; unsalted assumed.",
+      "t": 77.51
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cream-cheese",
+      "text": "4 1/2 packages (36 oz) cream cheese, room temperature",
+      "quantity": 36,
+      "unit": "oz",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "We're gonna need four and a 1/2 packages ... or 36 ounces of cream cheese",
+      "t": 194.02
+    },
+    {
+      "group": "Filling",
+      "ingredient": "sugar",
+      "text": "1 3/4 cups granulated sugar",
+      "quantity": "1 3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one and 3/4 cups of sugar now",
+      "amount_note": "He says it can be cut by up to 1/2 cup; the full amount is counted.",
+      "t": 229.455
+    },
+    {
+      "group": "Filling",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of salt",
+      "t": 264.09
+    },
+    {
+      "group": "Filling",
+      "ingredient": "sour-cream",
+      "text": "3/4 cup sour cream",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3/4 of a cup of sour cream",
+      "t": 306.88
+    },
+    {
+      "group": "Filling",
+      "ingredient": "vanilla-extract",
+      "text": "2 tsp (or a little more) vanilla extract",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons ... or even a little bit more of a nice vanilla extract",
+      "t": 332.88
+    },
+    {
+      "group": "Filling",
+      "ingredient": "flour-all-purpose",
+      "text": "3 tbsp all-purpose flour",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "Three tablespoons, it's not nice to get clumps of flour",
+      "t": 354.05
+    },
+    {
+      "group": "Filling",
+      "ingredient": "egg",
+      "text": "Eggs, room temperature (count not stated; about 4 large)",
+      "quantity": 4,
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "add in the eggs and ... yolks one at a time",
+      "amount_source": "our_estimate",
+      "amount_note": "No count in the video. Our estimate: 4 large eggs, from the classic card's 3 eggs per 24 oz of cream cheese scaled to 36 oz (4.5), rounded down because yolks are added too.",
+      "t": 385.07
+    },
+    {
+      "group": "Filling",
+      "ingredient": "egg-yolk",
+      "text": "Egg yolks (count not stated; about 2 large)",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "All right, last yolk",
+      "amount_source": "our_estimate",
+      "amount_note": "He adds yolks after the eggs, with no count; 2 yolks is our estimate (the usual New York-style addition).",
+      "t": 407.64
+    }
+  ],
+  "steps": [
+    {
+      "t": 21,
+      "text": "Heat the oven to 350°F. Break up the graham crackers and pulse them in a food processor with the toasted pecans and sugar to fine crumbs."
+    },
+    {
+      "t": 73,
+      "text": "Drizzle in the melted butter and pulse; a pinch of the mix should press into a little ball. Add a little more butter only if it is dry."
+    },
+    {
+      "t": 116,
+      "text": "Tip the crumbs into the pan and press them over the bottom and high up the sides with a straight-sided glass, then go round the top edge once more with your thumb to compact it."
+    },
+    {
+      "t": 167,
+      "text": "Bake the crust at 350°F for just under 10 minutes, until fragrant and golden at the edge. Or chill it instead of baking."
+    },
+    {
+      "t": 194,
+      "text": "Beat the room-temperature cream cheese until smooth. Add the sugar and beat until fully combined, scraping the bowl, then mix in the salt."
+    },
+    {
+      "t": 305,
+      "text": "Beat in the sour cream and vanilla, then sprinkle in the flour gradually while mixing, scraping the bowl again."
+    },
+    {
+      "t": 384,
+      "text": "Add the eggs and then the yolks one at a time, mixing after each, until the batter is smooth, loose and glossy."
+    },
+    {
+      "t": 430,
+      "text": "Pour the batter into the crust (any extra can be baked as mini cheesecakes) and set the pan on a baking sheet."
+    },
+    {
+      "t": 474,
+      "text": "Bake at 350°F for 10 minutes, then lower to 300°F and bake about 40 minutes more, until puffed and still wobbly in the middle. Cool and chill before serving."
+    },
+    {
+      "t": 493,
+      "text": "Serve plain or topped with berries, whipped cream or cherry pie filling."
+    }
+  ]
+}

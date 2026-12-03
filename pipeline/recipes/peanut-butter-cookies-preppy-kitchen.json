@@ -1,0 +1,167 @@
+{
+  "slug": "peanut-butter-cookies-preppy-kitchen",
+  "market": "US",
+  "title": "Soft Peanut Butter Cookies",
+  "summary": "Classic soft and chewy peanut butter cookies made with butter, brown and white sugar, rolled into balls and pressed with a fork crosshatch.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/ED7ZFDvPy4U.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 18,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Delicious Peanut Butter Cookies' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/peanut-butter-cookies-recipe/ ('Peanut Butter Cookies Recipe'; 'Servings: 18 cookies'; prep 1 minute, cook 10 minutes, total 15 minutes). Servings: 18 cookies, from the card (house rule 15); he says 18 to 20 cookies of about 2 Tbsp (40 g) each. Times: cook 10 minutes is the card's (video: 350°F for 9-10 minutes); the card's 1-minute prep looks like an error, so prep is set to 5 minutes, the card's total minus cook time (our estimate; times_basis estimated). The cookies then firm up on the baking sheet as they cool (not in the times). The video states the flour (180 g), baking powder, salt, butter, peanut butter and both sugars. Taken from the card because the video gives no amount: the egg ('that egg'; card: 1 large egg) and the vanilla ('a splash'; card: 1 tsp). Peanut butter: he says 1 cup; the card gives 250 g and recommends smooth, salted peanut butter (salted creamy slug). Brown sugar: he says packed light brown sugar (1/2 cup, packed); the card says 100 g, lightly packed. Salt: he uses 1/2 tsp sea salt (table-salt slug); the card makes salt optional (1/4-1/2 tsp, more if the peanut butter is unsalted). He sifts the flour, baking powder and salt, but says whisking is enough. The skewer trick for neat crosshatches is shown as an option; no ingredients. Mentioned but not made: his flourless peanut butter cookies and chocolate chip peanut butter cookies.",
+  "ingredients": [
+    {
+      "group": "Dry ingredients",
+      "ingredient": "flour-all-purpose",
+      "text": "180 g (about 1 1/2 cups) all-purpose flour",
+      "quantity": 180,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "180 grams of all-purpose flour",
+      "t": 25.07
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "baking-powder",
+      "text": "3/4 tsp baking powder",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "three quarters of a teaspoon of baking powder",
+      "t": 34.36
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "salt",
+      "text": "1/2 tsp fine sea salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of salt ... this is sea salt",
+      "t": 38.23
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 cup unsalted butter, room temperature",
+      "quantity": "1/2",
+      "unit": "cup",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "half of a cup of unsalted ... room temperature butter",
+      "t": 76.63
+    },
+    {
+      "group": "Dough",
+      "ingredient": "peanut-butter",
+      "text": "1 cup creamy peanut butter",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "so one cup of peanut butter, in you go",
+      "amount_note": "Video: 1 cup. The card gives '1 cup (250 g) peanut butter, smooth and salted recommended'.",
+      "t": 82.22
+    },
+    {
+      "group": "Dough",
+      "ingredient": "brown-sugar",
+      "text": "1/2 cup packed light brown sugar",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "packed",
+      "basis": "stated",
+      "evidence": "one half of a cup of packed light brown sugar",
+      "amount_note": "Video: 1/2 cup packed. The card says '1/2 cup (100 g) brown sugar, lightly packed'; the transcript wins.",
+      "t": 102.05
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "1/2 cup granulated sugar",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half a cup of white sugar",
+      "t": 114.5
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg",
+      "text": "1 large egg, room temperature",
+      "quantity": 1,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "now we're going to add that egg in",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/peanut-butter-cookies-recipe/",
+      "amount_note": "Video: 'that egg', no count. Card: '1 large egg, room temperature'.",
+      "t": 144.04
+    },
+    {
+      "group": "Dough",
+      "ingredient": "vanilla-extract",
+      "text": "1 tsp vanilla extract (a splash)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "i'm adding in a spalsh of vanilla",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/peanut-butter-cookies-recipe/",
+      "amount_note": "Video: 'a splash of vanilla', no amount. Card: '1 tsp (5 mL) vanilla extract'.",
+      "t": 153.87
+    }
+  ],
+  "steps": [
+    {
+      "t": 25,
+      "text": "Sift or whisk together the flour, baking powder and salt, and set aside. Heat the oven to 350°F."
+    },
+    {
+      "t": 75,
+      "text": "Beat the butter and peanut butter together just until combined."
+    },
+    {
+      "t": 102,
+      "text": "Add the packed brown sugar and the white sugar and beat until combined and a little fluffy. Scrape down the bowl."
+    },
+    {
+      "t": 144,
+      "text": "Beat in the egg, then the vanilla."
+    },
+    {
+      "t": 181,
+      "text": "Add the dry ingredients and mix on low, then a little faster, scraping the bowl, until the dough comes together."
+    },
+    {
+      "t": 218,
+      "text": "Scoop the dough into 2-tablespoon (about 40 g) portions, roll them into balls and set them on a baking sheet."
+    },
+    {
+      "t": 274,
+      "text": "Flatten each ball with a large fork, pressing once in each direction for a crosshatch. Tamp the ball down a little first if you want fewer cracks."
+    },
+    {
+      "t": 381,
+      "text": "Bake at 350°F for 9-10 minutes, until set but still light. Leave them on the baking sheet until they firm up as they cool."
+    }
+  ]
+}

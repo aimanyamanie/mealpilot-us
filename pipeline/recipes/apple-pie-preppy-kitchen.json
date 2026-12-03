@@ -1,0 +1,295 @@
+{
+  "slug": "apple-pie-preppy-kitchen",
+  "market": "US",
+  "title": "Lattice Apple Pie with Skillet-Cooked Filling",
+  "summary": "A flaky butter-crust lattice pie filled with apples first cooked in butter with sugar, lemon and cinnamon, their juices reduced to a caramel-like syrup, then finished with an egg wash and cinnamon sugar.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/SLmmKPn5gmI.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 45,
+  "cook_minutes": 70,
+  "times_basis": "estimated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The BEST Apple Pie Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). No written recipe matches this video. The current card at https://preppykitchen.com/apple-pie/ is a different version (no-cook filling tossed with flour, solid top crust; 'Servings: 8'; prep 30 minutes, cook 1 hour 20 minutes, cool 4 hours); its FAQ says an older version of the recipe used a cooked filling. The cooked filling in the video matches https://preppykitchen.com/apple-pie-filling/ in method (3 lb apples, lemon juice, sugar and cinnamon cooked in butter in a skillet, covered about 7 minutes, then cornstarch), but that card also uses brown sugar and a cornstarch-water slurry, so it is only used for the cornstarch amount. The crust card (https://preppykitchen.com/classic-pastry-crust/: 3 cups, 360 g flour, 1 tbsp sugar, 1 tsp salt, 1 cup butter, water, no vodka, makes two 9-inch crusts) is also a different version; the crust amounts here are the ones he says in the video. Crust: he says he doubled his recipe for two discs (bottom and lattice) and then gives 300 g flour, 1/4 cup sugar, 1/4 tsp salt, 1 cup butter, 1/4 cup ice water and 2 Tbsp vodka; we read these as the amounts for both discs (1 cup of butter for a double crust matches the crust card), a judgment call. The vodka is part of the dough, not optional, so it is counted (rule 18; he says it burns off). The whole dough is counted (rule 15) although he trims an overhang and has a few scraps left. Servings: 8 from the current apple-pie card (same 9-inch pie and 3 lb of apples), estimated because the card's version differs; he baked it in a deep-dish pan and says to add 50% filling for a deep-dish or 10-inch pie. Times are our estimate: about 45 minutes hands-on (peeling and dicing 3 lb of apples, rolling, lattice), and about 70 minutes of cooking (about 15 minutes on the stove for the filling and juices plus 'like an hour almost' at 400°F; he checks at 30 minutes and lowers to 375°F if browning). Not in the times: chilling the dough and cooling the filling to room temperature. Apples: 3 lb as he states, before peeling and coring (peels and cores are not deducted; entered with the peeled-apple record). He prefers Honeycrisp, Gala or any favorite except Red Delicious. Lemon zest: half a lemon; about 1 1/2 tsp is our estimate (1 Tbsp per lemon, as elsewhere in the catalogue). Cornstarch: sprinkled in with no amount; 6 Tbsp is taken from the apple-pie-filling card for the same 3 lb of apples (the apple-pie card also gives 6 Tbsp as its cornstarch swap), estimated because his version differs. Nutmeg: 'a little grate', no amount, so not counted. Egg wash (1 egg plus 1 Tbsp cream) is counted at 50% (rule 3). Cinnamon sugar on top: he calls it optional but does it, so 1/4 cup sugar and 1/2 tsp cinnamon are counted in full (rule 11). Not counted: the flour for rolling, and the scoop of ice cream served on the side (no amount). Variation he mentions: cook the filling longer to use it as a stand-alone apple pie filling (ice cream topping, other desserts).",
+  "ingredients": [
+    {
+      "group": "Crust (two discs)",
+      "ingredient": "flour-all-purpose",
+      "text": "300 g all-purpose flour",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 grams of all purpose flour",
+      "amount_note": "Read as the doubled (two-disc) batch; see notes. The current crust card has 360 g for two crusts.",
+      "t": 42.44
+    },
+    {
+      "group": "Crust (two discs)",
+      "ingredient": "sugar",
+      "text": "1/4 cup (50 g) granulated sugar",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a quarter cup of sugar or 50 grams",
+      "t": 45.15
+    },
+    {
+      "group": "Crust (two discs)",
+      "ingredient": "salt",
+      "text": "1/4 tsp salt",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a quarter teaspoon of salt",
+      "t": 50.1
+    },
+    {
+      "group": "Crust (two discs)",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup (226 g) unsalted butter",
+      "quantity": 226,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one cup of unsalted butter ... that's 226 grams",
+      "t": 54.36
+    },
+    {
+      "group": "Crust (two discs)",
+      "ingredient": "water",
+      "text": "1/4 cup ice water",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one quarter cup of ice water",
+      "t": 62.11
+    },
+    {
+      "group": "Crust (two discs)",
+      "ingredient": "vodka",
+      "text": "2 Tbsp vodka",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two tablespoons of vodka",
+      "amount_note": "Part of the dough, not optional; counted (rule 18). He says the alcohol burns off in baking.",
+      "t": 64.57
+    },
+    {
+      "group": "Crust (two discs)",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour for rolling",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "liberal sprinkling of flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 533.81
+    },
+    {
+      "group": "Filling",
+      "ingredient": "apple-granny-smith",
+      "text": "3 lb apples (Honeycrisp, Gala or your favorite), peeled, cored and cut in about 1-inch dice",
+      "quantity": 3,
+      "unit": "lb",
+      "preparation": "peeled, cored, cut in about 1-inch dice",
+      "basis": "stated",
+      "evidence": "we need three pounds ... of apples that you love",
+      "amount_note": "3 lb as stated, before peeling and coring (not deducted). Peeled-apple record used for the flesh.",
+      "t": 117.52
+    },
+    {
+      "group": "Filling",
+      "ingredient": "lemon-juice",
+      "text": "1/4 cup lemon juice",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about a quarter of a cup of lemon juice",
+      "t": 241.87
+    },
+    {
+      "group": "Filling",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 1/2 lemon",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "evidence": "zest half of a lemon",
+      "amount_note": "Stated as the zest of half a lemon. At about 1 Tbsp of zest per lemon (our estimate), 1 1/2 tsp.",
+      "t": 251.64
+    },
+    {
+      "group": "Filling",
+      "ingredient": "sugar",
+      "text": "2/3 cup granulated sugar",
+      "quantity": "2/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two thirds of a cup of sugar",
+      "t": 267.32
+    },
+    {
+      "group": "Filling",
+      "ingredient": "butter-unsalted",
+      "text": "1/4 cup unsalted butter",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one quarter of a cup of unsalted butter",
+      "t": 288.85
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cinnamon",
+      "text": "1/2 tsp ground cinnamon",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of cinnamon",
+      "t": 325.51
+    },
+    {
+      "group": "Filling",
+      "ingredient": "nutmeg",
+      "text": "A little freshly grated nutmeg (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little grate of nutmeg",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 336.37
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cornstarch",
+      "text": "Cornstarch, sprinkled in (about 6 Tbsp)",
+      "quantity": 6,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "sprinkle in my corn starch",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/apple-pie-filling/",
+      "amount_note": "No amount in the video. The apple-pie-filling card (cooked in butter, same 3 lb of apples) uses '6 tablespoons cornstarch', there whisked with 1/2 cup water; the apple-pie card also gives 6 Tbsp cornstarch as its flour swap. Estimated because his version differs (dry cornstarch, no brown sugar, juices reduced separately).",
+      "t": 370.33
+    },
+    {
+      "group": "Egg wash",
+      "ingredient": "egg",
+      "text": "1 large egg (egg wash)",
+      "quantity": "1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "evidence": "for the egg wash, one egg",
+      "amount_note": "1 egg stated (size not given; large assumed); egg wash counted at 50% (house rule 3).",
+      "t": 806.34
+    },
+    {
+      "group": "Egg wash",
+      "ingredient": "heavy-cream",
+      "text": "1 Tbsp cream (egg wash)",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "qualifier": "fluid",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "evidence": "splash of cream, a tablespoon",
+      "amount_note": "1 Tbsp stated; egg wash counted at 50% (house rule 3).",
+      "t": 810.37
+    },
+    {
+      "group": "Cinnamon sugar",
+      "ingredient": "sugar",
+      "text": "1/4 cup granulated sugar (or sanding sugar)",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "taking a quarter cup of granulated sugar",
+      "amount_note": "He calls the topping optional but adds it, so it is counted (rule 11).",
+      "t": 870.88
+    },
+    {
+      "group": "Cinnamon sugar",
+      "ingredient": "cinnamon",
+      "text": "1/2 tsp ground cinnamon",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon or less of cinnamon ... i'll go for the full half teaspoon",
+      "t": 880.55
+    }
+  ],
+  "steps": [
+    {
+      "t": 42,
+      "text": "For the crust, pulse the flour, sugar and salt in a food processor, add the butter and pulse, then drizzle in the ice water and vodka and pulse until a shaggy dough forms. Knead it a few times on the counter, shape two discs, wrap and chill."
+    },
+    {
+      "t": 141,
+      "text": "Peel the apples, cut the flesh away from the cores and dice it into roughly 1-inch pieces."
+    },
+    {
+      "t": 241,
+      "text": "Toss the apples with the lemon juice, then with the sugar. Set aside the zest of half a lemon."
+    },
+    {
+      "t": 288,
+      "text": "Melt the butter in a large skillet, add the apples and cook on medium-high 2-3 minutes, stirring now and then, until they release their juices."
+    },
+    {
+      "t": 323,
+      "text": "Lower to medium-low, stir in the cinnamon, the lemon zest and a little grated nutmeg, cover and cook about 7-8 minutes, stirring once or twice."
+    },
+    {
+      "t": 366,
+      "text": "Sprinkle in the cornstarch, stir, cover again and cook a few minutes more, until the apples are softened but still have some bite."
+    },
+    {
+      "t": 392,
+      "text": "Lift the apples out into a bowl. Simmer the juices over medium-low until they thicken into a light syrup, pour it over the apples and mix. Let the filling cool to about room temperature."
+    },
+    {
+      "t": 523,
+      "text": "Roll one disc on a well-floured mat, turning and re-flouring as you go. Roll it onto the pin, ease it into a 9-inch pie dish without stretching, and trim the excess."
+    },
+    {
+      "t": 663,
+      "text": "Roll the second disc and cut it into strips about 11 inches long."
+    },
+    {
+      "t": 704,
+      "text": "Spread the cooled filling evenly in the crust. Weave a lattice over it, folding back every other strip to lay each cross strip."
+    },
+    {
+      "t": 784,
+      "text": "Trim the edge to about an inch of overhang and fold it underneath."
+    },
+    {
+      "t": 806,
+      "text": "Whisk the egg with the cream and brush it gently over the whole top. Mix the sugar with the cinnamon and sprinkle it evenly over the pie."
+    },
+    {
+      "t": 916,
+      "text": "Wrap the rim with a strip of foil to protect the edge. Bake at 400°F for about 30 minutes, check it, then keep baking (lower to 375°F if it is getting dark) until the center is golden and the filling bubbles, close to an hour in all."
+    }
+  ]
+}

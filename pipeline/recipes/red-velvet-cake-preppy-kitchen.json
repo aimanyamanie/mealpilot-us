@@ -1,0 +1,286 @@
+{
+  "slug": "red-velvet-cake-preppy-kitchen",
+  "market": "US",
+  "title": "Three-Layer Red Velvet Cake",
+  "summary": "A tall six-inch red velvet layer cake with a light cocoa crumb lifted by buttermilk and vinegar, filled and covered with cream cheese frosting and finished with a skirt of red cake crumbs.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/cMPUB3DUssA.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 90,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Red Velvet Cake Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/best-red-velvet-cake/ ('Red Velvet Cake'; 'Servings: 12 servings'; prep 1 hour 30 minutes, cook 30 minutes, total 2 hours; three 6-inch pans or two 9-inch pans, 350°F). Servings and times are the card's; the video bakes 'close to 35 minutes' at 350°F in three 6-inch pans (he says two 8-inch pans also work, and to double the batter for three 8-inch pans). Not in the times: cooling the layers completely and chilling the frosted cake between coats. Versions within the video: he first bakes the layers with 3 tbsp cocoa, decides they look too brown, and remakes the batter with 2 tbsp cocoa and more red food coloring; the remake is the finished cake and matches the card (2 tbsp), so 2 tbsp is used. A little batter is taken from the pans and baked as one extra-red cupcake that is grated over the sides as decoration; it is part of the same batter, so nothing extra is counted. Sugar: he says '150 grams, or one and a half cups'; 1 1/2 cups of granulated sugar is about 300 g and the card says 1 1/2 cups (300 g), so 1 1/2 cups is used and the 150 g is treated as a slip (judgment call). Eggs: added without a count in the video; the card's 2 large eggs are used. Salt: 'almost a teaspoon' of kosher salt, counted as 1 tsp (card: 1 tsp salt). Vinegar: 'vinegar' in the video; the card says white vinegar. Frosting: the video's 1 cup (226 g) butter wins over the card's 1 1/2 cups (340 g); powdered sugar 6 cups / 680 g in the video (card 675 g). He says he should have plenty of frosting left for the top and uses the excess there, so the whole frosting batch is counted (rule 27). Pinch of salt in the frosting: kosher per the card. Food coloring: no amount in the video (card: 1 to 2 tablespoons liquid red food coloring, plus extra for the crumb cupcake); listed but not counted, as it carries no nutrients. Not counted: baking spray or butter and flour or cocoa to prepare the pans.",
+  "ingredients": [
+    {
+      "group": "Pans",
+      "ingredient": "butter-unsalted",
+      "text": "Baking spray or butter for the pans",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "you can use baking spray, a little butter",
+      "in_nutrition": false,
+      "excluded_reason": "pan grease; amount not stated",
+      "t": 22.932
+    },
+    {
+      "group": "Cake",
+      "ingredient": "flour-all-purpose",
+      "text": "2 1/2 cups (300 g) all-purpose flour",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "adding 300 grams ... or two and a half cups, of all purpose flour",
+      "t": 34.25
+    },
+    {
+      "group": "Cake",
+      "ingredient": "kosher-salt",
+      "text": "Almost 1 tsp kosher salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "almost a teaspoon of kosher salts",
+      "amount_note": "Video: 'almost a teaspoon'; counted as 1 tsp (card: '1 teaspoon salt').",
+      "t": 45.39
+    },
+    {
+      "group": "Cake",
+      "ingredient": "baking-soda",
+      "text": "1 tsp baking soda",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one teaspoon of baking soda",
+      "t": 50.475
+    },
+    {
+      "group": "Cake",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 cup (113 g) butter, room temperature",
+      "quantity": "1/2",
+      "unit": "cup",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "half cup of butter",
+      "amount_note": "Card: '½ cup unsalted butter room temperature (113g)'.",
+      "t": 64.98
+    },
+    {
+      "group": "Cake",
+      "ingredient": "sugar",
+      "text": "1 1/2 cups (300 g) granulated sugar",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "150 grams ... or one and a half cups of granulated sugar",
+      "amount_note": "Video: '150 grams, or one and a half cups' (the two figures disagree). 1 1/2 cups is used: it is about 300 g and matches the card's '1 ½ cups granulated sugar (300g)'.",
+      "t": 81.4
+    },
+    {
+      "group": "Cake",
+      "ingredient": "egg",
+      "text": "2 large eggs, room temperature",
+      "quantity": 2,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "add the eggs in one at a time",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/best-red-velvet-cake/",
+      "amount_note": "Video: 'the eggs', no count. Card: '2 large eggs room temperature'.",
+      "t": 127.31
+    },
+    {
+      "group": "Cake",
+      "ingredient": "vanilla-extract",
+      "text": "2 tsp vanilla extract",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of a nice vanilla",
+      "t": 160.67
+    },
+    {
+      "group": "Cake",
+      "ingredient": "buttermilk",
+      "text": "1 cup buttermilk",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup of buttermilk",
+      "t": 170.47
+    },
+    {
+      "group": "Cake",
+      "ingredient": "white-vinegar",
+      "text": "1 tbsp white vinegar",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of vinegar",
+      "t": 177.24
+    },
+    {
+      "group": "Cake",
+      "ingredient": "food-coloring-red",
+      "text": "Red food coloring (card: 1 to 2 tbsp, plus extra for the crumb cupcake)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "red food coloring for the batter",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; no nutrients",
+      "t": 212.23
+    },
+    {
+      "group": "Cake",
+      "ingredient": "cocoa-powder",
+      "text": "2 tbsp natural cocoa powder, sifted",
+      "quantity": 2,
+      "unit": "tbsp",
+      "preparation": "sifted",
+      "basis": "stated",
+      "evidence": "two tablespoons of cocoa powder",
+      "amount_note": "His first bake used 3 tbsp; he remade the cake with 2 tbsp for a redder color, which is the finished cake and the card's amount ('2 tablespoons cocoa powder').",
+      "t": 563.87
+    },
+    {
+      "group": "Cream cheese frosting",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup (226 g) unsalted butter, room temperature",
+      "quantity": 226,
+      "unit": "g",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "one cup of butter, that's 226 grams",
+      "amount_note": "Video: 1 cup / 226 g; the card says '1 ½ cups unsalted butter room temperature (340g)'. The transcript wins.",
+      "t": 618.22
+    },
+    {
+      "group": "Cream cheese frosting",
+      "ingredient": "cream-cheese",
+      "text": "2 blocks (8 oz each, 452 g) cream cheese, cool",
+      "quantity": 452,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two, eight ounce blocks of cream cheese ... 452 grams",
+      "t": 629.97
+    },
+    {
+      "group": "Cream cheese frosting",
+      "ingredient": "vanilla-extract",
+      "text": "1 tsp vanilla extract",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a teaspoon of vanilla and a pinch of salt",
+      "t": 667.27
+    },
+    {
+      "group": "Cream cheese frosting",
+      "ingredient": "kosher-salt",
+      "text": "Pinch of kosher salt (skip with salted butter)",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "a pinch of salt",
+      "amount_note": "Card: 'Pinch kosher salt'.",
+      "t": 667.27
+    },
+    {
+      "group": "Cream cheese frosting",
+      "ingredient": "powdered-sugar",
+      "text": "6 cups (680 g) powdered sugar",
+      "quantity": 680,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "six cups or 680 grams",
+      "amount_note": "Card: '1 ½ pounds confectioners sugar sifted (5½ cups/675g)'. The transcript wins.",
+      "t": 677.01
+    }
+  ],
+  "steps": [
+    {
+      "t": 19,
+      "text": "Heat the oven to 350°F. Grease three 6-inch cake pans and dust them with flour or cocoa powder."
+    },
+    {
+      "t": 31,
+      "text": "Whisk the flour, kosher salt and baking soda and set aside."
+    },
+    {
+      "t": 63,
+      "text": "Beat the room-temperature butter until creamy, then beat in the sugar."
+    },
+    {
+      "t": 127,
+      "text": "Beat in the eggs one at a time, scraping the bowl well, then the vanilla."
+    },
+    {
+      "t": 169,
+      "text": "Stir the vinegar into the buttermilk, then add red food coloring until it is strongly red."
+    },
+    {
+      "t": 290,
+      "text": "Sift the natural cocoa powder into the butter mixture and mix it in thoroughly."
+    },
+    {
+      "t": 370,
+      "text": "Add half the dry ingredients, then half the buttermilk mixture, then the rest of each, mixing only until combined."
+    },
+    {
+      "t": 412,
+      "text": "Divide the foamy batter evenly among the pans, weighing them if you like. Take a spoonful from each pan, tint it deeper red and bake it as one cupcake for about 15 minutes."
+    },
+    {
+      "t": 432,
+      "text": "Wrap the pans with damp cake strips if you have them and bake about 30-35 minutes, until the edges pull away and the centers spring back."
+    },
+    {
+      "t": 510,
+      "text": "Once the pans are cool enough to touch, tap them sideways to loosen the cakes, turn them out and cool completely."
+    },
+    {
+      "t": 612,
+      "text": "For the frosting, beat the butter and cool cream cheese for a few minutes until smooth, then add the vanilla and a pinch of salt."
+    },
+    {
+      "t": 674,
+      "text": "Add the powdered sugar in batches on low speed, scraping the bowl, and mix a couple of minutes until silky."
+    },
+    {
+      "t": 788,
+      "text": "Stack the layers on a dab of frosting with about 1/2 cup of frosting between each, then cover the top and sides. Chill briefly if it gets wobbly."
+    },
+    {
+      "t": 896,
+      "text": "Pipe more frosting around the sides and smooth it roughly with a small knife, keeping the rest for the top. Chill."
+    },
+    {
+      "t": 954,
+      "text": "Grate or crumble the red cupcake into fine crumbs."
+    },
+    {
+      "t": 971,
+      "text": "Pipe a scalloped border on top with a large closed star tip, then press crumbs around the base of the cake and scatter a few on top. Serve, or keep refrigerated."
+    }
+  ]
+}

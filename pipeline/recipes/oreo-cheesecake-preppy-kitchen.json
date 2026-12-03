@@ -1,0 +1,346 @@
+{
+  "slug": "oreo-cheesecake-preppy-kitchen",
+  "market": "US",
+  "title": "Oreo Cheesecake with Marbled Ganache",
+  "summary": "A creamy baked cheesecake packed with crushed and chopped Oreos on an Oreo crust, topped with marbled white and dark chocolate ganache, piped whipped cream and halved Oreos.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/dPdTxGxCYSo.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": 60,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'BEST Oreo Cheesecake Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/oreo-cheesecake/ ('Oreo Cheesecake'; 8-inch springform pan). The card has no servings or time lines. Servings: 12 slices is our estimate for an 8-8.5-inch cheesecake. Times: cook 60 minutes is the video's bake (10 minutes at 350°F, then 45-50 minutes at 300°F; the card also says 50); prep is left null because neither source gives it. Not in the times: about 1 hour resting in the switched-off oven, then at least 4 hours or overnight in the fridge (card: overnight, 3-4 hours acceptable). In the video the crust is only chilled, not baked; the card bakes it 10 minutes at 350°F. Where the video and card differ, the video wins: crust uses 'about 30' Oreos (card 26) and 1/2 cup / 113 g melted butter (card 1/4 cup / 56 g). Amounts taken from the card because the video gives none or only 'a splash': vanilla in the filling (1 tbsp), white chocolate grams (video '1 cup'; card 1 cup = 175 g), dark chocolate (video 'about two tablespoons of the chips'; card 2 tbsp = 20 g semisweet), vanilla in the whipped cream (1 tsp), and the 7 Oreos halved on top (video: 'some Oreos', no count). The 12 roughly chopped Oreos layered into the batter are counted in full, although he says he might 'skimp a bit'. Whipped cream is counted in full: he pipes all of it and runs just short. Total Oreos: 30 crust + 12 crushed in the batter + 12 chopped layers + 7 on top = 61. Bittersweet/semisweet: the dark ganache uses semisweet chocolate chips. Salt: plain salt (the card says 'salt'). Not counted: the dab of butter used to stick the parchment round to the pan base (no amount). Pan: he uses an 8 or 8.5-inch springform; a larger pan gives a thinner cake.",
+  "ingredients": [
+    {
+      "group": "Crust",
+      "ingredient": "chocolate-sandwich-cookie",
+      "text": "About 30 Oreos",
+      "quantity": 30,
+      "unit": "whole",
+      "preparation": "pulsed to fine crumbs",
+      "basis": "stated",
+      "evidence": "this is 24 oreos, but i'm gonna use about 30",
+      "amount_note": "Video: 'about 30' (he shows 24 and adds more for crust on the bottom and sides); the card says 26 Oreos. The transcript wins.",
+      "t": 78.81
+    },
+    {
+      "group": "Crust",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 cup (113 g) unsalted butter, melted",
+      "quantity": 113,
+      "unit": "g",
+      "preparation": "melted",
+      "basis": "stated",
+      "evidence": "half a cup or 113 grams of melted butter",
+      "amount_note": "Video: 1/2 cup / 113 g; the card says '¼ cup unsalted butter melted (plus more if needed) (56g)'. The transcript wins.",
+      "t": 95.78
+    },
+    {
+      "group": "Pan",
+      "ingredient": "butter-unsalted",
+      "text": "A little butter to stick the parchment round to the pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add a little bit of butter at the bottom",
+      "in_nutrition": false,
+      "excluded_reason": "pan grease; amount not stated",
+      "t": 153.26
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cream-cheese",
+      "text": "24 oz (three 8-oz packages) cream cheese, room temperature",
+      "quantity": 24,
+      "unit": "oz",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "that's 24 ounces or three eight ounce packages ... of room temperature cream cheese",
+      "t": 247.62
+    },
+    {
+      "group": "Filling",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half teaspoon of salt",
+      "t": 254.27
+    },
+    {
+      "group": "Filling",
+      "ingredient": "sugar",
+      "text": "1 cup (200 g) granulated sugar",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one cup 200 grams of sugar",
+      "t": 262.55
+    },
+    {
+      "group": "Filling",
+      "ingredient": "flour-all-purpose",
+      "text": "3 tbsp (about 24 g) all-purpose flour, sifted",
+      "quantity": 24,
+      "unit": "g",
+      "preparation": "sifted",
+      "basis": "stated",
+      "evidence": "sift in my three tablespoons ... about like 24 grams of flour",
+      "t": 290.61
+    },
+    {
+      "group": "Filling",
+      "ingredient": "sour-cream",
+      "text": "1/2 cup sour cream",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half a cup of sour cream",
+      "t": 298.08
+    },
+    {
+      "group": "Filling",
+      "ingredient": "egg",
+      "text": "3 large eggs, room temperature",
+      "quantity": 3,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "three eggs and one yolk ... they are room temperature",
+      "t": 350.61
+    },
+    {
+      "group": "Filling",
+      "ingredient": "egg-yolk",
+      "text": "1 large egg yolk, room temperature",
+      "quantity": 1,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "three eggs and one yolk",
+      "t": 350.61
+    },
+    {
+      "group": "Filling",
+      "ingredient": "vanilla-extract",
+      "text": "1 tbsp vanilla extract ('a nice splash')",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "nice splash of vanilla",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/oreo-cheesecake/",
+      "amount_note": "Video: 'a nice splash'. Card: '1 tablespoon vanilla extract'.",
+      "t": 370.29
+    },
+    {
+      "group": "Filling",
+      "ingredient": "chocolate-sandwich-cookie",
+      "text": "12 Oreos (one sleeve), pulsed into small pieces and folded in",
+      "quantity": 12,
+      "unit": "whole",
+      "preparation": "pulsed, some big pieces left",
+      "basis": "stated",
+      "evidence": "one sleeve or 12 oreos",
+      "t": 47.32
+    },
+    {
+      "group": "Filling",
+      "ingredient": "chocolate-sandwich-cookie",
+      "text": "12 Oreos, roughly chopped, layered into the batter",
+      "quantity": 12,
+      "unit": "whole",
+      "preparation": "roughly chopped",
+      "basis": "stated",
+      "evidence": "i set aside 12 oreos for the rough chop",
+      "amount_note": "He says you could use less and he 'might skimp a bit'; counted at the stated 12 (card: '12 Oreos, roughly chopped').",
+      "t": 423.62
+    },
+    {
+      "group": "White chocolate ganache",
+      "ingredient": "white-chocolate",
+      "text": "1 cup (175 g) white chocolate, finely chopped",
+      "quantity": 175,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "one cup of white chocolate",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/oreo-cheesecake/",
+      "amount_note": "Video: 1 cup. Card: '1 cup (175 g) finely chopped white chocolate'; the card's grams for the same cup are used.",
+      "t": 557.28
+    },
+    {
+      "group": "White chocolate ganache",
+      "ingredient": "heavy-cream",
+      "text": "1/3 cup heavy cream",
+      "quantity": "1/3",
+      "unit": "cup",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "one-third of a cup of cream",
+      "t": 582.6
+    },
+    {
+      "group": "Dark chocolate ganache",
+      "ingredient": "chocolate-chips-semisweet",
+      "text": "2 tbsp (20 g) semisweet chocolate chips",
+      "quantity": 20,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about two tablespoons of the chips",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/oreo-cheesecake/",
+      "amount_note": "Video: 'about two tablespoons of the chips'. Card: '2 tablespoons (20 g) finely chopped semisweet chocolate'; the card's grams are used.",
+      "t": 591.76
+    },
+    {
+      "group": "Dark chocolate ganache",
+      "ingredient": "heavy-cream",
+      "text": "1 tbsp heavy cream",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of cream",
+      "t": 595.99
+    },
+    {
+      "group": "Whipped cream",
+      "ingredient": "heavy-cream",
+      "text": "1 cup cold heavy whipping cream",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "fluid",
+      "preparation": "cold",
+      "basis": "stated",
+      "evidence": "one cup of cold, heavy whipped cream",
+      "t": 671.18
+    },
+    {
+      "group": "Whipped cream",
+      "ingredient": "powdered-sugar",
+      "text": "1/4 cup (30 g) powdered sugar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one quarter cup of powdered sugar",
+      "amount_note": "Card: '¼ cup (30 g) powdered sugar', which matches the 120 g unsifted cup.",
+      "t": 678.63
+    },
+    {
+      "group": "Whipped cream",
+      "ingredient": "vanilla-extract",
+      "text": "1 tsp vanilla extract ('a little splash')",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "little splash of vanilla",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/oreo-cheesecake/",
+      "amount_note": "Video: 'just a little splash of vanilla'. Card (whipped cream): '1 teaspoon vanilla extract'.",
+      "t": 680.86
+    },
+    {
+      "group": "Topping",
+      "ingredient": "chocolate-sandwich-cookie",
+      "text": "7 Oreos, cut in half",
+      "quantity": 7,
+      "unit": "whole",
+      "preparation": "halved",
+      "basis": "stated",
+      "evidence": "garnish this cake with some oreos",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/oreo-cheesecake/",
+      "amount_note": "Video: 'some Oreos', halved and spaced around the top. Card (Topping): '7 Oreos'.",
+      "t": 737.07
+    }
+  ],
+  "steps": [
+    {
+      "t": 39,
+      "text": "Pulse 12 Oreos in a food processor (or crush them in a bag) into small pieces, leaving some larger bits, and set aside for the filling."
+    },
+    {
+      "t": 65,
+      "text": "Process about 30 Oreos to fine crumbs, then drizzle in the melted butter and pulse until evenly moistened, mixing any pooled butter in by hand."
+    },
+    {
+      "t": 128,
+      "text": "Cut a parchment round for the base of an 8-8.5-inch springform pan and stick it down with a little butter."
+    },
+    {
+      "t": 175,
+      "text": "Tip in the crumbs, push them toward the edges and press them up the sides and over the base with a flat-bottomed glass. Chill the crust while you make the filling."
+    },
+    {
+      "t": 225,
+      "text": "Beat the room-temperature cream cheese with the salt and sugar on high for 1-2 minutes until creamy, scraping the bowl once."
+    },
+    {
+      "t": 289,
+      "text": "On low, sift in the flour, then mix in the sour cream until smooth and glossy, without whipping in much air."
+    },
+    {
+      "t": 348,
+      "text": "Add the eggs and the yolk one at a time, then the vanilla."
+    },
+    {
+      "t": 376,
+      "text": "Fold in the pulsed Oreos by hand, leaving a few streaks."
+    },
+    {
+      "t": 401,
+      "text": "Pour in a third of the batter, scatter over some of the roughly chopped Oreos, and repeat, finishing with a layer of batter."
+    },
+    {
+      "t": 471,
+      "text": "Bake on the center rack at 350°F for 10 minutes, then lower to 300°F and bake 45-50 minutes without opening the door, until the center is wobbly but set."
+    },
+    {
+      "t": 492,
+      "text": "Leave the cheesecake in the switched-off oven for about an hour, then cover and chill at least 4 hours or overnight."
+    },
+    {
+      "t": 519,
+      "text": "Run a knife around the edge, release the springform, and slide the cake off the base with a palette knife, peeling away the parchment."
+    },
+    {
+      "t": 556,
+      "text": "Melt the white chocolate over a double boiler, stir in the cream and take it off the heat. Melt the semisweet chips with the tablespoon of cream in the microwave at 50% power in 30-second bursts, stirring between."
+    },
+    {
+      "t": 612,
+      "text": "Pour the white ganache over the chilled cheesecake and spread it toward the edge, add a few dollops of the dark ganache, and swirl with a skewer to marble without overmixing. Chill briefly."
+    },
+    {
+      "t": 671,
+      "text": "Whip the cold cream with the powdered sugar and vanilla to fairly stiff peaks."
+    },
+    {
+      "t": 694,
+      "text": "Pipe the whipped cream in spirals around the edge of the cake, or spoon on dollops."
+    },
+    {
+      "t": 737,
+      "text": "Cut the remaining Oreos in half and set them evenly around the top. Keep chilled until serving."
+    }
+  ]
+}

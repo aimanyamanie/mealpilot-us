@@ -1,0 +1,290 @@
+{
+  "slug": "chocolate-eclairs-preppy-kitchen",
+  "market": "US",
+  "title": "Chocolate Éclairs with Vanilla Bean Pastry Cream",
+  "summary": "Piped choux pastry shells filled with vanilla bean pastry cream lightened with whipped cream, then dipped in a dark chocolate ganache.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/6GIGcq8SCpE.json"
+  },
+  "cuisine": "French",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 10,
+  "servings_basis": "stated",
+  "prep_minutes": 35,
+  "cook_minutes": 70,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Best Chocolate Eclair Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/chocolate-eclairs/ ('Eclairs Recipe'; 'Servings: 10 eclairs'; prep 35 minutes, cook 1 hour 10 minutes, chill 2 hours). Servings (10 eclairs, about 4 inches long) and times are the card's; the video bakes 15 minutes at 425°F and 20-25 more at 375°F. Not in the times: chilling the pastry cream (a few hours to overnight; the card says at least 2 hours) and setting the glaze (card: at least 1 hour in the fridge). The video states every amount except the whipped cream's vanilla. Where the card differs, the transcript wins: 4 eggs in the choux (card: 3, plus 1 if needed), a whole vanilla bean (card: 1/2 bean), about 5 oz dark chocolate in the glaze (card: 4 oz semisweet chips). Choux sugar: 'like a teaspoon and a half, two teaspoons'; we count 1 1/2 tsp, the low end, which is also the card's. The card's 1 tbsp cold butter stirred into the pastry cream is not added in the video and is not counted. Egg wash (1 egg, 1 tbsp milk; optional on the card): brushed on in the video, counted at 50% (house rule 3); milk type not said, whole milk assumed. Whipped cream: not on the card; he whips 1 cup heavy cream with 'a couple tablespoons' of sugar and a splash of vanilla and folds in 'however much you want', ending with a pastry cream with 'a little bit of whipped cream folded in'. We count 50% of the whipped cream (our estimate; judgment call); the splash of vanilla is our estimate, 1/2 tsp before the share. Vanilla bean: the pod is steeped and strained out; only the seeds stay, and the record has no calories, so it is counted as stated. Chocolate glaze: the whole batch counts (house rule 27). He says only 'a really nice dark chocolate'; the 60-69% record is used. Not counted: the dab of choux used to stick the parchment down, and anything for greasing.",
+  "ingredients": [
+    {
+      "group": "Choux pastry",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 cup (113 g) unsalted butter",
+      "quantity": 113,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "Half a cup or 113 grams ... of unsalted butter",
+      "t": 24.59
+    },
+    {
+      "group": "Choux pastry",
+      "ingredient": "water",
+      "text": "1 cup (240 mL) water",
+      "quantity": 240,
+      "unit": "ml",
+      "basis": "stated",
+      "evidence": "one cup of water, 240 milliliters",
+      "t": 27.62
+    },
+    {
+      "group": "Choux pastry",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of salt",
+      "t": 30.891
+    },
+    {
+      "group": "Choux pastry",
+      "ingredient": "sugar",
+      "text": "1 1/2 to 2 tsp sugar",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "like a teaspoon and a ... half, two teaspoons of sugar",
+      "amount_note": "Range 1 1/2-2 tsp; the low end is counted, which is also the card's '1½ teaspoons granulated sugar'.",
+      "t": 32.77
+    },
+    {
+      "group": "Choux pastry",
+      "ingredient": "flour-all-purpose",
+      "text": "1 cup (120 g) all-purpose flour",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one cup or 120 grams of flour",
+      "t": 43.1
+    },
+    {
+      "group": "Choux pastry",
+      "ingredient": "egg",
+      "text": "4 large eggs, added one at a time",
+      "quantity": 4,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "That's a total of four eggs",
+      "amount_note": "Video: four eggs in total (the last one added gradually and all used). The card says 3 large eggs plus 1 extra if needed.",
+      "t": 140.7
+    },
+    {
+      "group": "Egg wash",
+      "ingredient": "egg",
+      "text": "1 egg, for the egg wash",
+      "quantity": "1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "Tablespoon of milk, one ... egg give it a quick mix",
+      "amount_source": "our_estimate",
+      "amount_note": "1 egg stated; egg wash counted at 50% (house rule 3).",
+      "t": 247.84
+    },
+    {
+      "group": "Egg wash",
+      "ingredient": "milk-whole",
+      "text": "1 tbsp milk, for the egg wash",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "Tablespoon of milk",
+      "amount_source": "our_estimate",
+      "amount_note": "1 tbsp stated; egg wash counted at 50% (house rule 3). Milk type not said; whole milk assumed.",
+      "t": 247.84
+    },
+    {
+      "group": "Pastry cream",
+      "ingredient": "milk-whole",
+      "text": "2 cups whole milk",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two cups of whole milk",
+      "t": 323.98
+    },
+    {
+      "group": "Pastry cream",
+      "ingredient": "vanilla-bean",
+      "text": "1 vanilla bean, split and scraped (pod steeped, then strained out)",
+      "quantity": 1,
+      "unit": "whole",
+      "preparation": "split and scraped",
+      "basis": "stated",
+      "evidence": "use an actual vanilla bean",
+      "amount_note": "Video: 'an actual vanilla bean', split and scraped, seeds and pod into the milk. The card says 1/2 vanilla bean; the transcript wins. He says vanilla bean paste or extract also work (alternatives, not counted).",
+      "t": 330.29
+    },
+    {
+      "group": "Pastry cream",
+      "ingredient": "egg-yolk",
+      "text": "6 egg yolks",
+      "quantity": 6,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "I need six egg yolks for this",
+      "t": 377.157
+    },
+    {
+      "group": "Pastry cream",
+      "ingredient": "sugar",
+      "text": "2/3 cup sugar",
+      "quantity": "2/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "Add two thirds of a cup of ... sugar right into that bowl",
+      "t": 399.95
+    },
+    {
+      "group": "Pastry cream",
+      "ingredient": "cornstarch",
+      "text": "1/4 cup cornstarch",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "One quarter cup of cornstarch",
+      "amount_note": "The card gives 25 g for 1/4 cup.",
+      "t": 425.73
+    },
+    {
+      "group": "Whipped cream (folded into the pastry cream)",
+      "ingredient": "heavy-cream",
+      "text": "1 cup heavy whipping cream, whipped",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "fluid",
+      "basis": "estimated",
+      "evidence": "I mean one full cup, ... of heavy whipped cream",
+      "amount_source": "our_estimate",
+      "amount_note": "1 cup stated; he folds in 'however much you want', so 50% is counted (our estimate).",
+      "t": 588.956
+    },
+    {
+      "group": "Whipped cream (folded into the pastry cream)",
+      "ingredient": "sugar",
+      "text": "A couple tablespoons sugar",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a couple tablespoons of sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "2 tbsp stated; 50% counted with the whipped cream (our estimate) = 1 tbsp.",
+      "t": 597.3
+    },
+    {
+      "group": "Whipped cream (folded into the pastry cream)",
+      "ingredient": "vanilla-extract",
+      "text": "A splash of vanilla",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "add in a splash of vanilla",
+      "amount_source": "our_estimate",
+      "amount_note": "'A splash': our estimate 1/2 tsp; 50% counted with the whipped cream = 1/4 tsp.",
+      "t": 614.317
+    },
+    {
+      "group": "Chocolate glaze",
+      "ingredient": "chocolate-dark-60",
+      "text": "About 5 oz good dark chocolate, chopped",
+      "quantity": 5,
+      "unit": "oz",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "maybe about five ish ounces of ... a really nice dark chocolate",
+      "amount_note": "Cacao % not stated; dark chocolate 60-69% used. The card says 4 oz semisweet chocolate chips; the transcript wins.",
+      "t": 525.91
+    },
+    {
+      "group": "Chocolate glaze",
+      "ingredient": "heavy-cream",
+      "text": "1/2 cup hot heavy cream",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "I have half a cup of hot cream in here",
+      "amount_note": "Video: 'hot cream'; the card says heavy whipping cream (120 mL).",
+      "t": 537.63
+    }
+  ],
+  "steps": [
+    {
+      "t": 318,
+      "text": "Make the pastry cream first, ideally a day ahead. Bring the milk to a boil with the split vanilla bean's seeds and pod, take it off the heat and let it infuse."
+    },
+    {
+      "t": 377,
+      "text": "Whisk the egg yolks with the sugar until paler and thicker, then whisk in the cornstarch, sifting it in to avoid lumps."
+    },
+    {
+      "t": 436,
+      "text": "Temper the yolks by whisking in about 1/4 cup of the hot milk, then slowly whisk in the rest."
+    },
+    {
+      "t": 462,
+      "text": "Strain the mixture back into the pan and whisk constantly over the heat until it thickens and the bubbles subside. Press plastic wrap onto the surface and chill for a few hours or overnight."
+    },
+    {
+      "t": 25,
+      "text": "For the choux, heat the oven to 425°F. Bring the butter, water, salt and sugar to a rolling boil over high heat."
+    },
+    {
+      "t": 40,
+      "text": "Off the heat, add the flour all at once and stir hard with a wooden spoon for 30-60 seconds, then return to the heat and stir about 30 seconds more, until the dough forms a ball."
+    },
+    {
+      "t": 66,
+      "text": "Move the dough to a stand mixer and beat on medium, adding the eggs one at a time and scraping the bowl, until the dough is silky and falls slowly from the paddle in a ribbon. Add the last egg gradually."
+    },
+    {
+      "t": 163,
+      "text": "Pipe the dough into long éclair strips, a few inches apart, on a parchment-lined sheet with a large star or round tip, using dabs of dough to hold the parchment down."
+    },
+    {
+      "t": 242,
+      "text": "Whisk the egg with the milk and brush it over the strips, using it to smooth out any points or misshapen spots."
+    },
+    {
+      "t": 298,
+      "text": "Bake at 425°F for 15 minutes, then at 375°F for 20-25 minutes more, until golden brown, turning the pans halfway. Cool the shells."
+    },
+    {
+      "t": 522,
+      "text": "For the glaze, chop the dark chocolate, pour the hot cream over it, leave for a few minutes and whisk until silky."
+    },
+    {
+      "t": 585,
+      "text": "Whip the heavy cream with the sugar until thick, add a splash of vanilla, and whisk or fold as much as you like into the cold pastry cream."
+    },
+    {
+      "t": 651,
+      "text": "Pipe the filling into each cooled shell through a small hole in the bottom with a filling tip until it feels heavy, or split the shells and fill them like sandwiches. Fill shortly before serving."
+    },
+    {
+      "t": 743,
+      "text": "Dip the tops of the éclairs in the chocolate glaze and let it set."
+    }
+  ]
+}

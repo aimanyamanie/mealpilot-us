@@ -1,0 +1,270 @@
+{
+  "slug": "chocolate-cake-preppy-kitchen",
+  "market": "US",
+  "title": "Chocolate Layer Cake with Chocolate Buttercream",
+  "summary": "A two-layer, devil's-food-style chocolate cake made with oil, milk and boiling water for a soft, moist crumb, covered in a dark, salted chocolate American buttercream.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/vI5w-fK25w4.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 35,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Chocolate Cake Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/ultimate-chocolate-cake/ ('Chocolate Cake Recipe'; 'Servings: 12'; prep 30 minutes, cook 35 minutes, total 1 hour 5 minutes; two 9-inch pans at 350°F). The card matches the video's cake exactly. Its buttercream differs slightly: 6 cups (720 g) powdered sugar where the video says 680 g, 1/4 to 1/2 cup (25-50 g) cocoa, and 3-4 Tbsp whole milk where the video uses a full 1/4 cup; the video amounts are used. Every amount comes from the video. Servings and times are the card's (the video bakes about 35 minutes too). Not in the times: cooling the layers completely before frosting. Liquid: he uses 1 cup boiling water (for his children); hot coffee is the alternative he names, excluded. Cake cocoa: natural cocoa powder; frosting cocoa: he switches to Dutch-process for a darker color, and says you can add more to taste (1/4 cup / about 25 g used). Vegetable oil uses the canola-oil slug. Frosting milk: 'milk or cream' (or sour cream, or brandy, dark rum or whiskey); he uses milk, whole milk per the card, a full 1/4 cup in total. Frosting salt: 'a generous quarter teaspoon'; plain salt (the card says salt; the cake uses kosher salt). Frosting counted in full: he says you will use every last drop. Not counted: baking spray or butter and parchment for the pans; the optional 1/4 tsp espresso powder (mentioned for a coffee version, not added); the cream-cheese or sour-cream swaps he suggests; the extra Tbsp of milk or cream for a frosting that has set up (if needed, not added); decorations (sprinkles, chocolate chips, cacao nibs), suggested only.",
+  "ingredients": [
+    {
+      "group": "Cake",
+      "ingredient": "flour-all-purpose",
+      "text": "2 cups (240 g) all-purpose flour",
+      "quantity": 240,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "adding two cups or 240 grams of all-purpose flour",
+      "t": 19.59
+    },
+    {
+      "group": "Cake",
+      "ingredient": "sugar",
+      "text": "2 cups (400 g) granulated sugar",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two cups of granulated sugar that's 400 grams",
+      "t": 47.91
+    },
+    {
+      "group": "Cake",
+      "ingredient": "cocoa-powder",
+      "text": "1/2 cup (50 g) natural cocoa powder",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "half a cup or 50 grams cocoa powder ... i'm using a natural cocoa powder",
+      "t": 66.96
+    },
+    {
+      "group": "Cake",
+      "ingredient": "baking-powder",
+      "text": "1 1/2 tsp baking powder",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one and a half teaspoons of baking powder",
+      "t": 77.28
+    },
+    {
+      "group": "Cake",
+      "ingredient": "baking-soda",
+      "text": "1 1/2 tsp baking soda",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one and a half teaspoons of baking soda",
+      "t": 79.5
+    },
+    {
+      "group": "Cake",
+      "ingredient": "kosher-salt",
+      "text": "1/2 tsp kosher salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of kosher salt",
+      "t": 96.42
+    },
+    {
+      "group": "Cake",
+      "ingredient": "canola-oil",
+      "text": "1/2 cup vegetable oil",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half a cup of veggie oil",
+      "t": 192.57
+    },
+    {
+      "group": "Cake",
+      "ingredient": "milk-whole",
+      "text": "1 cup (240 ml) whole milk",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup or 240 mils of whole milk",
+      "t": 209.85
+    },
+    {
+      "group": "Cake",
+      "ingredient": "vanilla-extract",
+      "text": "1 Tbsp vanilla extract",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "and one tablespoon of vanilla extract",
+      "t": 219.09
+    },
+    {
+      "group": "Cake",
+      "ingredient": "egg",
+      "text": "2 large eggs, room temperature",
+      "quantity": 2,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "add two large eggs",
+      "t": 226.95
+    },
+    {
+      "group": "Cake",
+      "ingredient": "water",
+      "text": "1 cup boiling water",
+      "quantity": 1,
+      "unit": "cup",
+      "preparation": "boiling",
+      "basis": "stated",
+      "evidence": "we're gonna add one cup of boiling water",
+      "t": 293.91
+    },
+    {
+      "group": "Cake",
+      "ingredient": "coffee-brewed",
+      "text": "1 cup hot coffee (alternative to the water)",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "you can use one cup of hot coffee",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 173.82
+    },
+    {
+      "group": "Chocolate buttercream",
+      "ingredient": "butter-unsalted",
+      "text": "3 sticks (1 1/2 cups, 338 g) unsalted butter, room temperature",
+      "quantity": 338,
+      "unit": "g",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "starting with three sticks or one and a half cups or 338 grams of unsalted butter",
+      "t": 398.52
+    },
+    {
+      "group": "Chocolate buttercream",
+      "ingredient": "powdered-sugar",
+      "text": "6 cups (680 g) powdered sugar, sifted",
+      "quantity": 680,
+      "unit": "g",
+      "preparation": "sifted",
+      "basis": "stated",
+      "evidence": "six cups or 680 grams of sifted powdered sugar",
+      "amount_note": "Video: 680 g; the card says 6 cups (720g). The transcript wins.",
+      "t": 431.34
+    },
+    {
+      "group": "Chocolate buttercream",
+      "ingredient": "cocoa-powder-dutch",
+      "text": "1/4 cup (about 25 g) Dutch-process cocoa powder, sifted (more to taste)",
+      "quantity": 25,
+      "unit": "g",
+      "preparation": "sifted",
+      "basis": "stated",
+      "evidence": "use a quarter cup or about 25 grams ... if you want to use more you can use more",
+      "t": 473.46
+    },
+    {
+      "group": "Chocolate buttercream",
+      "ingredient": "salt",
+      "text": "Generous 1/4 tsp salt",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "i'm adding in a generous quarter teaspoon",
+      "t": 560.94
+    },
+    {
+      "group": "Chocolate buttercream",
+      "ingredient": "vanilla-extract",
+      "text": "1 tsp vanilla extract (optional)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "i'm gonna add one teaspoon of vanilla in",
+      "t": 725.49
+    },
+    {
+      "group": "Chocolate buttercream",
+      "ingredient": "milk-whole",
+      "text": "1/4 cup whole milk (or cream), added in splashes",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "so i'm using a full quarter-cup here",
+      "t": 732.24
+    }
+  ],
+  "steps": [
+    {
+      "t": 7,
+      "text": "Heat the oven to 350°F. Grease two 9-inch round pans with baking spray or butter and line the bottoms with parchment."
+    },
+    {
+      "t": 20,
+      "text": "Sift the flour, sugar, cocoa powder, baking powder, baking soda and kosher salt into a large bowl, pressing any cocoa lumps through, then whisk until evenly mixed."
+    },
+    {
+      "t": 191,
+      "text": "In another bowl, whisk the oil, milk, vanilla and eggs until smooth."
+    },
+    {
+      "t": 252,
+      "text": "Whisk the wet mixture into the dry until almost combined, then whisk in the boiling water. The batter will be very thin."
+    },
+    {
+      "t": 327,
+      "text": "Divide the batter evenly between the pans (about 700 g each by scale)."
+    },
+    {
+      "t": 376,
+      "text": "Bake for about 35 minutes, until a skewer in the center comes out clean. Cool the layers completely."
+    },
+    {
+      "t": 395,
+      "text": "For the buttercream, beat the soft butter on medium for about 30 seconds until silky."
+    },
+    {
+      "t": 470,
+      "text": "Sift in the Dutch-process cocoa, add the salt and mix on low, scraping the bowl and beater well."
+    },
+    {
+      "t": 577,
+      "text": "Add the powdered sugar a cup or two at a time on low, alternating with splashes of milk and scraping the bowl down as you go."
+    },
+    {
+      "t": 724,
+      "text": "Mix in the vanilla and the last of the milk, keeping the frosting a little softer than you think it should be, then beat on medium for 1 minute until light and fluffy."
+    },
+    {
+      "t": 756,
+      "text": "Turn one layer onto a cake plate, peel off the parchment and spread about 1 cup of buttercream over it to the edges."
+    },
+    {
+      "t": 784,
+      "text": "Add the second layer and cover the top and sides with the rest of the buttercream, smoothing or swooping it as you like."
+    }
+  ]
+}

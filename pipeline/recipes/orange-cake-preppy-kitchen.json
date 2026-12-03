@@ -1,0 +1,227 @@
+{
+  "slug": "orange-cake-preppy-kitchen",
+  "market": "US",
+  "title": "Glazed Orange Loaf Cake",
+  "summary": "A moist oil-based loaf cake flavored with fresh orange juice and zest rubbed into the sugar, finished with a zesty orange glaze.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/OQpMvcvmxx0.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 70,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Amazing Orange Cake Recipe | Quick and Easy!' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/orange-cake/ ('Orange Cake'; 'Servings: 8 servings'; prep 15 minutes, cook 1 hour 10 minutes, cooling 15 minutes, total 1 hour 40 minutes; 8x4-inch loaf pan, 350°F). Servings and times are the card's and match the video (about 1 hour 10 minutes at 350°F). Not in the times: 15 minutes cooling in the pan and cooling to barely warm before glazing. The video states every cake amount, and they match the card. Oil: 'veggie oil' (canola-oil slug; he says any mild oil works). Glaze: he starts with 'a few tablespoons' of orange juice (about half an orange) and adds a little more until it drizzles; the card's 2 tablespoons is used and the extra splash is not counted. Glaze zest: 'the zest of half of an orange' with no measure; we estimate 1 1/2 tsp (a medium orange gives about 1 tbsp zest). The whole glaze is drizzled on the cake, so it counts in full. Not counted: butter (or baking spray) and the tablespoon of flour used to coat the pan; he tips the excess flour back into the bowl.",
+  "ingredients": [
+    {
+      "group": "Pan",
+      "ingredient": "butter-unsalted",
+      "text": "Butter for the pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "butter it up, you could also use baking spray",
+      "in_nutrition": false,
+      "excluded_reason": "pan grease; amount not stated",
+      "t": 11.04
+    },
+    {
+      "group": "Pan",
+      "ingredient": "flour-all-purpose",
+      "text": "1 tbsp flour to dust the pan",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "tablespoon of flour, just kick it around",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour; excess tipped back into the bowl",
+      "t": 26.95
+    },
+    {
+      "group": "Cake",
+      "ingredient": "flour-all-purpose",
+      "text": "2 1/2 cups (300 g) all-purpose flour",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 1/2 cups or 300 grams of all-purpose flour",
+      "t": 33.583
+    },
+    {
+      "group": "Cake",
+      "ingredient": "baking-powder",
+      "text": "3/4 tsp baking powder",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "three quarters of a teaspoon of baking powder",
+      "t": 50.73
+    },
+    {
+      "group": "Cake",
+      "ingredient": "salt",
+      "text": "1/4 tsp salt",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one quarter teaspoon of salt",
+      "t": 54.012
+    },
+    {
+      "group": "Cake",
+      "ingredient": "sugar",
+      "text": "1 cup (200 g) granulated sugar",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one cup of sugar in another bowl ... that's 200 grams",
+      "t": 74.53
+    },
+    {
+      "group": "Cake",
+      "ingredient": "orange-zest",
+      "text": "About 2 tbsp orange zest",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about two tablespoons of orange zest",
+      "t": 154.29
+    },
+    {
+      "group": "Cake",
+      "ingredient": "orange-juice",
+      "text": "3/4 cup fresh orange juice",
+      "quantity": "3/4",
+      "unit": "cup",
+      "preparation": "freshly squeezed",
+      "basis": "stated",
+      "evidence": "three quarters of a cup of orange juice",
+      "t": 282.84
+    },
+    {
+      "group": "Cake",
+      "ingredient": "vanilla-extract",
+      "text": "1 tbsp vanilla extract",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of vanilla extract",
+      "t": 387.64
+    },
+    {
+      "group": "Cake",
+      "ingredient": "canola-oil",
+      "text": "1 cup (240 ml) vegetable oil",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup, or 240 mills of veggie oil",
+      "t": 393.69
+    },
+    {
+      "group": "Cake",
+      "ingredient": "egg",
+      "text": "3 large eggs, room temperature",
+      "quantity": 3,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "we're adding three eggs",
+      "amount_note": "Video: 'three eggs', size not said; card: '3 large eggs'.",
+      "t": 430.34
+    },
+    {
+      "group": "Glaze",
+      "ingredient": "powdered-sugar",
+      "text": "1 cup (120 g) powdered sugar",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one cup of powdered sugar ... it's like 120 grams",
+      "t": 561.56
+    },
+    {
+      "group": "Glaze",
+      "ingredient": "orange-juice",
+      "text": "2 tbsp orange juice (about 1/2 orange), plus a splash if needed",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a few tablespoons of orange juice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/orange-cake/",
+      "amount_note": "Video: 'a few tablespoons', 'about half an orange', then a little more to thin. Card: '2 tablespoons orange juice (about 1/2 orange)'. The extra splash is not counted.",
+      "t": 566.21
+    },
+    {
+      "group": "Glaze",
+      "ingredient": "orange-zest",
+      "text": "Zest of 1/2 orange",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "the zest of half of an orange",
+      "amount_source": "our_estimate",
+      "amount_note": "Video and card: 'zest of 1/2 orange', no measure. Our estimate: a medium orange gives about 1 tbsp zest, so 1 1/2 tsp.",
+      "t": 581.7
+    }
+  ],
+  "steps": [
+    {
+      "t": 6,
+      "text": "Heat the oven to 350°F. Butter an 8x4-inch loaf pan (or use baking spray) and dust it with a little flour, tipping out the excess."
+    },
+    {
+      "t": 32,
+      "text": "Whisk together the flour, baking powder and salt (sift them if you like)."
+    },
+    {
+      "t": 74,
+      "text": "Put the sugar in a second bowl and zest the oranges into it, taking only the colored skin."
+    },
+    {
+      "t": 207,
+      "text": "Rub the zest into the sugar with your fingers until it is fragrant, tinted and clumps like wet sand."
+    },
+    {
+      "t": 282,
+      "text": "Squeeze 3/4 cup of fresh orange juice."
+    },
+    {
+      "t": 383,
+      "text": "Whisk the orange juice, vanilla, oil and room-temperature eggs into the orange sugar until smooth."
+    },
+    {
+      "t": 476,
+      "text": "Pour the wet mixture into the dry ingredients and fold gently with a spatula just until no streaks of flour remain."
+    },
+    {
+      "t": 517,
+      "text": "Pour the batter into the pan and bake about 1 hour 10 minutes, until a toothpick in the center comes out clean. Tent with foil if it browns too fast after 40-50 minutes."
+    },
+    {
+      "t": 543,
+      "text": "Cool in the pan for about 15 minutes, then turn out and cool until just barely warm."
+    },
+    {
+      "t": 555,
+      "text": "Whisk the powdered sugar, orange juice and zest into a thick glaze, adding drops of juice until it drizzles, and spoon it over the top of the cake."
+    }
+  ]
+}

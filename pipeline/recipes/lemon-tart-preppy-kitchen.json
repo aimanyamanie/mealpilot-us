@@ -1,0 +1,220 @@
+{
+  "slug": "lemon-tart-preppy-kitchen",
+  "market": "US",
+  "title": "Classic Lemon Curd Tart",
+  "summary": "A sweet buttery tart shell bound with cream and an egg yolk, blind-baked and filled with a silky stovetop lemon curd, then baked briefly to set and chilled.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/CD7igrXVgVE.json"
+  },
+  "cuisine": "French",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 40,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Classic Lemon Tart Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/lemon-merengue-tarts/ ('Lemon Tart Recipe'; 'Servings: 8 slices'; prep 20 minutes, cook 40 minutes, chill 4 hours 30 minutes, total 5 hours 30 minutes). Its ingredients match the video. The page at preppykitchen.com/lemon-tart/ is a different recipe (6 small tarts with white chocolate and Swiss meringue) and was not used. Servings and times are the card's. Not in the times: chilling the dough about 1 hour, freezing the lined tin 30 minutes, and chilling the baked tart at least 2 hours to overnight. Tin: 'right between a nine and a 10 inch' fluted tart tin. The video states every amount except the crust butter, which comes from the card ('½ cup cold unsalted butter cut into small pieces (113g)'). Lemon zest: the video says the zest of two lemons; the card's '2 tablespoons lemon zest (about 2 lemons)' is used for the amount. He strains the curd before filling, and the zest is caught in the sieve, so the zest is not counted. Cream for the crust is heavy cream per the card ('2 tablespoons cold heavy cream'). Egg sizes: the card says large for the curd eggs and yolks; the crust yolk has no size and is entered as large. Not counted: extra flour for rolling out (dusting flour) and the optional garnish of whipped cream, powdered sugar or berries (no amounts; he says it can be served plain).",
+  "ingredients": [
+    {
+      "group": "Tart crust",
+      "ingredient": "heavy-cream",
+      "text": "2 tbsp cold heavy cream",
+      "quantity": 2,
+      "unit": "tbsp",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "two tablespoons of cream",
+      "amount_note": "Heavy cream per the card ('2 tablespoons cold heavy cream').",
+      "t": 22.595
+    },
+    {
+      "group": "Tart crust",
+      "ingredient": "egg-yolk",
+      "text": "1 egg yolk",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "One egg yolk",
+      "t": 26.3
+    },
+    {
+      "group": "Tart crust",
+      "ingredient": "flour-all-purpose",
+      "text": "1 1/4 cups (150 g) all-purpose flour",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one and a quarter ... or 150 grams of all purpose flour",
+      "t": 36.45
+    },
+    {
+      "group": "Tart crust",
+      "ingredient": "salt",
+      "text": "1/4 tsp salt",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "A quarter teaspoon of salt",
+      "t": 40.93
+    },
+    {
+      "group": "Tart crust",
+      "ingredient": "sugar",
+      "text": "1/4 cup granulated sugar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one quarter cup of sugar",
+      "t": 45.6
+    },
+    {
+      "group": "Tart crust",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 cup (113 g) cold unsalted butter, cut into small pieces",
+      "quantity": 113,
+      "unit": "g",
+      "preparation": "cold, cut into small pieces",
+      "basis": "stated",
+      "evidence": "some ice cold butter from the fridge",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/lemon-merengue-tarts/",
+      "amount_note": "No amount in the video. Card: '½ cup cold unsalted butter cut into small pieces (113g)'.",
+      "t": 51.443
+    },
+    {
+      "group": "Tart crust",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour for rolling out",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "A little bit more flour as needed",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 145.9
+    },
+    {
+      "group": "Lemon curd",
+      "ingredient": "egg",
+      "text": "4 large eggs",
+      "quantity": 4,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "I need four eggs and two yolks",
+      "amount_note": "Size from the card ('4 large eggs').",
+      "t": 233.12
+    },
+    {
+      "group": "Lemon curd",
+      "ingredient": "egg-yolk",
+      "text": "2 large egg yolks",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "I need four eggs and two yolks",
+      "amount_note": "Size from the card ('2 large egg yolks').",
+      "t": 233.12
+    },
+    {
+      "group": "Lemon curd",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 cup (113 g) unsalted butter",
+      "quantity": 113,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "half a cup of butter, 113 grams",
+      "amount_note": "Unsalted per the card ('½ cup unsalted butter cubed (113g)').",
+      "t": 244.69
+    },
+    {
+      "group": "Lemon curd",
+      "ingredient": "sugar",
+      "text": "1 cup (200 g) granulated sugar",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "One cup of sugar, 200 grams",
+      "t": 247.86
+    },
+    {
+      "group": "Lemon curd",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 2 lemons (about 2 tbsp), strained out",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "the zest of two lemons",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/lemon-merengue-tarts/",
+      "amount_note": "Video: the zest of two lemons. Card: '2 tablespoons lemon zest (about 2 lemons)'.",
+      "in_nutrition": false,
+      "excluded_reason": "strained out of the curd before filling",
+      "t": 250.55
+    },
+    {
+      "group": "Lemon curd",
+      "ingredient": "lemon-juice",
+      "text": "1/2 cup fresh lemon juice",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half a cup of lemon juice",
+      "t": 273.29
+    }
+  ],
+  "steps": [
+    {
+      "t": 19,
+      "text": "Whisk the cream and egg yolk together. In a large bowl, whisk the flour, salt and sugar."
+    },
+    {
+      "t": 51,
+      "text": "Cut the cold butter into small pieces and rub it into the flour with your fingers until the mixture is shaggy and holds together when squeezed."
+    },
+    {
+      "t": 97,
+      "text": "Pour in the cream and yolk while mixing with a fork, work it into a dough, then chill about 1 hour."
+    },
+    {
+      "t": 127,
+      "text": "Roll the dough out on a lightly floured surface to about 12 inches, move it to a 9- to 10-inch fluted tart tin, press it into the edges (thickening the walls if needed) and trim. Freeze 30 minutes."
+    },
+    {
+      "t": 203,
+      "text": "Dock the frozen shell with a fork and bake at 375°F for about 20 minutes until light golden, then about 10 minutes more."
+    },
+    {
+      "t": 228,
+      "text": "For the curd, whisk the eggs and yolks in a bowl. In a pot, combine the butter, sugar, lemon zest and lemon juice and heat over medium, stirring, until the butter melts and it bubbles."
+    },
+    {
+      "t": 310,
+      "text": "Temper the eggs by slowly whisking in some of the hot lemon mixture, then the rest, and return everything to the pot. Whisk constantly over low heat until it thickens and starts to bubble."
+    },
+    {
+      "t": 377,
+      "text": "Strain the curd to remove the zest and any lumps, pour it into the baked shell and shake gently to level."
+    },
+    {
+      "t": 420,
+      "text": "Bake at 350°F for about 8 minutes, until the edge is set and the center still wobbles. Cool, then chill at least 2 hours or overnight."
+    },
+    {
+      "t": 431,
+      "text": "Remove the tin's ring, slide the tart off the base onto a plate, and serve plain or with whipped cream, powdered sugar or berries."
+    }
+  ]
+}

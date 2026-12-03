@@ -1,0 +1,210 @@
+{
+  "slug": "chocolate-lava-cake-preppy-kitchen",
+  "market": "US",
+  "title": "Chocolate Lava Cakes",
+  "summary": "Small, very rich individual chocolate cakes with a molten center: melted bittersweet chocolate and butter folded into whipped eggs and sugar with just a spoonful of flour, baked hot and fast in buttered ramekins.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/_hQAjxefiGQ.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 13,
+  "cook_minutes": 8,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Chocolate Lava Cake' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/molten-chocolate-cake/ ('Chocolate Lava Cake'; 'Servings: 6 cakes' in 4-5 oz ramekins; prep 13 minutes, cook 8 minutes, cool 1 minute, total 22 minutes; 450°F). Servings and times are the card's; in the video he fills several small ramekins plus one large one and bakes 8-12 minutes (6-7 for small ramekins). The video states every amount in the batter. Differences from the card (the transcript wins): salt is 'maybe almost half a teaspoon' in the video (he likes it salty and says a pinch is fine), entered as 1/2 tsp; the card says 1/8 tsp. Chocolate: he says six ounces, 'about a cup', 'about a 188' grams; 6 oz is 170 g and the card says 168 g, so the 6 oz is entered and the 188 g is treated as a slip. Flour: 'about two tablespoons, maybe two and a half'; 2 tbsp entered (the card's amount). Instant espresso powder (1/2 tsp, he calls it optional but adds it; the card leaves it out) uses the instant coffee powder record as a proxy. Bittersweet chocolate uses the 60-69% dark chocolate record. Not counted: butter for greasing the ramekins and the tablespoon of flour for dusting them (pan prep), the powdered sugar dusting (no amount), and the scoop of ice cream and strawberry served alongside (optional, no amount).",
+  "ingredients": [
+    {
+      "group": "Ramekins",
+      "ingredient": "butter-unsalted",
+      "text": "Butter for greasing the ramekins",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "wipe 'em ... with butter on the inside",
+      "in_nutrition": false,
+      "excluded_reason": "pan grease",
+      "t": 15.67
+    },
+    {
+      "group": "Ramekins",
+      "ingredient": "flour-all-purpose",
+      "text": "About 1 tbsp all-purpose flour for dusting the ramekins",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "tap in a little bit of flour ... A tablespoon",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour; excess tapped out",
+      "t": 43.82
+    },
+    {
+      "group": "Batter",
+      "ingredient": "chocolate-dark-60",
+      "text": "6 oz bittersweet chocolate (about 1 cup)",
+      "quantity": 6,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "six ounces of a nice ... bittersweet chocolate",
+      "amount_note": "Video: six ounces, 'about a cup', 'about a 188' g; 6 oz = 170 g and the card says 168 g, so 6 oz is entered.",
+      "t": 63.74
+    },
+    {
+      "group": "Batter",
+      "ingredient": "butter-unsalted",
+      "text": "1 stick (1/2 cup) unsalted butter, room temperature",
+      "quantity": 8,
+      "unit": "tbsp",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "One stick of unsalted butter at room temperature",
+      "amount_note": "One stick = 8 tbsp (rule 22). Card: '½ cup unsalted butter (113 g)'.",
+      "t": 72.43
+    },
+    {
+      "group": "Batter",
+      "ingredient": "egg",
+      "text": "2 large eggs",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "let's get two eggs and two egg yolks",
+      "amount_note": "Size from the card ('2 large eggs').",
+      "t": 87.67
+    },
+    {
+      "group": "Batter",
+      "ingredient": "egg-yolk",
+      "text": "2 large egg yolks",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "let's get two eggs and two egg yolks",
+      "amount_note": "Size from the card ('2 large egg yolks').",
+      "t": 87.67
+    },
+    {
+      "group": "Batter",
+      "ingredient": "coffee-instant",
+      "text": "1/2 tsp instant espresso powder (optional)",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of instant espresso",
+      "amount_note": "He calls it optional but adds it (rule 11). Instant coffee powder record as a proxy for instant espresso powder.",
+      "t": 120.58
+    },
+    {
+      "group": "Batter",
+      "ingredient": "salt",
+      "text": "Almost 1/2 tsp salt (or a pinch)",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "maybe almost half a teaspoon of salt",
+      "amount_note": "Video: 'maybe almost half a teaspoon' (he likes it salty; a pinch is fine). Card: '⅛ teaspoon salt'. The transcript's 1/2 tsp is entered.",
+      "t": 146.9
+    },
+    {
+      "group": "Batter",
+      "ingredient": "sugar",
+      "text": "1/4 cup granulated sugar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a quarter cup of sugar",
+      "t": 163.62
+    },
+    {
+      "group": "Batter",
+      "ingredient": "flour-all-purpose",
+      "text": "2 tbsp all-purpose flour (up to 2 1/2 tbsp)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about two tablespoons, maybe two and a half",
+      "amount_note": "Video: 'about two tablespoons, maybe two and a half'; 2 tbsp entered, matching the card ('2 tablespoons all-purpose flour').",
+      "t": 227.66
+    },
+    {
+      "group": "To serve",
+      "ingredient": "powdered-sugar",
+      "text": "Powdered sugar, for dusting",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "light dusting of powdered sugar",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 302.57
+    },
+    {
+      "group": "To serve",
+      "ingredient": "vanilla-ice-cream",
+      "text": "Scoop of ice cream, alongside (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "I'm adding a scoop, just to the side",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side, amount not stated",
+      "t": 308.05
+    },
+    {
+      "group": "To serve",
+      "ingredient": "strawberry",
+      "text": "Strawberry, to garnish (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "Garnish with a strawberry, if desired",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, optional",
+      "t": 311.27
+    }
+  ],
+  "steps": [
+    {
+      "t": 12,
+      "text": "Rub the inside of the ramekins with butter, add a little flour, turn to coat and tap out the excess."
+    },
+    {
+      "t": 62,
+      "text": "Put the chopped chocolate and butter in a bowl and microwave in short bursts until the butter melts, then whisk until smooth. Whisk in the espresso powder if using."
+    },
+    {
+      "t": 143,
+      "text": "Beat the eggs, yolks and salt, then add the sugar and beat (a mixer is easiest) until pale, thick and lemon-yellow."
+    },
+    {
+      "t": 205,
+      "text": "Fold the chocolate mixture into the eggs, then sprinkle in the flour and fold until just combined."
+    },
+    {
+      "t": 257,
+      "text": "Divide the batter among the ramekins."
+    },
+    {
+      "t": 274,
+      "text": "Bake at 450°F for about 8-12 minutes depending on ramekin size (6-7 minutes for small ones); a test cake first helps."
+    },
+    {
+      "t": 293,
+      "text": "Rest 1 minute, put a plate on top, invert and lift off the ramekin. Dust with powdered sugar and serve with ice cream or a strawberry if you like."
+    }
+  ]
+}

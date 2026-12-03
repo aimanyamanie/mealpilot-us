@@ -1,0 +1,274 @@
+{
+  "slug": "tres-leches-cake-preppy-kitchen",
+  "market": "US",
+  "title": "Tres Leches Cake with Mascarpone Cream",
+  "summary": "A big, tender white cake made by the reverse-creaming method with egg whites and sour cream, trimmed and soaked with whole, evaporated and sweetened condensed milk, then topped with whipped cream folded with mascarpone.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/nyZOSH8i5rA.json"
+  },
+  "cuisine": "Mexican",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 40,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Tres Leches Cake' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/tres-leches-cake/ ('Tres Leches Cake'; 'Servings: 12'; prep 15 minutes, cook 30 minutes, chill 1 hour, total 1 hour 45 minutes; 13x9-inch dish, 350°F). The card is a different, newer version: a separated-egg sponge with 2 cups (240 g) flour, 5 whole eggs, 1 1/4 cups sugar, no butter or sour cream, a 2/3-cup whole-milk soak and 2 cups cream with 2 Tbsp powdered sugar and no mascarpone. The video makes a much bigger reverse-creamed white cake in the same 9x13-inch pan, and every amount in this file is stated in the video, so nothing is taken from the card. Servings: estimated at 12, the card's count for the same 9x13 pan (judgment call; the video's cake is heavier, so pieces are bigger). Times: estimated; prep 15 minutes is the card's figure for its own method and cook 40 minutes is the video's bake ('about, I think, 40 minutes'). Not in the times: cooling the cake, the slow soak, and chilling. Sugar: he says '2 1/4 cups of sugar, or 480 grams' (2 1/4 cups is normally about 450 g); his 480 g is used. Salt: 'two teaspoons of salt', type not named, entered as table salt. The vanilla is Mexican vanilla extract; he says almond extract could replace it (not used here). Sour cream: he says plain yogurt or buttermilk also work (not used). The egg yolks are kept for another recipe and are not in the cake. Trimming: he cuts off the edges and the top crust and keeps them for snacking; trimming is optional in the video, so the whole batter is counted. Soak: he says you can add a little more or less whole milk; the stated 3/4 cup is used, and all the soak goes into the cake. Topping: he says 'half a cup of confectioners' sugar' but adds 'a little bit less than half a cup'; 1/2 cup is used. The mascarpone fold-in is called optional, but he adds it, so it counts (house rule 11). Not counted: the splash of vanilla in the cream (no amount), the strawberry and mint sprig garnish (no amount), and the parchment lining.",
+  "ingredients": [
+    {
+      "group": "Cake",
+      "ingredient": "flour-all-purpose",
+      "text": "3 2/3 cups (450 g) all-purpose flour",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three and two-thirds cups of all-purpose flour, or 450 grams",
+      "t": 20.61
+    },
+    {
+      "group": "Cake",
+      "ingredient": "sugar",
+      "text": "2 1/4 cups (480 g) granulated sugar",
+      "quantity": 480,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two and a quarter cups of sugar, or 480 grams",
+      "amount_note": "Video: '2 1/4 cups ... or 480 grams'; his grams are used.",
+      "t": 25.75
+    },
+    {
+      "group": "Cake",
+      "ingredient": "baking-powder",
+      "text": "2 tsp baking powder",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of baking powder",
+      "t": 35.51
+    },
+    {
+      "group": "Cake",
+      "ingredient": "salt",
+      "text": "2 tsp salt",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of salt",
+      "t": 40.17
+    },
+    {
+      "group": "Cake",
+      "ingredient": "butter-unsalted",
+      "text": "17 Tbsp unsalted butter, room temperature",
+      "quantity": 17,
+      "unit": "tbsp",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "17 tablespoons ... of unsalted butter, at room temperature",
+      "t": 205.2
+    },
+    {
+      "group": "Cake",
+      "ingredient": "sour-cream",
+      "text": "1/3 cup (80 ml) sour cream",
+      "quantity": "1/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one third of a cup of sour cream",
+      "t": 76.383
+    },
+    {
+      "group": "Cake",
+      "ingredient": "milk-whole",
+      "text": "1 1/2 cups whole milk",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one and a half cups of whole milk",
+      "t": 88.44
+    },
+    {
+      "group": "Cake",
+      "ingredient": "vanilla-extract",
+      "text": "1 Tbsp vanilla extract",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of a nice vanilla extract",
+      "t": 96.74
+    },
+    {
+      "group": "Cake",
+      "ingredient": "egg-white",
+      "text": "8 egg whites (from large eggs)",
+      "quantity": 8,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "eight egg whites",
+      "t": 124.98
+    },
+    {
+      "group": "Milk soak",
+      "ingredient": "milk-whole",
+      "text": "3/4 cup whole milk",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "three quarters of a cup of whole milk",
+      "t": 396.06
+    },
+    {
+      "group": "Milk soak",
+      "ingredient": "evaporated-milk",
+      "text": "1 can (12 fl oz) evaporated milk",
+      "quantity": 12,
+      "unit": "fl oz",
+      "basis": "stated",
+      "evidence": "a 12 fluid ounce can of evaporated milk",
+      "t": 407.03
+    },
+    {
+      "group": "Milk soak",
+      "ingredient": "sweetened-condensed-milk",
+      "text": "14 oz sweetened condensed milk",
+      "quantity": 14,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "14 ounces of this magical, sweetened, condensed milk",
+      "t": 411.87
+    },
+    {
+      "group": "Mascarpone cream",
+      "ingredient": "heavy-cream",
+      "text": "3 cups heavy cream",
+      "quantity": 3,
+      "unit": "cup",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "three cups of heavy cream",
+      "t": 634.082
+    },
+    {
+      "group": "Mascarpone cream",
+      "ingredient": "powdered-sugar",
+      "text": "1/2 cup (scant) confectioners' sugar",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half a cup of confectioners' sugar",
+      "amount_note": "Stated as 1/2 cup; he adds 'a little bit less than half a cup'. 1/2 cup is used.",
+      "t": 643.92
+    },
+    {
+      "group": "Mascarpone cream",
+      "ingredient": "vanilla-extract",
+      "text": "Splash of vanilla extract",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a splash of vanilla",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 682.74
+    },
+    {
+      "group": "Mascarpone cream",
+      "ingredient": "mascarpone",
+      "text": "8.8 oz (250 g) mascarpone, room temperature",
+      "quantity": 250,
+      "unit": "g",
+      "preparation": "room temperature, mashed smooth",
+      "basis": "stated",
+      "evidence": "8.8 ounce, or 250 gram container ... mascarpone cheese",
+      "amount_note": "Called optional, but he folds it in, so it is counted (house rule 11).",
+      "t": 704.4
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "strawberry",
+      "text": "Small strawberry, fanned, for garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "garnish it with a tiny strawberry",
+      "in_nutrition": false,
+      "excluded_reason": "garnish; amount not stated",
+      "t": 787.8
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "mint-fresh",
+      "text": "Mint sprig, for garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a sprig of mint",
+      "in_nutrition": false,
+      "excluded_reason": "garnish; amount not stated",
+      "t": 795.192
+    }
+  ],
+  "steps": [
+    {
+      "t": 16,
+      "text": "Sift the flour, sugar, baking powder and salt into a stand mixer bowl and whisk to combine."
+    },
+    {
+      "t": 75,
+      "text": "In another bowl or jug, whisk the sour cream, milk, vanilla and egg whites together (save the yolks for another use)."
+    },
+    {
+      "t": 205,
+      "text": "With the mixer on low, add the soft butter a tablespoon or so at a time and mix until the flour looks like fine, damp crumbs, scraping the bowl."
+    },
+    {
+      "t": 272,
+      "text": "Pour in half the wet mixture, mix and scrape, then add the rest and mix to a smooth batter. Finish by hand to catch any lumps."
+    },
+    {
+      "t": 313,
+      "text": "Line a 9x13-inch pan with parchment, snipping and folding the corners, and pour in the batter."
+    },
+    {
+      "t": 380,
+      "text": "Bake at 350°F (177°C) about 40 minutes, until a skewer comes out clean. Let it cool."
+    },
+    {
+      "t": 396,
+      "text": "Whisk the whole milk, evaporated milk and sweetened condensed milk together well so the condensed milk doesn't settle."
+    },
+    {
+      "t": 483,
+      "text": "Turn the cooled cake out, peel off the paper and, if you like, trim the edges and slice off the top crust with a serrated knife."
+    },
+    {
+      "t": 569,
+      "text": "Set the cake in a large dish, poke it all over with a fork if you like, and pour the milk mixture over it slowly so it can soak in."
+    },
+    {
+      "t": 634,
+      "text": "Whip the heavy cream with the confectioners' sugar and a splash of vanilla to soft peaks, without overbeating."
+    },
+    {
+      "t": 704,
+      "text": "Mash the room-temperature mascarpone until smooth and fold it into the whipped cream by hand."
+    },
+    {
+      "t": 745,
+      "text": "Spread the cream over the soaked cake, then cut and serve, garnished with a fanned strawberry and mint if you like."
+    }
+  ]
+}

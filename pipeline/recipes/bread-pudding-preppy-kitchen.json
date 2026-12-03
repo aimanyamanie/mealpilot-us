@@ -1,0 +1,243 @@
+{
+  "slug": "bread-pudding-preppy-kitchen",
+  "market": "US",
+  "title": "Brioche Bread Pudding with Brandy Sauce",
+  "summary": "Toasted brioche cubes soaked in a sweet vanilla custard and baked until golden, then spooned with a warm brown sugar white sauce spiked with brandy.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/seTr1k6usgE.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 70,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Decadent and EASY Bread Pudding Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/bread-pudding/ ('Bread Pudding with Vanilla Sauce'; 'Servings: 8'; prep 15 minutes, cook 1 hour 10 minutes, total 1 hour 25 minutes; 8-inch pan, 350°F). Servings and times are the card's; the video toasts the bread 10 minutes at 250°F and bakes 40-50 minutes at 350°F. The card is a newer version: its pudding adds 1 tsp cinnamon (not in the video, not counted) and its sauce is a different cornstarch sauce with cream and vanilla; the video's sauce is a butter-flour roux with milk, brown sugar and brandy, and all its amounts are stated in the video, so the sauce follows the video only. Custard: the video states butter (3 Tbsp), sugar (1/2 cup), milk (2 cups), salt (1/2 tsp) and vanilla (1 Tbsp), all matching the card. Taken from the card because the video gives no amount: the eggs ('time for the eggs'; card: 3 large eggs; judged the same custard, so stated) and the bread. Bread: the video says enough brioche to fill an 8x8-inch dish, cut in about 1-inch pieces, and he has some left over; the card says '6 cups stale bread, cut into 2-inch cubes (brioche or challah recommended)'. 6 cups of cubed brioche at about 40 g per cup = 240 g is our conversion (estimated). Brioche is a new slug (drafts/new_k37.csv); no SR Legacy brioche, so the lead picks the record (branded brioche bun or egg bread). Milk: he says only 'milk'; the card's pudding milk is whole milk, used for both the custard and the sauce milk (judgment call). Sauce brown sugar: entered as packed, following the card's sauce line ('½ cup packed light brown sugar'). Brandy: 3 'liberal' Tbsp stirred into the sauce off the heat; it is his chosen ingredient, not an option, so it is counted (house rule 18; first-named option, rule 9); he offers 2 Tbsp vanilla bean paste or extract instead (excluded as the alternative). He says some of the alcohol cooks off; we count the brandy as added. Sauce share: he spoons about half over the pudding straight from the oven and more over each served piece, and says you need not use all of it (leftover keeps and is good on ice cream). The sauce is made for this dessert and served on it, so it is counted in full (judgment call; the card also says to serve the rest alongside). Not counted: butter for greasing the dish (no amount), the powdered-sugar dusting he shows as the no-sauce option (no amount; alternative to the sauce), the optional few tablespoons of brandy in the custard (he does not add it), raisins or toasted pecans (mentioned only), and the cream or water to rescue a curdled sauce. About 1/3 cup of the custard is held back and spooned over dry spots at the end; it is part of the same batch.",
+  "ingredients": [
+    {
+      "group": "Bread",
+      "ingredient": "brioche",
+      "text": "About 6 cups brioche, cut in 1-inch cubes and lightly toasted (about 240 g)",
+      "quantity": 240,
+      "unit": "g",
+      "preparation": "cut in about 1-inch pieces; dried at 250°F for about 10 minutes if fresh",
+      "basis": "estimated",
+      "evidence": "so we're gonna use brioche",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: enough bread to fill an 8x8-inch dish, no weight. Card (https://preppykitchen.com/bread-pudding/): '6 cups stale bread, cut into 2-inch cubes (brioche or challah recommended)'. Our conversion: 6 cups x about 40 g per cup of cubed brioche = 240 g.",
+      "t": 40.71
+    },
+    {
+      "group": "Custard",
+      "ingredient": "butter-unsalted",
+      "text": "3 Tbsp unsalted butter",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "three tablespoons of butter",
+      "amount_note": "Video: 'three tablespoons of butter'. Unsalted per the card.",
+      "t": 118.82
+    },
+    {
+      "group": "Custard",
+      "ingredient": "sugar",
+      "text": "1/2 cup granulated sugar",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/2 a cup of sugar",
+      "t": 120.894
+    },
+    {
+      "group": "Custard",
+      "ingredient": "milk-whole",
+      "text": "2 cups whole milk, warmed",
+      "quantity": 2,
+      "unit": "cup",
+      "preparation": "warmed",
+      "basis": "stated",
+      "evidence": "two cups of milk",
+      "amount_note": "Video: 'two cups of milk'. Whole milk per the card ('2 cups whole milk (480 ml)').",
+      "t": 122.44
+    },
+    {
+      "group": "Custard",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/2 a teaspoon of salt",
+      "t": 127.86
+    },
+    {
+      "group": "Custard",
+      "ingredient": "vanilla-extract",
+      "text": "1 Tbsp vanilla extract",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of vanilla right now",
+      "t": 240.72
+    },
+    {
+      "group": "Custard",
+      "ingredient": "egg",
+      "text": "3 large eggs",
+      "quantity": 3,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "now it's time for the eggs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/bread-pudding/",
+      "amount_note": "Video: 'the eggs', no count. Card: '3 large eggs'.",
+      "t": 249.9
+    },
+    {
+      "group": "Brandy sauce",
+      "ingredient": "milk-whole",
+      "text": "2 cups whole milk, heated",
+      "quantity": 2,
+      "unit": "cup",
+      "preparation": "heated until very hot",
+      "basis": "stated",
+      "evidence": "i have two cups of milk that i scalded",
+      "amount_note": "Video: 'two cups of milk'. Whole milk assumed, as in the card's pudding (the card's sauce is a different recipe).",
+      "t": 335.51
+    },
+    {
+      "group": "Brandy sauce",
+      "ingredient": "butter-unsalted",
+      "text": "2 Tbsp unsalted butter",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "i'm adding two tablespoons of butter",
+      "t": 343.89
+    },
+    {
+      "group": "Brandy sauce",
+      "ingredient": "flour-all-purpose",
+      "text": "2 Tbsp all-purpose flour",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add in two tablespoons of flour",
+      "t": 357.33
+    },
+    {
+      "group": "Brandy sauce",
+      "ingredient": "brown-sugar",
+      "text": "1/2 cup brown sugar",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "packed",
+      "basis": "stated",
+      "evidence": "add in 1/2 cup of brown sugar",
+      "amount_note": "Video: '1/2 cup of brown sugar'. Entered as packed, as the card's sauce line says ('½ cup packed light brown sugar (110 g)').",
+      "t": 384.949
+    },
+    {
+      "group": "Brandy sauce",
+      "ingredient": "brandy",
+      "text": "3 generous Tbsp brandy",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "three tablespoons, ... that's a very liberal three tablespoons of brandy",
+      "t": 410.88
+    },
+    {
+      "group": "Brandy sauce",
+      "ingredient": "vanilla-extract",
+      "text": "Or 2 Tbsp vanilla bean paste or vanilla extract, instead of the brandy",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two tablespoons of ... vanilla bean paste or vanilla extract instead",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 419.84
+    },
+    {
+      "group": "Optional",
+      "ingredient": "powdered-sugar",
+      "text": "Powdered sugar for dusting, if not making the sauce",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "just a little bit of powdered sugar",
+      "in_nutrition": false,
+      "excluded_reason": "garnish with no amount; offered instead of the sauce",
+      "t": 439.43
+    },
+    {
+      "group": "Pan",
+      "ingredient": "butter-unsalted",
+      "text": "Butter for greasing the dish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little butter goes a long way",
+      "in_nutrition": false,
+      "excluded_reason": "greasing the pan; amount not stated",
+      "t": 184.17
+    }
+  ],
+  "steps": [
+    {
+      "t": 23,
+      "text": "Cut enough brioche to fill an 8x8-inch baking dish into rough 1-inch pieces."
+    },
+    {
+      "t": 83,
+      "text": "If the bread is fresh rather than stale, spread it on a baking sheet and dry it at 250°F for about 10 minutes, watching that it does not scorch."
+    },
+    {
+      "t": 117,
+      "text": "In a pot, combine the butter, sugar, warmed milk and salt. Heat over medium until it just scalds, with small bubbles at the edge, the butter melted and the sugar dissolved. Take it off the heat and let it cool to warm."
+    },
+    {
+      "t": 176,
+      "text": "Lightly butter the dish and fill it with the bread, tearing big pieces and pushing them around to close gaps. Set some crusty pieces on top for contrast."
+    },
+    {
+      "t": 228,
+      "text": "Once the milk mixture is warm but not hot, whisk in the vanilla and then the eggs until smooth. Heat the oven to 350°F."
+    },
+    {
+      "t": 266,
+      "text": "Hold back about 1/3 cup of custard and pour the rest over the bread. Press the bread gently so it sinks and soaks, then spoon the reserved custard over any dry pieces."
+    },
+    {
+      "t": 304,
+      "text": "Bake at 350°F for about 40-50 minutes, until golden on top. If the edges start to burn near the end, cover with foil (he covered it for the last 10 minutes or so)."
+    },
+    {
+      "t": 335,
+      "text": "For the sauce, heat the milk until very hot. Melt the butter in a small pot, whisk in the flour and cook about a minute. Slowly whisk in the hot milk, then the brown sugar, and keep whisking until it thickens, watching that it does not boil over."
+    },
+    {
+      "t": 407,
+      "text": "Off the heat, stir in the brandy (or vanilla) and let the sauce cool slightly."
+    },
+    {
+      "t": 452,
+      "text": "Spoon about half the sauce over the hot pudding and let it soak in for a minute. Cut into pieces and top each with more sauce. If the sauce curdles, blend it while warm, adding a tiny splash of cream or water if needed."
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "slug": "sweet-potato-casserole-preppy-kitchen",
+  "market": "US",
+  "title": "Sweet Potato Casserole with Marshmallows and Pecans",
+  "summary": "Oven-baked sweet potatoes mashed with brown sugar, butter, eggs, cinnamon and vanilla, folded with toasted pecans and baked under mini marshmallows and more pecans.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/EQoqBJUp6mc.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 70,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Sweet Potato Casserole' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/sweet-potato-casserole-with-pecan-topping/ (/sweet-potato-casserole/ shows the same card; 8 to 10 servings, we use 8; prep 20 min, cook 40 min). The card is a different version from the video: it boils peeled cubes, uses less sugar in the filling plus milk, and tops with a brown sugar, flour, butter and pecan crumble with no marshmallows. So only the sweet potato weight is taken from the site, as an estimate; every other counted amount is stated in the video. Sweet potatoes: the video gives no amount; the card's notes say to bake 3 pounds of whole sweet potatoes when roasting instead of boiling, so we count 3 lb as bought, whole and unpeeled (the ends and skins are discarded after baking, so the lead may want to apply USDA's refuse). Butter: he says '1/4 cup, or about 70 grams'; 1/4 cup of butter is about 57 g (the card says 56 g), so we count 1/4 cup and ignore the 70 g. Pecans: 'about a cup' chopped, 1/2 cup folded in and the rest sprinkled on top; weighed with the card's '1 cup pecan halves, chopped (90 g)'. He toasts them at 350°F for about 10 minutes (optional step). Marshmallows: he says about 2 cups of mini marshmallows, that you can use more, that he is using more today, and that 2 cups is most of a package; we count 2 cups (the article's marshmallow variation calls for a 10-ounce bag, which we do not use). Servings: from the card's version, which uses the same 9x13-inch dish and 3 lb of sweet potatoes. Times: prep from the card; cook is the video's 40 to 45 minutes baking the potatoes at 400°F plus about 25 minutes at 375°F, so estimated. Not counted: the optional 2 Tbsp dark rum or bourbon (optional alcohol, not added) and the light brushing of butter on the dish (pan grease).",
+  "ingredients": [
+    {
+      "group": "Filling",
+      "ingredient": "sweet-potato",
+      "text": "3 lb sweet potatoes, whole (baked, then peeled)",
+      "quantity": 1089,
+      "unit": "g",
+      "preparation": "baked whole, tips and skins removed",
+      "basis": "estimated",
+      "evidence": "we're gonna bake our sweet potatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/sweet-potato-casserole-with-pecan-topping/",
+      "amount_note": "No amount in the video. The card's version boils '3 pounds sweet potatoes, peeled and cubed (1.35 kg)'; its notes say to roast '3 pounds of whole sweet potatoes for the filling' instead. Estimated because the card is a different version; weight is as bought, whole and unpeeled. As bought: 3 lb = 1361 g. Counted 1089 g as roasted flesh: 80% of the whole sweet potatoes after skin and ends (our estimate).",
+      "t": 22.1
+    },
+    {
+      "group": "Filling",
+      "ingredient": "egg",
+      "text": "2 eggs, room temperature",
+      "quantity": 2,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "two room temperature eggs",
+      "t": 148.96
+    },
+    {
+      "group": "Filling",
+      "ingredient": "brown-sugar",
+      "text": "3/4 cup packed brown sugar",
+      "quantity": "3/4",
+      "unit": "cup",
+      "qualifier": "packed",
+      "basis": "stated",
+      "evidence": "3/4 of a cup of packed brown sugar",
+      "t": 153.42
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cinnamon",
+      "text": "1/2 teaspoon ground cinnamon",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/2 a teaspoon of cinnamon",
+      "t": 162.505
+    },
+    {
+      "group": "Filling",
+      "ingredient": "vanilla-extract",
+      "text": "1 teaspoon vanilla extract",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one teaspoon-ish of vanilla",
+      "t": 171.58
+    },
+    {
+      "group": "Filling",
+      "ingredient": "salt",
+      "text": "1 teaspoon salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one teaspoon of salt",
+      "t": 171.58
+    },
+    {
+      "group": "Filling",
+      "ingredient": "butter-unsalted",
+      "text": "1/4 cup butter, melted",
+      "quantity": "1/4",
+      "unit": "cup",
+      "preparation": "melted",
+      "basis": "stated",
+      "evidence": "i'm adding 1/4 cup,...or about 70 grams of melted butter",
+      "amount_note": "Video: '1/4 cup, or about 70 grams'. 1/4 cup butter is about 57 g (card: 56 g), so we count 1/4 cup; unsalted per the card.",
+      "t": 176.8
+    },
+    {
+      "group": "Filling",
+      "ingredient": "rum",
+      "text": "2 tablespoons dark rum (optional)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two tablespoons of dark rum",
+      "in_nutrition": false,
+      "excluded_reason": "optional alcohol",
+      "t": 190.63
+    },
+    {
+      "group": "Filling",
+      "ingredient": "bourbon",
+      "text": "or 2 tablespoons bourbon (optional)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "or bourbon to this",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 193.75
+    },
+    {
+      "group": "Filling",
+      "ingredient": "butter-unsalted",
+      "text": "Butter, to brush the dish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "just a very light brushing of butter",
+      "in_nutrition": false,
+      "excluded_reason": "pan grease",
+      "t": 228.39
+    },
+    {
+      "group": "Pecans and topping",
+      "ingredient": "pecans",
+      "text": "About 1 cup (90 g) pecans, toasted and roughly chopped, divided",
+      "quantity": 90,
+      "unit": "g",
+      "preparation": "toasted, roughly chopped, divided",
+      "basis": "stated",
+      "evidence": "roughly chop...about a cup of pecans",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/sweet-potato-casserole-with-pecan-topping/",
+      "amount_note": "Video: about a cup of pecans, chopped; half folded in, the rest on top. Card: '1 cup pecan halves, chopped (90 g)'. Same amount; we use the card's weight.",
+      "t": 48.97
+    },
+    {
+      "group": "Pecans and topping",
+      "ingredient": "marshmallows",
+      "text": "About 2 cups mini marshmallows",
+      "quantity": 2,
+      "unit": "cup",
+      "qualifier": "miniature",
+      "basis": "stated",
+      "evidence": "two cups...or so of mini marshmallows",
+      "t": 276.11
+    }
+  ],
+  "steps": [
+    {
+      "t": 22,
+      "text": "Set the sweet potatoes on a baking sheet, prick the tops with a fork and bake at 400°F for 40 to 45 minutes, depending on size, until soft."
+    },
+    {
+      "t": 48,
+      "text": "While they cool a little, roughly chop the pecans. If you like, toast them at 350°F for about 10 minutes, stirring halfway."
+    },
+    {
+      "t": 67,
+      "text": "Cut the tips off the sweet potatoes, split them, peel away the skins and put the flesh in a large bowl."
+    },
+    {
+      "t": 107,
+      "text": "Mash the sweet potatoes thoroughly, for example with a ricer, to break up the fibers."
+    },
+    {
+      "t": 141,
+      "text": "Add the eggs, brown sugar, cinnamon, vanilla, salt and melted butter and beat with a hand mixer (or whisk) until fairly smooth."
+    },
+    {
+      "t": 216,
+      "text": "Lightly butter a 9x13-inch baking dish."
+    },
+    {
+      "t": 237,
+      "text": "Fold half of the chopped pecans into the sweet potatoes, then spread the mixture evenly in the dish."
+    },
+    {
+      "t": 271,
+      "text": "Cover the top with an even layer of mini marshmallows, then scatter over the remaining pecans."
+    },
+    {
+      "t": 308,
+      "text": "Bake at 375°F for about 25 minutes, until the marshmallows are lightly browned."
+    }
+  ]
+}

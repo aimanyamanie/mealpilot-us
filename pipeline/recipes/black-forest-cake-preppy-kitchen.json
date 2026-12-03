@@ -1,0 +1,367 @@
+{
+  "slug": "black-forest-cake-preppy-kitchen",
+  "market": "US",
+  "title": "Black Forest Cake",
+  "summary": "Three tall buttermilk chocolate cake layers soaked in a cherry syrup and stacked with kirsch whipped cream and fresh halved cherries, finished with a thin ganache top, chocolate shavings on the sides and cherry-topped cream dollops.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/nI0QWpuGTwg.json"
+  },
+  "cuisine": "German",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "estimated",
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Black Forest Cake' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/1479-2/ ('The Best Black Forest Cake'; '12 servings'; prep 30 minutes, cook 30 minutes, cool 1 hour 20 minutes, total 2 hours 20 minutes). That card is a different, later version (an oil, sour cream and espresso cake in two 8-inch pans split into four layers, macerated cherries with kirsch, 4 cups cream), so no amounts were taken from it; the video states nearly every amount itself. Servings: the card's 12 is used as our estimate for the video's similar-sized cake (three 6-inch layers, very tall; he says two 8-inch pans also work). Times: the card's prep and cook times; the video bakes 25-30 minutes at 350°F. Not in the times: cooling the layers and the syrup, and assembly. Syrup: he says only 'equal parts sugar and water' with no amount; 1/2 cup each is our estimate. He makes the kid-friendly syrup with half a cup of pitted, halved cherries boiled and muddled in it (counted), not the classic kirsch syrup (kirsch there is an alternative, not counted). All the syrup is spooned onto the layers. Kirsch in the whipped cream (1 1/2 tbsp): he adds it and calls it integral, but the card marks it optional (vanilla as the swap), so it is excluded as optional alcohol (rule 11; judgment call). Kirsch uses the brandy record on its excluded lines. Ganache: 'about 1/4 cup or so, maybe 1/3 cup' of bittersweet or semisweet chocolate; the lower 1/4 cup is used and converted to 42 g (our estimate, using his own 1 cup chopped chocolate = about 6 oz from his lava cake video) with 2 tbsp cream. Chocolate shavings: he used 'about four ounces' pressed on the sides (8 oz for more coverage); 4 oz counted because he states it (judgment call: a decoration with a stated amount). The chocolate for the ganache and shavings uses the 60-69% dark chocolate record (he says bittersweet or semisweet for the ganache; the shaving bar type is not named). Cocoa powder type is not named ('use a nice cocoa powder'); the natural unsweetened record is used (the card uses Dutch-process). Brewed coffee is 1 tbsp. The whole whipped cream batch (1 1/2 pints cream) is counted; he uses it for filling, coating and the dollops and mentions no leftover. Cherries are fresh sweet cherries, pitted and halved (he says frozen are too soft). Not counted: butter and the tablespoon of flour for preparing the pans (pan prep), and the reserved whole cherries on top (decoration, no amount). He says regular milk soured with 1 tbsp vinegar can replace the buttermilk; not counted.",
+  "ingredients": [
+    {
+      "group": "Pans",
+      "ingredient": "butter-unsalted",
+      "text": "Butter for greasing the pans",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "butter and flour my cake pans",
+      "in_nutrition": false,
+      "excluded_reason": "pan grease",
+      "t": 30.29
+    },
+    {
+      "group": "Pans",
+      "ingredient": "flour-all-purpose",
+      "text": "1 tbsp flour for dusting the pans",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of flour to coat my pans",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 57.25
+    },
+    {
+      "group": "Chocolate cake",
+      "ingredient": "flour-all-purpose",
+      "text": "2 cups (240 g) all-purpose flour",
+      "quantity": 240,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "240 grams, or 2 cups, of all-purpose flour",
+      "t": 84.32
+    },
+    {
+      "group": "Chocolate cake",
+      "ingredient": "cocoa-powder",
+      "text": "1/2 cup unsweetened cocoa powder",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/2 cup of cocoa powder",
+      "amount_note": "Type not named; natural unsweetened record used.",
+      "t": 90.93
+    },
+    {
+      "group": "Chocolate cake",
+      "ingredient": "salt",
+      "text": "3/4 tsp salt",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "3/4 teaspoon of salt",
+      "t": 101.4
+    },
+    {
+      "group": "Chocolate cake",
+      "ingredient": "baking-powder",
+      "text": "1/2 tsp baking powder",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/2 teaspoon of baking powder",
+      "t": 108.658
+    },
+    {
+      "group": "Chocolate cake",
+      "ingredient": "baking-soda",
+      "text": "1/2 tsp baking soda",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/2 teaspoon of baking soda",
+      "t": 111.68
+    },
+    {
+      "group": "Chocolate cake",
+      "ingredient": "egg",
+      "text": "2 eggs",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two eggs and two yolks",
+      "amount_note": "Size not stated; entered as large.",
+      "t": 136.55
+    },
+    {
+      "group": "Chocolate cake",
+      "ingredient": "egg-yolk",
+      "text": "2 egg yolks",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two eggs and two yolks",
+      "amount_note": "Size not stated; entered as large.",
+      "t": 136.55
+    },
+    {
+      "group": "Chocolate cake",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup (226 g) unsalted butter",
+      "quantity": 226,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one cup, or 226 grams ... of unsalted butter",
+      "t": 156.21
+    },
+    {
+      "group": "Chocolate cake",
+      "ingredient": "sugar",
+      "text": "1 1/2 cups (300 g) granulated sugar",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 grams ... or 1 1/2 cups, of regular granulated sugar",
+      "t": 167.8
+    },
+    {
+      "group": "Chocolate cake",
+      "ingredient": "coffee-brewed",
+      "text": "1 tbsp freshly brewed coffee",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of freshly brewed coffee",
+      "t": 209.12
+    },
+    {
+      "group": "Chocolate cake",
+      "ingredient": "buttermilk",
+      "text": "1 cup buttermilk",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup of buttermilk",
+      "t": 221.69
+    },
+    {
+      "group": "Cherry syrup",
+      "ingredient": "sugar",
+      "text": "Sugar, equal parts with the water (about 1/2 cup)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "equal parts sugar and water",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'equal parts sugar and water', no amount. 1/2 cup each is our estimate for soaking three 6-inch layers (the card's different syrup comes to 2/3 cup).",
+      "t": 342.59
+    },
+    {
+      "group": "Cherry syrup",
+      "ingredient": "water",
+      "text": "Water, equal parts with the sugar (about 1/2 cup)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "equal parts sugar and water",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'equal parts sugar and water', no amount. 1/2 cup each is our estimate.",
+      "t": 342.59
+    },
+    {
+      "group": "Cherry syrup",
+      "ingredient": "cherries-sweet",
+      "text": "1/2 cup fresh cherries, pitted and halved, boiled and muddled in the syrup",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "without pits",
+      "preparation": "pitted, halved, muddled",
+      "basis": "stated",
+      "evidence": "add in half a cup of cherries",
+      "t": 360.37
+    },
+    {
+      "group": "Cherry syrup",
+      "ingredient": "brandy",
+      "text": "Kirsch (classic option, instead of the cherries)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "it's with Kirsche, which is a cherry brandy",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 350.01
+    },
+    {
+      "group": "Kirsch whipped cream",
+      "ingredient": "heavy-cream",
+      "text": "1 1/2 pints (3 cups) cold heavy whipping cream",
+      "quantity": "1 1/2",
+      "unit": "pint",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "1 1/2 pints of heavy whipping cream, cold",
+      "t": 696.16
+    },
+    {
+      "group": "Kirsch whipped cream",
+      "ingredient": "powdered-sugar",
+      "text": "1/3 cup powdered sugar",
+      "quantity": "1/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/3 cup of powdered sugar",
+      "t": 711.16
+    },
+    {
+      "group": "Kirsch whipped cream",
+      "ingredient": "brandy",
+      "text": "1 1/2 tbsp kirsch (or 1 1/2 tbsp vanilla)",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 1/2 tablespoons of Kirsche",
+      "in_nutrition": false,
+      "excluded_reason": "optional alcohol",
+      "t": 719.67
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cherries-sweet",
+      "text": "About 2 cups fresh cherries, pitted and halved",
+      "quantity": 2,
+      "unit": "cup",
+      "qualifier": "without pits",
+      "preparation": "pitted, halved",
+      "basis": "stated",
+      "evidence": "about two cups of halved cherries",
+      "t": 568.45
+    },
+    {
+      "group": "Ganache",
+      "ingredient": "chocolate-dark-60",
+      "text": "About 1/4 cup (to 1/3 cup) bittersweet or semisweet chocolate",
+      "quantity": 42,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about 1/4 cup or so ... maybe 1/3 cup, of bittersweet or semisweet chocolate",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'about 1/4 cup or so, maybe 1/3 cup'. The lower 1/4 cup is used and converted at his own 1 cup chopped chocolate = about 6 oz (170 g): 170 / 4 = 42 g.",
+      "t": 497.86
+    },
+    {
+      "group": "Ganache",
+      "ingredient": "heavy-cream",
+      "text": "2 tbsp heavy cream",
+      "quantity": 2,
+      "unit": "tbsp",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "two tablespoons of cream",
+      "t": 506.34
+    },
+    {
+      "group": "Decoration",
+      "ingredient": "chocolate-dark-60",
+      "text": "About 4 oz chocolate, shaved, pressed onto the sides",
+      "quantity": 4,
+      "unit": "oz",
+      "preparation": "shaved",
+      "basis": "stated",
+      "evidence": "about four ounces of chocolate",
+      "amount_note": "He used about 4 oz and says up to 8 oz for more coverage; 4 oz counted. Bar type not named; 60-69% dark chocolate record used.",
+      "t": 548.35
+    },
+    {
+      "group": "Decoration",
+      "ingredient": "cherries-sweet",
+      "text": "Reserved whole cherries, one on each dollop",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "reserve a certain number of cherries",
+      "in_nutrition": false,
+      "excluded_reason": "decoration, amount not stated",
+      "t": 641.87
+    }
+  ],
+  "steps": [
+    {
+      "t": 17,
+      "text": "Butter and flour three 6-inch cake pans (or two 8-inch pans)."
+    },
+    {
+      "t": 80,
+      "text": "Sift the flour, cocoa, salt, baking powder and baking soda into a bowl and whisk."
+    },
+    {
+      "t": 137,
+      "text": "Beat the butter for a minute in a stand mixer with the paddle, add the sugar and beat until light and fluffy. Add the eggs and yolks one at a time on medium, then the coffee."
+    },
+    {
+      "t": 222,
+      "text": "On low speed, add the dry mix in three parts, alternating with the buttermilk. Finish folding by hand."
+    },
+    {
+      "t": 280,
+      "text": "Divide the batter evenly among the pans and bake at 350°F for 25-30 minutes, until springy and a skewer comes out clean."
+    },
+    {
+      "t": 326,
+      "text": "For the syrup, bring equal parts sugar and water to a boil with the halved, pitted cherries, muddle the cherries and boil about a minute. Chill until no longer hot. (For a classic syrup, add kirsch after boiling instead.)"
+    },
+    {
+      "t": 410,
+      "text": "Turn out the layers, then spoon all the syrup over them and let them soak and cool."
+    },
+    {
+      "t": 496,
+      "text": "Microwave the chocolate and cream for the ganache in 20-second bursts, stir until smooth and set aside. Warm a chocolate bar slightly and shave it into curls with a knife."
+    },
+    {
+      "t": 568,
+      "text": "Halve and pit about 2 cups of firm fresh cherries, keeping some pretty whole ones for the top."
+    },
+    {
+      "t": 696,
+      "text": "Whip the cold cream with the powdered sugar and kirsch (or vanilla), low then high, until very firm but not grainy; finish by hand if needed."
+    },
+    {
+      "t": 785,
+      "text": "Pipe cream onto the first layer, stand the cherry halves in it to support the next layer, cover with a little more cream and repeat. Add the top layer."
+    },
+    {
+      "t": 838,
+      "text": "Cover the top and sides with a thin, smooth layer of cream (a skewer through the center helps if it leans) and pipe a few dollops on top."
+    },
+    {
+      "t": 921,
+      "text": "Warm the ganache until just spreadable and spread a circle on top, then press the chocolate shavings onto the sides with cold hands."
+    },
+    {
+      "t": 965,
+      "text": "Pipe dollops around the top with a closed star tip and set a cherry on each. Serve the same day for best texture."
+    }
+  ]
+}

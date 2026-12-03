@@ -1,0 +1,120 @@
+{
+  "slug": "lemon-curd-preppy-kitchen",
+  "market": "US",
+  "title": "Silky Lemon Curd",
+  "summary": "A thick, tangy lemon curd of egg yolks, lemon-zest sugar and fresh lemon juice cooked gently in a heavy pot, finished with cold butter and strained smooth.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/zzLKoP1SPvU.json"
+  },
+  "cuisine": "British",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 12,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Lemon Curd' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/lemon-curd/ (yield 1.5 cups, listed as the servings; prep 15 minutes, cook 10 minutes, cooling 2 hours, total 2 hours 25 minutes). A component (filling for cakes, cupcakes, roll cakes; spread). Servings are our estimate: 1.5 cups at 2 Tbsp per use = 12 servings (rule 14). Times are the card's; the 2-hour cooling in the fridge is not in them. The video states the sugar (1 cup, 200 g), the six egg yolks, the lemon juice and the butter (1/2 cup, 113 g). Lemon juice: he says 'about half a cup or maybe, like, 100mL, little bit less if you want'; 100 mL is counted (card: 7 tablespoons, 100 mL). Lemon zest: he zests two lemons into the sugar ('I suggest two', three is fine); the card says 2 tablespoons zest from 2 lemons. He strains the finished curd specifically to remove the zest, so the zest is not counted (judgment call; its flavor stays in the sugar, its nutrients are negligible). One yolk broke while separating, so a little white went in with the yolks (he says this is fine); not adjusted. Pulsing the zest with the sugar in a food processor is optional (mince the zest and rub it into the sugar in a bag instead). Straining is optional; he does it. Not used: a double boiler (he cooks directly over low heat in a heavy pot). Uses he mentions: lemon cake filling, lemon cupcakes, his mother's lemon roll cake.",
+  "ingredients": [
+    {
+      "group": "Lemon sugar",
+      "ingredient": "sugar",
+      "text": "1 cup (200 g) granulated sugar",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one cup, or 200 grams ... of regular old granulated sugar",
+      "t": 56.7
+    },
+    {
+      "group": "Lemon sugar",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 2 lemons (about 2 Tbsp), pulsed into the sugar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "zesting some lemons in here ... i suggest two",
+      "in_nutrition": false,
+      "excluded_reason": "strained out of the finished curd",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/lemon-curd/",
+      "amount_note": "Video: two lemons, no zest measure. Card: '2 tablespoons lemon zest (from 2 lemons)'.",
+      "t": 64.19
+    },
+    {
+      "group": "Curd",
+      "ingredient": "lemon-juice",
+      "text": "About 1/2 cup (100 mL) fresh lemon juice, strained",
+      "quantity": 100,
+      "unit": "ml",
+      "preparation": "freshly squeezed and strained",
+      "basis": "stated",
+      "evidence": "measure out about half a cup ... or maybe, like, 100ml",
+      "amount_note": "He says 'about half a cup or maybe, like, 100mL, little bit less if you want'; 100 mL counted. Card: '7 tablespoons lemon juice (100 mL)'.",
+      "t": 157.75
+    },
+    {
+      "group": "Curd",
+      "ingredient": "egg-yolk",
+      "text": "6 large egg yolks",
+      "quantity": 6,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "now it's time for six egg yolks",
+      "amount_note": "Size from the card: '6 large egg yolks'.",
+      "t": 269.9
+    },
+    {
+      "group": "Curd",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 cup (113 g) cold unsalted butter, cut into tablespoon pieces",
+      "quantity": 113,
+      "unit": "g",
+      "preparation": "cold, cut into tablespoon-sized pieces",
+      "basis": "stated",
+      "evidence": "1/2 of a cup, or 113 grams ... of cold butter",
+      "amount_note": "Video: 'cold butter'; unsalted per the card ('½ cup unsalted butter, cold (113 g)').",
+      "t": 472.74
+    }
+  ],
+  "steps": [
+    {
+      "t": 22,
+      "text": "Pulse the sugar with the zest of two lemons in a food processor until the zest is very fine and the sugar turns pale yellow. Without a processor, mince the zest and rub it into the sugar in a bag."
+    },
+    {
+      "t": 138,
+      "text": "Juice fresh lemons and strain out the seeds to get about 100 mL (just under 1/2 cup) of juice."
+    },
+    {
+      "t": 241,
+      "text": "In a small heavy-bottomed pot, separate in six egg yolks and whisk them briefly."
+    },
+    {
+      "t": 356,
+      "text": "Whisk in the lemon sugar until the mixture lightens in color, then stir in the lemon juice."
+    },
+    {
+      "t": 408,
+      "text": "Cook over low heat, whisking constantly and reaching into the corners, until the curd thickens, just begins to bubble and clings to a wooden spoon."
+    },
+    {
+      "t": 468,
+      "text": "Take the pot off the heat and whisk in the cold butter pieces until melted and smooth."
+    },
+    {
+      "t": 512,
+      "text": "Strain the curd into a bowl (or a jar), pressing it through in batches to remove the zest and any cooked bits. Cool it quickly if using it as a filling, then chill; it sets further in the fridge."
+    }
+  ]
+}

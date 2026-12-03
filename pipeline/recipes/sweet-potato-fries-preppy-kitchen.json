@@ -1,0 +1,109 @@
+{
+  "slug": "sweet-potato-fries-preppy-kitchen",
+  "market": "US",
+  "title": "Baked Sweet Potato Fries",
+  "summary": "Quarter-inch sweet potato sticks dusted with cornstarch, coated in olive oil, salted and baked hot, flipped halfway, until crisp.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/IsQYhkYCC7k.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Sweet Potato Fries' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/sweet-potato-fries/ (4 servings; prep 20 min, cook 15 min; the card gives no gram weights). In the video he bakes two batches, one soaked in ice water overnight (about 24 hours) and one not, and finds almost no difference; this is one recipe, and the soak is optional (soaking water is not eaten and not listed). Sweet potatoes: the video says two big or three medium, no weight; the card's '2 pounds sweet potatoes (about 2 medium-large or 3 medium)' is used, as bought before peeling. Cornstarch: he uses 'a good sized tablespoon' and repeats the same for the second batch, so the video total may be closer to 2 Tbsp; we count the card's 1 Tbsp for 2 lb. It is sprinkled on and all of it stays on the fries, so it is counted in full rather than as a 25% dredge. Olive oil: he mists the fries with an oil sprayer and gives no amount (he mocks recipes that call for only 1 tsp); the card's 1/4 cup is counted. Salt: fine sea salt sprinkled with no amount; the card's 1/2 tsp is counted (the card adds 'plus more to taste', not counted). Bake times in the video are 8 to 10 minutes, flip, then 8 to 10 minutes more at 400°F; the card's 15-minute cook time is used. He suggests chili or seasoned salt and a dipping sauce; none is counted.",
+  "ingredients": [
+    {
+      "group": "Fries",
+      "ingredient": "sweet-potato",
+      "text": "2 lb sweet potatoes (2 large or 3 medium), peeled and cut into 1/4-inch sticks",
+      "quantity": 2,
+      "unit": "lb",
+      "preparation": "peeled, cut into 1/4-inch sticks",
+      "basis": "stated",
+      "evidence": "either two big...or three medium sized sweet potatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/sweet-potato-fries/",
+      "amount_note": "Video: two big or three medium sweet potatoes, no weight. Card: '2 pounds sweet potatoes (about 2 medium-large or 3 medium)'. Weight as bought, before peeling.",
+      "t": 29.03
+    },
+    {
+      "group": "Fries",
+      "ingredient": "cornstarch",
+      "text": "1 tablespoon cornstarch",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a good sized tablespoon, cornstarch",
+      "t": 268.86
+    },
+    {
+      "group": "Fries",
+      "ingredient": "olive-oil",
+      "text": "1/4 cup olive oil",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "you're gonna drizzle with olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/sweet-potato-fries/",
+      "amount_note": "Video: misted with an olive oil sprayer, no amount. Card: '¼ cup olive oil'.",
+      "t": 322.01
+    },
+    {
+      "group": "Fries",
+      "ingredient": "salt",
+      "text": "1/2 teaspoon fine sea salt, plus more to taste",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "i'm gonna use some fine sea salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/sweet-potato-fries/",
+      "amount_note": "Video: sprinkled, no amount. Card: '½ teaspoon fine sea salt, plus more to taste'; the extra to taste is not counted.",
+      "t": 380.1
+    }
+  ],
+  "steps": [
+    {
+      "t": 35,
+      "text": "Peel the sweet potatoes and cut them into sticks about 1/4 inch thick."
+    },
+    {
+      "t": 134,
+      "text": "Optional: soak the sticks in ice water in the fridge overnight, then drain and rinse. Either way, pat the fries very dry with a clean towel."
+    },
+    {
+      "t": 267,
+      "text": "Sprinkle the cornstarch over the fries and toss (or shake them in a bag) for a light, even coating."
+    },
+    {
+      "t": 318,
+      "text": "Spread the fries on a baking sheet with space between them, using two sheets if needed, and coat all over with olive oil."
+    },
+    {
+      "t": 373,
+      "text": "Heat the oven to 400°F. Sprinkle the fries with fine sea salt."
+    },
+    {
+      "t": 415,
+      "text": "Bake 8 to 10 minutes, flip every fry and keep them spaced apart, then bake 8 to 10 minutes more until crisp. Season with more salt if you like and serve."
+    }
+  ]
+}

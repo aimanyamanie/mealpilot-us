@@ -1,0 +1,174 @@
+{
+  "slug": "fudgy-brownies-preppy-kitchen",
+  "market": "US",
+  "title": "One-Bowl Fudgy Chocolate Brownies",
+  "summary": "Dense, fudgy one-bowl brownies made with melted butter, a mix of white and light brown sugar, a spoonful of coffee and plenty of cocoa, folded with chocolate chips and baked in a parchment-lined 8-inch pan.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/6OuJzGA0Umg.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 16,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Fudgy Chocolate Brownies Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/brownie-recipe/ (Servings: 16 brownies; 8-inch square pan; 350°F; prep 10 min, cook 35 min, total 45 min). The card is a slightly different version: it uses 2 cups (400 g) granulated sugar and no brown sugar or coffee (the page body only suggests a granulated/brown mix and instant coffee as options). Everything else on the card matches the video (1 cup butter, 3/4 cup cocoa, 3 eggs, 1 Tbsp vanilla, 1 tsp salt, 1 cup/120 g flour). So the video's amounts are used throughout, and only the chocolate-chip amount, which the video never gives, comes from the card ('1 1/2 cups semisweet chocolate chips (270g)'), marked estimated because the card's version differs. Servings: 16 from the card, which uses the same 8x8-inch pan as the video (he says a 9x9 also works, with thinner brownies). Times: prep 10 min from the card; cook 30 min from the video ('350 for about half an hour'; card 35 min); he says to let the brownies cool before cutting. Granulated sugar: the caption reads 'once cup'; he then gives the brown sugar as 'one cup, or again 200 grams', so 1 cup (200 g) of each. Cocoa: he uses a blend of Dutch-process and natural cocoa without a ratio (either alone is fine, he says); entered as natural unsweetened cocoa (the card's 'unsweetened cocoa powder'), 3/4 cup as stated (card 75 g). Coffee: 1 Tbsp brewed coffee (new slug coffee-brewed); he says coffee haters can use an extra tablespoon of water or vanilla instead. Butter is unsalted, melted. Not counted: the parchment liner; the optional sprinkle of extra chips on top (he skips it); the alternatives he mentions (chocolate chunks, or about 1 cup toasted nuts with 1/2 to 1 cup chips; dark brown sugar for light). Blooming the cocoa in the warm butter is an optional technique he mentions and does not use.",
+  "ingredients": [
+    {
+      "group": "Brownies",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup unsalted butter, melted",
+      "quantity": 1,
+      "unit": "cup",
+      "preparation": "melted",
+      "basis": "stated",
+      "evidence": "melt one cup of unsalted butter",
+      "t": 67.64
+    },
+    {
+      "group": "Brownies",
+      "ingredient": "coffee-brewed",
+      "text": "1 Tbsp brewed coffee",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "A tablespoon of coffee",
+      "t": 115.01
+    },
+    {
+      "group": "Brownies",
+      "ingredient": "vanilla-extract",
+      "text": "1 Tbsp vanilla extract",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of vanilla",
+      "t": 115.01
+    },
+    {
+      "group": "Brownies",
+      "ingredient": "sugar",
+      "text": "1 cup (200 g) granulated sugar",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "once cup of granulated sugar",
+      "t": 119.41
+    },
+    {
+      "group": "Brownies",
+      "ingredient": "brown-sugar",
+      "text": "1 cup (200 g) light brown sugar",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one cup, or again 200 grams of light brown sugar",
+      "t": 122.56
+    },
+    {
+      "group": "Brownies",
+      "ingredient": "egg",
+      "text": "3 eggs",
+      "quantity": 3,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "crack three eggs into a bowl",
+      "t": 87.22
+    },
+    {
+      "group": "Brownies",
+      "ingredient": "flour-all-purpose",
+      "text": "1 cup (120 g) all-purpose flour",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "120 grams or one cup of flour",
+      "t": 178.82
+    },
+    {
+      "group": "Brownies",
+      "ingredient": "cocoa-powder",
+      "text": "3/4 cup unsweetened cocoa powder (he uses a blend of Dutch-process and natural)",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3/4 of a cup of cocoa powder ... a blend of dutch and natural",
+      "t": 182.93
+    },
+    {
+      "group": "Brownies",
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "One teaspoon of salt",
+      "t": 199.23
+    },
+    {
+      "group": "Brownies",
+      "ingredient": "chocolate-chips-semisweet",
+      "text": "Chocolate chips (about 1 1/2 cups / 270 g)",
+      "quantity": 270,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "some chocolate chips",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/brownie-recipe/",
+      "amount_note": "No amount in the video. Card: '1½ cups semisweet chocolate chips (270g)'. Estimated because the card's batter differs slightly from the video's (all granulated sugar, no coffee).",
+      "t": 318.812
+    }
+  ],
+  "steps": [
+    {
+      "t": 22,
+      "text": "Line an 8x8-inch baking pan with a square of parchment, trimming and folding at the corners so it sits flat. A 9x9 pan gives thinner brownies."
+    },
+    {
+      "t": 68,
+      "text": "Melt the butter in short microwave bursts, stirring in between. Crack the eggs into a small bowl to catch any shell."
+    },
+    {
+      "t": 95,
+      "text": "In a large bowl, whisk the melted butter with the coffee, vanilla, granulated sugar and light brown sugar."
+    },
+    {
+      "t": 140,
+      "text": "Whisk in the eggs until the mixture is smooth."
+    },
+    {
+      "t": 177,
+      "text": "Sift in the flour, cocoa and salt. Whisk until nearly combined, then switch to a spatula and fold until the thick batter comes together."
+    },
+    {
+      "t": 355,
+      "text": "Fold in the chocolate chips evenly."
+    },
+    {
+      "t": 365,
+      "text": "Scrape the batter into the lined pan and push it toward the edges."
+    },
+    {
+      "t": 413,
+      "text": "Bake at 350°F for about 30 minutes, until the center is just set; a little longer gives crisper edges. Let it cool and firm up before cutting."
+    },
+    {
+      "t": 454,
+      "text": "Lift the slab out by the parchment and cut into squares."
+    }
+  ]
+}

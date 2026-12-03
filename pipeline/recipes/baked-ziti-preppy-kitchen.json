@@ -1,0 +1,267 @@
+{
+  "slug": "baked-ziti-preppy-kitchen",
+  "market": "US",
+  "title": "Baked Ziti with Italian Sausage",
+  "summary": "Ziti tossed with a quick sausage, marinara and whole-tomato sauce, layered with Parmesan, ricotta and mozzarella, and baked until bubbling.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/YMXHopvMSUo.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 70,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Delicious Baked Ziti Recipe | SO Easy!' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/baked-ziti/ (8 servings; prep 20 min, cook 1 hr 10 min; the card gives no gram weights). The card matches what he makes. Oil: the video says 'two to three tablespoons of oil'; we count 2 Tbsp, the low end, which is also the card's '2 tablespoons olive oil' (the card names olive oil). Garlic: he says his recipe calls for six cloves and he uses eight; we count the recipe's 6 cloves. Onion: no size in the video or on the card, entered as medium. Marinara and whole tomatoes: the video gives no sizes; the card gives a 32-ounce jar of marinara and a 28-ounce can of whole tomatoes, which we use. Red pepper flakes: he uses about 1/4 tsp (the card allows 1/4 to 3/4 tsp) and says he likes more; we count 1/4 tsp. Ricotta: he dots about 1/2 cup on each of two layers; the card gives 1 cup in total, which we count. Mozzarella: 2 cups is 'half of our mozzarella', so 4 cups shredded in total, matching the card (about 16 oz); low-moisture part-skim assumed for shredded mozzarella. Parmesan: 2/3 cup grated, used across both layers; the last sprinkle 'over the top' at the end has no amount and is not counted. The grated-Parmesan cup weight is USDA's packaged grated cheese (100 g), so fresh gratings are likely overstated. Not counted: salt and pepper added to the sauce to taste (no amount; he says marinara brands differ in salt), and the salt in the pasta water (a little over 1 Tbsp). He says ground pork, chicken or turkey can replace the sausage, a spicier sausage works, crushed tomatoes can replace whole, and penne or rigatoni can replace ziti; none of these is counted. The card rinses the cooked pasta in cold water and rests the bake 10 minutes; the video does neither on camera.",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "2 tablespoons olive oil (video: 2 to 3 Tbsp oil)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two to three tablespoons of oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/baked-ziti/",
+      "amount_note": "Video: 'two to three tablespoons of oil' (no type). Card: '2 tablespoons olive oil'. We count the low end, which matches the card, and the card's olive oil.",
+      "t": 83.733
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "onion",
+      "text": "1 onion, chopped",
+      "quantity": 1,
+      "unit": "medium",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "grab an onion",
+      "t": 7.333
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "italian-sausage",
+      "text": "1 lb ground Italian sausage",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "add one pound of...ground italian sausage",
+      "t": 135.29
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "6 garlic cloves, minced (he uses 8)",
+      "quantity": 6,
+      "unit": "clove",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "my recipe calls for six cloves of garlic",
+      "t": 46.74
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "marinara-sauce",
+      "text": "1 jar (32 oz) marinara sauce",
+      "quantity": 32,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "add our marinara sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/baked-ziti/",
+      "amount_note": "No amount in the video. Card: '1 32-ounce jar marinara sauce'.",
+      "t": 215.6
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "italian-herb-blend",
+      "text": "1 tablespoon Italian seasoning",
+      "quantity": 1,
+      "unit": "tbsp",
+      "qualifier": "leaves",
+      "basis": "stated",
+      "evidence": "i'm adding about a tablespoon...of italian seasoning",
+      "t": 233.54
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chili-flakes",
+      "text": "1/4 teaspoon red pepper flakes",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "red pepper flakes...just like a quarter teaspoon",
+      "t": 237.15
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomatoes-canned-whole",
+      "text": "1 can (28 oz) whole peeled tomatoes",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "i'm also adding a can...of whole peeled tomatoes in",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/baked-ziti/",
+      "amount_note": "Video: 'a can', no size. Card: '1 28-ounce can whole tomatoes'.",
+      "t": 244.79
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "salt",
+      "text": "Salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add a little bit of salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 252.67
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "black-pepper",
+      "text": "Freshly ground black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "freshly cracked ground pepper to taste",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 254.15
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "1 lb dry ziti",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one pound of ziti",
+      "t": 307.3
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "salt",
+      "text": "A little over 1 tablespoon salt for the pasta water",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "so i added a little bit...over a tablespoon",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water (house rule)",
+      "t": 332.14
+    },
+    {
+      "group": "Cheese layers",
+      "ingredient": "parmigiano-reggiano",
+      "text": "2/3 cup freshly grated Parmesan, divided",
+      "quantity": "2/3",
+      "unit": "cup",
+      "qualifier": "grated",
+      "preparation": "freshly grated, divided",
+      "basis": "stated",
+      "evidence": "grate my parmesan cheese...i want about two thirds of a cup",
+      "t": 351.59
+    },
+    {
+      "group": "Cheese layers",
+      "ingredient": "ricotta",
+      "text": "1 cup ricotta, divided (about 1/2 cup per layer)",
+      "quantity": 1,
+      "unit": "cup",
+      "preparation": "divided",
+      "basis": "stated",
+      "evidence": "half a cup or so...of this nice beautiful ricotta",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/baked-ziti/",
+      "amount_note": "Video: about 1/2 cup dotted on each of two layers. Card: '1 cup ricotta cheese'. Same total; we use the card's 1 cup.",
+      "t": 435.37
+    },
+    {
+      "group": "Cheese layers",
+      "ingredient": "mozzarella",
+      "text": "4 cups shredded mozzarella, divided",
+      "quantity": 4,
+      "unit": "cup",
+      "qualifier": "shredded",
+      "preparation": "divided",
+      "basis": "stated",
+      "evidence": "two cups of mozzarella right now...that's half of our mozzarella",
+      "t": 461.25
+    },
+    {
+      "group": "Cheese layers",
+      "ingredient": "parmigiano-reggiano",
+      "text": "Extra Parmesan sprinkled over the top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some parmesan cheese over the top",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 486.64
+    }
+  ],
+  "steps": [
+    {
+      "t": 7,
+      "text": "Chop the onion and mince the garlic. Have a large, deep skillet (or Dutch oven) and a large pot ready."
+    },
+    {
+      "t": 81,
+      "text": "Heat the oil in the skillet until it shimmers, add the onion and cook, stirring, about 5 minutes until nearly translucent."
+    },
+    {
+      "t": 135,
+      "text": "Add the sausage and garlic and cook, breaking the meat up with a wooden spoon, until evenly browned with no pink left."
+    },
+    {
+      "t": 215,
+      "text": "Stir in the marinara, Italian seasoning, red pepper flakes and canned tomatoes, breaking up the tomatoes with the spoon. Season with salt and pepper to taste."
+    },
+    {
+      "t": 290,
+      "text": "Lower the heat to medium-low and simmer about 30 minutes until thick. Meanwhile, heat the oven to 350°F and get a casserole dish ready."
+    },
+    {
+      "t": 305,
+      "text": "Bring a large pot of well-salted water to a boil and cook the ziti until just al dente; it will keep cooking in the oven. Drain."
+    },
+    {
+      "t": 351,
+      "text": "While the pasta cooks, grate the Parmesan."
+    },
+    {
+      "t": 389,
+      "text": "Return the pasta to the pot and stir in about 2 cups of the sauce so every piece is coated."
+    },
+    {
+      "t": 407,
+      "text": "Spread a thin layer of sauce over the bottom of the dish, add half the pasta, then half the remaining sauce, half the Parmesan, dollops of half the ricotta and half the mozzarella."
+    },
+    {
+      "t": 464,
+      "text": "Repeat with the rest of the pasta, sauce, Parmesan, ricotta and mozzarella, finishing with a little more Parmesan."
+    },
+    {
+      "t": 488,
+      "text": "Bake at 350°F for about 40 minutes, until bubbling, then serve."
+    }
+  ]
+}

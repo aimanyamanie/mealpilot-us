@@ -1,0 +1,134 @@
+{
+  "slug": "creme-brulee-preppy-kitchen",
+  "market": "US",
+  "title": "Vanilla Bean Creme Brulee",
+  "summary": "A rich custard of vanilla-bean cream and egg yolks baked gently in a water bath, chilled, then topped with a thin layer of sugar torched to a crackly amber crust.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/6tSdlo0r0Io.json"
+  },
+  "cuisine": "French",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy and Amazing Creme Brulee Recipe | Preppy Kitchen' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/creme-brulee/ ('Crème Brûlée'; 'Servings: 6'; six 6-ounce ramekins; prep 20 minutes, cook 30 minutes, chill 3 hours, total 3 hours 50 minutes). Servings (six 6-oz ramekins, also said in the video) and times are the card's; the video bakes 30-40 minutes at 325°F. Not in the times: the 15-minute steep of the cream and the chilling (card: 3 hours; the custards keep up to 2 days refrigerated). The video states every amount and the card matches: 3 cups (720 ml) heavy cream, 1 vanilla bean, 5 egg yolks, 1/2 cup sugar, 1/8 tsp salt. Cream: while pouring he says 'I need one more cup', meaning a third cup measure; the total is 3 cups = 720 ml. Vanilla: the seeds stay in the custard; the pod is steeped and strained out (vanilla-bean slug, 1 whole, as in earlier recipes). He says vanilla extract or vanilla bean paste can replace the bean (no amount; not counted). Topping: about 1 1/2 tsp per ramekin, so 9 tsp for 6 (the card says 1 to 1 1/2 tsp each; we use his 1 1/2). He uses caster (superfine) sugar; it is the same food as granulated sugar, so the sugar slug is used. The five egg whites are set aside for another recipe and not counted. He slightly overfills the ramekins; not adjusted. He says broiling does not work for the top; without a torch, serve the custard plain.",
+  "ingredients": [
+    {
+      "group": "Custard",
+      "ingredient": "heavy-cream",
+      "text": "3 cups (720 ml) heavy cream",
+      "quantity": 3,
+      "unit": "cup",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "three cups of heavy cream ... so that's 720 ml",
+      "amount_note": "Video: 'three cups of heavy cream' then 'I need one more cup. So that's 720 ML' (the third cup measure; 3 cups = 720 ml). Card: '3 cups heavy cream (720 mL)'.",
+      "t": 52.06
+    },
+    {
+      "group": "Custard",
+      "ingredient": "vanilla-bean",
+      "text": "1 vanilla bean, split and scraped (pod steeped, then strained out)",
+      "quantity": 1,
+      "unit": "whole",
+      "preparation": "split lengthwise, seeds scraped; pod steeped in the cream and strained out",
+      "basis": "stated",
+      "evidence": "precious vanilla beans ... i'm using one for this recipe",
+      "t": 5.59
+    },
+    {
+      "group": "Custard",
+      "ingredient": "egg-yolk",
+      "text": "5 large egg yolks",
+      "quantity": 5,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "we're gonna separate five eggs ... the yolks are what we're using",
+      "t": 93.85
+    },
+    {
+      "group": "Custard",
+      "ingredient": "sugar",
+      "text": "1/2 cup granulated sugar",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "we're gonna add half a cup of sugar",
+      "t": 127.96
+    },
+    {
+      "group": "Custard",
+      "ingredient": "salt",
+      "text": "1/8 tsp salt",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "pinch of salt, an eighth of a teaspoon",
+      "t": 138.54
+    },
+    {
+      "group": "Topping",
+      "ingredient": "sugar",
+      "text": "About 1 1/2 tsp caster (superfine) sugar per ramekin (9 tsp for 6)",
+      "quantity": 9,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "i'm using caster sugar ... about one and a half teaspoons over the surface",
+      "amount_note": "Video: 'about one and a half teaspoons' per ramekin; 1 1/2 tsp x 6 ramekins = 9 tsp. Card: '1 to 1½ teaspoons sugar' per custard. Caster sugar counted as granulated sugar.",
+      "t": 308.78
+    }
+  ],
+  "steps": [
+    {
+      "t": 5,
+      "text": "Split the vanilla bean lengthwise and scrape out the seeds with the back of a knife or a spoon."
+    },
+    {
+      "t": 49,
+      "text": "Put the cream, vanilla seeds and pod in a medium pot over medium heat and bring it to a simmer. Turn off the heat and let it steep for 15 minutes."
+    },
+    {
+      "t": 90,
+      "text": "Heat the oven to 325°F. Separate the eggs, keeping the yolks; save the whites for another recipe."
+    },
+    {
+      "t": 127,
+      "text": "Whisk the yolks with the sugar and salt just until combined."
+    },
+    {
+      "t": 159,
+      "text": "Pour the steeped, now warm cream through a sieve into the yolk mixture to catch the pod pieces, and stir until smooth. Because the cream has cooled for 15 minutes, no tempering is needed."
+    },
+    {
+      "t": 214,
+      "text": "Set six 6-ounce ramekins in a baking dish, pour very hot water into the dish part way up, and fill the ramekins with custard."
+    },
+    {
+      "t": 279,
+      "text": "Bake at 325°F for 30-40 minutes, until set but still a little wobbly in the center. Cool, then chill until cold and firm."
+    },
+    {
+      "t": 308,
+      "text": "Sprinkle about 1 1/2 teaspoons of caster sugar over each custard, shaking and brushing it out to the edges in a thin, even layer."
+    },
+    {
+      "t": 358,
+      "text": "Torch the sugar with sweeping motions until it is light golden amber, without lingering in one spot. Serve right away or within about half an hour, before the top softens."
+    }
+  ]
+}

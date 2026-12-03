@@ -1,0 +1,254 @@
+{
+  "slug": "churros-preppy-kitchen",
+  "market": "US",
+  "title": "Churros with Cinnamon Sugar",
+  "summary": "Crisp, ridged churros piped from a vanilla choux dough, fried until golden and rolled in cinnamon sugar, with an optional chocolate-cinnamon dip.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/453mpKHVaBs.json"
+  },
+  "cuisine": "Spanish",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 18,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Churros' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/churros/ ('Churros Recipe'; 'Servings: 18 churros'; prep 20 minutes, cook 10 minutes, total 30 minutes; oil 2 inches deep at 400°F, 1-2 minutes per side). Servings and times are the card's. The video states the flour, butter, sugar, water, salt, egg count and vanilla. The card differs on the sugar in the dough (1 tablespoon; video 1/4 cup, 50 g, used) and on the dipping sauce (1/2 cup each of chips and cream; video 2/3 cup each, used). Eggs: 3 plus half of a beaten fourth egg, as he adds in the video (card: 3 to 4 large eggs). Frying oil: the pot of oil is excluded; absorbed oil is 10% of the raw choux weight (67 g; arithmetic on the line). The card's oil is 1 to 2 quarts of vegetable oil; he does not give the amount. Cinnamon sugar: he mixes about 3/4 cup sugar and 2 tsp cinnamon for rolling. Much of it stays in the dish, so we count 25% as the coating that sticks, applying the dry-dredge house rule by analogy (judgment call; real pick-up may be somewhat higher). Chocolate dipping sauce: made in the video but served on the side for dipping, so excluded (house rule 1). Churro length 3-4 inches in the video (card 3-5 inches); 18 per batch is the card's count.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "1 cup water",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "add a cup of water, one cup exactly",
+      "t": 62.78
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "6 Tbsp (85 g) unsalted butter, cut into pieces",
+      "quantity": 85,
+      "unit": "g",
+      "preparation": "cut into tablespoon-sized pieces",
+      "basis": "stated",
+      "evidence": "i'm using six tablespoons, or 85 grams",
+      "t": 51.32
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "1/4 cup (50 g) granulated sugar",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1/4 cup of sugar ... that's 50 grams",
+      "amount_note": "Video: 1/4 cup, 50 g. The card now says 1 tablespoon ('1 tablespoon granulated sugar'). The transcript wins.",
+      "t": 58.74
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/2 teaspoon of salt",
+      "t": 66.36
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "1 cup (120 g) all-purpose flour",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one cup of flour ... it's 120 grams",
+      "t": 37.55
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg",
+      "text": "3 1/2 large eggs (3 eggs plus half of a beaten fourth)",
+      "quantity": "3 1/2",
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "i'm gonna crack three eggs",
+      "amount_note": "He adds 3 eggs, then beats a fourth and adds 'that half egg' (207-226 s). Card: '3 to 4 large eggs', the fourth only if needed.",
+      "t": 139.12
+    },
+    {
+      "group": "Dough",
+      "ingredient": "vanilla-extract",
+      "text": "1 tsp vanilla extract",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "i'm adding one teaspoon of a nice vanilla",
+      "t": 227.38
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Vegetable oil for deep-frying (card: 1 to 2 quarts, 2 inches deep)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "pour some oil into a big pot",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 20.25
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 67,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "pour some oil into a big pot",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule). Raw choux: water 236.6 g + butter 85 g + sugar 50 g + salt 3 g (1/2 tsp) + flour 120 g + eggs 175 g (3.5 x 50 g) + vanilla 4.2 g = 673.8 g; no coating before frying. x 10% = 67.4 g, rounded to 67 g. Some water evaporates while the paste cooks, so this slightly overstates.",
+      "t": 20.25
+    },
+    {
+      "group": "Cinnamon sugar coating",
+      "ingredient": "sugar",
+      "text": "3/4 cup (150 g) granulated sugar, for rolling",
+      "quantity": 37.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "combine about 3/4 of a cup of sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "About 3/4 cup stated (card: '3/4 cup (150 g) granulated sugar'); 25% counted as the dry coating that sticks (house rule 3 applied by analogy to a cinnamon-sugar roll): 150 g x 25% = 37.5 g.",
+      "t": 325.64
+    },
+    {
+      "group": "Cinnamon sugar coating",
+      "ingredient": "cinnamon",
+      "text": "About 2 tsp ground cinnamon, for rolling",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "about two teaspoons or so of cinnamon",
+      "amount_source": "our_estimate",
+      "amount_note": "About 2 tsp stated (card: 2 teaspoons cinnamon); 25% counted as the dry coating that sticks (house rule 3 by analogy): 2 tsp x 25% = 1/2 tsp.",
+      "t": 329.03
+    },
+    {
+      "group": "Chocolate dipping sauce",
+      "ingredient": "chocolate-chips-semisweet",
+      "text": "2/3 cup semi-sweet chocolate chips",
+      "quantity": "2/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "2/3 of a cup of ... semi-sweet chocolate chips",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "amount_note": "Video: 2/3 cup; the card's note says 1/2 cup. The transcript wins.",
+      "t": 478.25
+    },
+    {
+      "group": "Chocolate dipping sauce",
+      "ingredient": "heavy-cream",
+      "text": "2/3 cup cream",
+      "quantity": "2/3",
+      "unit": "cup",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "2/3 of a cup of cream",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "amount_note": "Video: 2/3 cup 'cream' (heavy cream per the card, which says 1/2 cup). The transcript wins.",
+      "t": 481.49
+    },
+    {
+      "group": "Chocolate dipping sauce",
+      "ingredient": "cinnamon",
+      "text": "2 tsp ground cinnamon",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "and then two teaspoons of cinnamon",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 482.83
+    }
+  ],
+  "steps": [
+    {
+      "t": 20,
+      "text": "Pour 2 inches of vegetable oil into a large pot and clip on a candy thermometer; don't heat it yet."
+    },
+    {
+      "t": 38,
+      "text": "Weigh the flour and set it aside."
+    },
+    {
+      "t": 48,
+      "text": "Put the butter pieces, sugar, water and salt in a saucepan and bring to a rolling boil over medium heat, stirring."
+    },
+    {
+      "t": 89,
+      "text": "Take the pan off the heat, add all the flour at once and stir until it forms a ball."
+    },
+    {
+      "t": 101,
+      "text": "Return the pan to the heat and stir for about 30 seconds to cook the flour, until the dough pulls away from the pan."
+    },
+    {
+      "t": 127,
+      "text": "Move the hot dough to a stand mixer with the paddle and mix briefly to let steam escape."
+    },
+    {
+      "t": 173,
+      "text": "On medium speed, beat in 3 eggs one at a time. Test the dough: it should fall slowly and smoothly off the paddle. If it is too stiff, beat a fourth egg and add as much as needed (about half)."
+    },
+    {
+      "t": 227,
+      "text": "Add the vanilla, scrape the bowl and mix until the batter is thick, glossy and custard-like."
+    },
+    {
+      "t": 286,
+      "text": "Fill a large piping bag fitted with a big open star tip (he uses an 869) with the dough."
+    },
+    {
+      "t": 316,
+      "text": "Heat the oil (the card says 400°F). Whisk the sugar and cinnamon in a shallow dish."
+    },
+    {
+      "t": 356,
+      "text": "Pipe 3-4 inch lengths straight into the hot oil, cutting them off with scissors, a few at a time."
+    },
+    {
+      "t": 372,
+      "text": "Fry about 90 seconds per side, until golden brown, then lift out with a spider."
+    },
+    {
+      "t": 389,
+      "text": "Drain on paper towels for about 30 seconds while still hot."
+    },
+    {
+      "t": 407,
+      "text": "Roll the warm churros in cinnamon sugar, spooning more over the top to fill the ridges, then set on a wire rack."
+    },
+    {
+      "t": 474,
+      "text": "Optional dip: stir the chocolate chips, cream and cinnamon together and microwave about 1 minute, stirring until smooth; add a little more cream if lumpy. Serve on the side."
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "slug": "lemon-bars-preppy-kitchen",
+  "market": "US",
+  "title": "Lemon Bars with Shortbread Crust",
+  "summary": "A pressed shortbread crust baked until just golden, then covered with a tangy lemon custard made with zest-rubbed sugar, eight eggs and a full cup of fresh lemon juice, baked until barely set and chilled before slicing.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Ovg49EvVlaM.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 15,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 50,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Lemon Bars' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/lemon-bars/ ('Lemon Bars Recipe with Shortbread Crust'; 'Servings: 15 bars'; prep 20 minutes, cook 50 minutes, chill 3 hours, total 4 hours 10 minutes; 9x13-inch pan, 350°F). Servings and times are the card's; the video bakes the crust about 20 minutes and the filled bars about 25 minutes. Not in the times: cooling about 1 hour and chilling about 2 hours (the video chills about two hours) before cutting. The card is a slightly bigger, updated version: 3 1/2 cups (420 g) flour divided 3 cups crust / 1/2 cup filling, 3/4 cup (90 g) powdered sugar and 200 g butter in the crust. The video states 300 g flour, about 66 g confectioners' sugar and 170 g butter for the crust and 60 g flour in the filling; the video amounts are used. The sugar (600 g), eggs (8 large) and lemon juice (1 cup) match the card. He says 'Two cups of sugar and three cups of sugar, at 200 grams that's 600 grams' (a slip); 3 cups / 600 g is used, as on the card. Lemon zest: the video says 'zest of three lemons' with no measure; the card says 3 tablespoons (4-5 lemons), which also equals our usual 1 Tbsp per lemon, so 3 Tbsp is used. Rubbing the zest into the sugar in a food processor is optional in the video. He considered and skipped vanilla in the crust. Not counted: the confectioners' sugar dusted on top (no amount; 'somewhat optional') and the parchment lining.",
+  "ingredients": [
+    {
+      "group": "Shortbread crust",
+      "ingredient": "flour-all-purpose",
+      "text": "2 1/2 cups (300 g) all-purpose flour",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "300 grams, or two and a half cups of all-purpose flour",
+      "amount_note": "Video: 300 g. The card puts 3 cups (360 g of its 420 g total) in the crust; the transcript wins.",
+      "t": 60.26
+    },
+    {
+      "group": "Shortbread crust",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of salt",
+      "t": 64.96
+    },
+    {
+      "group": "Shortbread crust",
+      "ingredient": "powdered-sugar",
+      "text": "2/3 cup (about 66 g) confectioners' sugar",
+      "quantity": 66,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two thirds of a cup or about 66 grams ... of confectioners' sugar",
+      "amount_note": "Video: '2/3 of a cup or about 66 grams'; his grams are used. The card says 3/4 cup (90 g); the transcript wins.",
+      "t": 68.81
+    },
+    {
+      "group": "Shortbread crust",
+      "ingredient": "butter-unsalted",
+      "text": "12 Tbsp (170 g) unsalted butter, melted",
+      "quantity": 170,
+      "unit": "g",
+      "preparation": "melted",
+      "basis": "stated",
+      "evidence": "12 tablespoons or 170 grams ... of unsalted, melted butter",
+      "amount_note": "Video: 170 g. The card says 3/4 cup + 2 Tbsp (200 g); the transcript wins.",
+      "t": 100.83
+    },
+    {
+      "group": "Lemon filling",
+      "ingredient": "sugar",
+      "text": "3 cups (600 g) granulated sugar",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "that's 600 grams of sugar",
+      "amount_note": "He says 'two cups of sugar and three cups of sugar, at 200 grams that's 600 grams' (a slip); 600 g is used, which matches the card ('3 cups granulated sugar (600g)').",
+      "t": 299.3
+    },
+    {
+      "group": "Lemon filling",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 3 lemons (about 3 Tbsp)",
+      "quantity": 3,
+      "unit": "tbsp",
+      "preparation": "finely grated, pulsed with the sugar",
+      "basis": "stated",
+      "evidence": "zest of three lemons",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/lemon-bars/",
+      "amount_note": "Video: 'zest of three lemons', no measure. Card: '3 tablespoons lemon zest (4-5 lemons)'; the card's 3 Tbsp is used (it also equals our usual 1 Tbsp per lemon).",
+      "t": 320.89
+    },
+    {
+      "group": "Lemon filling",
+      "ingredient": "flour-all-purpose",
+      "text": "1/2 cup (60 g) all-purpose flour",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "half a cup or 60 grams of flour",
+      "t": 441.83
+    },
+    {
+      "group": "Lemon filling",
+      "ingredient": "egg",
+      "text": "8 large eggs, room temperature",
+      "quantity": 8,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "we need eight, large, room-temperature eggs",
+      "t": 481.31
+    },
+    {
+      "group": "Lemon filling",
+      "ingredient": "lemon-juice",
+      "text": "1 cup (240 ml) fresh lemon juice",
+      "quantity": 1,
+      "unit": "cup",
+      "preparation": "freshly squeezed",
+      "basis": "stated",
+      "evidence": "one cup, or 240 ml ... of fresh lemon juice",
+      "t": 371.78
+    },
+    {
+      "group": "Topping",
+      "ingredient": "powdered-sugar",
+      "text": "Confectioners' sugar for dusting",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "dust this with confectioners' sugar",
+      "in_nutrition": false,
+      "excluded_reason": "dusting; amount not stated",
+      "t": 642.067
+    }
+  ],
+  "steps": [
+    {
+      "t": 32,
+      "text": "Heat the oven to 350°F and line a 9x13-inch baking dish with parchment."
+    },
+    {
+      "t": 50,
+      "text": "Sift or whisk the 300 g flour, the salt and the confectioners' sugar together in a stand mixer bowl (or a regular bowl)."
+    },
+    {
+      "t": 98,
+      "text": "With the paddle on low, drizzle in the melted butter and mix until it forms a crumbly dough."
+    },
+    {
+      "t": 152,
+      "text": "Tip the crumbs into the lined dish, spread them out and press firmly into an even layer with clean hands, getting into the corners."
+    },
+    {
+      "t": 244,
+      "text": "Bake about 20 minutes, until the crust is just lightly golden or golden brown, as you prefer."
+    },
+    {
+      "t": 270,
+      "text": "Meanwhile, pulse the granulated sugar with the lemon zest in a food processor until it turns pale yellow and fragrant (optional step)."
+    },
+    {
+      "t": 364,
+      "text": "Juice the lemons to get 1 cup of juice."
+    },
+    {
+      "t": 430,
+      "text": "In a large bowl, whisk the lemon sugar with the 60 g flour, then whisk in the eggs and the lemon juice until smooth."
+    },
+    {
+      "t": 551,
+      "text": "While the crust is still warm, pour the filling over it."
+    },
+    {
+      "t": 568,
+      "text": "Bake at 350°F about 25 minutes, turning the pan halfway, until the edges are set and the center still jiggles slightly. Do not let it brown."
+    },
+    {
+      "t": 586,
+      "text": "Cool, then chill about 2 hours until firm. Lift out by the parchment and peel the paper away."
+    },
+    {
+      "t": 642,
+      "text": "Dust with confectioners' sugar if you like and cut into bars with a damp knife, wiping it between cuts."
+    }
+  ]
+}

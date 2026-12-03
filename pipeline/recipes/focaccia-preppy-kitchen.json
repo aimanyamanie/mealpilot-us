@@ -1,0 +1,279 @@
+{
+  "slug": "focaccia-preppy-kitchen",
+  "market": "US",
+  "title": "No-Knead Focaccia with Summer Vegetable Topping",
+  "summary": "A sticky no-knead dough given a few folds instead of kneading, then baked in plenty of olive oil until crisp outside and airy inside, here topped with squash, cherry tomatoes, olives, feta and rosemary.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/E_EZ78hwWB8.json"
+  },
+  "cuisine": "Italian",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 18,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Focaccia Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). The recipe is from his book Preppy Kitchen Super Easy. Written recipe: https://preppykitchen.com/focaccia/ ('Super Easy No-Knead Focaccia'; 'Servings: 18 servings, 1 (18x13-inch) loaf / 2 (13x9-inch) loaves'; prep 30 minutes, cook 20 minutes, rise 14 hours). The card's dough matches the video (480 mL water, active dry yeast, 1 tbsp honey, 600 g flour, oil divided). Servings and times are the card's; the video bakes 20-25 minutes at 450°F. Not in the times: 5 minutes for the yeast to foam, the first rise (2 hours somewhere warm, or 12-18 hours covered in the fridge, then back to room temperature) and the second rise in the pan (1-2 hours, stretching every half hour), and 5 minutes cooling in the pan. One batch of dough fills one 9x13-inch pan, two 9-inch rounds or, as in the video, two 8-inch square pans; he made a double batch for four focaccias. Salt: the video says 1 teaspoon in the dough; the card says 1 tablespoon. The transcript wins (house rule 17), so the sodium may be understated if 1 tsp was a slip. Thyme: 'about a tablespoon of thyme' mixed into the dry ingredients; fresh or dried is not said; fresh is assumed because the card's herb guide gives 1-2 tbsp for fresh and 1-2 tsp for dried (judgment call). Olive oil: the video states 4 tbsp (1/4 cup) to coat the dough in the bowl and about 1 tbsp to coat the vegetable topping; the oil in the pan and drizzled on top has no amount in the video, so the card's amounts are used: the card gives 8-10 tbsp in all, 4 for the bowl and 'the remaining 2 tablespoons' on top, which leaves 2 tbsp for the pan at the low end (8 tbsp). All of this oil stays with the bread and counts (rule 23: oil is core to focaccia). The oil on his hands is not counted. Toppings: this file is the topped version he shows first (thinly sliced yellow squash, halved cherry tomatoes, halved pitted Kalamata olives, crumbled feta, fresh rosemary and Aleppo pepper or crushed red pepper). He gives no amounts for any of them and the card does not list them, so they are listed but not counted (rule 23; judgment call), which understates the topped bread. Other versions he shows, not written up (one recipe per video): a plain one with flaky salt only; thinly sliced shallots with strawberries tossed in balsamic and fresh basil; and artichoke hearts with bell pepper, red onion, garlic and fresh thyme. Storage per the video: 3 days at room temperature wrapped, or 2 months frozen.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "2 cups (480 mL) warm water, 100-110°F",
+      "quantity": 480,
+      "unit": "ml",
+      "preparation": "warmed to 100-110°F",
+      "basis": "stated",
+      "evidence": "warm 2 cups or 480 MLS of water",
+      "t": 8.28
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-active-dry",
+      "text": "1 (1/4 oz) package active dry yeast",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1/4 o package of active dry ... yeast",
+      "amount_note": "Caption reads '1/4 o package'; a 1/4 oz package = 7 g (house rule 26). The card says 1 packet (7 g).",
+      "t": 16.279
+    },
+    {
+      "group": "Dough",
+      "ingredient": "honey",
+      "text": "1 tbsp honey",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of honey",
+      "t": 22.72
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "5 cups (600 g) all-purpose flour",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "5 cups of flour or ... 600 G",
+      "amount_note": "The card says all-purpose, or half bread flour and half all-purpose; the video just says flour.",
+      "t": 68.72
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one tspoon ... of salt",
+      "amount_note": "Video: 1 teaspoon. The card says 1 tablespoon; the transcript wins.",
+      "t": 117.56
+    },
+    {
+      "group": "Dough",
+      "ingredient": "thyme-fresh",
+      "text": "About 1 tbsp thyme",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about a tablespoon of thyme",
+      "amount_note": "Fresh or dried not said; fresh assumed (the card's guide: 1-2 tbsp fresh herbs or 1-2 tsp dried).",
+      "t": 130.92
+    },
+    {
+      "group": "Oil",
+      "ingredient": "olive-oil",
+      "text": "4 tbsp (1/4 cup, 60 mL) olive oil, to coat the dough in the bowl",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add in 4 ... tbspoon or 1/4 cup 60 M of olive oil",
+      "t": 199.239
+    },
+    {
+      "group": "Oil",
+      "ingredient": "olive-oil",
+      "text": "Olive oil for the pans (card: about 2 tbsp)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "it is important to add olive oil into your pan",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/focaccia/",
+      "amount_note": "No amount in the video. Card: '8 to 10 tablespoons (120 to 135 mL) extra virgin olive oil, divided': 4 tbsp for the bowl and 'the remaining 2 tablespoons' on top, which leaves 2 tbsp for the pan(s) at the low end (8 tbsp).",
+      "t": 299.24
+    },
+    {
+      "group": "Oil",
+      "ingredient": "olive-oil",
+      "text": "Olive oil drizzled on top before dimpling (card: 2 tbsp)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "going to drizzle this with some olive oil now more olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/focaccia/",
+      "amount_note": "No amount in the video. Card: 'Drizzle with the remaining 2 tablespoons' of oil before dimpling.",
+      "t": 389.28
+    },
+    {
+      "group": "Topping",
+      "ingredient": "olive-oil",
+      "text": "About 1 tbsp olive oil, to toss the vegetable topping",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "toss this with about a tablespoon of olive ... oil",
+      "t": 404.44
+    },
+    {
+      "group": "Topping",
+      "ingredient": "yellow-squash",
+      "text": "Thinly sliced yellow squash",
+      "quantity": null,
+      "unit": null,
+      "preparation": "thinly sliced",
+      "basis": "to_taste",
+      "evidence": "thinly sliced yellow squash",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 375.88
+    },
+    {
+      "group": "Topping",
+      "ingredient": "tomato",
+      "text": "Halved cherry tomatoes",
+      "quantity": null,
+      "unit": null,
+      "preparation": "halved",
+      "basis": "to_taste",
+      "evidence": "delicious cherry tomatoes",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 378.72
+    },
+    {
+      "group": "Topping",
+      "ingredient": "kalamata-olives",
+      "text": "Halved pitted Kalamata olives",
+      "quantity": null,
+      "unit": null,
+      "preparation": "halved",
+      "basis": "to_taste",
+      "evidence": "pitted camada olives",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 381.24
+    },
+    {
+      "group": "Topping",
+      "ingredient": "feta",
+      "text": "Crumbled feta",
+      "quantity": null,
+      "unit": null,
+      "preparation": "crumbled",
+      "basis": "to_taste",
+      "evidence": "crumbled feta goes right on top",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 442.8
+    },
+    {
+      "group": "Topping",
+      "ingredient": "rosemary-fresh",
+      "text": "A sprinkle of fresh rosemary",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a Sprinkle of fresh Rosemary",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 445.28
+    },
+    {
+      "group": "Topping",
+      "ingredient": "aleppo-pepper",
+      "text": "Aleppo pepper (or crushed red pepper)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "Alpa Peppers or Crush red pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 447.68
+    },
+    {
+      "group": "Topping",
+      "ingredient": "salt",
+      "text": "Flaky salt (for a plain focaccia)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "just some flaked salt on",
+      "in_nutrition": false,
+      "excluded_reason": "plain variation only; amount not stated",
+      "t": 466.039
+    }
+  ],
+  "steps": [
+    {
+      "t": 8,
+      "text": "Warm the water to about 100-110°F and pour it into a large bowl. Stir in the active dry yeast and honey and leave for about 5 minutes, until foamy; if it does not foam, start again with fresh yeast."
+    },
+    {
+      "t": 67,
+      "text": "In another bowl, whisk the flour, salt and thyme (or another herb you like)."
+    },
+    {
+      "t": 150,
+      "text": "Add the dry mixture to the yeast and fold with a spatula until no dry flour is left."
+    },
+    {
+      "t": 187,
+      "text": "Pour 1/4 cup of olive oil into a clean bowl, add the dough and turn it to coat. Cover and let it rise in a warm spot for about 2 hours, until doubled, or refrigerate for 12-18 hours and bring it back to room temperature."
+    },
+    {
+      "t": 254,
+      "text": "With oiled hands, reach under the dough, lift and fold it over itself; turn the bowl a quarter turn and repeat, four folds in all. No kneading is needed."
+    },
+    {
+      "t": 283,
+      "text": "Oil a 9x13-inch pan, or two 9-inch rounds or 8-inch squares and divide the dough between them. Gently stretch it toward the edges."
+    },
+    {
+      "t": 351,
+      "text": "Let it rise uncovered for 1-2 hours, stretching it toward the corners every half hour. After an hour, heat the oven to 450°F."
+    },
+    {
+      "t": 391,
+      "text": "Drizzle with more olive oil and, with oiled fingers, press straight down all over to make deep dimples."
+    },
+    {
+      "t": 405,
+      "text": "Toss sliced yellow squash, halved cherry tomatoes and halved Kalamata olives with about a tablespoon of olive oil and scatter them over the dough, then add crumbled feta, fresh rosemary and Aleppo pepper. For a plain focaccia, use flaky salt alone."
+    },
+    {
+      "t": 491,
+      "text": "Bake at 450°F for 20-25 minutes, until deep golden."
+    },
+    {
+      "t": 505,
+      "text": "Cool in the pan for about 5 minutes, then move to a wire rack so the bottom stays crisp. Cut as you like."
+    }
+  ]
+}

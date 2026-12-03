@@ -1,0 +1,364 @@
+{
+  "slug": "cinnamon-rolls-preppy-kitchen",
+  "market": "US",
+  "title": "Soft Overnight Cinnamon Rolls with Cream Cheese Glaze",
+  "summary": "Tender, rich cinnamon rolls made from a sour-cream, butter and egg dough, filled with butter and cinnamon sugar, proofed overnight in the fridge and finished with a lemony cream cheese glaze.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Fp1mMF2-hMo.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 9,
+  "servings_basis": "estimated",
+  "prep_minutes": 30,
+  "cook_minutes": 33,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Amazing Cinnamon Rolls Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). No card on preppykitchen.com matches this video exactly. https://preppykitchen.com/skillet-cinnamon-rolls/ ('The Best Cinnamon Rolls', 12 rolls, 9x13 pan, prep 15 min, cook 20 min, rise 2 h 30 min) is a different dough (no sour cream, active dry yeast, 4 2/3 cups flour), but its cream cheese glaze matches the video's base (4 oz cream cheese, 2 Tbsp butter, vanilla, pinch of salt, milk) and lists '2 cups powdered sugar (240g)'. https://preppykitchen.com/dulce-de-leche-cinnamon-rolls/ uses nearly the same dough as the video (3 1/2 cups/420 g flour, instant yeast, 1/2 cup sour cream, 1/2 cup warm whole milk, 6 Tbsp butter, 1 egg, 1 Tbsp vanilla, 1 tsp salt; '1/8 teaspoon ground nutmeg optional'; 1/2 cup granulated sugar where the video uses 1/4 cup each of brown and white; 1/2 tsp cinnamon where the video uses 1 tsp), says 9 cinnamon rolls in a 9-inch dish, prep 30 min, cook 30 min, rise 1 h 30 min. Every amount the video states is used as stated. Two amounts come from these cards: the nutmeg (dulce de leche card's 1/8 tsp; he grates 'a little bit' and says his recipe calls for a pinch) and the glaze's powdered sugar (skillet card's 240 g; in the video he forgets the sugar, then adds it off camera with no amount). Both are marked estimated because the cards are other versions. Servings: 9 is our estimate from the dulce de leche card (same dough, similar dish); he never counts the rolls, cutting a narrow log about every 2 inches into an 8x8-inch-ish dish. Times: prep 30 min from the dulce de leche card (our estimate for this version); cook about 33 min at 350°F stated in the video, tented with foil after 20 min. Rising (not in prep): the first rise took him almost 3 hours (he planned to check at 1 1/2 hours); the shaped rolls rise 1-2 hours in a warm spot, or chill overnight under foil and then rise 1 1/2-2 hours warm in the morning. Milk is not specified in the video; whole milk assumed (the matching card uses whole milk). The filling butter is unsalted per the card; he says a larger sheet may need more than the 4 Tbsp. All the cinnamon sugar is used ('we ended up using all of that cinnamon sugar'). Glaze: he spreads some on the warm pan, then adds the rest to each serving, so the full batch counts (he says to add more milk as needed; only the stated 1 Tbsp is counted). The glaze uses 1 Tbsp vanilla and 1 tsp lemon juice in the video (card: 1 tsp vanilla, no lemon). Not counted: dusting flour, the drops of oil for the bowl, and the butter for the baking dish.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "3 1/2 cups (420 g) all-purpose flour",
+      "quantity": 420,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "adding 3 1/2 cups or 420 grams ... of all-purpose flour",
+      "t": 28.37
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "One teaspoon of salt",
+      "t": 38.81
+    },
+    {
+      "group": "Dough",
+      "ingredient": "brown-sugar",
+      "text": "1/4 cup (50 g) light brown sugar",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "A quarter cup of light brown sugar ... That's 50 grams of each",
+      "t": 39.904
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "1/4 cup (50 g) granulated sugar",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a quarter cup of granulated sugar ... That's 50 grams of each",
+      "t": 42.08
+    },
+    {
+      "group": "Dough",
+      "ingredient": "cinnamon",
+      "text": "1 tsp ground cinnamon",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "One teaspoon of cinnamon",
+      "t": 45.82
+    },
+    {
+      "group": "Dough",
+      "ingredient": "nutmeg",
+      "text": "A little freshly grated nutmeg (about 1/8 tsp)",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "preparation": "freshly grated",
+      "basis": "estimated",
+      "evidence": "grate just a little bit ... of fresh nutmeg ... I say a pinch in the recipe",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/dulce-de-leche-cinnamon-rolls/",
+      "amount_note": "Video: 'a little bit', and 'I say a pinch in the recipe, but my fingers can hold a lot'. The card with the same dough lists '⅛ teaspoon ground nutmeg optional'; estimated because that card is another version.",
+      "t": 47.3
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "1 package (7 g) instant yeast",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a package of instant yeast",
+      "amount_note": "One package = 7 g (house rule).",
+      "t": 58.24
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sour-cream",
+      "text": "1/2 cup sour cream",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/2 a cup of sour cream",
+      "t": 102.62
+    },
+    {
+      "group": "Dough",
+      "ingredient": "milk-whole",
+      "text": "1/2 cup (120 ml) milk, warmed to 110°F with the sour cream and vanilla",
+      "quantity": 120,
+      "unit": "ml",
+      "basis": "stated",
+      "evidence": "1/2 a cup or 120 mL of milk",
+      "t": 106.27
+    },
+    {
+      "group": "Dough",
+      "ingredient": "vanilla-extract",
+      "text": "1 Tbsp vanilla extract",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of a nice vanilla extract",
+      "t": 109.44
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg",
+      "text": "1 egg",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "Gonna add our egg in",
+      "t": 138.88
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "6 Tbsp unsalted butter, room temperature",
+      "quantity": 6,
+      "unit": "tbsp",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "six tablespoons of unsalted butter at room temperature",
+      "t": 141.09
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour for the counter",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "give it a nice flouring",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 208.44
+    },
+    {
+      "group": "Dough",
+      "ingredient": "canola-oil",
+      "text": "A couple of drops of vegetable oil, for the bowl",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a couple drops of vegetable oil",
+      "in_nutrition": false,
+      "excluded_reason": "greases the rising bowl",
+      "t": 302.94
+    },
+    {
+      "group": "Filling",
+      "ingredient": "sugar",
+      "text": "3 Tbsp granulated sugar",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "three tablespoons of granulated sugar",
+      "t": 345.153
+    },
+    {
+      "group": "Filling",
+      "ingredient": "brown-sugar",
+      "text": "3 Tbsp light brown sugar",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "three tablespoons of light brown sugar",
+      "t": 348.07
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cinnamon",
+      "text": "1 Tbsp ground cinnamon",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of cinnamon",
+      "t": 351.46
+    },
+    {
+      "group": "Filling",
+      "ingredient": "butter-unsalted",
+      "text": "4 Tbsp very soft butter",
+      "quantity": 4,
+      "unit": "tbsp",
+      "preparation": "very soft",
+      "basis": "stated",
+      "evidence": "The recipe calls for four tablespoons of butter",
+      "t": 470.21
+    },
+    {
+      "group": "Filling",
+      "ingredient": "butter-unsalted",
+      "text": "Butter, for the baking dish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "with butter not grease",
+      "in_nutrition": false,
+      "excluded_reason": "pan grease",
+      "t": 622.36
+    },
+    {
+      "group": "Cream cheese glaze",
+      "ingredient": "butter-unsalted",
+      "text": "2 Tbsp butter, room temperature",
+      "quantity": 2,
+      "unit": "tbsp",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "Two tablespoons of room-temperature butter",
+      "t": 719.68
+    },
+    {
+      "group": "Cream cheese glaze",
+      "ingredient": "cream-cheese",
+      "text": "4 oz cream cheese",
+      "quantity": 4,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "Four ounces of cream cheese",
+      "t": 722.67
+    },
+    {
+      "group": "Cream cheese glaze",
+      "ingredient": "salt",
+      "text": "A nice pinch of salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "A nice pinch of salt",
+      "t": 725.77
+    },
+    {
+      "group": "Cream cheese glaze",
+      "ingredient": "lemon-juice",
+      "text": "1 tsp fresh lemon juice",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "A teaspoon of lemon juice, fresh please",
+      "t": 727.09
+    },
+    {
+      "group": "Cream cheese glaze",
+      "ingredient": "vanilla-extract",
+      "text": "1 Tbsp vanilla extract",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of a nice vanilla",
+      "t": 731.47
+    },
+    {
+      "group": "Cream cheese glaze",
+      "ingredient": "milk-whole",
+      "text": "1 Tbsp milk, plus more as needed",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of milk",
+      "t": 735.44
+    },
+    {
+      "group": "Cream cheese glaze",
+      "ingredient": "powdered-sugar",
+      "text": "Powdered sugar (about 2 cups / 240 g)",
+      "quantity": 240,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "I forgot the sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/skillet-cinnamon-rolls/",
+      "amount_note": "No amount in the video (he forgets the sugar, then adds it off camera). The skillet cinnamon roll card's matching glaze (4 oz cream cheese, 2 Tbsp butter) lists '2 cups powdered sugar (240g)'; estimated because that card is another version.",
+      "t": 749.98
+    }
+  ],
+  "steps": [
+    {
+      "t": 28,
+      "text": "In a stand-mixer bowl, whisk the flour, salt, brown and white sugar, cinnamon, a little grated nutmeg and the instant yeast."
+    },
+    {
+      "t": 103,
+      "text": "Whisk the sour cream, milk and vanilla and microwave to about 110°F (warm, not scalding; two 30-second bursts). Whisk in the egg and the soft butter until the butter dissolves."
+    },
+    {
+      "t": 157,
+      "text": "Pour the wet mix onto the dry and run the dough hook on low until a soft, tacky dough forms."
+    },
+    {
+      "t": 207,
+      "text": "Turn it out onto a well-floured counter and knead until silky and it springs back when pressed."
+    },
+    {
+      "t": 299,
+      "text": "Put the dough in a lightly oiled bowl, cover, and let it double in a warm spot (an oven warmed briefly and switched off works). This enriched dough is slow; his took almost 3 hours."
+    },
+    {
+      "t": 344,
+      "text": "Mix the filling sugars with the cinnamon, breaking up any lumps."
+    },
+    {
+      "t": 424,
+      "text": "Punch the dough down, flour it and roll it into a thin rectangle, pulling out the corners."
+    },
+    {
+      "t": 456,
+      "text": "Spread the soft butter over the dough, scatter all the cinnamon sugar on top, and roll it up tightly from one edge."
+    },
+    {
+      "t": 552,
+      "text": "Cut the log into pieces about 2 inches wide with dental floss or a sharp knife, and set them in a buttered 8x8-inch dish with room to grow."
+    },
+    {
+      "t": 635,
+      "text": "Let the rolls rise in a warm place for 1-2 hours, or cover with foil and refrigerate overnight, then let them puff in a warm place for 1 1/2-2 hours in the morning."
+    },
+    {
+      "t": 689,
+      "text": "Bake at 350°F for about 30-33 minutes, loosely tenting with foil after 20 minutes if the tops are browning."
+    },
+    {
+      "t": 706,
+      "text": "While they bake, blend the butter, cream cheese, salt, lemon juice, vanilla, milk and powdered sugar in a small food processor, adding milk until spreadable. Taste before using."
+    },
+    {
+      "t": 786,
+      "text": "Spread some glaze over the warm rolls, let them cool a little, then add more glaze to each serving."
+    }
+  ]
+}

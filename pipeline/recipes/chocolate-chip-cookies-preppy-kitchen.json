@@ -1,0 +1,163 @@
+{
+  "slug": "chocolate-chip-cookies-preppy-kitchen",
+  "market": "US",
+  "title": "Chewy Chocolate Chip Cookies",
+  "summary": "Classic chewy chocolate chip cookies from a well-creamed butter and two-sugar dough with a generous splash of vanilla, chilled before baking for better flavor and texture.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/loqCY9b7aec.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 32,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 12,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Classic Chocolate Chip Cookies Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/chewy-chocolate-chip-cookies/ ('Chocolate Chip Cookies'; 'Servings: 32 Cookies'; prep 10 minutes, cook 12 minutes, chill 1 hour, total 1 hour 22 minutes). The card is a slightly updated version: 2 1/2 cups (300 g) flour where the video uses 2 1/4 cups (270 g), and 1/2 cup (100 g) granulated sugar where the video uses 3/4 cup (150 g); it bakes at 350°F for 12-14 minutes where the video bakes at 375°F for 10-12 minutes. The video amounts are used. Taken from the card because the video gives no amount: the chocolate chips (1 1/2 cups, 270 g semisweet chips), entered as estimated because the card is a different version of the dough (judgment call). Servings: the card's 32 cookies, scooped at about 1 1/2 tablespoons as in the video; the video's dough is about 20 g heavier overall (30 g less flour, 50 g more sugar), under 2% of the batch, so the count holds. Times: prep and cook are the card's (cook matches the video's 10-12 minutes); the dough also chills at least 1 hour (he says longer is better), not in prep_minutes. Butter: the video says 'room temperature butter'; the card says unsalted. Salt: 'salt' in both; table salt assumed. Not counted: the 'about three' chocolate chips pressed on top of each dough ball for looks (taken as part of the chip amount, as on the card); the card's optional flaky salt (not used in the video).",
+  "ingredients": [
+    {
+      "group": "Dry ingredients",
+      "ingredient": "flour-all-purpose",
+      "text": "2 1/4 cups (270 g) all-purpose flour",
+      "quantity": 270,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two and a quarter cups or 270 grams of all purpose flour",
+      "amount_note": "Video: 270 g; the card now says 2 1/2 cups (300 g). The transcript wins.",
+      "t": 6.524
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "baking-soda",
+      "text": "3/4 tsp baking soda",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "three quarters of a teaspoon of baking soda",
+      "t": 21.01
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "salt",
+      "text": "3/4 tsp salt",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "three quarters of a teaspoon of salt",
+      "t": 26.16
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup (226 g) butter, room temperature",
+      "quantity": 226,
+      "unit": "g",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "one cup or 226 grams of room temperature butter",
+      "t": 44.87
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "3/4 cup (150 g) granulated sugar",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three quarters of a cup of granulated sugar ... it's 150 grams",
+      "amount_note": "Video: 150 g; the card now says 1/2 cup (100 g). The transcript wins.",
+      "t": 55.55
+    },
+    {
+      "group": "Dough",
+      "ingredient": "brown-sugar",
+      "text": "3/4 cup (165 g) light brown sugar",
+      "quantity": 165,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three quarters of a cup or 165 grams of light brown sugar",
+      "t": 64.08
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg",
+      "text": "1 large egg, room temperature",
+      "quantity": 1,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "crack one large room temperature egg in",
+      "t": 107.09
+    },
+    {
+      "group": "Dough",
+      "ingredient": "vanilla-extract",
+      "text": "1 Tbsp (15 ml) vanilla extract",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of vanilla ... it's 15 ml",
+      "t": 114.018
+    },
+    {
+      "group": "Dough",
+      "ingredient": "chocolate-chips-semisweet",
+      "text": "1 1/2 cups (270 g) semisweet chocolate chips (or chopped chocolate)",
+      "quantity": 270,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chewy-chocolate-chip-cookies/",
+      "amount_note": "No amount in the video. Card: '1½ cups semisweet chocolate chips (or chocolate chunks) (270g)'. Estimated because the card's dough is a slightly different version (more flour, less sugar); the card's grams are used unscaled.",
+      "evidence": "the chocolate chips in now",
+      "t": 189.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 7,
+      "text": "Whisk the flour, baking soda and salt together well and set aside."
+    },
+    {
+      "t": 42,
+      "text": "In a stand mixer with the paddle, briefly beat the room-temperature butter, then add the granulated and light brown sugars and beat on medium-low for about 5 minutes, until very light and fluffy."
+    },
+    {
+      "t": 107,
+      "text": "Beat in the egg, then the vanilla, scraping the bowl so no streaks of egg or butter remain."
+    },
+    {
+      "t": 158,
+      "text": "On low, mix in the flour mixture until almost combined, with a little flour still visible."
+    },
+    {
+      "t": 187,
+      "text": "Add the chocolate chips (or chopped chocolate) and mix on low just until they are spread through and the last flour disappears; check with a spatula."
+    },
+    {
+      "t": 255,
+      "text": "Cover and chill the dough for at least an hour; longer gives better flavor and texture."
+    },
+    {
+      "t": 275,
+      "text": "Scoop about 1 1/2-tablespoon portions, roll them into balls, set them on a lined baking sheet with room to spread, and press a few chips on top."
+    },
+    {
+      "t": 315,
+      "text": "Bake at 375°F for 10-12 minutes, until the edges are golden and set."
+    }
+  ]
+}

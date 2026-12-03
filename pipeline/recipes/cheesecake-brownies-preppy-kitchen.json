@@ -1,0 +1,257 @@
+{
+  "slug": "cheesecake-brownies-preppy-kitchen",
+  "market": "US",
+  "title": "Cheesecake Brownies",
+  "summary": "A fudgy one-bowl brownie made with melted butter, chocolate chips and cocoa, topped with a smooth vanilla cheesecake layer and marbled with swirls of thinned brownie batter.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/biHWjiQ7B-g.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 35,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'AMAZING Cheesecake Brownies Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/chocolate-cheesecake-brownies/ ('Cheesecake Brownies'; 'Servings: 12 Brownies'; prep 15 minutes, cook 1 hour, chill 1 hour, total 2 hours 15 minutes; 9-inch square pan, 350°F). Servings and prep time are the card's. Cook time is the video's: he pours the cheesecake over the unbaked brownie batter and bakes it all at 350°F for about 35 minutes ('30 minutes or so'; 'baked for about 35 minutes'), whereas the card now par-bakes the brownie first and bakes about 1 hour in total. Not in the times: leaving it in the turned-off oven about 30 minutes to avoid cracks, cooling to room temperature, and chilling to firm up (card: 1 hour). Every amount is stated in the video except the chocolate-chip weight: he says 1 1/3 cups and the card gives '1⅓ cups semisweet chocolate chips divided (240g)', so the card's grams for the same measure are used. Brown sugar: video 1 cup, 200 g; the card says 220 g; the transcript wins. Cocoa: 3/4 cup in the video, type not named; the card says Dutch-processed, so the Dutch-process slug is used. Coffee: 1 Tbsp, brewed per the card. Chips: the card reserves some chips to fold in at the end; in the video he melts them all in and says either way is fine. The card's pinch of salt in the cheesecake layer is not added in the video and is left out. He says the sugars can each be cut by 1/3 cup if you want it less sweet (not done here). About 1/2 cup of the brownie batter is reserved, thinned with 1 Tbsp hot water and dolloped and swirled over the cheesecake; it is all used, so nothing is excluded. Pan: 9x9-inch lined with parchment; he says an 8x8 (thicker) or a partitioned 9x13 also work. Not counted: the parchment lining.",
+  "ingredients": [
+    {
+      "group": "Brownie",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup (226 g) unsalted butter, melted",
+      "quantity": 226,
+      "unit": "g",
+      "preparation": "melted",
+      "basis": "stated",
+      "evidence": "one full cup ... or 226 grams of melted unsalted butter",
+      "t": 28.35
+    },
+    {
+      "group": "Brownie",
+      "ingredient": "chocolate-chips-semisweet",
+      "text": "1 1/3 cups (240 g) semisweet chocolate chips",
+      "quantity": 240,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 1/3 cups ... of semi sweet chocolate chips",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chocolate-cheesecake-brownies/",
+      "amount_note": "Video: 1 1/3 cups, no weight. Card: '1⅓ cups semisweet chocolate chips divided (240g)'; the card's grams for the same measure are used. All melted into the batter in the video.",
+      "t": 38.383
+    },
+    {
+      "group": "Brownie",
+      "ingredient": "cocoa-powder-dutch",
+      "text": "3/4 cup Dutch-process cocoa powder",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "three quarters of a cup of cocoa powder",
+      "amount_note": "Type not named in the video; the card says '¾ cup Dutch-processed cocoa powder'.",
+      "t": 91.94
+    },
+    {
+      "group": "Brownie",
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one teaspoon of salt",
+      "t": 94.14
+    },
+    {
+      "group": "Brownie",
+      "ingredient": "sugar",
+      "text": "1 cup (200 g) granulated sugar",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one cup of white sugar, 200 grams",
+      "t": 147.33
+    },
+    {
+      "group": "Brownie",
+      "ingredient": "brown-sugar",
+      "text": "1 cup (200 g) brown sugar",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one cup of brown sugar, also 200 grams",
+      "amount_note": "Video: 200 g. The card says 220 g; the transcript wins.",
+      "t": 150.647
+    },
+    {
+      "group": "Brownie",
+      "ingredient": "coffee-brewed",
+      "text": "1 Tbsp brewed coffee",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "adding in a tablespoon of coffee",
+      "t": 206.32
+    },
+    {
+      "group": "Brownie",
+      "ingredient": "vanilla-extract",
+      "text": "1 Tbsp vanilla extract",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of a nice vanilla",
+      "t": 219.54
+    },
+    {
+      "group": "Brownie",
+      "ingredient": "egg",
+      "text": "2 large eggs, room temperature",
+      "quantity": 2,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "the two eggs and one yolk",
+      "t": 238.42
+    },
+    {
+      "group": "Brownie",
+      "ingredient": "egg-yolk",
+      "text": "1 large egg yolk, room temperature",
+      "quantity": 1,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "the two eggs and one yolk",
+      "t": 238.42
+    },
+    {
+      "group": "Brownie",
+      "ingredient": "flour-all-purpose",
+      "text": "1 cup (120 g) all-purpose flour",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one cup, 120 grams, of all-purpose flour",
+      "t": 266.66
+    },
+    {
+      "group": "Swirl",
+      "ingredient": "water",
+      "text": "1 Tbsp hot water (to thin 1/2 cup reserved brownie batter)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "preparation": "hot",
+      "basis": "stated",
+      "evidence": "one tablespoon of hot, hot water",
+      "t": 526.93
+    },
+    {
+      "group": "Cheesecake layer",
+      "ingredient": "cream-cheese",
+      "text": "16 oz (2 packages) cream cheese, room temperature",
+      "quantity": 16,
+      "unit": "oz",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "16 ounces ... or two packages of cream cheese",
+      "t": 394.36
+    },
+    {
+      "group": "Cheesecake layer",
+      "ingredient": "sugar",
+      "text": "1/2 cup granulated sugar",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/2 of a cup of sugar",
+      "t": 463.34
+    },
+    {
+      "group": "Cheesecake layer",
+      "ingredient": "vanilla-extract",
+      "text": "1 Tbsp vanilla extract",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of vanilla",
+      "t": 479.09
+    },
+    {
+      "group": "Cheesecake layer",
+      "ingredient": "egg",
+      "text": "2 large eggs, room temperature",
+      "quantity": 2,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "and now two eggs",
+      "t": 483.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 28,
+      "text": "Put the melted butter in a large bowl, add the chocolate chips and stir, then microwave in short 20-25 second bursts, stirring between, until the chips are melted."
+    },
+    {
+      "t": 90,
+      "text": "Stir in the cocoa powder and salt so the cocoa blooms in the warm butter."
+    },
+    {
+      "t": 137,
+      "text": "Stir in the granulated and brown sugars, then the coffee and vanilla."
+    },
+    {
+      "t": 238,
+      "text": "Mix in the room-temperature eggs and yolk until well combined."
+    },
+    {
+      "t": 264,
+      "text": "Fold in the flour with a spatula just until no dry pockets remain."
+    },
+    {
+      "t": 330,
+      "text": "Line a 9x9-inch pan with parchment. Set aside about 1/2 cup of the batter and spread the rest into the pan, pushing it to the edges."
+    },
+    {
+      "t": 392,
+      "text": "For the cheesecake layer, beat the room-temperature cream cheese on medium for about 4 minutes until completely smooth, scraping the bowl."
+    },
+    {
+      "t": 459,
+      "text": "On low, beat in the sugar, then the vanilla, then the eggs one at a time until smooth."
+    },
+    {
+      "t": 508,
+      "text": "Pour the cheesecake mixture over the brownie batter and spread it level."
+    },
+    {
+      "t": 521,
+      "text": "Whisk the reserved brownie batter with the hot water until it is loose enough to swirl."
+    },
+    {
+      "t": 575,
+      "text": "Drop tablespoon-sized dollops of the thinned batter over the top and swirl them through the cheesecake with a skewer."
+    },
+    {
+      "t": 612,
+      "text": "Bake at 350°F about 30-35 minutes. Turn the oven off and leave it inside about 30 minutes to help prevent cracks."
+    },
+    {
+      "t": 649,
+      "text": "Cool to room temperature, chill until firm, then lift out by the parchment and cut into squares."
+    }
+  ]
+}

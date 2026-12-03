@@ -1,0 +1,168 @@
+{
+  "slug": "toffee-preppy-kitchen",
+  "market": "US",
+  "title": "Chocolate Pecan Butter Toffee",
+  "summary": "Butter, sugar and a little water cooked to the hard-crack stage and poured over toasted pecans, then topped with chocolate chips that melt into a layer under foil and a sprinkle of chopped pecans.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/2ai5701_p0g.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 20,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Toffee | My Favorite Holiday Treat!' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/toffee/ ('Toffee'; 'Servings: 20 pieces'; prep 5 minutes, cook 15 minutes, chill 1 hour, total 1 hour 20 minutes; 9x9-inch pan). Servings and times are the card's. Not in the times: the setting time; in the video he leaves it about four hours to cool completely (or uses the fridge to speed it up), the card says chill 1 hour. The video states the pecans for the base, sugar, butter, salt, water and vanilla. Taken from the card because the video gives no amount: the chocolate chips (he says any chips you like and warns against too much chocolate; card: '1 cup milk chocolate chips', and the card notes say 1/2 cup gives a paper-thin layer) and the pecans for the top (he uses 'a little handful'; card: '3 tbsp finely chopped pecans'). Salt: the video says half a teaspoon of salt; the card specifies kosher salt, so the kosher salt record is used. Pecans are toasted in the oven first (he does this; no time given). The card says toasted almonds can replace the pecans; not counted. Milk chocolate chips use the milk chocolate record with the 'chips' cup portion (the lead should check that portion exists). Not counted: the flaky sea salt sprinkled on top (optional, 'a very conservative sprinkle', no amount).",
+  "ingredients": [
+    {
+      "group": "Base",
+      "ingredient": "pecans",
+      "text": "1 cup chopped pecans, toasted",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "chopped",
+      "preparation": "toasted in the oven",
+      "basis": "stated",
+      "evidence": "one cup of chopped pecans",
+      "t": 32.39
+    },
+    {
+      "group": "Toffee",
+      "ingredient": "sugar",
+      "text": "1 cup (200 g) granulated sugar",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "One cup, 200 grams of granulated sugar",
+      "t": 54.1
+    },
+    {
+      "group": "Toffee",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup (226 g) unsalted butter, cut into pieces",
+      "quantity": 226,
+      "unit": "g",
+      "preparation": "cut into pieces",
+      "basis": "stated",
+      "evidence": "That's one cup, 226 grams",
+      "amount_note": "Video: one cup, 226 g of butter; unsalted per the card ('1 cup unsalted butter 226g').",
+      "t": 66.62
+    },
+    {
+      "group": "Toffee",
+      "ingredient": "kosher-salt",
+      "text": "1/2 tsp kosher salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of salt",
+      "amount_note": "Video: half a teaspoon of salt; the card specifies kosher salt ('1/2 tsp kosher salt').",
+      "t": 69.753
+    },
+    {
+      "group": "Toffee",
+      "ingredient": "water",
+      "text": "1/4 cup (60 ml) water",
+      "quantity": 60,
+      "unit": "ml",
+      "basis": "stated",
+      "evidence": "one quarter cup, 60 mils, water",
+      "t": 75.75
+    },
+    {
+      "group": "Toffee",
+      "ingredient": "vanilla-extract",
+      "text": "1 tsp vanilla extract",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a teaspoon of vanilla right now",
+      "t": 270.203
+    },
+    {
+      "group": "Topping",
+      "ingredient": "milk-chocolate",
+      "text": "1 cup milk chocolate chips",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "chips",
+      "basis": "stated",
+      "evidence": "sprinkle those chocolate chips on top",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/toffee/",
+      "amount_note": "No amount in the video ('any chocolate chips you love'; 'not to use too much chocolate'). Card: '1 cup milk chocolate chips'.",
+      "t": 310.28
+    },
+    {
+      "group": "Topping",
+      "ingredient": "pecans",
+      "text": "3 tbsp finely chopped pecans",
+      "quantity": 3,
+      "unit": "tbsp",
+      "qualifier": "chopped",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "a little handful of pecans",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/toffee/",
+      "amount_note": "Video: 'a little handful'. Card: '3 tbsp finely chopped pecans for the topping'.",
+      "t": 344.26
+    },
+    {
+      "group": "Topping",
+      "ingredient": "salt",
+      "text": "Flaky sea salt, a light sprinkle (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a very conservative sprinkle ... of beautiful flaked sea salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 446.93
+    }
+  ],
+  "steps": [
+    {
+      "t": 17,
+      "text": "Line a 9x9-inch baking dish with parchment. Toast the chopped pecans briefly in the oven and spread them over the bottom."
+    },
+    {
+      "t": 48,
+      "text": "In a heavy-bottomed pot, combine the sugar, butter pieces, salt and water."
+    },
+    {
+      "t": 83,
+      "text": "Cook over medium heat, stirring often, until it reaches 300°F (hard crack) on a candy thermometer. Without one, drop a little into cold water: it should set into a hard bead."
+    },
+    {
+      "t": 269,
+      "text": "Take it off the heat, carefully stir in the vanilla, pour over the pecans and spread it to cover."
+    },
+    {
+      "t": 295,
+      "text": "Let it cool about 2 minutes, scatter the chocolate chips evenly on top and cover with foil for about 4 minutes so they melt."
+    },
+    {
+      "t": 358,
+      "text": "Uncover, spread the melted chocolate into a swirled layer and sprinkle with the finely chopped pecans and, if you like, a little flaky salt."
+    },
+    {
+      "t": 432,
+      "text": "Leave until completely set (about 4 hours, or faster in the fridge), lift out of the pan and cut or break into pieces."
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "slug": "strawberry-cake-preppy-kitchen",
+  "market": "US",
+  "title": "Strawberry Cake with Strawberry Cream Cheese Frosting",
+  "summary": "Two soft, pale pink white-cake layers flavored with a cooked-down fresh strawberry reduction, filled and covered in a cream cheese frosting tinted with the rest of the reduction.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/fmD5GnrtOjc.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 55,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Strawberry Cake Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/strawberry-cake/ ('Servings: 12'; prep 25 minutes, cook 55 minutes, cool 1 hour 35 minutes, total 2 hours 55 minutes; two 9-inch pans, 350°F for 30 minutes). Servings and times are the card's; cook time covers the 25-minute strawberry reduction plus the 30-minute bake. Not in the times: cooling the reduction to room temperature and cooling the layers (card: 1 hour 35 minutes). Every amount is stated in the video; the card agrees except where noted. Strawberries: the 1 lb of fresh berries is blended and simmered about 25 minutes (45 if frozen) into a thick reduction; only water is lost, so the berries are counted once at their raw weight. Half a cup of the reduction goes into the batter and he adds all of the rest ('a little bit over 1/4 cup') to the frosting, so the whole pound is counted (the card lists 1/4 cup for the frosting). Weight is as bought; the hulls are not deducted (small). Powdered sugar: he starts with 6 cups (720 g) and says he ends with 'about 6 1/2 cups'; 6 1/2 cups is counted (card: 6 to 7 cups, 720 to 840 g). The whole frosting batch goes on the cake (crumb coat, about 1 cup between the layers, the rest over the outside), so it is counted in full. The three small strawberries on top are a garnish with a stated count, so they are counted (rule 8), at USDA's medium berry weight. Not counted: red food coloring (a drop in the reduction and a tiny drop in the batter; no nutrients; card says pink gel coloring, optional) and the butter and flour for the pans. Variations he mentions but does not use: frozen strawberries (thawed and drained, 45-minute reduction); strained strawberry jam in place of the reduction with 1/3 cup less sugar in the cake (1 2/3 cups); three 6-inch pans; beet powder or raspberry juice instead of food coloring; mascarpone in the frosting.",
+  "ingredients": [
+    {
+      "group": "Strawberry reduction",
+      "ingredient": "strawberry",
+      "text": "1 lb fresh strawberries, hulled, halved, blended and simmered into a reduction (1/2 cup in the cake, the rest in the frosting)",
+      "quantity": 1,
+      "unit": "lb",
+      "preparation": "hulled, blended and reduced over medium heat about 25 minutes, then cooled",
+      "basis": "stated",
+      "evidence": "we're using one pound of fresh strawberries for this",
+      "amount_note": "Whole reduction counted: 1/2 cup goes into the batter and the remaining 'little bit over 1/4 cup' into the frosting. Reducing removes only water, so the raw berry weight is used. Card: '1 lb (450 g) fresh or frozen strawberries'.",
+      "t": 34.2
+    },
+    {
+      "group": "Strawberry reduction",
+      "ingredient": "food-coloring-red",
+      "text": "A drop of red food coloring (in the reduction and batter)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "i did add a drop of red food coloring to this",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; no nutrients",
+      "t": 135.93
+    },
+    {
+      "group": "Cake",
+      "ingredient": "flour-all-purpose",
+      "text": "2 3/4 cups (330 g) all-purpose flour",
+      "quantity": 330,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "330 grams, or 2 3/4 cups of all-purpose flour",
+      "t": 181.14
+    },
+    {
+      "group": "Cake",
+      "ingredient": "kosher-salt",
+      "text": "1 tsp kosher salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a teaspoon of kosher salt for contrast",
+      "t": 186.24
+    },
+    {
+      "group": "Cake",
+      "ingredient": "baking-soda",
+      "text": "1/4 tsp baking soda",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/4 teaspoon of baking soda",
+      "t": 189.51
+    },
+    {
+      "group": "Cake",
+      "ingredient": "baking-powder",
+      "text": "2 1/2 tsp baking powder",
+      "quantity": "2 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 1/2 teaspoons of baking powder",
+      "t": 191.91
+    },
+    {
+      "group": "Cake",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup (2 sticks, 227 g) unsalted butter, room temperature",
+      "quantity": 227,
+      "unit": "g",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "one cup, two sticks, 227 grams ... of unsalted room temperature butter",
+      "t": 206.94
+    },
+    {
+      "group": "Cake",
+      "ingredient": "sugar",
+      "text": "2 cups (400 g) granulated sugar",
+      "quantity": 400,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two cups, or 400 grams ... of granulated sugar",
+      "t": 223.08
+    },
+    {
+      "group": "Cake",
+      "ingredient": "egg-white",
+      "text": "4 large egg whites, room temperature",
+      "quantity": 4,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "four room temperature egg whites",
+      "amount_note": "Size from the card: '4 large egg whites, room temperature'.",
+      "t": 247.23
+    },
+    {
+      "group": "Cake",
+      "ingredient": "vanilla-extract",
+      "text": "2 tsp vanilla extract",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of vanilla",
+      "t": 261.87
+    },
+    {
+      "group": "Cake",
+      "ingredient": "milk-whole",
+      "text": "1/2 cup whole milk",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/2 cup of whole milk",
+      "t": 294.45
+    },
+    {
+      "group": "Pans",
+      "ingredient": "butter-unsalted",
+      "text": "Butter for the pans",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "two nine-inch pans buttered and floured",
+      "in_nutrition": false,
+      "excluded_reason": "pan grease",
+      "t": 368.4
+    },
+    {
+      "group": "Pans",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour for the pans",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some flour to the side",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 380.28
+    },
+    {
+      "group": "Frosting",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup (226 g) unsalted butter, room temperature",
+      "quantity": 226,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one cup of butter, 226 grams",
+      "t": 432.21
+    },
+    {
+      "group": "Frosting",
+      "ingredient": "cream-cheese",
+      "text": "1 package (8 oz, 226 g) cream cheese, room temperature",
+      "quantity": 226,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one package of cream cheese ... 226 grams is eight ounces for each",
+      "t": 434.67
+    },
+    {
+      "group": "Frosting",
+      "ingredient": "vanilla-extract",
+      "text": "1 tsp vanilla extract",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one teaspoon of vanilla",
+      "t": 443.58
+    },
+    {
+      "group": "Frosting",
+      "ingredient": "salt",
+      "text": "A pinch of salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "a nice pinch of salt",
+      "t": 446.31
+    },
+    {
+      "group": "Frosting",
+      "ingredient": "powdered-sugar",
+      "text": "About 6 1/2 cups powdered sugar (6 cups, 720 g, to start)",
+      "quantity": "6 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "i have about 6 1/2 cups of powdered sugar in here",
+      "amount_note": "He calls for 6 cups (720 g) to start, adds more as the reduction loosens the frosting, and ends with 'about 6 1/2 cups'. Card: '6 to 7 cups powdered sugar, sifted (720 to 840 g)'.",
+      "t": 528.45
+    },
+    {
+      "group": "Topping",
+      "ingredient": "strawberry",
+      "text": "3 small fresh strawberries on top",
+      "quantity": 3,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "three cute little strawberries",
+      "amount_note": "Garnish with a stated count (rule 8). He calls them little; counted at the whole-berry portion (USDA medium, 12 g), which may slightly overstate.",
+      "t": 617.1
+    }
+  ],
+  "steps": [
+    {
+      "t": 16,
+      "text": "Hull and halve the strawberries and blend them to a smooth puree."
+    },
+    {
+      "t": 56,
+      "text": "Simmer the puree over medium heat, stirring often, about 25 minutes (45 if using frozen berries), until thick and reduced. Add a drop of red coloring if you like, spread it in a shallow dish and let it cool to room temperature."
+    },
+    {
+      "t": 170,
+      "text": "Heat the oven to 350°F. Whisk the flour, salt, baking soda and baking powder together and set aside."
+    },
+    {
+      "t": 205,
+      "text": "Beat the butter until creamy, then add the sugar and beat about 5 minutes until light, scraping the bowl."
+    },
+    {
+      "t": 245,
+      "text": "On medium, add the egg whites slowly, then the vanilla. Scrape well and beat about a minute until smooth and fluffy."
+    },
+    {
+      "t": 304,
+      "text": "Measure 1/2 cup of the reduction. On low, add the flour mixture in about three additions, alternating with the milk and the reduction. Scrape the bowl and tint with a little more coloring if wanted."
+    },
+    {
+      "t": 368,
+      "text": "Grease and flour two 9-inch pans and line the bottoms with parchment. Divide the batter evenly and level it."
+    },
+    {
+      "t": 420,
+      "text": "Bake at 350°F for about 30 minutes, until the centers spring back. Cool the layers completely."
+    },
+    {
+      "t": 432,
+      "text": "For the frosting, beat the butter and cream cheese until creamy, then add the vanilla and salt."
+    },
+    {
+      "t": 482,
+      "text": "Add the powdered sugar a cup at a time, then the remaining strawberry reduction a spoonful at a time, adding a little more sugar as needed. Scrape and give it a final mix."
+    },
+    {
+      "t": 558,
+      "text": "Dab a little frosting on the plate, set the first layer on it and spread about 1 cup of frosting over it. Add the second layer."
+    },
+    {
+      "t": 591,
+      "text": "Pile the rest of the frosting on top, work it down the sides to cover the cake, then make rustic swoops with a palette knife. Finish with three small strawberries in the center."
+    }
+  ]
+}

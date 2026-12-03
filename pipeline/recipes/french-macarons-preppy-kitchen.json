@@ -1,0 +1,275 @@
+{
+  "slug": "french-macarons-preppy-kitchen",
+  "market": "US",
+  "title": "French Macarons with French Buttercream",
+  "summary": "Pink almond meringue macaron shells made from aged egg whites, twice-sifted almond flour and a stiff French meringue, sandwiched with silky egg-yolk French buttercream.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/-Yz78dFgjKQ.json"
+  },
+  "cuisine": "French",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 36,
+  "servings_basis": "stated",
+  "prep_minutes": 50,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'French Macaron Recipe | ALL the Tips and Tricks!' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/french-macarons/ ('Macarons Recipe'; 'Servings: 36 macarons', finished sandwiches; prep 50 minutes, cook 20 minutes, rest 40 minutes, total 1 hour 50 minutes; bakes at 270°F for 18-20 minutes). The card is a later version of the shells: 168 g almond flour and 120 g powdered sugar where the video uses 140 g and 130 g, and no salt; egg whites (100 g), cream of tartar (1/4 tsp) and vanilla (1 tsp) match. Video amounts are used for the shells. Servings: the card's 36 sandwiches (the video gives no count; its dry mix is about 9% lighter than the card's, judgment call to keep 36). Times: the card's; the video sets the oven to about 320°F and gives no bake time (he says his oven ran hot). Not in the times: drying the measured egg whites overnight in the fridge under plastic wrap poked with holes and bringing them back to room temperature; resting the piped shells about 45 minutes until skinned; maturing the filled macarons 1-3 days in the fridge. Almond flour: he weighs 140 g on purpose because the coarse bits are sifted out; he weighs the discard from the first sift at 8 g, so 132 g is counted (estimated). Sugar for the meringue: no amount in the video; the card's 100 g is used as estimated because the card's shell recipe differs. He uses superfine sugar if available; granulated sugar slug. Food coloring: a couple of drops of soft pink gel in the batter (and some in the filling): excluded, no amount, no nutrition; the red food coloring slug stands in for pink. Filling: he fills them with French buttercream made off camera (he points to his separate French buttercream video and only dyes it pink here); he also says ganache, American buttercream or jam would work. We count the card's full French buttercream batch (1 cup / 226 g unsalted butter, 5 large egg yolks, 1/2 cup / 100 g sugar, 1 tsp vanilla, 3 Tbsp water, pinch of salt) as estimated + creator_recipe, assuming the whole batch fills one batch of shells as on the card (judgment call: rule 27 counts a filling he makes in the video; here it is shown and used but not made). Not counted: the white vinegar used to wipe the bowls clean, and the dabs of batter used to glue the parchment down.",
+  "ingredients": [
+    {
+      "group": "Shells",
+      "ingredient": "egg-white",
+      "text": "100 g egg whites (about 3 large), aged overnight, room temperature",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "measured the day before, kept loosely covered in the fridge overnight, brought to room temperature",
+      "basis": "stated",
+      "evidence": "so i measured out a hundred grams of egg whites yesterday",
+      "t": 51.46
+    },
+    {
+      "group": "Shells",
+      "ingredient": "powdered-sugar",
+      "text": "130 g confectioners' sugar",
+      "quantity": 130,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "130 grams of confectioner sugar",
+      "amount_note": "Video: 130 g; the card now says 120 g. The transcript wins.",
+      "t": 89.6
+    },
+    {
+      "group": "Shells",
+      "ingredient": "almond-flour",
+      "text": "140 g almond flour (about 8 g of coarse bits sifted out and discarded)",
+      "quantity": 132,
+      "unit": "g",
+      "preparation": "sifted, pulsed in a food processor with the sugar, sifted twice more",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "He weighs 140 g, saying it allows for the coarse bits thrown away after sifting, and weighs the first discard at 8 g on camera: 140 - 8 = 132 g counted. A few more lumps are discarded later (negligible). The card now says 168 g.",
+      "evidence": "and 140 grams of almond flour",
+      "t": 95.16
+    },
+    {
+      "group": "Shells",
+      "ingredient": "cream-of-tartar",
+      "text": "1/4 tsp cream of tartar",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/4 teaspoon of salt and 1/4 teaspoon of cream of tartar",
+      "t": 425.57
+    },
+    {
+      "group": "Shells",
+      "ingredient": "salt",
+      "text": "1/4 tsp salt",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "i'm adding in 1/4 teaspoon of salt",
+      "t": 425.57
+    },
+    {
+      "group": "Shells",
+      "ingredient": "sugar",
+      "text": "1/2 cup (100 g) superfine or granulated sugar",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/french-macarons/",
+      "amount_note": "No amount in the video. Card: '100 g granulated sugar (½ cup)'. Estimated because the card's shell recipe differs from the video's (168 g almond flour, 120 g powdered sugar, no salt); the egg whites (100 g) match, so the card's grams are used unscaled.",
+      "evidence": "drizzle in my sugar really slowly ... best to use superfine sugar",
+      "t": 432.8
+    },
+    {
+      "group": "Shells",
+      "ingredient": "vanilla-extract",
+      "text": "1 tsp vanilla extract (or other flavoring)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a teaspoon of vanilla",
+      "t": 480.45
+    },
+    {
+      "group": "Shells",
+      "ingredient": "food-coloring-red",
+      "text": "A couple drops soft pink gel food coloring",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "adding in my food coloring now just like a couple drops of soft pink",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 667.66
+    },
+    {
+      "group": "French buttercream filling",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup (226 g) unsalted butter, softened",
+      "quantity": 226,
+      "unit": "g",
+      "preparation": "softened",
+      "basis": "estimated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/french-macarons/",
+      "amount_note": "Filling made off camera; no amounts in the video. Card filling: '1 cup unsalted butter softened (226g)'. Full card batch assumed used.",
+      "evidence": "a beautiful french buttercream",
+      "t": 985.07
+    },
+    {
+      "group": "French buttercream filling",
+      "ingredient": "egg-yolk",
+      "text": "5 large egg yolks, room temperature",
+      "quantity": 5,
+      "unit": "large",
+      "basis": "estimated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/french-macarons/",
+      "amount_note": "Filling made off camera. Card filling: '5 large egg yolks room temperature'. Full card batch assumed used.",
+      "evidence": "french buttercream is made with egg yolks",
+      "t": 989.62
+    },
+    {
+      "group": "French buttercream filling",
+      "ingredient": "sugar",
+      "text": "1/2 cup (100 g) granulated sugar",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/french-macarons/",
+      "amount_note": "Filling made off camera. Card filling: '½ cup granulated sugar (100g)', cooked with the water to 240°F. Full card batch assumed used.",
+      "evidence": "a beautiful french buttercream",
+      "t": 985.07
+    },
+    {
+      "group": "French buttercream filling",
+      "ingredient": "water",
+      "text": "3 Tbsp water",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/french-macarons/",
+      "amount_note": "Filling made off camera. Card filling: '3 tablespoons water' (for the sugar syrup).",
+      "evidence": "a beautiful french buttercream",
+      "t": 985.07
+    },
+    {
+      "group": "French buttercream filling",
+      "ingredient": "vanilla-extract",
+      "text": "1 tsp vanilla extract",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/french-macarons/",
+      "amount_note": "Filling made off camera. Card filling: '1 teaspoon vanilla extract'.",
+      "evidence": "a beautiful french buttercream",
+      "t": 985.07
+    },
+    {
+      "group": "French buttercream filling",
+      "ingredient": "salt",
+      "text": "Pinch of salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/french-macarons/",
+      "amount_note": "Filling made off camera. Card filling: 'Pinch of salt'.",
+      "evidence": "a beautiful french buttercream",
+      "t": 985.07
+    },
+    {
+      "group": "French buttercream filling",
+      "ingredient": "food-coloring-red",
+      "text": "Pink gel food coloring",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "dye this pink with some gel food coloring",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 1000.77
+    }
+  ],
+  "steps": [
+    {
+      "t": 26,
+      "text": "The day before, weigh the egg whites into a bowl, cover with plastic wrap poked with large holes and refrigerate overnight so they dry out a little. Bring them to room temperature before using."
+    },
+    {
+      "t": 90,
+      "text": "Weigh the confectioners' sugar and almond flour and sift them together, discarding the coarse bits rather than forcing them through."
+    },
+    {
+      "t": 205,
+      "text": "Pulse the mixture in a food processor until very fine, without letting it turn pasty, then sift it twice more. Set aside."
+    },
+    {
+      "t": 359,
+      "text": "Wipe the mixing bowls with a little white vinegar to remove any trace of fat. Fit a piping bag with a small round tip."
+    },
+    {
+      "t": 409,
+      "text": "Whip the egg whites until frothy, then add the salt and cream of tartar."
+    },
+    {
+      "t": 433,
+      "text": "Rain in the sugar very slowly while whipping. Once soft peaks form, add the vanilla (and gel coloring, which is best added now)."
+    },
+    {
+      "t": 487,
+      "text": "Whip to very stiff, marshmallowy peaks; you can finish by hand with a whisk. The meringue is ready when it does not slide when the bowl is turned upside down."
+    },
+    {
+      "t": 588,
+      "text": "Fold in about a third of the almond mixture, scooping from the bottom of the bowl, then fold in the rest."
+    },
+    {
+      "t": 647,
+      "text": "Keep folding and pressing the batter against the bowl until it flows off the spatula in a slow ribbon and you can draw a figure eight. Stop right away and start piping."
+    },
+    {
+      "t": 760,
+      "text": "Glue parchment to a flat baking sheet with dabs of batter (or use a macaron mat), then pipe small rounds straight down and finish each with a small swirl."
+    },
+    {
+      "t": 860,
+      "text": "Bang the sheet firmly on the counter several times, turning it, to release air bubbles, and pop any left with a toothpick."
+    },
+    {
+      "t": 888,
+      "text": "Let the shells rest about 45 minutes, until a dry skin forms and they no longer feel tacky. Heat the oven toward the end of the rest."
+    },
+    {
+      "t": 918,
+      "text": "Bake one sheet at a time (the video uses about 320°F; the written recipe 270°F for 18-20 minutes) until the shells have feet and lift off cleanly. Cool completely."
+    },
+    {
+      "t": 985,
+      "text": "Tint the French buttercream pink, pipe it onto half the shells with a round tip and top with the remaining shells."
+    },
+    {
+      "t": 1024,
+      "text": "Refrigerate in a sealed container for 1-3 days so the shells soften slightly before serving."
+    }
+  ]
+}

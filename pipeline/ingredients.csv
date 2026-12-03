@@ -581,3 +581,22 @@ pumpernickel-bread,Pumpernickel bread,grains,plant,true,false,false,174918,wheat
 vegetable-broth,Vegetable broth,pantry,plant,false,false,false,171583,,vegetable broth;vegetable stock,"SR Legacy 'Soup, vegetable broth, ready to serve'."
 watercress,Watercress,produce,plant,false,false,false,170068,,watercress,"SR Legacy 'Watercress, raw'."
 whole-wheat-bread,Whole-wheat bread,grains,plant,true,false,false,172688,wheat,whole wheat bread;wheat bread,"SR Legacy 'Bread, whole-wheat, commercially prepared'."
+almond-flour,"Almond flour, blanched",pantry,plant,false,false,false,170568,tree_nuts,almond flour;almond meal,"SR Legacy 'Nuts, almonds, blanched'."
+blackberry,Blackberries,produce,plant,false,false,false,173946,,blackberries;blackberry,"SR Legacy 'Blackberries, raw'."
+breadcrumbs-italian-seasoned,"Breadcrumbs, Italian seasoned",grains,plant,true,false,false,172806,wheat,italian breadcrumbs;seasoned breadcrumbs,"SR Legacy 'Bread, crumbs, dry, grated, seasoned'."
+brioche,Brioche loaf,grains,plant,true,false,false,172673,wheat;egg;milk,brioche loaf,"Proxy: SR Legacy 'Bread, egg' (no brioche record; brioche has more butter)."
+cake-mix-vanilla,"Cake mix, white, dry",pantry,plant,true,false,false,172708,wheat,cake mix;box cake mix,"SR Legacy 'Cake, pudding-type, white, enriched, dry mix' (modern box mixes include pudding)."
+candy-melts,Candy melts,pantry,dairy,false,false,false,167571,milk,candy melts;melting wafers,"Proxy: SR Legacy 'Candies, white chocolate' (no white confectioner's coating record)."
+cherries-sweet,Sweet cherries,produce,plant,false,false,false,171719,,cherries;sweet cherries,"SR Legacy 'Cherries, sweet, raw'."
+chocolate-sandwich-cookie,Chocolate sandwich cookies (Oreo-style),pantry,plant,true,false,false,172718,wheat;soy,oreos;oreo;chocolate sandwich cookies,"SR Legacy 'Cookies, chocolate sandwich, with creme filling, regular'."
+coffee-brewed,"Coffee, brewed",pantry,plant,false,false,false,171890,,brewed coffee;coffee,"SR Legacy 'Beverages, coffee, brewed, prepared with tap water'."
+cream-of-tartar,Cream of tartar,pantry,mineral,false,false,false,175041,,cream of tartar,"SR Legacy 'Leavening agents, cream of tartar'."
+food-coloring-brown,Brown food coloring,pantry,plant,false,false,false,2444884,,brown food coloring,Branded record (no nutrients). Only on excluded lines.
+food-coloring-green,Green food coloring,pantry,plant,false,false,false,2444884,,green food coloring,Branded record (no nutrients). Only on excluded lines.
+food-coloring-orange,Orange food coloring,pantry,plant,false,false,false,2444884,,orange food coloring,Branded record (no nutrients). Only on excluded lines.
+marshmallows,Marshmallows,pantry,plant,false,false,false,167995,,marshmallows;mini marshmallows,"SR Legacy 'Candies, marshmallows'."
+peach-canned,"Peaches, canned in syrup, drained",produce,plant,false,false,false,168181,,canned peaches,"SR Legacy 'Peaches, canned, heavy syrup, drained'."
+raspberry,Raspberries,produce,plant,false,false,false,167755,,raspberries;raspberry,"SR Legacy 'Raspberries, raw'."
+shortening,Vegetable shortening,oils,plant,false,false,false,171011,soy,shortening;crisco,"SR Legacy 'Shortening, household, soybean (partially hydrogenated)-cottonseed (partially hydrogenated)'."
+sprinkles,Sprinkles,pantry,plant,false,false,false,167990,,sprinkles;nonpareils,"Proxy: SR Legacy 'Candies, hard' (no sprinkles record; mostly sugar)."
+white-chocolate,White chocolate,pantry,dairy,false,false,false,167571,milk,white chocolate,"SR Legacy 'Candies, white chocolate'."

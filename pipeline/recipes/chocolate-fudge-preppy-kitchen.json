@@ -1,0 +1,148 @@
+{
+  "slug": "chocolate-fudge-preppy-kitchen",
+  "market": "US",
+  "title": "Easy Two-Chocolate Fudge",
+  "summary": "A no-fuss fudge of bittersweet and semisweet chocolate melted gently into sweetened condensed milk with a little instant espresso and vanilla, set in a lined pan and cut into squares.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/SsuuUlVixI8.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 36,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 5,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Chocolate Fudge Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/fudge-recipe/ ('Fudge Recipe'; 'Servings: 36 pieces'; prep 10 minutes, cook 5 minutes, chill 2 hours, total 2 hours 15 minutes; 8-inch square pan). The card is a simpler version (4 cups / 720 g chocolate chips and 2 cans of condensed milk, no espresso or vanilla); its servings and times are used, and the video's amounts win for every ingredient. Not in the times: setting, about an hour at room temperature in the video or 2 hours chilled per the card. The video does not name the pan size; the card's 8-inch square pan is assumed. Chocolate: half bittersweet chips (dark-chocolate-60 slug; bittersweet is usually 60-70% cacao) and half semisweet baking-bar chocolate (semisweet slug), 340 g each, 680 g total vs the card's 720 g. Optional items he adds in the video and so counted (rule 11): 1 tsp instant espresso powder (instant coffee slug; USDA portion qualifier not checked) and 2 tsp vanilla (he says bourbon or brandy can replace it; not used). Salt: 'a sprinkle', no amount; 1/8 tsp is our estimate (house rule 4). Not counted: the dab of butter or oil spray used to stick the parchment to the dish (pan grease). He mentions pecans as a possible add-in but leaves this batch plain.",
+  "ingredients": [
+    {
+      "group": "Pan",
+      "ingredient": "butter-unsalted",
+      "text": "A little butter to stick the parchment to the dish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "dollop a little bit of butter",
+      "in_nutrition": false,
+      "excluded_reason": "pan grease; amount not stated",
+      "t": 70.31
+    },
+    {
+      "group": "Fudge",
+      "ingredient": "chocolate-dark-60",
+      "text": "12 oz (340 g, about 2 cups) bittersweet chocolate chips",
+      "quantity": 340,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "12 ounces, or about 340 grams ... of bittersweet chocolate chips",
+      "t": 128.44
+    },
+    {
+      "group": "Fudge",
+      "ingredient": "chocolate-chips-semisweet",
+      "text": "12 oz (340 g, 3 bars) semisweet baking chocolate, roughly chopped",
+      "quantity": 340,
+      "unit": "g",
+      "preparation": "roughly chopped",
+      "basis": "stated",
+      "evidence": "two cups, 340 grams of semisweet baking chocolate",
+      "t": 142.46
+    },
+    {
+      "group": "Fudge",
+      "ingredient": "sweetened-condensed-milk",
+      "text": "2 cans (28 oz total) sweetened condensed milk",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "two cans, which is like 28 ounces",
+      "amount_note": "Card: '2 (14-ounce/396g) can sweetened condensed milk'.",
+      "t": 263.59
+    },
+    {
+      "group": "Fudge",
+      "ingredient": "coffee-instant",
+      "text": "1 tsp instant espresso powder (optional)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "i'm adding in an optional teaspoon ... of instant espresso",
+      "amount_note": "Optional, but he adds it in the video, so it counts (rule 11). Not on the card.",
+      "t": 289.78
+    },
+    {
+      "group": "Fudge",
+      "ingredient": "salt",
+      "text": "A sprinkle of salt",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a sprinkle of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card; 1/8 tsp is our estimate for 'a sprinkle' (house rule 4).",
+      "t": 347.94
+    },
+    {
+      "group": "Fudge",
+      "ingredient": "vanilla-extract",
+      "text": "2 tsp vanilla extract (optional)",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of vanilla",
+      "amount_note": "He calls it optional but adds it, so it counts (rule 11). Not on the card's ingredient list.",
+      "t": 359.49
+    }
+  ],
+  "steps": [
+    {
+      "t": 37,
+      "text": "Line the baking dish first, before the fudge starts: rub in a little butter or oil spray, press in parchment with slits cut at the corners (or use plastic wrap or foil)."
+    },
+    {
+      "t": 105,
+      "text": "Roughly chop the semisweet baking chocolate so it melts quickly."
+    },
+    {
+      "t": 210,
+      "text": "Put both chocolates in a heavy-bottomed pot with the sweetened condensed milk and the instant espresso."
+    },
+    {
+      "t": 305,
+      "text": "Stir over the low end of medium-low, scraping the bottom, until most of the chocolate has melted into a smooth, glossy mixture."
+    },
+    {
+      "t": 345,
+      "text": "Add the salt, take the pot off the heat and keep stirring until silky, then stir in the vanilla."
+    },
+    {
+      "t": 382,
+      "text": "Scrape the fudge into the lined dish and smooth it level so the pieces cut evenly."
+    },
+    {
+      "t": 433,
+      "text": "Cover loosely and let it set completely, about an hour at room temperature or longer in the fridge."
+    },
+    {
+      "t": 456,
+      "text": "Gently peel back the paper, lift the fudge out and turn it onto a board."
+    },
+    {
+      "t": 514,
+      "text": "Cut into bite-size squares. Wrap pieces in parchment or waxed paper for gifts if you like."
+    }
+  ]
+}

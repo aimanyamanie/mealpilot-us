@@ -1,0 +1,132 @@
+{
+  "slug": "meringue-cookies-preppy-kitchen",
+  "market": "US",
+  "title": "Crisp Meringue Cookies",
+  "summary": "Light, crisp French meringue cookies of egg whites and superfine sugar flavored with vanilla, piped into stars and kisses and dried slowly in a low oven.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/lMpGRNv0Mm4.json"
+  },
+  "cuisine": "French",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 48,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Meringue Cookies Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/meringue-cookies/ ('Meringue Cookies'; 'Servings: 48 cookies'; prep 30 minutes, cook 1 hour, resting 2 hours, total 3 hours 30 minutes). The card matches the video (4 egg whites, 1/4 tsp cream of tartar, pinch of salt, vanilla). Servings and times are the card's; the video also bakes at 200°F for an hour. Not in the times: leaving the cookies in the closed, switched-off oven for another 1-2 hours or overnight to dry out (2 hours on the card). Taken from the card because the video gives no amount: the sugar (1 cup, 200 g), added a tablespoon at a time. He uses superfine sugar (granulated also works, he says); same nutrition, so the granulated sugar slug. Cream of tartar: he says 1/4 tsp vinegar or lemon juice can replace it (alternative, not entered). Vanilla: he says almond extract, peppermint oil or no flavoring also work (alternatives, not entered). He colors half the batch soft pink with a little gel food coloring on a skewer: excluded (no amount, no nutrition); the red food coloring slug stands in for pink. Not counted: the vinegar or lemon juice used to wipe the bowl clean, and the dabs of meringue used to glue the parchment down (part of the batch, negligible). Suggested chocolate drizzle or dip: mentioned only, not made.",
+  "ingredients": [
+    {
+      "group": "Meringue",
+      "ingredient": "egg-white",
+      "text": "4 large egg whites, room temperature",
+      "quantity": 4,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "separate four room temperature egg white",
+      "t": 55.123
+    },
+    {
+      "group": "Meringue",
+      "ingredient": "salt",
+      "text": "Pinch of salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "adding a pinch of salt",
+      "t": 94.67
+    },
+    {
+      "group": "Meringue",
+      "ingredient": "cream-of-tartar",
+      "text": "1/4 tsp cream of tartar (or 1/4 tsp vinegar or lemon juice)",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one quarter teaspoon cream of tartar",
+      "t": 97.176
+    },
+    {
+      "group": "Meringue",
+      "ingredient": "sugar",
+      "text": "1 cup (200 g) superfine sugar (or granulated)",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/meringue-cookies/",
+      "amount_note": "No amount in the video. Card: '1 cup granulated sugar (200g)'; the card's grams are used. The video uses superfine sugar.",
+      "evidence": "the best thing to use is super fine sugar",
+      "t": 127.14
+    },
+    {
+      "group": "Meringue",
+      "ingredient": "vanilla-extract",
+      "text": "1 tsp (5 ml) vanilla extract",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "add a teaspoon of vanilla in that's 5 ml",
+      "t": 246.55
+    },
+    {
+      "group": "Meringue",
+      "ingredient": "food-coloring-red",
+      "text": "Soft pink gel food coloring, a little on a skewer (for half the batch)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "i'm using a soft pink gel food coloring",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 492.73
+    }
+  ],
+  "steps": [
+    {
+      "t": 35,
+      "text": "Wipe a mixing bowl with a little vinegar or lemon juice so no trace of fat remains, and let it dry."
+    },
+    {
+      "t": 55,
+      "text": "Separate the egg whites into the bowl one at a time, so a broken yolk does not spoil the batch."
+    },
+    {
+      "t": 95,
+      "text": "Add the salt and cream of tartar and whisk, starting on low and working up to high, until frothy."
+    },
+    {
+      "t": 152,
+      "text": "Add the sugar very slowly, about a tablespoon at a time, letting it fall in while the mixer runs."
+    },
+    {
+      "t": 213,
+      "text": "Keep whipping past stiff peaks until the sugar is almost completely dissolved and the meringue feels smooth, not gritty, between your fingers. Mix in the vanilla along the way."
+    },
+    {
+      "t": 313,
+      "text": "Fill a large piping bag fitted with a large star tip. To make a colored batch, swirl a little gel food coloring into part of the meringue by hand first."
+    },
+    {
+      "t": 387,
+      "text": "Stick parchment to the baking sheets with dabs of meringue in the corners, then pipe stars or kisses of similar size, leaving room for air to circulate. Work quickly so the meringue holds its shape."
+    },
+    {
+      "t": 573,
+      "text": "Bake on the center rack at 200°F for 1 hour, then turn off the oven and leave the cookies inside with the door closed for 1-2 hours or overnight, until completely dry and crisp."
+    }
+  ]
+}

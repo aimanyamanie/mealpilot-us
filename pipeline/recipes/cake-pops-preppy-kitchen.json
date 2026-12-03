@@ -1,0 +1,265 @@
+{
+  "slug": "cake-pops-preppy-kitchen",
+  "market": "US",
+  "title": "Vanilla Cake Pops",
+  "summary": "Crumbled vanilla cake mixed with a little homemade buttercream and sprinkles, rolled into balls, chilled, and dipped in melted candy coating on sticks.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/fYuLzUeDE-Y.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 30,
+  "servings_basis": "estimated",
+  "prep_minutes": 40,
+  "cook_minutes": 25,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Cake Pops | SO Easy and Delicious!' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/cake-pops/ ('Cake Pops'; 'Servings: 38 servings'; prep 40 minutes, cook 25 minutes, rest 4 hours 30 minutes, total 5 hours 35 minutes; box cake in a 9x13 pan, 1 cup frosting, 1-inch / 1-tablespoon balls, 12 oz candy melts). Cake: the video gives no recipe or amounts. He bakes two 8-inch vanilla rounds and says his vanilla cake, a boxed mix or a premade cake all work; we use the card's box-mix cake (15.25 oz mix, 1 cup water, 1/2 cup oil, 3 eggs) as estimated + creator_recipe (judgment call). He trims the browned outside and firm edges and discards them; we do not subtract the trimmings, which overstates the cake slightly. Buttercream: he makes a batch of 3/4 cup butter, about 3 cups powdered sugar ('really to taste'), 1 tsp vanilla, a pinch of salt and 1 Tbsp cream, but does not say how much goes into the crumbs. The card adds 1 cup of frosting per cake; that is about 40% of his batch, so 40% of each buttercream line is counted (our estimate; the rest is presumably left over). Sprinkles: the couple of tablespoons mixed into the cake are counted; sprinkles on top and the lavender candy-melt swipe are decoration with no amount, excluded. Coating: the card's 12 oz candy melts, counted in full (some stays in the cup). Shortening 'a teaspoon or so' counted; coconut oil is the named alternative, excluded. Servings: the card says 38 for 1-tablespoon balls, but his balls are about 35 g (1 1/2-inch scoop). Batter of the card's cake is about 930 g (432 g mix + 240 g water + 109 g oil + 150 g eggs), about 840 g baked and about 800 g after trimming; with about 220 g frosting and 25 g sprinkles that is about 1,045 g, or about 30 balls of 35 g. Servings: 30, estimated. Times are the card's (box cake); the 4-hour chill (or 30 minutes in the freezer) and setting time are not in them.",
+  "ingredients": [
+    {
+      "group": "Cake",
+      "ingredient": "cake-mix-vanilla",
+      "text": "1 (15.25 oz) box vanilla cake mix",
+      "quantity": 15.25,
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "or even boxed cake mix, premade cake",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/cake-pops/",
+      "amount_note": "No amount in the video: he bakes two 8-inch vanilla cake rounds and says his vanilla cake recipe, boxed cake mix or premade cake all work. The card's cake is a box mix baked in a 9x13 pan: '1 (15.25-ounce) box vanilla cake mix'. The video's cake may differ, so estimated.",
+      "t": 24.41
+    },
+    {
+      "group": "Cake",
+      "ingredient": "water",
+      "text": "1 cup (240 ml) water, for the cake mix",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "you'll need to whip up a batch of cake",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/cake-pops/",
+      "amount_note": "No amount in the video: he bakes two 8-inch vanilla cake rounds and says his vanilla cake recipe, boxed cake mix or premade cake all work. The card's cake is a box mix baked in a 9x13 pan: '1 cup water (240ml)'. The video's cake may differ, so estimated.",
+      "t": 7.69
+    },
+    {
+      "group": "Cake",
+      "ingredient": "canola-oil",
+      "text": "1/2 cup (120 ml) vegetable oil, for the cake mix",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "you'll need to whip up a batch of cake",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/cake-pops/",
+      "amount_note": "No amount in the video: he bakes two 8-inch vanilla cake rounds and says his vanilla cake recipe, boxed cake mix or premade cake all work. The card's cake is a box mix baked in a 9x13 pan: '1/2 cup vegetable oil (120ml)'. The video's cake may differ, so estimated.",
+      "t": 7.69
+    },
+    {
+      "group": "Cake",
+      "ingredient": "egg",
+      "text": "3 large eggs, for the cake mix",
+      "quantity": 3,
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "you'll need to whip up a batch of cake",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/cake-pops/",
+      "amount_note": "No amount in the video: he bakes two 8-inch vanilla cake rounds and says his vanilla cake recipe, boxed cake mix or premade cake all work. The card's cake is a box mix baked in a 9x13 pan: '3 large eggs'. The video's cake may differ, so estimated.",
+      "t": 7.69
+    },
+    {
+      "group": "Buttercream",
+      "ingredient": "butter-unsalted",
+      "text": "3/4 cup (about 180 g) unsalted butter, room temperature",
+      "quantity": 0.3,
+      "unit": "cup",
+      "preparation": "room temperature",
+      "basis": "estimated",
+      "evidence": "i'm adding 3/4 of a cup ... of room-temperature, unsalted butter",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch stated: 3/4 cup ('like 180 grams or so'; 3/4 cup is 170 g). Share counted: 40% (our estimate). He does not say how much frosting goes into the crumbs; the card adds '1 cup frosting' to one cake, and his batch (about 170 g butter + 360 g sugar + 15 g cream + vanilla, roughly 550 g, about 2.3 cups) is more than that, so about 1 cup = 40% is counted. 3/4 cup x 40% = 0.3 cup.",
+      "t": 51.0
+    },
+    {
+      "group": "Buttercream",
+      "ingredient": "powdered-sugar",
+      "text": "About 3 cups powdered sugar",
+      "quantity": 1.2,
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "we're gonna add about three cups of powdered sugar in",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch stated: about 3 cups ('really to taste'). Share counted: 40% (our estimate). He does not say how much frosting goes into the crumbs; the card adds '1 cup frosting' to one cake, and his batch (about 170 g butter + 360 g sugar + 15 g cream + vanilla, roughly 550 g, about 2.3 cups) is more than that, so about 1 cup = 40% is counted. 3 cups x 40% = 1.2 cups.",
+      "t": 76.47
+    },
+    {
+      "group": "Buttercream",
+      "ingredient": "vanilla-extract",
+      "text": "1 tsp vanilla extract",
+      "quantity": 0.4,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "add a teaspoon of vanilla in",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch stated: 1 tsp. Share counted: 40% (our estimate). He does not say how much frosting goes into the crumbs; the card adds '1 cup frosting' to one cake, and his batch (about 170 g butter + 360 g sugar + 15 g cream + vanilla, roughly 550 g, about 2.3 cups) is more than that, so about 1 cup = 40% is counted. 1 tsp x 40% = 0.4 tsp.",
+      "t": 82.73
+    },
+    {
+      "group": "Buttercream",
+      "ingredient": "salt",
+      "text": "A little pinch of salt",
+      "quantity": 0.4,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a little pinch of salt is all you need",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch stated: a little pinch. Share counted: 40% (our estimate). He does not say how much frosting goes into the crumbs; the card adds '1 cup frosting' to one cake, and his batch (about 170 g butter + 360 g sugar + 15 g cream + vanilla, roughly 550 g, about 2.3 cups) is more than that, so about 1 cup = 40% is counted. 1 pinch x 40% = 0.4 pinch.",
+      "t": 86.2
+    },
+    {
+      "group": "Buttercream",
+      "ingredient": "heavy-cream",
+      "text": "1 Tbsp cream",
+      "quantity": 0.4,
+      "unit": "tbsp",
+      "qualifier": "fluid",
+      "basis": "estimated",
+      "evidence": "a tablespoon of cream is a nice place to start",
+      "amount_source": "our_estimate",
+      "amount_note": "Full batch stated: 1 Tbsp. Share counted: 40% (our estimate). He does not say how much frosting goes into the crumbs; the card adds '1 cup frosting' to one cake, and his batch (about 170 g butter + 360 g sugar + 15 g cream + vanilla, roughly 550 g, about 2.3 cups) is more than that, so about 1 cup = 40% is counted. 1 Tbsp x 40% = 0.4 Tbsp.",
+      "t": 89.77
+    },
+    {
+      "group": "Cake balls",
+      "ingredient": "sprinkles",
+      "text": "A couple tablespoons of sprinkles, mixed into the cake",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add a couple tablespoons of sprinkles",
+      "t": 350.3
+    },
+    {
+      "group": "Coating",
+      "ingredient": "candy-melts",
+      "text": "12 oz candy melts (chocolate melting wafers), white",
+      "quantity": 12,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "i'm using chocolate melting wafers",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/cake-pops/",
+      "amount_note": "No amount in the video. Card: '12 ounces candy melts or chocolate melting wafers'. Counted in full; some is left in the dipping cup, which this overstates a little.",
+      "t": 412.62
+    },
+    {
+      "group": "Coating",
+      "ingredient": "shortening",
+      "text": "About 1 tsp shortening, to thin the coating",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "i'm gonna add a teaspoon or so ... of shortening right in there",
+      "t": 503.67
+    },
+    {
+      "group": "Coating",
+      "ingredient": "coconut-oil",
+      "text": "Coconut oil (not fractionated), instead of shortening",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "you could use coconut oil as well",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 507.49
+    },
+    {
+      "group": "Decoration",
+      "ingredient": "sprinkles",
+      "text": "A few sprinkles on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a few sprinkles",
+      "in_nutrition": false,
+      "excluded_reason": "decoration; amount not stated",
+      "t": 664.52
+    },
+    {
+      "group": "Decoration",
+      "ingredient": "candy-melts",
+      "text": "Lavender candy melt, swiped over the top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some lavender candy melt",
+      "in_nutrition": false,
+      "excluded_reason": "decoration; amount not stated",
+      "t": 669.63
+    }
+  ],
+  "steps": [
+    {
+      "t": 8,
+      "text": "Bake a vanilla cake (two 8-inch rounds in the video; the written recipe uses a box mix in a 9x13 pan) and let it cool completely."
+    },
+    {
+      "t": 50,
+      "text": "For the buttercream, whip the room-temperature butter with the whisk attachment for 3-4 minutes until fluffy."
+    },
+    {
+      "t": 76,
+      "text": "On low, add the powdered sugar, vanilla and a pinch of salt, then a tablespoon of cream to make it smooth."
+    },
+    {
+      "t": 113,
+      "text": "Gently trim off the browned top, bottom and firm edges of the cake so the inside of the pops stays light and even."
+    },
+    {
+      "t": 184,
+      "text": "Crumble the cake finely into a big bowl, breaking up every large chunk."
+    },
+    {
+      "t": 222,
+      "text": "Add frosting (about 1 cup per the written recipe) and toss it through with a spatula until the mix looks like wet sand, not a paste, with no dry spots."
+    },
+    {
+      "t": 282,
+      "text": "Line a baking sheet with parchment. Scoop 1-1 1/2 inch balls (about 35 g each in the video) and roll them roughly round."
+    },
+    {
+      "t": 348,
+      "text": "Mix a couple tablespoons of sprinkles into the cake mixture (he adds them partway through; adding them before rolling is simpler) and roll the rest."
+    },
+    {
+      "t": 377,
+      "text": "Chill 4 hours in the fridge or 30 minutes in the freezer, re-roll them smooth, and return them to the freezer while you make the coating."
+    },
+    {
+      "t": 408,
+      "text": "Melt the candy melts over a double boiler, stirring occasionally, then stir in about a teaspoon of shortening until the coating flows off a spatula. Pour it into a deep cup."
+    },
+    {
+      "t": 552,
+      "text": "Dip the tip of each stick in the coating and push it partway into a cold ball, working in small batches from the freezer."
+    },
+    {
+      "t": 631,
+      "text": "Dip each pop fully, turn it, tap off the excess, add sprinkles if you like, and stand it upright until set."
+    }
+  ]
+}

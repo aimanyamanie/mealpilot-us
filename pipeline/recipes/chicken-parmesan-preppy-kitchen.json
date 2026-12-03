@@ -1,0 +1,267 @@
+{
+  "slug": "chicken-parmesan-preppy-kitchen",
+  "market": "US",
+  "title": "Baked Chicken Parmesan Cutlets",
+  "summary": "Thin chicken cutlets coated in a panko, Italian breadcrumb and Parmesan crust, pan-fried until golden, then topped with marinara, mozzarella and more Parmesan and baked until bubbly.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/DeXgYawwkac.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 45,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Chicken Parmesan' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/chicken-parmesan/ ('Servings: 6'; prep 15 minutes, cook 45 minutes, total 1 hour; 3 boneless skinless breasts, about 2 lb / 900 g, split into 6 cutlets). Times are the card's. Servings: 8, our estimate: the video uses 4 breasts split into 8 cutlets (one cutlet each, the card's own serving logic), while the breading amounts in the video match the card's, which is written for 6 cutlets. Chicken weight: the video gives no weight; 4 breasts at the card's 300 g each (900 g / 3) = 1,200 g, our estimate. Coating (house rule 3): the flour, panko, Italian breadcrumbs, Parmesan and parsley of the dredge are counted at 25%, the egg wash (2 eggs with a pinch of salt) at 50%. The flour's seasoning is 'a little bit' of salt and pepper in the video; the card gives 1 tsp salt and 1/2 tsp pepper, counted at 25%. The pepper in the eggs has no amount and is not counted. Frying: about 1 cup of olive oil in a big pan, cutlets fried in batches and lifted out, so the oil is treated as frying oil: not counted, with absorbed oil at 10% of the raw breaded weight (house rule 2). Marinara: store-bought (Rao's in the video), 1/3 to 1/2 cup per cutlet; we count the low end, 1/3 cup x 8 = 2 2/3 cups (the card: 1/4-1/3 cup each, 2 cups for 6). Mozzarella: he only says 'per my recipe, a generous sprinkle'; the card's 2 cups shredded (226 g, for 6 cutlets) is used unscaled, so it is marked estimated. He uses shredded low-moisture mozzarella and says sliced fresh mozzarella also works (alternative, not counted); the card also suggests provolone. Parmesan on top: 1 tbsp freshly grated per cutlet, 8 tbsp in all (stated). The card's 'fresh basil and parsley leaves, for garnish' and the extra chopped parsley are not counted (no amount). The card serves it over spaghetti; the video shows no pasta, so none is counted. The card's alternative is to bake the breaded cutlets with olive oil spray instead of frying (not counted).",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-breast-boneless",
+      "text": "4 boneless skinless chicken breasts (about 1,200 g), each split into 2 cutlets and pounded thin",
+      "quantity": 1200,
+      "unit": "g",
+      "preparation": "split lengthwise into 8 cutlets, pounded thin",
+      "basis": "estimated",
+      "evidence": "I have four chicken breasts for this recipe",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-parmesan/",
+      "amount_note": "Video: 4 breasts, no weight. Card: '3 boneless, skinless chicken breasts (about 2 lb / 900 g)', i.e. 300 g each; 4 x 300 g = 1,200 g.",
+      "t": 37.74
+    },
+    {
+      "group": "Egg wash",
+      "ingredient": "egg",
+      "text": "2 large eggs",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "We're gonna crack two eggs into this bowl",
+      "amount_source": "our_estimate",
+      "amount_note": "2 eggs stated; egg wash counted at 50% (house rule 3) = 1 large egg.",
+      "t": 82.48
+    },
+    {
+      "group": "Egg wash",
+      "ingredient": "salt",
+      "text": "A pinch of salt (in the eggs)",
+      "quantity": "1/2",
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "Season them with a pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "1 pinch stated; egg wash counted at 50% (house rule 3).",
+      "t": 88.38
+    },
+    {
+      "group": "Egg wash",
+      "ingredient": "black-pepper",
+      "text": "A little black pepper (in the eggs)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "and a little bit of pepper as well",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 91.64
+    },
+    {
+      "group": "Flour",
+      "ingredient": "flour-all-purpose",
+      "text": "1/3 cup all-purpose flour",
+      "quantity": "1/12",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "I only need a third of a cup of flour for this",
+      "amount_source": "our_estimate",
+      "amount_note": "1/3 cup stated (card: 40 g); 25% counted as dredge that sticks (house rule 3) = 1/12 cup.",
+      "t": 98.56
+    },
+    {
+      "group": "Flour",
+      "ingredient": "salt",
+      "text": "Salt for the flour (card: 1 tsp)",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "give it a little bit of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-parmesan/",
+      "amount_note": "Video: 'a little bit of salt'. Card: flour mixed with 1 teaspoon salt; 25% counted as dredge (house rule 3) = 1/4 tsp.",
+      "t": 103.22
+    },
+    {
+      "group": "Flour",
+      "ingredient": "black-pepper",
+      "text": "Black pepper for the flour (card: 1/2 tsp)",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "estimated",
+      "evidence": "and a little bit of pepper. Just mix it up",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-parmesan/",
+      "amount_note": "Video: 'a little bit of pepper'. Card: flour mixed with 1/2 teaspoon pepper; 25% counted as dredge (house rule 3) = 1/8 tsp.",
+      "t": 106.16
+    },
+    {
+      "group": "Breadcrumb coating",
+      "ingredient": "panko",
+      "text": "1 cup panko breadcrumbs",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "One cup of panko",
+      "amount_source": "our_estimate",
+      "amount_note": "1 cup stated; 25% counted as dredge that sticks (house rule 3) = 1/4 cup.",
+      "t": 125.43
+    },
+    {
+      "group": "Breadcrumb coating",
+      "ingredient": "parmigiano-reggiano",
+      "text": "1/2 cup grated Parmesan (in the crumbs)",
+      "quantity": "1/8",
+      "unit": "cup",
+      "qualifier": "grated",
+      "basis": "estimated",
+      "evidence": "we're adding half a cup of Parmesan cheese",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 cup stated; 25% counted as part of the dredge (house rule 3) = 1/8 cup.",
+      "t": 127.78
+    },
+    {
+      "group": "Breadcrumb coating",
+      "ingredient": "breadcrumbs-italian-seasoned",
+      "text": "1/2 cup seasoned Italian breadcrumbs",
+      "quantity": "1/8",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "one half of a cup ... of the seasoned Italian breadcrumbs",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 cup stated (card: 56 g); 25% counted as dredge that sticks (house rule 3) = 1/8 cup.",
+      "t": 130.55
+    },
+    {
+      "group": "Breadcrumb coating",
+      "ingredient": "parsley",
+      "text": "2 tbsp chopped fresh parsley (in the crumbs)",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "preparation": "chopped",
+      "basis": "estimated",
+      "evidence": "Two tablespoons of this chopped parsley",
+      "amount_source": "our_estimate",
+      "amount_note": "2 tbsp stated; 25% counted as part of the dredge (house rule 3) = 1/2 tbsp.",
+      "t": 137.24
+    },
+    {
+      "group": "Frying",
+      "ingredient": "olive-oil",
+      "text": "About 1 cup olive oil, for pan-frying in batches",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "I'm pouring about a cup of olive oil into this pan",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 197.283
+    },
+    {
+      "group": "Frying",
+      "ingredient": "olive-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 131,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "I'm pouring about a cup of olive oil into this pan",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw breaded weight (house rule 2): chicken 1,200 g + counted coating about 111 g (flour 10 g, egg 50 g, panko 21 g, Italian crumbs 14 g, Parmesan 12.5 g, parsley 2 g, seasoning about 1.5 g) = about 1,311 g; 10% = 131 g.",
+      "t": 197.283
+    },
+    {
+      "group": "Topping",
+      "ingredient": "marinara-sauce",
+      "text": "1/3 to 1/2 cup marinara (store-bought, Rao's) on each of 8 cutlets",
+      "quantity": "2 2/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "I'm gonna add a third to a half a cup ... on top of each of these filets",
+      "amount_note": "Range 1/3-1/2 cup per cutlet; low end counted: 1/3 cup x 8 cutlets = 2 2/3 cups. Card: 1/4-1/3 cup each, 2 cups (500 g) for 6 cutlets.",
+      "t": 328.96
+    },
+    {
+      "group": "Topping",
+      "ingredient": "mozzarella",
+      "text": "2 cups shredded low-moisture mozzarella (card amount)",
+      "quantity": 2,
+      "unit": "cup",
+      "qualifier": "shredded",
+      "basis": "estimated",
+      "evidence": "Per my recipe, a generous sprinkle of mozzarella",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-parmesan/",
+      "amount_note": "Video: 'per my recipe, a generous sprinkle', no amount. Card: '2 cups low-moisture mozzarella, shredded or thinly sliced (8 oz / 226 g)', written for 6 cutlets; used unscaled for the video's 8, so estimated.",
+      "t": 343.5
+    },
+    {
+      "group": "Topping",
+      "ingredient": "parmigiano-reggiano",
+      "text": "1 tbsp freshly grated Parmesan on each of 8 cutlets (8 tbsp)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "grated",
+      "basis": "stated",
+      "evidence": "I'm adding a tablespoon of freshly grated Parmesan ... on top of each one of these",
+      "amount_note": "1 tbsp per cutlet x 8 cutlets = 8 tbsp = 1/2 cup.",
+      "t": 359.05
+    }
+  ],
+  "steps": [
+    {
+      "t": 19,
+      "text": "Strip the parsley leaves from the stems and chop them finely."
+    },
+    {
+      "t": 47,
+      "text": "Cut each chicken breast in half lengthwise into two thin cutlets, cover with plastic and pound to an even thickness."
+    },
+    {
+      "t": 78,
+      "text": "Set up three bowls: the eggs beaten with a pinch of salt and some pepper; the flour seasoned with salt and pepper; and the panko, Parmesan, Italian breadcrumbs and 2 tablespoons of the parsley mixed together."
+    },
+    {
+      "t": 150,
+      "text": "Heat the oven to 425°F. Coat each cutlet in flour and shake off the excess, dip it in egg and let it drip, then press it into the crumb mixture on both sides. Set the cutlets on a baking sheet."
+    },
+    {
+      "t": 197,
+      "text": "Heat about a cup of olive oil in a large pan over medium-high heat until it shimmers."
+    },
+    {
+      "t": 219,
+      "text": "Fry the cutlets two or three at a time, about 3-4 minutes per side, just until golden; they finish cooking in the oven. Return them to the baking sheet."
+    },
+    {
+      "t": 325,
+      "text": "Top each cutlet with 1/3 to 1/2 cup marinara, a generous handful of shredded mozzarella and about a tablespoon of finely grated Parmesan."
+    },
+    {
+      "t": 379,
+      "text": "Bake at 425°F for 15-20 minutes, until the cheese is bubbly and golden."
+    }
+  ]
+}

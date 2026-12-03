@@ -1,0 +1,243 @@
+{
+  "slug": "baked-mac-and-cheese-preppy-kitchen",
+  "market": "US",
+  "title": "Baked Mac and Cheese with Cheddar and Gruyère",
+  "summary": "Macaroni folded into a nutmeg-scented béchamel enriched with sharp cheddar and Gruyère, topped with more cheese and butter-toasted panko, then baked until golden.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Wg_0I27OyGk.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 50,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'AMAZING Baked Mac and Cheese Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/mac-and-cheese/ (8 servings; prep 10 min, cook 50 min, plus 10 min cooling). The card matches the video; every counted amount is stated in the video. Topping: he says the recipe's amount is 2 Tbsp butter and 1/2 cup panko (the card agrees), but that he personally doubles it to 1/4 cup butter and a little under 1 cup panko; we count the recipe's 2 Tbsp and 1/2 cup. Panko is weighed at the label's 84 g per cup (42 g); the card prints 60 g for 1/2 cup, which we do not use. Cream: he says 'cream'; the card says heavy cream, which we use. Cheese: 10 oz (283 g) each of sharp cheddar and Gruyère; half of each goes into the sauce and half on top, all counted. Bake: the video says 375°F for 30 minutes, the card about 35 minutes; card times used. Not counted: nutmeg (he adds some to the béchamel with no amount; not on the card), the pasta-water salt (about 1 Tbsp), the butter or baking spray used to grease the dish, and the olive oil or butter he suggests for pasta that is ready early (not used). He mentions aged red English cheddar, Swiss, aged Gouda, cream cheese and small shells as swaps; none is counted.",
+  "ingredients": [
+    {
+      "group": "Pasta",
+      "ingredient": "salt",
+      "text": "About 1 tablespoon salt for the pasta water",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "i usually add about a tablespoon in",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water (house rule)",
+      "t": 27.48
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "1 lb elbow macaroni",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "add one pound...of your favorite smaller pasta",
+      "t": 161.515
+    },
+    {
+      "group": "Cheese",
+      "ingredient": "cheddar",
+      "text": "10 oz (283 g) sharp cheddar, shredded, divided",
+      "quantity": 283,
+      "unit": "g",
+      "preparation": "shredded, divided",
+      "basis": "stated",
+      "evidence": "cheddar and gruyère to shred...10 ounces or 283 grams of each",
+      "t": 43.8
+    },
+    {
+      "group": "Cheese",
+      "ingredient": "gruyere",
+      "text": "10 oz (283 g) Gruyère, shredded, divided",
+      "quantity": 283,
+      "unit": "g",
+      "preparation": "shredded, divided",
+      "basis": "stated",
+      "evidence": "cheddar and gruyère to shred...10 ounces or 283 grams of each",
+      "t": 43.8
+    },
+    {
+      "group": "Béchamel",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 cup (113 g) unsalted butter",
+      "quantity": 113,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "half a cup or 113 grams...of unsalted butter",
+      "t": 183.84
+    },
+    {
+      "group": "Béchamel",
+      "ingredient": "flour-all-purpose",
+      "text": "1/2 cup (60 g) all-purpose flour",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "half a cup of all-purpose flour...that's 60 grams",
+      "t": 214.56
+    },
+    {
+      "group": "Béchamel",
+      "ingredient": "milk-whole",
+      "text": "3 cups whole milk, slightly warmed",
+      "quantity": 3,
+      "unit": "cup",
+      "preparation": "slightly warmed",
+      "basis": "stated",
+      "evidence": "three cups of whole milk",
+      "t": 143.61
+    },
+    {
+      "group": "Béchamel",
+      "ingredient": "heavy-cream",
+      "text": "1 cup heavy cream, slightly warmed",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "fluid",
+      "preparation": "slightly warmed",
+      "basis": "stated",
+      "evidence": "one cup of cream",
+      "t": 146.58
+    },
+    {
+      "group": "Béchamel",
+      "ingredient": "nutmeg",
+      "text": "Nutmeg, a little",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "i have to add some nutmeg",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 303.12
+    },
+    {
+      "group": "Béchamel",
+      "ingredient": "salt",
+      "text": "3/4 teaspoon salt",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "add salt and pepper...three quarters of a teaspoon of each",
+      "t": 330.36
+    },
+    {
+      "group": "Béchamel",
+      "ingredient": "black-pepper",
+      "text": "3/4 teaspoon ground black pepper",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "add salt and pepper...three quarters of a teaspoon of each",
+      "t": 330.36
+    },
+    {
+      "group": "Topping",
+      "ingredient": "butter-unsalted",
+      "text": "2 tablespoons unsalted butter (he uses 1/4 cup)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "that would be two tablespoons of butter",
+      "t": 525.66
+    },
+    {
+      "group": "Topping",
+      "ingredient": "panko",
+      "text": "1/2 cup panko breadcrumbs (he uses a little under 1 cup)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "and half a cup of panko crumbs",
+      "t": 527.52
+    },
+    {
+      "group": "Topping",
+      "ingredient": "butter-unsalted",
+      "text": "Butter or baking spray, for the dish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "grease it a bit with some butter",
+      "in_nutrition": false,
+      "excluded_reason": "pan grease",
+      "t": 457.53
+    }
+  ],
+  "steps": [
+    {
+      "t": 6,
+      "text": "Fill a big pot with water, salt it well and bring it to a boil over high heat."
+    },
+    {
+      "t": 43,
+      "text": "Shred the cheddar and Gruyère from the block and keep them separate."
+    },
+    {
+      "t": 143,
+      "text": "Measure the milk and cream; warm them briefly in the microwave if you can so they are not fridge-cold."
+    },
+    {
+      "t": 160,
+      "text": "Cook the macaroni in the boiling water until al dente, stirring now and then so it doesn't clump."
+    },
+    {
+      "t": 183,
+      "text": "Meanwhile, melt the 1/2 cup butter in a large pan over medium heat, whisk in the flour and cook, whisking, 2 to 4 minutes until it smells nutty without browning too far."
+    },
+    {
+      "t": 251,
+      "text": "Slowly pour in the milk, then the cream, whisking constantly and working into the corners so no lumps remain. Cook, whisking gently, about 5 minutes until thickened."
+    },
+    {
+      "t": 299,
+      "text": "Add a little nutmeg, then the salt and pepper. Take the sauce off the heat."
+    },
+    {
+      "t": 324,
+      "text": "Drain the pasta, leaving it slightly wet, and return it to the pot."
+    },
+    {
+      "t": 382,
+      "text": "Whisk half of each cheese into the slightly cooled sauce until smooth (sauce that is too hot can break); save the rest of the cheese for the top."
+    },
+    {
+      "t": 423,
+      "text": "Pour the cheese sauce over the macaroni and fold gently to combine."
+    },
+    {
+      "t": 452,
+      "text": "Butter a 3-quart baking dish, add the mac and cheese and smooth it level."
+    },
+    {
+      "t": 506,
+      "text": "Melt the 2 tablespoons butter in a small skillet over medium-high heat, add the panko and toss until light golden, not dark."
+    },
+    {
+      "t": 575,
+      "text": "Scatter the reserved Gruyère and cheddar over the pasta, then the toasted crumbs."
+    },
+    {
+      "t": 586,
+      "text": "Bake at 375°F for about 30 to 35 minutes until golden and bubbling. Let it cool a few minutes before serving."
+    }
+  ]
+}

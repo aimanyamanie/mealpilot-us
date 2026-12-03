@@ -1,0 +1,301 @@
+{
+  "slug": "devils-food-cake-preppy-kitchen",
+  "market": "US",
+  "title": "Devil's Food Cake with Chocolate Buttercream",
+  "summary": "Two thick, dark layers made with a Dutch-cocoa and oil slurry, butter, sour cream and hot coffee, stacked and swooped all over with an easy chocolate buttercream.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/4j2PUwO_puQ.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 40,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Amazing Devil's Food Cake Recipe | BEYOND Decadent and Delicious!' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/devils-food-cake/ ('Devil's Food Cake'; 'Servings: 12'; prep 20 minutes, cook 40 minutes, total 1 hour; two 9-inch round pans, 350°F). The card's frosting is a link to his chocolate buttercream recipe; the buttercream card used here is https://preppykitchen.com/chocolate-buttercream/ ('Chocolate Buttercream Frosting'; makes about 6 cups, 'enough frosting for 24 cupcakes or a 9-inch 2-layer cake'). Servings and times are the cake card's; the video bakes 40-45 minutes. Not in the times: cooling the layers completely in the pans. Cake: every amount is stated in the video except the baking powder unit ('1/2 of baking powder'), taken as 1/2 tsp from the card. Milk: the video says '1/2 a cup of milk'; the card says 1 cup whole milk (240 ml). The transcript wins, so 1/2 cup is used (judgment call; the card may be a later revision). Milk type is not named in the video; whole milk per the card. Granulated sugar: the captions read '1/2 cups, or 300 grams'; 300 g (1 1/2 cups, as on the card) is used. Brown sugar: 1/2 cup light brown sugar, packed per the card (110 g). Oil: 'veggie oil', entered as neutral oil. Coffee: 1 cup hot brewed coffee; he says hot water or decaf can replace it (not used). He says cake flour works at the same gram weight, and natural cocoa also works (not used). Buttercream: he says 'the full recipe's on the blog' and gives the highlights. The powdered sugar is '6 to 8 cups ... kind of to taste'; we use the midpoint, 7 cups (the buttercream card: 720-960 g). The cream is 'about 3 tablespoons' in the video (buttercream card: 6-8 Tbsp heavy cream or whole milk); the transcript wins. The cocoa powder type is not named for the buttercream; entered as natural unsweetened cocoa (the card says 'unsweetened cocoa powder (50 g)'). He uses up all the frosting on the cake, so the full batch is counted. He mentions splitting each layer to make four; he keeps two. Not counted: the butter and flour for the pans (no amount) and the parchment rounds.",
+  "ingredients": [
+    {
+      "group": "Cake",
+      "ingredient": "flour-all-purpose",
+      "text": "2 cups (240 g) all-purpose flour",
+      "quantity": 240,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "240 grams, or 2 cups of all-purpose flour",
+      "t": 34.35
+    },
+    {
+      "group": "Cake",
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 teaspoon of salt",
+      "t": 50.96
+    },
+    {
+      "group": "Cake",
+      "ingredient": "baking-soda",
+      "text": "2 tsp baking soda",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 teaspoons of baking soda",
+      "t": 54.23
+    },
+    {
+      "group": "Cake",
+      "ingredient": "baking-powder",
+      "text": "1/2 tsp baking powder",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/2 of baking powder",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/devils-food-cake/",
+      "amount_note": "Video: '1/2 of baking powder', no unit. Card: '½ teaspoon baking powder'.",
+      "t": 80.244
+    },
+    {
+      "group": "Cake",
+      "ingredient": "cocoa-powder-dutch",
+      "text": "1 cup (100 g) Dutch-process cocoa powder",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 cup, or 100 grams ... of the dutch processed cocoa powder",
+      "t": 173.63
+    },
+    {
+      "group": "Cake",
+      "ingredient": "canola-oil",
+      "text": "1/2 cup vegetable oil",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/2 a cup of veggie oil",
+      "t": 180.61
+    },
+    {
+      "group": "Cake",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 cup (113 g) unsalted butter, room temperature",
+      "quantity": 113,
+      "unit": "g",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "1/2 a cup of unsalted butter at room temperature ... it's 113 grams",
+      "t": 233.773
+    },
+    {
+      "group": "Cake",
+      "ingredient": "brown-sugar",
+      "text": "1/2 cup light brown sugar, packed",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "packed",
+      "basis": "stated",
+      "evidence": "1/2 a cup of light brown sugar",
+      "amount_note": "Video: 1/2 cup; the card says packed (110 g).",
+      "t": 254.62
+    },
+    {
+      "group": "Cake",
+      "ingredient": "sugar",
+      "text": "1 1/2 cups (300 g) granulated sugar",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1/2 cups, or 300 grams, of granulated sugar",
+      "amount_note": "Captions: '1/2 cups, or 300 grams'; 300 g (1 1/2 cups, as on the card) is used.",
+      "t": 274.48
+    },
+    {
+      "group": "Cake",
+      "ingredient": "egg",
+      "text": "3 large eggs, room temperature",
+      "quantity": 3,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "the 3 room-temperature eggs",
+      "t": 322.67
+    },
+    {
+      "group": "Cake",
+      "ingredient": "vanilla-extract",
+      "text": "1 Tbsp (15 ml) vanilla extract",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon, or 15 ml, of vanilla",
+      "t": 325.88
+    },
+    {
+      "group": "Cake",
+      "ingredient": "sour-cream",
+      "text": "1/2 cup sour cream",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/2 a cup of sour cream",
+      "t": 338.15
+    },
+    {
+      "group": "Cake",
+      "ingredient": "milk-whole",
+      "text": "1/2 cup whole milk",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/2 a cup of milk",
+      "amount_note": "Video: 1/2 cup. The card says 1 cup whole milk (240 ml); the transcript wins. Milk type from the card.",
+      "t": 345.22
+    },
+    {
+      "group": "Cake",
+      "ingredient": "coffee-brewed",
+      "text": "1 cup hot brewed coffee",
+      "quantity": 1,
+      "unit": "cup",
+      "preparation": "hot",
+      "basis": "stated",
+      "evidence": "1 cup of hot coffee",
+      "t": 437.73
+    },
+    {
+      "group": "Chocolate buttercream",
+      "ingredient": "butter-unsalted",
+      "text": "1 1/2 cups unsalted butter, room temperature",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "1 and 1/2 cups of unsalted, room-temperature butter",
+      "t": 531.83
+    },
+    {
+      "group": "Chocolate buttercream",
+      "ingredient": "cocoa-powder",
+      "text": "1/2 cup unsweetened cocoa powder",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/2 a cup of cocoa powder",
+      "amount_note": "Type not named in the video; the buttercream card says 'unsweetened cocoa powder (50 g)'.",
+      "t": 545.84
+    },
+    {
+      "group": "Chocolate buttercream",
+      "ingredient": "salt",
+      "text": "3/4 tsp salt",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "3/4 of a teaspoon of salt",
+      "t": 557.27
+    },
+    {
+      "group": "Chocolate buttercream",
+      "ingredient": "vanilla-extract",
+      "text": "1 1/2 tsp vanilla extract",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 and 1/2 teaspoons of vanilla",
+      "t": 562.161
+    },
+    {
+      "group": "Chocolate buttercream",
+      "ingredient": "powdered-sugar",
+      "text": "6 to 8 cups powdered sugar, to taste",
+      "quantity": 7,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "6 to 8 cups of powdered sugar",
+      "amount_note": "Video: '6 to 8 cups ... kind of to taste' (buttercream card: 720-960 g); we use the midpoint, 7 cups.",
+      "t": 569.88
+    },
+    {
+      "group": "Chocolate buttercream",
+      "ingredient": "heavy-cream",
+      "text": "About 3 Tbsp heavy cream",
+      "quantity": 3,
+      "unit": "tbsp",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "thin it out with some cream ... it's about 3 tablespoons",
+      "amount_note": "Video: 'about 3 tablespoons'. The buttercream card says 6-8 Tbsp heavy cream or whole milk; the transcript wins.",
+      "t": 580.53
+    }
+  ],
+  "steps": [
+    {
+      "t": 6,
+      "text": "Heat the oven to 350°F. Butter and flour two 9-inch round pans and line the bottoms with parchment."
+    },
+    {
+      "t": 31,
+      "text": "Sift the flour, salt, baking soda and baking powder together, whisk, and set aside."
+    },
+    {
+      "t": 173,
+      "text": "Whisk the Dutch-process cocoa with the oil into a smooth, glossy paste."
+    },
+    {
+      "t": 233,
+      "text": "Beat the butter until smooth, then beat in the cocoa paste, the brown sugar (crumbled to remove lumps) and the granulated sugar. Beat about 5 minutes on medium until light and fluffy, scraping the bowl."
+    },
+    {
+      "t": 322,
+      "text": "Beat in the eggs and the vanilla, then scrape the bowl."
+    },
+    {
+      "t": 367,
+      "text": "On the lowest speed, add the dry mixture in three parts, alternating with the milk and sour cream. Finish by hand without mixing completely."
+    },
+    {
+      "t": 437,
+      "text": "Whisk in the hot coffee until the batter is smooth and thin."
+    },
+    {
+      "t": 491,
+      "text": "Divide the batter between the pans and bake 40-45 minutes, until the centers are set and the edges pull away from the pans."
+    },
+    {
+      "t": 512,
+      "text": "Let the layers cool completely in the pans."
+    },
+    {
+      "t": 531,
+      "text": "For the buttercream, whip the butter on high for about 5 minutes until pale. Mix in the cocoa, salt and vanilla on low, then add the powdered sugar a cup at a time."
+    },
+    {
+      "t": 578,
+      "text": "Thin the buttercream with about 3 Tbsp cream, adjusting sugar, cocoa or cream to taste, then stir with a spatula to knock out big air bubbles."
+    },
+    {
+      "t": 606,
+      "text": "Turn out the first layer onto a cake plate dabbed with buttercream, peel off the paper and spread a thick layer of frosting on top."
+    },
+    {
+      "t": 671,
+      "text": "Add the second layer, cover the whole cake in the rest of the frosting, and finish with wavy swoops of a spatula."
+    }
+  ]
+}

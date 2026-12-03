@@ -1,0 +1,256 @@
+{
+  "slug": "glazed-donuts-preppy-kitchen",
+  "market": "US",
+  "title": "Homemade Yeast-Raised Glazed Donuts",
+  "summary": "Soft, airy yeast donuts and donut holes made from an enriched milk, butter and egg dough, fried golden and dipped warm in a thin vanilla glaze.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/aFaQ2cxYxbM.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Homemade Glazed Donuts' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/glazed-donuts/ ('Glazed Donuts Recipe (Soft & Fluffy)'; '12 servings', 12 donuts plus 12 donut holes; prep 30 minutes, cook 20 minutes, rise 1 hour 40 minutes, total 2 hours 30 minutes). Servings: 12 (one donut plus one hole each) and times are the card's; the video does not count the donuts. Not in the times: proofing the yeast 5-10 minutes, the first rise of about 1 hour and the second rise of about 40 minutes. The video states every amount. The card is a slightly different version: 1 packet of yeast (video: 2 packets, which he says is for extra fluffiness) and '¼ cup plus 1 tsp (54 g)' sugar, divided (video: about 1 tsp in the milk plus 50 g in the dough); the video amounts are used. Yeast: 2 packets = 14 g (house rule: 1 package = 7 g); he also says 4 1/2 tsp. Butter: he says only 'butter'; the card says unsalted. Vanilla: his opening list mentions vanilla, but he adds it only to the glaze (the card has none in the dough either). Glaze milk: he says only 'milk'; the card says whole milk. Glaze share: the glaze (3 cups / 360 g powdered sugar, 6 Tbsp milk, 1/2 tsp vanilla) is a dipping glaze; he lets the excess drip off and says how much you use is up to you. No share is stated, so 50% of each glaze ingredient is counted (house rule 10; text keeps the full batch). Frying: about 2 inches of oil at 350°F in a Dutch oven; the oil is excluded and absorbed oil is added at 10% of the raw dough weight, all of which is fried as donuts and holes (house rule 2; arithmetic on that line). Oil type not named in the video; the card says vegetable oil (canola-oil slug stands in). Not counted: flour for the counter and for rolling (dusting flour), the oil for the rising bowl (no amount). He mentions filling unholed donuts with jam or pastry cream, and flavoring the glaze with almond extract, orange blossom water, bourbon, rum or citrus; none are made.",
+  "ingredients": [
+    {
+      "group": "Yeast",
+      "ingredient": "milk-whole",
+      "text": "1 cup (240 ml) whole milk, warmed to 105-110°F",
+      "quantity": 1,
+      "unit": "cup",
+      "preparation": "warmed to 105-110°F",
+      "basis": "stated",
+      "evidence": "one cup or 240 ml ... of whole milk",
+      "t": 21.52
+    },
+    {
+      "group": "Yeast",
+      "ingredient": "sugar",
+      "text": "About 1 tsp granulated sugar",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "about a teaspoon of granulated sugar",
+      "t": 39.174
+    },
+    {
+      "group": "Yeast",
+      "ingredient": "yeast-active-dry",
+      "text": "2 packets (4 1/2 tsp) active dry yeast",
+      "quantity": 14,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two packets of active dry yeast ... that's four and a half teaspoons",
+      "amount_note": "Video: 2 packets (or 4 1/2 tsp). 2 x 7 g (house rule: 1 package = 7 g) = 14 g. The card now uses 1 packet (7 g); the transcript wins.",
+      "t": 46.05
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "flour-all-purpose",
+      "text": "4 1/2 cups (540 g) all-purpose flour",
+      "quantity": 540,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "four and a half cups or 540 grams ... of all purpose flour",
+      "t": 114.24
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of salt",
+      "t": 120.66
+    },
+    {
+      "group": "Wet ingredients",
+      "ingredient": "butter-unsalted",
+      "text": "6 Tbsp (85 g) unsalted butter, melted",
+      "quantity": 85,
+      "unit": "g",
+      "preparation": "melted",
+      "basis": "stated",
+      "evidence": "melt six tablespoons of butter out ... that's about 85 grams",
+      "amount_note": "Video: 'six tablespoons of butter ... about 85 grams'. Unsalted per the card ('6 tbsp (85 g) unsalted butter, melted').",
+      "t": 87.02
+    },
+    {
+      "group": "Wet ingredients",
+      "ingredient": "sugar",
+      "text": "50 g (1/4 cup) granulated sugar",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "i have to add my sugar in ... that's 50 grams",
+      "t": 131.47
+    },
+    {
+      "group": "Wet ingredients",
+      "ingredient": "egg",
+      "text": "2 large eggs, room temperature",
+      "quantity": 2,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "i'm adding two large room temperature eggs",
+      "t": 143.47
+    },
+    {
+      "group": "Shaping",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour for kneading and rolling",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "on a lightly floured surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 205.79
+    },
+    {
+      "group": "Shaping",
+      "ingredient": "canola-oil",
+      "text": "Oil for the rising bowl",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "into a lightly oiled bowl",
+      "in_nutrition": false,
+      "excluded_reason": "greasing the bowl; amount not stated",
+      "t": 321.39
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Vegetable oil, 2 inches deep in a Dutch oven, heated to 350°F",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add two inches of oil to your dutch oven",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 494.52
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 104,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "add two inches of oil to your dutch oven",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw weight of the fried dough (house rule 2). Whole milk 1 cup = 244 g; sugar 1 tsp = 4.2 g + 50 g; yeast 14 g; butter 85 g; flour 540 g; salt 1/2 tsp = 3 g; eggs 2 x 50 g = 100 g. Total 1040.2 g (dusting flour not included); all of it is fried as 12 donuts and 12 holes. x 10% = 104 g.",
+      "t": 494.52
+    },
+    {
+      "group": "Glaze (dipped)",
+      "ingredient": "powdered-sugar",
+      "text": "3 cups (360 g) powdered sugar",
+      "quantity": 180,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "three cups or about 360 grams of powdered sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "360 g stated (full batch of dipping glaze). No share stated, so 50% is counted (house rule 10): 180 g.",
+      "t": 508.99
+    },
+    {
+      "group": "Glaze (dipped)",
+      "ingredient": "milk-whole",
+      "text": "6 Tbsp (90 ml) whole milk",
+      "quantity": 45,
+      "unit": "ml",
+      "basis": "estimated",
+      "evidence": "six tablespoons, 90 ml of milk",
+      "amount_source": "our_estimate",
+      "amount_note": "90 ml stated (full batch; whole milk per the card). No share stated, so 50% is counted (house rule 10): 45 ml.",
+      "t": 515.78
+    },
+    {
+      "group": "Glaze (dipped)",
+      "ingredient": "vanilla-extract",
+      "text": "1/2 tsp vanilla extract",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "and now, half a teaspoon of vanilla",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 tsp stated (full batch). No share stated, so 50% is counted (house rule 10): 1/4 tsp.",
+      "t": 523.46
+    }
+  ],
+  "steps": [
+    {
+      "t": 21,
+      "text": "Warm the milk to about 105-110°F (too hot kills the yeast). Stir in about a teaspoon of sugar, then the yeast, and leave 5-10 minutes until frothy. If it does not foam, start again with fresh yeast."
+    },
+    {
+      "t": 87,
+      "text": "Melt the butter in small pieces in the microwave at half power."
+    },
+    {
+      "t": 113,
+      "text": "Whisk the flour and salt in a large bowl. In a second bowl, whisk the melted butter, 50 g sugar and the eggs until smooth, then whisk in the foamy yeast mixture."
+    },
+    {
+      "t": 171,
+      "text": "Stir the flour into the wet mixture by hand until a shaggy dough forms."
+    },
+    {
+      "t": 203,
+      "text": "Knead on a lightly floured surface (or with a dough hook) for about 5 minutes, until smooth and elastic but still a little tacky and it passes the windowpane test."
+    },
+    {
+      "t": 309,
+      "text": "Put the dough in a lightly oiled bowl, cover, and let it rise somewhere warm for about an hour."
+    },
+    {
+      "t": 342,
+      "text": "Punch the dough down, turn it out and pat or roll it about 3/4 inch thick, using a little flour if needed."
+    },
+    {
+      "t": 390,
+      "text": "Cut rounds with a circle cutter, then cut out the centers with a 1-inch cutter, keeping the holes. Set everything on parchment."
+    },
+    {
+      "t": 474,
+      "text": "Cover loosely and let the donuts rise somewhere warm for about 40 minutes, until puffy."
+    },
+    {
+      "t": 493,
+      "text": "Meanwhile heat 2 inches of oil in a Dutch oven over medium heat to 350°F, using a thermometer."
+    },
+    {
+      "t": 505,
+      "text": "Whisk the powdered sugar, milk and vanilla into a thin glaze and cover it so it does not dry out."
+    },
+    {
+      "t": 563,
+      "text": "Fry the donut holes, turning them, until golden; then fry the donuts 3-4 at a time, handling them gently, until golden on both sides. Adjust the heat to hold 350°F. Drain on a wire rack over a rimmed baking sheet."
+    },
+    {
+      "t": 645,
+      "text": "Dip the warm donuts in the glaze (top only or all over, spooning more glaze on if you like), let the excess drip off, and set them on the rack. Roll the holes in the glaze too."
+    }
+  ]
+}
