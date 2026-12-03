@@ -1,0 +1,348 @@
+{
+  "slug": "beef-and-cheese-lasagna-chef-john",
+  "market": "US",
+  "title": "Beef and Sausage Lasagna with Three-Cheese Filling",
+  "summary": "An Italian-American lasagna layered from a long-simmered sausage, beef and mushroom marinara and a rich ricotta, fresh mozzarella and Parmigiano filling, baked in a deep pan until bubbling and golden.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/BFrkRFgHLVk.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 45,
+  "cook_minutes": 200,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Beef & Cheese Lasagna | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html ('A Christmas Lasagna'; ingredients for a deep 15 x 10 inch lasagna pan; no servings or times). The post's ingredients match what he cooks. Servings: he says you get about 12 decent portions (or 9 huge ones); 12 is used. The video states only the noodles (one 1 lb box); every other amount comes from the post. Judgment calls: the post's sauce line '1/2 freshly ground black pepper' has no unit; read as 1/2 tsp (estimated). 'Lean ground beef' is entered as 90/10 ground beef (the post gives no lean percentage). Fresh mozzarella is entered as whole-milk mozzarella. 'Marinara sauce' is a new slug (store-bought or homemade; he won't say which). The cheese filling's 'big pinch of cayenne' is read as 1/8 tsp (our estimate). Eggs: the video says 'a couple', the post 2; size not stated. Not counted: salt in the noodle water (house rule 4); the extra water added along the way if the sauce gets too thick and the final 'taste for salt and pepper' (no amounts). The post's optional 1/2 tsp Italian dried herb blend is not mentioned or added in the video, so it is left out. Times are our estimates: about 45 min hands-on (browning, chopping, filling, boiling noodles, assembly); cook about 200 min = browning about 15 min + simmering about 2 hours (he did his about two hours) + baking 30 min covered at 375 F and 30-35 min uncovered. Rest at least 20 min before cutting (not in the times).",
+  "ingredients": [
+    {
+      "group": "Meat sauce",
+      "ingredient": "italian-sausage",
+      "text": "1 lb Italian sausage",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "take some Italian sausage",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html",
+      "amount_note": "No amount in the video; the post lists '1 pound Italian sausage'.",
+      "t": 24.119
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "beef-ground-90",
+      "text": "1 1/2 lb lean ground beef",
+      "quantity": "1 1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "Italian sausage and ground beef",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html",
+      "amount_note": "No amount in the video; the post lists '1 1/2 pound lean ground beef'. No lean percentage given; entered as 90/10 (our choice).",
+      "t": 25.119
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "mushroom-white",
+      "text": "8 oz mushrooms, roughly chopped",
+      "quantity": 8,
+      "unit": "oz",
+      "preparation": "roughly chopped",
+      "basis": "stated",
+      "evidence": "take some mushrooms and give them a really rough chop",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html",
+      "amount_note": "No amount in the video; the post lists '8 oz mushrooms, chopped' (variety not stated; entered as white mushrooms).",
+      "t": 34.559
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "I'm also going to add some salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html",
+      "amount_note": "No amount in the video; the post lists '1 teaspoon salt' for the meat sauce.",
+      "t": 44.84
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "black-pepper",
+      "text": "1/2 tsp freshly ground black pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "estimated",
+      "evidence": "some black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html",
+      "amount_note": "The post's line reads '1/2 freshly ground black pepper' with no unit; read as 1/2 teaspoon (our reading).",
+      "t": 44.84
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "chili-flakes",
+      "text": "1/4 tsp red pepper flakes",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some red chili flakes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html",
+      "amount_note": "No amount in the video; the post lists '1/4 teaspoon red pepper flakes'.",
+      "t": 48.079
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "marinara-sauce",
+      "text": "6 cups marinara sauce",
+      "quantity": 6,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "add our prepared marinara sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html",
+      "amount_note": "No amount in the video; the post lists '6 cups marinara sauce'.",
+      "t": 65.239
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "water",
+      "text": "1/2 cup water (rinsed out of the sauce jars)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "splash of water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html",
+      "amount_note": "The video says a splash; the post lists '1/2 cup water'.",
+      "t": 76.119
+    },
+    {
+      "group": "Cheese filling",
+      "ingredient": "egg",
+      "text": "2 eggs, beaten",
+      "quantity": 2,
+      "unit": "large",
+      "preparation": "beaten",
+      "basis": "stated",
+      "evidence": "a couple beaten eggs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html",
+      "amount_note": "The video says 'a couple'; the post lists '2 egg, beaten'. Size not stated.",
+      "t": 109.68
+    },
+    {
+      "group": "Cheese filling",
+      "ingredient": "ricotta",
+      "text": "2 lb whole-milk ricotta",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "some Rota cheese and not that skim milk stuff the real whole milk variety",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html",
+      "amount_note": "No amount in the video (captions read 'Rota cheese'); the post lists '2 lbs ricotta cheese'; whole milk per the video.",
+      "t": 111.84
+    },
+    {
+      "group": "Cheese filling",
+      "ingredient": "parmigiano-reggiano",
+      "text": "2/3 cup freshly grated Parmigiano-Reggiano",
+      "quantity": "2/3",
+      "unit": "cup",
+      "qualifier": "grated",
+      "basis": "stated",
+      "evidence": "add our regano parmesan",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html",
+      "amount_note": "No amount in the video; the post lists '2/3 cup freshly grated Reggiano-Parmigiano'.",
+      "t": 126.2
+    },
+    {
+      "group": "Cheese filling",
+      "ingredient": "mozzarella-whole-milk",
+      "text": "8 oz fresh mozzarella, diced",
+      "quantity": 8,
+      "unit": "oz",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "and fresh mozzarella now you notice how it's diced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html",
+      "amount_note": "No amount in the video; the post lists '8 oz mozzarella cheese, cubed' (fresh, per the video).",
+      "t": 126.2
+    },
+    {
+      "group": "Cheese filling",
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "also going to add some salt and pepper and cayenne",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html",
+      "amount_note": "No amount in the video; the post lists '1 teaspoon salt' for the cheese filling.",
+      "t": 144.519
+    },
+    {
+      "group": "Cheese filling",
+      "ingredient": "black-pepper",
+      "text": "1/4 tsp freshly ground black pepper",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "also going to add some salt and pepper and cayenne",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html",
+      "amount_note": "No amount in the video; the post lists '1/4 teaspoon freshly ground black pepper' for the cheese filling.",
+      "t": 144.519
+    },
+    {
+      "group": "Cheese filling",
+      "ingredient": "cayenne",
+      "text": "A big pinch of cayenne",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "also going to add some salt and pepper and cayenne",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html",
+      "amount_note": "The post lists 'big pinch of cayenne'; read as 1/8 tsp (our estimate).",
+      "t": 144.519
+    },
+    {
+      "group": "Cheese filling",
+      "ingredient": "parsley",
+      "text": "1/4 cup chopped fresh Italian parsley",
+      "quantity": "1/4",
+      "unit": "cup",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "some fresh Italian parsley",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html",
+      "amount_note": "No amount in the video; the post lists '1/4 cup chopped fresh parsley'.",
+      "t": 149.239
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "pasta-dry",
+      "text": "One 1 lb box lasagna noodles (18 noodles), boiled, rinsed and kept in cold water",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "boil one box one lb lasagna noodles",
+      "t": 164.12
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "salt",
+      "text": "Salt, for the noodle water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "make sure you're using salted water",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water (house rule 4)",
+      "t": 167.319
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "mozzarella-whole-milk",
+      "text": "8 oz fresh mozzarella, torn into small pieces, to dot the top",
+      "quantity": 8,
+      "unit": "oz",
+      "preparation": "torn into small pieces",
+      "basis": "stated",
+      "evidence": "dot that with more fresh mozzarella",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html",
+      "amount_note": "No amount in the video; the post lists '8 oz mozzarella cheese, torn in small pieces'.",
+      "t": 285.8
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "parmigiano-reggiano",
+      "text": "1/2 cup grated Parmesan, for the top",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "grated",
+      "basis": "stated",
+      "evidence": "some more grated Parmesan cheese",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/christmas-lasagna.html",
+      "amount_note": "No amount in the video; the post lists '1/2 cup grated Parmesan cheese to top'.",
+      "t": 289.039
+    }
+  ],
+  "steps": [
+    {
+      "t": 24,
+      "text": "Brown the sausage and ground beef over medium heat, breaking the meat into very small pieces."
+    },
+    {
+      "t": 34,
+      "text": "Roughly chop the mushrooms and stir them in with the salt, black pepper and chili flakes."
+    },
+    {
+      "t": 50,
+      "text": "Raise the heat to medium-high and cook until the meat is browned and the mushroom liquid has cooked off."
+    },
+    {
+      "t": 63,
+      "text": "Add the marinara and the water (rinse the jars with it if using jarred sauce), bring to a simmer, then turn the heat to low and simmer about 2 hours, until the meat is very tender; add a little water if it gets too thick. Season to taste and set aside."
+    },
+    {
+      "t": 109,
+      "text": "For the filling, mix the beaten eggs, whole-milk ricotta, Parmigiano, diced fresh mozzarella, salt, pepper, cayenne and chopped parsley."
+    },
+    {
+      "t": 161,
+      "text": "Boil the lasagna noodles in salted water, then drain, rinse and hold them in cold water."
+    },
+    {
+      "t": 190,
+      "text": "Use a deep lasagna pan (about 10 x 15 x 3 inches). Divide the sauce into four parts, the noodles into three and the filling into two."
+    },
+    {
+      "t": 212,
+      "text": "Layer: sauce, noodles, half the filling, sauce, noodles, the rest of the filling, sauce, then the last noodles; tap the pan to settle it."
+    },
+    {
+      "t": 278,
+      "text": "Cover the top noodles with the last of the sauce, dot with torn mozzarella and scatter grated Parmesan."
+    },
+    {
+      "t": 289,
+      "text": "Tent loosely with foil without touching the cheese, set on a sheet pan and bake at 375 F for 30 minutes."
+    },
+    {
+      "t": 303,
+      "text": "Uncover and bake another 30 to 35 minutes, until golden, bubbling and hot through."
+    },
+    {
+      "t": 320,
+      "text": "Let it rest at least 20 minutes, then cut into 12 squares."
+    }
+  ]
+}

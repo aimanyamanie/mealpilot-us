@@ -1,0 +1,260 @@
+{
+  "slug": "baba-ghanoush-chef-john",
+  "market": "US",
+  "title": "Charcoal-Roasted Baba Ghanoush",
+  "summary": "Whole eggplants roasted over charcoal until collapsed, then the drained flesh mashed rustic with garlic, salt, lemon, tahini, cayenne, olive oil and a spoon of yogurt, chilled, and finished with parsley and a little mint. A smoky dip for pita.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/EUiV_0Acspc.json"
+  },
+  "cuisine": "Middle Eastern",
+  "course": "snack",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Baba Ghanoush - How to Make Roasted Eggplant Dip & Spread' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Auto-generated captions (asr-en), quoted as they appear. Written recipe: https://foodwishes.blogspot.com/2015/07/baba-ghanoush-day-after-dip.html ('Ingredients for about 6 cups'; no servings and no times). Servings: 12 is our estimate (about 1/2 cup each of the post's 'about 6 cups'). Times: left empty. The grilling time is not given ('until they collapse'; the post's oven option is 400 F until very soft); the stated waits are 15 min steaming under foil, 5-10 min draining, and 3-4 hours chilling before the final seasoning. Eggplant: he uses 4 (three male, one female); the post says '3 or 4 large Italian eggplant', so 4 large is entered as bought. Only the flesh is used: the skin and stem are discarded, the flesh is drained, and he pulled out some seed pods, so the as-bought count overstates the eaten weight (the lead should apply USDA's refuse for skin and stem; see the eggplant note in new_k8.csv). Lemon: the video says about a lemon and a half (post: juice of 1 or 2 lemons, to taste). Tahini: the video says two or three tablespoons to start; the post's 3 tbsp is used. Yogurt: the video says a couple of tablespoons of plain yogurt; the post specifies plain Greek yogurt, so that slug is used. Salt: the post's 2 tsp kosher salt is counted; he adds more salt and cayenne after chilling, to taste (not counted). Cayenne: the post says a pinch; estimated pinch (house rule 17). Mint: optional in the post, but he adds it, literally one leaf; entered as 0.1 g, our estimate (house rule 11). Not counted: the olive oil drizzle and extra parsley on top (garnish, no amount) and the toasted pita triangles (served on the side, no amount).",
+  "ingredients": [
+    {
+      "group": "Eggplant",
+      "ingredient": "eggplant",
+      "text": "4 large Italian eggplant, roasted whole; flesh only",
+      "quantity": 1754,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "three male and one female eggplant",
+      "amount_source": "our_estimate",
+      "t": 60.16,
+      "amount_note": "As bought: 4 large Italian eggplants (count from the video; 'large' from the post, https://foodwishes.blogspot.com/2015/07/baba-ghanoush-day-after-dip.html). 4 x 548 g (USDA 169228: 1 eggplant, unpeeled, about 1 1/4 lb) = 2192 g; counted 1754 g of flesh after about 20% skin, stem and ends (our estimate)."
+    },
+    {
+      "group": "Dip",
+      "ingredient": "garlic",
+      "text": "2 cloves garlic, crushed",
+      "quantity": 2,
+      "unit": "clove",
+      "preparation": "crushed",
+      "basis": "stated",
+      "evidence": "a little bit of crushed garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/baba-ghanoush-day-after-dip.html",
+      "amount_note": "Post: '2 cloves crushed garlic'.",
+      "t": 239.52
+    },
+    {
+      "group": "Dip",
+      "ingredient": "kosher-salt",
+      "text": "2 tsp kosher salt",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a generous amount of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/baba-ghanoush-day-after-dip.html",
+      "amount_note": "Post: '2 tsp kosher salt, or to taste'.",
+      "t": 242.28
+    },
+    {
+      "group": "Dip",
+      "ingredient": "lemon-juice",
+      "text": "Juice of about 1 1/2 lemons",
+      "quantity": "1 1/2",
+      "unit": "lemon",
+      "qualifier": "yields",
+      "basis": "stated",
+      "evidence": "about a lemon and a half",
+      "t": 275.6
+    },
+    {
+      "group": "Dip",
+      "ingredient": "tahini",
+      "text": "3 Tbsp tahini",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about two or three tablespoons",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/baba-ghanoush-day-after-dip.html",
+      "amount_note": "Video: 'about two or three tablespoons' to start. Post: '3 tbsp tahini, or to taste', used.",
+      "t": 280.6
+    },
+    {
+      "group": "Dip",
+      "ingredient": "cayenne",
+      "text": "A pinch of cayenne",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a little shake of cayenne",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/baba-ghanoush-day-after-dip.html",
+      "amount_note": "Post: 'pinch of cayenne'; a pinch is a nominal amount, so estimated (house rule 17).",
+      "t": 291.84
+    },
+    {
+      "group": "Dip",
+      "ingredient": "olive-oil",
+      "text": "3 Tbsp extra-virgin olive oil",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "some extra virgin olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/baba-ghanoush-day-after-dip.html",
+      "amount_note": "Post: '3 tbsp extra virgin olive oil'.",
+      "t": 295.8
+    },
+    {
+      "group": "Dip",
+      "ingredient": "yogurt-greek",
+      "text": "2 Tbsp plain Greek yogurt",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a couple tablespoons of plain yogurt",
+      "t": 324.76
+    },
+    {
+      "group": "Final seasoning",
+      "ingredient": "kosher-salt",
+      "text": "More salt, to taste, after chilling",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "adjusted mine with more cayenne and salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 364.12
+    },
+    {
+      "group": "Final seasoning",
+      "ingredient": "cayenne",
+      "text": "More cayenne, to taste, after chilling",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "adjusted mine with more cayenne and salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 364.12
+    },
+    {
+      "group": "Final seasoning",
+      "ingredient": "mint-fresh",
+      "text": "1 fresh mint leaf, minced (optional; added)",
+      "quantity": 0.1,
+      "unit": "g",
+      "preparation": "minced",
+      "basis": "estimated",
+      "evidence": "a tiny amount of fresh mint ... That was literally one leaf",
+      "amount_source": "our_estimate",
+      "amount_note": "One leaf (video and post: '1 minced fresh mint leaf, optional'); he adds it (house rule 11). One mint leaf taken as 0.1 g, our estimate.",
+      "t": 376.72
+    },
+    {
+      "group": "Final seasoning",
+      "ingredient": "parsley",
+      "text": "2 Tbsp chopped fresh Italian parsley",
+      "quantity": 2,
+      "unit": "tbsp",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "a nice big pinch of Italian parsley",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/baba-ghanoush-day-after-dip.html",
+      "amount_note": "Video: 'a nice big pinch'. Post: '2 tbsp chopped fresh Italian parsley leaves', used.",
+      "t": 381.72
+    },
+    {
+      "group": "To serve",
+      "ingredient": "olive-oil",
+      "text": "Drizzle of olive oil on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "finish with a drizzle of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 414.36
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parsley",
+      "text": "A little more chopped parsley on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little more Italian parsley",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 417.88
+    },
+    {
+      "group": "To serve",
+      "ingredient": "pita",
+      "text": "Toasted pita triangles, for dipping",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "toasted pita triangles",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 425.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 26,
+      "text": "Choose eggplants with a round, dot-shaped blossom scar where possible; they tend to have fewer seeds."
+    },
+    {
+      "t": 64,
+      "text": "Wash the eggplants and prick the skins a few times with a knife tip."
+    },
+    {
+      "t": 116,
+      "text": "Roast whole over hot charcoal (or in a hot oven or under the broiler), turning, until shriveled, collapsed and very soft all over; a little extra time gives a smokier flavor."
+    },
+    {
+      "t": 155,
+      "text": "Put them in a bowl, cover with foil and let steam about 15 minutes, then cool until you can handle them."
+    },
+    {
+      "t": 177,
+      "text": "Peel or scrape the flesh into a colander, discarding the skin and stems, and drain 5-10 minutes. Pull out seed pods if there are many."
+    },
+    {
+      "t": 217,
+      "text": "In a bowl, add the garlic and salt to the eggplant and mash with a potato masher until creamy but still a little textured."
+    },
+    {
+      "t": 268,
+      "text": "Add the lemon juice, tahini (start small and add more later), cayenne and olive oil, then whisk well; the whisk picks up the stringy fibers so you can remove them."
+    },
+    {
+      "t": 321,
+      "text": "Stir in the yogurt, cover and refrigerate 3-4 hours, until completely cold."
+    },
+    {
+      "t": 356,
+      "text": "Stir, taste and adjust with more salt and cayenne, then stir in the mint and parsley and taste again."
+    },
+    {
+      "t": 398,
+      "text": "Spoon into a serving dish, make swirls with the back of a spoon, drizzle with olive oil, sprinkle with parsley and serve with toasted pita."
+    }
+  ]
+}

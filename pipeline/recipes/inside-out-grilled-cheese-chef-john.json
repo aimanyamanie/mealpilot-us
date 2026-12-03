@@ -1,0 +1,132 @@
+{
+  "slug": "inside-out-grilled-cheese-chef-john",
+  "market": "US",
+  "title": "Inside-Out Grilled Cheese",
+  "summary": "A white-bread grilled cheese with sharp cheddar inside and a layer of grated cheddar toasted onto both outer faces in butter until crisp and caramelized.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/BlTCkNkfmRY.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 1,
+  "servings_basis": "estimated",
+  "prep_minutes": 2,
+  "cook_minutes": 8,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make an Inside-Out Grilled Cheese Sandwich | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2010/05/inside-out-grilled-cheese-sandwich.html. The post lists no ingredients or amounts (in the video he says 'there's not ingredients, it's bread, cheese and butter, it's a technique'), so there is no written recipe with amounts and almost every amount here is our estimate. The post's only guidance: airy white bread, sharp cheddar, a non-stick pan over medium to medium-low heat. Servings: he makes one sandwich; 1 serving is our reading. Times: he says about three or four minutes on the first side, then flips to crisp the other; 8 min cook and 2 min prep are our estimates. Estimates: 2 slices ordinary white sandwich bread at about 25 g each (50 g); 1 1/2 oz (about 42 g) grated extra-sharp cheddar inside, a typical grilled-cheese filling; butter 1/2 Tbsp melted in the pan first and 1/2 Tbsp more before the flip ('a little more butter'). The outside cheese: he states 'about a tablespoon or so' of grated cheddar for the second face; the first face ('some additional grated cheddar') is taken as the same tablespoon. Butter type not stated; entered as unsalted. The cheddar record is the sharp-cheddar slug (he says extra sharp).",
+  "ingredients": [
+    {
+      "group": "Sandwich",
+      "ingredient": "butter-unsalted",
+      "text": "About 1/2 Tbsp butter, melted in the pan",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "take some real butter melt it in a pan",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or the post; 1/2 Tbsp for the first side is our estimate.",
+      "t": 18.0
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "white-bread",
+      "text": "2 slices white sandwich bread",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "there's only one choice for grilled cheese that of course is white bread",
+      "amount_source": "our_estimate",
+      "amount_note": "One sandwich (2 slices) shown, no weight given; about 25 g per slice of ordinary airy white sandwich bread is our estimate (2 x 25 = 50 g).",
+      "t": 31.439
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "cheddar",
+      "text": "About 1 1/2 oz grated extra-sharp cheddar, for the inside",
+      "quantity": "1 1/2",
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "extra sharp cheddar cheese ... so we put our portion inside",
+      "amount_source": "our_estimate",
+      "amount_note": "He puts 'our portion' inside with no amount; 1 1/2 oz (about 42 g) is our estimate for one sandwich.",
+      "t": 39.76
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "cheddar",
+      "text": "About 1 Tbsp grated cheddar, pressed onto the top face",
+      "quantity": 1,
+      "unit": "tbsp",
+      "qualifier": "shredded",
+      "basis": "estimated",
+      "evidence": "put some additional grated cheddar on top of that",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount for this face; taken as the same 'tablespoon or so' he gives for the other face.",
+      "t": 61.52
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "butter-unsalted",
+      "text": "About 1/2 Tbsp more butter, before flipping",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "add a little more butter to the pan",
+      "amount_source": "our_estimate",
+      "amount_note": "'A little more butter'; 1/2 Tbsp is our estimate.",
+      "t": 68.56
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "cheddar",
+      "text": "About 1 Tbsp grated cheddar, for the second face",
+      "quantity": 1,
+      "unit": "tbsp",
+      "qualifier": "shredded",
+      "basis": "stated",
+      "evidence": "about a tablespoon or so of grated cheese",
+      "t": 78.159
+    }
+  ],
+  "steps": [
+    {
+      "t": 18,
+      "text": "Melt some butter in a non-stick pan over medium-low heat instead of spreading cold butter on the bread."
+    },
+    {
+      "t": 49,
+      "text": "Lay one slice of white bread in the butter, pile the grated cheddar on it and close the sandwich with the second slice."
+    },
+    {
+      "t": 59,
+      "text": "Scatter grated cheddar over the top slice, add a little more butter to the pan, then flip the sandwich so that cheese lands face down."
+    },
+    {
+      "t": 75,
+      "text": "Sprinkle about a tablespoon of grated cheddar over the new top face."
+    },
+    {
+      "t": 82,
+      "text": "Toast slowly on medium-low, about three to four minutes, until the cheese underneath is crisp and caramelized but not burnt."
+    },
+    {
+      "t": 94,
+      "text": "Flip and cook the other side the same way until its cheese crust is crisp, then serve."
+    }
+  ]
+}

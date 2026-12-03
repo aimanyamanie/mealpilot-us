@@ -1,0 +1,218 @@
+{
+  "slug": "classic-rice-pudding-chef-john",
+  "market": "US",
+  "title": "One-Pot Classic Rice Pudding",
+  "summary": "Long-grain rice simmered in water, then cooked in the same pot with milk and sugar and finished with cinnamon, vanilla, an egg yolk, butter and chopped dried cherries. Served chilled with a dusting of cinnamon.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/unR-MpB1l2k.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 35,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Classic Rice Pudding | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2017/02/classic-rice-pudding-word-on-street-is.html ('Makes 4 Portions'; no times given). Servings: 4, from the post. The video gives no amounts, so every amount comes from the post. Times: cook 35 min is our estimate built from the video's stated steps (bring to a boil, 20 min covered on low, a minute or two to deglaze with the heat off, about 10 min at medium, optionally 5 more); prep 5 min is our estimate. Chilling until thoroughly cold (no time given) is extra and not in the times. Milk: the post says only 'milk'; whole milk is our assumption. Cinnamon: the video says 'a nice pinch'; the post's 1/8 tsp is used. Dried cherries: he presents dried fruit as optional ('if we're adding it') but does add the cherries, so they count (house rule 11); he suggests them instead of the usual raisins. Not counted: the cinnamon dusted on top to serve (garnish, no amount); the sugar sprinkled and torched on a second cup as a creme brulee-style variation (a serving option with no amount; it would add a little sugar); fresh fruit as a topping (mentioned only). He notes leftover cooked rice can replace the first step; not used here.",
+  "ingredients": [
+    {
+      "group": "Rice",
+      "ingredient": "rice-long-grain-dry",
+      "text": "1/2 cup uncooked long-grain white rice",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "add some long grain rice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/classic-rice-pudding-word-on-street-is.html",
+      "amount_note": "Post: '1/2 cup uncooked white long-grain rice'. The video gives no amount.",
+      "t": 39.28
+    },
+    {
+      "group": "Rice",
+      "ingredient": "kosher-salt",
+      "text": "1/4 tsp kosher salt",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "add some salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/classic-rice-pudding-word-on-street-is.html",
+      "amount_note": "Post: '1/4 teaspoon kosher salt'.",
+      "t": 52.32
+    },
+    {
+      "group": "Rice",
+      "ingredient": "water",
+      "text": "1 cup cold water",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "nice fresh cold water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/classic-rice-pudding-word-on-street-is.html",
+      "amount_note": "Post: '1 cup water'.",
+      "t": 54.399
+    },
+    {
+      "group": "Pudding",
+      "ingredient": "sugar",
+      "text": "1/4 cup white sugar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "toss in our sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/classic-rice-pudding-word-on-street-is.html",
+      "amount_note": "Post: '1/4 cup white sugar'.",
+      "t": 94.96
+    },
+    {
+      "group": "Pudding",
+      "ingredient": "milk-whole",
+      "text": "1 1/3 cups cold milk (whole milk assumed)",
+      "quantity": "1 1/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "our milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/classic-rice-pudding-word-on-street-is.html",
+      "amount_note": "Post: '1 1/3 cups milk' (fat level not given; whole milk is our assumption).",
+      "t": 97.36
+    },
+    {
+      "group": "Pudding",
+      "ingredient": "cinnamon",
+      "text": "1/8 tsp ground cinnamon",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a nice pinch of cinnamon",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/classic-rice-pudding-word-on-street-is.html",
+      "amount_note": "Video: 'a nice pinch'. Post: '1/8 teaspoon cinnamon', used.",
+      "t": 193.599
+    },
+    {
+      "group": "Pudding",
+      "ingredient": "vanilla-extract",
+      "text": "1/2 tsp pure vanilla extract",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "real vanilla extract",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/classic-rice-pudding-word-on-street-is.html",
+      "amount_note": "Post: '1/2 teaspoon vanilla extract'.",
+      "t": 196.0
+    },
+    {
+      "group": "Pudding",
+      "ingredient": "egg-yolk",
+      "text": "1 large egg yolk",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "an egg yolk",
+      "t": 196.0
+    },
+    {
+      "group": "Pudding",
+      "ingredient": "butter-unsalted",
+      "text": "1 Tbsp cold butter",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "Some butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/classic-rice-pudding-word-on-street-is.html",
+      "amount_note": "Post: '1 tablespoon cold butter' (salted or unsalted not said).",
+      "t": 222.239
+    },
+    {
+      "group": "Pudding",
+      "ingredient": "dried-cherries",
+      "text": "2 Tbsp dried cherries, chopped (optional; added)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "some chopped up dried cherries",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/classic-rice-pudding-word-on-street-is.html",
+      "amount_note": "Post: '2 tablespoons dried cherries, chopped'. Optional in the video, but he adds them (house rule 11).",
+      "t": 242.08
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cinnamon",
+      "text": "Ground cinnamon, dusted on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "dust the top with some cinnamon",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 305.84
+    },
+    {
+      "group": "To serve",
+      "ingredient": "sugar",
+      "text": "White sugar, sprinkled on top and torched (creme brulee-style variation)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sprinkle a little white sugar",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 360.88
+    }
+  ],
+  "steps": [
+    {
+      "t": 37,
+      "text": "Put the rice, salt and cold water in a pot and bring to a boil over medium-high heat."
+    },
+    {
+      "t": 69,
+      "text": "Turn the heat to low, cover and cook for 20 minutes, until the rice is fully tender. (Leftover cooked rice can skip this step.)"
+    },
+    {
+      "t": 91,
+      "text": "Turn off the heat, add the sugar and cold milk, and whisk with the heat still off for a minute or two until the starch on the bottom of the pot has dissolved and the bottom is clean."
+    },
+    {
+      "t": 140,
+      "text": "Return to medium heat and cook about 10 minutes, stirring, until the rice is very soft but the grains are still visible in a creamy sauce; cook 5 minutes longer for a thicker pudding."
+    },
+    {
+      "t": 186,
+      "text": "Turn off the heat. Add the cinnamon and vanilla, then the egg yolk, whisking hard right away so it does not scramble; keep whisking another 20 seconds."
+    },
+    {
+      "t": 220,
+      "text": "Stir in the butter and the chopped dried cherries."
+    },
+    {
+      "t": 272,
+      "text": "Spoon into serving cups while warm, tap to level, cool to room temperature, then cover and refrigerate until thoroughly cold."
+    },
+    {
+      "t": 298,
+      "text": "Serve cold, dusted with cinnamon. Or sprinkle the top with a little sugar and caramelize it with a torch."
+    }
+  ]
+}

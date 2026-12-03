@@ -1,0 +1,173 @@
+{
+  "slug": "spaghetti-aglio-e-olio-chef-john",
+  "market": "US",
+  "title": "Spaghetti Aglio e Olio (Garlic Spaghetti)",
+  "summary": "Spaghetti tossed with olive oil in which thinly sliced garlic has been slowly toasted golden, plus chili flakes, parsley and plenty of Parmigiano-Reggiano.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/bjmYkPkjnVo.json"
+  },
+  "cuisine": "Italian",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Garlic Spaghetti (Spaghetti Aglio e Olio) | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Auto-generated captions; quoted as they appear. Written recipe: https://foodwishes.blogspot.com/2010/12/this-spaghetti-aglio-e-olio-recipe.html (no servings or times given). Servings: 1 lb of dried spaghetti as a main is read as 4 servings (our estimate). The video states the garlic (6 cloves), the parsley (about 1/4 cup) and the pasta water (about 1/2 cup); the spaghetti (1 lb), olive oil (1/2 cup; he prefers regular over strongly flavored extra-virgin), red pepper flakes (1/4 tsp, 'or to taste') and Parmesan (1 cup finely grated) come from the post. The Parmesan line counts the whole cup: about two-thirds is tossed in and the rest goes on top. Salt and black pepper are 'to taste' in both; per house rule 4 the salt is counted at our estimate of 1/2 tsp table salt (the Parmesan is already salty), and black pepper at 1/4 tsp (our estimate). He does not mention salting the pasta water. The post's optional 1 Tbsp butter ('not traditional') is not used in the video and is left out. Times are our estimates: about 10 min to slice the garlic and chop the parsley; about 15 min to boil the spaghetti while the garlic toasts (about 5 min once it bubbles), then toss.",
+  "ingredients": [
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "1 lb dried spaghetti",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "we're going to drain our spaghetti",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/this-spaghetti-aglio-e-olio-recipe.html",
+      "amount_note": "No amount in the video; the post lists '1 pound dry spaghetti'.",
+      "t": 118.439
+    },
+    {
+      "group": "Garlic oil",
+      "ingredient": "garlic",
+      "text": "6 cloves garlic, thinly sliced",
+      "quantity": 6,
+      "unit": "clove",
+      "preparation": "thinly sliced",
+      "basis": "stated",
+      "evidence": "slicing thin six cloves of garlic",
+      "t": 27.9
+    },
+    {
+      "group": "Garlic oil",
+      "ingredient": "olive-oil",
+      "text": "1/2 cup olive oil (regular rather than strongly flavored extra-virgin)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "we're going to add our olive oil and our garlic to a cold saute pan",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/this-spaghetti-aglio-e-olio-recipe.html",
+      "amount_note": "No amount in the video; the post lists '1/2 cup olive oil' and prefers regular olive oil to a strongly flavored extra-virgin one.",
+      "t": 49.079
+    },
+    {
+      "group": "Garlic oil",
+      "ingredient": "water",
+      "text": "About 1/2 cup boiling pasta water, to stop the browning",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about a half a cup of our boiling pasta water",
+      "t": 105.899
+    },
+    {
+      "group": "To toss",
+      "ingredient": "black-pepper",
+      "text": "Freshly ground black pepper, to taste",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "estimated",
+      "evidence": "add some black pepper red pepper flakes and salt to taste",
+      "amount_source": "our_estimate",
+      "amount_note": "To taste in the video and the post; 1/4 tsp is our estimate.",
+      "t": 131.039
+    },
+    {
+      "group": "To toss",
+      "ingredient": "chili-flakes",
+      "text": "1/4 tsp red pepper flakes, or to taste",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "add some black pepper red pepper flakes and salt to taste",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/this-spaghetti-aglio-e-olio-recipe.html",
+      "amount_note": "No amount in the video; the post lists '1/4 teaspoon red pepper flakes, or to taste'.",
+      "t": 131.039
+    },
+    {
+      "group": "To toss",
+      "ingredient": "salt",
+      "text": "Salt, to taste",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "add some black pepper red pepper flakes and salt to taste",
+      "amount_source": "our_estimate",
+      "amount_note": "To taste in the video and the post; 1/2 tsp table salt for 1 lb of pasta is our estimate (house rule 4).",
+      "t": 131.039
+    },
+    {
+      "group": "To toss",
+      "ingredient": "parmigiano-reggiano",
+      "text": "1 cup finely grated Parmigiano-Reggiano (about two-thirds tossed in, the rest on top)",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "grated",
+      "basis": "stated",
+      "evidence": "a really good reggiano parmesan",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/12/this-spaghetti-aglio-e-olio-recipe.html",
+      "amount_note": "The video says about two-thirds of the cheese is tossed in and the rest goes on top, with no total; the post lists '1 cup finely grated Parmesan cheese'.",
+      "t": 42.719
+    },
+    {
+      "group": "To toss",
+      "ingredient": "parsley",
+      "text": "About 1/4 cup chopped fresh Italian parsley",
+      "quantity": "1/4",
+      "unit": "cup",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "about a quarter cup of fresh Italian parsley",
+      "t": 38.76
+    }
+  ],
+  "steps": [
+    {
+      "t": 27,
+      "text": "Slice the garlic cloves thinly (not minced or chopped) and chop the parsley."
+    },
+    {
+      "t": 49,
+      "text": "Put the olive oil and garlic in a cold sauté pan and set it over medium heat; start the spaghetti boiling at the same time."
+    },
+    {
+      "t": 69,
+      "text": "Once the garlic starts to bubble, drop the heat to medium-low and toast it gently, about 5 minutes, until evenly golden, not dark."
+    },
+    {
+      "t": 101,
+      "text": "Kill the heat and add about half a cup of the boiling pasta water to stop the garlic browning."
+    },
+    {
+      "t": 118,
+      "text": "Drain the spaghetti without rinsing and put it in a serving bowl with black pepper, chili flakes and salt."
+    },
+    {
+      "t": 133,
+      "text": "Pour over the garlic oil, add about two-thirds of the Parmesan and the parsley, and toss well."
+    },
+    {
+      "t": 162,
+      "text": "Serve topped with the remaining Parmesan."
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "slug": "garlic-naan-chef-john",
+  "market": "US",
+  "title": "Skillet Garlic Naan",
+  "summary": "A soft yeasted yogurt dough enriched with garlic butter, rolled into ovals and blistered in a dry, very hot cast-iron skillet, then brushed with more garlic butter.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/wmbpOb9neLY.json"
+  },
+  "cuisine": "Indian",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 30,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Garlic Naan - Easy Garlic Flatbread - Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2019/02/garlic-naan-now-100-tandoor-free.html ('Ingredients for 6 Garlic Naan'; cook 2-3 minutes per side in a very hot, dry cast-iron skillet; no total time given). Servings: 6 naan, one each (post and video). Times are our estimates: about 20 minutes hands-on (garlic butter, mixing, 3-4 minutes kneading, dividing, rolling) and 30 minutes cooking (six naan at 4-5 minutes each, plus melting the butter). Not in the times: 10-15 minutes for the yeast to foam, a 1-2 hour rise (he says about 2 hours) and a 15-20 minute proof after shaping. Amounts said in the video: one packet of active dry yeast, one tablespoon of garlic butter in the dough, one stick of butter and four large garlic cloves for the garlic butter; all others come from the post. Yogurt: the video says 'a spoon of plain yogurt', the post 1/4 cup; the post is used. Salt: the post gives 1 tsp kosher salt or 1/2 tsp fine salt; the first option (kosher) is counted. Flour: the post says 'about 2 cups bread flour, plus more as needed'; 2 cups counted, the extra for adjusting and dusting is not. Garlic butter: judgment call. He makes a full stick of butter with 4 cloves and says he is making 'way more than I need for this recipe'. One tablespoon goes into the dough and is counted in full as its own line. The rest (7 tbsp) is drizzled over the rising dough and brushed on both sides of each naan, with no share stated, so 25% is counted as a brushed fat (house rule 10): 1 3/4 tbsp butter; garlic counted for the same shares (1/8 of the cloves in the dough plus 25% of the other 7/8 = 1 3/8 cloves). Cilantro is pressed onto the dough (an optional step he does) and sprinkled on at the end, but no amount is given anywhere, so it is not counted (house rule 8). The optional coarse salt sprinkle is not counted.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "1/2 cup warm water",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "warm but not too hot water",
+      "preparation": "very warm, not hot",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2019/02/garlic-naan-now-100-tandoor-free.html",
+      "amount_note": "Post: '1/2 cup warm water'.",
+      "t": 36.989
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "1 teaspoon white sugar",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little bit of white sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2019/02/garlic-naan-now-100-tandoor-free.html",
+      "amount_note": "Post: '1 teaspoon sugar'.",
+      "t": 36.989
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-active-dry",
+      "text": "1 package active dry yeast",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one packet of dry active yeast",
+      "t": 41.94,
+      "amount_note": "1 package of active dry yeast = 1/4 oz (7 g), the standard US packet."
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yogurt-whole",
+      "text": "1/4 cup plain yogurt",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a spoon of plain yogurt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2019/02/garlic-naan-now-100-tandoor-free.html",
+      "amount_note": "Video: 'a spoon of plain yogurt'; post: '1/4 cup plain yogurt'. Fat level not stated; whole-milk plain yogurt assumed.",
+      "t": 110.75
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "About 2 cups bread flour, plus more as needed",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "some bread flour",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2019/02/garlic-naan-now-100-tandoor-free.html",
+      "amount_note": "Post: 'about 2 cups bread flour, plus more as needed'. 2 cups counted; extra flour for adjusting is not.",
+      "t": 110.75
+    },
+    {
+      "group": "Dough",
+      "ingredient": "kosher-salt",
+      "text": "1 teaspoon kosher salt (or 1/2 teaspoon fine salt)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "in some salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2019/02/garlic-naan-now-100-tandoor-free.html",
+      "amount_note": "Post: '1 teaspoon kosher salt (or 1/2 tsp fine salt)'; first option counted (house rule 9).",
+      "t": 120.36
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "1 tablespoon garlic butter (from the batch below)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of our freshly made",
+      "amount_note": "Taken from the garlic butter batch; counted in full. The garlic in it is counted on the garlic line.",
+      "t": 120.36
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "Flour for dusting",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly dust those with flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 276.18
+    },
+    {
+      "group": "Garlic butter",
+      "ingredient": "butter-unsalted",
+      "text": "1 stick (8 tablespoons) butter for the garlic butter; 7 tablespoons left after the dough, drizzled and brushed",
+      "quantity": "1 3/4",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "melting one stick...of butter over medium heat",
+      "amount_source": "our_estimate",
+      "amount_note": "1 stick (8 tbsp) stated; post: '1/2 cup melted butter'. 1 tbsp goes into the dough (line above). He says he makes way more than needed; the other 7 tbsp are drizzled and brushed with no share stated, so 25% is counted (house rule 10): 7 x 0.25 = 1 3/4 tbsp.",
+      "t": 53.489
+    },
+    {
+      "group": "Garlic butter",
+      "ingredient": "garlic",
+      "text": "4 large garlic cloves, finely minced",
+      "quantity": "1 3/8",
+      "unit": "clove",
+      "basis": "estimated",
+      "evidence": "four giant clubs",
+      "preparation": "finely minced",
+      "amount_source": "our_estimate",
+      "amount_note": "4 cloves stated (captions: 'four giant clubs'; post: '4 cloves finely minced garlic'). Counted shares: 1 of 8 tbsp of the butter goes into the dough (0.5 clove) plus 25% of the other 7/8 (house rule 10, 0.875 clove) = 1 3/8 cloves.",
+      "t": 79.409
+    },
+    {
+      "group": "Finish",
+      "ingredient": "cilantro",
+      "text": "Freshly chopped cilantro (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "freshly chopped cilantro onto one side",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 325.08
+    },
+    {
+      "group": "Finish",
+      "ingredient": "kosher-salt",
+      "text": "Coarse salt, to sprinkle (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sprinkle over a little coarse salt",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 407.539
+    }
+  ],
+  "steps": [
+    {
+      "t": 33,
+      "text": "Stir the sugar and yeast into the warm water and leave it 10-15 minutes, until foamy."
+    },
+    {
+      "t": 53,
+      "text": "Make the garlic butter: melt the butter in a small pan over medium heat until it sizzles, stir in the minced garlic, and take it off the heat right away so the garlic barely cooks."
+    },
+    {
+      "t": 107,
+      "text": "Add the yogurt, bread flour, salt and 1 tablespoon of the garlic butter to the yeast mixture and stir with a wooden spoon into a shaggy dough."
+    },
+    {
+      "t": 139,
+      "text": "Press and knead it in the bowl until it gathers into a rough ball, adding a little water or flour if it is too dry or too sticky."
+    },
+    {
+      "t": 170,
+      "text": "Knead on the counter for 3-4 minutes, until fairly smooth and springy."
+    },
+    {
+      "t": 198,
+      "text": "Put it in a bowl, drizzle a little garlic butter over to coat, cover, and let it rise 1-2 hours, until doubled."
+    },
+    {
+      "t": 231,
+      "text": "Punch it down, press into a rough rectangle and cut into 6 pieces. Round each into a ball on the counter with a cupped hand, dust with flour, cover and proof 15-20 minutes."
+    },
+    {
+      "t": 300,
+      "text": "Roll each ball on a lightly floured surface into an oval about 1/8 inch thick. If you like, press some chopped cilantro onto one side."
+    },
+    {
+      "t": 349,
+      "text": "Heat a dry cast-iron skillet on high until very hot. Cook a naan about 2 minutes until bubbles form, flip, press gently with a spatula and cook the second side a couple of minutes, until charred in spots."
+    },
+    {
+      "t": 399,
+      "text": "Brush both sides of the hot naan with warm garlic butter, spooning on some of the garlic if you like. Repeat with the rest, stacking them as they finish, and top with a little more cilantro."
+    }
+  ]
+}

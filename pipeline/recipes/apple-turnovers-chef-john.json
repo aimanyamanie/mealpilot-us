@@ -1,0 +1,225 @@
+{
+  "slug": "apple-turnovers-chef-john",
+  "market": "US",
+  "title": "Apple Turnovers (Crimped Hand Pies)",
+  "summary": "Hand pies of soft, jammy apple filling cooked in browned butter with sugar and cinnamon, sealed in pie dough with a fold-and-crimp edge, brushed with egg wash, sugared and baked until crisp.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/II2gnuhe0NY.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 40,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Apple Turnovers (The Perfect Hand Pies with Any Filling) | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2013/03/apple-hand-pies-crimping-is-easy.html ('For 4 Apple Hand Pies'; no times). Servings: 4, one hand pie each (stated: the post and the video both make four). Times are our estimates: about 25 minutes hands-on (peeling, rolling, filling, crimping four pies) and about 40 minutes of cooking (roughly 10 minutes to cook the filling soft, which neither source times, plus 25-30 minutes baking at 400°F, stated). Not in the times: cooling the filling, and the 15-minute rest after baking he insists on. Dough: he uses his own all-butter 'butter crust' pie dough, unveiled in a later video and not given here; he says 'about four ounces' per pie (an 8-inch round), which matches the post's 'about 1 pound pie dough, divided into 4'. Counted as 16 oz of a homemade pie-dough record (proxy; USDA's is made with shortening, not butter). Apples: the video says two large apples are enough for four pies (he used three smaller ones and had extra filling); the post says 2 or 3 green apples. We count 2 large peeled Granny Smith apples (green per the post); peel and core are not eaten. Salt: the video says 'a little pinch'; we use the post's 1/4 tsp (the more specific amount; judgment call). White sugar (1/4 cup), brown sugar (2 tbsp, entered as packed, the usual US measure; the post doesn't say) and cinnamon (1 1/2 tsp; video: 'a nice healthy dose') come from the post. Water: the post says 1 or 2 tsp if needed; he adds 'a little tiny splash', so we take 1 tsp (no nutrients either way). Egg wash: post 1 egg beaten with 2 tsp milk; counted at 50% (house rule: egg washes), milk entered as whole milk (type not given). The sugar sprinkled on top has no amount ('as needed') and is excluded (rule 23 judgment call; it would add a few grams of sugar per pie). Not included: the savory alternative topping (grated parmesan, herbs) he mentions only in passing, and the post's suggestion of a slice of sharp cheddar on the filling (not in the video).",
+  "ingredients": [
+    {
+      "group": "Apple filling",
+      "ingredient": "butter-unsalted",
+      "text": "2 tbsp butter, browned",
+      "quantity": 2,
+      "unit": "tbsp",
+      "preparation": "browned in a heavy skillet over medium heat",
+      "basis": "stated",
+      "evidence": "a couple tablespoons of butter",
+      "amount_note": "Video: 'a couple tablespoons'; post: 2 tbsp butter, browned. Type not given; unsalted assumed.",
+      "t": 76.0
+    },
+    {
+      "group": "Apple filling",
+      "ingredient": "apple-granny-smith",
+      "text": "2 large green apples (Granny Smith), peeled, cored and cut into chunks",
+      "quantity": 2,
+      "unit": "large",
+      "preparation": "peeled, cored, cut into small chunks",
+      "basis": "stated",
+      "evidence": "for four hand pies two large apples should be enough",
+      "amount_note": "Video: two large apples for four hand pies (he used three smaller ones). Post: 2 or 3 green apples, so Granny Smith.",
+      "t": 68.88
+    },
+    {
+      "group": "Apple filling",
+      "ingredient": "salt",
+      "text": "1/4 tsp salt",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little pinch of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/03/apple-hand-pies-crimping-is-easy.html",
+      "amount_note": "Video: 'a little pinch of salt' (no measure); post filling line: '1/4 tsp salt', which we use.",
+      "t": 90.0
+    },
+    {
+      "group": "Apple filling",
+      "ingredient": "sugar",
+      "text": "1/4 cup white sugar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "add some white sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/03/apple-hand-pies-crimping-is-easy.html",
+      "amount_note": "No amount in the video; post filling line: '1/4 cup white sugar'.",
+      "t": 94.72
+    },
+    {
+      "group": "Apple filling",
+      "ingredient": "brown-sugar",
+      "text": "2 tbsp brown sugar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "qualifier": "packed",
+      "basis": "stated",
+      "evidence": "just a little touch of brown sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/03/apple-hand-pies-crimping-is-easy.html",
+      "amount_note": "No amount in the video; post filling line: '2 tbsp brown sugar'. The post doesn't say packed; we use the packed portion (usual US measure).",
+      "t": 96.64
+    },
+    {
+      "group": "Apple filling",
+      "ingredient": "cinnamon",
+      "text": "1 1/2 tsp cinnamon, or to taste",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a nice healthy dose of cinnamon",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/03/apple-hand-pies-crimping-is-easy.html",
+      "amount_note": "Video: 'a nice healthy dose'; post filling line: '1 1/2 tsp cinnamon, or to taste'.",
+      "t": 122.64
+    },
+    {
+      "group": "Apple filling",
+      "ingredient": "water",
+      "text": "1 or 2 tsp water, to deglaze",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a little tiny splash of water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/03/apple-hand-pies-crimping-is-easy.html",
+      "amount_note": "Post: '1 or 2 tsp of water if needed'; video: 'a little tiny splash'. We take the low end, 1 tsp.",
+      "t": 133.68
+    },
+    {
+      "group": "Pastry",
+      "ingredient": "pie-dough-homemade",
+      "text": "About 1 lb pie dough (4 oz per hand pie)",
+      "quantity": 16,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "about four ounces of whatever dough",
+      "amount_note": "Video: about 4 oz of dough per pie, rolled to an 8-inch round; x 4 pies = 16 oz, matching the post's 'about 1 pound pie dough, divided into 4'. His dough is an unpublished all-butter crust; homemade pie dough is the proxy.",
+      "t": 176.0
+    },
+    {
+      "group": "Egg wash and topping",
+      "ingredient": "egg",
+      "text": "1 egg, beaten (egg wash)",
+      "quantity": "1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "some beaten egg",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/03/apple-hand-pies-crimping-is-easy.html",
+      "amount_note": "Post: 'egg wash (1 egg beaten with 2 tsp milk)'; video gives no amount. Egg wash counted at 50% (house rule): 1/2 egg.",
+      "t": 256.88
+    },
+    {
+      "group": "Egg wash and topping",
+      "ingredient": "milk-whole",
+      "text": "2 tsp milk, for the egg wash",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a little bit of milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/03/apple-hand-pies-crimping-is-easy.html",
+      "amount_note": "Post: 'egg wash (1 egg beaten with 2 tsp milk)'. Egg wash counted at 50% (house rule): 1 tsp. Milk type not given; whole milk assumed.",
+      "t": 259.199
+    },
+    {
+      "group": "Egg wash and topping",
+      "ingredient": "sugar",
+      "text": "Granulated sugar, for sprinkling, as needed",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sprinkle these with sugar",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 262.88
+    }
+  ],
+  "steps": [
+    {
+      "t": 29,
+      "text": "Peel the apples (a peeler works best), quarter them, cut out the cores, then cut each quarter into three strips and then into small chunks."
+    },
+    {
+      "t": 76,
+      "text": "Melt the butter in a heavy skillet over medium heat and cook until the foam turns golden and smells nutty."
+    },
+    {
+      "t": 88,
+      "text": "Add the apples with the salt, white sugar and brown sugar and stir to coat in the hot butter."
+    },
+    {
+      "t": 113,
+      "text": "Cook, stirring, until the apple chunks soften and start to break down into a jammy filling (or cook only briefly if you want firm pieces)."
+    },
+    {
+      "t": 121,
+      "text": "Stir in the cinnamon, then a small splash of water to loosen the pan and soften the apples a little more. Spread the filling on a plate to cool."
+    },
+    {
+      "t": 176,
+      "text": "Roll about 4 oz of pie dough per turnover into a rough 8-inch round."
+    },
+    {
+      "t": 197,
+      "text": "Spoon 1/3 to 1/2 cup of filling near the center, fold the dough over so the top edge stops about an inch short of the bottom edge, and press it down firmly around the filling with your fingertips."
+    },
+    {
+      "t": 215,
+      "text": "Fold the exposed bottom edge up over the top edge all the way around and press it tight."
+    },
+    {
+      "t": 226,
+      "text": "Crimp the folded edge: pinch with the thumb and forefinger of one hand while pushing in between with the forefinger of the other, working your way around."
+    },
+    {
+      "t": 253,
+      "text": "Set the turnovers on a lined baking sheet, brush generously with egg wash (egg beaten with a little milk) and sprinkle with sugar."
+    },
+    {
+      "t": 273,
+      "text": "Cut three small steam vents in the top of each one."
+    },
+    {
+      "t": 290,
+      "text": "Bake in a preheated 400°F oven for 25 to 30 minutes, until browned and crisp."
+    },
+    {
+      "t": 303,
+      "text": "Let them cool about 15 minutes before eating; the filling is very hot."
+    }
+  ]
+}

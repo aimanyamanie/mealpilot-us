@@ -1,0 +1,265 @@
+{
+  "slug": "sloppy-joe-dip-chef-john",
+  "market": "US",
+  "title": "Hot Sloppy Joe Dip",
+  "summary": "A party dip inspired by sloppy joes: lean ground beef, onion, green pepper and garlic cooked down to a fine paste, simmered long and slow with ketchup, mustard and broth, then topped with sharp cheddar and broiled. Served with sliced baguette.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/VQxaT07uB7A.json"
+  },
+  "cuisine": "American",
+  "course": "snack",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 65,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make a Hot Sloppy Joe Dip | Sloppy Dip Recipes | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2017/01/sloppy-dip-gi-joe-generally-inspired-by.html ('Makes 12 portions'; no times). Servings: 12, stated on the post. The captions are auto-generated and quoted as they appear ('whisher sauce'). The video names the ingredients but few amounts; the transcript gives 'a couple pounds' of lean ground beef and 'a couple cups' of chicken broth, and the post gives the rest. Beef: the post says extra lean, so the 95% lean record is used. Green bell pepper: the post line reads '2 diced green bell pepper (1 cup)', which is self-contradictory (two medium peppers are about 238 g, 1 cup chopped is 149 g); we use the measured 1 cup. Flour: 'a few tablespoons' in the video, 3 Tbsp on the post. Salt: 2 tsp kosher salt from the post ('or to taste'); the video adds kosher salt and tastes for salt at the end, so the post amount is counted. Cayenne: 'a very generous shake' in the video and 'to taste' on the post, so it is not counted. Broth: the video and post both allow water instead (alternative, not counted). Times are our estimate from the video: at least 15 minutes to brown the meat paste, about 45 minutes of simmering, and about 5 minutes under the broiler (65 minutes cooking), plus about 10 minutes of chopping. Serving: he serves it on sliced baguette, with no amount, so the bread is not counted. He notes you can skip the cheese and broiling and keep the dip warm on the stove; this file follows his baked version.",
+  "ingredients": [
+    {
+      "group": "Dip",
+      "ingredient": "beef-ground-lean",
+      "text": "2 lb extra-lean ground beef",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "couple pounds of relatively lean ground ... beef",
+      "t": 37.6
+    },
+    {
+      "group": "Dip",
+      "ingredient": "onion",
+      "text": "1 onion, diced",
+      "quantity": 1,
+      "unit": "whole",
+      "preparation": "diced",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/01/sloppy-dip-gi-joe-generally-inspired-by.html",
+      "amount_note": "Post: '1 onion, diced'. The video says only 'some diced onion'.",
+      "evidence": "some diced onion",
+      "t": 39.399
+    },
+    {
+      "group": "Dip",
+      "ingredient": "bell-pepper-green",
+      "text": "1 cup diced green bell pepper",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "chopped",
+      "preparation": "diced",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/01/sloppy-dip-gi-joe-generally-inspired-by.html",
+      "amount_note": "Post: '2 diced green bell pepper (1 cup)'. The count and the cup disagree (2 medium peppers would be about 238 g); we use the measured 1 cup.",
+      "evidence": "diced green bell ... pepper",
+      "t": 41.879
+    },
+    {
+      "group": "Dip",
+      "ingredient": "garlic",
+      "text": "4 cloves garlic, minced",
+      "quantity": 4,
+      "unit": "clove",
+      "preparation": "minced",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/01/sloppy-dip-gi-joe-generally-inspired-by.html",
+      "amount_note": "Post: '4 cloves garlic, minced'. The video says 'a generous addition of minced garlic'.",
+      "evidence": "generous addition ... of minced garlic",
+      "t": 46.719
+    },
+    {
+      "group": "Dip",
+      "ingredient": "brown-sugar",
+      "text": "2 Tbsp brown sugar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "qualifier": "packed",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/01/sloppy-dip-gi-joe-generally-inspired-by.html",
+      "amount_note": "Post: '2 tablespoons brown sugar'. The video says 'a little bit of brown sugar'. Weighed as packed (the usual measure for brown sugar).",
+      "evidence": "a little bit of brown ... sugar",
+      "t": 53.52
+    },
+    {
+      "group": "Dip",
+      "ingredient": "black-pepper",
+      "text": "1 tsp freshly ground black pepper",
+      "quantity": 1,
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/01/sloppy-dip-gi-joe-generally-inspired-by.html",
+      "amount_note": "Post: '1 teaspoon ground black pepper'.",
+      "evidence": "freshly ground black pepper",
+      "t": 60.399
+    },
+    {
+      "group": "Dip",
+      "ingredient": "cayenne",
+      "text": "Cayenne, to taste (he uses a very generous shake)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "very generous shake a cayenne",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 63.199
+    },
+    {
+      "group": "Dip",
+      "ingredient": "kosher-salt",
+      "text": "2 tsp kosher salt, or to taste",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/01/sloppy-dip-gi-joe-generally-inspired-by.html",
+      "amount_note": "Post: '2 teaspoons kosher salt, or to taste'. The video says 'some kosher salt' and adjusts for salt at the end.",
+      "evidence": "need some kosher salt",
+      "t": 71.72
+    },
+    {
+      "group": "Dip",
+      "ingredient": "flour-all-purpose",
+      "text": "3 Tbsp all-purpose flour",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/01/sloppy-dip-gi-joe-generally-inspired-by.html",
+      "amount_note": "Post: '3 tablespoons all-purpose flour'. The video says 'a few tablespoons of all-purpose flour', which agrees.",
+      "evidence": "few tablespoons of all-purpose flour",
+      "t": 74.24
+    },
+    {
+      "group": "Dip",
+      "ingredient": "ketchup",
+      "text": "1 cup ketchup",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/01/sloppy-dip-gi-joe-generally-inspired-by.html",
+      "amount_note": "Post: '1 cup ketchup'. The video says 'a whole bunch of ketchup'.",
+      "evidence": "a whole bunch of ketchup",
+      "t": 155.519
+    },
+    {
+      "group": "Dip",
+      "ingredient": "dijon-mustard",
+      "text": "1 Tbsp Dijon mustard",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/01/sloppy-dip-gi-joe-generally-inspired-by.html",
+      "amount_note": "Post: '1 tablespoon Dijon mustard'. The video says 'a nice big spoon of mustard, I'm using Dijon'.",
+      "evidence": "big spoon of mustard ... dijon",
+      "t": 164.159
+    },
+    {
+      "group": "Dip",
+      "ingredient": "worcestershire-sauce",
+      "text": "1 tsp Worcestershire sauce",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/01/sloppy-dip-gi-joe-generally-inspired-by.html",
+      "amount_note": "Post: '1 teaspoon Worcestershire sauce'. The video says 'a very carefully measured spoon'.",
+      "evidence": "carefully measured spoon of whisher",
+      "t": 170.879
+    },
+    {
+      "group": "Dip",
+      "ingredient": "chicken-broth",
+      "text": "2 cups chicken broth",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a couple cups of chicken ... broth or water",
+      "t": 178.44
+    },
+    {
+      "group": "Dip",
+      "ingredient": "water",
+      "text": "Water, instead of the broth",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "broth or water if you want",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 179.959
+    },
+    {
+      "group": "Topping",
+      "ingredient": "cheddar",
+      "text": "1 cup shredded sharp cheddar, divided",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "shredded",
+      "preparation": "shredded; half stirred in, half on top",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/01/sloppy-dip-gi-joe-generally-inspired-by.html",
+      "amount_note": "Post: '1 cup shredded cheddar cheese, divided'. The video uses half and half and says he chose sharp cheddar.",
+      "evidence": "half our ... shredded cheese",
+      "t": 267.479
+    },
+    {
+      "group": "To serve",
+      "ingredient": "french-bread",
+      "text": "Sliced baguette, for dipping",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "serve this on sliced baguette",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 235.159
+    }
+  ],
+  "steps": [
+    {
+      "t": 32,
+      "text": "Put all the dry ingredients into a cold pot: the beef, onion, green pepper, garlic, brown sugar, black pepper, cayenne, kosher salt and flour."
+    },
+    {
+      "t": 88,
+      "text": "Set the pot over medium-high heat and keep breaking up and stirring the meat as it heats, working it into very fine crumbs, almost a paste. Cook until the released liquid evaporates and the mixture dries out and browns, at least 15 minutes."
+    },
+    {
+      "t": 150,
+      "text": "Stir in the ketchup, Dijon, Worcestershire and broth (or water)."
+    },
+    {
+      "t": 185,
+      "text": "Bring to a simmer, lower to medium, and cook, stirring now and then, for about 45 minutes, until it is as thick as you like and the meat is very tender. Taste and adjust the salt."
+    },
+    {
+      "t": 246,
+      "text": "For a baked dip, move the mixture to an ovenproof pan or dish. Scatter on half the cheddar and poke it into the dip with a fork, then cover with the rest of the cheese."
+    },
+    {
+      "t": 286,
+      "text": "Broil (or bake in a very hot oven) for about 5 minutes, until the top is bubbling and browned. Serve hot, warm or at room temperature with sliced baguette. Or skip the cheese and keep the pot on low as a dip."
+    }
+  ]
+}

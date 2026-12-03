@@ -1,0 +1,165 @@
+{
+  "slug": "dutch-baby-chef-john",
+  "market": "US",
+  "title": "Dutch Baby (German Pancake)",
+  "summary": "A blender batter of eggs, milk, flour, vanilla and salt poured into a smoking-hot buttered cast-iron skillet and baked until dramatically puffed, then finished in the pan with melted butter, lemon juice and powdered sugar.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/kyxEFj7bgHI.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": 25,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Dutch Baby Recipe–How to Make Dutch Babies (German Pancakes)' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2014/10/dutch-babies-almost-as-easy-to-make-as.html ('Ingredients for 4 small or 2 large portions'; bake at 425°F for 20-25 minutes). Servings: 2. The post says 4 small or 2 large portions; in the video he says a 10-inch pan is said to make four portions but that this is 'only off by two', so we use 2. Times: cook 25 min, the upper end of the 20-25 minute bake (the pan is also preheated on the stove first); prep is not given and is left null. From the post: milk 2/3 cup, vanilla 1/4 tsp, salt 1/4 tsp, flour 1/2 cup firmly packed (the video gives no amounts for these), and 3 Tbsp clarified butter (the video says 2 or 3). Milk type is not given; whole milk is assumed. The flour is packed firmly, so USDA's cup weight probably understates it. Clarified butter uses the ghee (butter oil) record. Topping: the lemon juice (half a lemon) is stated in the video. The melted butter (2 Tbsp) and powdered sugar (2 Tbsp) have no amount in either source and are our estimates; they are counted because the butter-lemon-sugar finish is the dish's traditional topping and the batter itself is unsweetened (house rule 23). He uses a Meyer lemon; regular lemon juice is the record. Not counted: the extra butter, lemon and sugar he says you may add after plating (suggested, not shown being added), the optional pinch of spice some people add to the batter (he does not), and other toppings he suggests (fruit, syrups). He warms cold eggs in warm water for a couple of minutes and takes the chill off the milk in the microwave.",
+  "ingredients": [
+    {
+      "group": "Batter",
+      "ingredient": "egg",
+      "text": "3 large eggs, at room temperature",
+      "quantity": 3,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "cracking three room temperature large eggs",
+      "t": 28.88
+    },
+    {
+      "group": "Batter",
+      "ingredient": "milk-whole",
+      "text": "2/3 cup milk, at room temperature",
+      "quantity": "2/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "room temperature milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/dutch-babies-almost-as-easy-to-make-as.html",
+      "amount_note": "Video: 'some milk', warmed briefly. Post: '2/3 cup room temperature milk'. The type of milk is not given; whole milk is assumed.",
+      "t": 49.0
+    },
+    {
+      "group": "Batter",
+      "ingredient": "vanilla-extract",
+      "text": "1/4 tsp vanilla extract",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little bit of vanilla",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/dutch-babies-almost-as-easy-to-make-as.html",
+      "amount_note": "Video: 'a little bit of vanilla'. Post: '1/4 tsp vanilla extract'.",
+      "t": 54.28
+    },
+    {
+      "group": "Batter",
+      "ingredient": "salt",
+      "text": "1/4 tsp salt",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little pinch of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/dutch-babies-almost-as-easy-to-make-as.html",
+      "amount_note": "Video: 'a little pinch of salt'. Post: '1/4 tsp salt'.",
+      "t": 56.079
+    },
+    {
+      "group": "Batter",
+      "ingredient": "flour-all-purpose",
+      "text": "1/2 cup flour, firmly packed",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "we're going to need some flour",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/dutch-babies-almost-as-easy-to-make-as.html",
+      "amount_note": "Video: 'some flour'. Post: 'packed 1/2 cup flour (really pack the measuring cup firmly with flour)'. Counted at USDA's cup weight; a firmly packed half cup weighs more, so the flour is probably understated.",
+      "t": 64.28
+    },
+    {
+      "group": "Pan",
+      "ingredient": "ghee",
+      "text": "3 Tbsp clarified butter",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 or 3 tablespoons of clarified butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/dutch-babies-almost-as-easy-to-make-as.html",
+      "amount_note": "Video: 'about 2 or 3 tablespoons'; the post's '3 tbsp clarified butter' resolves the range. It stays in the pan and is eaten with the pancake.",
+      "t": 116.159
+    },
+    {
+      "group": "Topping",
+      "ingredient": "butter-unsalted",
+      "text": "Melted butter, a generous brushing",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "brush over some melted butter",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or the post ('garnish with melted butter'). It is part of his traditional finish and he calls it a generous application, so it is counted (house rule 23) at 2 Tbsp, our estimate.",
+      "t": 184.319
+    },
+    {
+      "group": "Topping",
+      "ingredient": "lemon-juice",
+      "text": "Juice of 1/2 lemon (Meyer if you can find it)",
+      "quantity": "1/2",
+      "unit": "lemon",
+      "qualifier": "yields",
+      "basis": "stated",
+      "evidence": "the juice of half a lemon",
+      "amount_note": "He uses a Meyer lemon; the regular lemon juice record stands in.",
+      "t": 195.04
+    },
+    {
+      "group": "Topping",
+      "ingredient": "powdered-sugar",
+      "text": "Powdered sugar, a very generous dusting",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "finish off with some powdered sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in either source; 'a very very generous dusting' is our estimate of 2 Tbsp. Counted because it is core to the dish: the batter has no sugar (house rule 23).",
+      "t": 209.439
+    }
+  ],
+  "steps": [
+    {
+      "t": 28,
+      "text": "If the eggs are cold, sit them in a bowl of warm water for a couple of minutes. Crack the room-temperature eggs into a blender and add the milk (warmed briefly to take the chill off), vanilla, salt and firmly packed flour."
+    },
+    {
+      "t": 77,
+      "text": "Blend on high until completely smooth, stopping halfway to scrape down any flour stuck to the sides if needed. Set the batter aside."
+    },
+    {
+      "t": 108,
+      "text": "Heat a 10-inch cast-iron skillet over very high heat until extremely hot. Add the clarified butter, then pour the batter into the center; it should bubble up at the edges."
+    },
+    {
+      "t": 145,
+      "text": "Carefully move the skillet to the center of a 425°F oven and bake 20-25 minutes, until well browned and very puffed. Serve it right away for the best height."
+    },
+    {
+      "t": 171,
+      "text": "Leaving it in the hot pan, brush the top generously with melted butter, squeeze over the lemon juice and dust heavily with powdered sugar. Cut into wedges."
+    }
+  ]
+}

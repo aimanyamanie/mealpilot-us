@@ -1,0 +1,160 @@
+{
+  "slug": "no-knead-ciabatta-chef-john",
+  "market": "US",
+  "title": "No-Knead Ciabatta",
+  "summary": "A four-ingredient, very wet no-knead dough with a little whole wheat, left to rise for 18 hours, shaped into a flat slipper-shaped loaf on a cornmeal-dusted pan and baked into a crisp, airy Italian bread.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/YX_6l2bmvQI.json"
+  },
+  "cuisine": "Italian",
+  "course": "side",
+  "meal_slots": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 35,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make No-Knead Ciabatta Bread - Amazing Italian Bread' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2009/01/no-knead-ciabatta-bread-you-can-believe.html (ingredients only: '4 cups bread flour (I used 3 1/2 cup white and 1/2 cup wheat)', 1/4 tsp yeast, 2 cups water, 1 1/2 tsp salt; all-purpose flour also works; no servings or times). The video states every dough amount, and they match the post. Flour: the video's '3 1/2 white' is entered as bread flour, as the post calls it; the '1/2 cup of wheat' is entered as whole wheat flour. He says all-white flour also works. Yeast type is not given; the instant/active dry yeast record is used (1/4 tsp, about 0.7 g). Servings: one loaf; not stated, so 12 slices is our estimate (about 1,020 g of dough, roughly 75 g of bread per slice after baking; house rule 15). Not counted: the light film of olive oil on the pan and the generous sprinkle of cornmeal under the loaf (no amounts; house rule 23), the flour for the plastic wrap and the top of the loaf (dusting flour, house rule 15), the water sprayed on the counter (not food), and the butter he spreads on a slice to eat (serving suggestion, no amount). Times: the bake is 35 minutes at 425°F (stated); 15 minutes of hands-on mixing and shaping is our estimate. Rising: 18 hours covered at a cool room temperature (about 63-65°F), then 2 hours after shaping, under a towel; these are in the notes, not in prep (house rule 13). He suggests starting at 3 pm to bake around 9-10 am the next day.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "3 1/2 cups bread flour (or all-purpose)",
+      "quantity": "3 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "amount_note": "Video: '3 and 1/2 white'. The post calls the white flour bread flour (all-purpose also works), so bread flour is used.",
+      "evidence": "four cups of flour which is going to be ... 3 and 1/2 white",
+      "t": 20.56
+    },
+    {
+      "group": "Dough",
+      "ingredient": "whole-wheat-flour",
+      "text": "1/2 cup whole wheat flour (or more white flour)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a half a cup of ... wheat",
+      "t": 22.8
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "1/4 tsp yeast",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a/4 teaspoon of ... yeast",
+      "t": 28.08
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "1 1/2 tsp salt",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 and 1/2 teaspoon of ... salt",
+      "t": 29.48
+    },
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "2 cups warm water",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two cups of warm water",
+      "t": 33.0
+    },
+    {
+      "group": "Pan and shaping",
+      "ingredient": "olive-oil",
+      "text": "Olive oil, to oil the pan very lightly",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "very lightly ... with olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 98.96
+    },
+    {
+      "group": "Pan and shaping",
+      "ingredient": "cornmeal",
+      "text": "Cornmeal, sprinkled generously on the pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sprinkle ... cornmeal generously",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 101.64
+    },
+    {
+      "group": "Pan and shaping",
+      "ingredient": "bread-flour",
+      "text": "Flour, for the plastic wrap and the top of the loaf",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sprinkle it with ... flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 120.56
+    },
+    {
+      "group": "To serve",
+      "ingredient": "butter-unsalted",
+      "text": "Butter, to spread on the warm bread",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "i like to put butter on it",
+      "in_nutrition": false,
+      "excluded_reason": "serving suggestion, amount not stated",
+      "t": 228.879
+    }
+  ],
+  "steps": [
+    {
+      "t": 18,
+      "text": "In a large bowl, stir together the bread flour, whole wheat flour, yeast, salt and warm water until it forms a very sticky, shaggy dough; it will look too wet, then too dry, then come together."
+    },
+    {
+      "t": 56,
+      "text": "Cover with foil and leave at a cool room temperature (about 63-65°F) for 18 hours, until very bubbly and soft."
+    },
+    {
+      "t": 90,
+      "text": "Punch the dough down with a spatula and fold it over itself a few times. Very lightly oil a heavy half-sheet pan and sprinkle it generously with cornmeal."
+    },
+    {
+      "t": 109,
+      "text": "Spray the counter with water, lay plastic wrap on it (the water holds it in place) and dust with flour. Scrape the dough onto it, flour the top, and stretch and pat it into a long, flat ciabatta shape."
+    },
+    {
+      "t": 156,
+      "text": "Use the plastic to flip the loaf onto the prepared pan; tidy the shape if needed. Dust with a little flour, cover with a dry towel and let rise for 2 hours; it will spread more than rise."
+    },
+    {
+      "t": 191,
+      "text": "Bake at 425°F for 35 minutes, until well risen, crisp and browned. Cool a little before slicing; it is good warm with butter."
+    }
+  ]
+}

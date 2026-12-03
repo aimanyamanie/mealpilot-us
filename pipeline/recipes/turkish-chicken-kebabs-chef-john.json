@@ -1,0 +1,295 @@
+{
+  "slug": "turkish-chicken-kebabs-chef-john",
+  "market": "US",
+  "title": "Turkish-Style Yogurt Chicken Kebabs",
+  "summary": "Boneless chicken thighs marinated in Greek yogurt with lemon, garlic, Aleppo pepper, cumin and a hint of cinnamon, packed flat onto double skewers and grilled over charcoal into thick, juicy logs.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/LhZ-5y8eTZk.json"
+  },
+  "cuisine": "Turkish",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Turkish Chicken Kebabs - Easy Grilled Chicken Kebab Recipe' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2015/07/turkish-chicken-kebabs-expect-more.html ('Ingredients for 4 large portions'; no times). Servings: 4, stated on the post. The captions are auto-generated. The video names every marinade ingredient but gives no amounts, so all amounts come from the post. He says the dish is only loosely Turkish (based on a lamb marinade of his). Marinade: thick yogurt marinade that stays on the meat, counted in full (house rule 3), including the 1 Tbsp kosher salt. Lemon juice: the post says '2 or 3 tablespoons'; midpoint 2 1/2 Tbsp. Aleppo pepper uses the existing aleppo-pepper ingredient (paprika proxy); he says any hot chili flake works. Chicken: 2 1/2 lb boneless, skinless thighs (post), halved, untrimmed. Marinating time 2-8 hours in the fridge (he prefers the morning of the day; overnight is possible but he is wary of long yogurt marinades). Times are left null: the grilling is 3-4 minutes per side before the first turn, then until done by thermometer, with no total given. Serving: he lays the kebabs on lavash to catch the juices and garnishes the platter with cherry tomatoes, cucumber, parsley, onion and lemon; none has an amount, so none is counted (house rules 8 and 23). He also shows a 'Turkish taco' (warm lavash swiped with hummus, chopped chicken, the same vegetables, a spoon of tzatziki-style yogurt sauce and a pinch of chili flakes) as a serving idea; it has no amounts and is not counted. Lavash is a new ingredient slug (proxy proposed in the new-ingredient file). Four long metal skewers (two per kebab) are equipment.",
+  "ingredients": [
+    {
+      "group": "Marinade",
+      "ingredient": "yogurt-greek",
+      "text": "1 cup plain whole-milk Greek yogurt",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/turkish-chicken-kebabs-expect-more.html",
+      "amount_note": "Post: '1 cup plain whole milk Greek yogurt'. The video names Greek yogurt (standing in for Turkish yogurt) with no amount.",
+      "evidence": "every supermarket is greek ... yogurt",
+      "t": 39.2
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "olive-oil",
+      "text": "2 Tbsp olive oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/turkish-chicken-kebabs-expect-more.html",
+      "amount_note": "Post: '2 tablespoons olive oil'.",
+      "evidence": "add some olive oil",
+      "t": 43.28
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "lemon-juice",
+      "text": "2-3 Tbsp freshly squeezed lemon juice",
+      "quantity": "2 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/turkish-chicken-kebabs-expect-more.html",
+      "amount_note": "Post: '2 or 3 tablespoons freshly squeezed lemon juice'; midpoint 2 1/2 Tbsp used.",
+      "evidence": "freshly squeezed lemon juice",
+      "t": 45.12
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "ketchup",
+      "text": "2 Tbsp ketchup",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/turkish-chicken-kebabs-expect-more.html",
+      "amount_note": "Post: '2 tbsp ketchup'. In the video he uses ketchup in place of the tomato paste of the original marinade.",
+      "evidence": "reserve the right to use ... ketchup",
+      "t": 60.92
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "garlic",
+      "text": "6 cloves garlic, finely minced",
+      "quantity": 6,
+      "unit": "clove",
+      "preparation": "finely minced",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/turkish-chicken-kebabs-expect-more.html",
+      "amount_note": "Post: '6 finely minced garlic cloves'. The video says 'a large amount of minced garlic'.",
+      "evidence": "a large amount ... of minced garlic",
+      "t": 65.92
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "kosher-salt",
+      "text": "1 Tbsp kosher salt",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/turkish-chicken-kebabs-expect-more.html",
+      "amount_note": "Post: '1 tbsp kosher salt'. The video says 'a generous amount of kosher salt'. Counted in full: the yogurt marinade stays on the meat (house rule 3).",
+      "evidence": "generous amount of kosher ... salt",
+      "t": 68.36
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "black-pepper",
+      "text": "1 tsp freshly ground black pepper",
+      "quantity": 1,
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/turkish-chicken-kebabs-expect-more.html",
+      "amount_note": "Post: '1 teaspoon freshly ground black pepper'.",
+      "evidence": "freshly ... ground black pepper",
+      "t": 71.04
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "aleppo-pepper",
+      "text": "1 Tbsp Aleppo red pepper flakes (or any hot chili flakes)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/turkish-chicken-kebabs-expect-more.html",
+      "amount_note": "Post: '1 tbsp Aleppo red pepper flakes'. The video says he uses Aleppo chili flakes and that any hot chili flake will work.",
+      "evidence": "i'm using aleppo ... chili flakes",
+      "t": 75.8
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "paprika",
+      "text": "1 tsp paprika",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/turkish-chicken-kebabs-expect-more.html",
+      "amount_note": "Post: '1 teaspoon paprika'. The video says 'a little bit of paprika'.",
+      "evidence": "a little bit of paprika",
+      "t": 84.28
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "cumin",
+      "text": "1 1/2 tsp ground cumin",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "qualifier": "whole",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/turkish-chicken-kebabs-expect-more.html",
+      "amount_note": "Post: '1 1/2 teaspoon cumin'; the video says ground cumin.",
+      "evidence": "some ground cumin",
+      "t": 85.56
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "cinnamon",
+      "text": "1/8 tsp ground cinnamon",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/turkish-chicken-kebabs-expect-more.html",
+      "amount_note": "Post: '1/8 teaspoon cinnamon'.",
+      "evidence": "favorite secret ingredient, cinnamon",
+      "t": 90.44
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "2 1/2 lb boneless, skinless chicken thighs, halved",
+      "quantity": "2 1/2",
+      "unit": "lb",
+      "preparation": "cut in half; not trimmed",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/turkish-chicken-kebabs-expect-more.html",
+      "amount_note": "Post: '2 1/2 pounds boneless skinless chicken thighs'. The video uses boneless, skinless thighs with no weight.",
+      "evidence": "boneless, skinless chicken thighs",
+      "t": 116.72
+    },
+    {
+      "group": "To serve",
+      "ingredient": "lavash",
+      "text": "Lavash, under the kebabs to catch the juices",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "right onto ... some lavash",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 329.36
+    },
+    {
+      "group": "To serve",
+      "ingredient": "tomato",
+      "text": "Cherry tomatoes, for the platter",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "includes cherry ... tomatoes",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 345.12
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cucumber",
+      "text": "Cucumber, for the platter",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "tomatoes, cucumbers",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 346.36
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parsley",
+      "text": "Parsley, for the platter",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "cucumbers, some parsley",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 346.36
+    },
+    {
+      "group": "To serve",
+      "ingredient": "onion",
+      "text": "Onion, for the platter",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "parsley and ... onions",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 346.36
+    },
+    {
+      "group": "To serve",
+      "ingredient": "lemon-juice",
+      "text": "Fresh lemon, for the platter",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some fresh lemon",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 349.04
+    }
+  ],
+  "steps": [
+    {
+      "t": 33,
+      "text": "Whisk the marinade: Greek yogurt, olive oil, lemon juice, ketchup, garlic, kosher salt, black pepper, Aleppo pepper, paprika, cumin and cinnamon."
+    },
+    {
+      "t": 129,
+      "text": "Cut the boneless thighs in half. Add them to the marinade a few pieces at a time, making sure every fold of each piece is coated."
+    },
+    {
+      "t": 159,
+      "text": "Cover and refrigerate for 2 to 8 hours."
+    },
+    {
+      "t": 183,
+      "text": "Thread the thighs onto two parallel metal skewers per kebab, laying the pieces flat and pressed side by side to form one thick log. Pull off any odd bits as you go, and clean up anything the raw chicken touched."
+    },
+    {
+      "t": 253,
+      "text": "Grill over a hot charcoal fire. Leave the kebabs alone for at least 3-4 minutes until a crust forms and they release, then turn and do the same on the second side."
+    },
+    {
+      "t": 289,
+      "text": "Keep turning as needed until cooked through; check with a thermometer."
+    },
+    {
+      "t": 325,
+      "text": "Set the kebabs on lavash on a platter so the bread soaks up the juices, and surround with cherry tomatoes, cucumber, parsley, onion and lemon. Slide off the skewers to serve, or chop the chicken and wrap it in warm lavash with hummus, the vegetables, a spoon of yogurt sauce and a pinch of chili flakes."
+    }
+  ]
+}

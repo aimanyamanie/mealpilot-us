@@ -1,0 +1,247 @@
+{
+  "slug": "scotch-eggs-chef-john",
+  "market": "US",
+  "title": "Soft-Yolk Scotch Eggs",
+  "summary": "Steamed soft-cooked eggs wrapped in sweet Italian sausage seasoned with cayenne, nutmeg, dry mustard and chives, breaded in flour, egg and panko, and deep-fried so the yolk stays molten.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/hkPPn5ycsnc.json"
+  },
+  "cuisine": "British",
+  "course": "snack",
+  "meal_slots": [
+    "snack",
+    "lunch"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 20,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Scotch Eggs -  Crispy Sausage-Wrapped Soft Cooked Egg - How to Make Scotch Eggs' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Auto-generated captions, quoted as they appear. Written recipe: https://foodwishes.blogspot.com/2015/03/scotch-eggs-this-is-easter-egg-you-want.html ('Ingredients for 6 Scotch Eggs'; 3.5 oz sausage per egg, 'I did 6, and used exactly 21 ounces of sausage'; fry at 350°F for 5-6 minutes; no prep time). Batch: in the video he wraps only four eggs but says the sausage mixture is 'enough for six' and that the blog has the exact amounts, so this file follows the post's 6-egg batch; servings 6 = one Scotch egg each (stated by the post's yield; a snack or first course portion). Sausage seasoning from the post: pinch of nutmeg, pinch of cayenne (both counted as 1 pinch, estimated; the video says 'a nice healthy shake' of cayenne and 'a nice big pinch' of nutmeg) and 1/4 tsp mustard powder (the video says 'a pinch'; the post's amount is used). Chives: added in the video, not in the post, no amount; 2 Tbsp chopped is our estimate. Breading: the post says 'white flour, 2 beaten eggs, and enough panko breadcrumbs to bread 6 eggs (I don't measure such things)'. Our estimates for what is set out: 1/2 cup flour and 1 1/2 cups panko; counted at 25% as dry dredge (2 Tbsp flour, 6 Tbsp panko); the 2 beaten eggs are stated by the post and counted at 50% as egg wash (house rule 3). Frying: oil type not named (neutral oil assumed); the pot of oil is excluded and absorbed oil is counted at 10% of the raw fried weight (house rule 2; arithmetic on that line). Salt on the cut-open egg: 1/4 tsp for all six is our estimate (house rule 4); black pepper not counted. Times are our estimate: steaming 6 minutes plus cooling, wrapping and breading by hand, then frying 5-6 minutes per batch (add a minute if chilled); let them rest at least 5 minutes before cutting. They can be breaded a day ahead and refrigerated. Not counted: the arugula he serves them on (no amount) and the mustard aioli (half mayonnaise, half Dijon, with a shake of cayenne; no amounts, served on the side for dipping).",
+  "ingredients": [
+    {
+      "group": "Eggs",
+      "ingredient": "egg",
+      "text": "6 large eggs, straight from the fridge, steamed 6 minutes and peeled",
+      "quantity": 6,
+      "unit": "large",
+      "preparation": "steamed 6 minutes, cooled, peeled, patted dry",
+      "basis": "stated",
+      "evidence": "i'm just doing four eggs here this is actually enough stuffing for six",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/03/scotch-eggs-this-is-easter-egg-you-want.html",
+      "amount_note": "Post: '6 large eggs, right out of the fridge'. The video wraps four, but says the mixture is enough for six.",
+      "t": 190.76
+    },
+    {
+      "group": "Sausage mixture",
+      "ingredient": "italian-sausage",
+      "text": "21 oz sweet Italian sausage, removed from the casings (3.5 oz per egg)",
+      "quantity": 21,
+      "unit": "oz",
+      "preparation": "casings removed",
+      "basis": "stated",
+      "evidence": "some sweet italian sausage that i'm going to remove from the casing",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/03/scotch-eggs-this-is-easter-egg-you-want.html",
+      "amount_note": "Post: '3.5 ounces of Italian sausage meat per egg (about 1/2 cup)... I did 6, and used exactly 21 ounces of sausage'.",
+      "t": 128.959
+    },
+    {
+      "group": "Sausage mixture",
+      "ingredient": "cayenne",
+      "text": "A pinch of cayenne (a healthy shake)",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "nice healthy shake of cayenne",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/03/scotch-eggs-this-is-easter-egg-you-want.html",
+      "amount_note": "Post: 'pinch cayenne'; counted as 1 pinch (a pinch is an estimate).",
+      "t": 148.28
+    },
+    {
+      "group": "Sausage mixture",
+      "ingredient": "nutmeg",
+      "text": "A big pinch of freshly grated nutmeg",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "nice big pinch of freshly grated nutmeg",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/03/scotch-eggs-this-is-easter-egg-you-want.html",
+      "amount_note": "Post: 'pinch nutmeg'; counted as 1 pinch (a pinch is an estimate).",
+      "t": 153.48
+    },
+    {
+      "group": "Sausage mixture",
+      "ingredient": "mustard-powder",
+      "text": "1/4 tsp dry mustard powder",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a pinch of dry mustard",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/03/scotch-eggs-this-is-easter-egg-you-want.html",
+      "amount_note": "Video: 'a pinch of dry mustard'. Post: '1/4 tsp mustard powder', which we use.",
+      "t": 162.36
+    },
+    {
+      "group": "Sausage mixture",
+      "ingredient": "chives",
+      "text": "Chopped chives (about 2 Tbsp)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "preparation": "chopped",
+      "basis": "estimated",
+      "evidence": "i have some chives to use up",
+      "amount_source": "our_estimate",
+      "amount_note": "Added in the video with no amount; not in the post. 2 Tbsp is our estimate.",
+      "t": 177.4
+    },
+    {
+      "group": "Breading",
+      "ingredient": "flour-all-purpose",
+      "text": "White flour, for dredging (about 1/2 cup set out)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "coat whatever we're breading in flour",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'white flour... enough to bread 6 eggs (I don't measure such things)'. About 1/2 cup set out is our estimate; 25% counted as dredge that sticks (house rule 3) = 2 Tbsp.",
+      "t": 285.759
+    },
+    {
+      "group": "Breading",
+      "ingredient": "egg",
+      "text": "2 large eggs, beaten, for the egg wash",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "gets dipped into beaten egg",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: '2 beaten eggs'. Egg wash counted at 50% (house rule 3) = 1 large egg. Size 'large' assumed.",
+      "t": 296.08
+    },
+    {
+      "group": "Breading",
+      "ingredient": "panko",
+      "text": "Panko breadcrumbs, to coat (about 1 1/2 cups set out)",
+      "quantity": 6,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a bowl of panko breadcrumbs",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'enough panko breadcrumbs to bread 6 eggs (I don't measure such things)'. About 1 1/2 cups set out is our estimate; 25% counted as dredge that sticks (house rule 3) = 6 Tbsp.",
+      "t": 301.639
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Neutral oil for deep-frying, heated to 350°F",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "350° oil and deep fry it for 5 to 6",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 342.16
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "350° oil and deep fry it for 5 to 6",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule). Eggs 300 g (6 large at 50 g) + sausage 595.3 g (21 oz) + chives about 6 g + spices about 1 g + counted coating (flour 15.6 g at 125 g per cup, egg wash 50 g, panko 31.5 g at 84 g per cup) = 999.4 g. x 10% = 99.9 g, rounded to 100 g.",
+      "t": 342.16
+    },
+    {
+      "group": "To serve",
+      "ingredient": "salt",
+      "text": "A little salt on the cut egg",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "give that a little bit of salt and freshly ground black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little bit of salt'). 1/4 tsp for all six is our estimate (house rule 4).",
+      "t": 424.639
+    },
+    {
+      "group": "To serve",
+      "ingredient": "black-pepper",
+      "text": "Freshly ground black pepper on the cut egg",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "salt and freshly ground black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 425.72
+    },
+    {
+      "group": "To serve",
+      "ingredient": "dijon-mustard",
+      "text": "Mustard aioli for dipping (half mayonnaise, half Dijon, a shake of cayenne)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "half mayo half dijon with a shake of cayenne",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 388.56
+    }
+  ],
+  "steps": [
+    {
+      "t": 28,
+      "text": "Bring about 1/2 inch of water to a boil in a saucepan with a tight lid. Gently lower in the cold eggs so they don't crack, cover, turn the heat to medium-high and steam exactly 6 minutes for a soft yolk."
+    },
+    {
+      "t": 72,
+      "text": "Move the pan to the sink and run cold water over the eggs, then leave them in cold water until cool. Peel and dry them well on a towel."
+    },
+    {
+      "t": 126,
+      "text": "Squeeze the sausage out of its casings into a bowl. Add the cayenne, nutmeg, dry mustard and chopped chives and mix well with a wooden spoon."
+    },
+    {
+      "t": 203,
+      "text": "Put a portion of the sausage on plastic wrap, fold the wrap over and press it into an oval 1/8 to 1/4 inch thick. Set an egg in the middle."
+    },
+    {
+      "t": 226,
+      "text": "Gather the sausage around the egg in your palm, peel away the plastic, and with fingertips dipped in cold water push and smooth the meat until the egg is sealed in an even layer."
+    },
+    {
+      "t": 277,
+      "text": "Bread each one: roll in flour and shake off the excess (reshape into an egg if needed), dip in beaten egg, then coat in panko. Use one dry hand and one wet hand. They can be refrigerated at this point, even overnight."
+    },
+    {
+      "t": 339,
+      "text": "Lower the Scotch eggs carefully into 350°F oil and fry 5 to 6 minutes (about 5 1/2), a minute longer if they were chilled."
+    },
+    {
+      "t": 359,
+      "text": "Drain on a rack and rest at least 5 minutes. Meanwhile, if you like, stir together equal parts mayonnaise and Dijon with a shake of cayenne for dipping."
+    },
+    {
+      "t": 400,
+      "text": "Cut in half, season the yolk with a little salt and pepper, and serve, for example on arugula."
+    }
+  ]
+}

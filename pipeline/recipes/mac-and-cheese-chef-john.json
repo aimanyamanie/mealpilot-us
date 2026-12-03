@@ -1,0 +1,261 @@
+{
+  "slug": "mac-and-cheese-chef-john",
+  "market": "US",
+  "title": "Thomas Jefferson-Style Baked Mac and Cheese",
+  "summary": "Classic baked macaroni in a roux-based cheese sauce seasoned with thyme, cayenne, nutmeg and Dijon, topped with reserved cheese and a thin buttered panko crust browned in a hot oven.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/coYqrXsDPdU.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 45,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Macaroni and Cheese Recipe | Thomas Jefferson's Mac and Cheese | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Auto-generated captions, quoted as they appear. Written recipe: https://foodwishes.blogspot.com/2009/02/life-liberty-and-pursuit-of-cheesy.html (no times). Versions: he explains that the same sauce takes 8 oz of macaroni (about 4 rich portions, per the post), 12 oz, or the whole 1 lb box; he cooks the 1 lb version, which the post says yields about 8 portions, so this file is that version (servings 8, stated). We did not write separate files for 8 oz and 12 oz: only the pasta amount changes (8 oz = 4 servings per the post). Cheese: the video uses 3 cups of a cheddar, Gouda and Gruyère mix (he recommends all sharp cheddar; post says '3-4 cups grated sharp Cheddar, or whatever'); the transcript's 3 cups wins, split equally 1 cup each (our split), with 3/4 cup of it kept back for the top. Milk: 1 cup + 2 more cups stated in the video (whole milk assumed; the post just says milk). Salt (1 tsp) and Dijon (1 tsp) are stated in the video. From the post: butter and flour for the roux (1/4 cup each), dried thyme 1/4 tsp, cayenne 1/4 tsp, white pepper 1/8 tsp, Worcestershire 1/4 tsp ('a couple drips' in the video). Nutmeg: post 'pinch of nutmeg', counted as 1 pinch (estimated). Unsalted butter assumed. No pasta-water salt is mentioned. Times are our estimate: roux 4-5 min, sauce simmer about 8 min, pasta boiled meanwhile, about 20 min at 400°F; let it cool a little before serving.",
+  "ingredients": [
+    {
+      "group": "Cheese sauce",
+      "ingredient": "butter-unsalted",
+      "text": "1/4 cup butter",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "melt some butter in a saucepan",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/02/life-liberty-and-pursuit-of-cheesy.html",
+      "amount_note": "Post: '1/4 cup butter'.",
+      "t": 23.119
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "flour-all-purpose",
+      "text": "1/4 cup all-purpose flour",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "you're going to add your flour",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/02/life-liberty-and-pursuit-of-cheesy.html",
+      "amount_note": "Post: '1/4 cup flour'.",
+      "t": 32.16
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "thyme-dried",
+      "text": "1/4 tsp dried thyme",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "qualifier": "leaves",
+      "basis": "stated",
+      "evidence": "add some thyme",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/02/life-liberty-and-pursuit-of-cheesy.html",
+      "amount_note": "Post: '1/4 tsp dried thyme'.",
+      "t": 43.84
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "cayenne",
+      "text": "1/4 tsp cayenne",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some cayenne some white",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/02/life-liberty-and-pursuit-of-cheesy.html",
+      "amount_note": "Post: '1/4 tsp cayenne'.",
+      "t": 43.84
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "white-pepper",
+      "text": "1/8 tsp white pepper",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some white pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/02/life-liberty-and-pursuit-of-cheesy.html",
+      "amount_note": "Post: '1/8 tsp white pepper'.",
+      "t": 43.84
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "milk-whole",
+      "text": "3 cups cold milk (1 cup, then 2 more)",
+      "quantity": 3,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "pour in a cup of milk ... add two more cups of milk",
+      "amount_note": "1 cup + 2 cups stated in the video; post '3 cups milk'. Whole milk assumed (not specified).",
+      "t": 64.72
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "nutmeg",
+      "text": "A pinch of freshly grated nutmeg",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "grade in some fresh nutmeg",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/02/life-liberty-and-pursuit-of-cheesy.html",
+      "amount_note": "Post: 'pinch of nutmeg'; counted as 1 pinch (a pinch is an estimate).",
+      "t": 80.2
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "worcestershire-sauce",
+      "text": "1/4 tsp Worcestershire sauce (a couple of drips)",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "couple drips which is different than drops of wisher sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/02/life-liberty-and-pursuit-of-cheesy.html",
+      "amount_note": "Video: 'a couple drips'. Post: '1/4 tsp Worcestershire sauce'.",
+      "t": 91.479
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "put in a teaspoon",
+      "t": 99.2
+    },
+    {
+      "group": "Cheese",
+      "ingredient": "cheddar",
+      "text": "1 cup grated sharp cheddar (part of 3 cups mixed cheese)",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "shredded",
+      "basis": "estimated",
+      "evidence": "three cups of mixed cheeses ... cheddar goua and grier mixture",
+      "amount_source": "our_estimate",
+      "amount_note": "3 cups of mixed cheddar, Gouda and Gruyère stated in the video; equal thirds are our split. About 3/4 cup of the total mix is kept for the top.",
+      "t": 110.6
+    },
+    {
+      "group": "Cheese",
+      "ingredient": "gouda",
+      "text": "1 cup grated Gouda (part of 3 cups mixed cheese)",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "shredded",
+      "basis": "estimated",
+      "evidence": "three cups of mixed cheeses ... cheddar goua and grier mixture",
+      "amount_source": "our_estimate",
+      "amount_note": "3 cups of mixed cheddar, Gouda and Gruyère stated in the video; equal thirds are our split.",
+      "t": 110.6
+    },
+    {
+      "group": "Cheese",
+      "ingredient": "gruyere",
+      "text": "1 cup grated Gruyère (part of 3 cups mixed cheese)",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "shredded",
+      "basis": "estimated",
+      "evidence": "three cups of mixed cheeses ... cheddar goua and grier mixture",
+      "amount_source": "our_estimate",
+      "amount_note": "3 cups of mixed cheddar, Gouda and Gruyère stated in the video; equal thirds are our split.",
+      "t": 110.6
+    },
+    {
+      "group": "Cheese sauce",
+      "ingredient": "dijon-mustard",
+      "text": "1 tsp Dijon mustard",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "add a teaspoon of dijon mustard",
+      "t": 149.4
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "1 lb dry elbow macaroni, boiled and well drained",
+      "quantity": 1,
+      "unit": "lb",
+      "preparation": "boiled and drained",
+      "basis": "stated",
+      "evidence": "i'm going to use a whole box which is one pound",
+      "amount_note": "He uses the whole 1 lb box; 8 oz (richer, about 4 portions per the post) or 12 oz are his alternatives.",
+      "t": 159.64
+    },
+    {
+      "group": "Topping",
+      "ingredient": "panko",
+      "text": "1/2 cup panko breadcrumbs",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a half a cup of breadcrumbs and you want the japanese panco breadcrumbs",
+      "t": 201.599
+    },
+    {
+      "group": "Topping",
+      "ingredient": "butter-unsalted",
+      "text": "1 Tbsp butter, mixed into the panko",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "just a tablespoon of butter",
+      "t": 213.4
+    }
+  ],
+  "steps": [
+    {
+      "t": 21,
+      "text": "Melt the butter in a saucepan over medium heat. When it foams, whisk in the flour and cook the pale roux 3 to 4 minutes."
+    },
+    {
+      "t": 43,
+      "text": "Stir the thyme, cayenne and white pepper into the roux and cook about 1 minute more."
+    },
+    {
+      "t": 64,
+      "text": "Whisk in 1 cup of cold milk quickly, then the other 2 cups. Bring to a simmer over medium heat."
+    },
+    {
+      "t": 80,
+      "text": "Season with nutmeg, the Worcestershire and the salt, then simmer on medium-low about 8 minutes until thickened. Meanwhile grate the cheese and boil the macaroni."
+    },
+    {
+      "t": 121,
+      "text": "Turn off the heat and stir in the cheese in a couple of additions, holding back about 3/4 cup for the top. Stir in the Dijon."
+    },
+    {
+      "t": 153,
+      "text": "Drain the pasta well and put it in a casserole dish (no need to butter it). Pour over the cheese sauce and spread it evenly, then scatter the reserved cheese on top."
+    },
+    {
+      "t": 198,
+      "text": "Mix the panko with the butter and sprinkle it over the cheese."
+    },
+    {
+      "t": 224,
+      "text": "Bake at 400°F about 20 minutes, until the top is browned and crisp. Let it cool a little before serving."
+    }
+  ]
+}

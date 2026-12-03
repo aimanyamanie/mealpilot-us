@@ -1,0 +1,200 @@
+{
+  "slug": "potatoes-romanoff-chef-john",
+  "market": "US",
+  "title": "Potatoes Romanoff (Steakhouse Potato Gratin)",
+  "summary": "Baked russet potatoes chilled overnight, grated with their skins, and gently tossed with raw shallot, kosher salt, white pepper, cayenne, sharp white cheddar and plenty of sour cream, then piled into a dish and baked until browned. A light, baked-potato-textured steakhouse side.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/3FpcOohn4bI.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 105,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Potatoes Romanoff: Steakhouse Potato Gratin | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2019/10/potatoes-romanoff-this-didnt-stay-in.html ('Ingredients for 8 portions'; bake at 425 F for 30-35 minutes). Servings: 8, from the post. Times: cook 105 min = baking the foil-wrapped potatoes at 400 F for about 1 1/4 hours (video) + 30 min at 425 F (video; post 30-35); prep 15 min (grating, mincing, mixing) is our estimate, so times_basis is estimated. The potatoes must chill completely, ideally overnight, between the two bakes (not in the times). Potatoes: the video says three large russets (he baked a fourth for another use, not counted); the post gives 3 very large russets, about 2 1/2 pounds, and that weight is used. Skins stay on and are grated in; the last large piece of skin from each potato is discarded (small, not subtracted). Shallot: the post gives a range, 1/4 to 1/3 cup minced; we count the midpoint (about 4 2/3 Tbsp). He says he used a really large amount, more than most people would want, and points to the post for amounts; the post adds that shallots can be sauteed in a little butter for a milder flavor, or replaced with green onions, leeks or minced yellow onion (alternatives, not counted). Salt: the video gives about 1 tsp kosher salt per large potato, so 3 tsp for 3 potatoes, matching the post (3 tsp kosher salt). Cayenne: the post says a pinch; estimated pinch (house rule 17); he adds it although it is not in the original recipe. Cheese: 2 1/2 cups grated sharp white cheddar (post); he says to grate it yourself. Sour cream: full-fat, 1 3/4 cups (post). Not counted: the butter for greasing the dish (no amount), the cayenne dusted on top (garnish, no amount), extra cheese on top (optional, he doesn't add it), and bacon or chopped herbs (mentioned as optional extras only). He suggests serving it with seared strip steak; not part of this recipe.",
+  "ingredients": [
+    {
+      "group": "Potatoes",
+      "ingredient": "potato-russet",
+      "text": "3 very large russet potatoes (about 2 1/2 lb), scrubbed, baked, chilled and grated with skins",
+      "quantity": "2 1/2",
+      "unit": "lb",
+      "preparation": "baked, chilled, grated with skin",
+      "basis": "stated",
+      "evidence": "you only need three large potatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2019/10/potatoes-romanoff-this-didnt-stay-in.html",
+      "amount_note": "Video: three large russets. Post: '3 very large russet potatoes (about 2 1/2 pounds)'; the weight is used (raw, as bought).",
+      "t": 48.379
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "shallot",
+      "text": "1/4 to 1/3 cup minced raw shallot (about 4 2/3 Tbsp counted)",
+      "quantity": "4 2/3",
+      "unit": "tbsp",
+      "preparation": "minced",
+      "basis": "estimated",
+      "evidence": "toss our freshly minced shallots in",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2019/10/potatoes-romanoff-this-didnt-stay-in.html",
+      "amount_note": "Post: '1/4 to 1/3 cup minced shallots, raw'. Midpoint counted: (4 + 5 1/3 Tbsp) / 2 = 4 2/3 Tbsp (our pick in the range).",
+      "t": 188.76
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "kosher-salt",
+      "text": "3 tsp kosher salt (about 1 tsp per large potato)",
+      "quantity": 3,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a teaspoon of kosher salt per large baked potato",
+      "amount_note": "Video: about 1 tsp kosher salt per large potato, x 3 potatoes = 3 tsp. Post: '3 teaspoons kosher salt (or 1 1/2 to 2 teaspoons fine salt)', the same.",
+      "t": 197.37
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "white-pepper",
+      "text": "1/2 tsp freshly ground white pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "freshly ground white pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2019/10/potatoes-romanoff-this-didnt-stay-in.html",
+      "amount_note": "Post: '1/2 teaspoon freshly ground white pepper, or freshly ground black pepper'.",
+      "t": 208.319
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "cayenne",
+      "text": "A pinch of cayenne",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a little touch of cayenne",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2019/10/potatoes-romanoff-this-didnt-stay-in.html",
+      "amount_note": "Post: 'pinch of cayenne'; a pinch is a nominal amount, so estimated (house rule 17).",
+      "t": 216.81
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "cheddar",
+      "text": "2 1/2 cups grated sharp white cheddar",
+      "quantity": "2 1/2",
+      "unit": "cup",
+      "qualifier": "shredded",
+      "preparation": "freshly grated",
+      "basis": "stated",
+      "evidence": "a nice sharp white cheddar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2019/10/potatoes-romanoff-this-didnt-stay-in.html",
+      "amount_note": "Post: '2 1/2 cups grated sharp white cheddar cheese'.",
+      "t": 246.63
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "sour-cream",
+      "text": "1 3/4 cups full-fat sour cream",
+      "quantity": "1 3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "lots and lots of sour cream",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2019/10/potatoes-romanoff-this-didnt-stay-in.html",
+      "amount_note": "Post: '1 3/4 cups sour cream'. Video: full-fat, not low-fat.",
+      "t": 285.18
+    },
+    {
+      "group": "Baking",
+      "ingredient": "butter-unsalted",
+      "text": "Butter, for the baking dish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some kind of buttered baking dish",
+      "in_nutrition": false,
+      "excluded_reason": "for greasing the dish, amount not stated",
+      "t": 317.46
+    },
+    {
+      "group": "Baking",
+      "ingredient": "cayenne",
+      "text": "Cayenne, dusted over the top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little dusting of cayenne over the top",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 342.51
+    },
+    {
+      "group": "Baking",
+      "ingredient": "cheddar",
+      "text": "Extra cheddar on top (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "toss a little extra cheese on the top",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 345.99
+    }
+  ],
+  "steps": [
+    {
+      "t": 36,
+      "text": "Scrub the russet potatoes well, since the skins stay in. Wrap each in foil and poke a few holes through the foil and skin."
+    },
+    {
+      "t": 73,
+      "text": "Bake in the center of a 400 F oven for about 1 1/4 hours, until a knife slides in easily."
+    },
+    {
+      "t": 94,
+      "text": "Unwrap, cool to room temperature, then wrap and refrigerate until completely cold, ideally overnight."
+    },
+    {
+      "t": 114,
+      "text": "Grate the cold potatoes, skins and all, on the coarse side of a box grater; discard the last big piece of skin."
+    },
+    {
+      "t": 156,
+      "text": "Mince the shallot very finely, since it goes in raw."
+    },
+    {
+      "t": 180,
+      "text": "With two forks, gently toss the potatoes with the shallot, kosher salt, white pepper and cayenne, lifting from underneath and never mashing."
+    },
+    {
+      "t": 243,
+      "text": "Toss in the grated cheddar the same gentle way, then the sour cream, until just combined."
+    },
+    {
+      "t": 312,
+      "text": "Pile loosely and high into a buttered baking dish without pressing down, and dust the top with cayenne."
+    },
+    {
+      "t": 352,
+      "text": "Bake in the center of a 425 F oven for about 30 minutes, until piping hot throughout and browned on top."
+    }
+  ]
+}

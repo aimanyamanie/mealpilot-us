@@ -1,0 +1,214 @@
+{
+  "slug": "pumpkin-pie-chef-john",
+  "market": "US",
+  "title": "Crack-Proof Pumpkin Pie",
+  "summary": "A rich, custardy pumpkin pie made with canned pumpkin, sweetened condensed milk and extra egg yolks in place of a white, spiced with nutmeg, cinnamon, ginger and a pinch of five-spice, and baked just until set so it doesn't crack.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/JZ5VJNJNfSQ.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": 50,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make the Best Pumpkin Pie Ever | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2012/11/best-pumpkin-pie-ever-come-for-pie-stay.html ('Ingredients for one pumpkin pie'; no servings or times). Servings: 8 slices of a 9-inch pie, our estimate (neither source gives servings). Times: 50 minutes baking (stated in the video: 15 minutes at 425°F, then 30-35 minutes at 350°F; his was done after 30); prep is not given and left null. Not in the times: cooling completely to room temperature on a rack (he prefers it chilled). The video states the counts (one can of pumpkin, one whole egg plus three yolks, one can of sweetened condensed milk); can sizes (15 oz pumpkin, 14 oz condensed milk) and all spice and salt amounts come from the post. Five-spice: the video says 'a pinch'; the post gives 1/8 tsp, which we use (judgment call; the post's substitute of star anise, cloves and white pepper is not counted). Five-spice uses the house proxy record (anise seed). Nutmeg is freshly grated; the ground-nutmeg record is the same food. Salt: the post says fine salt, so table salt. Crust: he uses a store-bought, pre-rolled refrigerated crust (homemade also fine); the post says '9-inch unbaked pie crust' with no weight, so we enter 200 g, our estimate (one crust from a standard 14.1 oz two-crust box). Toppings: a dollop of whipped cream and a light dusting of cinnamon, both without amounts, are excluded (rule 23 judgment call; the whipped cream would add roughly 25-50 kcal per slice).",
+  "ingredients": [
+    {
+      "group": "Filling",
+      "ingredient": "pumpkin-puree",
+      "text": "1 can (15 oz) pumpkin puree (not pumpkin pie filling)",
+      "quantity": 15,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "one can of pumpkin puree",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/best-pumpkin-pie-ever-come-for-pie-stay.html",
+      "amount_note": "Video: one can of pumpkin puree; post: '1 can (15 ounce) pumpkin', which gives the weight.",
+      "t": 26.279
+    },
+    {
+      "group": "Filling",
+      "ingredient": "egg",
+      "text": "1 large egg",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one whole egg",
+      "amount_note": "Video: one whole egg; post: '1 large egg'.",
+      "t": 35.28
+    },
+    {
+      "group": "Filling",
+      "ingredient": "egg-yolk",
+      "text": "3 egg yolks",
+      "quantity": 3,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "three egg yolks",
+      "t": 37.399
+    },
+    {
+      "group": "Filling",
+      "ingredient": "sweetened-condensed-milk",
+      "text": "1 can (14 oz) sweetened condensed milk",
+      "quantity": 14,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "one can of sweetened condensed milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/best-pumpkin-pie-ever-come-for-pie-stay.html",
+      "amount_note": "Video: one can; post: '1 can (14 ounce) sweetened condensed milk', which gives the weight.",
+      "t": 70.84
+    },
+    {
+      "group": "Filling",
+      "ingredient": "nutmeg",
+      "text": "1/4 tsp freshly and very finely grated nutmeg",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "freshly grated nutmeg",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/best-pumpkin-pie-ever-come-for-pie-stay.html",
+      "amount_note": "No amount in the video; post: '1/4 teaspoon freshly, and very finely ground nutmeg'.",
+      "t": 89.96
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cinnamon",
+      "text": "1 tsp ground cinnamon",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "add some cinnamon",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/best-pumpkin-pie-ever-come-for-pie-stay.html",
+      "amount_note": "No amount in the video; post: '1 teaspoon ground cinnamon'.",
+      "t": 100.079
+    },
+    {
+      "group": "Filling",
+      "ingredient": "five-spice",
+      "text": "1/8 tsp Chinese five-spice",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a pinch of chinese five spice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/best-pumpkin-pie-ever-come-for-pie-stay.html",
+      "amount_note": "Video: 'a pinch'; post: '1/8 tsp Chinese 5-spice', which we use as the measured amount.",
+      "t": 101.72
+    },
+    {
+      "group": "Filling",
+      "ingredient": "ginger-ground",
+      "text": "1/2 tsp ground ginger",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some ground ginger",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/best-pumpkin-pie-ever-come-for-pie-stay.html",
+      "amount_note": "No amount in the video; post: '1/2 teaspoon ground ginger'.",
+      "t": 104.84
+    },
+    {
+      "group": "Filling",
+      "ingredient": "salt",
+      "text": "1/2 tsp fine salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "the salt which sounds kind of weird for a dessert",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/best-pumpkin-pie-ever-come-for-pie-stay.html",
+      "amount_note": "No amount in the video; post: '1/2 teaspoon fine salt'.",
+      "t": 114.399
+    },
+    {
+      "group": "Crust",
+      "ingredient": "pie-crust-refrigerated",
+      "text": "One 9-inch unbaked pie crust (store-bought pre-rolled or homemade)",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "pre-made pre-rolled pyo",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: '9-inch unbaked pie crust', no weight; video: store-bought pre-rolled dough. One crust from a standard 14.1 oz (400 g) box of two = about 200 g, our estimate.",
+      "t": 141.599
+    },
+    {
+      "group": "To serve",
+      "ingredient": "heavy-cream",
+      "text": "Whipped cream, a dollop per slice",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sexy dollop of whipped cream",
+      "in_nutrition": false,
+      "excluded_reason": "topping, amount not stated",
+      "t": 247.76
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cinnamon",
+      "text": "Ground cinnamon, a light dusting",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little light dusting of cinnamon",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 264.6
+    }
+  ],
+  "steps": [
+    {
+      "t": 26,
+      "text": "In a mixing bowl, combine the canned pumpkin puree (not pie filling) with the whole egg and the three yolks; the extra yolks in place of a white make the pie richer and less likely to crack."
+    },
+    {
+      "t": 67,
+      "text": "Add the sweetened condensed milk, which supplies both the dairy and the sugar."
+    },
+    {
+      "t": 86,
+      "text": "Add the nutmeg, cinnamon, five-spice, ground ginger and salt, and whisk until completely smooth."
+    },
+    {
+      "t": 131,
+      "text": "Pour the filling into the unbaked pie shell, then shake and tap the pan gently to settle it."
+    },
+    {
+      "t": 180,
+      "text": "Bake in the center of a preheated 425°F oven for 15 minutes, then lower the heat to 350°F and bake 30-35 minutes more, just until set."
+    },
+    {
+      "t": 195,
+      "text": "Test with a knife tip about 1 1/2 inches in from the edge; if it comes out clean, it's done. Don't overbake, or it will crack as it cools."
+    },
+    {
+      "t": 222,
+      "text": "Cool completely on a rack, at least to room temperature (or chill), before slicing."
+    },
+    {
+      "t": 245,
+      "text": "Serve with a dollop of whipped cream and a light dusting of cinnamon."
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "slug": "patatas-bravas-chef-john",
+  "market": "US",
+  "title": "Patatas Bravas with Spicy Smoked Paprika Aioli",
+  "summary": "Russet potato cubes parboiled in a smoked paprika, cumin and bay broth, cooled, fried crisp and tossed with a smoky chipotle seasoning salt, then topped with a garlicky chipotle-paprika mayo.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/vzyzlkouXsM.json"
+  },
+  "cuisine": "Spanish",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 35,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Patatas Bravas -- Crispy Potatoes with Spicy Garlic & Chili Aioli' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2012/11/patatas-bravas-fierce-up-your-fries.html (same dish; 'Ingredients for 4 portions'; no times). Servings: 4, from the post. Times: our estimate; the video gives 10 minutes to simmer the seasoned water, about 4-6 minutes to boil the potatoes after it returns to a simmer, and 5-6 minutes of frying (in batches if needed); the potatoes must then cool and air-dry completely on a rack before frying (resting time, not counted). Auto-generated captions: quotes keep the caption errors ('braas', 'rusted potatoes', 'cherry vinegar' for sherry vinegar, 'ioli'). Amounts: the video states almost none; the post gives them all and is used (creator_recipe). Boiling liquid (2 quarts water, 1 Tbsp salt, 1 tsp smoked paprika, 1 tsp cumin, 2 bay leaves): the potatoes are lifted out of it, so it is not counted (like pasta water, house rule 4). Frying: about 1 1/2 inches of vegetable oil in a cast iron skillet; the oil is excluded and absorbed oil is added at 10% of the 2 lb of potatoes (91 g, house rule 2). Aioli: tops the potatoes, so it counts (house rule 1). The post's amounts (1 cup mayonnaise etc.) are for the 4 portions; he says to feel free to make extra, which we read as more than this amount, so the post's batch is counted in full (judgment call: in the video he spoons only some on top; if much is left over this overstates it). Garlic in the aioli: 'garlic to taste' in the post, sliced garlic in the video; we estimate 2 cloves. Pinch of salt: estimated at 1 pinch (house rule 4). Sherry vinegar: post 1-2 Tbsp; he adds a big splash and then more, so we use 2 Tbsp (upper end). Cayenne in the aioli: to taste, not counted. Chipotle powder is a new slug (proxy: USDA cayenne; see drafts/new_k9.csv). Spice blend: the post says it 'makes lots extra' and gives no share used; it is mostly salt (2 Tbsp). We count 25% of it (our estimate, using the house share for a brushed or dunked spice oil; a 50% share would put 1 Tbsp of salt on 2 lb of potatoes). The optional extra cayenne in the blend is mentioned but not added. Parsley garnish has no amount and is not counted.",
+  "ingredients": [
+    {
+      "group": "Boiling liquid (drained)",
+      "ingredient": "water",
+      "text": "2 quarts cold water",
+      "quantity": 2,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "get some water ready to boil our potatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/patatas-bravas-fierce-up-your-fries.html",
+      "amount_note": "Post: '2 quarts cold water'.",
+      "in_nutrition": false,
+      "excluded_reason": "boiling liquid; potatoes are lifted out of it",
+      "t": 24.24
+    },
+    {
+      "group": "Boiling liquid (drained)",
+      "ingredient": "salt",
+      "text": "1 Tbsp salt",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "i'm going to add some salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/patatas-bravas-fierce-up-your-fries.html",
+      "amount_note": "Post: '1 tbsp salt' (boiling liquid).",
+      "in_nutrition": false,
+      "excluded_reason": "salt in the boiling water (house rule 4)",
+      "t": 31.359
+    },
+    {
+      "group": "Boiling liquid (drained)",
+      "ingredient": "paprika",
+      "text": "1 tsp smoked paprika",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some smoked paprika a little bit of cumin",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/patatas-bravas-fierce-up-your-fries.html",
+      "amount_note": "Post: '1 tsp smoked paprika' (boiling liquid).",
+      "in_nutrition": false,
+      "excluded_reason": "boiling liquid; potatoes are lifted out of it",
+      "t": 32.719
+    },
+    {
+      "group": "Boiling liquid (drained)",
+      "ingredient": "cumin",
+      "text": "1 tsp cumin",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little bit of cumin",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/patatas-bravas-fierce-up-your-fries.html",
+      "amount_note": "Post: '1 tsp cumin' (boiling liquid).",
+      "in_nutrition": false,
+      "excluded_reason": "boiling liquid; potatoes are lifted out of it",
+      "t": 32.719
+    },
+    {
+      "group": "Boiling liquid (drained)",
+      "ingredient": "bay-leaf",
+      "text": "2 bay leaves",
+      "quantity": 2,
+      "unit": null,
+      "basis": "stated",
+      "evidence": "two bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "boiling liquid; potatoes are lifted out of it",
+      "t": 35.68
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "potato-russet",
+      "text": "2 lb russet potatoes, cut in 1-inch cubes",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "idaho rusted potatoes",
+      "preparation": "cut in about 1-inch cubes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/patatas-bravas-fierce-up-your-fries.html",
+      "amount_note": "Video gives no amount; post: '2 pounds russet potatoes'.",
+      "t": 48.48
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Vegetable oil, about 1 1/2 inches deep in a cast iron skillet",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "about an inch and a half of vegetable oil",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 217.36
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 91,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about an inch and a half of vegetable oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw weight of the fried food (house rule 2): 2 lb potatoes = 907 g, no coating (the seasoning goes on after frying). 907 x 10% = 91 g.",
+      "t": 217.36
+    },
+    {
+      "group": "Spicy aioli",
+      "ingredient": "garlic",
+      "text": "Garlic, sliced and crushed to a paste (to taste)",
+      "quantity": 2,
+      "unit": "clove",
+      "basis": "estimated",
+      "evidence": "in a mortar i have some sliced garlic",
+      "preparation": "sliced, pounded to a paste",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video; post: 'garlic to taste'. 2 cloves is our estimate.",
+      "t": 132.64
+    },
+    {
+      "group": "Spicy aioli",
+      "ingredient": "salt",
+      "text": "Pinch of salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video and post: a pinch. Counted as 1 pinch (house rule 4).",
+      "t": 135.12
+    },
+    {
+      "group": "Spicy aioli",
+      "ingredient": "paprika",
+      "text": "1/2 tsp smoked paprika",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "i'm also going to add some smoked paprika",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/patatas-bravas-fierce-up-your-fries.html",
+      "amount_note": "Video: 'some smoked paprika'; post: '1/2 tsp smoked paprika' (sauce).",
+      "t": 136.879
+    },
+    {
+      "group": "Spicy aioli",
+      "ingredient": "chipotle-powder",
+      "text": "1/4 tsp chipotle powder",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "and a little chipotle",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/patatas-bravas-fierce-up-your-fries.html",
+      "amount_note": "Video: 'a little chipotle'; post: '1/4 tsp chipotle powder' (sauce).",
+      "t": 138.56
+    },
+    {
+      "group": "Spicy aioli",
+      "ingredient": "mayonnaise",
+      "text": "1 cup mayonnaise",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "dump in some mayonnaise",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/patatas-bravas-fierce-up-your-fries.html",
+      "amount_note": "Video gives no amount (store-bought); post: '1 cup mayonnaise'. Counted in full as the topping for 4 portions (see notes).",
+      "t": 148.319
+    },
+    {
+      "group": "Spicy aioli",
+      "ingredient": "sherry-vinegar",
+      "text": "1-2 Tbsp sherry vinegar (a big splash, then a little more)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a nice big splash of cherry vinegar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/patatas-bravas-fierce-up-your-fries.html",
+      "amount_note": "Post: '1-2 tbsp sherry vinegar'. He adds a big splash and later a little more, so we take the upper end, 2 Tbsp.",
+      "t": 149.84
+    },
+    {
+      "group": "Spicy aioli",
+      "ingredient": "tomato-paste",
+      "text": "1 tsp tomato paste",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little shot of tomato paste",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/patatas-bravas-fierce-up-your-fries.html",
+      "amount_note": "Video: 'a little shot of tomato paste'; post: '1 tsp tomato paste'.",
+      "t": 160.319
+    },
+    {
+      "group": "Spicy aioli",
+      "ingredient": "cayenne",
+      "text": "Cayenne, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of cayenne",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 173.44
+    },
+    {
+      "group": "Seasoning salt (makes extra)",
+      "ingredient": "salt",
+      "text": "2 Tbsp fine salt",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "be fine salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/patatas-bravas-fierce-up-your-fries.html",
+      "amount_note": "Post: '2 tbsp salt' in a spice blend that 'makes lots extra', share used not stated. We count 25% (our estimate; see notes): 1/2 Tbsp.",
+      "t": 192.319
+    },
+    {
+      "group": "Seasoning salt (makes extra)",
+      "ingredient": "black-pepper",
+      "qualifier": "ground",
+      "text": "1 tsp freshly ground black pepper",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "freshly ground black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/patatas-bravas-fierce-up-your-fries.html",
+      "amount_note": "Post: '1 tsp black pepper' in the spice blend (makes lots extra). We count 25% (our estimate): 1/4 tsp.",
+      "t": 192.319
+    },
+    {
+      "group": "Seasoning salt (makes extra)",
+      "ingredient": "paprika",
+      "text": "1 tsp smoked paprika",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "smoked paprika some more chipotle",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/patatas-bravas-fierce-up-your-fries.html",
+      "amount_note": "Post: '1 tsp smoked paprika' in the spice blend (makes lots extra). We count 25% (our estimate): 1/4 tsp.",
+      "t": 194.959
+    },
+    {
+      "group": "Seasoning salt (makes extra)",
+      "ingredient": "chipotle-powder",
+      "text": "1 tsp chipotle powder",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "some more chipotle",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/patatas-bravas-fierce-up-your-fries.html",
+      "amount_note": "Post: '1 tsp chipotle powder' in the spice blend (makes lots extra). We count 25% (our estimate): 1/4 tsp.",
+      "t": 194.959
+    },
+    {
+      "group": "Seasoning salt (makes extra)",
+      "ingredient": "cayenne",
+      "text": "Cayenne, optional, for extra heat",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "if you want extra heat add some cayenne",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 199.84
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parsley",
+      "text": "Chopped fresh parsley",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "maybe some fresh parsley",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 283.44
+    }
+  ],
+  "steps": [
+    {
+      "t": 24,
+      "text": "Bring the water to a boil with the salt, smoked paprika, cumin and bay leaves, then simmer it 10 minutes to flavor it."
+    },
+    {
+      "t": 45,
+      "text": "Meanwhile cut the russets into roughly 1-inch cubes and keep them in cold water until needed."
+    },
+    {
+      "t": 73,
+      "text": "Drain the potatoes and add them to the seasoned liquid. Once it boils again, cook them 4-5 minutes, until about 90% done: a knife tip goes in with a little resistance."
+    },
+    {
+      "t": 109,
+      "text": "Lift the potatoes out onto a wire rack and let them air-dry and cool completely; this is what makes them crunchy."
+    },
+    {
+      "t": 131,
+      "text": "For the aioli, pound the garlic with a pinch of salt, smoked paprika and chipotle into a paste in a mortar. Stir in the mayonnaise, sherry vinegar and tomato paste, then adjust with more vinegar and cayenne. Chill until needed."
+    },
+    {
+      "t": 188,
+      "text": "Mix the seasoning salt: fine salt, black pepper, smoked paprika and chipotle powder (plus cayenne if you want it hotter)."
+    },
+    {
+      "t": 213,
+      "text": "Heat about 1 1/2 inches of vegetable oil in a cast iron skillet over high heat until a test cube bubbles hard. Fry the cooled potatoes 5-6 minutes, until golden and very crunchy."
+    },
+    {
+      "t": 259,
+      "text": "Toss the hot potatoes in a bowl with some of the seasoning salt, plate them, top with the spicy aioli and parsley, and serve with toothpicks."
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "slug": "roast-turkey-chef-john",
+  "market": "US",
+  "title": "Simple Herb-Butter Roast Turkey",
+  "summary": "A no-fuss beginner's roast turkey: brushed all over with sage-and-rosemary butter, seasoned generously with salt and pepper, and slow-roasted at 325°F with no basting.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/-nJLpx0Qx1o.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 10,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 210,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'A Beginner's Guide to Roasting a Turkey | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2011/11/kiss-turkey.html ('K.I.S.S. Turkey'; ingredients: 12-24 lb turkey, seasoning salt of salt, black pepper and cayenne, 3 Tbsp butter, 4 sprigs rosemary, 1/2 bunch sage, 1 onion, 1 carrot, 1 celery rib; roast at 325°F about 15 min per pound or to 175°F). The post gives no servings. Servings: 10, our estimate for his 13 1/2 lb bird (about 1 1/4-1 1/2 lb as bought per person). Times: cook 210 min is what he says his 13 1/2 lb bird took ('about 3 and 1/2 hours'; rule of thumb 15 min per pound, done at 170-175°F in the thigh); prep 15 min is our estimate of the hands-on work; the 15-20 minute rest is not in the times. Turkey: 13 1/2 lb as bought, bone-in, entered as stated (house rule 21); the bag of giblets and the neck are removed and not used here (he points to his gravy video), and he trims the tail. Butter: the video says 'a couple tablespoons', so 2 Tbsp is counted (transcript wins); the post says 3 Tbsp. The herbs are fried in the butter for 60 seconds, fished out and put in the cavity; the herb butter is painted over the whole bird and counted in full. Seasoning: no amounts in the video or the post. Salt is our estimate of 1 Tbsp table salt for a generously seasoned 13 1/2 lb bird, cavity and skin (house rule 4). Black pepper is the other half of his salt-and-pepper mix and is applied generously, so we estimate 1 1/2 tsp ground rather than leave it out (judgment call). Cayenne is in the post's seasoning salt only; the video calls the mix 'basically just salt and pepper', so it is listed without an amount and not counted. Not counted: the sliced onion, carrot and celery rib under the bird (a bed in the roasting pan; the drippings go to a separate gravy), the sage and rosemary leaves (aromatics in the cavity, not eaten), and the pan juices (gravy is a separate video). Butcher's string (or dental floss) ties the legs.",
+  "ingredients": [
+    {
+      "group": "Turkey",
+      "ingredient": "turkey-whole",
+      "text": "One 13 1/2 lb whole turkey, thawed; giblets and neck removed, tail trimmed",
+      "quantity": 4286,
+      "unit": "g",
+      "preparation": "rinsed, patted dry inside and out; tail cut off; wings folded under; legs tied",
+      "basis": "stated",
+      "evidence": "mine was about 13 and 1/2 lb",
+      "amount_note": "As bought, bone-in (house rule 21): 13 1/2 lb whole bird as he says his was; the post allows 12-24 lb. Giblets and neck are removed and not used here. As bought: 13 1/2 lb = 6123 g. Counted 4286 g after 30% bone and refuse (UK CoFID figure via patient.info, as in earlier batches).",
+      "t": 225.92
+    },
+    {
+      "group": "Turkey",
+      "ingredient": "salt",
+      "text": "Salt, to season the cavity and the skin generously",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "basically just salt and pepper and we're going to generously season the inside cavity",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or the post ('seasoning salt: salt, black pepper, and cayenne'). Our estimate: 1 Tbsp table salt for a 13 1/2 lb bird, inside and out (house rule 4).",
+      "t": 69.04
+    },
+    {
+      "group": "Turkey",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, to season the cavity and the skin generously",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "estimated",
+      "evidence": "our salt pepper mix",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or the post. Our estimate: 1 1/2 tsp ground black pepper, the pepper half of the generous salt-and-pepper seasoning.",
+      "t": 180.76
+    },
+    {
+      "group": "Turkey",
+      "ingredient": "cayenne",
+      "text": "Cayenne, in the post's seasoning salt",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "my seasoning mix that'll be on the blog post",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 67.04
+    },
+    {
+      "group": "Herb butter",
+      "ingredient": "butter-unsalted",
+      "text": "2 Tbsp butter",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "melt a couple tablespoons of butter",
+      "amount_note": "Video: 'a couple tablespoons' (2). The post lists 3 Tbsp; the transcript wins.",
+      "t": 102.96
+    },
+    {
+      "group": "Herb butter",
+      "ingredient": "sage-fresh",
+      "text": "A handful of fresh sage leaves (post: 1/2 bunch), fried in the butter, then put in the cavity",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "toss in a handful of sage and rosemary leaves",
+      "in_nutrition": false,
+      "excluded_reason": "removed from the butter and used as an aromatic in the cavity; not eaten",
+      "t": 115.04
+    },
+    {
+      "group": "Herb butter",
+      "ingredient": "rosemary-fresh",
+      "text": "4 sprigs fresh rosemary, fried in the butter, then put in the cavity",
+      "quantity": 4,
+      "unit": "sprig",
+      "basis": "stated",
+      "evidence": "toss in a handful of sage and rosemary leaves",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/11/kiss-turkey.html",
+      "amount_note": "Post: '4 springs of rosemary' (sprigs). The video says only 'a handful of sage and rosemary leaves'.",
+      "in_nutrition": false,
+      "excluded_reason": "removed from the butter and used as an aromatic in the cavity; not eaten",
+      "t": 115.04
+    },
+    {
+      "group": "Roasting pan",
+      "ingredient": "onion",
+      "text": "1 onion, sliced, under the bird",
+      "quantity": 1,
+      "unit": "medium",
+      "preparation": "sliced",
+      "basis": "stated",
+      "evidence": "one sliced up onion",
+      "in_nutrition": false,
+      "excluded_reason": "bed in the roasting pan; not served (drippings go to the gravy)",
+      "t": 28.96
+    },
+    {
+      "group": "Roasting pan",
+      "ingredient": "carrot",
+      "text": "1 carrot, sliced, under the bird",
+      "quantity": 1,
+      "unit": "medium",
+      "preparation": "sliced",
+      "basis": "stated",
+      "evidence": "one sliced up carrot",
+      "in_nutrition": false,
+      "excluded_reason": "bed in the roasting pan; not served (drippings go to the gravy)",
+      "t": 30.679
+    },
+    {
+      "group": "Roasting pan",
+      "ingredient": "celery",
+      "text": "1 rib celery, chopped, under the bird",
+      "quantity": 1,
+      "unit": "stick",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "one chopped up rib of celery",
+      "in_nutrition": false,
+      "excluded_reason": "bed in the roasting pan; not served (drippings go to the gravy)",
+      "t": 34.079
+    }
+  ],
+  "steps": [
+    {
+      "t": 23,
+      "text": "Scatter the sliced onion, sliced carrot and chopped celery over the bottom of a roasting pan large enough for the turkey."
+    },
+    {
+      "t": 40,
+      "text": "Unwrap and rinse the turkey, then pat it completely dry inside and out. Trim off the tail and remove the giblets and neck (save them for gravy)."
+    },
+    {
+      "t": 67,
+      "text": "Season the cavity generously with the salt-and-pepper mix. Tuck the wing tips underneath the bird so they don't burn and the turkey sits flat."
+    },
+    {
+      "t": 103,
+      "text": "Melt the butter in a small pan over medium heat until the edges just begin to color, then add the sage and rosemary and sizzle for exactly 60 seconds. Turn off the heat."
+    },
+    {
+      "t": 132,
+      "text": "Lift the herbs out with tongs and put them inside the cavity. Tie the legs together with butcher's string."
+    },
+    {
+      "t": 158,
+      "text": "Brush the herb butter over every surface of the turkey, then season the outside generously with salt and pepper, turning the bird to reach the sides and crevices."
+    },
+    {
+      "t": 195,
+      "text": "Set the turkey on the vegetables and roast at 325°F without basting, foil or poking, about 15 minutes per pound, until the thickest part of the thigh reads 170-175°F (about 3 1/2 hours for a 13 1/2 lb bird)."
+    },
+    {
+      "t": 233,
+      "text": "Pour off the pan juices for gravy and let the turkey rest at least 15-20 minutes before carving."
+    }
+  ]
+}

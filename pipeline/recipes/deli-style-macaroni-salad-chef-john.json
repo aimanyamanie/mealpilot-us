@@ -1,0 +1,304 @@
+{
+  "slug": "deli-style-macaroni-salad-chef-john",
+  "market": "US",
+  "title": "Deli-Style Macaroni Salad",
+  "summary": "Fully cooked, unrinsed elbow macaroni tossed until cool and tacky, then folded into a lightly sweet mayo-Dijon dressing loaded with diced celery, carrot, scallion and peppers and chilled overnight.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/jEo9VXYVrxs.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 10,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Deli-Style Macaroni Salad You'll Ever Make | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2015/06/classic-macaroni-salad-delicious-is-in.html ('Ingredients for 12 portions'; no times). Servings: 12, stated in the post. The video states only the macaroni (1 lb, about 4 cups), the sugar (one or two tablespoons) and the water added at the end (a tablespoon or two); every other amount is from the post. Ranges: sugar 1-2 Tbsp, we use 1 1/2 Tbsp (video and post agree on the range); finishing water 1-2 Tbsp, we use 1 1/2 Tbsp. Green pepper: the post's '1/2 cup diced green pepper (I used poblano and jalapeno)' does not give the split; our estimate is 1/4 cup of each. Poblano uses the existing poblano slug (proxy: hot green chili). Mayonnaise: 1 cup in the dressing plus, at the end, 'another small spoon' to freshen it (the post: 'plus an extra spoon as needed'); he adds it in the video, so we count 1 Tbsp (our estimate). Salt: the post's 2 tsp kosher salt in the dressing is counted; he tastes at the end and finds it right, so no more is added. Salt for the pasta water is not counted. The green onion sprinkled on top is a garnish with no amount and is not counted. Times: prep 20 min (dicing the vegetables, mixing the dressing) and cook 10 min (boiling the macaroni until fully tender) are our estimates; he lets the pasta drain about 5 minutes and tosses it until it cools to about room temperature. Not in the times (house rule 13): at least 4 hours in the fridge, overnight is best.",
+  "ingredients": [
+    {
+      "group": "Dressing",
+      "ingredient": "mayonnaise",
+      "text": "1 cup full-fat mayonnaise",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "start with some mayonnaise",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/06/classic-macaroni-salad-delicious-is-in.html",
+      "amount_note": "No amount in the video. Post: '1 cup mayonnaise, plus an extra spoon as needed'.",
+      "t": 31.279
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "dijon-mustard",
+      "text": "2 Tbsp Dijon mustard",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a couple spoons of dijon mustard",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/06/classic-macaroni-salad-delicious-is-in.html",
+      "amount_note": "Video: 'a couple spoons'. Post: '2 tablespoons Dijon mustard'.",
+      "t": 37.2
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "white-vinegar",
+      "text": "1/4 cup white distilled vinegar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "plain white distilled vinegar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/06/classic-macaroni-salad-delicious-is-in.html",
+      "amount_note": "No amount in the video. Post: '1/4 cup white vinegar'.",
+      "t": 48.8
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "cayenne",
+      "text": "1/8 tsp cayenne",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a shake of cayenne pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/06/classic-macaroni-salad-delicious-is-in.html",
+      "amount_note": "Video: 'a shake'. Post: '1/8 tsp cayenne'.",
+      "t": 58.559
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "black-pepper",
+      "text": "1/2 tsp freshly ground black pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "freshly ground black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/06/classic-macaroni-salad-delicious-is-in.html",
+      "amount_note": "No amount in the video. Post: '1/2 teaspoon ground black pepper'.",
+      "t": 61.84
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "kosher-salt",
+      "text": "2 tsp kosher salt",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "and of course some salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/06/classic-macaroni-salad-delicious-is-in.html",
+      "amount_note": "No amount in the video. Post: '2 tsp kosher salt, plus more to taste'; he tastes at the end and adds none.",
+      "t": 64.64
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "sugar",
+      "text": "1-2 Tbsp white sugar",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "only going to call for one or two tablespoons",
+      "amount_note": "Video and post: 1 or 2 tablespoons; we use the midpoint, 1 1/2 Tbsp.",
+      "t": 91.119
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "celery",
+      "text": "1 cup finely diced celery",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "chopped",
+      "basis": "stated",
+      "evidence": "finely diced celery",
+      "preparation": "finely diced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/06/classic-macaroni-salad-delicious-is-in.html",
+      "amount_note": "No amount in the video. Post: '1 cup finely diced celery'.",
+      "t": 105.6
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "carrot",
+      "text": "1/2 cup grated carrot",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "grated",
+      "basis": "stated",
+      "evidence": "some grated carrot",
+      "preparation": "grated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/06/classic-macaroni-salad-delicious-is-in.html",
+      "amount_note": "No amount in the video. Post: '1/2 cup grated carrot'.",
+      "t": 107.6
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "green-onion",
+      "text": "1/2 cup green onions, white and light green parts, sliced",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "chopped",
+      "basis": "stated",
+      "evidence": "white and light green parts of some scallions",
+      "preparation": "white and light green parts, thinly sliced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/06/classic-macaroni-salad-delicious-is-in.html",
+      "amount_note": "No amount in the video. Post: '1/2 cup green onions, white and light parts'.",
+      "t": 111.28
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "bell-pepper-red",
+      "text": "3/4 cup diced red bell pepper",
+      "quantity": "3/4",
+      "unit": "cup",
+      "qualifier": "chopped",
+      "basis": "stated",
+      "evidence": "red bell pepper",
+      "preparation": "diced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/06/classic-macaroni-salad-delicious-is-in.html",
+      "amount_note": "No amount in the video. Post: '3/4 cup diced red bell pepper'.",
+      "t": 121.36
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "poblano",
+      "text": "Diced poblano (half of 1/2 cup green pepper)",
+      "quantity": "1/4",
+      "unit": "cup",
+      "qualifier": "chopped",
+      "basis": "estimated",
+      "evidence": "in the form of poblano and jalapeno",
+      "preparation": "diced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/06/classic-macaroni-salad-delicious-is-in.html",
+      "amount_note": "Post: '1/2 cup diced green pepper (I used poblano and jalapeno)'. The split is not given; our estimate is half each, 1/4 cup poblano.",
+      "t": 123.28
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "jalapeno",
+      "text": "Diced jalapeño (half of 1/2 cup green pepper)",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "in the form of poblano and jalapeno",
+      "preparation": "diced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/06/classic-macaroni-salad-delicious-is-in.html",
+      "amount_note": "Post: '1/2 cup diced green pepper (I used poblano and jalapeno)'. The split is not given; our estimate is half each, 1/4 cup jalapeño.",
+      "t": 123.28
+    },
+    {
+      "group": "Macaroni",
+      "ingredient": "pasta-dry",
+      "text": "1 lb (about 4 cups) elbow macaroni, cooked fully and drained, not rinsed",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one pound of elbow macaroni that's about four cups",
+      "preparation": "boiled until fully tender, drained well, not rinsed",
+      "t": 160.879
+    },
+    {
+      "group": "Macaroni",
+      "ingredient": "kosher-salt",
+      "text": "Salt, for generously salting the pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "generously salted boiling water",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water",
+      "t": 164.959
+    },
+    {
+      "group": "To finish",
+      "ingredient": "mayonnaise",
+      "text": "1 small spoonful mayonnaise, to freshen (our estimate: 1 Tbsp)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "another small spoon of mayonnaise",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'another small spoon of mayonnaise'; post: 'plus an extra spoon as needed'. He adds it in the video; our estimate 1 Tbsp.",
+      "t": 321.759
+    },
+    {
+      "group": "To finish",
+      "ingredient": "water",
+      "text": "1-2 Tbsp cold water, to freshen",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "touch of cold water just like a tablespoon or two",
+      "amount_note": "Video: 'a tablespoon or two'; we use the midpoint, 1 1/2 Tbsp.",
+      "t": 323.12
+    },
+    {
+      "group": "To finish",
+      "ingredient": "green-onion",
+      "text": "Sliced green onion, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "top it with some green onions",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, no amount",
+      "t": 363.84
+    }
+  ],
+  "steps": [
+    {
+      "t": 25,
+      "text": "Make the dressing first: whisk the mayonnaise, Dijon, white vinegar, cayenne, black pepper, salt and sugar in a large bowl."
+    },
+    {
+      "t": 102,
+      "text": "Stir in the finely diced celery, grated carrot, sliced scallion whites and light greens, red bell pepper, poblano and jalapeño. Refrigerate while you cook the pasta, so the vegetables lightly pickle and firm up; leave the spatula in the bowl."
+    },
+    {
+      "t": 159,
+      "text": "Boil the elbow macaroni in generously salted water until fully cooked, not al dente."
+    },
+    {
+      "t": 189,
+      "text": "Drain in a colander without rinsing and let it sit about 5 minutes, shaking it now and then to knock off the water."
+    },
+    {
+      "t": 210,
+      "text": "Tip the macaroni into a large bowl and toss it now and then with the dressing spatula until it cools to about room temperature and feels slightly tacky. Do not add the dressing while it is hot, or the salad turns greasy."
+    },
+    {
+      "t": 273,
+      "text": "Fold in the dressing and vegetables; it will look too wet, which is expected. Cover and refrigerate at least 4 hours, ideally overnight, without seasoning it yet."
+    },
+    {
+      "t": 305,
+      "text": "Stir the chilled salad, then loosen it with a small spoonful of mayonnaise and a tablespoon or two of cold water."
+    },
+    {
+      "t": 343,
+      "text": "Taste and adjust the seasoning, transfer to a serving dish and top with a little sliced green onion if you like."
+    }
+  ]
+}

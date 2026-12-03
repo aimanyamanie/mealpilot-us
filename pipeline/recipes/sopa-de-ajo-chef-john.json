@@ -1,0 +1,249 @@
+{
+  "slug": "sopa-de-ajo-chef-john",
+  "market": "US",
+  "title": "Spanish Garlic and Bread Soup (Sopa de Ajo)",
+  "summary": "A rustic Spanish bread soup: oven-crisped bread cubes simmered in chicken stock with a paprika oil of sliced garlic and ham, finished with parsley and eggs poached right on top.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/fixHiTWKRWA.json"
+  },
+  "cuisine": "Spanish",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 45,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Spanish Garlic Soup - Sopa de Ajo Recipe - Bread and Garlic Soup' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2013/04/celebrating-national-garlic-day-with.html (same dish; 'Ingredients for 4 portions'; no times). Servings: 4; he also says the pot is enough for four people (he poaches 2 eggs now and 2 later with the leftovers), and the post says 4 portions. Times: our estimate; 15-20 minutes for the bread in a 350°F oven (stated), then about 25 minutes on the stove (garlic, ham and paprika, bringing the stock to a boil, poaching the eggs); about 15 minutes hands-on prep. Auto-generated captions; quotes keep their wording. Amounts from the post: about 6 cups cubed French or Italian bread (converted by us to grams, see the line), 2 oz ham (he used diced Black Forest ham; Spanish ham preferred), 6 cups chicken broth, 4 large eggs and 1/4 cup parsley. From the video: about 1/4 cup olive oil for the garlic and 2 tsp paprika ('a couple teaspoons'; post 1-2 tsp, the transcript wins). Garlic: 'a ton' in the video; the post says 6-10 cloves; we use the midpoint, 8. Olive oil on the bread: he drizzles it 'liberally' and it bakes into the cubes (the post lists it only as 'plus more to drizzle'); it is a core part of the dish, so we estimate 2 Tbsp. Salt: he adds 'some' with the stock (post: to taste); our estimate 1/2 tsp (house rule 4). Not counted: the extra splash of liquid he adds when the soup gets too thick (amount and liquid not stated), black pepper and cayenne (to taste), and the finishing garnish of a few drops of olive oil, cayenne and more parsley (no amounts).",
+  "ingredients": [
+    {
+      "group": "Toasted bread",
+      "ingredient": "french-bread",
+      "text": "About 6 cups cubed day-old French or Italian bread",
+      "quantity": 180,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "cube up some day old ... bread put it on a sheet pan",
+      "preparation": "cubed, oven-dried",
+      "amount_source": "our_estimate",
+      "amount_note": "Video gives no amount; post: 'About 6 cups of cubed French or Italian bread'. USDA's French bread record has no cup weight, so we convert at about 30 g per cup of bread cubes (the cup-of-cubes weight USDA lists for commercial white bread): 6 x 30 = 180 g (our conversion).",
+      "t": 34.96
+    },
+    {
+      "group": "Toasted bread",
+      "ingredient": "olive-oil",
+      "text": "Olive oil, drizzled liberally over the bread cubes",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "drizzle that liberally with olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video; post: 'plus more to drizzle on bread cubes'. The oil bakes into the bread and is eaten, so we count an estimated 2 Tbsp for 6 cups of cubes (house rule 23).",
+      "t": 39.2
+    },
+    {
+      "group": "Soup",
+      "ingredient": "olive-oil",
+      "text": "1/4 cup good olive oil",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about a quarter cup of good olive oil",
+      "t": 70.96
+    },
+    {
+      "group": "Soup",
+      "ingredient": "garlic",
+      "text": "6-10 cloves garlic, very thinly sliced",
+      "quantity": 8,
+      "unit": "clove",
+      "basis": "estimated",
+      "evidence": "a ton of thinly sliced garlic",
+      "preparation": "very thinly sliced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/04/celebrating-national-garlic-day-with.html",
+      "amount_note": "Video: 'a ton'; post: '6-10 thinly sliced garlic cloves'. We use the midpoint, 8 cloves.",
+      "t": 72.24
+    },
+    {
+      "group": "Soup",
+      "ingredient": "ham",
+      "text": "2 oz ham, diced (Spanish ham if you can get it; he used Black Forest)",
+      "quantity": 2,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "some diced ham",
+      "preparation": "diced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/04/celebrating-national-garlic-day-with.html",
+      "amount_note": "Video gives no amount; post: '2 oz ham diced'.",
+      "t": 114.72
+    },
+    {
+      "group": "Soup",
+      "ingredient": "paprika",
+      "text": "2 tsp paprika, or to taste",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "we're going to add the paprika ... so i throw in a couple teaspoons",
+      "amount_note": "Video: 'a couple teaspoons'; post: '1-2 tsp paprika or to taste'. The transcript wins.",
+      "t": 128.16
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-broth",
+      "text": "6 cups chicken stock",
+      "quantity": 6,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "pour in our stock i'm using chicken stock",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/04/celebrating-national-garlic-day-with.html",
+      "amount_note": "Video gives no amount; post: '6 cups chicken broth'. He adds another splash when it gets too thick; not counted.",
+      "t": 160.56
+    },
+    {
+      "group": "Soup",
+      "ingredient": "black-pepper",
+      "text": "A little black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "put in a little pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 169.92
+    },
+    {
+      "group": "Soup",
+      "ingredient": "salt",
+      "text": "Salt, to taste",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "i know it's going to need some salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video (post: to taste). 1/2 tsp is our estimate (house rule 4).",
+      "t": 169.92
+    },
+    {
+      "group": "Soup",
+      "ingredient": "cayenne",
+      "text": "A little cayenne, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of cayenne and of course",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 171.68
+    },
+    {
+      "group": "Soup",
+      "ingredient": "parsley",
+      "text": "1/4 cup chopped Italian parsley",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "add some freshly chopped italian parsley",
+      "preparation": "chopped",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/04/celebrating-national-garlic-day-with.html",
+      "amount_note": "Video gives no amount; post: '1/4 cup chopped Italian parsley'.",
+      "t": 204.799
+    },
+    {
+      "group": "Soup",
+      "ingredient": "egg",
+      "text": "4 large eggs, poached in the soup",
+      "quantity": 4,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "slowly slide in a couple eggs ... poach two more eggs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/04/celebrating-national-garlic-day-with.html",
+      "amount_note": "Video: two eggs now and two more with the leftovers (four portions); post: '4 large eggs'.",
+      "t": 223.519
+    },
+    {
+      "group": "To serve",
+      "ingredient": "olive-oil",
+      "text": "A few drops of olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "drizzle over a couple drops of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 287.44
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cayenne",
+      "text": "A little cayenne",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of cayenne for good luck",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 290.639
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parsley",
+      "text": "A little more chopped Italian parsley",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little more fresh italian parsley",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 292.32
+    }
+  ],
+  "steps": [
+    {
+      "t": 33,
+      "text": "Cube day-old bread onto a sheet pan, drizzle generously with olive oil, and bake at 350°F for 15-20 minutes, until dry and crunchy but barely colored. Set aside."
+    },
+    {
+      "t": 69,
+      "text": "In a heavy pot, warm the 1/4 cup olive oil, add the thinly sliced garlic, and sizzle it on medium, then medium-low, stirring, until just barely golden."
+    },
+    {
+      "t": 113,
+      "text": "Stir in the diced ham for about a minute, then the paprika for about a minute more."
+    },
+    {
+      "t": 142,
+      "text": "Toss the toasted bread in the garlic-paprika oil until coated, then pour in the chicken stock and bring to a boil over high heat. Season with pepper, salt and a little cayenne, and add a splash more liquid if it gets too thick. Don't skim off the red oil."
+    },
+    {
+      "t": 203,
+      "text": "Lower the heat to medium and stir in the chopped parsley. Taste for seasoning now, before the eggs go in."
+    },
+    {
+      "t": 220,
+      "text": "Make shallow wells in the soup and gently slide in the eggs from ramekins. Cover and cook on medium until the whites are set and the yolks still runny."
+    },
+    {
+      "t": 273,
+      "text": "Ladle soup into bowls and set an egg on top. Finish with a few drops of olive oil, a pinch of cayenne and more parsley."
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "slug": "tzatziki-chef-john",
+  "market": "US",
+  "title": "Simple Tzatziki",
+  "summary": "Thick Greek yogurt with salted, squeezed grated cucumber, plenty of garlic, lemon, a little cayenne and a mix of fresh dill and mint, rested for a few hours so the flavors develop.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/OOkL5d8t1sM.json"
+  },
+  "cuisine": "Greek",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 24,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 0,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Simple Tazatziki Sauce Recipe | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Auto-generated captions, quoted as they appear. Written recipe: https://foodwishes.blogspot.com/2013/04/tzatziki-sauce-can-you-say-delicious.html ('Make about 3 cups of Tzatziki'; no times). A sauce/dip, so course component (house rules 7 and 14): about 3 cups = 24 servings of 2 Tbsp (estimated). Amounts: yogurt (about 2 cups) is stated in the video; the rest come from the post. Cucumber: video 'one English cucumber', peeled, not seeded; post '1 large cucumber, peeled'; entered as 1 large peeled cucumber (new slug cucumber-peeled; an English cucumber may be heavier than USDA's large). The liquid squeezed out of the salted cucumber is discarded; we still count the whole cucumber and all of the 1/2 tsp salt from the post, so water and sodium are slightly overstated. Herbs: post '3 tbsp chopped fresh dill and/or mint'; he uses about one part mint to two parts dill, so 2 Tbsp dill + 1 Tbsp mint (our split). Lemon: post 'juice of half a lemon'. Final seasoning: he adds 'a little pinch' of cayenne and later 'a little more', counted as 2 pinches (our estimate); the closing 'little pinch of salt' is counted as 1 pinch (house rule 4); black pepper ('just a little bit') is not counted. Times: prep is our estimate of hands-on work; the salted cucumber sits 10-15 minutes, and the finished tzatziki should rest at least 3-4 hours, ideally overnight, before serving. Not counted: the dill and cayenne garnish on top (no amount), parsley (his alternative to dill and mint), and the pita and grilled lamb he serves it with.",
+  "ingredients": [
+    {
+      "group": "Cucumber",
+      "ingredient": "cucumber-peeled",
+      "text": "1 large English cucumber, peeled and grated (not seeded)",
+      "quantity": 1,
+      "unit": "large",
+      "preparation": "peeled, ends trimmed, grated",
+      "basis": "stated",
+      "evidence": "i have one english cucumber and i am going to peel it",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/04/tzatziki-sauce-can-you-say-delicious.html",
+      "amount_note": "Count from the video ('one English cucumber'); size from the post: '1 large cucumber, peeled, grated'. The squeezed-out liquid is discarded; the whole cucumber is counted.",
+      "t": 31.679
+    },
+    {
+      "group": "Cucumber",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt, tossed with the grated cucumber",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "mix in a little bit of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/04/tzatziki-sauce-can-you-say-delicious.html",
+      "amount_note": "Post: 'tossed with 1/2 teaspoon of salt'. Some leaves with the squeezed liquid; all of it is counted.",
+      "t": 78.159
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "yogurt-greek",
+      "text": "About 2 cups thick Greek yogurt",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about 2 cups of greek strained yogurt",
+      "t": 101.96
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "4 cloves garlic, very finely crushed",
+      "quantity": 4,
+      "unit": "clove",
+      "preparation": "very finely minced or crushed",
+      "basis": "stated",
+      "evidence": "finely crushed garlic and a good amount of it",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/04/tzatziki-sauce-can-you-say-delicious.html",
+      "amount_note": "Video: 'a good amount of it'. Post: '4 cloves garlic, very finely minced'.",
+      "t": 175.68
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "cayenne",
+      "text": "2 small pinches cayenne (one at first, a little more at the end)",
+      "quantity": 2,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "add some cayenne just a little pinch",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'just a little pinch', then 'a little more cayenne' when seasoning; post 'cayenne to taste'. 2 pinches is our estimate.",
+      "t": 187.04
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "lemon-juice",
+      "text": "Juice of 1/2 lemon",
+      "quantity": "1/2",
+      "unit": "lemon",
+      "qualifier": "yields",
+      "basis": "stated",
+      "evidence": "a little bit of freshly squeeze lemon juice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/04/tzatziki-sauce-can-you-say-delicious.html",
+      "amount_note": "Post: 'juice of half a lemon or vinegar to taste'.",
+      "t": 193.879
+    },
+    {
+      "group": "Herbs",
+      "ingredient": "dill-fresh",
+      "text": "2 Tbsp chopped fresh dill",
+      "quantity": 2,
+      "unit": "tbsp",
+      "preparation": "chopped",
+      "basis": "estimated",
+      "evidence": "i like to put a little mint and a little dill ... one part mint to two parts dill",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/04/tzatziki-sauce-can-you-say-delicious.html",
+      "amount_note": "Post: '3 tbsp chopped fresh dill and/or mint'. Split by his 'one part mint to two parts dill': 2 Tbsp dill (our split).",
+      "t": 210.36
+    },
+    {
+      "group": "Herbs",
+      "ingredient": "mint-fresh",
+      "text": "1 Tbsp chopped fresh mint",
+      "quantity": 1,
+      "unit": "tbsp",
+      "preparation": "chopped",
+      "basis": "estimated",
+      "evidence": "chop up some mint leaves maybe one part mint to two parts dill",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/04/tzatziki-sauce-can-you-say-delicious.html",
+      "amount_note": "Post: '3 tbsp chopped fresh dill and/or mint'. Split by his 'one part mint to two parts dill': 1 Tbsp mint (our split).",
+      "t": 214.159
+    },
+    {
+      "group": "Herbs",
+      "ingredient": "parsley",
+      "text": "Parsley, instead of mint or dill (alternative)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "you could use parsley",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 224.799
+    },
+    {
+      "group": "Final seasoning",
+      "ingredient": "black-pepper",
+      "text": "A little black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "just a little bit of black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 242.599
+    },
+    {
+      "group": "Final seasoning",
+      "ingredient": "salt",
+      "text": "A little pinch of salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a little pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a little pinch of salt'; post 'salt to taste'. 1 pinch counted (house rule 4).",
+      "t": 242.599
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "dill-fresh",
+      "text": "Dill and a little cayenne, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little bit of a dill garnish little cayenne for some color",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 268.04
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "Peel the cucumber if you like (no need to seed an English cucumber), trim the ends and grate it on a box grater."
+    },
+    {
+      "t": 76,
+      "text": "Toss the grated cucumber with the salt and leave it 10 to 15 minutes to draw out its water."
+    },
+    {
+      "t": 100,
+      "text": "Meanwhile, put about 2 cups of thick Greek yogurt in a bowl."
+    },
+    {
+      "t": 141,
+      "text": "Tip the cucumber onto a clean cloth or sturdy paper towels and squeeze out as much liquid as you can, then add it to the yogurt."
+    },
+    {
+      "t": 175,
+      "text": "Stir in the finely crushed garlic, a small pinch of cayenne and the lemon juice."
+    },
+    {
+      "t": 212,
+      "text": "Chop the mint and dill (about one part mint to two parts dill) and stir them in."
+    },
+    {
+      "t": 236,
+      "text": "Taste and adjust with more cayenne, a little black pepper and a pinch of salt, remembering the cucumber was already salted."
+    },
+    {
+      "t": 252,
+      "text": "Cover and refrigerate at least 3 to 4 hours, or overnight, so the flavors develop."
+    },
+    {
+      "t": 264,
+      "text": "Spoon into a serving bowl and garnish with a little dill and cayenne."
+    }
+  ]
+}

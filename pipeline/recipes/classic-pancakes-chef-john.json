@@ -1,0 +1,188 @@
+{
+  "slug": "classic-pancakes-chef-john",
+  "market": "US",
+  "title": "Classic Diner-Style Pancakes",
+  "summary": "Old-fashioned American pancakes from seven pantry staples: sifted flour, baking powder, salt and sugar whisked quickly with melted butter, egg and milk, rested briefly and cooked in small rounds on a lightly oiled skillet.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/tPLVNKgs8Lk.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Best Pancakes (Classic Diner Style) | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2011/08/grandma-kellys-good-old-fashioned.html ('Ingredients for about 12 small pancakes'; no times). The post credits the formula to a reader's grandmother's recipe card. Servings: 4, from the post's 12 small pancakes and his 'three smaller ones for a serving' in the video (stated). Times are our estimates: about 10 minutes to sift and mix, and about 20 minutes of cooking (2-3 minutes on the first side and 1-2 on the second, stated, in about four batches of three). Not in the times: the 5-minute rest of the batter before cooking. The video names every batter ingredient but gives no amounts, so all batter amounts come from the post. Milk type is not given; whole milk is assumed. Butter (melted, in the batter) is not specified as salted or unsalted; unsalted is assumed (the post adds 1 tsp salt separately). Salt is table salt. Cooking oil: a light spray of vegetable oil on the skillet, no amount, excluded. Serving: he calls the butter on top 'optional' but says to do it and does; it has no amount, and we count it as core to how he serves them (rule 23 judgment call): 1 pat (about 5 g) per serving of three pancakes, our estimate. The maple syrup poured over has no amount and is excluded (topping, amount not stated; judgment call).",
+  "ingredients": [
+    {
+      "group": "Dry ingredients",
+      "ingredient": "flour-all-purpose",
+      "text": "1 1/2 cups all-purpose flour",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "regular all-purpose flour",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/08/grandma-kellys-good-old-fashioned.html",
+      "amount_note": "No amount in the video; post: '1 1/2 cups all-purpose flour'.",
+      "t": 26.34
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "baking-powder",
+      "text": "3 1/2 tsp baking powder",
+      "quantity": "3 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "baking powder not soda baking powder",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/08/grandma-kellys-good-old-fashioned.html",
+      "amount_note": "No amount in the video; post: '3 1/2 teaspoons baking powder'.",
+      "t": 26.34
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/08/grandma-kellys-good-old-fashioned.html",
+      "amount_note": "No amount in the video; post: '1 teaspoon salt'.",
+      "t": 32.04
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "sugar",
+      "text": "1 tbsp white sugar",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "some sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/08/grandma-kellys-good-old-fashioned.html",
+      "amount_note": "No amount in the video; post: '1 tablespoon white sugar'.",
+      "t": 32.04
+    },
+    {
+      "group": "Wet ingredients",
+      "ingredient": "butter-unsalted",
+      "text": "3 tbsp butter, melted",
+      "quantity": 3,
+      "unit": "tbsp",
+      "preparation": "melted",
+      "basis": "stated",
+      "evidence": "add melted butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/08/grandma-kellys-good-old-fashioned.html",
+      "amount_note": "No amount in the video; post: '3 tablespoons butter, melted'. Salted or unsalted not given; unsalted assumed.",
+      "t": 46.14
+    },
+    {
+      "group": "Wet ingredients",
+      "ingredient": "egg",
+      "text": "1 egg",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "an egg and some milk",
+      "amount_note": "Video: 'an egg'; post: '1 egg'. Size not given; large assumed.",
+      "t": 52.26
+    },
+    {
+      "group": "Wet ingredients",
+      "ingredient": "milk-whole",
+      "text": "1 1/4 cups cold milk",
+      "quantity": "1 1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "some milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/08/grandma-kellys-good-old-fashioned.html",
+      "amount_note": "No amount in the video; post: '1 1/4 cups milk'. Type not given; whole milk assumed.",
+      "t": 52.26
+    },
+    {
+      "group": "Cooking",
+      "ingredient": "canola-oil",
+      "text": "Vegetable oil, a light film for the skillet",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "light sprain with vegetable oil",
+      "in_nutrition": false,
+      "excluded_reason": "greasing the pan; amount not stated",
+      "t": 103.86
+    },
+    {
+      "group": "To serve",
+      "ingredient": "butter-unsalted",
+      "text": "A little butter spread on top of each stack",
+      "quantity": 4,
+      "unit": "pat",
+      "basis": "estimated",
+      "evidence": "spread a little bit of butter on top",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or the post. He calls it optional but says to do it and does; we count 1 pat (about 5 g) per serving x 4 servings = 4 pats.",
+      "t": 173.519
+    },
+    {
+      "group": "To serve",
+      "ingredient": "maple-syrup",
+      "text": "Maple syrup, to serve",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "gratuitous maple syrup",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 180.959
+    }
+  ],
+  "steps": [
+    {
+      "t": 22,
+      "text": "Sift the flour, baking powder, salt and sugar together into a bowl; sifting matters here."
+    },
+    {
+      "t": 46,
+      "text": "With the whisk already in hand, add the melted butter, egg and cold milk and whisk right away and vigorously until just combined, so the cold milk doesn't firm up the butter before it mixes in."
+    },
+    {
+      "t": 91,
+      "text": "Let the batter rest about 5 minutes so the baking powder can get started."
+    },
+    {
+      "t": 100,
+      "text": "Heat a large skillet over medium-high heat and give it a very light film of vegetable oil."
+    },
+    {
+      "t": 108,
+      "text": "Scoop the batter with a 1/4-cup measure to make small pancakes."
+    },
+    {
+      "t": 130,
+      "text": "Cook until bubbles appear first around the edge and then through the middle (2-3 minutes), then flip and cook the second side 1-2 minutes more."
+    },
+    {
+      "t": 161,
+      "text": "Move the pancakes to warm plates, about three per serving, spread a little butter on top and pour over maple syrup."
+    }
+  ]
+}

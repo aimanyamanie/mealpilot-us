@@ -1,0 +1,331 @@
+{
+  "slug": "shakshuka-chef-john",
+  "market": "US",
+  "title": "Shakshuka with Mushrooms and Three Peppers",
+  "summary": "Eggs poached in a long-simmered, cumin-and-turmeric-spiced sauce of onions, browned mushrooms, sweet and hot peppers and crushed San Marzano tomatoes, finished with feta and parsley.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/ifWWRZSWS18.json"
+  },
+  "cuisine": "North African",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "servings": 5,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 45,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Shakshuka Recipe (Eggs Poached in Spicy Tomato Pepper Sauce) | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2015/10/shakshuka-say-it-with-me-now.html ('Ingredients for 6 small portions: one egg per portion as appetizer - double for a main course'; 6 large eggs; no times). The video says almost no amounts, so the post supplies them. Eggs: the video makes five wells for five eggs, and the transcript wins over the post's 6; size 'large' is from the post. Servings: the post's rule is one egg per small portion, so 5 eggs = 5 servings (estimated; for a main course he says double, i.e. about 2-3 servings). Peppers: the video uses diced red bell pepper plus one red Jimmy Nardello pepper (mild, not in the post); the post's 1 cup diced red bell pepper is used for the bell pepper, and the Nardello is a separate line, 40 g our estimate, with red bell pepper as the nutrition proxy (both sweet red peppers). Mushrooms: post says 'large handful of sliced mushrooms'; 100 g is our estimate (about 1 1/2 cups sliced at USDA's 70 g per cup); white mushrooms assumed. Salt: 1 tsp from the post is counted; the extra salt and pepper on each egg ('a little bit of seasoning') is counted as 1/8 tsp salt total (our estimate, house rule 4), pepper not counted. Water: post 1/2 cup ('or as needed'). Times are our estimate from the stages he gives: about 10 min onions and mushrooms, 5 min peppers, 1-2 min spices, 15-20 min simmer, then covered until the eggs are done (about 8-10 min, not stated). Not counted (no amount, finishing garnish): crumbled feta (he says he usually prefers goat cheese), the drizzle of extra-virgin olive oil and final drops for the photos, fresh Italian parsley (cilantro is more traditional), and the slice of toast served alongside.",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "2 Tbsp olive oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "drizzle in a little bit of olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/shakshuka-say-it-with-me-now.html",
+      "amount_note": "Video: 'a little bit... by a little bit I mean a lot'. Post: '2 tbsp olive oil'.",
+      "t": 36.6
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "onion",
+      "text": "1 large onion, diced",
+      "quantity": 1,
+      "unit": "large",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "some diced onions",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/shakshuka-say-it-with-me-now.html",
+      "amount_note": "Post: '1 large onion, diced'.",
+      "t": 42.6
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "mushroom-white",
+      "text": "A large handful of sliced mushrooms (about 100 g)",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "sliced",
+      "basis": "estimated",
+      "evidence": "as well as some mushrooms",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'large handful of sliced mushrooms', no weight. 100 g is our estimate (about 1 1/2 cups sliced at USDA's 70 g per cup). White mushrooms assumed.",
+      "t": 44.8
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "salt",
+      "text": "1 tsp salt, plus more to taste",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "add some salt at this point",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/shakshuka-say-it-with-me-now.html",
+      "amount_note": "Post: '1 teaspoon salt, plus more to taste'. The extra to taste is not counted.",
+      "t": 48.8
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "bell-pepper-red",
+      "text": "1 cup diced red bell pepper",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "chopped",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "diced sweet red bell pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/shakshuka-say-it-with-me-now.html",
+      "amount_note": "Post: '1 cup diced red bell peppers'. USDA's 'chopped' cup is used for diced.",
+      "t": 90.799
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "bell-pepper-red",
+      "text": "1 red Jimmy Nardello pepper, diced (about 40 g)",
+      "quantity": 40,
+      "unit": "g",
+      "preparation": "diced",
+      "basis": "estimated",
+      "evidence": "red jimmy nardello pepper which is also mild",
+      "amount_source": "our_estimate",
+      "amount_note": "Not in the post. One Jimmy Nardello pepper is about 40 g (our estimate). Red bell pepper is the nutrition proxy (both sweet red peppers).",
+      "t": 93.24
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "jalapeno",
+      "text": "1 jalapeño, seeded and sliced",
+      "quantity": 1,
+      "unit": "pepper",
+      "preparation": "seeded and sliced",
+      "basis": "stated",
+      "evidence": "one sliced jalapeno",
+      "t": 98.64
+    },
+    {
+      "group": "Spices",
+      "ingredient": "cumin",
+      "text": "1 tsp ground cumin",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "add a spoon of cumin",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/shakshuka-say-it-with-me-now.html",
+      "amount_note": "Video: 'a spoon of cumin'. Post: '1 teaspoon cumin'.",
+      "t": 115.479
+    },
+    {
+      "group": "Spices",
+      "ingredient": "paprika",
+      "text": "1/2 tsp paprika",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "as well as some paprika",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/shakshuka-say-it-with-me-now.html",
+      "amount_note": "Post: '1/2 teaspoon paprika'.",
+      "t": 115.479
+    },
+    {
+      "group": "Spices",
+      "ingredient": "turmeric",
+      "text": "1/2 tsp ground turmeric",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little touch of turmeric",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/shakshuka-say-it-with-me-now.html",
+      "amount_note": "Post: '1/2 teaspoon turmeric'.",
+      "t": 122.039
+    },
+    {
+      "group": "Spices",
+      "ingredient": "cayenne",
+      "text": "1/4 tsp cayenne",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "also going to add some cayenne",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/shakshuka-say-it-with-me-now.html",
+      "amount_note": "Post: '1/4 teaspoon cayenne'.",
+      "t": 127.56
+    },
+    {
+      "group": "Spices",
+      "ingredient": "black-pepper",
+      "text": "1/2 tsp freshly ground black pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "little bit of freshly ground black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/shakshuka-say-it-with-me-now.html",
+      "amount_note": "Post: '1/2 teaspoon freshly ground black pepper'.",
+      "t": 133.8
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomatoes-crushed",
+      "text": "1 (28-oz) can crushed San Marzano tomatoes",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "finally add our crushed tomatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/shakshuka-say-it-with-me-now.html",
+      "amount_note": "Post: '28-oz can (about 3 cups) crushed San Marzano tomatoes'.",
+      "t": 159.92
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "water",
+      "text": "1/2 cup water, or as needed",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "stir in a nice splash of water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/shakshuka-say-it-with-me-now.html",
+      "amount_note": "Video: 'a nice splash of water'. Post: '1/2 cup water or broth, or as needed'.",
+      "t": 182.48
+    },
+    {
+      "group": "Eggs",
+      "ingredient": "egg",
+      "text": "5 large eggs",
+      "quantity": 5,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "which in my case is going to be five",
+      "amount_note": "Count from the video (five wells); the post lists 6 large eggs 'or as many as you can fit in your pan'. Size from the post.",
+      "t": 233.92
+    },
+    {
+      "group": "Eggs",
+      "ingredient": "salt",
+      "text": "A little salt, for the eggs",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a little bit of seasoning with some salt and freshly ground black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount. 1/8 tsp for all five eggs is our estimate (house rule 4).",
+      "t": 288.639
+    },
+    {
+      "group": "Eggs",
+      "ingredient": "black-pepper",
+      "text": "Freshly ground black pepper, for the eggs",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some salt and freshly ground black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 290.08
+    },
+    {
+      "group": "To finish",
+      "ingredient": "feta",
+      "text": "Crumbled feta cheese",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "crumbling over some feta cheese",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 358.96
+    },
+    {
+      "group": "To finish",
+      "ingredient": "olive-oil",
+      "text": "A drizzle of extra-virgin olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little drizzle of extra virgin olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 368.36
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parsley",
+      "text": "Fresh Italian parsley (or cilantro)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "going to go with italian parsley",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 377.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 33,
+      "text": "Heat a heavy skillet over medium-high heat with a generous amount of olive oil. Add the diced onion, the sliced mushrooms and the salt."
+    },
+    {
+      "t": 59,
+      "text": "Cook about 10 minutes, stirring now and then, until the vegetables have released their liquid and begun to turn golden."
+    },
+    {
+      "t": 85,
+      "text": "Stir in the diced bell pepper, the Nardello pepper and the sliced jalapeño and cook about 5 minutes, until they start to soften."
+    },
+    {
+      "t": 108,
+      "text": "Add the cumin, paprika, turmeric, cayenne and black pepper and cook a minute or two so the spices bloom in the oil."
+    },
+    {
+      "t": 159,
+      "text": "Pour in the crushed tomatoes and a splash of water. Simmer over medium heat for 15 to 20 minutes, stirring occasionally, adding a little more water if it gets too thick."
+    },
+    {
+      "t": 213,
+      "text": "Taste the sauce and adjust the salt. Use a spoon to make one well per egg."
+    },
+    {
+      "t": 241,
+      "text": "Crack each egg into a ramekin first, then slide it into a well. Season each egg lightly with salt and pepper."
+    },
+    {
+      "t": 291,
+      "text": "Cover the pan (a sheet pan works as a lid) and keep it on medium heat, checking often, until the eggs are just short of how you like them; they keep cooking in the hot sauce."
+    },
+    {
+      "t": 357,
+      "text": "Finish with crumbled feta, a drizzle of extra-virgin olive oil and chopped parsley."
+    },
+    {
+      "t": 390,
+      "text": "Spoon some sauce into each bowl, top with an egg and more sauce, and serve hot with toast."
+    }
+  ]
+}

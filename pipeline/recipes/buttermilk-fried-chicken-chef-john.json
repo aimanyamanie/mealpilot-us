@@ -1,0 +1,289 @@
+{
+  "slug": "buttermilk-fried-chicken-chef-john",
+  "market": "US",
+  "title": "Buttermilk Fried Chicken",
+  "summary": "A whole chicken cut into pieces, rubbed with six spices, soaked in buttermilk for six hours, dredged in seasoned flour and deep-fried in peanut oil until crisp and cooked through.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/uxEhH6MPH28.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": 20,
+  "cook_minutes": 25,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Buttermilk Fried Chicken' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2009/07/buttermilk-fried-chicken-southern-fried.html (no servings or times; ingredients: 3 1/2 lb chicken cut in 8 pieces; 1 tsp salt, 1 tsp black pepper, 1 tsp paprika, 1/4 tsp cayenne, 1/2 tsp white pepper, 1 tsp ground dried herbs (oregano, thyme, rosemary, sage), 2 cups buttermilk; seasoned flour of 2 cups flour, 1 tsp salt, 1/2 tsp paprika, 1/4 tsp cayenne, 1/2 tsp white pepper, 1/2 tsp garlic powder, 1/2 tsp onion powder; 2 1/2 quarts peanut oil). The video names the ingredients without amounts (except the oil); every other amount is from the post. Servings: not stated; we estimate 4 for a 3 1/2 lb chicken (about 2-3 pieces each). Chicken: 3 1/2 lb, entered as bought, bone-in, for the lead to convert. In the video he cuts it into 10 pieces (4 breast pieces, 2 thighs, 2 drumsticks, 2 wings) and removes the wing tips ('useless') and the backbone, which are not fried; they are inside the 3 1/2 lb, so the edible weight will be somewhat overstated unless the lead allows for them (we did not subtract them ourselves). Spice rub: the six spices are tossed onto the chicken before the buttermilk goes on, so we count them in full as a seasoning that stays on the meat (a judgment call; some washes into the buttermilk). Buttermilk: a liquid marinade the pieces are lifted out of, so it is excluded (house rule 3), although a little clings and helps the flour stick. Dried herbs: the post's blend of ground oregano, thyme, rosemary and sage is entered as ground dried oregano (first named) as the proxy. Seasoned flour: a dry dredge, counted at 25% (house rule 3); each line's text keeps the full amount. Frying oil: the video says about 2 1/2 quarts; the post says peanut oil. The pot of oil is excluded; absorbed oil is 10% of the as-bought chicken weight plus counted rub and dredge (arithmetic on the line). Post update: the oil starts at 350°F, drops to about 300°F when the chicken goes in, and should be held at 305-310°F. Times: cook 25 min is the upper end of the video's '20 to 25 minutes total in the hot oil'; prep 20 min is our estimate of the hands-on work (cutting up the chicken, seasoning, dredging). Not in the times (house rule 13): 6 hours in the buttermilk (4 hours minimum, overnight is fine) and a 10-minute rest after frying.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-whole",
+      "text": "One 3 1/2 lb chicken, cut into 4 breast pieces, 2 thighs, 2 drumsticks and 2 wings (wing tips and backbone removed)",
+      "quantity": 1080,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "break down a whole chicken, for fried chicken",
+      "preparation": "cut into pieces; wing tips and backbone removed",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/07/buttermilk-fried-chicken-southern-fried.html",
+      "amount_note": "as bought, bone-in. No weight in the video. Post: '3 1/2 pound chicken, cut in 8 pieces'. The wing tips and backbone he cuts off are inside this weight but are not fried. As bought: 3 1/2 lb = 1588 g. Counted 1080 g after 32% bone and refuse, USDA SR28 refuse for NDB 05006 (whole broiler).",
+      "t": 12.5
+    },
+    {
+      "group": "Spice rub",
+      "ingredient": "black-pepper",
+      "text": "1 tsp black pepper",
+      "quantity": 1,
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/07/buttermilk-fried-chicken-southern-fried.html",
+      "amount_note": "No amount in the video. Post: '1 tsp black pepper'.",
+      "t": 67.0
+    },
+    {
+      "group": "Spice rub",
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "pepper salt paprika",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/07/buttermilk-fried-chicken-southern-fried.html",
+      "amount_note": "No amount in the video. Post: '1 tsp salt'.",
+      "t": 67.0
+    },
+    {
+      "group": "Spice rub",
+      "ingredient": "paprika",
+      "text": "1 tsp paprika",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "salt paprika dried herbs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/07/buttermilk-fried-chicken-southern-fried.html",
+      "amount_note": "No amount in the video. Post: '1 tsp paprika'.",
+      "t": 68.36
+    },
+    {
+      "group": "Spice rub",
+      "ingredient": "oregano-dried",
+      "text": "1 tsp ground dried herbs (oregano, thyme, rosemary, sage)",
+      "quantity": 1,
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "dried herbs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/07/buttermilk-fried-chicken-southern-fried.html",
+      "amount_note": "No amount in the video. Post: '1 tsp ground dried herbs (oregano, thyme, rosemary, sage)'. Entered as ground dried oregano, the first-named herb, as the proxy for the blend.",
+      "t": 72.61
+    },
+    {
+      "group": "Spice rub",
+      "ingredient": "white-pepper",
+      "text": "1/2 tsp white pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "dried herbs white pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/07/buttermilk-fried-chicken-southern-fried.html",
+      "amount_note": "No amount in the video. Post: '1/2 tsp white pepper'.",
+      "t": 72.61
+    },
+    {
+      "group": "Spice rub",
+      "ingredient": "cayenne",
+      "text": "1/4 tsp cayenne",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "white pepper cayenne and that gets tossed",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/07/buttermilk-fried-chicken-southern-fried.html",
+      "amount_note": "No amount in the video. Post: '1/4 tsp cayenne'.",
+      "t": 75.0
+    },
+    {
+      "group": "Buttermilk soak",
+      "ingredient": "buttermilk",
+      "text": "2 cups buttermilk",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "top it with buttermilk",
+      "in_nutrition": false,
+      "excluded_reason": "liquid marinade, poured off",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/07/buttermilk-fried-chicken-southern-fried.html",
+      "amount_note": "No amount in the video. Post: '2 cups buttermilk'.",
+      "t": 87.9
+    },
+    {
+      "group": "Seasoned flour (25% counted)",
+      "ingredient": "flour-all-purpose",
+      "text": "2 cups flour",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "which is just flour",
+      "amount_source": "our_estimate",
+      "amount_note": "Post (written recipe): '2 cups flour'; 25% counted as dredge that sticks (house rule): 1/2 cup.",
+      "t": 98.1
+    },
+    {
+      "group": "Seasoned flour (25% counted)",
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "just flour salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Post (written recipe): '1 tsp salt'; 25% counted as dredge that sticks (house rule): 1/4 tsp.",
+      "t": 98.1
+    },
+    {
+      "group": "Seasoned flour (25% counted)",
+      "ingredient": "paprika",
+      "text": "1/2 tsp paprika",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "some paprika",
+      "amount_source": "our_estimate",
+      "amount_note": "Post (written recipe): '1/2 tsp paprika'; 25% counted as dredge that sticks (house rule): 1/8 tsp.",
+      "t": 100.98
+    },
+    {
+      "group": "Seasoned flour (25% counted)",
+      "ingredient": "cayenne",
+      "text": "1/4 tsp cayenne",
+      "quantity": "1/16",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "some cayenne",
+      "amount_source": "our_estimate",
+      "amount_note": "Post (written recipe): '1/4 tsp cayenne'; 25% counted as dredge that sticks (house rule): 1/16 tsp.",
+      "t": 103.05
+    },
+    {
+      "group": "Seasoned flour (25% counted)",
+      "ingredient": "garlic-powder",
+      "text": "1/2 tsp garlic powder",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "some garlic powder",
+      "amount_source": "our_estimate",
+      "amount_note": "Post (written recipe): '1/2 tsp garlic powder'; 25% counted as dredge that sticks (house rule): 1/8 tsp.",
+      "t": 104.45
+    },
+    {
+      "group": "Seasoned flour (25% counted)",
+      "ingredient": "white-pepper",
+      "text": "1/2 tsp white pepper",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "some white pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "Post (written recipe): '1/2 tsp white pepper'; 25% counted as dredge that sticks (house rule): 1/8 tsp.",
+      "t": 106.06
+    },
+    {
+      "group": "Seasoned flour (25% counted)",
+      "ingredient": "onion-powder",
+      "text": "1/2 tsp onion powder",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "some onion powder",
+      "amount_source": "our_estimate",
+      "amount_note": "Post (written recipe): '1/2 tsp onion powder'; 25% counted as dredge that sticks (house rule): 1/8 tsp.",
+      "t": 107.71
+    },
+    {
+      "group": "Frying",
+      "ingredient": "peanut-oil",
+      "text": "About 2 1/2 quarts peanut oil, for frying (350°F, then held at 305-310°F)",
+      "quantity": "2 1/2",
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "about two-and-a-half quarts of oil",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "amount_note": "Video: about 2 1/2 quarts in an 8-quart Dutch oven. The post names peanut oil.",
+      "t": 137.439
+    },
+    {
+      "group": "Frying",
+      "ingredient": "peanut-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 167,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "about two-and-a-half quarts of oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw weight of the fried food with its counted coating (house rule), using the as-bought chicken weight (house rule 12). Chicken 3 1/2 lb = 1,587.6 g; spice rub 14.1 g (USDA tsp weights: salt 6, black pepper 2.3, paprika 2.3, oregano ground 1.8, white pepper 1.2, cayenne 0.45); counted dredge = 1/2 cup flour 62.5 g + spices 2.9 g. (1,587.6 + 14.1 + 62.5 + 2.9) x 0.10 = 166.7 g, rounded to 167 g.",
+      "t": 137.439
+    }
+  ],
+  "steps": [
+    {
+      "t": 12,
+      "text": "Cut up the chicken: remove the wing tips, take off the wings at the joint, then the legs, and split each leg into drumstick and thigh."
+    },
+    {
+      "t": 34,
+      "text": "Snap off the backbone with a heavy cleaver, halve the breast through the bone in one firm stroke, then cut each half in two, for 10 pieces in all."
+    },
+    {
+      "t": 67,
+      "text": "In a bowl, toss the pieces with the black pepper, salt, paprika, dried herbs, white pepper and cayenne."
+    },
+    {
+      "t": 84,
+      "text": "Pour the buttermilk over, cover and refrigerate about 6 hours (at least 4, or overnight)."
+    },
+    {
+      "t": 96,
+      "text": "Mix the flour with the salt, paprika, cayenne, garlic powder, white pepper and onion powder."
+    },
+    {
+      "t": 111,
+      "text": "Lift the chicken from the buttermilk and dredge each piece until thickly coated; shake off the excess and set on a plate."
+    },
+    {
+      "t": 133,
+      "text": "Heat about 2 1/2 quarts of peanut oil in a large (8-quart) Dutch oven to 350°F and add all the chicken at once. The oil will drop to about 300°F; keep it around 305-310°F."
+    },
+    {
+      "t": 158,
+      "text": "After about 10 minutes, when a crust has formed, gently move the pieces so none stick together, then fry another 10-15 minutes, 20-25 minutes in all, until cooked through."
+    },
+    {
+      "t": 179,
+      "text": "Lift the chicken out with a spider onto a rack set over paper towels on a sheet pan. Let it rest about 10 minutes before eating."
+    }
+  ]
+}

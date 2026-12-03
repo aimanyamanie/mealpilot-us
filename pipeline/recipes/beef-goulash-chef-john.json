@@ -1,0 +1,368 @@
+{
+  "slug": "beef-goulash-chef-john",
+  "market": "US",
+  "title": "Hungarian-Style Beef Goulash",
+  "summary": "Seared beef chuck simmered for about two hours with golden onions, toasted caraway and paprika, tomato paste and chicken broth into a thick, brick-red stew.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/nJzDfRIb9T0.json"
+  },
+  "cuisine": "Hungarian",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 125,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Beef Goulash - Hungarian Beef Goulash Recipe - Paprika Beef Stew' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2013/01/beef-goulash-thick-hungarian-soup-thin.html (4 large portions; 'simmer for about 2 hours, or until tender'). The post's ingredients match what he cooks. Servings: 4, stated by the post. Times: cook 125 minutes from the video (searing in two batches, 5-6 minutes of onions, 3-4 minutes toasting spices, about 90 minutes simmering plus 10-15 more to finish); prep 20 minutes is our estimate (cubing the chuck, chopping onions, grinding caraway). Amounts said in the video: a couple of teaspoons of caraway, 1 cup of broth to deglaze, one bay leaf, about a teaspoon of sugar; all others come from the post. Salt on the beef: the post says only 'seasoned generously with salt and pepper'; we count 1 tsp table salt for 2 1/2 lb beef (our estimate, house rule 4); the pepper on the beef has no amount and is not counted. Onions: '2 onions' with no size; USDA medium assumed. Paprika: he hopes for Hungarian, Spanish is fine; generic paprika slug. Sour cream: he finishes each bowl with 'a spoon of sour cream' and the post lists it as an optional garnish; counted because he adds it (house rule 11), as 1 tablespoon per portion, 4 tablespoons total (our estimate). Fresh marjoram garnish has no amount and is not counted (house rule 8). Not counted: the splash of stock or water he adds if the liquid gets low. He serves it on butter noodles; noodles are a serving suggestion and not part of this recipe.",
+  "ingredients": [
+    {
+      "group": "Beef",
+      "ingredient": "beef-chuck",
+      "text": "2 1/2 pounds boneless beef chuck, cut into 2-inch cubes",
+      "quantity": "2 1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "cut up some beef chuck",
+      "preparation": "cut into 2-inch cubes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/01/beef-goulash-thick-hungarian-soup-thin.html",
+      "amount_note": "No amount in the video; post: '2 1/2 pounds boneless beef chuck, cut into 2-inch cubes'.",
+      "t": 26.96
+    },
+    {
+      "group": "Beef",
+      "ingredient": "salt",
+      "text": "Salt, to season the beef generously (about 1 teaspoon)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season that with some salt and black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'seasoned generously with salt and pepper', no amount. 1 tsp table salt for 2 1/2 lb beef is our estimate (house rule 4).",
+      "t": 55.559
+    },
+    {
+      "group": "Beef",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, to season the beef",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "season that with some salt and black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 55.559
+    },
+    {
+      "group": "Beef",
+      "ingredient": "canola-oil",
+      "text": "2 tablespoons vegetable oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a little bit of vegetable oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/01/beef-goulash-thick-hungarian-soup-thin.html",
+      "amount_note": "Post: '2 tablespoons vegetable oil' for searing; it stays in the pan for the onions and spices.",
+      "t": 66.0
+    },
+    {
+      "group": "Onions",
+      "ingredient": "onion",
+      "text": "2 onions, roughly chopped in big pieces",
+      "quantity": 2,
+      "unit": "medium",
+      "basis": "stated",
+      "evidence": "add in your onions",
+      "preparation": "roughly chopped",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/01/beef-goulash-thick-hungarian-soup-thin.html",
+      "amount_note": "Post: '2 onions, chopped'. Size not stated; USDA medium assumed.",
+      "t": 88.84
+    },
+    {
+      "group": "Onions",
+      "ingredient": "olive-oil",
+      "text": "2 teaspoons olive oil",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little drizzle of olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/01/beef-goulash-thick-hungarian-soup-thin.html",
+      "amount_note": "Post: '2 tsp olive oil'.",
+      "t": 102.04
+    },
+    {
+      "group": "Onions",
+      "ingredient": "salt",
+      "text": "1/2 teaspoon salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "big pinch of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/01/beef-goulash-thick-hungarian-soup-thin.html",
+      "amount_note": "Video: 'big pinch of salt'; post: '1/2 tsp salt'.",
+      "t": 103.64
+    },
+    {
+      "group": "Spices",
+      "ingredient": "caraway-seed",
+      "text": "2 teaspoons caraway seeds, crushed",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "throw a couple teaspoons in a mortar and pestle",
+      "preparation": "crushed in a mortar, then toasted",
+      "amount_note": "Video: 'a couple teaspoons'; post: '2 teaspoons caraway seeds, toasted and ground'.",
+      "t": 130.679
+    },
+    {
+      "group": "Spices",
+      "ingredient": "paprika",
+      "text": "2 tablespoons Hungarian paprika",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "along with some paprika",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/01/beef-goulash-thick-hungarian-soup-thin.html",
+      "amount_note": "Post: '2 tablespoons Hungarian paprika'.",
+      "t": 140.92
+    },
+    {
+      "group": "Spices",
+      "ingredient": "black-pepper",
+      "text": "1 teaspoon freshly ground black pepper",
+      "quantity": 1,
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "toss in some black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/01/beef-goulash-thick-hungarian-soup-thin.html",
+      "amount_note": "Post: '1 teaspoon freshly ground black pepper'.",
+      "t": 146.72
+    },
+    {
+      "group": "Spices",
+      "ingredient": "marjoram-dried",
+      "text": "1 teaspoon dried marjoram leaves",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some dry margarum",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/01/beef-goulash-thick-hungarian-soup-thin.html",
+      "amount_note": "Captions read 'margarum'; post: '1 tsp dried marjoram leaves'.",
+      "t": 148.56
+    },
+    {
+      "group": "Spices",
+      "ingredient": "thyme-dried",
+      "text": "1/2 teaspoon dried thyme leaves",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "qualifier": "leaves",
+      "basis": "stated",
+      "evidence": "some dry thyme",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/01/beef-goulash-thick-hungarian-soup-thin.html",
+      "amount_note": "Post: '1/2 teaspoon dried thyme leaves'.",
+      "t": 148.56
+    },
+    {
+      "group": "Spices",
+      "ingredient": "cayenne",
+      "text": "1/2 teaspoon cayenne",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some cayenne",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/01/beef-goulash-thick-hungarian-soup-thin.html",
+      "amount_note": "Post: '1/2 teaspoon cayenne'.",
+      "t": 152.4
+    },
+    {
+      "group": "Stew",
+      "ingredient": "chicken-broth",
+      "text": "1 cup chicken broth, to deglaze",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "deglaze with a cup of chicken broth",
+      "amount_note": "Post: 4 cups chicken broth, 1 to deglaze and 3 added to the stew.",
+      "t": 176.12
+    },
+    {
+      "group": "Stew",
+      "ingredient": "tomato-paste",
+      "text": "1/4 cup tomato paste",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "some tomato paste",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/01/beef-goulash-thick-hungarian-soup-thin.html",
+      "amount_note": "Post: '1/4 cup tomato paste'.",
+      "t": 190.239
+    },
+    {
+      "group": "Stew",
+      "ingredient": "garlic",
+      "text": "3 garlic cloves, very finely crushed",
+      "quantity": 3,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "very finely crushed garlic",
+      "preparation": "finely crushed",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/01/beef-goulash-thick-hungarian-soup-thin.html",
+      "amount_note": "Post: '3 garlic cloves, crushed'.",
+      "t": 190.239
+    },
+    {
+      "group": "Stew",
+      "ingredient": "bay-leaf",
+      "text": "1 bay leaf",
+      "quantity": 1,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "one bay leaf",
+      "t": 192.12,
+      "in_nutrition": false,
+      "excluded_reason": "bay leaf, removed before serving"
+    },
+    {
+      "group": "Stew",
+      "ingredient": "salt",
+      "text": "1/2 teaspoon salt, or to taste",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "little bit of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/01/beef-goulash-thick-hungarian-soup-thin.html",
+      "amount_note": "Video: 'little bit of salt'; post: '1/2 tsp salt, or to taste'.",
+      "t": 198.12
+    },
+    {
+      "group": "Stew",
+      "ingredient": "chicken-broth",
+      "text": "3 cups chicken broth",
+      "quantity": 3,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "the rest of our chicken broth",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/01/beef-goulash-thick-hungarian-soup-thin.html",
+      "amount_note": "Post: '4 cups chicken broth (1 to deglaze pan, 3 more added to stew)'; this line is the 3 cups.",
+      "t": 200.76
+    },
+    {
+      "group": "Stew",
+      "ingredient": "sugar",
+      "text": "1 teaspoon sugar",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little bit of sugar like a teaspoon",
+      "t": 202.04
+    },
+    {
+      "group": "Stew",
+      "ingredient": "balsamic-vinegar",
+      "text": "2 tablespoons balsamic vinegar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a little bit of balsamic vinegar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/01/beef-goulash-thick-hungarian-soup-thin.html",
+      "amount_note": "Post: '2 tablespoons balsamic vinegar'.",
+      "t": 208.12
+    },
+    {
+      "group": "To serve",
+      "ingredient": "sour-cream",
+      "text": "4 tablespoons sour cream (a spoonful per bowl)",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "finish with a spoon of sour cream",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a spoon of sour cream' on his bowl; post lists sour cream as a garnish with no amount. 1 tbsp per portion x 4 portions is our estimate.",
+      "t": 302.68
+    },
+    {
+      "group": "To serve",
+      "ingredient": "marjoram-fresh",
+      "text": "Fresh marjoram, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "top with some fresh mgam",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 308.24
+    }
+  ],
+  "steps": [
+    {
+      "t": 26,
+      "text": "Cut the beef chuck into rough 2-inch chunks yourself rather than buying stew meat; leave the connective tissue on."
+    },
+    {
+      "t": 55,
+      "text": "Season the beef generously with salt and black pepper on the board and toss."
+    },
+    {
+      "t": 62,
+      "text": "Brown the beef in two batches in the vegetable oil in a very hot skillet over high heat, a few minutes per side, moving each batch into the stew pot."
+    },
+    {
+      "t": 86,
+      "text": "In the same unwashed pan over medium heat, cook the roughly chopped onions with the olive oil and a big pinch of salt for 5-6 minutes, until golden at the edges. Add them to the pot."
+    },
+    {
+      "t": 128,
+      "text": "Crush the caraway seeds in a mortar. Put them in the empty pan with the paprika, black pepper, marjoram, thyme and cayenne and toast over medium heat, stirring, for 3-4 minutes, until you can just smell the caraway."
+    },
+    {
+      "t": 176,
+      "text": "Deglaze the pan with 1 cup of the broth, scraping up the browned bits, and pour it into the pot."
+    },
+    {
+      "t": 188,
+      "text": "Add the tomato paste, garlic, bay leaf, salt, the remaining broth, the sugar and the balsamic vinegar, and stir."
+    },
+    {
+      "t": 222,
+      "text": "Bring to a simmer over high heat, then lower the heat to keep a steady simmer, uncovered, for about 1 1/2 hours. Add a splash of stock or water if the liquid gets low."
+    },
+    {
+      "t": 250,
+      "text": "Test the beef with a fork: it should go in easily without the meat falling apart. Cook 10-15 minutes more over medium heat to finish and reduce the sauce, then taste for salt and pepper."
+    },
+    {
+      "t": 293,
+      "text": "Serve over buttered noodles, rice or potatoes, topped with a spoon of sour cream and some fresh marjoram."
+    }
+  ]
+}

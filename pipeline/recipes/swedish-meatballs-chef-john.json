@@ -1,0 +1,370 @@
+{
+  "slug": "swedish-meatballs-chef-john",
+  "market": "US",
+  "title": "Swedish Meatballs in Creamy Brown Gravy",
+  "summary": "Beef and pork meatballs spiced with nutmeg and allspice, browned in the oven, then simmered in a beef-broth and cream gravy built on a golden roux.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/55MIeoPaBC4.json"
+  },
+  "cuisine": "Swedish",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 45,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Swedish Meatballs Recipe -- Beef & Pork Meatballs with Creamy Brown Gravy' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2012/11/swedish-meatballs-and-most-under.html (4 large portions; meatballs browned at 425°F for 20-25 minutes; no total time). Servings: 4, stated by the post. Times are our estimates: about 25 minutes hands-on (onion, mixing, scooping and rolling 1 oz balls) and 45 minutes cooking (6-7 minutes of onion, about 15 minutes for the roux and gravy, 20 minutes in the oven, about 10 minutes simmering the meatballs in the gravy). Not in the times: chilling the mixture at least 1 hour. Amounts said in the video: half an onion, two large eggs, 1 oz meatballs; all others come from the post. Meat: judgment call. He used lean beef and 95% lean pork and says that was a mistake; the post asks for 1 lb ground chuck and 1 lb ground pork and urges 75/25 meat. We follow the post, as beef-ground-80 (ground chuck, also used for 75-80% lean) and pork-ground (USDA regular ground pork, about 21% fat), not the leaner meat on screen. Milk: type not stated; whole milk assumed. Butter: not said whether salted; unsalted assumed. Onion: half an onion, size not stated; USDA medium assumed. Onion salt: 'a little pinch', counted as 1 pinch (our estimate, house rule 4). Cayenne: the post says 'pinch'; counted as 1 pinch (house rule 4 and 17). Gravy salt: the post says 'salt and pepper to taste'; he adds 'a little bit of salt' on camera, counted as 1/4 tsp (our estimate, house rule 4); the gravy pepper has no amount and is not counted. The 'few drops of with your sauce' in the captions is Worcestershire (post: 1/4 tsp). Not counted: the oil on the foil-lined sheet pan (no amount; most stays on the foil), the cold water for rolling, and the lingonberry jam served on the side (house rule 1). He serves it with buttered boiled potatoes and dill; those are a side dish and not part of this recipe.",
+  "ingredients": [
+    {
+      "group": "Meatballs",
+      "ingredient": "butter-unsalted",
+      "text": "2 tablespoons butter, for the onion",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a little bit of butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/swedish-meatballs-and-most-under.html",
+      "amount_note": "Post: '2 tbsp butter' (meatballs). Goes into the mixture with the onion.",
+      "t": 28.119
+    },
+    {
+      "group": "Meatballs",
+      "ingredient": "onion",
+      "text": "1/2 yellow onion, finely chopped",
+      "quantity": "1/2",
+      "unit": "medium",
+      "basis": "stated",
+      "evidence": "a half of a finely chopped...onion",
+      "preparation": "finely chopped",
+      "amount_note": "Half an onion stated (post: '1/2 yellow onion, finely chopped'). Size not stated; USDA medium assumed.",
+      "t": 29.679
+    },
+    {
+      "group": "Meatballs",
+      "ingredient": "salt",
+      "text": "1 pinch salt, for the onion",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a little pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a little pinch of salt'; not in the post's list. Counted as 1 pinch (house rule 4).",
+      "t": 31.84
+    },
+    {
+      "group": "Meatballs",
+      "ingredient": "milk-whole",
+      "text": "1/4 cup milk",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "pour in some milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/swedish-meatballs-and-most-under.html",
+      "amount_note": "Post: '1/4 cup milk'. Type not stated; whole milk assumed.",
+      "t": 53.719
+    },
+    {
+      "group": "Meatballs",
+      "ingredient": "egg",
+      "text": "2 large eggs",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two large eggs",
+      "t": 53.719
+    },
+    {
+      "group": "Meatballs",
+      "ingredient": "breadcrumbs",
+      "text": "1/3 cup plain breadcrumbs",
+      "quantity": "1/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "some plain breadcrumbs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/swedish-meatballs-and-most-under.html",
+      "amount_note": "Post: '1/3 cup plain bread crumbs'.",
+      "t": 56.64
+    },
+    {
+      "group": "Meatballs",
+      "ingredient": "nutmeg",
+      "text": "1/4 teaspoon ground nutmeg",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "freshly ground nutmeg",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/swedish-meatballs-and-most-under.html",
+      "amount_note": "Post: '1/4 teaspoon ground nutmeg'.",
+      "t": 70.08
+    },
+    {
+      "group": "Meatballs",
+      "ingredient": "allspice",
+      "text": "1/4 teaspoon ground allspice",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some all spice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/swedish-meatballs-and-most-under.html",
+      "amount_note": "Post: '1/4 teaspoon ground allspice'.",
+      "t": 70.08
+    },
+    {
+      "group": "Meatballs",
+      "ingredient": "black-pepper",
+      "text": "3/4 teaspoon black pepper",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "some freshly ground black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/swedish-meatballs-and-most-under.html",
+      "amount_note": "Post: '3/4 teaspoon black pepper'.",
+      "t": 75.119
+    },
+    {
+      "group": "Meatballs",
+      "ingredient": "salt",
+      "text": "1 1/2 teaspoons fine salt",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "and of course salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/swedish-meatballs-and-most-under.html",
+      "amount_note": "Post: '1 1/2 teaspoon fine salt'.",
+      "t": 78.28
+    },
+    {
+      "group": "Meatballs",
+      "ingredient": "cayenne",
+      "text": "1 pinch cayenne",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "little bit of cayenne",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'little bit of cayenne'; post: 'pinch of cayenne'. Counted as 1 pinch (house rules 4 and 17).",
+      "t": 83.68
+    },
+    {
+      "group": "Meatballs",
+      "ingredient": "beef-ground-80",
+      "text": "1 pound ground chuck",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "half beef and half...pork",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/swedish-meatballs-and-most-under.html",
+      "amount_note": "Post: '1 pound ground chuck', and it urges regular (about 75/25) meat. He used lean beef on camera; we follow the post (see notes).",
+      "t": 88.079
+    },
+    {
+      "group": "Meatballs",
+      "ingredient": "pork-ground",
+      "text": "1 pound ground pork (regular, not lean)",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "an even leaner ground...pork that was 95% lean pork",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/swedish-meatballs-and-most-under.html",
+      "amount_note": "Post: '1 pound ground pork', and it urges a 75/25 lean-to-fat ratio. He used 95% lean pork on camera and calls that a mistake; we follow the post (see notes).",
+      "t": 91.84
+    },
+    {
+      "group": "Meatballs",
+      "ingredient": "canola-oil",
+      "text": "A little oil for the foil-lined sheet pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of oil on it",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; pan grease",
+      "t": 250.519
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "butter-unsalted",
+      "text": "2 tablespoons butter",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "melt some more butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/swedish-meatballs-and-most-under.html",
+      "amount_note": "Post: '2 tbsp butter' (sauce).",
+      "t": 142.84
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "flour-all-purpose",
+      "text": "3 tablespoons all-purpose flour",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "some white all-purpose...flour",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/swedish-meatballs-and-most-under.html",
+      "amount_note": "Post: '3 tbsp all-purpose flour'.",
+      "t": 144.599
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "beef-broth",
+      "text": "3 1/4 cups beef broth or stock",
+      "quantity": "3 1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "beef stock or beef broth",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/swedish-meatballs-and-most-under.html",
+      "amount_note": "Post: '3 1/4 cups beef broth'.",
+      "t": 163.56
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "heavy-cream",
+      "text": "1/2 cup heavy cream",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "a splash of cream",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/swedish-meatballs-and-most-under.html",
+      "amount_note": "Video: 'a splash of cream'; post: '1/2 cup heavy cream'.",
+      "t": 178.44
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 191.44
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "salt",
+      "text": "Salt, to taste (about 1/4 teaspoon)",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "bit of salt and sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'salt and pepper to taste'; he adds 'a little bit of salt'. 1/4 tsp is our estimate (house rule 4).",
+      "t": 193.28
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "sugar",
+      "text": "1/2 teaspoon sugar",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "little touch of sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/swedish-meatballs-and-most-under.html",
+      "amount_note": "Post: '1/2 tsp sugar'.",
+      "t": 195.799
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "worcestershire-sauce",
+      "text": "1/4 teaspoon Worcestershire sauce",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a few drops of with your sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/11/swedish-meatballs-and-most-under.html",
+      "amount_note": "Captions read 'a few drops of with your sauce' (Worcestershire); post: '1/4 tsp Worcestershire sauce'.",
+      "t": 195.799
+    },
+    {
+      "group": "To serve",
+      "ingredient": "lingonberry-jam",
+      "text": "Lingonberry sauce or jam, on the side",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lingan berry sauce",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 309.84
+    }
+  ],
+  "steps": [
+    {
+      "t": 25,
+      "text": "Melt the butter in a large skillet over medium heat and sweat the onion with a pinch of salt for 6-7 minutes, until translucent. Keep the skillet unwashed for the gravy."
+    },
+    {
+      "t": 49,
+      "text": "Put the onion in a mixing bowl with the milk, eggs and breadcrumbs and mix."
+    },
+    {
+      "t": 66,
+      "text": "Season with the nutmeg, allspice, black pepper, salt and cayenne, and mix again."
+    },
+    {
+      "t": 85,
+      "text": "Add the ground beef and pork (use regular, not lean, meat for tender meatballs) and mix well. Cover and refrigerate at least 1 hour so the crumbs hydrate."
+    },
+    {
+      "t": 138,
+      "text": "For the gravy, melt the butter in the same skillet, stir in the flour and cook over medium heat 4-5 minutes into a light golden roux."
+    },
+    {
+      "t": 163,
+      "text": "Whisk in the beef broth a splash at a time at first; once about half is in, add the rest."
+    },
+    {
+      "t": 177,
+      "text": "Turn the heat to medium-high, whisk in the cream, and season with pepper, salt, the sugar and the Worcestershire. Simmer 6-7 minutes until slightly thickened, then turn off the heat."
+    },
+    {
+      "t": 217,
+      "text": "Scoop the chilled mixture into 1 oz portions and roll them smooth with wet hands. Set them on a lightly oiled, foil-lined sheet pan."
+    },
+    {
+      "t": 263,
+      "text": "Brown the meatballs in a 425°F oven for about 20 minutes."
+    },
+    {
+      "t": 270,
+      "text": "Transfer them to the gravy and simmer over medium-low until the sauce is the consistency you like. Taste and adjust the seasoning."
+    },
+    {
+      "t": 297,
+      "text": "Serve on warm plates with the gravy spooned over, with buttered boiled potatoes, dill and lingonberry sauce on the side."
+    }
+  ]
+}

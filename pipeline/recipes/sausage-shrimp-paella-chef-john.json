@@ -1,0 +1,285 @@
+{
+  "slug": "sausage-shrimp-paella-chef-john",
+  "market": "US",
+  "title": "Quick Oven-Baked Sausage and Shrimp Paella",
+  "summary": "A beginner-friendly paella: Arborio rice toasted with browned smoked sausage, onion and garlic, topped with jumbo shrimp and red pepper, then baked in a saffron broth made from the shrimp shells and finished on the stove.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/tiJMJznAi0Y.json"
+  },
+  "cuisine": "Spanish",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 55,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Quick & Easy Paella - Oven Baked Sausage & Shrimp Paella Recipe' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2013/08/sausage-shrimp-paella-before-you-run.html ('Ingredients for 4 large portions'; 12-13 inch skillet; bake 20 minutes at 425°F, then finish on the stove). Servings: 4, stated on the post. The captions are auto-generated and quoted as they appear ('linguisa', 'arboreio'). Saffron broth: the video states 1/2 tsp saffron (the post says 1/2 to 1 tsp; the transcript wins) and 2 1/4 cups chicken broth, simmered 20 minutes with the shrimp shells and strained; exactly 2 cups go into the paella and the extra 1/4 cup allows for evaporation. All 2 1/4 cups of broth are counted, since only water evaporates; the 2 cups poured in are that same broth, so there is no separate line for them. The shrimp shells and the saffron threads are strained out and not counted (the saffron's color and flavor stay in the broth; its weight, about 0.35 g, is negligible). His broth was already seasoned; the post says to salt unseasoned broth generously, which is not counted. Sausage: he used linguiça (new slug, smoked pork link sausage proxy); the post lists 8 oz sliced chorizo or any smoky, spicy sausage, and that 8 oz is used. Rice: Arborio, entered as the existing medium-grain white rice ingredient (Arborio is a medium-grain rice; no separate record). Paprika is optional and he says he did not add it, so it is not counted (house rule 11). Salt and cayenne sprinkled over the shrimp: 'a little bit' in the video, 'to taste' on the post; salt is estimated at 1/4 tsp (house rule 4) and the cayenne at a pinch (our estimates). Finishing drizzle of olive oil and chopped parsley have no amounts and are not counted (house rule 8). Lemon wedges appear only on the post as optional and are not in the video, so they are left out. Times are our estimate: about 20 minutes for the broth (it can be made ahead and reheated), about 10 minutes for the sausage, onion, garlic and rice, 20 minutes in the oven and about 3 minutes to finish on the stove, so about 55 minutes of cooking; about 15 minutes of hands-on prep (peeling and deveining the shrimp, slicing and dicing).",
+  "ingredients": [
+    {
+      "group": "Saffron broth",
+      "ingredient": "olive-oil",
+      "text": "2 tsp olive oil",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/08/sausage-shrimp-paella-before-you-run.html",
+      "amount_note": "Post: '2 tsp olive oil' (saffron broth). The video says 'a little bit of olive oil'.",
+      "evidence": "a little bit of olive ... oil",
+      "t": 40.32
+    },
+    {
+      "group": "Saffron broth",
+      "ingredient": "shrimp",
+      "text": "Reserved shells from the 1 lb of jumbo shrimp",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "the shells we reserved from our ... shrimp",
+      "in_nutrition": false,
+      "excluded_reason": "shells, strained out of the broth",
+      "t": 37.44
+    },
+    {
+      "group": "Saffron broth",
+      "ingredient": "saffron",
+      "text": "1/2 tsp saffron threads",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "about a half a ... teaspoon",
+      "in_nutrition": false,
+      "excluded_reason": "strained out of the broth",
+      "t": 72.479
+    },
+    {
+      "group": "Saffron broth",
+      "ingredient": "chicken-broth",
+      "text": "2 1/4 cups seasoned chicken broth",
+      "quantity": "2 1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two and a/4 cups ... of chicken broth",
+      "t": 84.24
+    },
+    {
+      "group": "Paella",
+      "ingredient": "olive-oil",
+      "text": "1 Tbsp olive oil",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/08/sausage-shrimp-paella-before-you-run.html",
+      "amount_note": "Post: '1 tbsp olive oil' (paella). The video says 'some olive oil'.",
+      "evidence": "throw ... in some olive oil",
+      "t": 145.04
+    },
+    {
+      "group": "Paella",
+      "ingredient": "linguica",
+      "text": "8 oz sliced linguiça (or chorizo, or any smoky, spicy sausage)",
+      "quantity": 8,
+      "unit": "oz",
+      "preparation": "sliced",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/08/sausage-shrimp-paella-before-you-run.html",
+      "amount_note": "Post: '8 oz sliced chorizo sausage, or any smoky, spicy sausage'. The video uses 'a big handful' of sliced linguiça.",
+      "evidence": "a big handful of sliced sausage ... using linguisa",
+      "t": 148.16
+    },
+    {
+      "group": "Paella",
+      "ingredient": "onion",
+      "text": "1/2 yellow onion, diced",
+      "quantity": "1/2",
+      "unit": "whole",
+      "preparation": "diced",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/08/sausage-shrimp-paella-before-you-run.html",
+      "amount_note": "Post: '1/2 yellow onion, diced'. The video says 'some diced onion'.",
+      "evidence": "throw in some diced ... onion",
+      "t": 166.16
+    },
+    {
+      "group": "Paella",
+      "ingredient": "garlic",
+      "text": "2 cloves garlic, minced",
+      "quantity": 2,
+      "unit": "clove",
+      "preparation": "minced",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/08/sausage-shrimp-paella-before-you-run.html",
+      "amount_note": "Post: '2 cloves garlic, minced'.",
+      "evidence": "toss in our garlic",
+      "t": 175.84
+    },
+    {
+      "group": "Paella",
+      "ingredient": "rice-medium-grain-dry",
+      "text": "1 1/3 cups Arborio rice (or bomba)",
+      "quantity": "1 1/3",
+      "unit": "cup",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/08/sausage-shrimp-paella-before-you-run.html",
+      "amount_note": "Post: '1 1/3 cup Arborio rice'. The video uses Arborio and says to use bomba if you can get it. Entered as medium-grain white rice, dry.",
+      "evidence": "is called arboreio rice",
+      "t": 185.76
+    },
+    {
+      "group": "Paella",
+      "ingredient": "peas-frozen",
+      "text": "1/2 cup green peas",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/08/sausage-shrimp-paella-before-you-run.html",
+      "amount_note": "Post: '1/2 cup green peas'. The video says 'some peas'.",
+      "evidence": "throw in some peas",
+      "t": 207.2
+    },
+    {
+      "group": "Paella",
+      "ingredient": "paprika",
+      "text": "1 tsp regular or smoked paprika, optional",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/08/sausage-shrimp-paella-before-you-run.html",
+      "amount_note": "Post: '1 tsp regular or smoked paprika, optional depending on how much was in the sausage'. He says he did not add it.",
+      "evidence": "you could add some regular ... or smoked paprika",
+      "optional": true,
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 212.879
+    },
+    {
+      "group": "Paella",
+      "ingredient": "shrimp",
+      "text": "1 lb jumbo shrimp, peeled and deveined (shells reserved for the broth)",
+      "quantity": 1,
+      "unit": "lb",
+      "preparation": "peeled and deveined",
+      "basis": "stated",
+      "evidence": "i have a pound of ... jumbo shrimp",
+      "t": 235.44
+    },
+    {
+      "group": "Paella",
+      "ingredient": "bell-pepper-red",
+      "text": "1 sweet red bell pepper, thinly sliced",
+      "quantity": 1,
+      "unit": "whole",
+      "preparation": "cut into thin strips",
+      "basis": "stated",
+      "evidence": "a sweet red bell pepper",
+      "t": 254.159
+    },
+    {
+      "group": "Paella",
+      "ingredient": "salt",
+      "text": "1/4 tsp salt, sprinkled over the shrimp (our estimate)",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a little bit of salt'; post: 'salt and cayenne to taste'. 1/4 tsp is our estimate (house rule 4).",
+      "evidence": "a little bit of salt and cayenne",
+      "t": 266.32
+    },
+    {
+      "group": "Paella",
+      "ingredient": "cayenne",
+      "text": "A pinch of cayenne, sprinkled over the shrimp (our estimate)",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a little bit of salt and cayenne'; post: 'to taste'. One pinch is our estimate.",
+      "evidence": "a little bit of salt and cayenne",
+      "t": 266.32
+    },
+    {
+      "group": "To finish",
+      "ingredient": "olive-oil",
+      "text": "A light drizzle of extra-virgin olive oil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little ... drizzle of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 357.44
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parsley",
+      "text": "Freshly chopped Italian parsley",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "freshly chopped parsley",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 360.88
+    }
+  ],
+  "steps": [
+    {
+      "t": 37,
+      "text": "Saffron broth: sauté the reserved shrimp shells in a little olive oil over medium heat until they turn pink-orange and smell toasty."
+    },
+    {
+      "t": 51,
+      "text": "Stir in the saffron, then add the chicken broth (season it well if it is unsalted). Simmer gently on low for 20 minutes, then strain. Keep it hot; you need exactly 2 cups."
+    },
+    {
+      "t": 139,
+      "text": "Heat an oven to 425°F. Set a wide, heavy, ovenproof skillet (12-13 inches) over medium heat, add the olive oil and brown the sliced sausage about 2 minutes per side."
+    },
+    {
+      "t": 164,
+      "text": "Add the onion and cook a few minutes until translucent. Lower the heat to medium-low, add the garlic and stir for about a minute."
+    },
+    {
+      "t": 179,
+      "text": "Add the rice and stir until every grain is coated in the fat. Mix in the peas (and paprika if your sausage is mild), then spread and lightly press everything into an even layer."
+    },
+    {
+      "t": 233,
+      "text": "Arrange the shrimp in a single layer on top and tuck the red pepper strips between them and around the edge. Sprinkle lightly with salt and cayenne."
+    },
+    {
+      "t": 277,
+      "text": "Turn the heat to high. When the pan sizzles, pour in exactly 2 cups of the hot saffron broth, turn off the heat, give the pan a careful shake, and bake in the center of the oven for exactly 20 minutes."
+    },
+    {
+      "t": 304,
+      "text": "If the rice is not quite tender and still looks a little wet, set the pan over medium-high heat for a few minutes (about 3) until the liquid is absorbed and the rice is just tender, firm and slightly sticky."
+    },
+    {
+      "t": 355,
+      "text": "Turn off the heat and finish with a light drizzle of olive oil and plenty of chopped parsley."
+    }
+  ]
+}

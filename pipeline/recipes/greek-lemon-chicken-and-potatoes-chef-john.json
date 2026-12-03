@@ -1,0 +1,269 @@
+{
+  "slug": "greek-lemon-chicken-and-potatoes-chef-john",
+  "market": "US",
+  "title": "Greek Lemon Chicken and Potatoes",
+  "summary": "Chicken pieces and quartered russets tossed in lemon juice, olive oil, garlic, dried oregano and rosemary, roasted together over a little broth, then the potatoes are crisped under high heat and everything is finished with the strained pan juices.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/h6OSMbfhIao.json"
+  },
+  "cuisine": "Greek",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": 50,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Greek Lemon Chicken & Potatoes (Roasted with Garlic & Herbs) | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2015/04/greek-lemon-chicken-and-potatoes-both.html ('Ingredients for 4 Portions'; roast at 425°F for about 45 minutes). Servings: 4 (post). Times: cook 50 min = about 45 minutes roasting (video and post) plus a couple of minutes under the broiler for the potatoes and a few for the pan sauce; prep is not given and is left null. Optional: the mixed chicken and potatoes can marinate a couple of hours in the fridge (not in the times). The video gives no amounts except the broth; from the post: chicken (1 whole, about 4 lb), 3 russets, kosher salt 1 Tbsp, black pepper 1 tsp, dried rosemary 1 tsp, dried oregano 1 rounded Tbsp (entered as a level Tbsp), cayenne a pinch (entered as 1 pinch, estimated), garlic 6 cloves, lemon juice 1/2 cup, olive oil 1/2 cup. Broth: the video says about 1/2 cup of chicken broth or water in the pan; the post says 2/3 cup; the transcript wins. The chicken is entered as bought, bone-in (4 lb whole chicken, house rule 21); the lead converts it. He used a whole chicken; he and the post prefer bone-in thigh and leg sections (4 lb in the post), listed as the excluded alternative. All of the marinade is spooned over the chicken and potatoes and roasted with them, and the strained pan juices are spooned back over, so everything is counted. Not counted (no amount): the oil for the lightly oiled pan, the splash of water or broth to deglaze (water is first-named and has no nutrients), and the fresh oregano garnish (house rule 8). The tzatziki he spooned on came from leftover takeout; he calls it optional and it is not in the written recipe, so it is not counted (judgment call; no amount; whole-milk yogurt is only a placeholder slug on that excluded line). Potatoes: the post gives no size, so they are entered as 3 whole. Dried rosemary and fresh oregano are new slugs (see new_k4.csv).",
+  "ingredients": [
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "chicken-whole",
+      "text": "1 whole chicken (about 4 lb), cut into sections",
+      "quantity": 1234,
+      "unit": "g",
+      "preparation": "cut into sections",
+      "basis": "stated",
+      "evidence": "one whole chicken cut into sections",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/04/greek-lemon-chicken-and-potatoes-both.html",
+      "amount_note": "as bought, bone-in. Post: '1 whole chicken, about 4 pound, cut in sections'; the video shows one whole chicken cut into sections. As bought: 4 lb = 1814 g. Counted 1234 g after 32% bone and refuse, USDA SR28 refuse for NDB 05006 (whole broiler).",
+      "t": 35.12
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "chicken-thigh-bone-in",
+      "text": "Bone-in, skin-on thigh and leg sections, instead of a whole chicken",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "thigh and leg sections work even better",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 41.92
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "kosher-salt",
+      "text": "1 Tbsp kosher salt",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a whole bunch of kosher salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/04/greek-lemon-chicken-and-potatoes-both.html",
+      "amount_note": "Video: 'a whole bunch of kosher salt'. Post: '1 tablespoon kosher salt'.",
+      "t": 54.32
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "black-pepper",
+      "text": "1 tsp freshly ground black pepper",
+      "quantity": 1,
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "freshly ground black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/04/greek-lemon-chicken-and-potatoes-both.html",
+      "amount_note": "Post: '1 teaspoon freshly ground black pepper'.",
+      "t": 56.16
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "rosemary-dried",
+      "text": "1 tsp dried rosemary",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little bit of rosemary",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/04/greek-lemon-chicken-and-potatoes-both.html",
+      "amount_note": "Video: 'a little bit of rosemary' (dry). Post: '1 tsp dried rosemary'.",
+      "t": 60.079
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "oregano-dried",
+      "text": "1 rounded Tbsp dried oregano",
+      "quantity": 1,
+      "unit": "tbsp",
+      "qualifier": "leaves",
+      "basis": "stated",
+      "evidence": "whole bunch of dry oregano",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/04/greek-lemon-chicken-and-potatoes-both.html",
+      "amount_note": "Video: 'a whole bunch of dry oregano'. Post: '1 rounded tablespoon dried oregano'; entered as a level Tbsp, so it may be slightly understated.",
+      "t": 62.32
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "cayenne",
+      "text": "Pinch of cayenne",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a little bit of cayenne",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/04/greek-lemon-chicken-and-potatoes-both.html",
+      "amount_note": "Video: 'a little bit of cayenne'. Post: 'pinch of cayenne', entered as 1 pinch (house rule 17).",
+      "t": 70.88
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "garlic",
+      "text": "6 cloves garlic, finely minced",
+      "quantity": 6,
+      "unit": "clove",
+      "preparation": "finely minced",
+      "basis": "stated",
+      "evidence": "a fair amount of minced garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/04/greek-lemon-chicken-and-potatoes-both.html",
+      "amount_note": "Video: 'a fair amount of minced garlic'. Post: '6 cloves of garlic, finely minced'.",
+      "t": 73.52
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "lemon-juice",
+      "text": "1/2 cup fresh lemon juice",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "freshly squeezed lemon juice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/04/greek-lemon-chicken-and-potatoes-both.html",
+      "amount_note": "Video: freshly squeezed lemon juice, no amount. Post: '1/2 cup fresh lemon juice'.",
+      "t": 77.119
+    },
+    {
+      "group": "Chicken and marinade",
+      "ingredient": "olive-oil",
+      "text": "1/2 cup olive oil (Greek if possible)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "an equally large amount of olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/04/greek-lemon-chicken-and-potatoes-both.html",
+      "amount_note": "Video: 'an equally large amount' as the lemon juice. Post: '1/2 cup olive oil'.",
+      "t": 82.799
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "potato-russet",
+      "text": "3 russet potatoes, peeled and quartered",
+      "quantity": 3,
+      "unit": "medium",
+      "preparation": "peeled and quartered",
+      "basis": "stated",
+      "evidence": "peeled and quartered russet potatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/04/greek-lemon-chicken-and-potatoes-both.html",
+      "amount_note": "Post: '3 russet potatoes, cut in quarters'; the video shows them peeled. No size is given, so the unit is 'whole'. Size not given; counted as medium (USDA 170026: 213 g).",
+      "t": 95.52
+    },
+    {
+      "group": "Roasting pan",
+      "ingredient": "olive-oil",
+      "text": "Olive oil, a little, for the roasting pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a lightly oiled large roasting pan",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 133.76
+    },
+    {
+      "group": "Roasting pan",
+      "ingredient": "chicken-broth",
+      "text": "About 1/2 cup chicken broth (or water), poured into the pan",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about a half a cup of chicken broth or water",
+      "amount_note": "The transcript's 1/2 cup wins; the post says 2/3 cup. Water is the alternative and adds nothing.",
+      "t": 150.0
+    },
+    {
+      "group": "Roasting pan",
+      "ingredient": "water",
+      "text": "A splash of water (or chicken broth), to deglaze the pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a splash of water or chicken broth",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 252.799
+    },
+    {
+      "group": "To serve",
+      "ingredient": "oregano-fresh",
+      "text": "Fresh chopped oregano, a little, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "freshly chopped oregano",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, no amount",
+      "t": 279.04
+    },
+    {
+      "group": "To serve",
+      "ingredient": "yogurt-whole",
+      "text": "A little tzatziki (or Greek yogurt with garlic), spooned over, optional",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "tzatziki sauce",
+      "in_nutrition": false,
+      "excluded_reason": "optional serving sauce, no amount; not in the written recipe",
+      "t": 333.759
+    }
+  ],
+  "steps": [
+    {
+      "t": 31,
+      "text": "Put the chicken pieces in a large bowl. Season generously with kosher salt, black pepper, dried rosemary, plenty of dried oregano, a pinch of cayenne and minced garlic, then add the fresh lemon juice and an equal amount of olive oil."
+    },
+    {
+      "t": 93,
+      "text": "Add the peeled, quartered russet potatoes and mix everything thoroughly, ideally with your hands. Cook right away, or refrigerate for a couple of hours first."
+    },
+    {
+      "t": 132,
+      "text": "Lightly oil a large roasting pan. Arrange the chicken skin side up, then fill the gaps with the potatoes, keeping the leftover marinade."
+    },
+    {
+      "t": 147,
+      "text": "Pour about 1/2 cup chicken broth or water into the pan so the lemon and garlic don't burn on the bottom, then spoon the remaining marinade over the chicken and potatoes."
+    },
+    {
+      "t": 177,
+      "text": "Roast in the center of a 425°F oven for about 45 minutes, until the chicken is well browned and cooked through. After about 20 minutes, toss the pieces in the pan juices without flipping them, so the skin stays up; repeat once or twice more if you like."
+    },
+    {
+      "t": 219,
+      "text": "Move the chicken to a serving platter and keep it warm. Turn the oven to broil or its highest setting, toss the potatoes in the pan juices and return them for a couple of minutes to crust."
+    },
+    {
+      "t": 247,
+      "text": "Add the potatoes to the platter. Add a splash of water or broth to the pan over medium heat to loosen the browned bits, strain, and spoon over the chicken and potatoes. Finish with a little chopped fresh oregano."
+    }
+  ]
+}

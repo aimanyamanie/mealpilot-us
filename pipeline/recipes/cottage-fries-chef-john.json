@@ -1,0 +1,157 @@
+{
+  "slug": "cottage-fries-chef-john",
+  "market": "US",
+  "title": "Oven-Baked Cottage Fries",
+  "summary": "Thick, skin-on potato rounds rinsed of starch, tossed with olive oil, salt, pepper and herbes de Provence, and oven-fried at high heat, flipping every 15 minutes, until crisp at the edges and tender inside.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/2q4IdyIF__c.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": 55,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Cottage Fries (Easy Oven-Fried Potato Rounds) | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2012/04/cottage-fries-americas-forgotten-fry.html. The post gives amounts only as 'about 4-oz per portion' of potatoes, 'enough olive oil to coat', and cayenne, salt, pepper and dried herbs to taste; it gives no number of servings and no times. Servings: 4 is our estimate, with the post's 4 oz per portion giving 1 lb of potatoes. Potato: he uses Yukon Gold in the video and says he normally uses (and the post prefers) russets; the Yukon Gold he cooks is counted and russet is listed as the excluded alternative. Olive oil: 2 Tbsp for 1 lb of slices is our estimate; it is counted because the potatoes fry in it (house rule 23). Some oil may stay on the mat, so fat may be slightly overstated. Salt: 1/2 tsp for the toss plus a pinch sprinkled on the pan, both our estimates (house rule 4). Black pepper, cayenne and herbes de Provence are to taste and not counted. Times: cook 55 min is the sum of the times he gives at 425°F: 15 + 15 + 15 minutes on the pan plus about 8-10 minutes on a rack (the rack step is optional; he used it). Prep is not given and is left null. He used a silicone mat this time; the post says foil or a bare nonstick sheet gives crispier edges.",
+  "ingredients": [
+    {
+      "group": "Potatoes",
+      "ingredient": "potato-yukon",
+      "text": "1 lb Yukon Gold potatoes (about 4 oz per portion), unpeeled, cut into 3/8-inch rounds",
+      "quantity": 16,
+      "unit": "oz",
+      "preparation": "washed, unpeeled, sliced 3/8 inch thick, rinsed and dried",
+      "basis": "estimated",
+      "evidence": "i'm using yukon gold here",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/04/cottage-fries-americas-forgotten-fry.html",
+      "amount_note": "Post: 'russet potatoes, sliced into 3/8-inch thick rounds (about 4-oz per portion)'. He cooks Yukon Gold in the video. No batch size is given in either source; we assume 4 portions x 4 oz = 16 oz (1 lb).",
+      "t": 26.56
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "potato-russet",
+      "text": "Russet potatoes, instead of Yukon Gold",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "i normally use russet potatoes",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 26.56
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "olive-oil",
+      "text": "Olive oil, enough to coat",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "drizzle over some olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video; post: 'enough olive oil to coat'. The slices oven-fry in this oil, so it is core to the dish (house rule 23); we estimate 2 Tbsp for 1 lb of slices and count all of it.",
+      "t": 57.44
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "with some black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 59.76
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "cayenne",
+      "text": "Cayenne, a little, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of cayenne",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 61.28
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "salt",
+      "text": "Salt, a generous amount",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a generous amount of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a generous amount of salt', not measured; post: 'salt ... to taste'. Counted at 1/2 tsp table salt for 1 lb of potatoes (our estimate, house rule 4).",
+      "t": 63.359
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "herbes-de-provence",
+      "text": "Herbes de Provence, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "herb de provence",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 67.36
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "salt",
+      "text": "A little extra salt, sprinkled on top",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "little bit of extra salt sprinkled on",
+      "amount_source": "our_estimate",
+      "amount_note": "Not measured in the video; counted as 1 pinch of table salt (our estimate, house rule 4).",
+      "t": 107.84
+    }
+  ],
+  "steps": [
+    {
+      "t": 17,
+      "text": "Wash the potatoes well and, without peeling, slice them into rounds about 3/8 inch thick."
+    },
+    {
+      "t": 43,
+      "text": "Rinse the slices in cold water to wash off the surface starch, drain, and pat them as dry as possible with paper towels."
+    },
+    {
+      "t": 56,
+      "text": "Toss the slices by hand with olive oil, black pepper (or a little cayenne), a generous amount of salt and herbes de Provence until evenly coated."
+    },
+    {
+      "t": 88,
+      "text": "Lay them out evenly spaced on a baking sheet lined with foil (crispier) or a silicone mat, and sprinkle with a little more salt."
+    },
+    {
+      "t": 113,
+      "text": "Roast at 425°F for 15 minutes, flip, and roast 15 minutes more. Keep going in 15-minute rounds until they are as brown as you like."
+    },
+    {
+      "t": 149,
+      "text": "Optional: move the slices onto a wire rack set over the pan and roast another 8-10 minutes so air underneath crisps them further."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "slug": "lemon-pepper-potatoes-chef-john",
+  "market": "US",
+  "title": "Roasted Lemon Pepper Potatoes",
+  "summary": "Halved russet potatoes roasted in olive oil with lots of black pepper, cayenne and salt, then flipped and finished in lemon-zest chicken broth until they soak it all up: crusty outside, creamy inside.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/UcqzDbB-9tI.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 70,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Lemon Pepper Potatoes - Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2018/09/roasted-lemon-pepper-potatoes-side-dish.html (same dish; 'Ingredients for 8 Portions'; roast at 400 F 20 minutes, flip, 15 minutes, flip again and roast until very tender; no prep time). Servings: 8, from the post. Times: our estimate; the oven times are 20 + 15 minutes plus a final roast he leaves open ('as long as it takes'), which we put at about 35 minutes, so about 70 minutes in all; prep (cutting, rinsing, drying, seasoning) about 15 minutes. Potatoes: the video gives no count; the post says 4 large russets, which we use. In the video his potatoes were very large and one half did not fit the dish (he saved it for home fries), so he roasted 7 halves; we keep the post's 4. Olive oil: 1/4 cup in the dish, stated in the video and the post; he says the oil and the broth are fully absorbed, so both count in full. Not counted: the 'little more olive oil' brushed on top and the olive oil drizzled over the platter at the end (no amounts; house rule 23). Seasoning: the post says salt, black pepper and cayenne to taste. Black pepper is a core flavor here (in the name; he seasons both sides heavily and adds more twice), so we estimate 2 tsp ground in all. Salt: our estimate 1 Tbsp kosher salt for both sides (house rule 4; he says kosher). Cayenne is to taste and not counted. Lemon zest: 2 tsp from the post (video: 'some'). Lemon juice: he uses one big lemon (post: 1 or 2); the transcript wins. Fresh oregano sprigs: optional in the post; he poked a few in and added more at the end, but gives no amount, so not counted. The post also suggests whole garlic cloves or chicken fat as options; not used in the video.",
+  "ingredients": [
+    {
+      "group": "Potatoes",
+      "ingredient": "potato-russet",
+      "text": "4 large russet potatoes, unpeeled, ends trimmed and halved lengthwise",
+      "quantity": 4,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "cutting some russet potatoes in half",
+      "preparation": "unpeeled; trimmed flat on two sides, halved, rinsed and patted dry",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2018/09/roasted-lemon-pepper-potatoes-side-dish.html",
+      "amount_note": "Video gives no count; post: '4 large russet potatoes'. He roasted 7 halves in the video (one did not fit).",
+      "t": 32.25
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "black-pepper",
+      "qualifier": "ground",
+      "text": "Lots of freshly ground black pepper, on both sides and again before roasting",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a whole bunch of freshly ground black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video (post: to taste). He seasons heavily on both sides and adds more twice; 2 tsp ground in all is our estimate (core flavor, house rule 23).",
+      "t": 108.119
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "cayenne",
+      "text": "Cayenne, as much as you like",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some cayenne and as much as you like",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 118.53
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, applied thoroughly on both sides",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a very thorough application of kosher salts",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video (post: to taste). 1 Tbsp kosher salt for both sides of 8 halves is our estimate (house rule 4).",
+      "t": 123.99
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "olive-oil",
+      "text": "1/4 cup olive oil, to cover the bottom of the baking dish",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "pouring a ridiculous ... amount of olive oil into the bottom ... was like a quarter cup",
+      "t": 143.85
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "olive-oil",
+      "text": "A little more olive oil, brushed over the tops",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "brush over a little more olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 184.23
+    },
+    {
+      "group": "Lemon broth",
+      "ingredient": "chicken-broth",
+      "text": "1 cup chicken broth",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a cup of ... chicken broth",
+      "t": 235.88
+    },
+    {
+      "group": "Lemon broth",
+      "ingredient": "lemon-zest",
+      "text": "2 tsp freshly grated lemon zest",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some freshly grated lemon zest",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2018/09/roasted-lemon-pepper-potatoes-side-dish.html",
+      "amount_note": "Video: 'some freshly grated lemon zest'; post: '2 teaspoons lemon zest'.",
+      "t": 239.61
+    },
+    {
+      "group": "Lemon broth",
+      "ingredient": "lemon-juice",
+      "qualifier": "yields",
+      "text": "Juice of 1 big lemon (1 or 2 to taste)",
+      "quantity": 1,
+      "unit": "lemon",
+      "basis": "stated",
+      "evidence": "the juice of one or two ... lemons okay i ended up using one big juicy one",
+      "amount_note": "He says one or two and uses one big lemon (post: juice from 1 or 2 lemons). We count the one he used.",
+      "t": 243.54
+    },
+    {
+      "group": "Lemon broth",
+      "ingredient": "oregano-fresh",
+      "text": "A few sprigs fresh oregano, optional",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "beautiful fresh ... oregano in the garden",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 279.919
+    },
+    {
+      "group": "To serve",
+      "ingredient": "olive-oil",
+      "text": "More olive oil, drizzled over the platter",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "drizzle over some more olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 381.36
+    },
+    {
+      "group": "To serve",
+      "ingredient": "oregano-fresh",
+      "text": "A little more fresh oregano",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little more fresh oregano",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 391.02
+    }
+  ],
+  "steps": [
+    {
+      "t": 32,
+      "text": "Trim a thin slice off two opposite sides of each unpeeled russet so it sits flat, then cut it lengthwise through the middle into two even, narrow halves."
+    },
+    {
+      "t": 74,
+      "text": "Swish the halves in a bowl of cold water to rinse off surface starch, then blot them dry on paper towels."
+    },
+    {
+      "t": 103,
+      "text": "Turn the halves wide side up and season heavily with black pepper, cayenne and kosher salt."
+    },
+    {
+      "t": 142,
+      "text": "Cover the bottom of a baking dish with the olive oil and set the potatoes in, seasoned side down. Brush the tops with a little more oil and season them the same way."
+    },
+    {
+      "t": 204,
+      "text": "Roast in the center of a 400°F oven for 20 minutes. Carefully flip them with a spatula and tongs and let them sit while you make the lemon broth."
+    },
+    {
+      "t": 233,
+      "text": "Stir the lemon zest and the juice of one or two lemons into the chicken broth. Pour a little over each potato and the rest into the dish, keeping the zest in the liquid. Tuck in a few oregano sprigs if you like and add a bit more pepper."
+    },
+    {
+      "t": 300,
+      "text": "Roast about 15 minutes more, flip again carefully (the liquid is hot), and keep roasting until a knife slides in like butter and the outsides are crusty and caramelized; the liquid will be absorbed."
+    },
+    {
+      "t": 361,
+      "text": "Flip them so the wide crusty side faces up and serve from the dish or a platter, drizzled with a little olive oil, more black pepper and fresh oregano."
+    }
+  ]
+}

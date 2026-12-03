@@ -1,0 +1,270 @@
+{
+  "slug": "falafel-chef-john",
+  "market": "US",
+  "title": "Crispy Deep-Fried Falafel",
+  "summary": "Soaked (not cooked) dried chickpeas pulsed with onion, garlic, parsley, cumin and coriander into a fine but not pasty mix, rested, scooped into small balls and deep-fried at 350°F until brown and crisp.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/foB6bxhZYF0.json"
+  },
+  "cuisine": "Middle Eastern",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": 20,
+  "cook_minutes": 10,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Falafel - Crispy Fried Garbanzo Bean/Chickpea Fritter Recipe' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Auto-generated captions (asr-en). Written recipe: https://foodwishes.blogspot.com/2015/03/falafel-opposite-of-how-these-will-make.html ('Ingredients for about 12 falafel balls'; fry at 350°F about 5 minutes; no times or servings). Servings: 4 servings of 3 balls, our estimate from the post's 12 balls (same convention as the catalogue's other falafel: a serving is a plate, not one ball). Times: cook 10 min = two batches of about 5 minutes (our batch estimate; 5 minutes is stated); prep 20 min of hands-on work (dicing, processing, scooping) is our estimate. Not in the times: soaking the chickpeas at least overnight (he prefers 24 hours) and resting the mix in the fridge for 1-2 hours. Amounts: the video states only the 'one generous cup' of dried chickpeas and 'about half an onion'; every other amount is from the post (stated, creator_recipe), and the post's list matches what he adds. The flour is 'a spoon' in the video and '1 rounded tablespoon' in the post; counted as 1 Tbsp. The soaking water is drained and not counted. Cilantro is mentioned only as something other people use ('or a combination'); he uses parsley, so cilantro is listed as an alternative and not counted. Frying (house rule 2): the pot of 350°F oil is excluded (oil type not named, so the neutral vegetable-oil slug is used) and absorbed oil is counted at 10% of the raw weight of the balls; the soaked chickpeas are estimated at twice their dry weight (arithmetic on that line). The post claims properly fried falafel absorb 'virtually none of the fat'; we keep the house rule. He also says the mix can be shaped into patties and pan-fried a couple of minutes per side instead; not counted. Serving: he mentions tahini sauce as a dip (from an earlier video; served on the side, no recipe here) and a pita sandwich with hummus, diced tomato, cucumber, onion and a drizzle of tahini; these are serving suggestions with no amounts and are not included.",
+  "ingredients": [
+    {
+      "group": "Falafel",
+      "ingredient": "chickpeas-dried",
+      "text": "1 generous cup dried garbanzo beans (chickpeas), soaked overnight and drained",
+      "quantity": 1,
+      "unit": "cup",
+      "preparation": "soaked in cold water at least overnight (ideally 24 hours), drained very well",
+      "basis": "stated",
+      "evidence": "one generous cup of dried garbanzo beans",
+      "amount_note": "Video: 'one generous cup'; post: '1 cup dried garbanzo beans'. Weighed dry.",
+      "t": 37.6
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "water",
+      "text": "Cold water, a few inches over the beans, for soaking",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "cover these in cold water",
+      "in_nutrition": false,
+      "excluded_reason": "soaking water, drained",
+      "t": 54.879
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "onion",
+      "text": "1/2 yellow onion, diced small",
+      "quantity": "1/2",
+      "unit": "medium",
+      "preparation": "diced small",
+      "basis": "stated",
+      "evidence": "about half an onion",
+      "amount_note": "Video: 'about half an onion'; post: '1/2 yellow onion, diced'. Size not given; entered as half a medium onion.",
+      "t": 102.0
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "garlic",
+      "text": "4 cloves garlic, minced",
+      "quantity": 4,
+      "unit": "clove",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "a whole bunch of minced garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/03/falafel-opposite-of-how-these-will-make.html",
+      "amount_note": "Post: '4 cloves minced garlic'. The video says 'a whole bunch'.",
+      "t": 104.799
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "parsley",
+      "text": "1/2 cup chopped Italian parsley",
+      "quantity": "1/2",
+      "unit": "cup",
+      "preparation": "freshly chopped",
+      "basis": "stated",
+      "evidence": "freshly chopped italian parsley",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/03/falafel-opposite-of-how-these-will-make.html",
+      "amount_note": "Post: '1/2 cup chopped Italian parsley'. The video says 'a whole bunch'.",
+      "t": 107.6
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "cilantro",
+      "text": "Cilantro (some people use it instead of, or with, the parsley)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some people also like to use cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 109.92
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "salt",
+      "text": "1 1/2 tsp salt, or to taste",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "we're also going to need some salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/03/falafel-opposite-of-how-these-will-make.html",
+      "amount_note": "Post: '1 1/2 tsp salt, or to taste'. No amount in the video.",
+      "t": 111.439
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "black-pepper",
+      "text": "1 tsp freshly ground black pepper",
+      "quantity": 1,
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "freshly ground black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/03/falafel-opposite-of-how-these-will-make.html",
+      "amount_note": "Post: '1 tsp freshly ground black pepper'. No amount in the video.",
+      "t": 115.2
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "cumin",
+      "text": "1 tsp ground cumin",
+      "quantity": 1,
+      "unit": "tsp",
+      "qualifier": "whole",
+      "basis": "stated",
+      "evidence": "a spoon of ground cumin",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/03/falafel-opposite-of-how-these-will-make.html",
+      "t": 117.84,
+      "amount_note": "Post: '1 tsp ground cumin'. Weighed with the cumin record's tsp portion (2.1 g, listed for whole seed), the only tsp weight available."
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "coriander",
+      "text": "1/2 tsp ground coriander",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little bit of ground coriander",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/03/falafel-opposite-of-how-these-will-make.html",
+      "amount_note": "Post: '1/2 tsp ground coriander'.",
+      "t": 122.399
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "cayenne",
+      "text": "1/8 tsp cayenne pepper",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little pinch of cayenne",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/03/falafel-opposite-of-how-these-will-make.html",
+      "amount_note": "Post: '1/8 tsp cayenne pepper'. The video says 'a little pinch'.",
+      "t": 127.36
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "baking-soda",
+      "text": "1/4 tsp baking soda",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a small touch of baking soda",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/03/falafel-opposite-of-how-these-will-make.html",
+      "amount_note": "Post: '1/4 tsp baking soda'.",
+      "t": 129.599
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "flour-all-purpose",
+      "text": "1 rounded Tbsp flour",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a spoon of flour just a little",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/03/falafel-opposite-of-how-these-will-make.html",
+      "amount_note": "Post: '1 rounded tablespoon flour' (flour type not named; all-purpose assumed). Counted as a level 1 Tbsp, so it may be slightly low.",
+      "t": 132.319
+    },
+    {
+      "group": "Falafel",
+      "ingredient": "lemon-juice",
+      "text": "2 tsp lemon juice",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "squeeze in a little bit of lemon juice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/03/falafel-opposite-of-how-these-will-make.html",
+      "amount_note": "Post: '2 tsp lemon juice'.",
+      "t": 146.08
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Oil for deep-frying, heated to 350°F",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "cook these in 350 degree oil",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 251.04
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 53,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "cook these in 350 degree oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule 2). Soaked chickpeas 400 g (1 cup dry = 200 g, USDA; about doubled by soaking, our estimate) + onion 55 g (1/2 medium) + garlic 12 g (4 cloves x 3 g) + parsley 30 g (1/2 cup chopped) + salt 9 g + black pepper 2.3 g + cumin 2.1 g + coriander 0.9 g + cayenne 0.2 g + baking soda 1.2 g + flour 7.8 g + lemon juice 10.2 g = 530.7 g (about 12 balls of 44 g), no coating; x 10% = 53.1 g, rounded to 53 g.",
+      "t": 251.04
+    }
+  ],
+  "steps": [
+    {
+      "t": 46,
+      "text": "The day before, cover the dried chickpeas with a few inches of cold water and soak at least overnight (24 hours is better). Don't cook them."
+    },
+    {
+      "t": 72,
+      "text": "Drain the chickpeas very well and put them in a food processor with the finely diced onion, garlic, parsley, salt, black pepper, cumin, coriander, cayenne, baking soda, flour and lemon juice."
+    },
+    {
+      "t": 157,
+      "text": "Pulse, then process, stopping halfway to scrape down the sides, until the mix is very finely ground and holds together but is not a smooth paste."
+    },
+    {
+      "t": 205,
+      "text": "Pack the mixture into a bowl, cover and refrigerate for 1-2 hours so the flavors meld and it is easier to shape."
+    },
+    {
+      "t": 227,
+      "text": "With damp hands or a small scoop, form the mix into small, even balls."
+    },
+    {
+      "t": 251,
+      "text": "Deep-fry in 350°F oil for about 5 minutes, until deep brown and crisp, then drain on a rack. (Without a fryer, flatten them into patties and pan-fry a couple of minutes per side.)"
+    },
+    {
+      "t": 290,
+      "text": "Serve with tahini sauce for dipping, or tuck into pita with hummus, diced tomato, cucumber and onion, and a drizzle of tahini."
+    }
+  ]
+}

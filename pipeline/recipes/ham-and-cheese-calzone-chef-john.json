@@ -1,0 +1,251 @@
+{
+  "slug": "ham-and-cheese-calzone-chef-john",
+  "market": "US",
+  "title": "Ham and Ricotta Calzone",
+  "summary": "Pizza dough rolled thin and folded over prosciutto, plenty of ricotta, diced smoked ham and fresh mozzarella, crimped shut, brushed with egg wash, dusted with Parmesan and baked hot until deeply browned.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/le9ILVh1okM.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Calzone Recipe - How to Make a Calzone - Ham and Cheese Stuffed Pizza Bread' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2015/07/youve-entered-calzone-zone.html ('Ingredients for 4 Calzones'; bake at 500°F for 15 minutes). The video builds one calzone; this file is the post's batch of four. Servings: 4, one calzone each (stated: the post makes 4; he eats a whole one as his 'lunch special'). Times: 15 minutes baking at 500°F (stated in the video and the post); prep time is not given and left null. Not in the times: at least 10 minutes of resting before cutting it by hand. Dough: he says 6 oz of pizza dough per calzone, exactly a quarter of his Wolfgang Puck-style dough recipe (the post says one batch divided into 4), so 24 oz for four; that dough recipe is not in the post file, so a raw pizza-dough record is proposed (proxy). Filling amounts come from the post: 8 slices prosciutto (he lays down 'a couple slices' per calzone, which matches), 2 cups ricotta, 4 oz fresh mozzarella, 1 1/2 cups finely diced smoked ham. Prosciutto is entered by weight: 8 slices at about 14 g = 113 g, our estimate (a 3 oz package is about 6 slices). He uses a local sheep's-milk ricotta; cow's whole-milk ricotta is the record. Fresh mozzarella uses the whole-milk mozzarella record; it is sliced and blotted on paper towels, which removes some water (not adjusted). Black pepper and cayenne are 'to taste' in the post and have no amount in the video: excluded. Egg wash: he says one whole egg beaten with a couple teaspoons of water (the post lists 1 egg for the egg wash for all four); counted at 50% (house rule: egg washes). The Parmesan is a 'very light dusting' with no amount: excluded (rule 23 judgment call; small). Cornmeal under the calzone (much of it brushed off the pan) and the flour for the work surface are excluded. The marinara is optional and served on the side for dipping (post: 2 cups, optional): excluded. The post also notes he forgot to drizzle about a teaspoon of olive oil over the filling; it is not in the video and not counted. The side salad shown at the end is not part of the recipe.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "pizza-dough",
+      "text": "24 oz pizza dough (6 oz per calzone)",
+      "quantity": 24,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "you're going to need 6 oz of pizza dough",
+      "amount_note": "Video: 6 oz of pizza dough for one calzone, exactly one quarter of his Wolfgang Puck-style dough recipe; post: 1 batch divided into 4 dough balls. 6 oz x 4 calzones = 24 oz.",
+      "t": 56.359
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour, for the work surface",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "well flowered surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 66.52
+    },
+    {
+      "group": "Filling",
+      "ingredient": "prosciutto",
+      "text": "8 slices prosciutto (2 per calzone)",
+      "quantity": 113,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a couple slices of prute",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a couple slices' per calzone; post: '8 slices prosciutto' for 4. Converted at about 14 g per thin slice (a 3 oz package is about 6 slices): 8 x 14 = 113 g, our estimate.",
+      "t": 124.119
+    },
+    {
+      "group": "Filling",
+      "ingredient": "ricotta",
+      "text": "2 cups ricotta, drained if necessary",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "some riot also referred to more commonly as rota",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/youve-entered-calzone-zone.html",
+      "amount_note": "Video: no amount ('don't be stingy here, this is the main ingredient'); post: '2 cups ricotta, drained if necessary' for 4 calzones. He uses sheep's-milk ricotta; whole-milk (cow) ricotta is the record.",
+      "t": 138.36
+    },
+    {
+      "group": "Filling",
+      "ingredient": "black-pepper",
+      "text": "Freshly ground black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "freshly ground black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 161.879
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cayenne",
+      "text": "Cayenne, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of cayenne",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 168.44
+    },
+    {
+      "group": "Filling",
+      "ingredient": "ham",
+      "text": "1 1/2 cups finely diced smoked ham",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "preparation": "finely diced",
+      "basis": "stated",
+      "evidence": "plain old regular ham that i diced up",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/youve-entered-calzone-zone.html",
+      "amount_note": "Video: no amount (any smoked deli-style ham); post: '1 1/2 cup finely diced smoked ham' for 4 calzones.",
+      "t": 174.519,
+      "qualifier": "diced"
+    },
+    {
+      "group": "Filling",
+      "ingredient": "mozzarella-whole-milk",
+      "text": "4 oz fresh mozzarella, sliced thin and drained on paper towels",
+      "quantity": 4,
+      "unit": "oz",
+      "preparation": "sliced thin, blotted on paper towels",
+      "basis": "stated",
+      "evidence": "finish this off with our mozzarella",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/youve-entered-calzone-zone.html",
+      "amount_note": "Video: no amount (fresh mozzarella, sliced thin and drained); post: '4 ounces fresh mozzarella, sliced thin, and drained on paper towel' for 4 calzones.",
+      "t": 186.28
+    },
+    {
+      "group": "Finishing",
+      "ingredient": "cornmeal",
+      "text": "Cornmeal, for the pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little cornmeal",
+      "in_nutrition": false,
+      "excluded_reason": "dusting the pan; amount not stated",
+      "t": 271.68
+    },
+    {
+      "group": "Finishing",
+      "ingredient": "egg",
+      "text": "1 egg, beaten (egg wash)",
+      "quantity": "1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "one whole egg beaten",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: one whole egg beaten with a couple teaspoons of water; post: '1 egg for egg wash' (for all 4). Egg wash counted at 50% (house rule): 1/2 egg.",
+      "t": 327.12
+    },
+    {
+      "group": "Finishing",
+      "ingredient": "water",
+      "text": "2 tsp water, for the egg wash",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a couple teaspoons of water",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a couple teaspoons of water' beaten with the egg. Egg wash counted at 50% (house rule): 1 tsp.",
+      "t": 328.479
+    },
+    {
+      "group": "Finishing",
+      "ingredient": "parmigiano-reggiano",
+      "text": "Parmigiano-Reggiano, a very light dusting on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a very light dusting of parmesan cheese",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 332.319
+    },
+    {
+      "group": "To serve",
+      "ingredient": "marinara-sauce",
+      "text": "Spicy marinara, for dipping (optional; post: 2 cups for 4)",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a little spicy marinera for dipping",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/07/youve-entered-calzone-zone.html",
+      "amount_note": "Post: '2 cups marina sauce for dipping, optional'.",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 434.479
+    }
+  ],
+  "steps": [
+    {
+      "t": 32,
+      "text": "If using fresh mozzarella, slice it thin and lay it on paper towels to draw off excess moisture."
+    },
+    {
+      "t": 54,
+      "text": "Put a 6-oz piece of pizza dough on a lightly floured surface (brush off any excess flour) and flatten it into a round."
+    },
+    {
+      "t": 85,
+      "text": "Roll it out to an 8- to 9-inch round about 1/8 inch thick, then run the pin around the rim so the edge is no thicker than the middle."
+    },
+    {
+      "t": 119,
+      "text": "Working on one half only and leaving about an inch of bare dough at the edge, lay down two slices of prosciutto, then a generous layer of ricotta."
+    },
+    {
+      "t": 159,
+      "text": "Season the ricotta with freshly ground black pepper and a little cayenne."
+    },
+    {
+      "t": 171,
+      "text": "Top with diced ham and then the drained mozzarella, keeping the border clear."
+    },
+    {
+      "t": 210,
+      "text": "Dampen the bare edge with a wet fingertip, fold the empty half over the filling to just reach the border, and tap it down."
+    },
+    {
+      "t": 244,
+      "text": "Fold the bottom border up over the top and crimp it all the way around to seal."
+    },
+    {
+      "t": 268,
+      "text": "Line a sheet pan with parchment, sprinkle a little cornmeal on it, and move the calzone onto it quickly and confidently."
+    },
+    {
+      "t": 303,
+      "text": "Cut three steam vents in the top with the tip of a knife."
+    },
+    {
+      "t": 324,
+      "text": "Brush with egg wash (one egg beaten with about 2 teaspoons of water) and dust lightly with grated Parmesan; wipe stray cornmeal and cheese off the pan so it doesn't burn."
+    },
+    {
+      "t": 377,
+      "text": "Bake in the center of a 500°F oven about 15 minutes, until deeply browned; it can look done earlier while the dough is still raw."
+    },
+    {
+      "t": 410,
+      "text": "Rest at least 10 minutes if eating by hand, then cut in half and serve, with marinara on the side for dipping if you like."
+    }
+  ]
+}

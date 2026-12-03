@@ -1,0 +1,218 @@
+{
+  "slug": "twice-baked-potatoes-chef-john",
+  "market": "US",
+  "title": "Twice Baked Potatoes",
+  "summary": "Baked russets with their tops cut off, the flesh mashed with butter, green onion, white cheddar, cream and an egg yolk, piled high back into the skins and baked again until golden and crusty.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/CQPLo8hECWg.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": 85,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Twice Baked Potatoes with Chef John | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2012/12/twice-baked-potatoes-they-take-longer.html ('Ingredients for 4 Twice Baked Potatoes'; bake at 400°F for an hour, then 20-30 minutes to brown after stuffing). He calls the video a technique demonstration and invites changes; the post lists what he used, and its ingredients match the video. Servings: 4, one stuffed potato each (post). Times: cook 85 min = about 1 hour for the first bake plus 25 min (midpoint of 20-30) for the second, from the video and the post; prep is not given and is left null. The post says they can be made ahead up to the second bake. From the post: potato size (large), butter 3 Tbsp, white cheddar 1/2 cup shredded, cream 1/2 cup (the video gives no amounts for these). Range: green onion 1 or 2 Tbsp, we use 1 1/2. Salt: 'a good amount' in the video and 'to taste' in the post; counted at 1/2 tsp table salt (our estimate, house rule 4). Black pepper and cayenne are to taste and not counted. Cream is the first-named option ('cream or milk') and is what he uses. Not counted (no amount): the few drops of vegetable oil rubbed on the skins, the melted butter brushed on top ('just a tiny bit'), and the paprika dusting (garnish, house rule 8). White cheddar uses the sharp cheddar record. All four potatoes are counted whole: the flesh goes into the filling, and each cut-off lid is placed in the bottom of its shell.",
+  "ingredients": [
+    {
+      "group": "Potatoes",
+      "ingredient": "potato-russet",
+      "text": "4 large russet potatoes, scrubbed, washed and dried",
+      "quantity": 4,
+      "unit": "large",
+      "preparation": "scrubbed, washed and dried",
+      "basis": "stated",
+      "evidence": "four rusted potatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/12/twice-baked-potatoes-they-take-longer.html",
+      "amount_note": "The video says four russets ('rusted' in the captions), short and stocky; the size comes from the post's line '4 large russet potatoes'. Skins and lids are eaten, so the whole potatoes count.",
+      "t": 25.24
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "canola-oil",
+      "text": "A few drops of vegetable oil, rubbed over the skins",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a couple drops of vegetable oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 40.16
+    },
+    {
+      "group": "Filling",
+      "ingredient": "butter-unsalted",
+      "text": "3 Tbsp butter, in chunks",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "throw in some chunks of butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/12/twice-baked-potatoes-they-take-longer.html",
+      "amount_note": "Video: 'some chunks of butter' ('I could have used more'). Post: '3 tbsp butter'.",
+      "t": 114.119
+    },
+    {
+      "group": "Filling",
+      "ingredient": "green-onion",
+      "text": "1-2 Tbsp finely minced green onion",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "preparation": "finely minced",
+      "basis": "estimated",
+      "evidence": "finely minced green onions",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/12/twice-baked-potatoes-they-take-longer.html",
+      "amount_note": "Post: '1 or 2 tbsp minced green onion'; we use the midpoint, 1 1/2 Tbsp. The video gives no amount.",
+      "t": 118.92
+    },
+    {
+      "group": "Filling",
+      "ingredient": "black-pepper",
+      "text": "Freshly ground black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "freshly ground black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 133.68
+    },
+    {
+      "group": "Filling",
+      "ingredient": "salt",
+      "text": "Salt, a good amount, to taste",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a good amount of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a good amount of salt', taste especially for salt; post: 'salt ... to taste'. Counted at 1/2 tsp table salt for the filling of 4 large potatoes (our estimate, house rule 4).",
+      "t": 136.519
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cayenne",
+      "text": "Cayenne, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some cayenne pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 136.519
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cheddar",
+      "text": "1/2 cup shredded white cheddar",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "shredded",
+      "basis": "stated",
+      "evidence": "a handful of white cheddar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/12/twice-baked-potatoes-they-take-longer.html",
+      "amount_note": "Video: 'a handful of white cheddar'. Post: '1/2 cup shredded white cheddar cheese'. White cheddar uses the sharp cheddar record.",
+      "t": 140.56
+    },
+    {
+      "group": "Filling",
+      "ingredient": "heavy-cream",
+      "text": "1/2 cup cream",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "pour in some cream",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/12/twice-baked-potatoes-they-take-longer.html",
+      "amount_note": "Video: 'some cream'. Post: '1/2 cup cream or milk'; cream is first-named and is what he uses, so milk is not counted.",
+      "t": 150.28
+    },
+    {
+      "group": "Filling",
+      "ingredient": "egg-yolk",
+      "text": "1 egg yolk",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "an egg yolk",
+      "t": 152.68
+    },
+    {
+      "group": "Topping",
+      "ingredient": "butter-unsalted",
+      "text": "Melted butter, just a little, brushed on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "paint the top with some melted butter",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 244.64
+    },
+    {
+      "group": "Topping",
+      "ingredient": "paprika",
+      "text": "Paprika, a little, for color",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little bit of peppera on top",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, no amount",
+      "t": 250.28
+    }
+  ],
+  "steps": [
+    {
+      "t": 23,
+      "text": "Scrub, wash and dry four large russet potatoes. Set them on a foil-lined baking sheet and rub them with a few drops of vegetable oil."
+    },
+    {
+      "t": 48,
+      "text": "Bake at 400°F for about an hour, until a paring knife slides in with almost no resistance."
+    },
+    {
+      "t": 62,
+      "text": "Holding each hot potato in a towel, cut off roughly the top third with a paring knife. Scoop the flesh from the shells and from the lids into a bowl without tearing the skins; keep the lids."
+    },
+    {
+      "t": 111,
+      "text": "While the potato is hot, stir in the butter and green onion, then season with black pepper, salt and cayenne and mix in the white cheddar."
+    },
+    {
+      "t": 147,
+      "text": "Make a well in the center, add the cream and egg yolk, and work them in gradually so the yolk doesn't scramble. Taste and adjust, especially the salt."
+    },
+    {
+      "t": 188,
+      "text": "Press each saved lid, skin side down, into the bottom of a shell for extra height, then divide the filling evenly among the four potatoes, piling it high."
+    },
+    {
+      "t": 225,
+      "text": "Rough up the surface with the tip of a fork for lots of crevices, brush lightly with melted butter and dust with a little paprika."
+    },
+    {
+      "t": 252,
+      "text": "Bake again for 20-30 minutes, until deeply golden and crusty."
+    }
+  ]
+}

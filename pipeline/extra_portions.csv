@@ -74,3 +74,12 @@ shallot,medium,,35,170499,"One medium shallot, about 35 g (our estimate; USDA 17
 potato-russet,large,,369,170026,"USDA 170026: 1 large potato (3"" to 4-1/4"" dia) = 369 g."
 calabrian-chili,tbsp,,15,2429115,"Chopped chilies in oil, about 15 g per tbsp at roughly 1 g/mL (our estimate; the label record gives no household portion)."
 tomato,whole,cherry,17,170457,USDA 170457: 1 cherry tomato = 17 g.
+potato-russet,medium,,213,170026,"USDA 170026: 1 medium potato (2-1/4"" to 3-1/4"" dia) = 213 g."
+marinara-sauce,cup,,264,171192,"USDA 171192 gives 1/2 cup = 132 g, so 1 cup = 264 g."
+cheddar,cup,shredded,113,171244,"Borrowed from USDA 171244 low-moisture mozzarella, 1 cup shredded = 113 g; the cheddar record 170899 gives only slices."
+cheddar,tbsp,shredded,7.06,171244,"1/16 of the borrowed shredded cup (113 g, USDA 171244)."
+gouda,cup,shredded,113,171244,"Borrowed from USDA 171244 low-moisture mozzarella, 1 cup shredded = 113 g; the gouda record 171241 gives only oz and package."
+ham,cup,diced,140,173864,"One cup of finely diced ham, about 140 g (our estimate; USDA 173864 gives only slices)."
+yogurt-greek,cup,,245,171284,"Borrowed from USDA 171284 plain whole-milk yogurt, 1 cup = 245 g; the Greek record 171304 has no household portions. Greek yogurt is thicker, so this may understate a little."
+yogurt-greek,tbsp,,15.3,171284,"1/16 of the borrowed cup (245 g, USDA 171284)."
+whole-wheat-flour,cup,,120,168944,"Borrowed from USDA SR Legacy 168944 whole wheat flour, 1 cup = 120 g; the Foundation record 790085 gives only a 30 g RACC."

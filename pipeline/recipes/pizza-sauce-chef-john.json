@@ -1,0 +1,207 @@
+{
+  "slug": "pizza-sauce-chef-john",
+  "market": "US",
+  "title": "Garlic-Anchovy Pizza Sauce with Two Oreganos",
+  "summary": "An all-purpose cooked pizza sauce: hand-crushed San Marzano tomatoes simmered about 40 minutes with olive oil, a hidden anchovy, garlic, fresh and dried oregano and a little chili, mellowed with a tiny pinch of baking soda.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/9IcEyz5kAww.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 12,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 45,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Chef John's Secret Pizza Sauce Recipe | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2012/02/pizza-sauce-lets-play-hide-little-fish.html ('makes about 3 cups'; no times). The video says almost no amounts (only the two anchovy fillets), so the post's amounts are used for every other line (stated, creator_recipe); the post's ingredients match what he cooks. Servings (house rule 14): about 3 cups of sauce = 12 servings of 1/4 cup, roughly the sauce for one slice-sized portion of a 12-inch pizza; our estimate. Times: cook 45 min = about 1 minute for the garlic, a couple of minutes for the fresh oregano, bringing to a simmer, then the 35-40 minute simmer he gives; prep 10 min (picking and chopping oregano, mincing garlic, crushing tomatoes) is our estimate. The olive oil is not skimmed; he says it is part of the sauce, so it is counted in full. Salt: 'salt and pepper to taste' in the post and 'some salt' in the video; we count an estimated 1/2 tsp table salt for the batch (house rule 4), on the low side because the canned tomatoes and anchovies bring salt. Black pepper has no amount and is not counted. Baking soda: the post says 'very small pinch'; we count 1 pinch (estimated). The tomatoes are canned whole peeled San Marzano, crushed by hand with their juice. Fresh oregano is a new ingredient (see drafts/new_k3.csv); USDA may only have dried oregano, in which case the lead picks a proxy.",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "3 Tbsp good-quality olive oil",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "some olive oil a good amount and a good quality olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/02/pizza-sauce-lets-play-hide-little-fish.html",
+      "amount_note": "Post: '3 tbsp olive oil'. The video says only 'a good amount'. Not skimmed; stirred into the sauce.",
+      "t": 30.88
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "anchovy",
+      "text": "2 anchovy fillets",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "two anchovy fillets",
+      "amount_note": "Video and post agree: 2 fillets.",
+      "t": 37.2
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "4 cloves garlic, very finely minced",
+      "quantity": 4,
+      "unit": "clove",
+      "preparation": "very finely minced",
+      "basis": "stated",
+      "evidence": "my minced garlic very very finely chopped garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/02/pizza-sauce-lets-play-hide-little-fish.html",
+      "amount_note": "Post: '4 cloves garlic, minced'. No amount in the video.",
+      "t": 49.28
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "oregano-fresh",
+      "text": "2 Tbsp chopped fresh oregano leaves",
+      "quantity": 2,
+      "unit": "tbsp",
+      "qualifier": "chopped",
+      "preparation": "leaves picked and chopped",
+      "basis": "stated",
+      "evidence": "a little bit of fresh oregano",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/02/pizza-sauce-lets-play-hide-little-fish.html",
+      "amount_note": "Post: '2 tbsp chopped fresh oregano'. The video says 'a little bit'.",
+      "t": 16.96
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chili-flakes",
+      "text": "1/4 tsp red pepper flakes, or to taste",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some red chili flakes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/02/pizza-sauce-lets-play-hide-little-fish.html",
+      "amount_note": "Post: '1/4 tsp red pepper flakes, or to taste'. No amount in the video.",
+      "t": 71.439
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "oregano-dried",
+      "text": "1/4 tsp dried oregano",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "qualifier": "leaves",
+      "basis": "stated",
+      "evidence": "some dry oregano",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/02/pizza-sauce-lets-play-hide-little-fish.html",
+      "amount_note": "Post: '1/4 tsp dried oregano'. No amount in the video.",
+      "t": 76.159
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomatoes-canned-whole",
+      "text": "1 can (28 oz) whole peeled San Marzano tomatoes, crushed by hand",
+      "quantity": 28,
+      "unit": "oz",
+      "preparation": "crushed by hand to a puree, with the juice",
+      "basis": "stated",
+      "evidence": "san marzano tomatoes from italy",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/02/pizza-sauce-lets-play-hide-little-fish.html",
+      "amount_note": "Post: '1 can (28 oz) whole peeled “San Marzano” tomatoes'. The video shows the can but gives no size.",
+      "t": 95.36
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "salt",
+      "text": "Salt, to taste",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "some seasoning some salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'salt and pepper to taste'; video: 'some salt'. Our estimate for the 3-cup batch: 1/2 tsp table salt (house rule 4), kept low because the canned tomatoes and anchovies are salty.",
+      "t": 147.04
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "sugar",
+      "text": "1/2 tsp sugar",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little bit of sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/02/pizza-sauce-lets-play-hide-little-fish.html",
+      "amount_note": "Post: '1/2 tsp sugar'. The video says 'a little bit of sugar'.",
+      "t": 150.56
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "and some black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 152.64
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "baking-soda",
+      "text": "A very small pinch of baking soda",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "very very tiny pinch of baking soda",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'very small pinch baking soda'; video: 'a very very tiny pinch'. Counted as 1 pinch (our estimate; house rule 17).",
+      "t": 193.519
+    }
+  ],
+  "steps": [
+    {
+      "t": 17,
+      "text": "Strip the leaves from the fresh oregano and chop them."
+    },
+    {
+      "t": 31,
+      "text": "Warm the olive oil in a saucepan over medium-low heat and add the anchovy fillets."
+    },
+    {
+      "t": 47,
+      "text": "When the anchovies start to sizzle, add the very finely minced garlic and cook about a minute without letting it brown."
+    },
+    {
+      "t": 62,
+      "text": "Add the chopped fresh oregano, turn the heat to its lowest setting and cook it in the oil for a couple of minutes. Stir in the red pepper flakes and the dried oregano."
+    },
+    {
+      "t": 119,
+      "text": "Crush the whole tomatoes by hand in a bowl until they are a rough puree, then add them to the pan, raise the heat to medium and bring to a simmer."
+    },
+    {
+      "t": 147,
+      "text": "Season with salt, the sugar and black pepper, then simmer for about 35-40 minutes. Stir the oil back into the sauce instead of skimming it."
+    },
+    {
+      "t": 189,
+      "text": "Stir in a tiny pinch of baking soda (it will foam briefly to soften the acidity), then taste and adjust the seasoning."
+    },
+    {
+      "t": 238,
+      "text": "Spread it thinly on pizza; too much sauce makes a soggy pie."
+    }
+  ]
+}

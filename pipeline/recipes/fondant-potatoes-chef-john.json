@@ -1,0 +1,212 @@
+{
+  "slug": "fondant-potatoes-chef-john",
+  "market": "US",
+  "title": "Crusty Fondant Potatoes",
+  "summary": "Thick trimmed russet potato cylinders seared hard in a skillet, basted in foaming thyme butter, then roasted in chicken stock until crusty outside and dense and creamy inside.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/XOatJPocjDo.json"
+  },
+  "cuisine": "French",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 40,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Crusty Fondant Potatoes (Roasted with Butter and Stock) | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2013/06/fondant-potatoes-creamy-crusty-blast.html ('Ingredients for 6 fondant potatoes'; roast at 425 F until tender, about 30 minutes). Servings: the post makes 6 pieces (3 large russets, halved); one piece per person as a side is our reading, so 6 servings (estimated). The video states the oil (a couple of tablespoons) and the stock (1/2 cup); the potatoes (3 large russets), butter (a knob, 2 or 3 Tbsp) and thyme (4 sprigs) come from the post. Judgment calls: (1) Potato weight: no weight given; USDA's large russet (3 to 4 1/4 in) is 369 g, so 3 x 369 = 1107 g as bought. He cuts off both ends and facets the peel off with a knife, and the trimmings are not used; we count about 75% (830 g) as the trimmed cylinders (our estimate). (2) Searing oil: he uses a couple of tablespoons of grapeseed oil (first-named option; canola or any vegetable oil also works), then blots it out of the pan with a paper towel before adding the butter. The 2 Tbsp line is excluded and an extra line counts 1/2 Tbsp (25%) as oil retained by the potatoes (our estimate, by analogy with house rule 2). (3) Butter: the post's knob is '2 or 3 tablespoon size'; midpoint 2 1/2 Tbsp, counted in full because the thyme butter is spooned over at serving. (4) Salt and pepper: he seasons each side 'generously'; the post says to taste. Per house rule 4 we count 1/2 tsp table salt per side (1 tsp total for about 830 g potato) and 1/8 tsp ground black pepper per side (our estimates). Not counted: the extra splash of stock if the pan dries out (only if needed), the thyme flowers used as garnish (no amount), and the water for the 5-minute soak. Times are our estimates: about 15 min to trim, halve, soak and dry the potatoes; about 40 min cooking (searing about 8 min, butter basting about 2 min, oven about 30 min at 425 F).",
+  "ingredients": [
+    {
+      "group": "Potatoes",
+      "ingredient": "potato-russet",
+      "text": "3 large russet potatoes, ends cut off, sides trimmed into cylinders, halved crosswise",
+      "quantity": 830,
+      "unit": "g",
+      "preparation": "trimmed into cylinders and halved",
+      "basis": "estimated",
+      "evidence": "take some russet potatoes",
+      "amount_source": "our_estimate",
+      "amount_note": "The post lists '3 large russet potatoes'; no weight. USDA large russet (3 to 4 1/4 in) = 369 g; 3 x 369 = 1107 g as bought, less about 25% for the cut-off ends and knife-trimmed peel (not used) = about 830 g (our estimate).",
+      "t": 29.439
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "grapeseed-oil",
+      "text": "A couple of tablespoons grapeseed oil (or canola or other vegetable oil), for searing",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "put in a couple tablespoons of grape seed oil",
+      "in_nutrition": false,
+      "excluded_reason": "searing oil blotted out of the pan before the butter; retained oil counted separately",
+      "t": 90.079
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "grapeseed-oil",
+      "text": "Searing oil retained by the potatoes (our estimate)",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "put in a couple tablespoons of grape seed oil",
+      "amount_source": "our_estimate",
+      "amount_note": "2 Tbsp in the pan, blotted out with a paper towel after the first side browns; 25% (1/2 Tbsp) counted as oil retained by the potatoes (our estimate).",
+      "t": 90.079
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "salt",
+      "text": "Salt, generously, on the first side",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "you can generously salt and pepper those",
+      "amount_source": "our_estimate",
+      "amount_note": "'Generously', no amount; the post says to taste. 1/2 tsp table salt for one side of 6 pieces is our estimate (house rule 4).",
+      "t": 116.159
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, generously, on the first side",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "estimated",
+      "evidence": "you can generously salt and pepper those",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; the post says to taste. 1/8 tsp is our estimate.",
+      "t": 116.159
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "butter-unsalted",
+      "text": "A knob of butter (2 to 3 Tbsp)",
+      "quantity": "2 1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "throw in a knob of butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/06/fondant-potatoes-creamy-crusty-blast.html",
+      "amount_note": "The video says a knob; the post lists 'a knob of butter (a 2 or 3 tablespoon size chunk)'. Midpoint 2 1/2 Tbsp. Butter type not stated; entered as unsalted.",
+      "t": 145.2
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "thyme-fresh",
+      "text": "4 sprigs fresh thyme",
+      "quantity": 4,
+      "unit": "sprig",
+      "basis": "stated",
+      "evidence": "with some time sprigs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/06/fondant-potatoes-creamy-crusty-blast.html",
+      "amount_note": "No amount in the video (captions read 'time sprigs'); the post lists '4 thyme sprigs'.",
+      "t": 145.2,
+      "in_nutrition": false,
+      "excluded_reason": "herb sprigs; the stems are discarded and the leaves weigh almost nothing"
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "salt",
+      "text": "Salt, generously, on the second side",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season this side with a generous amount of salt and pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "'A generous amount', no amount; the post says to taste. 1/2 tsp table salt for the second side of 6 pieces is our estimate (house rule 4).",
+      "t": 170.159
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, generously, on the second side",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "estimated",
+      "evidence": "season this side with a generous amount of salt and pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; the post says to taste. 1/8 tsp is our estimate.",
+      "t": 170.159
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "chicken-broth",
+      "text": "1/2 cup chicken stock (a splash more if the pan dries out)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "dump in a half a cup of chicken stock",
+      "t": 180.48
+    },
+    {
+      "group": "To serve",
+      "ingredient": "thyme-fresh",
+      "text": "Thyme flowers, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "blossoming thyme flowers",
+      "in_nutrition": false,
+      "excluded_reason": "garnish with no amount",
+      "t": 236.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 29,
+      "text": "Pick evenly shaped russets. Cut off both ends, stand each potato on end and slice the peel away from top to bottom to give faceted, even cylinders."
+    },
+    {
+      "t": 62,
+      "text": "Lay each cylinder on its side and cut it crosswise into two even halves."
+    },
+    {
+      "t": 69,
+      "text": "Soak the pieces in cold water about 5 minutes to rinse off surface starch, then pat them completely dry."
+    },
+    {
+      "t": 84,
+      "text": "Heat a heavy skillet (cast iron) over high heat with a couple of tablespoons of high-smoke-point oil until shimmering."
+    },
+    {
+      "t": 99,
+      "text": "Add the potatoes best side down, lower to medium-high and sear without moving, 5 to 8 minutes, until deeply browned; season the tops with salt and pepper while they cook."
+    },
+    {
+      "t": 133,
+      "text": "Flip the potatoes and blot the oil out of the pan with a paper towel."
+    },
+    {
+      "t": 143,
+      "text": "Add the butter and thyme sprigs and keep basting the potatoes with the butter, using the thyme as a brush, until the foam turns light tan, a couple of minutes; season the second side."
+    },
+    {
+      "t": 179,
+      "text": "As the butter starts to color, pour in the chicken stock and put the pan straight into a preheated 425 F oven."
+    },
+    {
+      "t": 199,
+      "text": "Roast about 30 minutes, until very tender inside and crusty at the edges; if the stock dries up before they are done, add a splash more."
+    },
+    {
+      "t": 227,
+      "text": "Transfer to a platter, spoon some thyme butter over, garnish with thyme flowers if you have them, and let them cool slightly before eating."
+    }
+  ]
+}

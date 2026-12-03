@@ -1,0 +1,142 @@
+{
+  "slug": "french-omelette-chef-john",
+  "market": "US",
+  "title": "Soft French Omelette",
+  "summary": "Three well-beaten eggs cooked gently in plenty of butter by scrambling, spreading and rolling, giving a pale, custardy omelette finished with more butter for a glossy top.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/qXPhVYpQLPA.json"
+  },
+  "cuisine": "French",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "servings": 1,
+  "servings_basis": "stated",
+  "prep_minutes": 3,
+  "cook_minutes": 5,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'French Omelette - How to Make Soft, Buttery French-Style Omelets' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2017/04/the-french-omelette-soft-shiny-and.html ('Ingredients for one omelette': 3 large farm-fresh eggs, 1/4 tsp kosher salt, 1/2 tsp cold water, 2 Tbsp unsalted butter (1 1/2 for the pan and 1/2 for when it's done), cayenne or white pepper to taste, optional; no times). Servings: 1, stated in the post. Salt: the video says 'a pinch of salt'; we use the post's 1/4 tsp kosher salt as the measured amount. Butter: the video says a tablespoon in the pan, which French chefs mean as 'more like two tablespoons', so the pan butter is 2 Tbsp from the video (the post says 1 1/2 Tbsp). He then melts a few small chunks under the folded omelette and brushes a little on top once plated; the post's 1/2 Tbsp 'for when it's done' is used for both. Total butter counted: 2 1/2 Tbsp. All the butter is counted, including what stays in the pan. Cayenne: optional; he sprinkles a little on at the end but gives no amount, so it is not counted (the post's alternative, white pepper, is not used). Fillings: optional and not added. He serves it with a little watercress and toasted bread; these are serving suggestions without amounts and are not included. Times: prep 3 min and cook 5 min are our estimates; he whisks the eggs for a minute or two, and the cooking (melting the butter, scrambling, spreading on low, folding, a minute's rest with the extra butter) takes a few minutes; he gives no total.",
+  "ingredients": [
+    {
+      "group": "Eggs",
+      "ingredient": "egg",
+      "text": "3 large eggs, as fresh as possible",
+      "quantity": 3,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "three large ones to be exact",
+      "t": 28.64
+    },
+    {
+      "group": "Eggs",
+      "ingredient": "kosher-salt",
+      "text": "1/4 tsp kosher salt (a pinch)",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a pinch of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/04/the-french-omelette-soft-shiny-and.html",
+      "amount_note": "Video: 'a pinch of salt' (not a measured amount). Post: '1/4 teaspoon kosher salt'.",
+      "t": 42.16
+    },
+    {
+      "group": "Eggs",
+      "ingredient": "water",
+      "text": "1/2 tsp cold water",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "few drops of cold water, like a half a teaspoon",
+      "t": 42.16
+    },
+    {
+      "group": "Butter",
+      "ingredient": "butter-unsalted",
+      "text": "2 Tbsp unsalted butter, for the pan",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "melt a tablespoon of butter ... they always mean more like two tablespoons",
+      "amount_note": "Video: 'a tablespoon' that French chefs mean as 'more like two tablespoons'; we use 2 Tbsp. The post gives 1 1/2 Tbsp for the pan.",
+      "t": 86.479
+    },
+    {
+      "group": "Butter",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 Tbsp unsalted butter, to finish (a few small chunks under the omelette and a little brushed on top)",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "couple small chunks of butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/04/the-french-omelette-soft-shiny-and.html",
+      "amount_note": "No amount in the video for the chunks melted under the omelette or the butter brushed on top. Post: '1/2 for when it's done' of the 2 Tbsp unsalted butter.",
+      "t": 197.92
+    },
+    {
+      "group": "To finish",
+      "ingredient": "cayenne",
+      "text": "Cayenne, a light sprinkle (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of cayenne never hurt",
+      "optional": true,
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 324.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 29,
+      "text": "Crack 3 large eggs into a bowl and add the salt and the cold water."
+    },
+    {
+      "t": 51,
+      "text": "Whisk hard for a minute or two, until no streaks of white remain and the eggs thin out and run off the whisk in a stream."
+    },
+    {
+      "t": 81,
+      "text": "Set a 9- or 10-inch nonstick pan over medium-high heat and melt the 2 Tbsp of butter. Have a heatproof, flexible rubber spatula ready."
+    },
+    {
+      "t": 104,
+      "text": "As soon as the butter has melted, before it sizzles, pour in the eggs. Stir in quick circles with the spatula while shaking the pan, which keeps leveling the loose eggs."
+    },
+    {
+      "t": 141,
+      "text": "When the eggs are too set to level out when shaken, lower the heat to low and spread the runny parts onto the drier spots until the surface is moist but no longer pooled."
+    },
+    {
+      "t": 168,
+      "text": "Turn off the heat. Starting at the handle side, roll the omelette toward the far edge, stopping a couple of inches short, then fold that far edge back over so the seam sits on top."
+    },
+    {
+      "t": 196,
+      "text": "Drop a few small pieces of butter into the pan, let them melt and push them under the omelette; let it sit a minute."
+    },
+    {
+      "t": 222,
+      "text": "Slide the omelette to the edge of the pan and tip it onto a plate seam side down. Shape the ends if you like."
+    },
+    {
+      "t": 251,
+      "text": "Brush or spread a little butter over the top for shine. Serve, if you like, with a little watercress and toast, and a pinch of cayenne."
+    }
+  ]
+}

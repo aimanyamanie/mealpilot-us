@@ -1,0 +1,307 @@
+{
+  "slug": "slow-cooker-pot-roast-chef-john",
+  "market": "US",
+  "title": "Slow Cooker 7-Bone Beef Pot Roast",
+  "summary": "A floured and well-seared 7-bone chuck roast braised for hours in a slow cooker over carrots and celery, with a mushroom, onion and tomato paste gravy built on chicken broth.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/YBAugCvw7pk.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 330,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'low Cooker Beef Pot Roast | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2011/10/classic-slow-cooker-beef-pot-roast.html (same dish and same ingredients as the video; no servings or prep time given; slow cooker on high 5-6 hours or low 8-10 hours). Servings: 8 is our estimate for an about 5 lb bone-in roast (roughly 5 oz of cooked meat each, plus vegetables and gravy). Times: our estimate of 15 minutes hands-on prep; cook time is about 30 minutes of searing and sautéing on the stove plus 5 hours on high (the low end of the post's 5-6 hours). Beef: the video names a 7-bone chuck roast without a weight; the post says about 5 pounds, entered as bought with the bone (house rule 21) under a new slug, beef-chuck-7-bone (USDA blade roast proxy; see drafts/new_k9.csv). He skims the fat that pools on top during cooking and pulls out the bones; the skimmed fat is not subtracted. Seasoning: he seasons the roast 'very generously' with salt and pepper (post: to taste); our estimates are 2 tsp salt and 1 tsp ground pepper (house rule 4 for the salt). Dredge: he pats all-purpose flour onto both sides and shakes off the excess (post: as needed); we assume about 1/4 cup is used and count 25%, 1 Tbsp (house rule 3). Searing oil: 2 Tbsp vegetable oil (video 'a couple tablespoons', post 2 Tbsp), counted because the mushrooms and onions are cooked in the same pan and everything goes into the pot. Gravy flour: the video says 'a nice big tablespoon'; the post says 1 1/2 Tbsp; the transcript wins, 1 Tbsp. From the post: 8 oz sliced mushrooms (assumed white button mushrooms; the video does not name the type), 1 Tbsp butter, 2 1/2 cups chicken broth, 3 carrots (size not given; medium assumed) and 2 ribs celery (converted at USDA's 40 g per medium stalk, our conversion). The onion is 'a roughly chopped onion' (size not given; medium assumed). Not counted: the rosemary and thyme sprigs (video 'some', post 'a few sprigs'; no amount, braising aromatics), and the end-of-cooking adjustments (another pinch or two of salt, a grind of pepper, a shake of cayenne, optional chopped parsley), which have no amounts. He serves it over mashed potatoes; those are not part of this recipe.",
+  "ingredients": [
+    {
+      "group": "Roast",
+      "ingredient": "beef-chuck-7-bone",
+      "text": "1 7-bone beef chuck roast (about 5 lb)",
+      "quantity": 1928,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "a sevenbone chuck roast",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/10/classic-slow-cooker-beef-pot-roast.html",
+      "amount_note": "As bought, bone-in. Video gives no weight; post: '1 “7-bone” beef pot roast (about 5 pounds)'. As bought: 5 lb = 2268 g. Counted 1928 g after 15% bone (our estimate; no USDA yield for the 7-bone roast).",
+      "t": 20.64
+    },
+    {
+      "group": "Roast",
+      "ingredient": "salt",
+      "text": "Salt, to season the roast very generously on both sides",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season both sides very generously with salt and pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video (post: salt and pepper to taste). 2 tsp for a 5 lb roast is our estimate (house rule 4).",
+      "t": 34.96
+    },
+    {
+      "group": "Roast",
+      "ingredient": "black-pepper",
+      "qualifier": "ground",
+      "text": "Black pepper, to season the roast generously",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season both sides very generously with salt and pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video (post: to taste). 1 tsp ground is our estimate.",
+      "t": 34.96
+    },
+    {
+      "group": "Roast",
+      "ingredient": "flour-all-purpose",
+      "text": "All-purpose flour, patted onto both sides, excess shaken off (as needed)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "coat both sides with white flour",
+      "preparation": "patted on, excess shaken off",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video (post: 'AP flour as needed'). We assume about 1/4 cup is used and count 25% as dredge that sticks (house rule 3): 1 Tbsp.",
+      "t": 43.44
+    },
+    {
+      "group": "Roast",
+      "ingredient": "canola-oil",
+      "text": "2 Tbsp vegetable oil, for searing",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "with a couple tablespoons of vegetable oil",
+      "t": 72.96
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "mushroom-white",
+      "text": "8 oz mushrooms, thickly sliced",
+      "quantity": 8,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "thickly sliced mushrooms",
+      "preparation": "thickly sliced",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/10/classic-slow-cooker-beef-pot-roast.html",
+      "amount_note": "Video gives no amount; post: '8 oz sliced mushrooms'. Type not named; white button assumed.",
+      "t": 128.0
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "butter-unsalted",
+      "text": "1 Tbsp butter",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a chunk of butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/10/classic-slow-cooker-beef-pot-roast.html",
+      "amount_note": "Video: 'a chunk of butter'; post: '1 tbsp butter'.",
+      "t": 131.44
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "onion",
+      "text": "1 onion, roughly chopped",
+      "quantity": 1,
+      "unit": "medium",
+      "basis": "stated",
+      "evidence": "a roughly chopped onion",
+      "preparation": "roughly chopped",
+      "amount_note": "One onion in the video and the post ('1 onion, chopped'); size not given, medium assumed.",
+      "t": 143.04
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "garlic",
+      "text": "2 cloves garlic, chopped",
+      "quantity": 2,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "a couple cloves of chopped garlic",
+      "preparation": "chopped",
+      "t": 166.4
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "flour-all-purpose",
+      "text": "1 big Tbsp all-purpose flour, to thicken",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a nice big tablespoon of flour",
+      "amount_note": "Video: 'a nice big tablespoon'; the post says 1 1/2 Tbsp. The transcript wins.",
+      "t": 171.04
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "tomato-paste",
+      "text": "1 Tbsp tomato paste",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about a tablespoon of tomato paste",
+      "t": 180.16
+    },
+    {
+      "group": "Gravy",
+      "ingredient": "chicken-broth",
+      "text": "2 1/2 cups chicken broth",
+      "quantity": "2 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "add our stock now i use chicken broth",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/10/classic-slow-cooker-beef-pot-roast.html",
+      "amount_note": "Video gives no amount; post: '2 1/2 cups chicken broth'.",
+      "t": 188.64
+    },
+    {
+      "group": "Slow cooker",
+      "ingredient": "carrot",
+      "text": "3 carrots, cut in chunks",
+      "quantity": 3,
+      "unit": "medium",
+      "basis": "stated",
+      "evidence": "some celery and some carrots",
+      "preparation": "cut in chunks",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/10/classic-slow-cooker-beef-pot-roast.html",
+      "amount_note": "Video gives no amount; post: '3 carrots, cut in chunks'. Size not given; medium assumed.",
+      "t": 214.159
+    },
+    {
+      "group": "Slow cooker",
+      "ingredient": "celery",
+      "text": "2 ribs celery, cut in chunks",
+      "quantity": 80,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "some celery and some carrots",
+      "preparation": "cut in chunks",
+      "amount_source": "our_estimate",
+      "amount_note": "Video gives no amount; post: '2 ribs celery, cut in chunks'. Converted at USDA's 40 g per medium stalk (no 'rib' unit): 2 x 40 = 80 g (our conversion).",
+      "t": 214.159
+    },
+    {
+      "group": "Slow cooker",
+      "ingredient": "rosemary-fresh",
+      "text": "A few sprigs fresh rosemary",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "i have some rosemary",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 232.72
+    },
+    {
+      "group": "Slow cooker",
+      "ingredient": "thyme-fresh",
+      "text": "A few sprigs fresh thyme",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "and some thyme",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 234.48
+    },
+    {
+      "group": "To finish",
+      "ingredient": "salt",
+      "text": "Another pinch or two of salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "another pinch or two of salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 323.28
+    },
+    {
+      "group": "To finish",
+      "ingredient": "black-pepper",
+      "text": "A grind of black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "maybe a grind of pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 325.12
+    },
+    {
+      "group": "To finish",
+      "ingredient": "cayenne",
+      "text": "A shake of cayenne, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a shake of cayenne",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 327.28
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parsley",
+      "text": "Chopped fresh parsley, optional",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some chopped fresh parsley",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 332.639
+    }
+  ],
+  "steps": [
+    {
+      "t": 32,
+      "text": "Season the 7-bone roast heavily with salt and pepper on both sides. Sprinkle all-purpose flour over both sides, press it into the meat, and shake off what doesn't stick."
+    },
+    {
+      "t": 70,
+      "text": "Heat the oil in a large skillet over medium-high heat until it shimmers. Sear the roast on both sides until it has a deep brown crust, then set it aside on a plate."
+    },
+    {
+      "t": 126,
+      "text": "Lower the heat to medium. Add the butter and mushrooms and cook 3-4 minutes, until they start to brown. Add the onion and cook about 5 minutes more, until translucent with browned edges."
+    },
+    {
+      "t": 164,
+      "text": "Stir in the garlic for a minute, then the tablespoon of flour for another minute. Push things aside, toast the tomato paste in the middle of the pan for about a minute, then stir in the chicken broth. Bring back to a simmer until it thickens, then take it off the heat."
+    },
+    {
+      "t": 213,
+      "text": "Put the carrots and celery in the bottom of the slow cooker, set the roast on top, and tuck in the rosemary and thyme. Pour the mushroom and onion mixture over and press everything down."
+    },
+    {
+      "t": 239,
+      "text": "Cover and cook on high for 5-6 hours (or low for 8-10), until fork tender. Check every few hours, press the meat down, skim off the fat that rises, and pull out the bones once they come loose."
+    },
+    {
+      "t": 297,
+      "text": "Break the meat into chunks rather than slicing. Taste the gravy and adjust with salt, pepper and a little cayenne. Serve the meat with the vegetables and gravy, over mashed potatoes if you like, with parsley on top."
+    }
+  ]
+}

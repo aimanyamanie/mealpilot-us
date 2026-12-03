@@ -1,0 +1,186 @@
+{
+  "slug": "crispy-onion-rings-chef-john",
+  "market": "US",
+  "title": "Extra-Crispy Panko Onion Rings",
+  "summary": "Quarter-inch yellow onion rings dipped in a light club-soda batter thickened with instant mashed potatoes, rolled in panko and fried at 350°F so they stay crunchy long after frying.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/0Mz4NTozNXw.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Crispy Onion Rings Recipe - How to Make Crispy Onion Rings' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2010/05/can-i-get-onion-rings-instead-of-fries.html (no times; ingredients: 1/2 cup flour, 1/4 cup cornstarch, 2 Tbsp instant mashed potatoes, big pinch of cayenne, 1 cup cold club soda, 2-3 cups panko or as needed, fine salt to taste, vegetable oil for frying, 2-3 yellow onions cut in 1/4-inch rings). The video says no amounts. The post notes that the video batch was smaller and that the posted amounts make 'enough for about 8 servings'; the ingredients and method are the same, so we use the post's batch with its 8 servings (stated) rather than guess the video's smaller batch. Ranges: onions 2-3, we use 2 1/2 medium (he asks for medium yellow onions in the video); panko 2-3 cups, midpoint 2 1/2 cups before the coating rule. Cayenne: 'big pinch' entered as 2 pinches before the batter rule (our reading). Coatings (house rule 3): the batter (flour, cornstarch, instant potato, cayenne, club soda) is a wet batter, counted at 50%; he says most of it drips off. The panko is a dry coating, counted at 25%. Each line's text keeps the post's full amount. Frying oil: he fries in olive oil in the video ('any standard vegetable oil' works; the post says vegetable oil); olive oil is what he uses and is named first, so the oil lines use olive oil. The pot of oil is excluded and the absorbed oil is our estimate at 10% of the raw battered weight (arithmetic on the line). Salt: 'fine salt to taste' in the post; he says to salt generously right after frying with very fine sea salt. Our estimate: 1 tsp fine salt for the batch (house rule 4). Times: left null; neither source gives a total. The batter rests about 10 minutes to thicken, and each batch fries 2 1/2-3 minutes at 350°F. He shows that the rings are still crunchy after 15 minutes on the rack.",
+  "ingredients": [
+    {
+      "group": "Batter (50% counted)",
+      "ingredient": "flour-all-purpose",
+      "text": "1/2 cup all-purpose flour",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "regular flour and cornstarch",
+      "amount_source": "our_estimate",
+      "amount_note": "Post (written recipe): '1/2 cup all-purpose flour'; 50% counted as wet batter that sticks (house rule): 1/4 cup.",
+      "t": 19.439
+    },
+    {
+      "group": "Batter (50% counted)",
+      "ingredient": "cornstarch",
+      "text": "1/4 cup cornstarch",
+      "quantity": "1/8",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "flour and cornstarch",
+      "amount_source": "our_estimate",
+      "amount_note": "Post (written recipe): '1/4 cup cornstarch'; 50% counted as wet batter that sticks (house rule): 1/8 cup.",
+      "t": 19.439
+    },
+    {
+      "group": "Batter (50% counted)",
+      "ingredient": "instant-mashed-potatoes",
+      "text": "2 Tbsp instant mashed potato flakes",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "instant mashed potatoes",
+      "amount_source": "our_estimate",
+      "amount_note": "Post (written recipe): '2 tablespoons instant mashed potatoes' (dry flakes); 50% counted as wet batter that sticks (house rule): 1 Tbsp.",
+      "t": 28.06
+    },
+    {
+      "group": "Batter (50% counted)",
+      "ingredient": "cayenne",
+      "text": "Big pinch of cayenne",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a little cayenne",
+      "amount_source": "our_estimate",
+      "amount_note": "Post (written recipe): 'big pinch of cayenne', read as 2 pinches (our estimate); 50% counted as wet batter that sticks (house rule): 1 pinch.",
+      "t": 31.409
+    },
+    {
+      "group": "Batter (50% counted)",
+      "ingredient": "club-soda",
+      "text": "1 cup cold club soda",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "add club soda",
+      "amount_source": "our_estimate",
+      "amount_note": "Post (written recipe): '1 cup cold club soda'; 50% counted as wet batter that sticks (house rule): 1/2 cup.",
+      "t": 35.65
+    },
+    {
+      "group": "Coating (25% counted)",
+      "ingredient": "panko",
+      "text": "2-3 cups panko breadcrumbs, or as needed",
+      "quantity": "5/8",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "panko breadcrumbs the other secret",
+      "amount_source": "our_estimate",
+      "amount_note": "Post (written recipe): '2-3 cups Panko (Japanese-style breadcrumbs), or as needed'; midpoint 2 1/2 cups, 25% counted as dry coating that sticks (house rule): 5/8 cup.",
+      "t": 59.02
+    },
+    {
+      "group": "Onions",
+      "ingredient": "onion",
+      "text": "2-3 medium yellow onions, cut into 1/4-inch rings",
+      "quantity": "2 1/2",
+      "unit": "medium",
+      "basis": "stated",
+      "evidence": "kinda medium yellow onions",
+      "preparation": "sliced no thicker than 1/4 inch, separated into rings",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/05/can-i-get-onion-rings-instead-of-fries.html",
+      "amount_note": "No count in the video (he asks for medium yellow onions). Post: '2-3 yellow onions, cut into 1/4-inch rings'; we use the midpoint, 2 1/2.",
+      "t": 70.439
+    },
+    {
+      "group": "Frying",
+      "ingredient": "olive-oil",
+      "text": "Olive oil (or any vegetable frying oil), for frying at 350°F",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "i'm using olive oil but any standard vegetable oil frying oil",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 117.02
+    },
+    {
+      "group": "Frying",
+      "ingredient": "olive-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "i'm using olive oil but any standard vegetable oil frying oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw weight of the fried food with its counted coating (house rule). Onions 2 1/2 medium x 110 g (USDA medium) = 275 g; counted batter = 1/4 cup flour 31.3 g + 1/8 cup cornstarch 16 g + 1 Tbsp potato flakes 3.8 g + 1/2 cup club soda 118.5 g + cayenne 0.1 g = 169.7 g; counted panko 5/8 cup x 84 g = 52.5 g. (275 + 169.7 + 52.5) x 0.10 = 49.7 g, rounded to 50 g.",
+      "t": 117.02
+    },
+    {
+      "group": "To finish",
+      "ingredient": "salt",
+      "text": "Fine sea salt, generously, right after frying (our estimate: 1 tsp)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "salt generously before serving with some very fine sea salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'fine salt to taste'; video: salt generously before serving. Our estimate 1 tsp for the 8-serving batch (house rule 4).",
+      "t": 151.05
+    }
+  ],
+  "steps": [
+    {
+      "t": 19,
+      "text": "Whisk the flour, cornstarch, instant mashed potato flakes and cayenne together in a bowl."
+    },
+    {
+      "t": 36,
+      "text": "Stir in the cold club soda until smooth; don't worry about overmixing. Let the thin batter stand about 10 minutes, until the potato flakes swell and thicken it slightly."
+    },
+    {
+      "t": 59,
+      "text": "Spread the panko in a shallow dish."
+    },
+    {
+      "t": 70,
+      "text": "Cut medium yellow onions into slices no thicker than 1/4 inch and separate them into rings."
+    },
+    {
+      "t": 89,
+      "text": "Drop a few rings at a time into the batter, lift them out and let the excess drip off, then turn them in the panko until coated. Use one fork for the batter and a different one for the crumbs."
+    },
+    {
+      "t": 112,
+      "text": "Fry in batches in oil heated to 350°F for about 2 1/2 to 3 minutes, until deep golden and crisp, then drain on a rack."
+    },
+    {
+      "t": 151,
+      "text": "Season generously with very fine salt while still hot so it sticks, and serve."
+    }
+  ]
+}

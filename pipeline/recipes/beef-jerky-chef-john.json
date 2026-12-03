@@ -1,0 +1,192 @@
+{
+  "slug": "beef-jerky-chef-john",
+  "market": "US",
+  "title": "Oven Beef Jerky with Smoked Paprika",
+  "summary": "Thin slices of top round soaked for a few hours in a Worcestershire-soy marinade with smoked paprika, chili and honey, then blotted and dried in a 175°F oven until leathery.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/T4IDl0ywnIs.json"
+  },
+  "cuisine": "American",
+  "course": "snack",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 210,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Make Your Own Beef Jerky | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2015/02/homemade-beef-jerky-real-convenient.html ('about 6 (2-oz) portions'; marinate 3 hours or more; bake at 175°F for 3-4 hours or until dry and leathery). Servings: 6 portions of about 2 oz of finished jerky, stated by the post. Times: cook 210 minutes, the 3 1/2 hours his batch took in the video (range 3-4 hours); prep 20 minutes is our estimate (mixing the marinade, dunking each slice, blotting, arranging on the rack). Not in the times: the 3-hour marinade (he prefers 3-4 hours; the post allows up to 24). Beef: he says 'a couple pounds' of top round sliced thin by the butcher; the post says 2 pounds. The other amounts come from the post. Red pepper flakes: he uses Aleppo and says any red chili flake works; the Aleppo he actually adds is the line (aleppo-pepper slug). Marinade: judgment call to flag. House rule 3 excludes liquid marinades that are poured off, and here the slices are lifted out and blotted dry with paper towels, so the whole marinade (Worcestershire, soy, spices, honey) is marked not counted. Jerky does absorb part of it, though (it is the jerky's whole seasoning and most of its sodium), so with this rule the nutrition shows plain dried top round and understates sodium and a little sugar. If the lead prefers, an absorbed share (for example 25%, by analogy with house rule 10) could be counted instead. Calories and protein come from the 2 lb of raw beef; drying only removes water. Lead change: the marinade is counted at 50% (absorbed), not excluded; see the line notes.",
+  "ingredients": [
+    {
+      "group": "Beef",
+      "ingredient": "beef-top-round",
+      "text": "2 pounds beef top round, sliced thin by the butcher",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "a couple pounds of thinly sliced top round",
+      "preparation": "thinly sliced",
+      "amount_note": "Video: 'a couple pounds'; post: '2 pounds thinly sliced beef top round'.",
+      "t": 116.159
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "worcestershire-sauce",
+      "text": "3/4 cup Worcestershire sauce",
+      "quantity": "3/8",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "a whole bunch...of worcestershire sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/02/homemade-beef-jerky-real-convenient.html",
+      "amount_note": "Post: '3/4 cup Worcestershire sauce'. Marinade amount 3/4 cup; counted 50% as absorbed during the overnight soak and drying (lead's estimate: blotting removes only surface liquid, so excluding it under rule 3 would show almost no sodium).",
+      "t": 30.8
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "soy-sauce",
+      "text": "3/4 cup soy sauce",
+      "quantity": "3/8",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "an equal amount of soy sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/02/homemade-beef-jerky-real-convenient.html",
+      "amount_note": "Video: an amount equal to the Worcestershire; post: '3/4 cup soy sauce'. Marinade amount 3/4 cup; counted 50% as absorbed during the overnight soak and drying (lead's estimate: blotting removes only surface liquid, so excluding it under rule 3 would show almost no sodium).",
+      "t": 33.68
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "black-pepper",
+      "text": "2 teaspoons freshly ground black pepper",
+      "quantity": "1",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "estimated",
+      "evidence": "freshly ground black...pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/02/homemade-beef-jerky-real-convenient.html",
+      "amount_note": "Post: '2 teaspoons freshly ground black pepper'. Marinade amount 2 tsp; counted 50% as absorbed during the overnight soak and drying (lead's estimate: blotting removes only surface liquid, so excluding it under rule 3 would show almost no sodium).",
+      "t": 43.76
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "paprika",
+      "text": "1 rounded tablespoon smoked paprika",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "and some smoked paprika",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/02/homemade-beef-jerky-real-convenient.html",
+      "amount_note": "Post: '1 rounded tablespoon smoked paprika'. Marinade amount 1 tbsp; counted 50% as absorbed during the overnight soak and drying (lead's estimate: blotting removes only surface liquid, so excluding it under rule 3 would show almost no sodium).",
+      "t": 46.239
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "cayenne",
+      "text": "1/4 teaspoon cayenne",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "some cayenne",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/02/homemade-beef-jerky-real-convenient.html",
+      "amount_note": "Post: '1/4 teaspoon cayenne'. Marinade amount 1/4 tsp; counted 50% as absorbed during the overnight soak and drying (lead's estimate: blotting removes only surface liquid, so excluding it under rule 3 would show almost no sodium).",
+      "t": 62.399
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "aleppo-pepper",
+      "text": "1 teaspoon red pepper flakes (Aleppo)",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "red chili flakes...i'm using aleppo",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/02/homemade-beef-jerky-real-convenient.html",
+      "amount_note": "Post: '1 teaspoon red pepper flakes'; he uses Aleppo in the video. Marinade amount 1 tsp; counted 50% as absorbed during the overnight soak and drying (lead's estimate: blotting removes only surface liquid, so excluding it under rule 3 would show almost no sodium).",
+      "t": 65.68
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "garlic-powder",
+      "text": "1 teaspoon garlic powder",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a little bit...of garlic powder",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/02/homemade-beef-jerky-real-convenient.html",
+      "amount_note": "Post: '1 teaspoon garlic powder'. Marinade amount 1 tsp; counted 50% as absorbed during the overnight soak and drying (lead's estimate: blotting removes only surface liquid, so excluding it under rule 3 would show almost no sodium).",
+      "t": 70.32
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "onion-powder",
+      "text": "1 teaspoon onion powder",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "some onion powder",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/02/homemade-beef-jerky-real-convenient.html",
+      "amount_note": "Post: '1 teaspoon onion powder'. Marinade amount 1 tsp; counted 50% as absorbed during the overnight soak and drying (lead's estimate: blotting removes only surface liquid, so excluding it under rule 3 would show almost no sodium).",
+      "t": 73.28
+    },
+    {
+      "group": "Marinade",
+      "ingredient": "honey",
+      "text": "1 generous tablespoon honey",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a little bit of honey",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/02/homemade-beef-jerky-real-convenient.html",
+      "amount_note": "Post: '1 generous tablespoon honey'. Marinade amount 1 tbsp; counted 50% as absorbed during the overnight soak and drying (lead's estimate: blotting removes only surface liquid, so excluding it under rule 3 would show almost no sodium).",
+      "t": 83.28
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "Whisk together the Worcestershire, soy sauce, black pepper, smoked paprika, cayenne, chili flakes, garlic powder, onion powder and honey."
+    },
+    {
+      "t": 110,
+      "text": "Have the butcher slice the top round into thin, wide, even slices."
+    },
+    {
+      "t": 139,
+      "text": "Dip the slices into the marinade one at a time so each is fully coated, then cover and refrigerate at least 3 hours (he prefers 3-4 hours)."
+    },
+    {
+      "t": 187,
+      "text": "Lay the slices on paper towels, cover with more towels and press to remove as much marinade as possible."
+    },
+    {
+      "t": 204,
+      "text": "Arrange the slices on a rack set over a sheet pan; edges may touch but should not overlap."
+    },
+    {
+      "t": 229,
+      "text": "Dry in a 175°F oven for 3-4 hours, opening the door once or twice an hour to let moisture out, until completely dry and leathery (about 3 1/2 hours for him)."
+    },
+    {
+      "t": 279,
+      "text": "Cut into bite-size pieces with scissors and store in an airtight container; it keeps at room temperature."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "french-fries-chef-john",
+  "market": "US",
+  "title": "Twice-Fried Crispy French Fries",
+  "summary": "Hand-cut russet fries soaked in cold water, blanched in 275°F oil, cooled, then fried again at 350°F for a thin crisp shell and a fluffy inside. Salted and served with ketchup.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/1sffYOXq4Iw.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'French Fries - How to Make Crispy French Fries' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2009/07/french-fries-so-nice-because-you-cook.html lists only 'Russet or Kennebec Potatoes; vegetable oil or shortening for frying; salt', with no amounts, servings or times. The video gives no amounts either, so this recipe has no written recipe with amounts and every counted amount is our estimate. It is a short technique demo, but it is a complete dish (cut, soak, blanch, cool, fry, salt), so it is written up rather than skipped. Servings: estimated 4 side portions from an estimated 2 lb (907 g) of russets, about 225 g raw potato each. Potato: russet (he says Kennebec also works; alternative, not used). Frying: the pot of oil is excluded and absorbed oil is added at 10% of the raw potato weight (house rule 2); he fries twice, but the house rule is one 10% allowance. Vegetable oil is the first-named fat on the post (shortening is the alternative). Salt: 'dust them with some salt', estimated at 1/2 tsp table salt for the batch (house rule 4). Ketchup is served on the side for dipping, so it is not counted (house rule 1). Times are left null: he states the stages (soak about 30 minutes, blanch about 5 minutes at 275°F, cool completely, fry 5-6 minutes at 350°F) but not the number of batches or total time; the soak and the cooling are resting time (house rule 13).",
+  "ingredients": [
+    {
+      "group": "Fries",
+      "ingredient": "potato-russet",
+      "text": "2 lb russet potatoes, cut into even fries (our estimate)",
+      "quantity": 2,
+      "unit": "lb",
+      "preparation": "peeled or not, cut into even, thick fry shapes",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the post; 2 lb chosen for 4 side servings (about 225 g raw potato each).",
+      "evidence": "hand cut some russet potatoes",
+      "t": 28.48
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Vegetable oil (or shortening), to fill a large Dutch oven for deep-frying",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "full of oil leftover from a donut video",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 7.229
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 91,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule 2): potatoes 2 lb = 907.2 g, no coating; x 10% = 90.7 g, rounded to 91 g.",
+      "evidence": "full of oil leftover from a donut video",
+      "t": 7.229
+    },
+    {
+      "group": "Frying",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt, to dust the hot fries (our estimate)",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "He dusts the fries with 'some salt'; no amount in the video or on the post. 1/2 tsp for 2 lb of potatoes is our estimate (house rule 4).",
+      "evidence": "dust them with some salt",
+      "t": 181.519
+    },
+    {
+      "group": "To serve",
+      "ingredient": "ketchup",
+      "text": "Ketchup, for dipping",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "what i like to serve these with is ketchup",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 181.519
+    }
+  ],
+  "steps": [
+    {
+      "t": 28,
+      "text": "Cut the russets into thick slabs, then into fry-shaped sticks of an even size so they cook at the same rate."
+    },
+    {
+      "t": 62,
+      "text": "Rinse the cut potatoes well in cold water and soak them for about 30 minutes, changing the water once or twice. Drain and dry them very thoroughly; wet potatoes make hot oil spit."
+    },
+    {
+      "t": 83,
+      "text": "First fry (blanch): cook the potatoes in 275°F oil for about 5 minutes. They should soften but not brown or crisp."
+    },
+    {
+      "t": 107,
+      "text": "Lift them out and let them cool completely; you can refrigerate them at this stage until you are ready to finish."
+    },
+    {
+      "t": 116,
+      "text": "Heat the oil to 350°F and fry the blanched potatoes again for 5-6 minutes, until golden and crisp; the bubbling slows as the moisture cooks out."
+    },
+    {
+      "t": 168,
+      "text": "Lift the fries out, blot them briefly on paper towels, dust with salt while hot, and serve with ketchup."
+    }
+  ]
+}

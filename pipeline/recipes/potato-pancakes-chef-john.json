@@ -1,0 +1,224 @@
+{
+  "slug": "potato-pancakes-chef-john",
+  "market": "US",
+  "title": "Crispy Potato Pancakes with Smoked Salmon",
+  "summary": "Grated russet potato and onion, soaked, squeezed very dry and bound with egg and a little flour, then pan-fried in a good layer of oil until crisp. Topped here with smoked salmon, sour cream and dill.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/nHZsE7T7hwI.json"
+  },
+  "cuisine": "American (Eastern European-inspired)",
+  "course": "side",
+  "meal_slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "estimated",
+  "prep_minutes": 20,
+  "cook_minutes": 30,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Potato Pancakes - Classic Potato Pancakes Recipe' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2010/02/potato-pancakes-are-perfect-for-your.html (ingredients with amounts, including the smoked salmon, sour cream and dill topping; no servings or times). Servings: 6, our estimate (2 1/4 lb potatoes makes roughly a dozen palm-sized pancakes, 2 per serving); the post calls them a first course or a breakfast. Times (our estimates): prep 20 min of hands-on peeling, grating and squeezing; cook 30 min = about 10 minutes per batch (5 minutes a side, from the video) in about three batches. The potatoes soak 20-30 minutes in cold water; that is not in the times. Potatoes: the video says 'two pounds actually I had 2 and a quarter', and the post says 2 1/4 lb; that is the weight before peeling, entered on the raw potato (flesh and skin) record, so it slightly overstates the potato that ends up in the pancakes; some water and starch are also squeezed out. Onion: half an onion (the post says yellow), entered as half a medium onion. Eggs: 'a couple' in the video, 2 large in the post. Flour, salt and black pepper are the post's amounts; he tastes a test pancake and adds a little more seasoning, which we do not count. Cayenne: 'a little pinch' (video) and 'pinch of cayenne' (post), counted as 1 pinch (estimated, house rule 17). Frying (judgment call): he fries in a heavy skillet with oil reaching at least halfway up the pancakes ('they say a quarter-inch'), so most of the oil stays in the pan; we treat it like frying oil (house rule 2): the pan oil is excluded and absorbed oil is counted at 10% of the raw weight of the pancake mixture, using the stated weights before squeezing, which likely overstates it (arithmetic on that line). Topping: he tops them with smoked salmon, sour cream and dill and says the topping amounts are on the site; the post's amounts are counted (garnish with an amount, house rule 8); the salmon is 3-4 oz in the post and the midpoint, 3.5 oz, is used. He also suggests applesauce and sour cream, or serving them plain with eggs and bacon; those alternatives are not counted.",
+  "ingredients": [
+    {
+      "group": "Pancakes",
+      "ingredient": "potato-russet",
+      "text": "2 1/4 lb russet potatoes, peeled and grated",
+      "quantity": "2 1/4",
+      "unit": "lb",
+      "preparation": "peeled, grated on a box grater into cold water, soaked 20-30 minutes, drained, rinsed and squeezed very dry",
+      "basis": "stated",
+      "evidence": "actually I had 2 and a quarter",
+      "amount_note": "Video and post agree: 2 1/4 lb, weighed before peeling.",
+      "t": 14.63
+    },
+    {
+      "group": "Pancakes",
+      "ingredient": "onion",
+      "text": "1/2 yellow onion, grated",
+      "quantity": "1/2",
+      "unit": "medium",
+      "preparation": "grated into the same bowl as the potatoes",
+      "basis": "stated",
+      "evidence": "grate in half an onion",
+      "amount_note": "Video: 'half an onion'; post: '1/2 yellow onion'. Size not given; entered as half a medium onion.",
+      "t": 21.88
+    },
+    {
+      "group": "Pancakes",
+      "ingredient": "egg",
+      "text": "2 large eggs",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "take a couple eggs",
+      "amount_note": "Video: 'a couple eggs'; post: '2 large eggs'.",
+      "t": 41.43
+    },
+    {
+      "group": "Pancakes",
+      "ingredient": "flour-all-purpose",
+      "text": "3 Tbsp all-purpose flour",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "some flour",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/02/potato-pancakes-are-perfect-for-your.html",
+      "amount_note": "Post: '3 tablespoons all-purpose flour'. No amount in the video.",
+      "t": 43.97
+    },
+    {
+      "group": "Pancakes",
+      "ingredient": "black-pepper",
+      "text": "1/2 tsp freshly ground black pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/02/potato-pancakes-are-perfect-for-your.html",
+      "amount_note": "Post: '1/2 teaspoon freshly ground black pepper'. No amount in the video.",
+      "t": 45.41
+    },
+    {
+      "group": "Pancakes",
+      "ingredient": "cayenne",
+      "text": "A little pinch of cayenne",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a little pinch of cayenne",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a little pinch'; post: 'pinch of cayenne'. Counted as 1 pinch (house rule 17).",
+      "t": 47.28
+    },
+    {
+      "group": "Pancakes",
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "salt of course",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/02/potato-pancakes-are-perfect-for-your.html",
+      "amount_note": "Post: '1 teaspoon salt'. No amount in the video; he adds a little more after tasting a test pancake, which is not counted.",
+      "t": 49.47
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Vegetable oil, about 1/4 inch deep, at least halfway up the pancakes",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a good amount of oil they say a quarter-inch of oil",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 101.08
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 121,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a good amount of oil they say a quarter-inch of oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule 2, applied to this deep layer of pan oil). Potatoes 2 1/4 lb = 1,020.6 g (before peeling and squeezing) + onion 55 g (1/2 medium at 110 g) + eggs 100 g (2 x 50 g) + flour 23.4 g (3 Tbsp at 125 g per cup) + salt 6 g (1 tsp) + black pepper 1.2 g (1/2 tsp at 2.3 g) = 1,206.2 g; x 10% = 120.6 g, rounded to 121 g. Likely an overestimate, since peel and squeezed-out water are included.",
+      "t": 101.08
+    },
+    {
+      "group": "Topping",
+      "ingredient": "smoked-salmon",
+      "text": "3-4 oz thinly sliced smoked salmon",
+      "quantity": "3 1/2",
+      "unit": "oz",
+      "preparation": "thinly sliced",
+      "basis": "stated",
+      "evidence": "I topped mine with smoked salmon, sour cream and dill",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/02/potato-pancakes-are-perfect-for-your.html",
+      "amount_note": "Post: '3-4 ounces thinly sliced smoked salmon'; midpoint 3 1/2 oz used. The video gives no amount and sends viewers to the site for the topping.",
+      "t": 172.08
+    },
+    {
+      "group": "Topping",
+      "ingredient": "sour-cream",
+      "text": "4 Tbsp sour cream",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "I topped mine with smoked salmon, sour cream and dill",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/02/potato-pancakes-are-perfect-for-your.html",
+      "amount_note": "Post: '4 tablespoon sour cream'.",
+      "t": 172.08
+    },
+    {
+      "group": "Topping",
+      "ingredient": "dill-fresh",
+      "text": "1/4 cup chopped fresh dill",
+      "quantity": "1/4",
+      "unit": "cup",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "I topped mine with smoked salmon, sour cream and dill",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/02/potato-pancakes-are-perfect-for-your.html",
+      "amount_note": "Post: '1/4 cup fresh dill, chopped'.",
+      "t": 172.08
+    }
+  ],
+  "steps": [
+    {
+      "t": 15,
+      "text": "Peel the potatoes and grate them on a box grater straight into a bowl of very cold water, then grate the half onion into the same bowl."
+    },
+    {
+      "t": 31,
+      "text": "Add enough water to cover and leave the potatoes and onion to soak for 20-30 minutes."
+    },
+    {
+      "t": 41,
+      "text": "Meanwhile, whisk the eggs, flour, black pepper, cayenne and salt until smooth, and set aside."
+    },
+    {
+      "t": 57,
+      "text": "Drain and rinse the potatoes and onion, then squeeze out the water a handful at a time and press again with paper towels. They must be as dry as possible to get crisp pancakes."
+    },
+    {
+      "t": 77,
+      "text": "Put the dry potatoes in a bowl and fold in the egg mixture with a spatula. Keep it covered while you fry so it doesn't discolor; the mixture doesn't keep, so cook it right away."
+    },
+    {
+      "t": 101,
+      "text": "Heat a heavy skillet with enough oil to reach at least halfway up the pancakes (about 1/4 inch) over medium-high heat. Fry a small test pancake and adjust the seasoning if needed."
+    },
+    {
+      "t": 132,
+      "text": "When the oil shimmers, add portions of the mixture and flatten them to about 1/2 inch thick; they don't need to be round."
+    },
+    {
+      "t": 149,
+      "text": "Fry about 5 minutes until the edges are deeply crisp, flip, lower the heat to medium, and fry about 5 minutes more so the raw potato cooks through without over-browning."
+    },
+    {
+      "t": 172,
+      "text": "Top with smoked salmon, sour cream and dill, or serve with applesauce and sour cream, or plain alongside eggs and bacon."
+    }
+  ]
+}

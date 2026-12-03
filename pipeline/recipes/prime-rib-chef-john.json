@@ -1,0 +1,132 @@
+{
+  "slug": "prime-rib-chef-john",
+  "market": "US",
+  "title": "Prime Rib by the Food Wishes Method",
+  "summary": "A room-temperature, bone-in prime rib rubbed with herb-and-pepper butter and kosher salt, blasted at 500°F for 5 minutes per pound, then left in the switched-off oven for two hours until evenly pink.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/NUQ49SoteE0.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 147,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Perfect Prime Rib | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Auto-generated captions (asr-en), quoted as they appear. Written recipe: https://foodwishes.blogspot.com/2010/11/prime-time-for-revisiting-prime-rib-of.html (no servings or times stated; ingredients: 4 to 8 lb bone-in prime rib with the fat cap removed, kosher salt as needed, 1/4 cup soft butter, 1 Tbsp freshly ground black pepper, 1 tsp herbes de Provence). Servings: 4, stated in the video (two rib bones, 'enough for four people, two people per bone'). Roast: his roast weighed 5.35 lb ('mine was 5 lb. 35'; the post says 5.35 x 5 = 26.75, rounded to 27 minutes), entered as bought, bone-in for the lead to convert; the post's range is 4-8 lb. He cuts the rib bones off before slicing and suggests saving them for barbecue-sauced bones; they are inside the as-bought weight and drop out in the bone conversion. Butter, pepper and herbes de Provence: no amounts in the video; the post's amounts are used. Herbes de Provence has no USDA record; proposed slug herbes-de-provence with dried thyme as the proxy (see new_k2.csv); he notes the blend contains rosemary, thyme and a little lavender. Butter: the post says only 'soft butter'; entered as unsalted. Salt: 'a whole bunch of kosher salt' in the video, 'as needed' in the post; he says only a tiny fraction ends up on the plate. Our estimate: 12 g kosher salt counted (about 0.5% of the roast weight). Times: cook 147 min = 27 min at 500°F (his weight x 5 minutes, rounded up) + exactly 2 hours in the turned-off oven, stated in the video for his roast; a heavier roast takes longer at 500°F. Prep 10 min is our estimate of the hands-on work (mixing the butter, coating, salting). Not in the times (house rule 13): the roast must sit at room temperature at least 6 hours (overnight per the post) before cooking; no separate rest is needed, since the 2 hours in the oven serve as the rest. The post recommends a probe thermometer set to 125°F as a safeguard and says the method needs a modern oven with an accurate digital thermostat. He serves it with very hot au jus on heated plates; the jus is shown in a ramekin but made in another video, has no amounts here, and is not included.",
+  "ingredients": [
+    {
+      "group": "Roast",
+      "ingredient": "beef-rib-roast-bone-in",
+      "text": "One 5.35 lb bone-in prime rib (2 rib bones), fat cap removed, at room temperature",
+      "quantity": 1941,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "your prime rib mine was 5 lb. 35",
+      "preparation": "fat cap removed; left out at room temperature at least 6 hours",
+      "amount_note": "as bought, bone-in. Video: his roast weighed 5.35 lb (two rib bones); the post's range is 4 to 8 lb. As bought: 5.35 lb = 2427 g. Counted 1941 g after 20% bone: Lobel's sizes rib roasts at 1 1/4 lb bone-in vs 1 lb boneless per serving (our reading).",
+      "t": 130.759
+    },
+    {
+      "group": "Herb butter",
+      "ingredient": "butter-unsalted",
+      "text": "1/4 cup soft butter",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "soft butter",
+      "preparation": "softened",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/11/prime-time-for-revisiting-prime-rib-of.html",
+      "amount_note": "No amount in the video. Post: '1/4 cup soft butter'. The post does not say salted or unsalted; entered as unsalted.",
+      "t": 49.76
+    },
+    {
+      "group": "Herb butter",
+      "ingredient": "black-pepper",
+      "text": "1 Tbsp freshly ground black pepper",
+      "quantity": 1,
+      "unit": "tbsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "black pepper freshly ground",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/11/prime-time-for-revisiting-prime-rib-of.html",
+      "amount_note": "No amount in the video. Post: '1 tablespoon freshly ground black pepper'.",
+      "t": 49.76
+    },
+    {
+      "group": "Herb butter",
+      "ingredient": "herbes-de-provence",
+      "text": "1 tsp herbes de Provence",
+      "quantity": 1,
+      "unit": "tsp",
+      "qualifier": "leaves",
+      "basis": "stated",
+      "evidence": "herb to pance",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/11/prime-time-for-revisiting-prime-rib-of.html",
+      "amount_note": "No amount in the video. Post: '1 teaspoon Herbes de Provence (this is just a dried herb blend - you can use any thing you like, or just salt and pepper)'.",
+      "t": 52.039
+    },
+    {
+      "group": "Roast",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, a generous coating all over (our estimate of what stays on: 12 g)",
+      "quantity": 12,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "bunch of kosher salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a whole bunch of kosher salt'; post: 'kosher salt as needed'. Our estimate 12 g, about 0.5% of the 2,427 g roast, since he says only a tiny fraction of the salt ends up on the plate (house rule 4).",
+      "t": 85.36
+    }
+  ],
+  "steps": [
+    {
+      "t": 22,
+      "text": "Take the bone-in roast out of the fridge and leave it at room temperature for at least 6 hours (overnight is fine). The timing only works if the meat is not cold."
+    },
+    {
+      "t": 47,
+      "text": "Stir the soft butter with the ground black pepper and herbes de Provence, then spread it over the whole surface of the roast."
+    },
+    {
+      "t": 84,
+      "text": "Sprinkle kosher salt generously over every side, especially the top; the butter helps it stick."
+    },
+    {
+      "t": 110,
+      "text": "Preheat the oven to 500°F. Use a full-size oven with an accurate thermostat; an unreliable oven will throw off the method."
+    },
+    {
+      "t": 125,
+      "text": "Multiply the roast's exact weight in pounds by 5 and round up to the next whole minute: that is the time at 500°F (5.35 lb gives 27 minutes)."
+    },
+    {
+      "t": 142,
+      "text": "Set the roast in the middle of the oven and cook at 500°F for exactly that many minutes; start the timer about a minute after it goes in to make up for the heat lost opening the door."
+    },
+    {
+      "t": 167,
+      "text": "When the timer goes off, switch the oven off without opening the door and leave the roast inside for exactly 2 hours. As a safeguard, a probe thermometer set to 125°F lets you pull it early if needed."
+    },
+    {
+      "t": 208,
+      "text": "Take it out; it needs no further rest. Cut the bones away by running the knife along them (save them for barbecue-sauced bones), slice the meat and serve on warmed plates with very hot jus."
+    }
+  ]
+}

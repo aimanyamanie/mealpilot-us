@@ -1,0 +1,331 @@
+{
+  "slug": "nashville-hot-chicken-chef-john",
+  "market": "US",
+  "title": "Nashville Hot Chicken",
+  "summary": "A whole cut-up chicken marinated in buttermilk, pickle brine, hot sauce and egg, double-dredged in salted flour and fried in cast iron, then brushed with a cayenne-spiked melted lard and butter and served on white bread with sweet pickles.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/5UKssrLusBo.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "times_basis": null,
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Nashville Hot Chicken - How to Make Crispy Nashville-Style Fried Chicken' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2016/07/nashville-hot-chicken-yes-cayenne.html. The post gives every marinade, flour and sauce amount but no servings, no chicken weight and no times beyond the oil temperatures (350°F, held at 325°F; cook to at least 160°F inside). Servings: 4, our estimate (8 pieces, 2 per person). Times are left null: the video gives about 6-7 minutes per side plus a minute or two more per batch, but not the number of batches. Not in the times: the optional overnight salting, the 2-4 hour marinade in the fridge, and the 15-minute rest of the dredged chicken on a rack. Chicken: 1 whole chicken cut into 8 pieces, entered as 4 lb as bought, bone-in (our estimate: no weight is given; 4 lb is the whole-chicken size in Chef John's Greek lemon chicken post); the lead converts to edible weight. The post says leg sections also work. Salt on the chicken: the post tosses it with 1 Tbsp kosher salt overnight; in the video he skipped that and salted the pieces just before dredging (no amount shown), so the post's 1 Tbsp is used (estimated). Marinade: buttermilk, pickle brine, Louisiana-style hot sauce and egg (amounts from the post; the egg is stated in the video). It is not poured off: the chicken goes flour, back into the marinade, then flour again, so the marinade is the wet layer of a double dredge. We count it at 50% as a wet batter (house rule 3), as was done for Joshua Weissman's buttermilk-dip fried chicken (judgment call: it is also a marinade, which would otherwise be excluded). Dredge: 2 cups flour and 2 tsp fine salt (post), counted at 25% (house rule 3). Frying: vegetable oil about a third of the way up a cast-iron skillet is frying oil and not counted; absorbed oil is 10% of the raw weight with counted coating, using the as-bought bone-in weight (arithmetic on that line). Spicy sauce: 1/4 cup each lard and butter, 2 Tbsp cayenne (stated in the video), brown sugar, paprika, garlic powder, kosher salt and black pepper (post). It is brushed generously on both sides; no share is stated, so every sauce line counts at 25% (house rule 10; the full batch is in each line's text). Serving: sliced white bread under each piece (4 slices at 25 g, our estimate) and bread-and-butter pickles (72 g, our estimate) are counted as core parts of the dish (house rule 23). Louisiana-style hot sauce uses the Frank's-style hot sauce record; pickle brine and bread-and-butter pickles are new slugs (see new_k4.csv).",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-whole",
+      "text": "1 whole chicken (about 4 lb), cut into 8 pieces",
+      "quantity": 1234,
+      "unit": "g",
+      "preparation": "cut into 2 breasts, 2 thighs, 2 legs and 2 wings",
+      "basis": "estimated",
+      "evidence": "need one cut up chicken",
+      "amount_source": "our_estimate",
+      "amount_note": "as bought, bone-in. Neither the video nor the post gives a weight ('1 whole chicken, cut into 8 pieces'); 4 lb is our estimate, the size Chef John's Greek lemon chicken post gives for a whole chicken. As bought: 4 lb = 1814 g. Counted 1234 g after 32% bone and refuse, USDA SR28 refuse for NDB 05006 (whole broiler).",
+      "t": 86.64
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "kosher-salt",
+      "text": "1 Tbsp kosher salt, for seasoning the chicken",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a little extra seasoning with salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/07/nashville-hot-chicken-yes-cayenne.html",
+      "amount_note": "Post: 'tossed with 1 tablespoon kosher salt, and refrigerated overnight'. In the video he skipped the overnight salting and salted the blotted pieces just before dredging, amount not shown; we use the post's 1 Tbsp.",
+      "t": 200.2
+    },
+    {
+      "group": "Buttermilk marinade (wet coating)",
+      "ingredient": "buttermilk",
+      "text": "1 cup buttermilk",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "add some buttermilk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/07/nashville-hot-chicken-yes-cayenne.html",
+      "amount_note": "Post: '1 cup buttermilk' (he says the original uses whole milk; he prefers buttermilk). The marinade is reused as the wet layer of the double dredge (flour, back into the marinade, flour again), so it is counted at 50% as a wet batter (house rule 3), as for earlier buttermilk-dip fried chicken: 1 x 0.5 = 1/2 cup.",
+      "t": 32.599
+    },
+    {
+      "group": "Buttermilk marinade (wet coating)",
+      "ingredient": "pickle-brine",
+      "text": "1/4 cup pickle brine",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "add some of that brine",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/07/nashville-hot-chicken-yes-cayenne.html",
+      "amount_note": "Post: '1/4 cup pickle brine'. The marinade is reused as the wet layer of the double dredge (flour, back into the marinade, flour again), so it is counted at 50% as a wet batter (house rule 3), as for earlier buttermilk-dip fried chicken: 4 Tbsp x 0.5 = 2 Tbsp.",
+      "t": 46.32
+    },
+    {
+      "group": "Buttermilk marinade (wet coating)",
+      "ingredient": "hot-sauce",
+      "text": "2 Tbsp Louisiana-style hot sauce",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "very generous amount of hot sauce...louisiana hot sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/07/nashville-hot-chicken-yes-cayenne.html",
+      "amount_note": "Video: 'a very generous amount'. Post: '2 tablespoon Louisiana-style hot sauce'. The marinade is reused as the wet layer of the double dredge (flour, back into the marinade, flour again), so it is counted at 50% as a wet batter (house rule 3), as for earlier buttermilk-dip fried chicken: 2 x 0.5 = 1 Tbsp. The Frank's-style hot sauce record stands in for Louisiana-style.",
+      "t": 47.52
+    },
+    {
+      "group": "Buttermilk marinade (wet coating)",
+      "ingredient": "egg",
+      "text": "1 large egg",
+      "quantity": "1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "crack in one large egg",
+      "amount_source": "our_estimate",
+      "amount_note": "1 large egg stated. The marinade is reused as the wet layer of the double dredge (flour, back into the marinade, flour again), so it is counted at 50% as a wet batter (house rule 3), as for earlier buttermilk-dip fried chicken: 1/2 large egg.",
+      "t": 62.92
+    },
+    {
+      "group": "Seasoned flour (dredge)",
+      "ingredient": "flour-all-purpose",
+      "text": "2 cups all-purpose flour",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "all-purpose flour",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/07/nashville-hot-chicken-yes-cayenne.html",
+      "amount_note": "Post: '2 cups AP flour'. 25% counted as dredge that sticks (house rule 3): 2 x 0.25 = 1/2 cup.",
+      "t": 139.599
+    },
+    {
+      "group": "Seasoned flour (dredge)",
+      "ingredient": "salt",
+      "text": "2 tsp fine table salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "add in some fine salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/07/nashville-hot-chicken-yes-cayenne.html",
+      "amount_note": "Post: '2 teaspoons fine table salt or 4 teaspoon kosher salt'; he uses fine salt. 25% counted as dredge (house rule 3): 2 x 0.25 = 1/2 tsp.",
+      "t": 139.599
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Vegetable oil, about a third of the way up a cast-iron skillet, heated to 350°F and held near 325°F",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "fill about a third of the way up with vegetable oil",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 368.199
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 208,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "fill about a third of the way up with vegetable oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw weight of the fried food with its counted coating (house rule 2). Chicken 4 lb as bought, bone-in = 1814.4 g; salt on the chicken 1 Tbsp kosher = 9 g; counted marinade 191.2 g (1/2 cup buttermilk 122.5 g + 2 Tbsp brine about 29.6 g + 1 Tbsp hot sauce 14.1 g + 1/2 large egg 25 g); counted dredge 65.5 g (1/2 cup flour 62.5 g + 1/2 tsp salt 3 g). Total 2080.1 g x 0.10 = 208 g.",
+      "t": 368.199
+    },
+    {
+      "group": "Spicy lard and butter (brushed)",
+      "ingredient": "lard",
+      "text": "1/4 cup lard",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "some butter and some lard",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/07/nashville-hot-chicken-yes-cayenne.html",
+      "amount_note": "Post: '1/4 cup lard'. Brushed spice fat made for the whole chicken; no share stated, so 25% counted (house rule 10): 1/4 cup x 0.25 = 1 Tbsp.",
+      "t": 303.28
+    },
+    {
+      "group": "Spicy lard and butter (brushed)",
+      "ingredient": "butter-unsalted",
+      "text": "1/4 cup butter",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "some butter and some lard",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/07/nashville-hot-chicken-yes-cayenne.html",
+      "amount_note": "Post: '1/4 cup butter'. Brushed spice fat made for the whole chicken; no share stated, so 25% counted (house rule 10): 1/4 cup x 0.25 = 1 Tbsp.",
+      "t": 303.28
+    },
+    {
+      "group": "Spicy lard and butter (brushed)",
+      "ingredient": "cayenne",
+      "text": "2 Tbsp cayenne",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "only with 2 tablespoons of cayenne",
+      "amount_source": "our_estimate",
+      "amount_note": "2 Tbsp stated in the video (he says the original uses three or four times as much); the post agrees. Brushed spice fat made for the whole chicken; no share stated, so 25% counted (house rule 10): 6 tsp x 0.25 = 1 1/2 tsp.",
+      "t": 321.56
+    },
+    {
+      "group": "Spicy lard and butter (brushed)",
+      "ingredient": "garlic-powder",
+      "text": "1/2 tsp garlic powder",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "garlic powder",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/07/nashville-hot-chicken-yes-cayenne.html",
+      "amount_note": "Post: '1/2 teaspoon garlic powder'. Brushed spice fat made for the whole chicken; no share stated, so 25% counted (house rule 10): 1/2 x 0.25 = 1/8 tsp.",
+      "t": 325.319
+    },
+    {
+      "group": "Spicy lard and butter (brushed)",
+      "ingredient": "paprika",
+      "text": "1 tsp sweet paprika",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "some sweet paprika",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/07/nashville-hot-chicken-yes-cayenne.html",
+      "amount_note": "Post: '1 teaspoon paprika'; the video says sweet paprika. Brushed spice fat made for the whole chicken; no share stated, so 25% counted (house rule 10): 1 x 0.25 = 1/4 tsp.",
+      "t": 325.319
+    },
+    {
+      "group": "Spicy lard and butter (brushed)",
+      "ingredient": "brown-sugar",
+      "text": "1 Tbsp packed light brown sugar",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "qualifier": "packed",
+      "basis": "estimated",
+      "evidence": "a little bit of brown sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/07/nashville-hot-chicken-yes-cayenne.html",
+      "amount_note": "Post: '1 tablespoon packed light brown sugar'. Brushed spice fat made for the whole chicken; no share stated, so 25% counted (house rule 10): 3 tsp x 0.25 = 3/4 tsp.",
+      "t": 330.479
+    },
+    {
+      "group": "Spicy lard and butter (brushed)",
+      "ingredient": "kosher-salt",
+      "text": "1/2 tsp kosher salt",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a touch of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/07/nashville-hot-chicken-yes-cayenne.html",
+      "amount_note": "Post: '1/2 teaspoon kosher salt'. Brushed spice fat made for the whole chicken; no share stated, so 25% counted (house rule 10): 1/2 x 0.25 = 1/8 tsp.",
+      "t": 330.479
+    },
+    {
+      "group": "Spicy lard and butter (brushed)",
+      "ingredient": "black-pepper",
+      "text": "1/2 tsp freshly ground black pepper",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "estimated",
+      "evidence": "freshly ground black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/07/nashville-hot-chicken-yes-cayenne.html",
+      "amount_note": "Post: '1/2 teaspoon freshly ground black pepper'. Brushed spice fat made for the whole chicken; no share stated, so 25% counted (house rule 10): 1/2 x 0.25 = 1/8 tsp.",
+      "t": 332.84
+    },
+    {
+      "group": "To serve",
+      "ingredient": "white-bread",
+      "text": "4 slices cheap sliced white bread (one per serving)",
+      "quantity": 100,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "sliced white bread",
+      "amount_source": "our_estimate",
+      "amount_note": "The video serves the chicken on sliced white bread; neither source gives an amount. One slice per serving x 4 at about 25 g a slice = 100 g (our estimate).",
+      "t": 505.4
+    },
+    {
+      "group": "To serve",
+      "ingredient": "bread-and-butter-pickle",
+      "text": "Bread-and-butter pickle slices, a few per serving",
+      "quantity": 72,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "slices of bread and butter pickles",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in either source. Counted because he says it is always served with pickles and the sweet pickles balance the heat (house rule 23). 3 slices per serving x 4 = 12 slices at about 6 g each = 72 g (our estimate).",
+      "t": 552.48
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "In a mixing bowl whisk together the buttermilk, pickle brine, Louisiana-style hot sauce and egg until fully combined."
+    },
+    {
+      "t": 70,
+      "text": "Cut a whole chicken into 8 pieces (ideally tossed with kosher salt and refrigerated overnight). Pour the marinade over and turn the pieces until every crevice is coated. Cover and refrigerate 2-4 hours."
+    },
+    {
+      "t": 134,
+      "text": "For the dredge, stir fine salt into the all-purpose flour."
+    },
+    {
+      "t": 166,
+      "text": "Lift each piece from the marinade, let the excess drip back into the bowl and blot it on paper towels. If you didn't salt the chicken ahead, season it lightly with salt now. Keep the marinade."
+    },
+    {
+      "t": 210,
+      "text": "Double-dredge: coat a piece in flour, shake off the excess, dip it back in the marinade and let it drip, then coat it in flour again. Use one hand for the flour and the other for the marinade. Set the pieces on a rack."
+    },
+    {
+      "t": 276,
+      "text": "Let the coated chicken sit on the rack at room temperature for 15 minutes so the coating sets."
+    },
+    {
+      "t": 300,
+      "text": "Meanwhile, put the butter, lard, cayenne, garlic powder, sweet paprika, brown sugar, salt and black pepper in a small pan and stir over medium-high heat for a couple of minutes until melted and hot. Turn off the heat and keep it warm."
+    },
+    {
+      "t": 364,
+      "text": "Fill a cast-iron skillet about a third full with vegetable oil and heat to 350°F. Add the chicken, breasts and thighs skin side down, and adjust the heat to hold the oil near 325°F."
+    },
+    {
+      "t": 414,
+      "text": "Fry about 6-7 minutes, turn, fry another 6-7 minutes, then turn back for a minute or two more, turning again if needed, until each piece reaches at least 160°F inside. Wings finish first. Drain on a rack."
+    },
+    {
+      "t": 503,
+      "text": "Set each piece on a slice of white bread, brush the spicy fat generously over both sides, and top with bread-and-butter pickle slices."
+    }
+  ]
+}
