@@ -1,0 +1,226 @@
+{
+  "slug": "soft-pretzels-preppy-kitchen",
+  "market": "US",
+  "title": "Homemade Soft Pretzels",
+  "summary": "A buttery yeast dough rolled into long ropes, twisted into classic pretzels, dipped for 30 seconds in a baking-soda bath, brushed with egg, salted and baked deep golden.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/r3vC5l5NxjA.json"
+  },
+  "cuisine": "American",
+  "course": "snack",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Soft Pretzel Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/soft-pretzels-recipe/ (servings 8 pretzels; prep 30 min, cook 20 min, rise 30 min, total 1 hr 20 min). Servings: 8 pretzels, stated in the video and on the card; one pretzel = one serving. Times are the card's prep and cook; the bake itself is about 12 minutes plus boiling. Not in the times: about 5 minutes for the yeast and the 40-minute rise (card: 30-40 min). Dough amounts are stated in the video and match the card. Flour: he uses four cups; the card allows 4 to 4 1/4 cups (480-510 g) and we use its 480 g for 4 cups. Yeast: 'rapid or instant', one packet = 7 g. Butter: unsalted per the card. Salt in the dough: fine sea salt per the card (salt slug). Bath: 10 cups of water with 2/3 cup baking soda; the pretzels boil 30 seconds and the liquid is discarded, so neither is counted. Egg wash: called optional, but he brushes it on, so it counts (house rule 11) at 50% (house rule 3) of the card's 1 large egg; the card's 1 tsp water in the wash is not listed. Brushing with butter before and after baking is an alternative he mentions and is excluded. Topping salt: 'just a little salt on top', coarse or flaky per the card, no amount anywhere; 0.5 g per pretzel (4 g total) is our estimate. Oil for the bowl and the little flour for dividing are not counted.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "1 1/2 cups warm water (about 110°F)",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "Add one and a half cups of warm-ish water",
+      "t": 31.18
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "1 Tbsp sugar",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of sugar",
+      "t": 39.68
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "1 packet rapid or instant yeast",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "You can use rapid or instant yeast ... Just add one package in",
+      "amount_note": "One packet = 7 g (guide rule 26; card: '1 (.25-ounce/7 g) packet instant yeast (2¼ teaspoons)').",
+      "t": 45.99
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "2 Tbsp butter, melted and slightly cooled",
+      "quantity": 2,
+      "unit": "tbsp",
+      "preparation": "melted and slightly cooled",
+      "basis": "stated",
+      "evidence": "melt two tablespoons of butter",
+      "amount_note": "Card: unsalted butter.",
+      "t": 71.87
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "4 cups all-purpose flour, divided",
+      "quantity": 480,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "measure out four cups of flour",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/soft-pretzels-recipe/",
+      "amount_note": "Video: four cups (all of it goes in). Card: '4 to 4¼ cups all-purpose flour, divided (480-510 g)'; the card's 480 g for 4 cups is used.",
+      "t": 80.72
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "1 tsp salt, mixed into the flour",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one teaspoon of salt right into the flour",
+      "amount_note": "Card: fine sea salt.",
+      "t": 96.983
+    },
+    {
+      "group": "Dough",
+      "ingredient": "canola-oil",
+      "text": "A little oil, for the bowl",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "A little bit of oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 225.13
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "A little flour, for dividing the dough",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "give it a little bit of flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 265.68
+    },
+    {
+      "group": "Baking-soda bath",
+      "ingredient": "water",
+      "text": "10 cups water",
+      "quantity": 10,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "10 cups of water to a boil",
+      "in_nutrition": false,
+      "excluded_reason": "boiling bath, not eaten",
+      "t": 238.43
+    },
+    {
+      "group": "Baking-soda bath",
+      "ingredient": "baking-soda",
+      "text": "2/3 cup baking soda",
+      "quantity": "2/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "2/3 of a cup of baking soda",
+      "in_nutrition": false,
+      "excluded_reason": "boiling bath, not eaten",
+      "t": 242.77
+    },
+    {
+      "group": "Topping",
+      "ingredient": "egg",
+      "text": "Egg wash: 1 large egg beaten with 1 tsp water (optional; he uses it)",
+      "quantity": "1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "add an optional egg wash",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/soft-pretzels-recipe/",
+      "amount_note": "No amount in the video. Card: 'Egg wash (1 large egg beaten with 1 teaspoon water), optional'. He brushes it on, so it counts (house rule 11); 50% counted as egg wash (house rule 3): 1/2 large egg.",
+      "t": 370.97
+    },
+    {
+      "group": "Topping",
+      "ingredient": "butter-unsalted",
+      "text": "Or butter, brushed on before and after baking",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "you could do butter before and after the bake",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 380.15
+    },
+    {
+      "group": "Topping",
+      "ingredient": "salt",
+      "text": "Coarse or flaky salt, sprinkled on top",
+      "quantity": 4,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "Just a little salt on top",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card ('coarse or flaky sea salt for sprinkling'). About 0.5 g per pretzel x 8 = 4 g is our estimate (house rule 4).",
+      "t": 409.393
+    }
+  ],
+  "steps": [
+    {
+      "t": 18,
+      "text": "Warm the mixer bowl with hot tap water and pour it out. Add 1 1/2 cups water at about 110°F, the sugar and the yeast, stir, and leave for about 5 minutes until foamy. No foam means dead yeast (or water that was too hot): start again."
+    },
+    {
+      "t": 70,
+      "text": "Meanwhile, melt the butter and let it cool slightly. Measure the flour into a separate bowl and stir the salt into it."
+    },
+    {
+      "t": 113,
+      "text": "By hand, stir 1 cup of the flour into the yeast mixture to make a slurry, then a second cup, then the melted butter, until you have a smooth paste."
+    },
+    {
+      "t": 143,
+      "text": "Switch to the dough hook and, on medium speed, add the rest of the flour gradually. Scrape down the bowl and mix about 3 minutes, until the dough is smooth and slightly tacky but not sticking to your finger."
+    },
+    {
+      "t": 193,
+      "text": "Knead by hand for about 4 minutes, until it springs back and passes the windowpane test. Put it in a lightly oiled bowl, cover and leave somewhere warm for about 40 minutes, until doubled."
+    },
+    {
+      "t": 236,
+      "text": "Bring 10 cups of water to a boil, heat the oven to 450°F and measure out 2/3 cup baking soda."
+    },
+    {
+      "t": 259,
+      "text": "Cut the dough into 8 pieces, dusting with a little flour if sticky. Stretch and roll each into a 22-24 inch rope, form a U, twist the ends together twice and fold them down onto the bottom of the loop, dabbing with water if they won't stick."
+    },
+    {
+      "t": 336,
+      "text": "Add the baking soda to the boiling water. Lower in one pretzel at a time, boil for 30 seconds (longer gives a soapy taste) and lift it onto a baking sheet with a slotted spoon."
+    },
+    {
+      "t": 370,
+      "text": "Brush the pretzels with beaten egg (or skip it, or brush with butter before and after baking) and sprinkle with coarse salt."
+    },
+    {
+      "t": 416,
+      "text": "Bake at 450°F for about 12 minutes, until deep golden brown."
+    }
+  ]
+}

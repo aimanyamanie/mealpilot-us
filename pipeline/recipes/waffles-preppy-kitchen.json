@@ -1,0 +1,152 @@
+{
+  "slug": "waffles-preppy-kitchen",
+  "market": "US",
+  "title": "Crisp Classic Waffles",
+  "summary": "Quick buttery waffles from a baking-powder batter with melted butter, whole milk and vanilla, cooked in a very hot iron and cooled on a rack so they stay crisp.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/iR64hfkGQeU.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 10,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make the Best Waffles!' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/waffle-recipe/ ('Waffle Recipe'; servings '10 waffles'; prep 10 minutes, cook 10 minutes, total 20 minutes). Servings: 10 = the card's 10 waffles at about 1/3 cup of batter each (rule 15: one waffle per serving); a large Belgian-style iron takes much more batter per waffle and makes fewer. Times are the card's; the cook time will be longer with a small iron that makes one waffle at a time. All batter amounts are stated in the video and match the card. Milk: he says whole milk (the card just says milk). Salt: plain salt (neither source says kosher). He does not grease the iron in the video (the card says to grease it), so no fat is counted for the iron. Serving suggestions (maple syrup, butter, honey, jam) are only mentioned, with no amounts, and are not counted. Leftover waffles freeze in a bag for a month or two and reheat in the toaster.",
+  "ingredients": [
+    {
+      "group": "Batter",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 cup (113 g) butter, melted",
+      "quantity": 113,
+      "unit": "g",
+      "preparation": "melted",
+      "basis": "stated",
+      "evidence": "one half of a cup ... or 113 grams of butter",
+      "amount_note": "Video: 1/2 cup or 113 g butter; unsalted per the card ('½ cup unsalted butter melted (113g)').",
+      "t": 26.84
+    },
+    {
+      "group": "Batter",
+      "ingredient": "flour-all-purpose",
+      "text": "2 1/4 cups (270 g) all-purpose flour",
+      "quantity": 270,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two and a quarter cups of all purpose flour ... that's 270 grams",
+      "t": 41.55
+    },
+    {
+      "group": "Batter",
+      "ingredient": "salt",
+      "text": "3/4 tsp salt",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "three quarters of a teaspoon of salt",
+      "t": 62.71
+    },
+    {
+      "group": "Batter",
+      "ingredient": "baking-powder",
+      "text": "1 tbsp baking powder",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of baking powder",
+      "t": 65.46
+    },
+    {
+      "group": "Batter",
+      "ingredient": "sugar",
+      "text": "1/4 cup (50 g) granulated sugar",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "or 50 grams of granulated sugar",
+      "t": 74.35
+    },
+    {
+      "group": "Batter",
+      "ingredient": "egg",
+      "text": "2 large eggs, room temperature if possible",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "two large eggs",
+      "t": 82.14
+    },
+    {
+      "group": "Batter",
+      "ingredient": "vanilla-extract",
+      "text": "2 tsp vanilla extract",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of a nice vanilla",
+      "t": 93.6
+    },
+    {
+      "group": "Batter",
+      "ingredient": "milk-whole",
+      "text": "2 cups whole milk",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two cups of whole milk",
+      "t": 103.5
+    }
+  ],
+  "steps": [
+    {
+      "t": 20,
+      "text": "Start preheating the waffle iron."
+    },
+    {
+      "t": 26,
+      "text": "Melt the butter in the microwave."
+    },
+    {
+      "t": 39,
+      "text": "Whisk the flour, salt, baking powder and sugar in a large bowl and set aside."
+    },
+    {
+      "t": 82,
+      "text": "In a medium bowl, whisk the eggs and vanilla, then whisk in the melted butter and the milk."
+    },
+    {
+      "t": 115,
+      "text": "Pour the wet mixture into the dry and whisk only until just combined."
+    },
+    {
+      "t": 129,
+      "text": "Once the iron is hot (medium setting), add about 1/3 cup batter per waffle, or as your iron's instructions say, and close it."
+    },
+    {
+      "t": 162,
+      "text": "Cook until the steam mostly stops or the iron signals it is done and the waffles are golden."
+    },
+    {
+      "t": 179,
+      "text": "Cool the waffles in a single layer on a wire rack so they stay crisp, and let the iron get very hot again between batches."
+    },
+    {
+      "t": 227,
+      "text": "Serve with maple syrup, butter, honey or jam. Freeze leftovers in a bag and reheat them in a toaster."
+    }
+  ]
+}

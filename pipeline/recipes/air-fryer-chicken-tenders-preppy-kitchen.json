@@ -1,0 +1,156 @@
+{
+  "slug": "air-fryer-chicken-tenders-preppy-kitchen",
+  "market": "US",
+  "title": "Crispy Air Fryer Chicken Tenders",
+  "summary": "Chicken tenders seasoned with salt and pepper, dipped in beaten egg, pressed into panko seasoned with paprika and garlic powder, misted with olive oil and air-fried at 400°F until golden.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/YPrWtuYedCI.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 11,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Air Fryer Chicken Tenders Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/air-fryer-chicken-tenders/ (4 servings; prep 15 min, cook 11 min, total 26 min). Every amount is stated in the video and matches the card (2 lb is about 12 tenders on the card). Coating, by the house rules: the 2 beaten eggs are counted at 50% (egg wash) and the seasoned panko (2 cups panko, 1 tsp paprika, 1 tsp garlic powder) at 25% (dry dredge that sticks). The card gives 120 g for 2 cups of panko; we keep the stated cup measure. The salt and pepper sprinkled directly on the chicken are counted in full. Not counted: the olive oil spray for the basket and the tops of the tenders (no amount; a light mist). No dipping sauce is made; he suggests serving with any favorite sauce (the card lists BBQ, ranch, ketchup, honey mustard or buffalo). Variations he mentions but does not make: chili powder or dried herbs in the panko, smaller pieces for saucy dishes such as orange or bourbon chicken, and chicken breast cut into pieces (adjust the time). Air fry at 400°F (preheated) in batches, 6 minutes, flip, then about 5 minutes more.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-tenderloin",
+      "text": "2 lb chicken tenders (about 12), patted dry",
+      "quantity": 2,
+      "unit": "lb",
+      "preparation": "patted dry",
+      "basis": "stated",
+      "evidence": "grab two pounds of chicken tenders",
+      "t": 6.93
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "salt",
+      "text": "1 1/2 tsp salt",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "about one and a half teaspoons of salt",
+      "t": 122.73
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "black-pepper",
+      "text": "3/4 tsp black pepper",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "about three quarters of a teaspoon of pepper",
+      "t": 126.03
+    },
+    {
+      "group": "Coating",
+      "ingredient": "egg",
+      "text": "2 large eggs, lightly beaten",
+      "quantity": 1,
+      "unit": "large",
+      "preparation": "beaten",
+      "basis": "estimated",
+      "evidence": "is two large eggs",
+      "amount_source": "our_estimate",
+      "amount_note": "2 large eggs stated; 50% counted as egg wash that clings (house rule).",
+      "t": 16.98
+    },
+    {
+      "group": "Coating",
+      "ingredient": "panko",
+      "text": "2 cups panko breadcrumbs",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "two cups of Panko breadcrumbs",
+      "amount_source": "our_estimate",
+      "amount_note": "2 cups stated; 25% counted as dredge that sticks (house rule).",
+      "t": 28.68
+    },
+    {
+      "group": "Coating",
+      "ingredient": "paprika",
+      "text": "1 tsp paprika, mixed into the panko",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "one teaspoon of paprika",
+      "amount_source": "our_estimate",
+      "amount_note": "1 tsp stated, mixed into the panko; 25% counted as part of the dredge (house rule).",
+      "t": 46.35
+    },
+    {
+      "group": "Coating",
+      "ingredient": "garlic-powder",
+      "text": "1 tsp garlic powder, mixed into the panko",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "one teaspoon of garlic powder",
+      "amount_source": "our_estimate",
+      "amount_note": "1 tsp stated, mixed into the panko; 25% counted as part of the dredge (house rule).",
+      "t": 51.81
+    },
+    {
+      "group": "Air frying",
+      "ingredient": "olive-oil",
+      "text": "Olive oil spray, for the basket and the tops",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "This is an olive oil mist",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 182.64
+    }
+  ],
+  "steps": [
+    {
+      "t": 6,
+      "text": "Pat the chicken tenders very dry with paper towels so the coating sticks."
+    },
+    {
+      "t": 16,
+      "text": "Lightly beat the eggs in a shallow dish. In a second shallow dish, mix the panko with the paprika and garlic powder."
+    },
+    {
+      "t": 116,
+      "text": "Season the tenders evenly on both sides with the salt and pepper."
+    },
+    {
+      "t": 134,
+      "text": "One or two at a time, dip each tender in egg, let the excess drip off, then press it into the panko. Set on a lined sheet."
+    },
+    {
+      "t": 161,
+      "text": "Preheat the air fryer to 400°F. Mist the basket with olive oil spray and spray the tops of the tenders."
+    },
+    {
+      "t": 195,
+      "text": "Lay them sprayed side down with room between them, spray the tops again and air fry 6 minutes."
+    },
+    {
+      "t": 222,
+      "text": "Flip and cook about 5 minutes more, until golden and cooked through. Repeat with the remaining tenders."
+    }
+  ]
+}

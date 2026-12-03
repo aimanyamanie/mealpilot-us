@@ -1,0 +1,275 @@
+{
+  "slug": "stuffed-peppers-preppy-kitchen",
+  "market": "US",
+  "title": "Easy Beef and Rice Stuffed Peppers",
+  "summary": "Bell peppers filled with a skillet mix of browned ground beef, onion, plenty of garlic, tomatoes, Italian seasoning, rice and mozzarella, then topped with more cheese and baked until tender.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/ektsiKFVqks.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 50,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Stuffed Peppers Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/stuffed-peppers/ (6 servings; prep 10 min, cook 50 min, total 1 hour). The card matches the video; one pepper per serving. Where they differ, the video wins: garlic is 'like 1/4 cup' minced in the video (he says he always doubles the garlic) against 3 cloves on the card; onion is one whole small onion in the video (card: 1/2 large onion, about 1 cup, which is about the same). Peppers: the video says six bell peppers of the same size, no size or color; the card says medium to large, any color. We enter 6 medium and use the red bell pepper record (our pick of color; green is lower in sugar and vitamin C). The pepper tops are kept only as wedges to level the peppers and are not counted. Ground beef: the video says just 'ground beef'; the card says 'lean ground beef' with no percentage, so we use 90/10 (our pick). Diced tomatoes: the card says drained; the video does not show draining. We count the full 14.5 oz can, which slightly overstates the tomato (the juice is mostly water). Rice: 1 1/2 cups cooked long-grain rice as stated (the card gives 300 g, heavier than USDA's 158 g cup; we use the stated cup). Mozzarella: 1 cup folded into the filling and 1/2 cup on top ('or more if you want'), 1 1/2 cups in all, as on the card (170 g); we use the low-moisture part-skim record for shredded mozzarella. The video shows the parsley being chopped but not when it goes in; the card puts it in the filling, and he says it is not a garnish. Not counted: the 'optional little drizzle of oil' with the garlic (no amount), salt added after tasting, the optional 1/2 tsp red pepper flakes (only suggested), the optional toasted breadcrumbs with Parmesan and herbs (no amount, not on the card), and the parsley garnish. Variations he mentions but does not make: his mother's add-ins (raisins, slivered almonds, cumin, a little chili), ground turkey (dark meat), ground lamb, minced mushrooms for a vegetarian version, a spicy El Pato-style tomato sauce, pepper jack instead of mozzarella, and stuffed tomatoes with the same filling. Make ahead: the filled peppers can be refrigerated and baked the next day. Bake 20 minutes at 350°F, until the peppers are tender but not mushy.",
+  "ingredients": [
+    {
+      "group": "Peppers",
+      "ingredient": "bell-pepper-red",
+      "text": "6 bell peppers, about the same size, tops cut off, cored and seeded",
+      "quantity": 6,
+      "unit": "medium",
+      "preparation": "tops cut off, ribs and seeds removed",
+      "basis": "stated",
+      "evidence": "you wanna have six bell peppers for this",
+      "t": 78.45
+    },
+    {
+      "group": "Filling",
+      "ingredient": "olive-oil",
+      "text": "2 Tbsp olive oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two tablespoons of olive oil",
+      "t": 167.1
+    },
+    {
+      "group": "Filling",
+      "ingredient": "onion",
+      "text": "1 small onion (or 1/2 large), diced",
+      "quantity": 1,
+      "unit": "small",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "I want 1/2 of a large ... I'd call this a small onion",
+      "t": 42.682
+    },
+    {
+      "group": "Filling",
+      "ingredient": "garlic",
+      "text": "1/4 cup minced garlic (card: 3 cloves)",
+      "quantity": "1/4",
+      "unit": "cup",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "It's like 1/4 cup",
+      "t": 266.25
+    },
+    {
+      "group": "Filling",
+      "ingredient": "olive-oil",
+      "text": "Optional extra drizzle of oil with the garlic",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "I'm adding in an optional ... little drizzle of oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 272.19
+    },
+    {
+      "group": "Filling",
+      "ingredient": "beef-ground-90",
+      "text": "1 1/4 lb ground beef (card: lean)",
+      "quantity": "1 1/4",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "1 1/4 pounds of ground beef",
+      "t": 316.573
+    },
+    {
+      "group": "Filling",
+      "ingredient": "parsley",
+      "text": "1/4 cup chopped fresh parsley",
+      "quantity": "1/4",
+      "unit": "cup",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "1/4 cup of ... fresh parsley a nice chop",
+      "t": 408.24
+    },
+    {
+      "group": "Filling",
+      "ingredient": "tomatoes-canned-diced",
+      "text": "1 can (14.5 oz) diced tomatoes",
+      "quantity": "14 1/2",
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "14 ... 1/2-ounce can of diced tomatoes",
+      "t": 419.61
+    },
+    {
+      "group": "Filling",
+      "ingredient": "tomato-sauce",
+      "text": "8 oz tomato sauce",
+      "quantity": 8,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "eight ounces of tomato sauce",
+      "t": 425.4
+    },
+    {
+      "group": "Filling",
+      "ingredient": "italian-herb-blend",
+      "text": "1 Tbsp Italian seasoning",
+      "quantity": 1,
+      "unit": "tbsp",
+      "qualifier": "leaves",
+      "basis": "stated",
+      "evidence": "a tablespoon ... of Italian seasoning",
+      "t": 444.12
+    },
+    {
+      "group": "Filling",
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "And a teaspoon of salt",
+      "t": 449.43
+    },
+    {
+      "group": "Filling",
+      "ingredient": "salt",
+      "text": "More salt after tasting, if needed",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add a little ... bit more salt if desired",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 457.89
+    },
+    {
+      "group": "Filling",
+      "ingredient": "rice-white-cooked",
+      "text": "1 1/2 cups cooked long-grain rice",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "A cup and 1/2 of cooked rice",
+      "t": 492.33
+    },
+    {
+      "group": "Filling",
+      "ingredient": "mozzarella",
+      "text": "1 cup shredded mozzarella, folded into the filling",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "shredded",
+      "basis": "stated",
+      "evidence": "one cup of shredded mozzarella",
+      "t": 511.8
+    },
+    {
+      "group": "Filling",
+      "ingredient": "black-pepper",
+      "text": "1/2 tsp black pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "the 1/2 teaspoon ... of black pepper I forgot",
+      "t": 521.88
+    },
+    {
+      "group": "Filling",
+      "ingredient": "chili-flakes",
+      "text": "1/2 tsp red pepper flakes, optional",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "I would add in like 1/2 ... teaspoon of red pepper flakes",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 532.17
+    },
+    {
+      "group": "Topping",
+      "ingredient": "mozzarella",
+      "text": "1/2 cup shredded mozzarella, on top",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "shredded",
+      "basis": "stated",
+      "evidence": "So that's 1/2 a cup or more",
+      "t": 578.58
+    },
+    {
+      "group": "Topping",
+      "ingredient": "parsley",
+      "text": "Chopped parsley, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sprinkle a little parsley on top",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 615.54
+    }
+  ],
+  "steps": [
+    {
+      "t": 5,
+      "text": "Heat the oven to 350°F (skip this if you are filling the peppers to bake the next day)."
+    },
+    {
+      "t": 15,
+      "text": "Smash, peel and mince the garlic; dice the onion."
+    },
+    {
+      "t": 86,
+      "text": "Slice the tops off the peppers, pull out the cores, ribs and seeds, and stand the peppers upright in a large baking dish. Keep the tops to wedge any that lean."
+    },
+    {
+      "t": 162,
+      "text": "Heat the olive oil in a large skillet over medium-high. Add the onion and cook 8-10 minutes, lowering to medium and stirring often, until soft and lightly browned."
+    },
+    {
+      "t": 261,
+      "text": "Stir in the garlic and cook about 2 minutes, stirring so it does not burn."
+    },
+    {
+      "t": 314,
+      "text": "Off the heat briefly, add the ground beef, then return to the heat and break it up, browning it well with the onion and garlic, about 10 minutes. Chop the parsley meanwhile."
+    },
+    {
+      "t": 418,
+      "text": "Add the diced tomatoes, tomato sauce, Italian seasoning and salt, and warm through. Taste and adjust the salt."
+    },
+    {
+      "t": 463,
+      "text": "Gently fold in the cooked rice (slightly firm rice is best, since it keeps cooking in the oven)."
+    },
+    {
+      "t": 509,
+      "text": "Off the heat, fold in 1 cup of the mozzarella, the black pepper and the chopped parsley."
+    },
+    {
+      "t": 553,
+      "text": "Spoon the filling into the peppers, filling them to the top, and sprinkle with the remaining mozzarella."
+    },
+    {
+      "t": 591,
+      "text": "Bake about 20 minutes at 350°F, until the peppers are tender but not mushy and the cheese is melted and golden. Sprinkle with parsley and serve."
+    }
+  ]
+}

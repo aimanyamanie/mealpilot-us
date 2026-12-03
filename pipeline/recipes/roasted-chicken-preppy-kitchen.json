@@ -1,0 +1,233 @@
+{
+  "slug": "roasted-chicken-preppy-kitchen",
+  "market": "US",
+  "title": "Tarragon Butter Roasted Chicken",
+  "summary": "A whole chicken rubbed under and over the skin with tarragon butter, stuffed with garlic, lemon and thyme, and roasted on a bed of sliced onions that caramelize in the drippings.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/mH8uaWnr4FA.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 90,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Amazing Roasted Chicken  Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/roasted-chicken/ (4 servings; prep 15 min, cook 1 h 30 min). Servings and times are the card's; in the video it goes into a 450°F oven turned down to 425°F at once and roasts 1 h 15 min to 1 h 30 min, to 165°F in the thickest part, basted every 30 minutes. The 20-minute rest is not in the times. Chicken: 'a three to four pound roasting chicken' in the video and on the card (1.4-1.8 kg); we use the 3 1/2 lb midpoint, as bought, bone-in (house rule 21), giblets removed; the lead converts it. Butter mixture: 2 Tbsp unsalted butter and 1 Tbsp olive oil (video and card), 1 1/2 tsp salt and 1/2 tsp pepper (video and card), all rubbed under and over the skin and counted in full. Tarragon: about 1 Tbsp chopped fresh tarragon in the butter, his addition (not on the card; it lists only thyme); counted. Onions: the card says 1 medium yellow onion; he says one medium is the minimum but uses one medium and two small, which we count (the transcript wins); they roast under the bird and are eaten. Lemon: one lemon squeezed over the chicken (counted as juice; some runs into the pan where the onions cook), then the halves go in the cavity. Garlic: one head halved crosswise into the cavity; treated as a cavity aromatic and not counted. Thyme: about 3 sprigs in the cavity and 3 around the onions (card: 6 sprigs, divided); not eaten, not counted. Optional extras: he suggests baby potatoes (and carrots or persimmons) tossed with a drizzle of olive oil, salt and pepper, and potatoes do appear on the finished plate, but no amounts are given and they are not on the card; left out (named here and as excluded lines). He also roasts the chicken's own liver in the pan and eats it himself; not on the card and not part of the served dish; not included.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-whole",
+      "text": "1 whole roasting chicken, 3 to 4 lb, giblets removed, patted dry",
+      "quantity": 1080,
+      "unit": "g",
+      "preparation": "giblets removed, patted dry",
+      "basis": "stated",
+      "evidence": "a three to four pound roasting chicken",
+      "amount_note": "As bought, bone-in. Video and card: 3 to 4 lb (card: 1.4- to 1.8 kg); midpoint 3 1/2 lb used. As bought: 3 1/2 lb = 1588 g. Counted 1080 g after 32% bone and refuse, USDA SR28 refuse for NDB 05006 (whole broiler).",
+      "t": 12.81
+    },
+    {
+      "group": "Tarragon butter",
+      "ingredient": "butter-unsalted",
+      "text": "2 Tbsp unsalted butter, melted",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about two tablespoons ... of unsalted butter",
+      "t": 103.872
+    },
+    {
+      "group": "Tarragon butter",
+      "ingredient": "olive-oil",
+      "text": "1 Tbsp olive oil",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of olive oil",
+      "t": 106.5
+    },
+    {
+      "group": "Tarragon butter",
+      "ingredient": "tarragon-fresh",
+      "text": "About 1 Tbsp chopped fresh tarragon leaves",
+      "quantity": 1,
+      "unit": "tbsp",
+      "preparation": "leaves only, finely chopped",
+      "basis": "stated",
+      "evidence": "about a tablespoon or so ... of my chopped tarragon",
+      "t": 221.01
+    },
+    {
+      "group": "Tarragon butter",
+      "ingredient": "salt",
+      "text": "1 1/2 tsp salt",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a half teaspoons of salt",
+      "t": 226.62
+    },
+    {
+      "group": "Tarragon butter",
+      "ingredient": "black-pepper",
+      "text": "About 1/2 tsp cracked black pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "about half teaspoon of cracked black pepper",
+      "t": 230.04
+    },
+    {
+      "group": "Pan and cavity",
+      "ingredient": "onion",
+      "text": "1 medium onion, sliced about 1/2 in thick",
+      "quantity": 1,
+      "unit": "medium",
+      "preparation": "sliced 1/2 in thick",
+      "basis": "stated",
+      "evidence": "i'm gonna add one medium and two small",
+      "amount_note": "Video: one medium and two small onions (one medium is the minimum he gives); card: 1 medium yellow onion. The transcript wins.",
+      "t": 133.44
+    },
+    {
+      "group": "Pan and cavity",
+      "ingredient": "onion",
+      "text": "2 small onions, sliced about 1/2 in thick",
+      "quantity": 2,
+      "unit": "small",
+      "preparation": "sliced 1/2 in thick",
+      "basis": "stated",
+      "evidence": "i'm gonna add one medium and two small",
+      "t": 133.44
+    },
+    {
+      "group": "Pan and cavity",
+      "ingredient": "lemon-juice",
+      "text": "1 lemon, halved, squeezed over the chicken, halves put in the cavity",
+      "quantity": 1,
+      "unit": "lemon",
+      "qualifier": "yields",
+      "basis": "stated",
+      "evidence": "squeezing one lemon all over the chicken",
+      "amount_note": "Juice counted; the squeezed halves go in the cavity and are not eaten.",
+      "t": 290.01
+    },
+    {
+      "group": "Pan and cavity",
+      "ingredient": "garlic",
+      "text": "1 head garlic, halved crosswise, in the cavity",
+      "quantity": 1,
+      "unit": "head",
+      "basis": "stated",
+      "evidence": "grab a head of garlic",
+      "in_nutrition": false,
+      "excluded_reason": "aromatic in the cavity; not eaten",
+      "t": 167.97
+    },
+    {
+      "group": "Pan and cavity",
+      "ingredient": "thyme-fresh",
+      "text": "About 3 sprigs fresh thyme, in the cavity",
+      "quantity": 3,
+      "unit": "sprig",
+      "basis": "stated",
+      "evidence": "about three sprigs of thyme",
+      "in_nutrition": false,
+      "excluded_reason": "aromatic in the cavity; not eaten",
+      "t": 284.64
+    },
+    {
+      "group": "Pan and cavity",
+      "ingredient": "thyme-fresh",
+      "text": "About 3 sprigs fresh thyme, around the onions",
+      "quantity": 3,
+      "unit": "sprig",
+      "basis": "stated",
+      "evidence": "more thyme, about three sprigs",
+      "in_nutrition": false,
+      "excluded_reason": "herb sprigs, not eaten",
+      "t": 340.8
+    },
+    {
+      "group": "Optional vegetables",
+      "ingredient": "potato-red",
+      "text": "Baby potatoes or other vegetables, roasted around the chicken",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "you can add little baby potatoes here",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 357.48
+    },
+    {
+      "group": "Optional vegetables",
+      "ingredient": "olive-oil",
+      "text": "A drizzle of olive oil, salt and pepper for the vegetables",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little drizzle of oil all over those veggies",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 373.95
+    }
+  ],
+  "steps": [
+    {
+      "t": 7,
+      "text": "Heat the oven to 450°F. Let the chicken lose its chill, drain any juices from the cavity, and pat it dry with paper towels."
+    },
+    {
+      "t": 57,
+      "text": "With clean hands, gently loosen the skin from the breast and thighs without tearing it."
+    },
+    {
+      "t": 104,
+      "text": "Melt the butter with the olive oil in the microwave at half power."
+    },
+    {
+      "t": 128,
+      "text": "Slice the onions about 1/2 in thick. Cut the garlic head in half crosswise, halve the lemon, and strip the tarragon leaves from their stems and chop them finely."
+    },
+    {
+      "t": 221,
+      "text": "Stir the tarragon, salt and pepper into the melted butter."
+    },
+    {
+      "t": 256,
+      "text": "Spoon the butter under the skin over the breast and thighs, then over the rest of the skin, inside and out."
+    },
+    {
+      "t": 277,
+      "text": "Set the chicken in a roasting dish on a bed of the sliced onions. Put the garlic and a few thyme sprigs in the cavity, squeeze the lemon over the bird, and tuck the lemon halves inside."
+    },
+    {
+      "t": 323,
+      "text": "Fold the wing tips under the body and tie the legs with kitchen twine. Scatter the remaining thyme around the onions. Add seasoned, oiled baby potatoes around the bird if you like."
+    },
+    {
+      "t": 392,
+      "text": "Put it in the oven and turn it down to 425°F right away. Roast 1 hour 15 minutes to 1 hour 30 minutes, basting with the pan juices every 30 minutes, until golden and 165°F in the thickest part."
+    },
+    {
+      "t": 425,
+      "text": "Rest the chicken about 20 minutes before carving, and serve with the caramelized onions."
+    }
+  ]
+}

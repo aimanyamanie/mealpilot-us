@@ -1,0 +1,184 @@
+{
+  "slug": "hummus-preppy-kitchen",
+  "market": "US",
+  "title": "Extra-Creamy Hummus",
+  "summary": "Canned chickpeas simmered to loosen their skins, then blended for several minutes with tahini, lemon, garlic, cumin, ice water and olive oil into a smooth, light hummus.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/PvYv3y7TYtI.json"
+  },
+  "cuisine": "Middle Eastern",
+  "course": "snack",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Hummus Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/hummus/ (Hummus; 8 servings; prep 5 min, cook 10 min, total 15 min; no gram weights). It matches the video; the card's main method skips the skin-removing simmer, which the page gives as an optional 'extra creamy' step (with 1/2 tsp baking soda, which the video does not use). Servings: 8, stated on the card. Times: prep 5 and cook 10 from the card; in the video he does the optional 20-minute simmer plus about 8 minutes of processing, so the real time is longer. Chickpeas: one can in the video; the card's 15 oz can, at about 240 g drained, is our conversion. The removed skins are not subtracted. The simmering water is discarded and not listed. Lemon juice: 3 to 4 Tbsp (video and card); he adds 4, which is counted. Ice water: about 2 Tbsp in the video (card: 2-3). Cumin is ground per the card. Garnishes (minced parsley, paprika or sumac, a drizzle of good olive oil) have no amounts and are left out. Variations he mentions but does not make: more or roasted garlic, extra lemon, and his old party version with 2-3 jalapeños and a big handful of cilantro. Not included (one recipe per video).",
+  "ingredients": [
+    {
+      "group": "Hummus",
+      "ingredient": "chickpeas-canned",
+      "text": "One 15 oz can chickpeas, drained, rinsed, simmered and skinned",
+      "quantity": 240,
+      "unit": "g",
+      "preparation": "drained, rinsed, simmered 20 minutes and skins skimmed off",
+      "basis": "estimated",
+      "evidence": "open your can and we're gonna drain and rinse these guys",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: one can, no size. Card: 'one 15-ounce can, rinsed and drained (or 1½ cups cooked)'. A 15 oz can drains to about 240 g (our conversion, as in other catalogue recipes). The skins he skims off are not subtracted.",
+      "t": 26.67
+    },
+    {
+      "group": "Hummus",
+      "ingredient": "tahini",
+      "text": "1/4 cup smooth tahini, well stirred",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a quarter cup of smooth tahini",
+      "t": 81.87
+    },
+    {
+      "group": "Hummus",
+      "ingredient": "lemon-juice",
+      "text": "4 Tbsp fresh lemon juice (3-4 Tbsp; he uses 4)",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "three to four tablespoons ... i'm actually gonna add four in",
+      "amount_note": "Video and card: 3 to 4 Tbsp; he adds 4 in the video, which is counted.",
+      "t": 137.1
+    },
+    {
+      "group": "Hummus",
+      "ingredient": "garlic",
+      "text": "1 clove garlic",
+      "quantity": 1,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "i'm adding a clove of garlic",
+      "t": 158.79
+    },
+    {
+      "group": "Hummus",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of salt",
+      "t": 169.77
+    },
+    {
+      "group": "Hummus",
+      "ingredient": "cumin",
+      "text": "1/2 tsp ground cumin",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of cumin",
+      "amount_note": "Ground per the card ('Ground cumin: ½ teaspoon').",
+      "t": 175.05
+    },
+    {
+      "group": "Hummus",
+      "ingredient": "water",
+      "text": "About 2 Tbsp ice water",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about two tablespoons of ice water",
+      "amount_note": "Video: about 2 Tbsp; card: 2 to 3 Tbsp, starting with 2.",
+      "t": 256.83
+    },
+    {
+      "group": "Hummus",
+      "ingredient": "olive-oil",
+      "text": "1 Tbsp extra-virgin olive oil",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add in one tablespoon of extra virgin olive oil",
+      "t": 320.25
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parsley",
+      "text": "Minced parsley, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some minced parsley and paprika",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 351.24
+    },
+    {
+      "group": "To serve",
+      "ingredient": "paprika",
+      "text": "Paprika (or sumac), to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some minced parsley and paprika",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 351.24
+    },
+    {
+      "group": "To serve",
+      "ingredient": "olive-oil",
+      "text": "A drizzle of good olive oil, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "garnish with a really nice olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 363.15
+    }
+  ],
+  "steps": [
+    {
+      "t": 26,
+      "text": "Drain and rinse the canned chickpeas. Optional but creamier: cover them with about 2 inches of water in a small pot and simmer 20 minutes until the skins float."
+    },
+    {
+      "t": 60,
+      "text": "Skim off and discard the floating skins, then drain and rinse the chickpeas."
+    },
+    {
+      "t": 77,
+      "text": "Put the chickpeas in a food processor with the well-stirred tahini, 3 to 4 Tbsp lemon juice, the garlic clove, the salt and the cumin."
+    },
+    {
+      "t": 202,
+      "text": "Process, scraping down the bowl once it looks fairly smooth."
+    },
+    {
+      "t": 250,
+      "text": "With the machine running, drizzle in about 2 Tbsp ice water, then let it run about 5 minutes until very creamy, scraping down after about 3 minutes."
+    },
+    {
+      "t": 320,
+      "text": "Add the olive oil and process until combined; the hummus will feel slightly warm."
+    },
+    {
+      "t": 334,
+      "text": "Spread in a bowl and garnish with minced parsley, paprika or sumac and a drizzle of good olive oil. Keeps up to a week, covered, in the fridge."
+    }
+  ]
+}

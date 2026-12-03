@@ -1,0 +1,251 @@
+{
+  "slug": "bacon-cheddar-quiche-preppy-kitchen",
+  "market": "US",
+  "title": "Bacon, Cheddar and Green Onion Quiche",
+  "summary": "A flaky homemade butter crust, blind baked until crisp, filled with a silky egg and heavy-cream custard with crispy bacon, sharp cheddar and green onion, then baked low and slow.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/JcW96dhhbu4.json"
+  },
+  "cuisine": "French-American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Quiche Recipe | Delicious and SO Versatile!' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: none on preppykitchen.com matches this video. The closest, https://preppykitchen.com/quiche-recipe/ (Quiche Recipe (Any Flavor or Filling!); serves 8; 9-inch pie plate; prep 30 min, cook 50 min, cooling 30 min), is a different version (6 eggs, 1/2 cup cream plus 1/2 cup milk, Gruyère and ham), and https://preppykitchen.com/quiche-lorraine/ (4 eggs, 1 cup cream, 8 strips bacon, onion, Gruyère; serves 6) also differs. His pie crust card (https://preppykitchen.com/classic-pastry-crust/) uses 3 cups flour, not the video's 2 1/2. So every amount here comes from the transcript, and no card amount is used. Servings: 8 is our estimate, taken from the quiche-recipe card's 8 servings for the same 9-inch quiche (the video gives no servings or dish size). Times (estimated): prep 30 from the quiche-recipe card; cook 60 from the video (blind bake 15 min + 3-5 min, then 25 min + 15-20 min). Not in prep (house rule 13): chilling the dough 30-60 min, freezing the crust about 30 min, cooling before slicing. Crust: he makes a double batch and cuts it into two equal pieces, using one; every crust line counts 50% (house rule 10, share stated). Sugar is 'a tablespoon, or even two'; the first-named 1 Tbsp is used. The trimmed dough edge is not subtracted. Flour for rolling is left out. Bacon: 'about six strips', crisped in a dry pan and drained on paper towels; counted as cooked bacon at USDA's 8.1 g per cooked slice (48.6 g), our estimate. The rendered fat stays in the pan. Cheese: about 1 cup (112 g) cheddar, 3/4 cup in the filling and 1/4 cup on top; counted once in full. Green onion: 'a couple tablespoons' read as 2 Tbsp. Eggs are assumed large. Variations he mentions but does not make: about a cup of caramelized onions, turkey bacon or sausage instead of bacon, wilted spinach, chard, mushrooms, asparagus, broccoli or artichoke hearts (cooked and dried first), and store-bought crust (not blind baked). Not included (one recipe per video).",
+  "ingredients": [
+    {
+      "group": "Pie crust (half of a double batch)",
+      "ingredient": "flour-all-purpose",
+      "text": "2 1/2 cups (300 g) all-purpose flour (double batch; half used)",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "two and a half cups or 300 grams of all purpose flour",
+      "amount_source": "our_estimate",
+      "amount_note": "He makes a double batch of dough, cuts it into two equal pieces and uses one for this quiche (the other is for the freezer), so 50% is counted (house rule 10, share stated by him). 300 g x 0.5 = 150 g.",
+      "t": 19.8
+    },
+    {
+      "group": "Pie crust (half of a double batch)",
+      "ingredient": "sugar",
+      "text": "1 Tbsp granulated sugar, or up to 2 (double batch; half used)",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "add in a tablespoon or even two of sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "'A tablespoon, or even two'; the first-named 1 Tbsp is used (house rule 9). He makes a double batch of dough, cuts it into two equal pieces and uses one for this quiche (the other is for the freezer), so 50% is counted (house rule 10, share stated by him). 1 Tbsp x 0.5 = 1/2 Tbsp.",
+      "t": 25.23
+    },
+    {
+      "group": "Pie crust (half of a double batch)",
+      "ingredient": "salt",
+      "text": "About 1/4 tsp salt (double batch; half used)",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a quarter teaspoon or so of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "'A quarter teaspoon or so'. He makes a double batch of dough, cuts it into two equal pieces and uses one for this quiche (the other is for the freezer), so 50% is counted (house rule 10, share stated by him). 1/4 tsp x 0.5 = 1/8 tsp.",
+      "t": 38.21
+    },
+    {
+      "group": "Pie crust (half of a double batch)",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup (226 g) cold unsalted butter, cubed (double batch; half used)",
+      "quantity": 113,
+      "unit": "g",
+      "preparation": "cold, cut in small cubes",
+      "basis": "estimated",
+      "evidence": "one cup or 226 grams of cold unsalted butter",
+      "amount_source": "our_estimate",
+      "amount_note": "He makes a double batch of dough, cuts it into two equal pieces and uses one for this quiche (the other is for the freezer), so 50% is counted (house rule 10, share stated by him). 226 g x 0.5 = 113 g.",
+      "t": 96.65
+    },
+    {
+      "group": "Pie crust (half of a double batch)",
+      "ingredient": "water",
+      "text": "About 4 Tbsp ice water (double batch; half used)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "i'm probably gonna use four tablespoons of water",
+      "amount_source": "our_estimate",
+      "amount_note": "'Probably four tablespoons of water to start', sprinkled in a few drops at a time. He makes a double batch of dough, cuts it into two equal pieces and uses one for this quiche (the other is for the freezer), so 50% is counted (house rule 10, share stated by him). 4 Tbsp x 0.5 = 2 Tbsp.",
+      "t": 169.12
+    },
+    {
+      "group": "Pie crust (half of a double batch)",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour for rolling, as needed",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add a little bit more flour as needed",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 316.51
+    },
+    {
+      "group": "Filling",
+      "ingredient": "bacon-cooked",
+      "text": "About 6 strips bacon, cut up and cooked until crisp",
+      "quantity": 48.6,
+      "unit": "g",
+      "preparation": "cut into pieces, cooked crisp in a dry pan, drained and crumbled",
+      "basis": "estimated",
+      "evidence": "i have about six pieces of bacon here six strips",
+      "amount_source": "our_estimate",
+      "amount_note": "6 strips stated, no weight. They are crisped in a dry pan and drained on paper towels, so they are counted as cooked bacon at USDA's 8.1 g per cooked slice (FDC 167914, as in other catalogue recipes): 6 x 8.1 = 48.6 g. Most goes into the filling, the rest on top.",
+      "t": 488.47
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cheddar",
+      "text": "About 1 cup (112 g) shredded cheddar (3/4 cup in, 1/4 cup on top)",
+      "quantity": 112,
+      "unit": "g",
+      "preparation": "shredded",
+      "basis": "stated",
+      "evidence": "shred about a cup or 112 grams of a nice cheddar cheese",
+      "t": 538.47
+    },
+    {
+      "group": "Filling",
+      "ingredient": "green-onion",
+      "text": "A couple Tbsp chopped green onion (most in, a little on top)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "qualifier": "chopped",
+      "basis": "stated",
+      "evidence": "chop up a couple tablespoons of green onion",
+      "amount_note": "'A couple tablespoons' read as 2 Tbsp; most goes into the filling and a little on top.",
+      "t": 563.27
+    },
+    {
+      "group": "Filling",
+      "ingredient": "egg",
+      "text": "4 eggs, room temperature",
+      "quantity": 4,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "four eggs room temperature please",
+      "amount_note": "Size not stated; large assumed.",
+      "t": 658.39
+    },
+    {
+      "group": "Filling",
+      "ingredient": "heavy-cream",
+      "text": "1 1/4 cups (300 ml) heavy cream",
+      "quantity": "1 1/4",
+      "unit": "cup",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "one and a quarter cups of heavy cream",
+      "t": 679.46
+    },
+    {
+      "group": "Filling",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "adding half a teaspoon of salt",
+      "t": 682.758
+    },
+    {
+      "group": "Filling",
+      "ingredient": "black-pepper",
+      "text": "1/4 tsp freshly cracked black pepper",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "one quarter teaspoon of freshly cracked black pepper",
+      "t": 684.717
+    }
+  ],
+  "steps": [
+    {
+      "t": 19,
+      "text": "For the crust (a double batch), whisk 2 1/2 cups (300 g) flour with 1 Tbsp sugar and about 1/4 tsp salt."
+    },
+    {
+      "t": 78,
+      "text": "Cut 1 cup (226 g) cold unsalted butter into small cubes, scatter it over the flour and rub it in by hand, leaving pieces from sand-size to almond-size."
+    },
+    {
+      "t": 160,
+      "text": "Sprinkle in ice water a few drops at a time (about 4 Tbsp to start), mixing with a knife, until a squeezed clump holds together."
+    },
+    {
+      "t": 190,
+      "text": "Press the dough down with your palm, fold it over and press again a few times to build flaky layers."
+    },
+    {
+      "t": 225,
+      "text": "Cut the dough in two, flatten each half into a 1-inch disk, wrap and chill 30 to 60 minutes. Freeze one half for later."
+    },
+    {
+      "t": 247,
+      "text": "Heat the oven to 425°F. Let one disk soften a few minutes, then roll it thin, keeping it moving and dusting with flour as needed."
+    },
+    {
+      "t": 336,
+      "text": "Ease the dough into the pie dish without stretching it, trim the edge with scissors and crimp it simply. Freeze for about 30 minutes."
+    },
+    {
+      "t": 414,
+      "text": "Line the frozen crust with foil and pie weights or dried beans and bake at 425°F for about 15 minutes."
+    },
+    {
+      "t": 488,
+      "text": "Meanwhile cut the bacon into small pieces, put it in a cold pan and cook over medium heat, stirring now and then, until crisp. Drain on paper towels and crumble."
+    },
+    {
+      "t": 538,
+      "text": "Shred about 1 cup (112 g) cheddar and chop a couple tablespoons of green onion, keeping a little of each for the top."
+    },
+    {
+      "t": 605,
+      "text": "Remove the weights, dock the bottom with a fork and bake 3 to 5 minutes more until the base is dry. Lower the oven to 350°F."
+    },
+    {
+      "t": 658,
+      "text": "Gently whisk the room-temperature eggs with the cream, salt and pepper without beating in air."
+    },
+    {
+      "t": 731,
+      "text": "Stir in 3/4 cup of the cheese, most of the bacon and most of the green onion."
+    },
+    {
+      "t": 753,
+      "text": "Set the crust on a rimmed baking sheet, pour in the filling and stir lightly so the add-ins spread out. Bake at 350°F for about 25 minutes."
+    },
+    {
+      "t": 805,
+      "text": "Sprinkle on the remaining 1/4 cup cheese and the rest of the bacon, then bake 15 to 20 minutes more, until the center is just set."
+    },
+    {
+      "t": 841,
+      "text": "Let the quiche cool to warm or room temperature so it sets before slicing; add the last of the green onion at the end if you like."
+    }
+  ]
+}

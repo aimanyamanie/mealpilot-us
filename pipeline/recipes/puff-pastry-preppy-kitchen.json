@@ -1,0 +1,137 @@
+{
+  "slug": "puff-pastry-preppy-kitchen",
+  "market": "US",
+  "title": "Rough Puff Pastry",
+  "summary": "An easy all-butter rough puff pastry: frozen European-style butter grated into flour, salt and a little sugar, bound with ice water, then rolled and folded in thirds several times to build flaky layers. Use it like store-bought puff pastry.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/DVdA5CxYUGQ.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 12,
+  "servings_basis": "estimated",
+  "prep_minutes": 40,
+  "cook_minutes": null,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Puff Pastry Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/puff-pastry/ (yield: 1 sheet, 11 inches square; prep 40 min, chill 3 h, total 3 h 40 min; no cook time). Stated in the video: flour 2 cups / 240 g, salt 1/2 tsp, sugar 1 tbsp. From the card: butter 1 cup (227 g) unsalted (the video shows grating a block of European-style butter such as Kerrygold but never says the amount), the salt type (kosher), and the ice water, 8-10 tbsp (the video drizzles it in, adding more a tablespoon at a time), of which we count the 9 tbsp midpoint (no nutritional effect). Course: a pastry dough used inside other dishes (he mentions pastelitos de guayaba and appetizers), so a component with no meal slots (house rule 7). Servings (house rule 14): the batch is about 610 g of raw dough (240 g flour, 227 g butter, 12 g sugar, about 133 g water); we set 12 uses of about 50 g each, roughly one pastry or turnover's worth (estimated). Times: prep 40 min from the card. Not in the times: freeze the butter at least 10 minutes before grating; chill the wrapped dough before the folds (no time given in the video); after the folds chill at least 2 hours, ideally a day (card: 3 h chill in all). cook_minutes is null: the card gives no bake time; in the video he rolls a test piece to almost 1/4 inch, cuts rectangles and bakes them at 425°F until puffed and golden, with no time. Excluded: flour for the work surface and rolling pin (dusting flour). The video also says you can roll between parchment or plastic instead of flouring.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "2 cups (240 g) all-purpose flour",
+      "quantity": 240,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two cups or 240 grams ... of all-purpose flour",
+      "t": 22.77
+    },
+    {
+      "group": "Dough",
+      "ingredient": "kosher-salt",
+      "text": "1/2 tsp kosher salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of salt",
+      "amount_note": "1/2 tsp from the video; kosher salt from the card ('1/2 teaspoon kosher salt (2g)').",
+      "t": 28.52
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "1 tbsp granulated sugar",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of granulated sugar",
+      "t": 31.15
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup (227 g) cold European-style unsalted butter, frozen and grated",
+      "quantity": 227,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "use a european style butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/puff-pastry/",
+      "amount_note": "The video never says how much butter. Card: '1 cup unsalted butter, cold (227g)'. He insists on a European-style (higher-fat) butter such as Kerrygold; USDA unsalted butter is the record.",
+      "t": 66.05
+    },
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "8-10 tbsp ice water",
+      "quantity": 9,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "i have some ice water here",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/puff-pastry/",
+      "amount_note": "The video drizzles it in, then adds more a tablespoon at a time, without a total. Card: '8 to 10 tablespoons cold water (120-150 mL)'; the 9 tbsp midpoint is our pick (water adds no nutrients).",
+      "t": 184.57
+    },
+    {
+      "group": "Rolling",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour for the work surface and rolling pin",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of flour for the top",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 331.76
+    }
+  ],
+  "steps": [
+    {
+      "t": 20,
+      "text": "Whisk together the flour, salt and sugar in a large bowl."
+    },
+    {
+      "t": 42,
+      "text": "Freeze the butter for at least 10 minutes so it is ice cold. Use a European-style butter; higher-water butters don't puff as well."
+    },
+    {
+      "t": 83,
+      "text": "Grate the frozen butter into the flour on a box grater, tossing it into the flour as you go so the shreds stay coated and separate."
+    },
+    {
+      "t": 184,
+      "text": "Drizzle ice water over the mixture a little at a time, mixing with a fork, then press and fold it together with your hands (don't knead). Add more water a tablespoon at a time until it just holds together."
+    },
+    {
+      "t": 258,
+      "text": "Pat the dough into a square about 1/2 inch thick, wrap it well and refrigerate until chilled."
+    },
+    {
+      "t": 307,
+      "text": "On a well-floured surface, roll the dough into a rectangle, moving it often so it doesn't stick. Fold it in thirds like a letter."
+    },
+    {
+      "t": 380,
+      "text": "Turn it, roll it out again and fold in thirds again; repeat the roll, turn and fold several times to build layers."
+    },
+    {
+      "t": 403,
+      "text": "Wrap and chill at least 2 hours, ideally overnight, before using it like store-bought puff pastry."
+    },
+    {
+      "t": 440,
+      "text": "To bake, roll it on a floured surface to just under 1/4 inch, cut the shapes you need, set them on a lined baking sheet and bake in a 425°F oven until puffed and golden."
+    }
+  ]
+}

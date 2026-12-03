@@ -1,0 +1,355 @@
+{
+  "slug": "empanadas-preppy-kitchen",
+  "market": "US",
+  "title": "Baked Beef and Vegetable Empanadas",
+  "summary": "Flaky baked hand pies with a buttery food-processor dough wrapped around a finely diced filling of ground chuck, potato, carrot, celery and peas, seasoned with cumin, chili powder and a little cinnamon.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/RRNVLC6IAv4.json"
+  },
+  "cuisine": "Latin American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": 46,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Empanadas | So Delicious and Easy!' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/empanadas/ (no servings or times on the card; its assembly step cuts 6 circles from each half of the dough, so 12 empanadas). Servings: 12 empanadas, one per serving; he says 'we should end up with 12 empanadas or so' and the card agrees (stated). Times: prep left null (not given); cook 46 minutes is our sum of the video's stove times (about 8 minutes browning, 2 with the garlic and spices, 1 with the peas) and the longer end of the 30-35 minute bake at 375F. Filling share (our judgment): he says the filling is enough for 'the full 18 empanadas' and that one batch of dough (the one he makes) gives about 12, with any extra filling kept for scrambled eggs or another batch. At about 2 Tbsp per empanada, 12 use roughly 1.5 cups of a filling we estimate at about 2.3 cups. So 2/3 of every filling line (12 of 18) is counted, as estimated; each line's text keeps the full-batch amount and its amount_note shows the share. Amounts: the video states the beef (1/2 lb, 85/15 chuck), oil, garlic, tomato paste, spices, peas and the whole dough. From the card: carrot 45 g and celery 45 g (no amount in the video); potato 178 g (he says 'two potatoes' with no size, so the card's 1 cup diced russet is used; treat two small potatoes as the batch); onion 93 g (he says 'one onion'; the card's 3/4 cup is used for weight); peas in grams (76 g for his 1/2 cup). Salt in the filling: the card lists 1 tsp but he never adds it on camera, so it is counted as estimated from the card. Egg wash: 1 beaten egg, counted at 50% (house rule 3). Water for sealing and dusting flour are excluded. Ground chuck is entered as 85/15 ground beef, as he says. He mentions other meats (turkey, chicken, pork) and his mother's apricot-and-raisin filling only as ideas; they are not listed. The potato is entered with the russet slug (the card names russet).",
+  "ingredients": [
+    {
+      "group": "Filling",
+      "ingredient": "olive-oil",
+      "text": "1 Tbsp olive oil",
+      "quantity": "2/3",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "1 Tbsp stated (full batch); 2/3 Tbsp counted. Share counted: 2/3 of the filling (12 empanadas made of the 18 he says the filling is enough for; see notes).",
+      "evidence": "one ... tablespoon of olive oil or so",
+      "t": 81.91
+    },
+    {
+      "group": "Filling",
+      "ingredient": "beef-ground-85",
+      "text": "1/2 lb (226 g) ground chuck, 85/15",
+      "quantity": "1/3",
+      "unit": "lb",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 lb stated (full batch); 1/3 lb counted. Share counted: 2/3 of the filling (12 empanadas made of the 18 he says the filling is enough for; see notes).",
+      "evidence": "I'm using half a ... pound of ground chuck",
+      "t": 91.16
+    },
+    {
+      "group": "Filling",
+      "ingredient": "potato-russet",
+      "text": "2 small potatoes (1 cup, 178 g), peeled and finely diced",
+      "quantity": 118.7,
+      "unit": "g",
+      "preparation": "peeled, finely diced",
+      "basis": "estimated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/empanadas/",
+      "amount_note": "Card: '1 cup peeled diced russet potato, (178g)'. He says 'two potatoes' with no size; we take the card's weight for the batch (two small potatoes, or about one medium, peeled). Share counted: 2/3 of the filling (12 empanadas made of the 18 he says the filling is enough for; see notes). Full batch 178 g; 2/3 = 118.7 g counted.",
+      "evidence": "I'm gonna chop two potatoes up",
+      "t": 35.85
+    },
+    {
+      "group": "Filling",
+      "ingredient": "carrot",
+      "text": "1/3 cup (45 g) carrot, finely diced",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "lightly peeled, finely diced",
+      "basis": "estimated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/empanadas/",
+      "amount_note": "Card: '1/3 cup diced carrot (45g)'. The video gives no amount. Share counted: 2/3 of the filling (12 empanadas made of the 18 he says the filling is enough for; see notes). Full batch 45 g; 2/3 = 30 g counted.",
+      "evidence": "Chop those carrots up",
+      "t": 53.64
+    },
+    {
+      "group": "Filling",
+      "ingredient": "celery",
+      "text": "1/3 cup (45 g) celery, finely diced",
+      "quantity": 30,
+      "unit": "g",
+      "preparation": "finely diced",
+      "basis": "estimated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/empanadas/",
+      "amount_note": "Card: '1/3 cup diced celery (45g)'. The video gives no amount. Share counted: 2/3 of the filling (12 empanadas made of the 18 he says the filling is enough for; see notes). Full batch 45 g; 2/3 = 30 g counted.",
+      "evidence": "Same goes for the celery",
+      "t": 55.67
+    },
+    {
+      "group": "Filling",
+      "ingredient": "onion",
+      "text": "1 onion (3/4 cup, 93 g), chopped",
+      "quantity": 62,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "basis": "estimated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/empanadas/",
+      "amount_note": "Card: '3/4 cup diced yellow onion (93g)'. He says 'one onion' with no size; the card's weight is used for the batch. Share counted: 2/3 of the filling (12 empanadas made of the 18 he says the filling is enough for; see notes). Full batch 93 g; 2/3 = 62 g counted.",
+      "evidence": "And finally, one onion",
+      "t": 66.9
+    },
+    {
+      "group": "Filling",
+      "ingredient": "garlic",
+      "text": "3 cloves garlic, minced",
+      "quantity": 2,
+      "unit": "clove",
+      "preparation": "minced",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "3 cloves stated (full batch); 2 counted. Share counted: 2/3 of the filling (12 empanadas made of the 18 he says the filling is enough for; see notes).",
+      "evidence": "mincing ... three cloves of garlic",
+      "t": 10.84
+    },
+    {
+      "group": "Filling",
+      "ingredient": "tomato-paste",
+      "text": "1 generous Tbsp tomato paste",
+      "quantity": "2/3",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "1 Tbsp stated (full batch; 'could be a generous tablespoon'); 2/3 Tbsp counted. Share counted: 2/3 of the filling (12 empanadas made of the 18 he says the filling is enough for; see notes).",
+      "evidence": "A tablespoon of tomato paste",
+      "t": 210.57
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cumin",
+      "text": "1 tsp ground cumin",
+      "quantity": "2/3",
+      "unit": "tsp",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "1 tsp stated (full batch); 2/3 tsp counted. Share counted: 2/3 of the filling (12 empanadas made of the 18 he says the filling is enough for; see notes).",
+      "evidence": "A teaspoon of cumin",
+      "t": 215.35
+    },
+    {
+      "group": "Filling",
+      "ingredient": "chili-powder",
+      "text": "1 tsp chili powder",
+      "quantity": "2/3",
+      "unit": "tsp",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "1 tsp stated (full batch); 2/3 tsp counted. Share counted: 2/3 of the filling (12 empanadas made of the 18 he says the filling is enough for; see notes).",
+      "evidence": "A teaspoon of chili powder",
+      "t": 216.78
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cinnamon",
+      "text": "1/2 tsp ground cinnamon",
+      "quantity": "1/3",
+      "unit": "tsp",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 tsp stated (full batch); 1/3 tsp counted. Share counted: 2/3 of the filling (12 empanadas made of the 18 he says the filling is enough for; see notes).",
+      "evidence": "1/2 a teaspoon of cinnamon",
+      "t": 218.65
+    },
+    {
+      "group": "Filling",
+      "ingredient": "black-pepper",
+      "text": "1/2 tsp ground black pepper",
+      "quantity": "1/3",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 tsp stated (full batch); 1/3 tsp counted. Share counted: 2/3 of the filling (12 empanadas made of the 18 he says the filling is enough for; see notes).",
+      "evidence": "about 1/2 a teaspoon of ground pepper",
+      "t": 229.1
+    },
+    {
+      "group": "Filling",
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "quantity": "2/3",
+      "unit": "tsp",
+      "basis": "estimated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/empanadas/",
+      "amount_note": "Card: '1 teaspoon salt' in the filling. He never adds or mentions salt for the filling in the video, so this card-only amount is estimated. Share counted: 2/3 of the filling (12 empanadas made of the 18 he says the filling is enough for; see notes). Full batch 1 tsp; 2/3 tsp counted.",
+      "evidence": "we're gonna be ... adding all the spices in",
+      "t": 171.79
+    },
+    {
+      "group": "Filling",
+      "ingredient": "peas-frozen",
+      "text": "1/2 cup (76 g) frozen peas",
+      "quantity": 50.7,
+      "unit": "g",
+      "basis": "estimated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/empanadas/",
+      "amount_note": "Video: 1/2 cup; card: '1/2 cup frozen peas (76g)'; the card's grams are used for the same amount. Share counted: 2/3 of the filling (12 empanadas made of the 18 he says the filling is enough for; see notes). Full batch 76 g; 2/3 = 50.7 g counted.",
+      "evidence": "Add your 1/2 cup of peas in",
+      "t": 243.47
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "3 cups (360 g) all-purpose flour",
+      "quantity": 360,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "three cups or 360 ... grams of all-purpose flour",
+      "t": 305.38
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/2 a teaspoon of salt",
+      "t": 309.86
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "3/4 cup (170 g) cold unsalted butter, in small pieces",
+      "quantity": 170,
+      "unit": "g",
+      "preparation": "cold, cut into small pieces",
+      "basis": "stated",
+      "evidence": "or 170 grams of cold unsalted butter",
+      "t": 327.06
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg",
+      "text": "1 large egg",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "Now we're gonna add one ... egg and 1/3 cup of water",
+      "t": 392.25
+    },
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "1/3 cup water",
+      "quantity": "1/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "egg and 1/3 cup of water",
+      "t": 392.25
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour for the work surface",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "Lightly flour your surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 419.747
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "water",
+      "text": "Water to seal the edges, if needed",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "I also have a little bit of water here",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 525.33
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "egg",
+      "text": "1 large egg, beaten, for egg wash",
+      "quantity": "1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "1 egg stated; 50% counted as egg wash that stays on (house rule 3).",
+      "evidence": "I'm beating one egg in ... a bowl for an egg wash",
+      "t": 610.1
+    }
+  ],
+  "steps": [
+    {
+      "t": 7,
+      "text": "Finely chop the vegetables: mince 3 garlic cloves and cut the potatoes, carrot, celery and onion into small pieces so nothing sticks out of the pastry."
+    },
+    {
+      "t": 82,
+      "text": "Heat a tablespoon of olive oil in a large pan over medium heat."
+    },
+    {
+      "t": 117,
+      "text": "Add the ground chuck with the potato, onion, carrot and celery (everything but the garlic), break up the meat and cook about 8 minutes until the meat browns and the vegetables soften."
+    },
+    {
+      "t": 206,
+      "text": "Stir in the garlic, tomato paste, cumin, chili powder, cinnamon and pepper (and salt) and cook about 2 minutes."
+    },
+    {
+      "t": 243,
+      "text": "Add the peas, cook 1 more minute, then take off the heat and let the filling cool, spread on a plate if you want it to cool faster."
+    },
+    {
+      "t": 298,
+      "text": "Heat the oven to 375F."
+    },
+    {
+      "t": 304,
+      "text": "Pulse the flour and salt in a food processor, add the cold butter pieces and pulse until crumbly (or cut it in by hand)."
+    },
+    {
+      "t": 392,
+      "text": "Add the egg and water and pulse until a ball of dough forms."
+    },
+    {
+      "t": 414,
+      "text": "Halve the dough and roll one half at a time on a lightly floured surface to about 1/8 inch thick."
+    },
+    {
+      "t": 472,
+      "text": "Cut 6-inch circles with a cutter or a floured bowl, re-rolling the scraps, for about 12 rounds."
+    },
+    {
+      "t": 532,
+      "text": "Put about 2 tablespoons of the warm-to-room-temperature filling in the center of each round, fold over and seal with a pinched rope fold or by pressing with a fork."
+    },
+    {
+      "t": 610,
+      "text": "Set the empanadas on a baking sheet, press any loose edges shut and brush all over with a beaten egg."
+    },
+    {
+      "t": 625,
+      "text": "Bake 30-35 minutes until golden brown."
+    }
+  ]
+}

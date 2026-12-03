@@ -1,0 +1,454 @@
+{
+  "slug": "tea-sandwiches-preppy-kitchen",
+  "market": "US",
+  "title": "English Tea Sandwich Assortment",
+  "summary": "Four crustless finger sandwiches for afternoon tea: cranberry chicken salad with watercress, creamy egg, cucumber with lemon-dill cream cheese, and smoked salmon with cucumber on pumpernickel.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Fgd7nr2tDq4.json"
+  },
+  "cuisine": "British",
+  "course": "snack",
+  "meal_slots": [
+    "lunch",
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Tea Sandwiches' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/english-tea-sandwiches/ (12 servings; prep 30 min, cook 30 min). The video and the card are one recipe for an assortment of four sandwiches, so we write it as one recipe with a group per sandwich; each uses 6 slices of bread (3 sandwiches), 12 sandwiches in all, so one serving is one sandwich (cut into 4 bars, or a circle for the salmon). The card gives no gram weights. Chicken: the video bakes one boneless breast (the card says 3); we keep the video's one breast and estimate it at 8 oz (227 g) raw, and scale the card's 1/4 tsp dried thyme and 3 Tbsp olive oil for 3 breasts down to one breast (a pinch of thyme, 1 Tbsp oil). The salt on the chicken and in the chicken salad ('a little bit') is our estimate, a pinch each (house rule 4); the pepper is optional and has no amount, so it is not counted. Cranberries: the video says about a cup of chopped fresh cranberries (frozen and thawed also work); the card says 2 oz. The transcript wins, so we count 1 cup chopped; this is about twice the card's amount. Mayonnaise in the chicken salad: video 'a tablespoon, maybe a tablespoon and a half'; card 1 Tbsp, which we use. Watercress: the card lists 1 sprig for the chicken sandwiches, which we use; the chopped watercress he adds to the egg filling has no amount (the card's ingredient list leaves it out) and is not counted. Butter on the bread: he lightly butters the top slices of the chicken sandwiches (he calls it optional) and lightly butters the bread for the egg sandwiches; neither amount is given, so we estimate 1/2 tsp per buttered slice (3 slices each, 1 1/2 tsp per sandwich type). Breads: the video uses potato bread for the chicken sandwiches, wheat bread for the cucumber sandwiches and pumpernickel for the salmon; the egg sandwich bread is not named in the video. The card lists 6 slices of potato bread for each of the chicken, egg and cucumber sandwiches and 6 slices of pumpernickel for the salmon. We use the card's 6 slices for each, with potato bread for the egg sandwiches (card) and wheat bread for the cucumber sandwiches (video). Crusts: all sandwiches are trimmed of their crusts (he snacks on them) and the salmon sandwiches are cut into circles, so part of the bread is not eaten; we count the whole slices, which overstates the bread. Cream cheese: the lemon-dill cream cheese is made once and used for both the cucumber and the salmon sandwiches (and piped on top as garnish); the card lists 4 oz for the cucumber and 2 oz for the salmon sandwiches, which we use; the card's second pinch of salt and dill for the salmon are the same mixture and are not counted twice. Lemon zest: about 1 tsp (video). Cucumber: the card's 1/2 large cucumber for the cucumber sandwiches and 1/2 cucumber for the salmon sandwiches, skin on. Smoked salmon: the card says '1 package'; we estimate a 4 oz package. Eggs are hard-boiled; entered as large eggs (same nutrients per egg). Not counted (garnish, no amount): the dill sprigs on the salmon sandwiches. He serves them with Darjeeling tea (not counted).",
+  "ingredients": [
+    {
+      "group": "Cranberry chicken sandwiches",
+      "ingredient": "chicken-breast-boneless",
+      "text": "1 boneless, skinless chicken breast (about 8 oz), pounded thin",
+      "quantity": 227,
+      "unit": "g",
+      "preparation": "pounded thin, baked and shredded",
+      "basis": "estimated",
+      "evidence": "baking a chicken breast",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: one chicken breast, no weight (the card uses 3 breasts, also no weight). 8 oz (227 g) raw is our estimate for one breast.",
+      "t": 7.478
+    },
+    {
+      "group": "Cranberry chicken sandwiches",
+      "ingredient": "olive-oil",
+      "text": "About 1 tablespoon olive oil, to coat the chicken",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "coated with olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/english-tea-sandwiches/",
+      "amount_note": "No amount in the video. Card: '3 tbsp olive oil' for 3 chicken breasts; scaled to the video's one breast = 1 Tbsp.",
+      "t": 11.343
+    },
+    {
+      "group": "Cranberry chicken sandwiches",
+      "ingredient": "thyme-dried",
+      "text": "A pinch of dried thyme, for the chicken",
+      "quantity": 1,
+      "unit": "pinch",
+      "qualifier": "leaves",
+      "basis": "estimated",
+      "evidence": "dried thyme",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/english-tea-sandwiches/",
+      "amount_note": "No amount in the video. Card: '1/4 tsp thyme' for 3 chicken breasts; scaled to one breast = about 1/12 tsp, entered as a pinch.",
+      "t": 11.343
+    },
+    {
+      "group": "Cranberry chicken sandwiches",
+      "ingredient": "salt",
+      "text": "A pinch of salt, for the chicken",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "seasoned with a little bit of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a little bit of salt'; no amount on the card. A pinch is our estimate (house rule 4).",
+      "t": 9.71
+    },
+    {
+      "group": "Cranberry chicken sandwiches",
+      "ingredient": "cranberries",
+      "text": "About 1 cup chopped fresh cranberries (or frozen, thawed)",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "chopped",
+      "preparation": "halved or chopped",
+      "basis": "stated",
+      "evidence": "about a cup ... of chopped cranberries",
+      "t": 39.09
+    },
+    {
+      "group": "Cranberry chicken sandwiches",
+      "ingredient": "mayonnaise",
+      "text": "1 tablespoon mayonnaise (up to 1 1/2)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "just a tablespoon, maybe a tablespoon and a half",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/english-tea-sandwiches/",
+      "amount_note": "Video: 'just a tablespoon, maybe a tablespoon and a half'; card: '1 tbsp mayonnaise', which we use.",
+      "t": 57.82
+    },
+    {
+      "group": "Cranberry chicken sandwiches",
+      "ingredient": "dijon-mustard",
+      "text": "2 teaspoons Dijon mustard",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "maybe two teaspoons, or so, of dijon mustard",
+      "t": 65.57
+    },
+    {
+      "group": "Cranberry chicken sandwiches",
+      "ingredient": "salt",
+      "text": "A pinch of salt, for the chicken salad",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "just a little bit of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'just a little bit of salt'; no amount on the card. A pinch is our estimate (house rule 4).",
+      "t": 81.78
+    },
+    {
+      "group": "Cranberry chicken sandwiches",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, to taste (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "you can add some pepper too",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 86.22
+    },
+    {
+      "group": "Cranberry chicken sandwiches",
+      "ingredient": "potato-bread",
+      "text": "6 slices potato bread",
+      "quantity": 6,
+      "unit": "slice",
+      "basis": "stated",
+      "evidence": "i'm using just a nice potato bread",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/english-tea-sandwiches/",
+      "amount_note": "Video: potato bread, no count. Card (cranberry chicken sandwiches): '6 slices potato bread'.",
+      "t": 89.67
+    },
+    {
+      "group": "Cranberry chicken sandwiches",
+      "ingredient": "watercress",
+      "text": "Watercress (1 sprig per the card)",
+      "quantity": 1,
+      "unit": "sprig",
+      "basis": "stated",
+      "evidence": "this beautiful watercress",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/english-tea-sandwiches/",
+      "amount_note": "No amount in the video. Card (cranberry chicken sandwiches): '1 sprig watercress'.",
+      "t": 115.56
+    },
+    {
+      "group": "Cranberry chicken sandwiches",
+      "ingredient": "butter-unsalted",
+      "text": "A light buttering on the top slices (optional)",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "preparation": "softened",
+      "basis": "estimated",
+      "evidence": "just a little light buttering",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card. He butters the 3 top slices lightly; 1/2 tsp per slice = 1 1/2 tsp is our estimate.",
+      "t": 128.4
+    },
+    {
+      "group": "Egg sandwiches",
+      "ingredient": "egg",
+      "text": "4 hard-boiled eggs, chopped and mashed",
+      "quantity": 4,
+      "unit": "large",
+      "preparation": "hard-boiled, peeled, chopped",
+      "basis": "stated",
+      "evidence": "i'm taking four hard boiled eggs",
+      "t": 172.542
+    },
+    {
+      "group": "Egg sandwiches",
+      "ingredient": "butter-unsalted",
+      "text": "2 tablespoons soft butter",
+      "quantity": 2,
+      "unit": "tbsp",
+      "preparation": "softened",
+      "basis": "stated",
+      "evidence": "two tablespoons of soft butter",
+      "t": 190.841
+    },
+    {
+      "group": "Egg sandwiches",
+      "ingredient": "mayonnaise",
+      "text": "1 tablespoon mayonnaise",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of mayonnaise",
+      "t": 195.885
+    },
+    {
+      "group": "Egg sandwiches",
+      "ingredient": "paprika",
+      "text": "A pinch of paprika",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "just a pinch of paprika",
+      "t": 203.1
+    },
+    {
+      "group": "Egg sandwiches",
+      "ingredient": "watercress",
+      "text": "A little chopped watercress",
+      "quantity": null,
+      "unit": null,
+      "preparation": "chopped",
+      "basis": "to_taste",
+      "evidence": "a little bit of chopped watercress",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 211.37
+    },
+    {
+      "group": "Egg sandwiches",
+      "ingredient": "butter-unsalted",
+      "text": "A very light buttering on the bread",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "preparation": "softened",
+      "basis": "estimated",
+      "evidence": "just the lightest of buttering",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card (the card's steps say to butter the bread). 1/2 tsp on each of 3 slices = 1 1/2 tsp is our estimate.",
+      "t": 218.92
+    },
+    {
+      "group": "Egg sandwiches",
+      "ingredient": "potato-bread",
+      "text": "6 slices potato bread",
+      "quantity": 6,
+      "unit": "slice",
+      "basis": "stated",
+      "evidence": "time to close them up",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/english-tea-sandwiches/",
+      "amount_note": "The video does not name the bread or the count for the egg sandwiches. Card (egg sandwiches): '6 slices potato bread'.",
+      "t": 226.72
+    },
+    {
+      "group": "Cucumber sandwiches",
+      "ingredient": "cucumber",
+      "text": "1/2 large cucumber, skin on, thinly sliced",
+      "quantity": "1/2",
+      "unit": "whole",
+      "preparation": "thinly sliced, skin on",
+      "basis": "stated",
+      "evidence": "starting off with a clean cucumber",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/english-tea-sandwiches/",
+      "amount_note": "No amount in the video. Card (cucumber dill sandwiches): '1/2 large cucumber, thinly sliced'; one cucumber taken as the 8 1/4-inch (301 g) cucumber.",
+      "t": 244.98
+    },
+    {
+      "group": "Cucumber sandwiches",
+      "ingredient": "cream-cheese",
+      "text": "4 oz cream cheese, softened",
+      "quantity": 4,
+      "unit": "oz",
+      "preparation": "softened to room temperature",
+      "basis": "stated",
+      "evidence": "flavor the cream cheese",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/english-tea-sandwiches/",
+      "amount_note": "No amount in the video. Card (cucumber dill sandwiches): '4 oz cream cheese, softened'.",
+      "t": 254.34
+    },
+    {
+      "group": "Cucumber sandwiches",
+      "ingredient": "lemon-zest",
+      "text": "About 1 teaspoon lemon zest",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "grate a little bit of zest into there ... maybe like a teaspoon",
+      "t": 259.521
+    },
+    {
+      "group": "Cucumber sandwiches",
+      "ingredient": "salt",
+      "text": "A pinch of salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "stated",
+      "evidence": "a little bit of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/english-tea-sandwiches/",
+      "amount_note": "Video: 'a little bit of salt'. Card (cucumber dill sandwiches): '1 pinch salt'.",
+      "t": 267.21
+    },
+    {
+      "group": "Cucumber sandwiches",
+      "ingredient": "dill-fresh",
+      "text": "2 sprigs fresh dill, chopped",
+      "quantity": 2,
+      "unit": "sprig",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "a couple of sprigs of dill",
+      "t": 269.92
+    },
+    {
+      "group": "Cucumber sandwiches",
+      "ingredient": "whole-wheat-bread",
+      "text": "6 slices wheat bread",
+      "quantity": 6,
+      "unit": "slice",
+      "basis": "estimated",
+      "evidence": "i'm using wheat bread for this sandwich",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/english-tea-sandwiches/",
+      "amount_note": "Video: wheat bread, no count. Card (cucumber dill sandwiches): '6 slices potato bread'; we keep the card's 6 slices with the video's wheat bread.",
+      "t": 281.19
+    },
+    {
+      "group": "Smoked salmon sandwiches",
+      "ingredient": "pumpernickel-bread",
+      "text": "6 slices pumpernickel bread",
+      "quantity": 6,
+      "unit": "slice",
+      "basis": "stated",
+      "evidence": "going to have pumpernickel bread",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/english-tea-sandwiches/",
+      "amount_note": "Video: pumpernickel bread, no count. Card (smoked salmon sandwiches): '6 slices pumpernickel bread'.",
+      "t": 297.648,
+      "qualifier": "regular"
+    },
+    {
+      "group": "Smoked salmon sandwiches",
+      "ingredient": "cream-cheese",
+      "text": "2 oz more cream cheese (the same lemon-dill mixture)",
+      "quantity": 2,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "the same cream cheese lemon dill mixture",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/english-tea-sandwiches/",
+      "amount_note": "No amount in the video. Card (smoked salmon sandwiches): '2 oz cream cheese', in addition to the cucumber sandwiches' 4 oz.",
+      "t": 309.165
+    },
+    {
+      "group": "Smoked salmon sandwiches",
+      "ingredient": "cucumber",
+      "text": "1/2 cucumber, very thinly sliced",
+      "quantity": "1/2",
+      "unit": "whole",
+      "preparation": "very thinly sliced",
+      "basis": "stated",
+      "evidence": "some very thin cucumber pieces",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/english-tea-sandwiches/",
+      "amount_note": "No amount in the video. Card (smoked salmon sandwiches): '1/2 cucumber'.",
+      "t": 315.89
+    },
+    {
+      "group": "Smoked salmon sandwiches",
+      "ingredient": "smoked-salmon",
+      "text": "1 package smoked salmon (about 4 oz)",
+      "quantity": 4,
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "beautiful smoked salmon",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video. Card: '1 package smoked salmon', no weight; a 4 oz package is our estimate.",
+      "t": 320.359
+    },
+    {
+      "group": "Smoked salmon sandwiches",
+      "ingredient": "dill-fresh",
+      "text": "Dill sprigs, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little garnish of dill",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 337.918
+    }
+  ],
+  "steps": [
+    {
+      "t": 7,
+      "text": "For the chicken: season a boneless chicken breast with salt and dried thyme, coat it with olive oil, pound it thin and bake (about 30 minutes at 350°F per the written recipe). Let it cool, then shred it."
+    },
+    {
+      "t": 20,
+      "text": "Halve or roughly chop the cranberries (thaw them first if frozen) and add them to the chicken."
+    },
+    {
+      "t": 48,
+      "text": "Stir in the mayonnaise and Dijon mustard to bind, then season with a little salt and, if you like, pepper."
+    },
+    {
+      "t": 89,
+      "text": "Spread the chicken salad thinly on potato bread without overfilling, lay watercress on top, lightly butter the top slices and close the sandwiches."
+    },
+    {
+      "t": 135,
+      "text": "Trim off the crusts and cut each sandwich into 4 bars (or triangles)."
+    },
+    {
+      "t": 172,
+      "text": "For the egg sandwiches: chop the hard-boiled eggs, then mash them with the soft butter, mayonnaise and a light pinch of paprika."
+    },
+    {
+      "t": 208,
+      "text": "Mix in a little chopped watercress. Butter the bread very lightly, spread on the egg filling, close, trim the crusts and cut into bars."
+    },
+    {
+      "t": 238,
+      "text": "For the cucumber sandwiches: slice the cucumber thinly, leaving the skin on."
+    },
+    {
+      "t": 254,
+      "text": "Beat the softened cream cheese with about a teaspoon of lemon zest, a pinch of salt and the chopped dill. Set some aside for the salmon sandwiches and a little for piping."
+    },
+    {
+      "t": 281,
+      "text": "Spread the cream cheese on wheat bread, lay on a single layer of cucumber slices, close, trim the crusts and cut into bars."
+    },
+    {
+      "t": 297,
+      "text": "For the smoked salmon sandwiches: spread the reserved cream cheese on pumpernickel, add a layer of very thin cucumber and then smoked salmon, close and cut."
+    },
+    {
+      "t": 332,
+      "text": "Pipe a small dollop of the dill cream cheese on top of the salmon sandwiches and garnish each with a little dill. Serve with tea."
+    }
+  ]
+}

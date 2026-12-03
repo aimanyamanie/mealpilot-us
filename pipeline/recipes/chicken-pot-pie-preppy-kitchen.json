@@ -1,0 +1,300 @@
+{
+  "slug": "chicken-pot-pie-preppy-kitchen",
+  "market": "US",
+  "title": "Classic Double-Crust Chicken Pot Pie",
+  "summary": "Shredded chicken, peas, carrots, celery and onion in a creamy thyme-scented sauce, baked between two rounds of homemade all-butter pie dough until golden and bubbling.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/XWarXtnk0VU.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 70,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Chicken Pot Pie Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/chicken-pot-pie-recipe/ (one 9-inch pie, 6 to 8 servings; prep 10 min, cook 1 hr 10 min, plus 40 min resting: 20 min cooling the filling and 20 min cooling the baked pie). Servings: we use 6, the low end of the card's 6 to 8. Filling amounts are stated in the video and match the card. For the vegetables and chicken measured by the cup (1 cup onion, 1 cup carrot, 1/2 cup celery, 3 cups shredded chicken) we use the card's own gram weights for those same cups (120 g, 100 g, 50 g, 400 g) rather than USDA cup weights. The peas have no amount in the video; we use the card's 1 cup (170 g). Salt: the video says 'a teaspoon of salt'; the card specifies kosher salt, so we use the kosher-salt slug. Garlic: 'three or so cloves' (caption: 'three are so'); card 3 cloves. Chicken: he used a store rotisserie chicken (about 3 cups shredded); he suggests roasting bone-in, skin-on pieces instead if you want all white or all dark meat. Crust: he made two rounds of his pie dough from the blog 'just minus the sugar'. The pot pie card says '2 pie crusts, homemade or store-bought' and links to https://preppykitchen.com/classic-pastry-crust/ (yields two 9-inch crusts: 3 cups / 360 g flour, 1 tablespoon sugar, 1 teaspoon salt, 1 cup / 227 g cold unsalted butter, 4 to 6 tablespoons ice water); we list that dough without the sugar, with water at the low end (4 tablespoons). The trimmed overhang is counted with the rest of the dough (house rule 15); dusting flour for rolling is not listed. Not counted: the heavy cream brushed on the top crust (he calls it optional and gives no amount, nor does the card).",
+  "ingredients": [
+    {
+      "group": "Filling",
+      "ingredient": "butter-unsalted",
+      "text": "1/4 cup unsalted butter",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "taking a quarter cup of butter",
+      "t": 24.5
+    },
+    {
+      "group": "Filling",
+      "ingredient": "onion",
+      "text": "1 cup chopped yellow onion (about 1/2 onion, 120 g)",
+      "quantity": 120,
+      "unit": "g",
+      "preparation": "roughly chopped",
+      "basis": "stated",
+      "evidence": "a cup of onion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-pot-pie-recipe/",
+      "amount_note": "Video: a cup of onion. Card: '1 cup chopped yellow onion, about half an onion (120 g)'. Same amount; we use the card's weight.",
+      "t": 11.92
+    },
+    {
+      "group": "Filling",
+      "ingredient": "carrot",
+      "text": "1 cup thinly sliced carrots (about 2 carrots, 100 g)",
+      "quantity": 100,
+      "unit": "g",
+      "preparation": "thinly sliced into coins",
+      "basis": "stated",
+      "evidence": "a cup of carrots",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-pot-pie-recipe/",
+      "amount_note": "Video: a cup of carrots. Card: '1 cup thinly sliced carrots, about 2 carrots (100 g)'. Same amount; we use the card's weight.",
+      "t": 11.92
+    },
+    {
+      "group": "Filling",
+      "ingredient": "celery",
+      "text": "1/2 cup thinly chopped celery (about 1 stalk, 50 g)",
+      "quantity": 50,
+      "unit": "g",
+      "preparation": "thinly chopped",
+      "basis": "stated",
+      "evidence": "you'll want half a cup of celery",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-pot-pie-recipe/",
+      "amount_note": "Video: half a cup of celery. Card: '1/2 cup chopped celery, about 1 stalk (50 g)'. Same amount; we use the card's weight.",
+      "t": 10.32
+    },
+    {
+      "group": "Filling",
+      "ingredient": "garlic",
+      "text": "3 garlic cloves, minced",
+      "quantity": 3,
+      "unit": "clove",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "three are so cloves of garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-pot-pie-recipe/",
+      "amount_note": "Video: 'three or so cloves' (caption 'three are so'); card: '3 garlic cloves, minced', which we use.",
+      "t": 14.11
+    },
+    {
+      "group": "Filling",
+      "ingredient": "flour-all-purpose",
+      "text": "1/3 cup all-purpose flour",
+      "quantity": "1/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a third of a cup of all purpose flour",
+      "t": 54.0
+    },
+    {
+      "group": "Filling",
+      "ingredient": "chicken-broth",
+      "text": "1 3/4 cups chicken stock",
+      "quantity": "1 3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one and three quarter cups of chicken stock",
+      "t": 83.29
+    },
+    {
+      "group": "Filling",
+      "ingredient": "heavy-cream",
+      "text": "1/2 cup heavy cream",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "half a cup of heavy cream",
+      "t": 96.08
+    },
+    {
+      "group": "Filling",
+      "ingredient": "kosher-salt",
+      "text": "1 teaspoon kosher salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "stir in a teaspoon of salt",
+      "t": 102.93
+    },
+    {
+      "group": "Filling",
+      "ingredient": "thyme-fresh",
+      "text": "2 teaspoons chopped fresh thyme",
+      "quantity": 2,
+      "unit": "tsp",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "two teaspoons of fresh chopped thyme",
+      "t": 105.72
+    },
+    {
+      "group": "Filling",
+      "ingredient": "black-pepper",
+      "text": "1/2 teaspoon freshly cracked black pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "half a teaspoon of freshly cracked ground pepper",
+      "t": 108.83
+    },
+    {
+      "group": "Filling",
+      "ingredient": "peas-frozen",
+      "text": "1 cup frozen green peas (170 g)",
+      "quantity": 170,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add those frozen peas",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-pot-pie-recipe/",
+      "amount_note": "No amount in the video. Card: '1 cup frozen green peas (170 g)'.",
+      "t": 119.07
+    },
+    {
+      "group": "Filling",
+      "ingredient": "chicken-rotisserie-meat",
+      "text": "3 cups shredded cooked chicken (from 1 rotisserie chicken, 400 g)",
+      "quantity": 400,
+      "unit": "g",
+      "preparation": "shredded",
+      "basis": "stated",
+      "evidence": "three cups of shredded chicken",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-pot-pie-recipe/",
+      "amount_note": "Video: three cups of shredded chicken (from a store rotisserie chicken). Card: '3 cups cooked, shredded chicken (400 g)'. Same amount; we use the card's weight.",
+      "t": 125.584
+    },
+    {
+      "group": "Pie dough (2 crusts)",
+      "ingredient": "flour-all-purpose",
+      "text": "3 cups (360 g) all-purpose flour",
+      "quantity": 360,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two rounds of my favorite pie dough from the blog",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/classic-pastry-crust/",
+      "amount_note": "Video: two rounds of his pie dough from the blog, minus the sugar. Linked crust card (two 9-inch crusts): 'All-purpose flour, 3 cups (360 g)'.",
+      "t": 157.51
+    },
+    {
+      "group": "Pie dough (2 crusts)",
+      "ingredient": "salt",
+      "text": "1 teaspoon salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two rounds of my favorite pie dough from the blog",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/classic-pastry-crust/",
+      "amount_note": "Linked crust card (two 9-inch crusts): 'Salt, 1 teaspoon'.",
+      "t": 157.51
+    },
+    {
+      "group": "Pie dough (2 crusts)",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup (227 g) cold unsalted butter, cubed",
+      "quantity": 227,
+      "unit": "g",
+      "preparation": "cold, cubed",
+      "basis": "stated",
+      "evidence": "two rounds of my favorite pie dough from the blog",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/classic-pastry-crust/",
+      "amount_note": "Linked crust card (two 9-inch crusts): 'Unsalted butter, cold and cubed, 1 cup (227 g)'.",
+      "t": 157.51
+    },
+    {
+      "group": "Pie dough (2 crusts)",
+      "ingredient": "water",
+      "text": "4 to 6 tablespoons ice water",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two rounds of my favorite pie dough from the blog",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/classic-pastry-crust/",
+      "amount_note": "Linked crust card: 'Ice water, 4 to 6 tablespoons (60 to 90 ml)'; we use the low end, 4 tablespoons (no nutritional effect).",
+      "t": 157.51
+    },
+    {
+      "group": "To finish",
+      "ingredient": "heavy-cream",
+      "text": "Heavy cream, for brushing the top (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "brushing the top with some heavy cream",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 274.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 5,
+      "text": "Chop the onion roughly, slice the carrots into thin coins, chop the celery thinly and mince the garlic."
+    },
+    {
+      "t": 24,
+      "text": "Melt the butter in a large skillet over medium heat, add the vegetables and garlic and cook about 5 minutes, stirring often, until softened."
+    },
+    {
+      "t": 62,
+      "text": "Sprinkle in the flour and cook 2 minutes more, stirring, to make a roux."
+    },
+    {
+      "t": 81,
+      "text": "Slowly stir in the chicken stock, then the heavy cream."
+    },
+    {
+      "t": 102,
+      "text": "Season with the salt, thyme and pepper, lower the heat and simmer until the sauce thickens."
+    },
+    {
+      "t": 118,
+      "text": "Stir in the frozen peas and shredded chicken, then move the filling to a bowl to cool a little so it won't melt the pastry."
+    },
+    {
+      "t": 157,
+      "text": "Roll one disc of pie dough into a 12-inch circle, work quickly so it stays cold, and ease it into a 9-inch pie dish without stretching."
+    },
+    {
+      "t": 214,
+      "text": "Spread the slightly cooled filling evenly in the crust."
+    },
+    {
+      "t": 241,
+      "text": "Roll out the second disc over the pie, trim to about 1 inch of overhang, tuck the edge under and crimp to seal."
+    },
+    {
+      "t": 274,
+      "text": "Brush the top with a little heavy cream if you like and cut a few slits for steam."
+    },
+    {
+      "t": 289,
+      "text": "Set the pie on a rimmed baking sheet and bake at 425°F for about 20 minutes, then at 350°F for about 40 minutes more, until golden and bubbling. Let it cool about 20 minutes before slicing."
+    }
+  ]
+}

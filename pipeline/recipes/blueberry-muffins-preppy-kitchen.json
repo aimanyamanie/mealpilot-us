@@ -1,0 +1,241 @@
+{
+  "slug": "blueberry-muffins-preppy-kitchen",
+  "market": "US",
+  "title": "Bakery-Style Blueberry Muffins",
+  "summary": "Tall, moist blueberry muffins made with butter, oil, sour cream and lemon, baked hot at 400°F, with a quick sugar-flour-butter streusel on top.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/CKiLG5MUR3Y.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 11,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 20,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Blueberry Muffins' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). No written recipe on preppykitchen.com matches this video's formula. https://preppykitchen.com/blueberry-muffins/ (now https://preppykitchen.com/blueberry-muffins-with-sour-cream/) lists 2 cups flour, 1/2 cup butter, 3/4 cup milk and no oil, sour cream or lemon; https://preppykitchen.com/lemon-blueberry-muffins/ has butter, oil, sour cream and lemon but different amounts (2 1/3 cups flour, 1 cup sugar, 3/4 cup sour cream, 1/4 cup milk, 3 Tbsp lemon juice, baking soda) and a 425/375°F bake. Both cards say 12 muffins, prep 10 min, cook 20 min. So every amount here comes from the video, and no card amount is used. Servings: 11, stated in the video: he fills 11 cups of a 12-cup tin and puts water in the 12th ('If you thought there was gonna be a 12th blueberry muffin there, you're wrong'). Times: cook 20 min at 400°F is stated in the video; prep 15 min (mixing plus the streusel) is our estimate. Lemon zest: 'the zest of almost a whole lemon' is entered as 2 1/2 tsp, our estimate (about 1 Tbsp per lemon). Blueberries: he uses about 7 3/4 oz fresh (says 6 to 8 oz is fine; frozen works too, unthawed, with a slightly longer bake); a tablespoon of the dry mix is tossed with them, which is already in the flour amount. Vanilla: he calls it optional but adds it, so it counts. Butter: 'melted butter' with no type; unsalted assumed (both cards use unsalted). Vegetable oil uses the catalogue's canola row. Streusel (1/2 cup sugar, 1/2 cup flour, 1/4 cup cold butter): he says the batch is enough for the whole recipe, but he tops only half the muffins (a request from the crew) and calls a plain muffin traditional; we count 50% of the streusel as the share used (house rule 10), so per-muffin values average topped and plain muffins. Not counted: the sprinkle of sugar on top he considers but does not add, the water in the empty cup, and the alternatives he mentions (yogurt for the sour cream, 1/4 cup milk in place of the lemon juice, brown sugar in the streusel).",
+  "ingredients": [
+    {
+      "group": "Muffins",
+      "ingredient": "flour-all-purpose",
+      "text": "2 1/2 cups (300 g) all-purpose flour",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 1/2 cups of all-purpose flour ... That's 300 grams",
+      "t": 28.67
+    },
+    {
+      "group": "Muffins",
+      "ingredient": "salt",
+      "text": "3/4 tsp salt",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "3/4 of a teaspoon of salt",
+      "t": 35.32
+    },
+    {
+      "group": "Muffins",
+      "ingredient": "baking-powder",
+      "text": "2 tsp baking powder",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "Two teaspoons of baking powder",
+      "t": 43.43
+    },
+    {
+      "group": "Muffins",
+      "ingredient": "milk-whole",
+      "text": "1 cup (240 ml) whole milk, room temperature",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup or 240 milliliters of whole milk",
+      "t": 51.563
+    },
+    {
+      "group": "Muffins",
+      "ingredient": "sugar",
+      "text": "3/4 cup (150 g) granulated sugar",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3/4 of a cup of regular old granulated sugar ... that's 150 grams",
+      "t": 58.44
+    },
+    {
+      "group": "Muffins",
+      "ingredient": "vanilla-extract",
+      "text": "1 tsp vanilla extract (optional; he adds it)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "A teaspoon of vanilla",
+      "t": 63.91
+    },
+    {
+      "group": "Muffins",
+      "ingredient": "butter-unsalted",
+      "text": "1/4 cup butter, melted",
+      "quantity": "1/4",
+      "unit": "cup",
+      "preparation": "melted",
+      "basis": "stated",
+      "evidence": "1/4 cup of melted butter",
+      "t": 69.81
+    },
+    {
+      "group": "Muffins",
+      "ingredient": "sour-cream",
+      "text": "1/4 cup sour cream",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of sour cream",
+      "t": 72.817
+    },
+    {
+      "group": "Muffins",
+      "ingredient": "canola-oil",
+      "text": "1/4 cup vegetable oil",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of vegetable oil",
+      "t": 84.53
+    },
+    {
+      "group": "Muffins",
+      "ingredient": "egg",
+      "text": "2 eggs, room temperature",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "Two eggs, room temperature",
+      "t": 107.91
+    },
+    {
+      "group": "Muffins",
+      "ingredient": "lemon-juice",
+      "text": "1/4 cup lemon juice",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "the 1/4 cup of lemon juice that I just added",
+      "t": 121.27
+    },
+    {
+      "group": "Muffins",
+      "ingredient": "lemon-zest",
+      "text": "Zest of almost 1 lemon (about 2 1/2 tsp)",
+      "quantity": "2 1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "the zest of almost a whole lemon",
+      "amount_source": "our_estimate",
+      "amount_note": "'The zest of almost a whole lemon'; about 1 Tbsp of zest per lemon is our estimate, so 2 1/2 tsp.",
+      "t": 126.26
+    },
+    {
+      "group": "Muffins",
+      "ingredient": "blueberries",
+      "text": "About 7 3/4 oz fresh blueberries",
+      "quantity": "7 3/4",
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "about 7 3/4 ounces ... of fresh blueberries",
+      "t": 149.05
+    },
+    {
+      "group": "Streusel (on half the muffins)",
+      "ingredient": "sugar",
+      "text": "1/2 cup granulated sugar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "1/2 a cup of sugar",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 cup stated for a batch he says covers the whole recipe; he tops only half the muffins, so 50% is counted (house rule 10): 1/4 cup.",
+      "t": 321.598
+    },
+    {
+      "group": "Streusel (on half the muffins)",
+      "ingredient": "flour-all-purpose",
+      "text": "1/2 cup all-purpose flour",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "1/2 a cup of flour",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 cup stated for a batch he says covers the whole recipe; he tops only half the muffins, so 50% is counted (house rule 10): 1/4 cup.",
+      "t": 327.56
+    },
+    {
+      "group": "Streusel (on half the muffins)",
+      "ingredient": "butter-unsalted",
+      "text": "1/4 cup cold butter",
+      "quantity": 2,
+      "unit": "tbsp",
+      "preparation": "cold",
+      "basis": "estimated",
+      "evidence": "1/4 cup of butter",
+      "amount_source": "our_estimate",
+      "amount_note": "1/4 cup (4 Tbsp) stated for a batch he says covers the whole recipe; he tops only half the muffins, so 50% is counted (house rule 10): 2 Tbsp.",
+      "t": 338.264
+    }
+  ],
+  "steps": [
+    {
+      "t": 19,
+      "text": "Heat the oven to 400°F."
+    },
+    {
+      "t": 27,
+      "text": "Whisk the flour, salt and baking powder in a large bowl and set aside."
+    },
+    {
+      "t": 51,
+      "text": "In another bowl, whisk the room-temperature milk, sugar, vanilla, melted butter, sour cream, oil, eggs, lemon juice and lemon zest."
+    },
+    {
+      "t": 173,
+      "text": "Toss the blueberries with about a tablespoon of the dry mix so they sink less."
+    },
+    {
+      "t": 189,
+      "text": "Pour the wet mix into the dry and fold gently with a spatula until just combined, then fold in the blueberries, keeping a few back for the tops."
+    },
+    {
+      "t": 241,
+      "text": "Scoop the batter into 11 lined muffin cups, filling them almost to the top; half-fill the empty cup with water for steam. Press a few blueberries onto the tops."
+    },
+    {
+      "t": 319,
+      "text": "For the streusel, mix the sugar and flour, then rub in the cold butter with your fingers until crumbly; squeeze into a clump and break into big crumbs."
+    },
+    {
+      "t": 394,
+      "text": "Scatter the streusel over the muffins (he tops half)."
+    },
+    {
+      "t": 404,
+      "text": "Bake about 20 minutes, until puffed and golden and a skewer comes out clean or the top springs back."
+    }
+  ]
+}

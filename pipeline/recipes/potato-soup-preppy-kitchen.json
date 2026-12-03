@@ -1,0 +1,209 @@
+{
+  "slug": "potato-soup-preppy-kitchen",
+  "market": "US",
+  "title": "Creamy Bacon Potato Soup",
+  "summary": "Yukon Gold potatoes and onion cooked in bacon drippings, thickened with a flour roux, simmered in chicken broth and milk, partly mashed and finished with heavy cream and sour cream.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/s15TWYFp0Ck.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 70,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Amazing Potato Soup Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/potato-soup/ (8 servings; prep 10 min, cook 1 hour 10 min, total 1 hour 20 min). The video states most amounts, and they match the card. From the card: the bacon weight (video: eight slices; card: 8 slices, about 8 oz/225 g) and the garlic (6 cloves; the video does not say how many). Bacon: counted in full as raw bacon, because all of its drippings go into the soup (half at the start, the rest when the potatoes begin to stick) and the crisp bacon goes back on as a topping. Onion: 'one yellow onion' with no size; we enter one medium. Potatoes: he corrects himself from 'three cups' to three pounds; peeled Yukon Golds (USDA has no Yukon Gold; the potato-yukon proxy is white potato with skin). Milk: the video and card just say 'milk'; we use whole milk (our pick). Salt: 1/2 tsp plus 1 tsp in the video, 1 1/2 tsp on the card. Not counted: the extra salt and pepper after tasting, the optional paprika, smoked paprika, chili or cayenne he suggests, and the toppings he loads on at the end (shredded cheddar, chives or green onion, more sour cream; no amounts). He says duck bacon works instead of bacon (turkey bacon does not), and russets are grainier than Yukon Golds. Simmer, partly covered, about 40 minutes until the potatoes are tender; do not boil, or the milk can split. Mash some of the potatoes for a thicker soup, or leave them chunky. Keeps 4-5 days in the refrigerator; he says it does not freeze well.",
+  "ingredients": [
+    {
+      "group": "Soup",
+      "ingredient": "bacon",
+      "text": "8 slices bacon (about 8 oz), chopped",
+      "quantity": 225,
+      "unit": "g",
+      "preparation": "chopped, cooked crisp, drippings kept",
+      "basis": "stated",
+      "evidence": "You want eight slices right into the pot",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/potato-soup/",
+      "amount_note": "Video: eight slices; card: '8 slices bacon chopped (about 8oz/225g)'. We use the card's weight.",
+      "t": 9.96
+    },
+    {
+      "group": "Soup",
+      "ingredient": "onion",
+      "text": "1 yellow onion, roughly chopped",
+      "quantity": 1,
+      "unit": "medium",
+      "preparation": "roughly chopped",
+      "basis": "stated",
+      "evidence": "Gonna chop one yellow onion",
+      "t": 112.5
+    },
+    {
+      "group": "Soup",
+      "ingredient": "garlic",
+      "text": "6 cloves garlic, minced",
+      "quantity": 6,
+      "unit": "clove",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "I'm gonna mince my garlic up",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/potato-soup/",
+      "amount_note": "No count in the video; card: '6 garlic cloves minced'.",
+      "t": 150.3
+    },
+    {
+      "group": "Soup",
+      "ingredient": "potato-yukon",
+      "text": "3 lb Yukon Gold potatoes, peeled, in 1-inch pieces",
+      "quantity": 3,
+      "unit": "lb",
+      "preparation": "peeled, cut in 1-inch pieces",
+      "basis": "stated",
+      "evidence": "grab three pounds of creamy, amazing Yukon Gold potatoes",
+      "t": 193.86
+    },
+    {
+      "group": "Soup",
+      "ingredient": "flour-all-purpose",
+      "text": "1/4 cup all-purpose flour",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "thicken things up with 1/4 cup of flour",
+      "t": 370.44
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-broth",
+      "text": "4 cups chicken broth",
+      "quantity": 4,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "Slowly drizzling 4 cups of chicken stock",
+      "t": 414.75
+    },
+    {
+      "group": "Soup",
+      "ingredient": "milk-whole",
+      "text": "1 1/2 cups milk",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "add in 1 1/2 cups of milk",
+      "t": 444.96
+    },
+    {
+      "group": "Soup",
+      "ingredient": "salt",
+      "text": "1 1/2 tsp salt",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/2 teaspoon of salt, plus 1 teaspoon of salt",
+      "t": 449.94
+    },
+    {
+      "group": "Soup",
+      "ingredient": "black-pepper",
+      "text": "3/4 tsp cracked black pepper",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "3/4 of a teaspoon of cracked black pepper",
+      "t": 454.284
+    },
+    {
+      "group": "Soup",
+      "ingredient": "heavy-cream",
+      "text": "1 cup heavy cream, room temperature",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "with 1 cup of heavy cream",
+      "t": 562.74
+    },
+    {
+      "group": "Soup",
+      "ingredient": "sour-cream",
+      "text": "1/2 cup (120 g) sour cream, room temperature",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "adding in 1/2 cup of sour cream ... That of course is 120 grams",
+      "t": 571.29
+    },
+    {
+      "group": "Soup",
+      "ingredient": "salt",
+      "text": "Extra salt and pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little soupcon of salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 590.34
+    }
+  ],
+  "steps": [
+    {
+      "t": 6,
+      "text": "Cook the chopped bacon in a large pot or Dutch oven over medium-high heat, stirring often, about 12 minutes until crisp. Lift it onto paper towels and keep the drippings."
+    },
+    {
+      "t": 116,
+      "text": "Pour off half the drippings and save them. Cook the onion in the pot over medium heat, then add the garlic and cook about 5 minutes, until the onion is translucent."
+    },
+    {
+      "t": 193,
+      "text": "Peel the potatoes and cut them into 1-inch pieces."
+    },
+    {
+      "t": 277,
+      "text": "Add the potatoes and cook about 5 minutes, stirring occasionally; add the saved drippings when they start to stick."
+    },
+    {
+      "t": 370,
+      "text": "Sprinkle in the flour and cook 2 minutes, stirring often, to cook out the raw taste."
+    },
+    {
+      "t": 414,
+      "text": "Slowly whisk in the chicken broth, scraping up the browned bits, then add the milk, salt and pepper."
+    },
+    {
+      "t": 462,
+      "text": "Bring to a simmer (do not let it boil), partly cover and simmer about 40 minutes, until the potatoes are fork tender."
+    },
+    {
+      "t": 524,
+      "text": "For a thicker soup, mash some of the potatoes with a masher or the back of a spoon."
+    },
+    {
+      "t": 560,
+      "text": "Stir in the heavy cream and sour cream, then taste and adjust the salt and pepper."
+    },
+    {
+      "t": 629,
+      "text": "Serve topped with the crisp bacon, shredded cheddar, chives or green onion and extra sour cream."
+    }
+  ]
+}

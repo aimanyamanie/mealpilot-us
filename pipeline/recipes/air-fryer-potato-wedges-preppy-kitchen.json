@@ -1,0 +1,170 @@
+{
+  "slug": "air-fryer-potato-wedges-preppy-kitchen",
+  "market": "US",
+  "title": "Air Fryer Potato Wedges",
+  "summary": "Skin-on russet wedges soaked in ice water, dried well, tossed with olive oil, salt, garlic powder, pepper and smoked paprika, then air-fried low and then hot until crisp.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/nXf63vN73BE.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 24,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Air Fryer Potato Wedges' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/air-fryer-potato-wedges/ (4 servings; prep 20 min, cook 24 min). Potatoes: the video says two russet potatoes with no size; the card gives '1 lb (450 g) russet potatoes, about 2 large', which we use for the weight (two USDA 'large' russets would be about 740 g, so the card's weight is the safer number). All seasoning amounts are stated in the video and match the card. The 10-minute ice-water soak and rinse water are not eaten and are not listed. Not counted (garnish, no amount in the video or on the card, optional on the card): chopped parsley and freshly grated Parmesan; the card also suggests extra salt and pepper to taste.",
+  "ingredients": [
+    {
+      "group": "Wedges",
+      "ingredient": "potato-russet",
+      "text": "2 russet potatoes (about 1 lb / 450 g), scrubbed, skin on, each cut into 8 wedges",
+      "quantity": 450,
+      "unit": "g",
+      "preparation": "scrubbed, skin on, cut into 8 wedges each",
+      "basis": "stated",
+      "evidence": "grab two beautiful russet potatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/air-fryer-potato-wedges/",
+      "amount_note": "Video: two russet potatoes, no size. Card: '1 lb (450 g) russet potatoes, about 2 large', which we use.",
+      "t": 6.99
+    },
+    {
+      "group": "Wedges",
+      "ingredient": "olive-oil",
+      "text": "1 tablespoon olive oil",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "with a tablespoon of olive oil",
+      "t": 231.63
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "salt",
+      "text": "1 teaspoon salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "starting with one teaspoon of salt",
+      "t": 257.43
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "garlic-powder",
+      "text": "1/2 teaspoon garlic powder",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of garlic powder",
+      "t": 275.88
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "black-pepper",
+      "text": "1/2 teaspoon freshly ground black pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "half a teaspoon of black pepper",
+      "t": 286.064
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "paprika",
+      "text": "1/2 teaspoon smoked paprika",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of smoked paprika",
+      "t": 300.84
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parsley",
+      "text": "Chopped parsley, to garnish",
+      "quantity": null,
+      "unit": null,
+      "preparation": "chopped",
+      "basis": "to_taste",
+      "evidence": "garnish with some chopped parsley",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 374.921
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parmigiano-reggiano",
+      "text": "Freshly grated Parmesan, to garnish",
+      "quantity": null,
+      "unit": null,
+      "preparation": "freshly grated",
+      "basis": "to_taste",
+      "evidence": "freshly grated parmesan",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 376.56
+    }
+  ],
+  "steps": [
+    {
+      "t": 6,
+      "text": "Scrub the potatoes well under running water, leaving the skins on."
+    },
+    {
+      "t": 27,
+      "text": "Halve each potato lengthwise, cut each half into quarters lengthwise, giving 8 even wedges per potato."
+    },
+    {
+      "t": 74,
+      "text": "Soak the wedges in a large bowl of ice water for 10 minutes to draw out surface starch."
+    },
+    {
+      "t": 121,
+      "text": "Lift the wedges out with tongs, discard the cloudy water, then rinse the wedges once more in fresh water and drain."
+    },
+    {
+      "t": 168,
+      "text": "Pat the wedges thoroughly dry with a lint-free towel or paper towels, and dry the bowl too."
+    },
+    {
+      "t": 224,
+      "text": "Return the wedges to the bowl, drizzle with the olive oil and toss to coat."
+    },
+    {
+      "t": 255,
+      "text": "Sprinkle on the salt, garlic powder, pepper and smoked paprika a little at a time, tossing between additions so every wedge is seasoned."
+    },
+    {
+      "t": 308,
+      "text": "Preheat the air fryer to 325°F."
+    },
+    {
+      "t": 322,
+      "text": "Lay the wedges skin side down in a single layer with a little space between them and air fry 12 minutes."
+    },
+    {
+      "t": 342,
+      "text": "Shake the basket, rearrange into a single layer, raise the heat to 400°F and air fry 12 minutes more until crisp and golden."
+    },
+    {
+      "t": 368,
+      "text": "Transfer to a serving dish, garnish with chopped parsley and grated Parmesan if you like, and serve hot."
+    }
+  ]
+}

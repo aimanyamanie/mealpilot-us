@@ -1,0 +1,217 @@
+{
+  "slug": "croissants-preppy-kitchen",
+  "market": "US",
+  "title": "Homemade Butter Croissants",
+  "summary": "Classic laminated croissants: a milk-enriched yeast dough folded four times around a sheet of European butter, rested overnight, rolled into crescents, proofed and baked deep golden.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/l-4hEBgfZxs.json"
+  },
+  "cuisine": "French",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 14,
+  "servings_basis": "stated",
+  "prep_minutes": 120,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Homemade Croissants Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/croissants/ (14 croissants; prep 2 hours, cook 30 minutes, resting 17 hours, total 19 hours 30 minutes). One serving is one croissant. The video states every dough and butter amount, and they match the card. Yeast: the video says one envelope or 2 1/4 tsp active dry yeast (not instant); we enter 7 g, the card's envelope weight (house rule: 1 package = 7 g). European-style unsalted butter (higher fat) has no USDA record; we use USDA unsalted butter as the proxy, which slightly understates the fat. The 1 1/4 cups of butter for the butter block is cut into 20 tablespoon pieces in the video; the card gives 282 g. Egg wash (1 egg and 1 Tbsp heavy cream; the card allows whole milk instead of cream) is counted at 50% (house rule for egg washes). Not counted: the flour for dusting the mat and rolling pin, and the water brushed on to mend tears. Scraps are rolled into one more croissant in the video; the card's 14 includes the batch as a whole. Resting and chilling (not in prep time): 30 minutes after mixing, 10 minutes for the butter block, 30 minutes after each of the first three folds, overnight (up to 18 hours) after the last fold, then a 2 1/2-3 hour proof at about 72°F. Bake: oven preheated to 425°F, reduced to 375°F as soon as the door closes, 15-20 minutes until deep golden (internal 190°F). He mentions fillings and flavorings for later but makes a plain butter croissant.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "milk-whole",
+      "text": "2/3 cup warm whole milk (80-90°F)",
+      "quantity": "2/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "2/3 of a cup of warmed whole milk",
+      "t": 7.6
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "1 Tbsp granulated sugar, for the yeast",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "adding a tablespoon of granulated sugar",
+      "t": 13.2
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-active-dry",
+      "text": "1 envelope (2 1/4 tsp) active dry yeast",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one envelope or 2 and ... 1/4 teaspoon of active dry yeast",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/croissants/",
+      "amount_note": "Video: one envelope or 2 1/4 tsp; card: '1 (.25-ounce/7g) envelope active dry yeast'. We use 7 g (house rule: 1 package = 7 g).",
+      "t": 18.56
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "4 cups (480 g) all-purpose flour",
+      "quantity": 480,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "4 cups or 480 g of ... allpurpose flour",
+      "t": 57.68
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "2 1/2 tsp salt",
+      "quantity": "2 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "adding 2 ... and 1/2 teaspoon of salt",
+      "t": 93.92
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "3 Tbsp granulated sugar (the remaining sugar)",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "remaining 3 tablespoon of granulated",
+      "t": 109.84
+    },
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "1/2 cup cold water",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half ... a cup of cold water",
+      "t": 157.599
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "1/4 cup (4 Tbsp) unsalted European-style butter, very soft",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "four tablespoons or 1/4 ... cup of very softened European butter",
+      "t": 183.76
+    },
+    {
+      "group": "Butter block",
+      "ingredient": "butter-unsalted",
+      "text": "1 1/4 cups (20 Tbsp) cold unsalted European-style butter",
+      "quantity": "1 1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "grab one and a/4 cup of cold ... European butter",
+      "t": 285.919
+    },
+    {
+      "group": "Shaping",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour for dusting",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly flour our surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 487.599
+    },
+    {
+      "group": "Egg wash",
+      "ingredient": "egg",
+      "text": "1 large egg",
+      "quantity": "1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "One egg and a tablespoon ... of heavy cream",
+      "amount_source": "our_estimate",
+      "amount_note": "1 egg stated; 50% counted as egg wash (house rule).",
+      "t": 1570.88
+    },
+    {
+      "group": "Egg wash",
+      "ingredient": "heavy-cream",
+      "text": "1 Tbsp heavy cream",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "qualifier": "fluid",
+      "basis": "estimated",
+      "evidence": "One egg and a tablespoon ... of heavy cream",
+      "amount_source": "our_estimate",
+      "amount_note": "1 Tbsp stated; 50% counted as egg wash (house rule).",
+      "t": 1570.88
+    }
+  ],
+  "steps": [
+    {
+      "t": 5,
+      "text": "Stir the 1 Tbsp sugar and the yeast into the warm milk and leave 5-10 minutes, until foamy. If it does not foam, start again with fresh yeast."
+    },
+    {
+      "t": 55,
+      "text": "Whisk the flour, salt and the remaining 3 Tbsp sugar in the bowl of a stand mixer."
+    },
+    {
+      "t": 157,
+      "text": "Add the foamy yeast mixture, the cold water and the very soft butter. Mix with the dough hook on low until the dough comes together and has some structure."
+    },
+    {
+      "t": 256,
+      "text": "Turn the dough onto plastic wrap, pat it into a square about 1/2 inch thick, wrap tightly and chill 30 minutes."
+    },
+    {
+      "t": 285,
+      "text": "Butter block: let the cold butter sit out about 15 minutes, cut it into 20 tablespoon pieces and set them in a 4 x 5 grid on a 12-inch square of parchment. Cover with a second sheet and pound and roll into a 10-inch square about 1/8 inch thick, patching to keep it square. Chill about 10 minutes, just to firm it."
+    },
+    {
+      "t": 486,
+      "text": "On a lightly floured surface, roll the dough into a 10 x 20 inch rectangle about 1/4 inch thick, long side facing you. When the butter bends without cracking, flip it onto the center, fold the dough ends over to meet in the middle and pinch the seams to seal the butter in."
+    },
+    {
+      "t": 612,
+      "text": "Square up the edges and roll to 10 x 18 inches. Trim the short edges, brush off flour, fold in thirds like a letter, wrap and chill 30 minutes. That is the first of four turns."
+    },
+    {
+      "t": 819,
+      "text": "Repeat the roll to 10 x 18 inches, brush off flour, fold in thirds and chill 30 minutes, for three more turns, keeping the long and short sides in the same direction. After the last fold, wrap tightly and refrigerate overnight (up to 18 hours)."
+    },
+    {
+      "t": 1168,
+      "text": "Roll the rested dough on a lightly floured surface into a 12 x 28 inch rectangle, piercing any air bubbles. Mark the edges every 4 inches (starting 2 inches in on one side) and cut long triangles."
+    },
+    {
+      "t": 1390,
+      "text": "Cut a half-inch slit in the wide end of each triangle, stretch it out, then roll up toward the tip with gentle tension. Set tip-side down on parchment-lined baking sheets, about 6 inches apart, curving them into crescents."
+    },
+    {
+      "t": 1521,
+      "text": "Cover loosely with plastic and proof 2 1/2-3 hours at about 72°F, until puffed and jiggly. Heat the oven to 425°F after about 2 hours."
+    },
+    {
+      "t": 1569,
+      "text": "Beat the egg with the cream and brush it lightly over the tops, avoiding the cut layers."
+    },
+    {
+      "t": 1628,
+      "text": "Put the tray in, drop the oven to 375°F and bake 15-20 minutes, until deep golden (190°F inside). Bake the other trays as they finish proofing."
+    }
+  ]
+}

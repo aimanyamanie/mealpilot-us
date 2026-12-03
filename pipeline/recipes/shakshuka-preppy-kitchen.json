@@ -1,0 +1,246 @@
+{
+  "slug": "shakshuka-preppy-kitchen",
+  "market": "US",
+  "title": "Shakshuka",
+  "summary": "Eggs gently cooked in a thick, spiced sauce of slow-softened onion and bell pepper, garlic, paprika, chili powder and cumin with whole canned tomatoes, finished with cilantro and a little feta.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/m5Kn9WmOCrw.json"
+  },
+  "cuisine": "North African",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 50,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Amazing Shakshuka Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/shakshuka/ (4 servings; prep 10 min, cook 50 min, total 1 h; no gram weights). Stated in the video: olive oil (about 3 tbsp), onion (one big, or 1 1/2 small), garlic (4 cloves), paprika, chili powder, cumin, kosher salt and pepper. Paprika: video 1 tsp, card 1 tbsp; the transcript wins, so 1 tsp. From the card: bell pepper size and color (1 large red; the video just says 'a bell pepper'), the tomato can size (28 oz whole peeled; he pours off a little juice and adds it back to get a thick sauce, so the whole can is counted), the herb amount (1/4 cup cilantro or parsley; video 'a good handful') and the eggs (6 large; the video doesn't count them and says you could use fewer or fit one more). Cilantro is counted as the first-named herb. Salt: kosher salt (he says table-salt users should start with 1/4 tsp). Not counted: the extra cilantro sprinkled on top, the crumbled feta ('a little bit'; optional on the card, no amount) and the crusty bread or pita served alongside. He suggests a jalapeño or other spicy peppers, other vegetables and spices (e.g. ras el hanout) as options; he adds none. Times are the card's. In the video the onion and pepper cook 10-12 min, the garlic and spices about 2 min, the sauce simmers 15-20 min, and the covered eggs take 10-12 min on an average burner but were done in about 4 min on his propane stove.",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "olive-oil",
+      "text": "About 3 tbsp olive oil",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about three tablespoons ... of olive oil",
+      "t": 139.2
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "onion",
+      "text": "1 large onion (or 1 1/2 small), diced",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one big onion or ... one and a half small ones",
+      "t": 7.79
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "bell-pepper-red",
+      "text": "1 large red bell pepper, seeded and diced",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "we're sticking with a bell pepper today",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/shakshuka/",
+      "amount_note": "Video: one bell pepper, no size or color said. Card: '1 large red bell pepper, diced'.",
+      "t": 74.64
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "4 cloves garlic, minced",
+      "quantity": 4,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "four cloves of garlic",
+      "t": 80.68
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "paprika",
+      "text": "1 tsp paprika (card: 1 tbsp)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one teaspoon of paprika",
+      "amount_note": "Video: 1 teaspoon, counted (transcript wins). The card lists 1 tablespoon.",
+      "t": 298.14
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chili-powder",
+      "text": "1 tsp chili powder",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a teaspoon chili powder",
+      "t": 300.51
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "cumin",
+      "text": "2 tsp ground cumin",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of ground cumin",
+      "t": 302.5
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomatoes-canned-whole",
+      "text": "1 can (28 oz) whole peeled tomatoes, with their juice",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "today, i'm using whole peeled tomatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/shakshuka/",
+      "amount_note": "Video: one can of whole peeled tomatoes, size not said. Card: '1 can (28 ounces) whole peeled tomatoes'. He holds back some juice and adds it back as needed; the whole can is counted.",
+      "t": 233.67
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "1/2 tsp kosher salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of salt",
+      "t": 389.91
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "black-pepper",
+      "text": "1/2 tsp freshly cracked black pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of pepper",
+      "qualifier": "ground",
+      "t": 389.91
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "cilantro",
+      "text": "1/4 cup chopped cilantro or parsley, plus more to finish",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "good handful of your cilantro, parsley, whatever",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/shakshuka/",
+      "amount_note": "Video: 'a good handful'. Card: '1/4 cup cilantro or parsley, plus more for garnish'.",
+      "t": 434.21
+    },
+    {
+      "group": "Eggs",
+      "ingredient": "egg",
+      "text": "6 large eggs",
+      "quantity": 6,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "repeat that process ... for the remaining eggs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/shakshuka/",
+      "amount_note": "Video: eggs added one at a time, count not said. Card: '6 large eggs'.",
+      "t": 481.05
+    },
+    {
+      "group": "To finish",
+      "ingredient": "cilantro",
+      "text": "More cilantro (or parsley), to sprinkle",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "with a sprinkle of cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 538.74
+    },
+    {
+      "group": "To finish",
+      "ingredient": "feta",
+      "text": "A little crumbled feta",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of feta",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 542.85
+    },
+    {
+      "group": "To serve",
+      "ingredient": "french-bread",
+      "text": "Crusty bread or pita, for dipping",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some nice crusty, like bread or pita",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side; amount not stated",
+      "t": 98.24
+    }
+  ],
+  "steps": [
+    {
+      "t": 5,
+      "text": "Dice the onion, mince the garlic, and seed and dice the bell pepper (cut skin side up)."
+    },
+    {
+      "t": 133,
+      "text": "Heat the olive oil in a large well-seasoned cast-iron or stainless skillet over medium heat until it shimmers."
+    },
+    {
+      "t": 188,
+      "text": "Add the onion and bell pepper and cook 10-12 minutes, stirring now and then, until soft and the onion is translucent and just starting to color."
+    },
+    {
+      "t": 296,
+      "text": "Stir in the paprika, chili powder and cumin, then the garlic, and cook about 2 minutes, stirring constantly so the garlic doesn't burn."
+    },
+    {
+      "t": 340,
+      "text": "Add the whole tomatoes, holding back some of the juice, and break them up with a wooden spoon. Add juice back as needed for a thick sauce."
+    },
+    {
+      "t": 389,
+      "text": "Season with the salt and pepper. Bring to a boil, then lower to a simmer and cook 15-20 minutes until noticeably thicker. Taste and adjust."
+    },
+    {
+      "t": 434,
+      "text": "Stir in the chopped cilantro or parsley, saving a little for the top."
+    },
+    {
+      "t": 453,
+      "text": "Crack an egg into a small bowl, make a well in the sauce with the back of a spoon and slide the egg in, nudging sauce around it. Repeat with the rest of the eggs."
+    },
+    {
+      "t": 497,
+      "text": "Cover and cook until the whites are set and the yolks still runny, about 10-12 minutes on most stoves; check early, as a hot burner can take only about 4 minutes."
+    },
+    {
+      "t": 536,
+      "text": "Take it off the heat, sprinkle with cilantro and a little crumbled feta, and serve with crusty bread or pita."
+    }
+  ]
+}

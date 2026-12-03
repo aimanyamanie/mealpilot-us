@@ -1,0 +1,233 @@
+{
+  "slug": "butternut-squash-soup-preppy-kitchen",
+  "market": "US",
+  "title": "Easy Butternut Squash Soup",
+  "summary": "A vegetarian butternut squash soup with deeply browned onion, garlic, cinnamon and nutmeg, simmered in vegetable broth until tender and blended smooth.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/3DoSbO29VI4.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 60,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Amazing Butternut Squash Soup Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/butternut-squash-soup-2/ (serves 4, prep 10 min, cook 1 hour, total 1 hour 10 min). The card's list matches the video line for line. Squash: one 3-lb squash (card: 3 lb / 1.4 kg), peeled, seeded and cubed in the video; entered as the as-bought weight with peel and seeds, and the catalogue's butternut row is peeled weight, so the lead must convert to edible weight. Broth: the captions miss the moment he pours it in; he says he is keeping it vegetarian (chicken broth is the alternative) and explains 'three to four cups' (3 for a thicker soup, 4 for thinner); the card says 3 to 4 cups vegetable broth. We count 3 1/2 cups, the middle of the range. Nutmeg: '1/8 to 1/4' tsp; we count 1/8 tsp, the lower end, since he calls it to taste. Garlic: 'about six cloves'. Oil: the card says olive oil; the extra-virgin row is used. Not counted: the optional 1/4 to 1/2 cup heavy cream or coconut milk he suggests but does not add, the optional cubed apple, curry and chili powder (his mother's version), the stock or water to thin it, and the garnish of pepper, a dash of cinnamon and fresh thyme (no amounts). Times: about 10-15 min to brown the onion, 3 min for garlic and spices, 30-40 min simmer, plus a short cool and blend, which fits the card's hour.",
+  "ingredients": [
+    {
+      "group": "Soup",
+      "ingredient": "olive-oil",
+      "text": "2 Tbsp olive oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "adding two tablespoons of olive oil",
+      "t": 87.12
+    },
+    {
+      "group": "Soup",
+      "ingredient": "onion",
+      "text": "1 medium onion, diced",
+      "quantity": 1,
+      "unit": "medium",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "We want one medium onion",
+      "t": 53.85
+    },
+    {
+      "group": "Soup",
+      "ingredient": "garlic",
+      "text": "About 6 garlic cloves, minced",
+      "quantity": 6,
+      "unit": "clove",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "about six cloves of garlic",
+      "t": 99.15
+    },
+    {
+      "group": "Soup",
+      "ingredient": "cinnamon",
+      "text": "1/2 tsp ground cinnamon",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/2 a ... teaspoon of cinnamon",
+      "t": 230.43
+    },
+    {
+      "group": "Soup",
+      "ingredient": "nutmeg",
+      "text": "1/8 to 1/4 tsp ground nutmeg (1/8 tsp counted)",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/8 to 1/4 ... of a teaspoon of nutmeg",
+      "amount_note": "Range '1/8 to 1/4' tsp stated (card the same); the lower end is counted, as he says it is to taste.",
+      "t": 238.335
+    },
+    {
+      "group": "Soup",
+      "ingredient": "butternut-squash",
+      "text": "1 butternut squash (3 lb), peeled, seeded and cubed",
+      "quantity": 1089,
+      "unit": "g",
+      "preparation": "peeled, seeded, cubed",
+      "basis": "estimated",
+      "evidence": "three-pound ... butternut squash",
+      "amount_note": "As bought, whole with peel and seeds (card: 3 lb / 1.4 kg). The catalogue row is peeled weight; the lead converts to edible weight. As bought: 3 lb = 1361 g. Counted 1089 g as peeled, seeded flesh: 80% of the whole squash (our estimate).",
+      "t": 8.43,
+      "amount_source": "our_estimate"
+    },
+    {
+      "group": "Soup",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt, plus more to taste",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/2 a teaspoon of salt",
+      "t": 265.98
+    },
+    {
+      "group": "Soup",
+      "ingredient": "black-pepper",
+      "text": "1/2 tsp freshly cracked black pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "1/2 a teaspoon of ... freshly-cracked black pepper",
+      "t": 270.63
+    },
+    {
+      "group": "Soup",
+      "ingredient": "vegetable-broth",
+      "text": "3 to 4 cups vegetable broth (3 1/2 cups counted)",
+      "quantity": "3 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "why three to four cups",
+      "amount_note": "Range '3 to 4 cups' stated (card: 3 to 4 cups vegetable broth); the midpoint is counted. Vegetable broth: he says he is keeping it vegetarian, and the card names it.",
+      "t": 303.54
+    },
+    {
+      "group": "Optional",
+      "ingredient": "heavy-cream",
+      "text": "1/4 to 1/2 cup heavy cream (optional)",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 to 1/2 a cup ... of heavy cream",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 361.68
+    },
+    {
+      "group": "Optional",
+      "ingredient": "coconut-milk",
+      "text": "Coconut milk, instead of the cream",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "I would just use some coconut milk",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 368.67
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "black-pepper",
+      "text": "A little black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "garnish my soup ... with a little pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 438.75
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "cinnamon",
+      "text": "A dash of cinnamon",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a dash of cinnamon",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 441.24
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "thyme-fresh",
+      "text": "A sprinkle of fresh thyme",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a sprinkle of fresh thyme",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 441.24
+    }
+  ],
+  "steps": [
+    {
+      "t": 8,
+      "text": "Halve the squash, peel it, scoop out the seeds and cut it into small cubes so it cooks quickly."
+    },
+    {
+      "t": 54,
+      "text": "Dice the onion; size doesn't matter since the soup is blended."
+    },
+    {
+      "t": 87,
+      "text": "Heat the olive oil in a large pot over medium heat, add the onion and cook, stirring now and then, 10-15 minutes until well browned. Mince the garlic meanwhile."
+    },
+    {
+      "t": 215,
+      "text": "Lower the heat to medium or medium-low, add the garlic and stir constantly for 2 minutes without letting it burn."
+    },
+    {
+      "t": 229,
+      "text": "Stir in the cinnamon and nutmeg and cook about a minute to bloom them."
+    },
+    {
+      "t": 257,
+      "text": "Add the squash, salt and pepper, stirring so nothing sticks."
+    },
+    {
+      "t": 299,
+      "text": "Pour in 3 cups of vegetable broth for a thicker soup or 4 for a thinner one, then simmer 30-40 minutes, stirring occasionally, until the squash is very tender."
+    },
+    {
+      "t": 341,
+      "text": "Let it cool slightly, then blend until smooth in a blender with the centre cap removed (or use an immersion blender). Cream or coconut milk can be blended in for a richer soup."
+    },
+    {
+      "t": 419,
+      "text": "Taste, adjust the salt, and thin with more broth or water if needed."
+    },
+    {
+      "t": 439,
+      "text": "Serve topped with black pepper, a pinch of cinnamon and fresh thyme."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "slug": "mashed-potatoes-preppy-kitchen",
+  "market": "US",
+  "title": "Creamy Garlic Mashed Potatoes",
+  "summary": "Yukon Gold potatoes and smashed garlic started in cold salted water, dried briefly in the pot, then mixed with warm melted butter and milk and gently riced.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/HfdFlenF6XI.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 10,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Mashed Potatoes Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/mashed-potatoes/ ('The Best Mashed Potatoes Recipe'; 10 servings; prep 10 minutes, cook 15 minutes, total 25 minutes). Servings and times are the card's. The video does not give the potato weight or the milk amount; both come from the card (4 pounds / 1.8 kg potatoes; 3/4 cup whole milk or cream). Potatoes: he uses Yukon Gold (his favorite; russet or half-and-half also work), unpeeled since the skin is thin; the card lists 'Yukon gold or Russet', so the first-named Yukon Gold is used. The potato-yukon slug is a raw white-potato proxy (flesh and skin). Garlic: optional, but he adds it; 'four or five cloves' is a range, we count 4, the card's amount. Garlic boiled with the potatoes stays in and is riced with them. Butter: 1/2 cup (113 g), stated; unsalted per the card (he says to use less salt with salted butter). Milk: whole milk (card: 'whole milk or cream'; he mentions cream or half-and-half as richer options). Salt: the 'about two teaspoons' in the cooking water is not counted (drained off, house rule 4; the card says 1 tablespoon). For seasoning he adds salt 'maybe half a teaspoon at a time'; we count one 1/2 tsp addition (our estimate; the potatoes already took up salt from the water). Black pepper: freshly cracked, no amount, not counted. The card's 'extra butter and optional herbs' for serving are not in the video and are not counted.",
+  "ingredients": [
+    {
+      "group": "Potatoes",
+      "ingredient": "potato-yukon",
+      "text": "4 lb (1.8 kg) Yukon Gold potatoes, cut into 1/2-inch slices",
+      "quantity": 1800,
+      "unit": "g",
+      "preparation": "unpeeled, halved and cut into 1/2-inch-thick pieces",
+      "basis": "stated",
+      "evidence": "yukon gold are creamy and amazing",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/mashed-potatoes/",
+      "amount_note": "No amount in the video. Card: '4 pounds potatoes Yukon gold or Russet (1.8kg)'; the card's grams are used.",
+      "t": 30.92
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "garlic",
+      "text": "4-5 garlic cloves, smashed and peeled",
+      "quantity": 4,
+      "unit": "clove",
+      "preparation": "smashed, skins removed",
+      "basis": "stated",
+      "evidence": "grab four or five cloves of garlic",
+      "amount_note": "Video: 'four or five'; we take 4, the card's amount ('4 peeled garlic cloves optional'). Optional, but he adds it.",
+      "t": 92.186
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "salt",
+      "text": "About 2 tsp salt for the cooking water",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "add about two teaspoons of salt",
+      "in_nutrition": false,
+      "excluded_reason": "salt in the cooking water, drained off (house rule 4)",
+      "t": 133.43
+    },
+    {
+      "group": "Mash",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 cup (113 g) unsalted butter, cut into pieces",
+      "quantity": 113,
+      "unit": "g",
+      "preparation": "cut into tablespoon-size pieces",
+      "basis": "stated",
+      "evidence": "one half a cup of butter ... or 113 grams",
+      "amount_note": "Video: '1/2 cup or 113 grams' of butter; unsalted per the card ('½ cup unsalted butter (113g)').",
+      "t": 210.81
+    },
+    {
+      "group": "Mash",
+      "ingredient": "milk-whole",
+      "text": "3/4 cup whole milk",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "adding it to my milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/mashed-potatoes/",
+      "amount_note": "No amount in the video. Card: '¾ cup whole milk or cream (180ml)'; first-named whole milk used.",
+      "t": 216.581
+    },
+    {
+      "group": "Mash",
+      "ingredient": "salt",
+      "text": "Salt to season, about 1/2 tsp at a time",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "maybe half a teaspoon at a time",
+      "amount_source": "our_estimate",
+      "amount_note": "He adds salt 'half a teaspoon at a time' to taste; we count one 1/2 tsp addition (the potatoes were also boiled in salted water).",
+      "t": 288.64
+    },
+    {
+      "group": "Mash",
+      "ingredient": "black-pepper",
+      "text": "Freshly cracked black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some freshly cracked black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 282.8
+    }
+  ],
+  "steps": [
+    {
+      "t": 39,
+      "text": "Peel russets if using; Yukon Golds can keep their thin skins. Halve the potatoes and cut them into pieces about 1/2 inch thick."
+    },
+    {
+      "t": 92,
+      "text": "Smash the garlic cloves, remove the skins and add them to the potatoes."
+    },
+    {
+      "t": 116,
+      "text": "Put the potatoes and garlic in a pot, cover with cold water by 1-2 inches and add the salt."
+    },
+    {
+      "t": 137,
+      "text": "Bring to a boil over high heat and cook about 10 minutes, checking from about 8 minutes, until fork tender."
+    },
+    {
+      "t": 180,
+      "text": "Drain in a colander, return to the pot and set over low heat briefly to steam off excess water."
+    },
+    {
+      "t": 210,
+      "text": "Meanwhile, microwave the butter pieces in the milk until melted and warm."
+    },
+    {
+      "t": 232,
+      "text": "Pour the warm butter and milk over the potatoes and stir in with a wooden spoon."
+    },
+    {
+      "t": 256,
+      "text": "Mash gently with a masher or ricer to the texture you like, without overworking."
+    },
+    {
+      "t": 280,
+      "text": "Season with black pepper and salt, about 1/2 teaspoon at a time, tasting as you go."
+    }
+  ]
+}

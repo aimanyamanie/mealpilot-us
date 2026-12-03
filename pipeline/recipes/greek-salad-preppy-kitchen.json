@@ -1,0 +1,266 @@
+{
+  "slug": "greek-salad-preppy-kitchen",
+  "market": "US",
+  "title": "Easy Greek Salad",
+  "summary": "Crisp English cucumber, tomato wedges, bell pepper, thin red onion and halved Kalamata olives with crumbled feta, tossed in a lemony red wine vinaigrette with fresh oregano and thyme.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/kwq4vl610iY.json"
+  },
+  "cuisine": "Greek",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 0,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Greek Salad Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/greek-salad/ (serves 8, prep 10 min, total 10 min; no cooking). The video wins where it states an amount, and differs from the card in several places: tomatoes 2 (card 3; he cuts three, then says two is enough), red wine vinegar 2 Tbsp (card 3 Tbsp), honey mustard 2 tsp (card 1 Tbsp), chopped oregano about 2 Tbsp (card 3 Tbsp), lemon zest from half a lemon (card 2 Tbsp). From the card: 1/2 cup thinly sliced red onion, 1 bell pepper, 1 Tbsp thyme leaves, and the salt total of 1 1/2 tsp (the video only shows 'another half teaspoon' added after tasting, so an earlier addition is implied). Olives: he first says about 1/3 cup, then calls what he used 'a good half cup', matching the card, so 1/2 cup. Cucumber: 'one gigantic English cucumber' (card: 1 large); entered as 1 whole cucumber, USDA's whole-cucumber portion (301 g) is a regular cucumber, so this likely understates it. Tomatoes: no size given; medium assumed. Bell pepper: neither the video nor the card names a colour; green is our assumption (the classic Greek village-salad pepper). Lemon zest: zest of half a lemon is entered as 1 1/2 tsp, our estimate (about 1 Tbsp per lemon). Fresh oregano uses the catalogue's fresh-oregano row (proxy: USDA fresh basil). Feta: 7 oz, some held back and sprinkled on top at the end, so all of it counts. Not counted: the extra squeeze of lemon juice after tasting (no amount), the oregano garnish (no amount), and the card's 1/2 tsp black pepper, which the video never mentions. He suggests serving with dried bread; not included.",
+  "ingredients": [
+    {
+      "group": "Salad",
+      "ingredient": "cucumber",
+      "text": "1 very large English cucumber, halved lengthwise and sliced into half-moons",
+      "quantity": 1,
+      "unit": "whole",
+      "preparation": "halved lengthwise, sliced",
+      "basis": "stated",
+      "evidence": "one gigantic English cucumber",
+      "amount_note": "'One gigantic English cucumber' (card: 1 large English cucumber). USDA's whole cucumber is 301 g; an English cucumber is usually heavier.",
+      "t": 18.88
+    },
+    {
+      "group": "Salad",
+      "ingredient": "onion-red",
+      "text": "1/2 cup thinly sliced red onion",
+      "quantity": "1/2",
+      "unit": "cup",
+      "preparation": "thinly sliced",
+      "basis": "stated",
+      "evidence": "now let's chop up a red onion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/greek-salad/",
+      "amount_note": "No amount in the video; card: '1/2 cup red onion, thinly sliced'.",
+      "t": 71.18,
+      "qualifier": "sliced"
+    },
+    {
+      "group": "Salad",
+      "ingredient": "kalamata-olives",
+      "text": "1/2 cup pitted Kalamata olives, halved",
+      "quantity": "1/2",
+      "unit": "cup",
+      "preparation": "halved",
+      "basis": "stated",
+      "evidence": "that's a good half cup of olives",
+      "amount_note": "He first suggests about 1/3 cup, then says he used 'a good half cup'; the card also says 1/2 cup.",
+      "t": 134.75
+    },
+    {
+      "group": "Salad",
+      "ingredient": "tomato",
+      "text": "2 tomatoes, cut into wedges",
+      "quantity": 2,
+      "unit": "medium",
+      "preparation": "cut into wedges",
+      "basis": "stated",
+      "evidence": "two's gonna be good enough",
+      "amount_note": "He cuts three, then says two are enough (card: 3). No size given; medium assumed.",
+      "t": 163.92
+    },
+    {
+      "group": "Salad",
+      "ingredient": "bell-pepper-green",
+      "text": "1 bell pepper, seeded and chopped",
+      "quantity": 1,
+      "unit": "whole",
+      "preparation": "seeds and ribs removed, chopped",
+      "basis": "stated",
+      "evidence": "I'm gonna add some bell pepper in here",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/greek-salad/",
+      "amount_note": "No amount in the video; card: '1 bell pepper'. Neither names a colour; green is our assumption.",
+      "t": 170.78
+    },
+    {
+      "group": "Salad",
+      "ingredient": "feta",
+      "text": "7 oz feta, crumbled (a little held back for the top)",
+      "quantity": 7,
+      "unit": "oz",
+      "preparation": "crumbled",
+      "basis": "stated",
+      "evidence": "about seven ounces of feta",
+      "t": 180.038
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "olive-oil",
+      "text": "1/4 cup extra-virgin olive oil",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a quarter cup of extra virgin olive oil",
+      "t": 205.83
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 1/2 lemon (about 1 1/2 tsp)",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "The zest of half of a lemon",
+      "amount_source": "our_estimate",
+      "amount_note": "Zest of half a lemon stated (card: 2 Tbsp lemon zest). About 1 Tbsp of zest per lemon is our estimate, so 1 1/2 tsp.",
+      "t": 214.02
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "thyme-fresh",
+      "text": "1 Tbsp fresh thyme leaves, crushed and chopped",
+      "quantity": 1,
+      "unit": "tbsp",
+      "preparation": "leaves stripped, crushed, chopped",
+      "basis": "stated",
+      "evidence": "I'm gonna take some thyme",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/greek-salad/",
+      "amount_note": "No amount in the video; card: '1 tbsp thyme leaves'.",
+      "t": 217.39
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "oregano-fresh",
+      "text": "About 2 Tbsp fresh oregano leaves, crushed and chopped",
+      "quantity": 2,
+      "unit": "tbsp",
+      "preparation": "leaves stripped, crushed, chopped",
+      "basis": "stated",
+      "evidence": "about two tablespoons once it's chopped",
+      "amount_note": "Video: about 2 Tbsp once chopped (card: 3 Tbsp).",
+      "t": 254.4
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "red-wine-vinegar",
+      "text": "2 Tbsp red wine vinegar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two tablespoons of red wine vinegar",
+      "t": 258.08
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "honey-mustard",
+      "text": "2 tsp honey mustard",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of honey mustard",
+      "t": 262.3
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "lemon-juice",
+      "text": "Juice of 1/2 lemon (about 2 Tbsp)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "the juice of half of a lemon ... maybe two tablespoons",
+      "t": 268.6
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "lemon-juice",
+      "text": "A little more lemon juice, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit more lemon juice",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 285.77
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "salt",
+      "text": "1 1/2 tsp salt",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "another half teaspoon of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/greek-salad/",
+      "amount_note": "The video shows only 'another half teaspoon' added after tasting; card total: '1 1/2 tsp salt', which we use.",
+      "t": 288.4
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "oregano-fresh",
+      "text": "More fresh oregano leaves, crushed, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a couple more oregano seeds",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 340.35
+    }
+  ],
+  "steps": [
+    {
+      "t": 17,
+      "text": "Halve the cucumber lengthwise and slice it into half-moons; no need to peel an English cucumber."
+    },
+    {
+      "t": 71,
+      "text": "Slice the red onion very thinly and add it to the cucumbers."
+    },
+    {
+      "t": 106,
+      "text": "Halve the pitted Kalamata olives (to catch any stray pits) and add them."
+    },
+    {
+      "t": 146,
+      "text": "Cut the tomatoes into bite-size wedges and add them."
+    },
+    {
+      "t": 171,
+      "text": "Seed the bell pepper, remove the ribs, chop it and add it."
+    },
+    {
+      "t": 180,
+      "text": "Crumble most of the feta over the vegetables, keeping a little for the top, and toss gently."
+    },
+    {
+      "t": 204,
+      "text": "For the dressing, combine the olive oil, lemon zest, crushed and chopped thyme and oregano, red wine vinegar, honey mustard, lemon juice and salt in a jar."
+    },
+    {
+      "t": 275,
+      "text": "Shake to emulsify, taste, and adjust with more lemon juice or salt."
+    },
+    {
+      "t": 318,
+      "text": "Pour the dressing over the salad and toss. It holds well, so it can be made ahead."
+    },
+    {
+      "t": 340,
+      "text": "Garnish with a few more crushed oregano leaves and the reserved feta."
+    }
+  ]
+}

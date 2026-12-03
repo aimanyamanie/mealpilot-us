@@ -1,0 +1,145 @@
+{
+  "slug": "french-toast-preppy-kitchen",
+  "market": "US",
+  "title": "Easy French Toast",
+  "summary": "Thick slices of white bread dipped briefly in a sweet custard of whole milk, eggs, sugar, cinnamon and vanilla, then browned in butter on both sides.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/EARnchvnbVI.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'French Toast' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/french-toast/ (4 servings; prep 10 min, cook 20 min). Servings and times are the card's. Custard: every amount is stated in the video (3/4 cup whole milk, four eggs, 1/4 cup sugar, 1/2 tsp cinnamon, 2 tsp vanilla, 'maybe a little bit extra'). The card differs: 2 Tbsp sugar and 1 Tbsp vanilla; the transcript wins. The card also adds a pinch of salt, which is not in the video; not included. Eggs: large, per the card. All the custard is counted as soaked up by the bread. Bread: he uses thick-sliced white bread with no count; the card says 8 thick slices about 3/4 in thick (brioche preferred). We use the card's 8 slices and estimate 40 g each (a regular 1/2-in commercial white slice is about 25-29 g), 320 g in all. Brioche and croissants are mentioned as alternatives; not counted. Butter: 'a dot of butter' in the pan, more between batches; the card says 1 to 2 Tbsp melted in the pan and more between batches. We count 2 Tbsp (pan fat that stays with the toast). Unsalted butter is assumed (the card says only 'butter'). Maple syrup and fruit are served on the side with no amount: excluded.",
+  "ingredients": [
+    {
+      "group": "Custard",
+      "ingredient": "milk-whole",
+      "text": "3/4 cup whole milk",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3/4 of a cup of whole milk",
+      "t": 19.06
+    },
+    {
+      "group": "Custard",
+      "ingredient": "egg",
+      "text": "4 large eggs",
+      "quantity": 4,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "crack four eggs",
+      "amount_note": "Video: four eggs; card: 4 large eggs.",
+      "t": 31.5
+    },
+    {
+      "group": "Custard",
+      "ingredient": "sugar",
+      "text": "1/4 cup granulated sugar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of sugar",
+      "amount_note": "Video: 1/4 cup; the card says 2 Tbsp. The transcript wins.",
+      "t": 35.051
+    },
+    {
+      "group": "Custard",
+      "ingredient": "cinnamon",
+      "text": "1/2 tsp ground cinnamon",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/2 teaspoon of cinnamon",
+      "t": 39.02
+    },
+    {
+      "group": "Custard",
+      "ingredient": "vanilla-extract",
+      "text": "2 tsp vanilla extract, or a little more",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a generous splash of vanilla ... two teaspoons, maybe a little bit extra",
+      "amount_note": "Video: 'two teaspoons, maybe a little bit extra'; the card says 1 Tbsp. The transcript wins.",
+      "t": 41.24
+    },
+    {
+      "group": "Bread",
+      "ingredient": "white-bread",
+      "text": "8 thick slices white bread (about 3/4 in)",
+      "quantity": 320,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "a thick, sliced white bread",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/french-toast/",
+      "amount_note": "Video: thick-sliced white bread, no count. Card: '8 thick slices of bread, brioche preferred', about 3/4 in thick, no weight. We estimate 40 g per thick slice x 8 = 320 g.",
+      "t": 62.49
+    },
+    {
+      "group": "Pan",
+      "ingredient": "butter-unsalted",
+      "text": "Butter for the pan, about 2 Tbsp over all batches",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "plop some butter on that pan",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/french-toast/",
+      "amount_note": "Video: 'a dot of butter', then a little more between batches. Card: 'butter for greasing the pan', notes: melt 1 to 2 Tbsp in the hot pan and add more between batches. We count 2 Tbsp in all.",
+      "t": 90.74
+    },
+    {
+      "group": "To serve",
+      "ingredient": "maple-syrup",
+      "text": "Maple syrup, for serving",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "serve with maple syrup",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side, amount not stated",
+      "t": 161.63
+    }
+  ],
+  "steps": [
+    {
+      "t": 19,
+      "text": "Whisk the milk, eggs, sugar, cinnamon and vanilla in a large bowl until smooth."
+    },
+    {
+      "t": 54,
+      "text": "Heat a large pan over medium to medium-high heat."
+    },
+    {
+      "t": 76,
+      "text": "Dip a slice of bread in the custard and press it down briefly, flip after a few seconds so both sides are soaked but the bread isn't falling apart."
+    },
+    {
+      "t": 91,
+      "text": "Melt a little butter in the pan and lay in the soaked slices. Cook about a minute per side, until golden brown on both sides."
+    },
+    {
+      "t": 115,
+      "text": "Move to a platter and keep going, soaking more bread and adding a little more butter to the pan for each batch. Serve with maple syrup and fruit."
+    }
+  ]
+}

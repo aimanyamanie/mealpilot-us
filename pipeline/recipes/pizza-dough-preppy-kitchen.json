@@ -1,0 +1,175 @@
+{
+  "slug": "pizza-dough-preppy-kitchen",
+  "market": "US",
+  "title": "Quick Homemade Pizza Dough",
+  "summary": "A small-batch yeasted dough for one 12-inch pizza: active dry yeast bloomed in warm sugared water, mixed with flour and salt in a stand mixer, then risen in an oiled bowl until doubled.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Eim2GpHNQDg.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 1,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": null,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Pizza Dough Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/spring-pizzas/ ('The Best Homemade Pizza Dough'; servings '1 12-inch pizza'; prep 15 minutes, cook 15 minutes, rise 1 hour, total 1 hour 30 minutes; oven 450°F). This file is the dough only (a component, house rule 7; one recipe per video). Servings: 1 = one dough for a 12-inch pizza (the card's yield; rule 14, one use). Times: prep 15 minutes from the card; cook time left null because the card's 15 minutes is the baking of the topped pizza, not the dough. Not in the times: 5-7 minutes for the yeast to froth and the rise of about 45-60 minutes (card) until doubled, in a warm spot (he uses a proofing drawer, or an oven heated to 120°F and switched off). All dough amounts are stated in the video. Differences from the card: the card stirs only 1 tsp of the sugar into the yeast water and mixes 1 tbsp olive oil into the dough; in the video he uses half a tablespoon of sugar for the yeast and half later with the flour, and puts no oil in the dough, only 'a few tablespoons' of olive oil in the rising bowl. Rising-bowl oil: counted as 1 tbsp clinging to the dough (our estimate, matching the card's 1 tbsp; the rest stays in the bowl). Yeast: 'one package' of active dry yeast = 7 g (batch rule; the card says 1 (.25-ounce/7g) packet); he says instant yeast also works. Flour: he names all-purpose 'or double zero' flour; the first-named all-purpose is counted (rule 9). Salt: plain salt (neither video nor card says kosher). Mentioned but not added: 1/2 tsp dried rosemary, oregano, any herb, onion or garlic powder in the flour (optional, rule 11); vegetable oil instead of olive oil; cornmeal on the pan (he does not use it). Not counted: the small splash of water added during mixing (no amount, no nutrition), extra flour if the dough is too wet (not needed), flour for the work surface (dusting flour, rule 15), and the oil brushed over the shaped dough (belongs to the pizza, amount not stated). The cheese pizza he bakes as a demo is not written up: pizza sauce as 'a thin coating', shredded low-moisture mozzarella sprinkled 'liberally', no amounts, baked at 425°F for about 12 minutes on a cookie sheet (card: 450°F, 12-15 minutes).",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "3/4 cup warm water (100-110°F)",
+      "quantity": "3/4",
+      "unit": "cup",
+      "preparation": "warm, 100-110°F",
+      "basis": "stated",
+      "evidence": "3/4 of a cup of warm water",
+      "t": 60.7
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "1/2 tbsp granulated sugar, for the yeast",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "half of a tablespoon of sugar",
+      "t": 66.72
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-active-dry",
+      "text": "1 package (7 g) active dry yeast",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one package of active dry yeast",
+      "amount_note": "Video: 'one package'; counted as 7 g (batch rule: 1 package = 7 g); the card says '1 (.25-ounce/7g) packet active dry yeast'.",
+      "t": 72.02
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "2 cups (240 g) all-purpose flour",
+      "quantity": 240,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two cups 240 grams of all-purpose",
+      "t": 112.52
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "3/4 tsp salt",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "3/4 of a teaspoon of salt",
+      "t": 118.2
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "1/2 tbsp granulated sugar, with the flour",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "the rest of the sugar, the remaining half",
+      "t": 135.68
+    },
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "A splash more water if the dough seems dry",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "giving my dough a little blessing of water",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 214.84
+    },
+    {
+      "group": "Rising",
+      "ingredient": "olive-oil",
+      "text": "A few tablespoons olive oil for the rising bowl",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "add in a few tablespoons ... of olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/spring-pizzas/",
+      "amount_note": "Video: 'a few tablespoons' in the bowl, dough turned in it and the top greased; most stays in the bowl. We count 1 tbsp on the dough, the card's amount ('1 tablespoon olive oil plus more for brushing'), which the card mixes into the dough instead (different version).",
+      "t": 304.9
+    },
+    {
+      "group": "Shaping",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour for the work surface",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "liberally sprinkle your surface with flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 392.17
+    },
+    {
+      "group": "Shaping",
+      "ingredient": "olive-oil",
+      "text": "A little oil brushed over the shaped dough, especially the crust",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "with just a little bit of oil",
+      "in_nutrition": false,
+      "excluded_reason": "brushing oil for the pizza; amount not stated",
+      "t": 458.66
+    }
+  ],
+  "steps": [
+    {
+      "t": 28,
+      "text": "Warm the mixing bowl with hot water and pour it out. Add the warm water (about 100-110°F, warm to the touch, not hot), half the sugar and the yeast, and stir."
+    },
+    {
+      "t": 88,
+      "text": "Cover and leave 5-7 minutes, until frothy and bubbly."
+    },
+    {
+      "t": 112,
+      "text": "In another bowl, whisk the flour, salt and the remaining sugar."
+    },
+    {
+      "t": 145,
+      "text": "Add the flour mixture to the yeast and knead with a dough hook on low for a couple of minutes, until a slightly sticky, cohesive ball forms. Add a little water if it seems dry or a little flour if it is wet."
+    },
+    {
+      "t": 242,
+      "text": "Turn the dough onto a lightly floured surface and knead briefly until it is a smooth ball that springs back when pressed (4-5 minutes if mixing by hand)."
+    },
+    {
+      "t": 304,
+      "text": "Oil a large bowl, add the dough, grease the top, cover and leave in a warm, draft-free place until doubled."
+    },
+    {
+      "t": 379,
+      "text": "Punch the dough down, then roll it out on a floured surface and stretch it gently into a round that is thin in the middle with a thicker rim."
+    },
+    {
+      "t": 424,
+      "text": "Move it to a pizza stone or baking sheet and pinch or fold the edge to form the crust. It is now ready to brush with oil, dock, sauce and top."
+    }
+  ]
+}

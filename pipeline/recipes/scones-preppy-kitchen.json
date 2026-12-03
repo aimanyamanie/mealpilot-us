@@ -1,0 +1,228 @@
+{
+  "slug": "scones-preppy-kitchen",
+  "market": "US",
+  "title": "Apricot Pecan Cream Scones",
+  "summary": "Soft, buttery American-style scone wedges made with cold cubed butter and heavy cream, studded here with dried apricots and toasted pecans, then brushed with cream and finished with coarse sugar.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/ulNBP6AQrb8.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The BEST Scones Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/scones/ (8 scones; prep 25 min, cook 10 min, total 35 min). Servings: 8 wedges, stated in the video and on the card. Times are the card's; the video bakes 10-12 minutes at 400F. Not in the times: at least 15 minutes in the freezer before baking. The video states every dough amount. Differences from the card: he uses 1 Tbsp vanilla (card: 1 tsp) and sea salt (card: salt); the transcript wins, and sea salt is entered as plain salt. The cream is 3/4 cup in the dough plus about 1 Tbsp brushed on top (card: 3/4 cup plus 1 Tbsp, divided), both counted. Coarse sugar: the video gives no amount, so the card's 1 Tbsp is used; it is entered as granulated sugar (same food; he says granulated works too). Mix-ins are optional; he adds 'about 1/2 cup, a little bit more' of chopped dried apricots and toasted pecans, so they are counted (house rule 11). The split is our estimate: 1/4 cup of each, converted to grams (apricots 33 g at USDA's 130 g per cup of halves; pecans 27 g at USDA's 109 g per cup chopped). He names other mix-ins (blueberries, dried cherries, macadamias, rum-soaked raisins) only as ideas; they are not listed. The optional icing he mentions at the end is not made and is excluded (no amount on the card either). He does not flour the counter ('I don't bother'), so no dusting flour line.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "2 1/2 cups (300 g) all-purpose flour",
+      "quantity": 300,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "I'm adding 2 1/2 cups, or 300",
+      "t": 11.58
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "1/4 cup (50 g) granulated sugar",
+      "quantity": 50,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "I also want 1/4 cup, or 50 ... grams, of granulated sugar",
+      "t": 17.52
+    },
+    {
+      "group": "Dough",
+      "ingredient": "baking-powder",
+      "text": "2 1/2 tsp baking powder",
+      "quantity": "2 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "I'm using 2 1/2 teaspoons ... of baking powder",
+      "t": 23.243
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "1/2 tsp sea salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/2 ... teaspoon of sea salt",
+      "t": 25.77
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "1/3 cup (76 g) very cold butter, cubed",
+      "quantity": 76,
+      "unit": "g",
+      "preparation": "very cold, cut into cubes just under 1 inch",
+      "basis": "stated",
+      "evidence": "1/3 of a cup, that's 76 grams",
+      "t": 90.57
+    },
+    {
+      "group": "Dough",
+      "ingredient": "heavy-cream",
+      "text": "3/4 cup (180 ml) heavy cream, cold",
+      "quantity": "3/4",
+      "unit": "cup",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "I'm mixing 3/4 of a cup ... of heavy cream",
+      "t": 181.26
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg",
+      "text": "1 large egg",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "One large egg",
+      "t": 194.28
+    },
+    {
+      "group": "Dough",
+      "ingredient": "vanilla-extract",
+      "text": "1 Tbsp vanilla extract",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "And a tablespoon of a nice vanilla",
+      "amount_note": "The video says a tablespoon; the card says 1 teaspoon. The transcript wins.",
+      "t": 197.94
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "apricot-dried",
+      "text": "About 1/4 cup dried apricots, chopped",
+      "quantity": 33,
+      "unit": "g",
+      "preparation": "chopped",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "evidence": "Today I'm gonna use some dried apricots",
+      "amount_note": "He adds 'about 1/2 cup, a little bit more' of mix-ins, split between apricots and pecans; we assume half each. 1/4 cup at USDA's 130 g per cup of dried apricot halves = 32.5 g, rounded to 33 g.",
+      "t": 258.9
+    },
+    {
+      "group": "Mix-ins",
+      "ingredient": "pecans",
+      "text": "About 1/4 cup toasted pecans, chopped",
+      "quantity": 27,
+      "unit": "g",
+      "preparation": "toasted, chopped",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "evidence": "and pecans that are toasted",
+      "amount_note": "He adds 'about 1/2 cup, a little bit more' of mix-ins, split between apricots and pecans; we assume half each. 1/4 cup at USDA's 109 g per cup of chopped pecans = 27.25 g, rounded to 27 g.",
+      "t": 260.82
+    },
+    {
+      "group": "Topping",
+      "ingredient": "heavy-cream",
+      "text": "About 1 Tbsp heavy cream, for brushing",
+      "quantity": 1,
+      "unit": "tbsp",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "with about a tablespoon of cream",
+      "t": 564.21
+    },
+    {
+      "group": "Topping",
+      "ingredient": "sugar",
+      "text": "1 Tbsp coarse sugar, for sprinkling",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/scones/",
+      "amount_note": "Card: '1 tablespoon coarse sugar'. The video gives no amount. Entered as granulated sugar (same food; he says granulated works if you lack the big crystals).",
+      "evidence": "with a sprinkling of coarse sugar",
+      "t": 595.41
+    },
+    {
+      "group": "Topping",
+      "ingredient": "sugar",
+      "text": "Optional icing, drizzled",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "maybe drizzle with an optional icing",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 620.19
+    }
+  ],
+  "steps": [
+    {
+      "t": 6,
+      "text": "Heat the oven to 400F and line a baking sheet with parchment."
+    },
+    {
+      "t": 11,
+      "text": "Whisk the flour, sugar, baking powder and salt in a large bowl until evenly mixed."
+    },
+    {
+      "t": 66,
+      "text": "Cut the very cold butter into cubes a little under an inch and keep them in the fridge while you prepare the rest."
+    },
+    {
+      "t": 180,
+      "text": "In a smaller bowl, whisk the cream, egg and vanilla until smooth, then chill it."
+    },
+    {
+      "t": 254,
+      "text": "Chop the dried apricots and toasted pecans (or other mix-ins, about 1/2 cup in all)."
+    },
+    {
+      "t": 327,
+      "text": "Add the butter to the flour and cut it in with a pastry cutter, fork or your hands until the pieces are about pea-sized; do not overwork it."
+    },
+    {
+      "t": 361,
+      "text": "Toss in the mix-ins, then pour in the cream mixture and stir with a fork until most of the dry streaks are gone; it will be shaggy."
+    },
+    {
+      "t": 450,
+      "text": "Turn the mixture out, gather it and press it into a thick 7-inch disc so the dry bits join the dough."
+    },
+    {
+      "t": 506,
+      "text": "Cut the disc into 8 wedges with a bench scraper or floured knife, wiping the blade between cuts, and set them on the lined sheet."
+    },
+    {
+      "t": 541,
+      "text": "Freeze the wedges for at least 15 minutes (or longer, to bake later from frozen)."
+    },
+    {
+      "t": 562,
+      "text": "Brush only the tops with about a tablespoon of cream and sprinkle with coarse sugar."
+    },
+    {
+      "t": 605,
+      "text": "Bake for 10-12 minutes until the tops are golden brown, then let them cool on the pan."
+    }
+  ]
+}

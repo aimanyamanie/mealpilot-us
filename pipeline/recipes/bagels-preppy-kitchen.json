@@ -1,0 +1,240 @@
+{
+  "slug": "bagels-preppy-kitchen",
+  "market": "US",
+  "title": "Easy Homemade Bagels",
+  "summary": "Chewy bread-flour bagels sweetened with a little brown sugar, simmered briefly in a sweetened baking-soda bath and baked until golden, with optional everything, onion or poppy seed toppings.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/KRXVJt5J5tA.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 45,
+  "cook_minutes": 25,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Homemade Bagels' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/bagel-recipe/ (servings '8 bagels (or 12 smaller ones)'; prep 45 min, rise 1 hr 20 min, cook 16 min, total 2 hr 21 min). Servings: 8 bagels, stated in the video and on the card; one bagel = one serving. The 12-smaller-bagel option is not a separate file. Times: prep 45 min is the card's. Cook 25 min is from the video and the card's own method (15 min, flip, then 5-10 min more, upper end); the card's 'cook 16 min' does not match its own instructions. Boiling 8 bagels in batches adds a few minutes. Not in the times: 10 min for the yeast to foam, the 1-hour rise and the 20-minute rest. Every dough amount is stated in the video and matches the card (360 ml water, one 7 g packet of active dry yeast, 1 Tbsp sweetener, 540 g bread flour, 2 tsp salt). Sweetener: he says a traditional bagel uses barley malt syrup but uses brown sugar as the substitute (granulated sugar, agave or maple syrup also work). Brown sugar is what he adds, so it is counted; barley malt syrup is listed as an excluded alternative. 'Packed' is our reading of the brown-sugar tablespoon. Boiling bath: 3 quarts of water with 3 Tbsp brown sugar (or barley malt) and baking soda (no amount in the video; card: 1 tsp). The bagels simmer about a minute per side and the liquid is discarded, so the sugar and baking soda are not counted (same as the molasses bath in our other bagel recipes). Oil: a little oil for the bowl and to grease the parchment; no amount, not counted. He keeps the counter unfloured, so there is no dusting flour. Toppings: he sprinkles everything seasoning, dried onion and poppy seeds on different bagels right after boiling; neither the video nor the card gives amounts, so they are excluded (plain bagel is the counted recipe). He also suggests a jalapeño-cheese bagel (not made). Cream cheese and 'the works' (tomato, lettuce, onion, lox) are serving ideas with no amounts and are not counted.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "1 1/2 cups (360 ml) warm water, 100-110°F",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "add 1 1/2 cups or 360 mils of warm water",
+      "t": 7.95
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-active-dry",
+      "text": "1 packet active dry yeast (2 1/4 tsp, 1/4 oz)",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one packet of active dry yeast ... that's 2 1/4 teaspoons or 1/4 ounce",
+      "amount_note": "One 1/4 oz packet = 7 g (guide rule 26; card: one 0.25 oz / 7 g packet).",
+      "t": 14.22
+    },
+    {
+      "group": "Dough",
+      "ingredient": "brown-sugar",
+      "text": "1 Tbsp brown sugar (stand-in for barley malt syrup)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "qualifier": "packed",
+      "basis": "stated",
+      "evidence": "one tablespoon to help wake it up ... which is brown sugar",
+      "amount_note": "1 Tbsp stated (card: '1 tablespoon sugar or barley malt syrup'). He uses brown sugar today; 'packed' is our reading of a US brown-sugar measure.",
+      "t": 35.7
+    },
+    {
+      "group": "Dough",
+      "ingredient": "barley-malt-syrup",
+      "text": "Or 1 Tbsp barley malt syrup (traditional)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a traditional bagel should have some barley malt syrup",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 30.27
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "4 1/2 cups (540 g) bread flour",
+      "quantity": 540,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add 4 1/2 cups ... or 540 grams of bread flour",
+      "t": 74.34
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "2 tsp salt",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of salt",
+      "t": 149.61
+    },
+    {
+      "group": "Dough",
+      "ingredient": "canola-oil",
+      "text": "A little oil, for the bowl and the parchment",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "pop this into an oiled bowl ... just a little bit of oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 235.29
+    },
+    {
+      "group": "Boiling bath",
+      "ingredient": "water",
+      "text": "3 quarts water, for boiling",
+      "quantity": 3,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "add three quarts of water to a large pot",
+      "in_nutrition": false,
+      "excluded_reason": "boiling bath, not eaten",
+      "t": 445.56
+    },
+    {
+      "group": "Boiling bath",
+      "ingredient": "brown-sugar",
+      "text": "3 Tbsp brown sugar (or barley malt syrup), in the boiling water",
+      "quantity": 3,
+      "unit": "tbsp",
+      "qualifier": "packed",
+      "basis": "stated",
+      "evidence": "three tablespoons of sugar ... I'm using brown sugar",
+      "in_nutrition": false,
+      "excluded_reason": "in the boiling water, which is discarded",
+      "t": 460.44
+    },
+    {
+      "group": "Boiling bath",
+      "ingredient": "baking-soda",
+      "text": "1 tsp baking soda, in the boiling water",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "we're gonna add some baking soda",
+      "in_nutrition": false,
+      "excluded_reason": "in the boiling water, which is discarded",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/bagel-recipe/",
+      "amount_note": "No amount in the video; card: '1 teaspoon baking soda' (boiling and assembly).",
+      "t": 466.964
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "everything-bagel-seasoning",
+      "text": "Everything bagel seasoning, sprinkled on some bagels",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "I love everything bagels",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 532.23
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "onion-flakes",
+      "text": "Dried minced onion, sprinkled on some bagels",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "use some delicious onions",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 541.47
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "poppy-seeds",
+      "text": "Poppy seeds, sprinkled on some bagels",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "they're gonna be poppy seed",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 558.57
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "cream-cheese",
+      "text": "Cream cheese, to serve",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a lashing of cream cheese",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 579.93
+    }
+  ],
+  "steps": [
+    {
+      "t": 6,
+      "text": "In the stand-mixer bowl, stir the warm water (100-110°F), yeast and 1 Tbsp brown sugar together. Leave it for about 10 minutes; it must turn foamy, or the yeast is dead and you should start again."
+    },
+    {
+      "t": 74,
+      "text": "Add the bread flour and stir by hand into a shaggy dough before switching to the dough hook (or knead on the counter by hand)."
+    },
+    {
+      "t": 144,
+      "text": "Add the salt (ideally together with the flour) and knead on low speed for 10-15 minutes, pushing the dough down if it climbs the hook, until it is smooth, elastic and passes the windowpane test."
+    },
+    {
+      "t": 235,
+      "text": "Put the dough in a lightly oiled bowl, cover and leave it somewhere warm for about an hour, until doubled."
+    },
+    {
+      "t": 282,
+      "text": "Line two rimmed baking sheets with parchment and grease the paper lightly. Punch the dough down and cut it into 8 equal pieces (12 for smaller bagels)."
+    },
+    {
+      "t": 331,
+      "text": "On an unfloured counter, fold each piece into a smooth ball, flatten it a little, push a hole through the middle and stretch the ring evenly until the hole is about 2 inches wide. Set the rings about 2 inches apart on the sheets; let any that spring back rest a few minutes first."
+    },
+    {
+      "t": 435,
+      "text": "Cover loosely and let the bagels rest for about 20 minutes. Meanwhile heat the oven to 425°F and bring 3 quarts of water to a boil in a large pot."
+    },
+    {
+      "t": 452,
+      "text": "Turn the water down to a simmer and stir in 3 Tbsp brown sugar (or barley malt syrup) and the baking soda."
+    },
+    {
+      "t": 489,
+      "text": "Lower the bagels gently into the simmering water and cook about 1 minute per side, turning them with a spider. Lift them out onto the sheets with the smooth side up and sprinkle on toppings straight away (everything seasoning, dried onion, poppy seeds)."
+    },
+    {
+      "t": 566,
+      "text": "Bake at 425°F for 15 minutes, flip the bagels, and bake 5-10 minutes more until deep golden. Serve with cream cheese and your favorite toppings."
+    }
+  ]
+}

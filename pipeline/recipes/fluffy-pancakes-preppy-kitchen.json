@@ -1,0 +1,179 @@
+{
+  "slug": "fluffy-pancakes-preppy-kitchen",
+  "market": "US",
+  "title": "Fluffy Buttermilk Pancakes",
+  "summary": "Thick, fluffy pancakes from a quick buttermilk batter with melted butter and vanilla, mixed only until combined and cooked in a lightly buttered pan.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/9zCVCL4V8JQ.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'FLUFFY Pancakes Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/pancake-recipe/ ('Homemade Fluffy Pancakes'; 4 servings; prep 10 minutes, cook 15 minutes, total 25 minutes). This card matches the video's batter (1 1/3 cups / 160 g flour, 1 tbsp baking powder, 2 tbsp sugar, 1 egg, 4 tbsp melted butter, 2 tsp vanilla) except that it now uses 1 cup milk instead of buttermilk (its FAQ says buttermilk can be swapped in) and 1/2 tsp salt instead of 1 tsp. Preppy Kitchen's separate buttermilk pancake card (https://preppykitchen.com/buttermilk-pancakes/, 2 cups flour, 2 cups buttermilk) is a different, larger recipe and was not used. Servings and times are taken from the pancake-recipe card, since its batch is the same size as the video's (judgment call). All batter amounts are stated in the video, which wins over the card (buttermilk, 1 tsp salt). Egg: 'one egg', size from the card ('1 egg large'). Salt: plain salt (not specified). He warms the buttermilk and vanilla in the microwave about 45 seconds before adding the egg. Pancake size: about 1/3 cup batter for smaller pancakes and up to 1/2 cup for big ones, so the batch makes roughly 6-8 pancakes. Not counted: butter for the pan between batches ('a little butter'; no amount; cooking spray is an alternative), and the maple syrup and pat of butter served on top (no amounts).",
+  "ingredients": [
+    {
+      "group": "Dry ingredients",
+      "ingredient": "flour-all-purpose",
+      "text": "1 1/3 cups (160 g) all-purpose flour",
+      "quantity": 160,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 and a third cups, or 160g ... of all-purpose flour",
+      "t": 27.0
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 teaspoon of salt",
+      "amount_note": "Video: 1 tsp; the card now says '½ teaspoon salt'. The transcript wins.",
+      "t": 35.0
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "sugar",
+      "text": "2 tbsp granulated sugar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "2 tablespoons of sugar",
+      "t": 35.0
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "baking-powder",
+      "text": "1 tbsp baking powder",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of baking powder",
+      "t": 40.0
+    },
+    {
+      "group": "Wet ingredients",
+      "ingredient": "buttermilk",
+      "text": "1 cup buttermilk, warmed",
+      "quantity": 1,
+      "unit": "cup",
+      "preparation": "warmed about 45 seconds in the microwave",
+      "basis": "stated",
+      "evidence": "1 cup of buttermilk",
+      "t": 53.0
+    },
+    {
+      "group": "Wet ingredients",
+      "ingredient": "vanilla-extract",
+      "text": "2 tsp vanilla extract",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "2 teaspoons of vanilla extract",
+      "t": 62.0
+    },
+    {
+      "group": "Wet ingredients",
+      "ingredient": "egg",
+      "text": "1 large egg",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one egg into my buttermilk",
+      "amount_note": "Video: 'one egg'; size from the card ('1 egg large').",
+      "t": 85.0
+    },
+    {
+      "group": "Wet ingredients",
+      "ingredient": "butter-unsalted",
+      "text": "4 tbsp butter, melted",
+      "quantity": 4,
+      "unit": "tbsp",
+      "preparation": "melted at 50% power in short bursts",
+      "basis": "stated",
+      "evidence": "4 tablespoons ... of melted butter",
+      "amount_note": "Video: '4 tablespoons of melted butter', type not said; unsalted butter assumed (the card says 'butter melted (56g)').",
+      "t": 97.0
+    },
+    {
+      "group": "Cooking",
+      "ingredient": "butter-unsalted",
+      "text": "Butter for the pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "so you're gonna butter your pan",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 153.0
+    },
+    {
+      "group": "To serve",
+      "ingredient": "maple-syrup",
+      "text": "Maple syrup and a pat of butter, to serve",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "with real maple syrup and a little pat of butter on top",
+      "in_nutrition": false,
+      "excluded_reason": "topping, amount not stated",
+      "t": 322.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 27,
+      "text": "Sift the flour, salt, sugar and baking powder into a large bowl, whisk and set aside."
+    },
+    {
+      "t": 53,
+      "text": "Stir the vanilla into the buttermilk and warm it in the microwave about 45 seconds so it is not fridge-cold."
+    },
+    {
+      "t": 85,
+      "text": "Whisk in the egg, then the melted butter (melt it at 50% power in short bursts)."
+    },
+    {
+      "t": 119,
+      "text": "Start heating a nonstick pan or griddle on low."
+    },
+    {
+      "t": 125,
+      "text": "Pour the wet ingredients into the dry and mix only until no dry flour remains; overmixing makes them dense."
+    },
+    {
+      "t": 148,
+      "text": "Butter the pan and, once the butter melts, add about 1/3 cup batter per pancake (up to 1/2 cup for large ones, with the heat a little lower)."
+    },
+    {
+      "t": 185,
+      "text": "Cook until golden underneath, checking by lifting a corner (the batter is too bubbly to judge by bubbles), then flip gently without tossing."
+    },
+    {
+      "t": 229,
+      "text": "Cook the second side until done, adding a little butter between batches, without letting them overbrown."
+    },
+    {
+      "t": 353,
+      "text": "Serve with maple syrup and a pat of butter."
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "artisan-bread-preppy-kitchen",
+  "market": "US",
+  "title": "No-Knead Artisan Bread",
+  "summary": "A four-ingredient bread-flour dough stirred in a bowl, risen overnight in the fridge (or a couple of hours on the counter), shaped with bowl folds and baked in a preheated Dutch oven for a crackly crust.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Xw_NgS8iqhU.json"
+  },
+  "cuisine": "European",
+  "course": "side",
+  "meal_slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 45,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Artisan Bread Recipe | No Kneading!' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/artisan-bread/ (8 servings; prep 3 hours, which includes the rise; cook 45 minutes; ingredients 3 3/4 cups bread flour (450 g), 2 1/4 tsp instant yeast, 1 3/4 tsp kosher salt (10 g), 1 1/2 cups warm water at 120-130°F (360 g)). The card matches the video on every amount. Servings: 8, from the card (one loaf). Times: cook 45 minutes is the card and the video (30 minutes covered at 450°F, then about 15 minutes uncovered). Prep 20 minutes is our estimate of hands-on work (mixing a few minutes, the bowl folds and shaping, scoring); the card's 3 hours includes the rise. Not in the times: the rise (1 1/2-2 hours on the counter, or 8-24 hours in the fridge as he does it), 10-15 minutes on the counter after the fridge, the 10-30 minute rest after shaping, the 30-minute pot preheat, and cooling. Salt: the video says 1 3/4 tsp kosher salt and the card gives the same line as 10 g; we enter the card's 10 g (basis stated, creator_recipe) because our kosher-salt teaspoon is 3 g (Diamond Crystal), which would give only 5.25 g. Yeast: 'one packet or 2 1/4 teaspoons' of instant yeast, entered as 1 package (7.2 g per USDA). Not counted: flour for the counter and hands (house rule 15). He mentions all-purpose flour as a softer swap and optional add-ins (rosemary or other herbs, Kalamata olives, caramelized onion) but adds none, so they are not lines here.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "3 3/4 cups (450 g) bread flour",
+      "quantity": 450,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "i want 3 3/4 cups, or 450 grams, of bread flour",
+      "t": 12.04
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "1 packet (2 1/4 tsp) instant yeast",
+      "quantity": 1,
+      "unit": "package",
+      "basis": "stated",
+      "evidence": "instant yeast here, one packet or 2 1/4 teaspoons",
+      "t": 25.93
+    },
+    {
+      "group": "Dough",
+      "ingredient": "kosher-salt",
+      "text": "1 3/4 tsp (10 g) kosher salt",
+      "quantity": 10,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 3/4 teaspoons of kosher salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/artisan-bread/",
+      "amount_note": "Video: 1 3/4 tsp kosher salt. Card: '1 ¾ teaspoons kosher salt (10 grams)', the same amount; we use the card's grams because our kosher-salt teaspoon (3 g, Diamond Crystal) would understate it.",
+      "t": 33.14
+    },
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "1 1/2 cups warm water (about 120°F)",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "preparation": "warmed to about 120°F",
+      "basis": "stated",
+      "evidence": "adding 1 1/2 cups of warm water",
+      "t": 65.5
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "Flour, for the counter and hands",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a lightly floured surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 321.45
+    }
+  ],
+  "steps": [
+    {
+      "t": 5,
+      "text": "In a large bowl, stir together the bread flour, instant yeast and kosher salt with a wooden spoon."
+    },
+    {
+      "t": 65,
+      "text": "Pour in the warm water (about 120°F) while stirring, then keep stirring and pressing for a few minutes until a shaggy, sticky dough forms with no dry flour left. It looks dry at first; be patient."
+    },
+    {
+      "t": 149,
+      "text": "Cover the bowl tightly. Either let it rise somewhere warm until doubled, 1 1/2-2 hours, or refrigerate it 8 hours to overnight (up to 24 hours)."
+    },
+    {
+      "t": 175,
+      "text": "Heat the oven to 450°F with a dark-interior Dutch oven inside for about 30 minutes (a light enamel interior can scorch)."
+    },
+    {
+      "t": 237,
+      "text": "If the dough was refrigerated, leave it on the counter 10-15 minutes first."
+    },
+    {
+      "t": 266,
+      "text": "Loosen the dough from the bowl with a spatula. Fold one edge over to the other, turn the bowl a quarter turn and repeat, about 9 times, until the dough looks smoother."
+    },
+    {
+      "t": 321,
+      "text": "Turn it out onto a lightly floured surface, round it into a ball with floured hands, set it on parchment and rest it covered about 10 minutes (up to 30)."
+    },
+    {
+      "t": 389,
+      "text": "Cut a slash about 1/4 inch deep across the top with a very sharp knife or lame."
+    },
+    {
+      "t": 409,
+      "text": "Carefully lower the dough on its parchment into the hot pot, cover and bake 30 minutes at 450°F."
+    },
+    {
+      "t": 422,
+      "text": "Uncover and bake about 15 minutes more (13-17), until deep golden brown."
+    },
+    {
+      "t": 430,
+      "text": "Lift the loaf out and let it cool before slicing."
+    }
+  ]
+}

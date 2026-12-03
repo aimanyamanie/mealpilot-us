@@ -1,0 +1,222 @@
+{
+  "slug": "english-muffins-preppy-kitchen",
+  "market": "US",
+  "title": "Stovetop English Muffins",
+  "summary": "A soft, slack milk-and-butter dough beaten in a stand mixer, risen (overnight if you like), cut into thick rounds on cornmeal and cooked slowly in a covered skillet for nooks and crannies.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/CEvr9Jgxe1g.json"
+  },
+  "cuisine": "British",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 9,
+  "servings_basis": "estimated",
+  "prep_minutes": 20,
+  "cook_minutes": 25,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Best Ever English Muffins' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/english-muffins/ (servings 14 English muffins; prep 20 min, cook 25 min, rise 1 hr 30 min, total 2 hr 15 min). The card's version differs from the video: 3 cups (360 g) flour instead of 2 3/4 cups (330 g), and a 2 1/2-inch cutter instead of the video's 3-inch cutter, at about the same thickness (just under 1 inch vs about 1 inch). The video's amounts are used throughout. Servings (estimated): the video does not count the muffins. The card makes 14 from about 795 g of dough (about 57 g each with a 2 1/2-inch cutter). The video's dough is about 765 g (330 flour + 120 water + 183 milk + 25 sugar + 7 yeast + 6 salt + 42 butter + 50 egg); a 3-inch round of the same thickness has 1.44 times the area, about 82 g, so 765 / 82 = about 9. We use 9 muffins = 9 servings (estimated). Times: the card's prep 20 min and cook 25 min (3-4 muffins per batch at 9-11 minutes in the video, so three batches may take closer to 30 min). Not in the times: yeast foaming, the 1-hour (or overnight, in the fridge) first rise and the 30-minute second rise. Yeast: 'one packet'; type and 7 g weight from the card (active dry). Milk: type not given; whole milk is our reading. Butter: the card says 'butter'; unsalted is our reading. Not counted: oil for the bowl (no amount), dusting flour, and the corn flour/cornmeal/semolina on the pan (no amount; some sticks to the muffins). Butter and jam for serving have no amounts; jam is entered as apricot jam only to name it (no flavor given). He also shows cooking them in muffin rings (a round cookie cutter) for a taller, straight-sided muffin; same recipe.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "1/2 cup water",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/2 a cup of water",
+      "t": 21.61
+    },
+    {
+      "group": "Dough",
+      "ingredient": "milk-whole",
+      "text": "3/4 cup milk",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3/4 of a cup of milk",
+      "amount_note": "Milk type not stated in the video or on the card ('3/4 cup milk (180 ml)'); whole milk is our reading.",
+      "t": 21.61
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "2 Tbsp sugar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two tablespoons of sugar",
+      "t": 24.85
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-active-dry",
+      "text": "1 packet active dry yeast",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one packet of yeast",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/english-muffins/",
+      "amount_note": "Video: 'one packet of yeast'; card: '1 packet (0.25 oz / 7 g) active dry yeast', which gives the type and weight.",
+      "t": 42.34
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "2 3/4 cups (330 g) all-purpose flour",
+      "quantity": 330,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "2 3/4 cups of all-purpose flour; that's 330 grams",
+      "amount_note": "Video: 2 3/4 cups, 330 g. The card says 3 cups (360 g); the transcript's amount is used.",
+      "t": 54.15
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one teaspoon of salt",
+      "t": 61.86
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "3 Tbsp butter, melted",
+      "quantity": 3,
+      "unit": "tbsp",
+      "preparation": "melted and slightly cooled",
+      "basis": "stated",
+      "evidence": "three tablespoons of melted butter",
+      "t": 90.48
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg",
+      "text": "1 egg",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one egg without the shell",
+      "amount_note": "Card: '1 large egg, at room temperature'.",
+      "t": 92.26
+    },
+    {
+      "group": "Dough",
+      "ingredient": "canola-oil",
+      "text": "Oil, generously, for the bowl",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "transferring the dough into an oiled ball ... be generous with your oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 162.34
+    },
+    {
+      "group": "Shaping and cooking",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour, for the work surface, hands and cutter",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "flour the surface we're going to work on",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 196.2
+    },
+    {
+      "group": "Shaping and cooking",
+      "ingredient": "cornmeal",
+      "text": "Corn flour, cornmeal or semolina, for the pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sprinkling some corn flour, cornmeal",
+      "in_nutrition": false,
+      "excluded_reason": "dusting, amount not stated",
+      "t": 222.08
+    },
+    {
+      "group": "To serve",
+      "ingredient": "butter-unsalted",
+      "text": "Butter, to serve",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a lashing of butter",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 392.88
+    },
+    {
+      "group": "To serve",
+      "ingredient": "apricot-jam",
+      "text": "Jam, to serve",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of jam",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 392.88
+    }
+  ],
+  "steps": [
+    {
+      "t": 21,
+      "text": "Mix the water, milk and sugar and warm them in the microwave to 110-115°F, stirring before you check the temperature. Stir in the yeast and set aside until bubbly."
+    },
+    {
+      "t": 53,
+      "text": "In the stand-mixer bowl, mix the flour and salt."
+    },
+    {
+      "t": 88,
+      "text": "When the yeast mixture is frothy, stir in the melted butter and the egg."
+    },
+    {
+      "t": 96,
+      "text": "Fit the mixer with the paddle (not the hook). With it on the lowest speed, pour the liquid into the flour, then raise to medium and beat for about 7 minutes. The dough stays loose and slack but turns smooth and silky."
+    },
+    {
+      "t": 145,
+      "text": "Scrape it into a generously oiled bowl, cover and let it rise for about an hour, or in the fridge overnight so you can cook them fresh in the morning."
+    },
+    {
+      "t": 196,
+      "text": "Turn the dough out onto a floured surface, flour your hands and gently pat it to about 1 inch thick. Don't make it thinner."
+    },
+    {
+      "t": 220,
+      "text": "Line a pan with parchment and sprinkle it with cornmeal or semolina. Cut rounds with a floured 3-inch cutter, flouring it between cuts, and move them to the pan with an offset spatula, nudging them back into shape. Press the scraps together and cut again."
+    },
+    {
+      "t": 295,
+      "text": "Cover with a sheet of parchment and let them rise for about 30 minutes, until puffy."
+    },
+    {
+      "t": 310,
+      "text": "Warm a large skillet over very low heat until you can feel the heat with your hand above it. Cook 3-4 muffins at a time, covered, for 5-6 minutes, flip, cover and cook 4-5 minutes more until both sides are golden. (You can also cook them inside muffin rings for taller, straighter sides.)"
+    },
+    {
+      "t": 397,
+      "text": "Split them open with a fork and serve warm with butter and jam; fresh ones need no toasting."
+    }
+  ]
+}

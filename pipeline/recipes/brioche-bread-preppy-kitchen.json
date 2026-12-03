@@ -1,0 +1,242 @@
+{
+  "slug": "brioche-bread-preppy-kitchen",
+  "market": "US",
+  "title": "Braided Brioche Loaves",
+  "summary": "Rich, feathery brioche started with a milk-and-yeast sponge, kneaded in the stand mixer with six eggs and plenty of soft butter added a tablespoon at a time, then braided into two loaf pans and baked with an egg wash.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/3dbZJqamB3Y.json"
+  },
+  "cuisine": "French",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 16,
+  "servings_basis": "stated",
+  "prep_minutes": 55,
+  "cook_minutes": 35,
+  "times_basis": "stated",
+  "difficulty": "hard",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Brioche Bread Recipe and BIG NEWS!!!' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/brioche-bread/ (1 loaf / 8 slices; prep 55 min, cook 35 min, rise 1 h 25 min, total 2 h 55 min). The card is a one-loaf version of this recipe (3 cups / 360 g flour, 1/2 cup milk, 4 eggs including the wash, 10 Tbsp butter); the video makes two loaves from double the flour, sugar, salt and butter, with 3/4 cup milk, one packet of yeast and 6 eggs in the dough plus 1 for the wash. The video states every amount, so the card is used only for servings and times. Servings: two 8 x 4-inch loaves at the card's 8 slices per loaf = 16 (stated). Times are the card's (they are for one loaf, but the hands-on work is the same); the video bakes 35 minutes at 375F. Not in the times: about 45 minutes for the sponge, about 1 hour first rise and about 1 hour second rise; the slow butter addition (several minutes per tablespoon) is part of the long mixing. Flour: he weighs it; the 5 cups added to the dough are entered as 600 g at his own 120 g per cup. Milk: he says only 'milk', entered as whole milk. Salt is kosher salt; he says to use half as much fine table salt. Egg wash: 1 egg with about 1 Tbsp water, counted at 50% (house rule 3). Butter for the pans and the dusting flour are excluded. He braids each loaf from three 9-inch ropes. The cookbook announcement segment is ignored.",
+  "ingredients": [
+    {
+      "group": "Sponge",
+      "ingredient": "milk-whole",
+      "text": "3/4 cup (180 ml) milk, warmed to 110-120F",
+      "quantity": "3/4",
+      "unit": "cup",
+      "preparation": "warmed",
+      "basis": "stated",
+      "evidence": "I want 3/4 of a cup of ... milk, that's 180 ML",
+      "t": 27.15
+    },
+    {
+      "group": "Sponge",
+      "ingredient": "flour-all-purpose",
+      "text": "1 cup (120 g) all-purpose flour",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "120 grams, one cup of all purpose flour",
+      "t": 46.33
+    },
+    {
+      "group": "Sponge",
+      "ingredient": "sugar",
+      "text": "1 Tbsp granulated sugar",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of sugar",
+      "t": 48.87
+    },
+    {
+      "group": "Sponge",
+      "ingredient": "yeast-active-dry",
+      "text": "1 packet (2 1/4 tsp, 7 g) active dry yeast",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "and one packet of act of dry yeast",
+      "amount_note": "1 packet of active dry yeast = 1/4 oz (7 g), the standard US packet; he gives 2 1/4 tsp.",
+      "t": 53.12
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg",
+      "text": "6 large eggs, room temperature",
+      "quantity": 6,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "starting with six whole eggs",
+      "t": 167.78
+    },
+    {
+      "group": "Dough",
+      "ingredient": "kosher-salt",
+      "text": "2 1/2 tsp kosher salt (halve for fine table salt)",
+      "quantity": "2 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "I want 2 1/2 teaspoons of salt now",
+      "t": 201.76
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "5 Tbsp granulated sugar",
+      "quantity": 5,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "That's five tablespoons",
+      "t": 228.03
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "5 cups (600 g) all-purpose flour",
+      "quantity": 600,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add the remaining five cups of flour",
+      "amount_note": "He says 5 cups and weighs it on a scale; 600 g at his own 120 g per cup (he gives 1 cup = 120 g for the sponge; the card lists 3 cups as 360 g).",
+      "t": 238.54
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "1 1/4 cups (20 Tbsp) unsalted butter, softened and cut in tablespoon pieces",
+      "quantity": "1 1/4",
+      "unit": "cup",
+      "preparation": "soft but not melted, cut into tablespoon-sized pieces",
+      "basis": "stated",
+      "evidence": "We have 1 1/4 cups",
+      "t": 285.64
+    },
+    {
+      "group": "Shaping",
+      "ingredient": "butter-unsalted",
+      "text": "Butter for the two loaf pans",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "I'm ... buttering my two loaf pans",
+      "in_nutrition": false,
+      "excluded_reason": "greasing, amount not stated",
+      "t": 610.24
+    },
+    {
+      "group": "Shaping",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour for the work surface",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "We're gonna lightly ... flour our work surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 626.4
+    },
+    {
+      "group": "Egg wash",
+      "ingredient": "egg",
+      "text": "1 large egg, for egg wash",
+      "quantity": "1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "1 egg stated; 50% counted as egg wash that stays on (house rule 3).",
+      "evidence": "One egg into a small bowl",
+      "t": 730.75
+    },
+    {
+      "group": "Egg wash",
+      "ingredient": "water",
+      "text": "About 1 Tbsp water, for egg wash",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "amount_note": "About 1 Tbsp stated; 50% counted with the egg wash (house rule 3).",
+      "evidence": "a table spoon of water or so",
+      "t": 733.16
+    }
+  ],
+  "steps": [
+    {
+      "t": 27,
+      "text": "Warm the milk to 110-120F. Everything else should be at room temperature."
+    },
+    {
+      "t": 46,
+      "text": "For the sponge, whisk 1 cup of the flour with 1 Tbsp sugar and the yeast, then whisk in the warm milk to a smooth, batter-like paste."
+    },
+    {
+      "t": 82,
+      "text": "Cover loosely and leave about 45 minutes in a warm spot until frothy."
+    },
+    {
+      "t": 165,
+      "text": "Add the eggs, salt, the remaining 5 Tbsp sugar and the remaining 5 cups of flour."
+    },
+    {
+      "t": 263,
+      "text": "Mix with the dough hook on low about 2 minutes, scraping the bowl down at least once."
+    },
+    {
+      "t": 319,
+      "text": "Soften the butter so it is spreadable but not melted (short bursts at half power in the microwave if needed)."
+    },
+    {
+      "t": 348,
+      "text": "Knead on low 10-12 minutes until smoother and stretchier, pushing the dough back down off the hook if it climbs."
+    },
+    {
+      "t": 416,
+      "text": "Cut the butter into tablespoon pieces and add one at a time, waiting until each disappears before adding the next."
+    },
+    {
+      "t": 525,
+      "text": "Raise the speed to medium-low and knead about 8 minutes more, until silky, elastic and tacky but not sticking to a clean finger."
+    },
+    {
+      "t": 575,
+      "text": "Scrape the dough into a bowl (no oil needed), cover and let rise in a warm place about an hour, until doubled."
+    },
+    {
+      "t": 610,
+      "text": "Butter two 8 x 4-inch loaf pans. Punch the dough down on a lightly floured surface and divide it in half."
+    },
+    {
+      "t": 665,
+      "text": "Cut each half into three pieces, roll them into 9-inch ropes, braid them, tuck the ends under and set in a pan."
+    },
+    {
+      "t": 703,
+      "text": "Cover and let rise about an hour until puffed. Heat the oven to 375F meanwhile."
+    },
+    {
+      "t": 725,
+      "text": "Beat an egg with about a tablespoon of water and gently brush it over the loaves."
+    },
+    {
+      "t": 750,
+      "text": "Bake 35 minutes, covering loosely with foil after 25 minutes if they brown too fast."
+    },
+    {
+      "t": 764,
+      "text": "Cool in the pans 5 minutes, then turn out onto a rack to cool completely before slicing."
+    }
+  ]
+}

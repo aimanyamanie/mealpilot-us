@@ -1,0 +1,275 @@
+{
+  "slug": "roast-turkey-preppy-kitchen",
+  "market": "US",
+  "title": "Herb-Butter Roast Turkey",
+  "summary": "A whole turkey rubbed under and over the skin with salt-and-pepper butter, stuffed with onion, garlic and fresh herbs, and roasted in a pan with chicken stock, starting hot and finishing at 325°F with regular basting.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/uRFEDgbSQU8.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 135,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Cook a Turkey' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/how-to-cook-a-turkey/ (10 to 12 servings; prep 1 hour, cook 2 hours 15 minutes, rest 15 minutes; card: one 10- to 12-pound turkey, 1 cup unsalted butter (227 g), 2 tsp salt, 1 1/2 tsp ground black pepper, 1 onion, 10-12 sprigs each of rosemary, sage and thyme, 1 head garlic, 4 cups chicken broth). Turkey: the video never weighs his bird; we use 12 lb as bought, bone-in (the top of the card's 10-12 lb range, and the weight in his own timing example), entered as bought for the lead to convert (house rule 21). Servings: 12, the top of the card's 10-12, to match the 12 lb bird (judgment call; 10 is equally supported). Times: cook 135 minutes is the card's, and matches the video for 12 lb (about 15 minutes at 450°F, then 10-12 minutes per pound at 325°F). Prep 30 minutes is our estimate of hands-on work (butter, working it under the skin, stuffing, trussing and pinning); the card's 1 hour likely includes the hour on the counter. Not in the times: thawing (start 2-3 days ahead), about 1 hour on the counter to take the chill off, and the 15-20 minute rest. Butter: the video says '1 cup or 226 grams', counted in full (it is rubbed under and over the skin; some ends up in the drippings, as with any roast). He uses sea salt; we use the plain salt slug. He says salted butter is fine if the added salt is cut by a heaping 1/4 tsp; we follow his unsalted version. Our estimate: 1/2 tsp salt for the final sprinkle on the skin (house rule 4); the extra pepper on top has no amount and is not counted. Not counted (not eaten): the quartered onion, halved garlic head and 8 sprigs each of rosemary and sage in the cavity, the remaining 2-4 sprigs in the pan, the extra onions and halved lemon he adds to the pan for gravy, and the 4 cups of chicken stock in the pan (it becomes the drippings, which he suggests straining for gravy; gravy is not made in the video). Thyme is on the card but he says he is using his thyme for something else, so it is not in this file. Garnish of rosemary and fresh cranberries has no amount and is left out (house rule 8). He mentions brining as an option (drain and pat dry first) and Cajun or Greek spice in the butter as variations; he does neither.",
+  "ingredients": [
+    {
+      "group": "Turkey",
+      "ingredient": "turkey-whole",
+      "text": "One 12 lb whole turkey, thawed, at room temperature, patted dry",
+      "quantity": 3810,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "if you bought a 12 pound turkey",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/how-to-cook-a-turkey/",
+      "amount_note": "As bought, bone-in. Card: '1 (10- to 12-pound) fresh turkey thawed if frozen'; we use 12 lb, the top of the range and the weight in his timing example in the video. As bought: 12 lb = 5443 g. Counted 3810 g after 30% bone and refuse (UK CoFID figure via patient.info, as in earlier batches).",
+      "t": 418.77
+    },
+    {
+      "group": "Herb butter",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup (226 g) unsalted butter, softened",
+      "quantity": 226,
+      "unit": "g",
+      "preparation": "softened",
+      "basis": "stated",
+      "evidence": "grab one cup or 226 grams of softened butter",
+      "t": 81.51
+    },
+    {
+      "group": "Herb butter",
+      "ingredient": "salt",
+      "text": "2 tsp sea salt",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "adding two teaspoons of salt",
+      "t": 116.04
+    },
+    {
+      "group": "Herb butter",
+      "ingredient": "black-pepper",
+      "text": "1 1/2 tsp cracked black pepper",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "1 1/2 teaspoons of cracked black pepper",
+      "amount_note": "He says cracked black pepper; the card says ground. Qualifier 'ground' picks USDA's teaspoon weight.",
+      "t": 126.226
+    },
+    {
+      "group": "Turkey",
+      "ingredient": "salt",
+      "text": "Salt, a final sprinkle over the skin",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a final sprinkle of salt",
+      "amount_note": "No amount stated. Our estimate: 1/2 tsp over the skin of a 12 lb bird (house rule 4).",
+      "t": 396.96
+    },
+    {
+      "group": "Turkey",
+      "ingredient": "black-pepper",
+      "text": "A little extra black pepper on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of extra pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 402.96
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "onion",
+      "text": "1 onion, peeled and quartered, in the cavity",
+      "quantity": 1,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "peeling and quartering one onion",
+      "in_nutrition": false,
+      "excluded_reason": "aromatic in the cavity; not eaten",
+      "t": 49.83
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "garlic",
+      "text": "1 head garlic, halved, in the cavity",
+      "quantity": 1,
+      "unit": "head",
+      "basis": "stated",
+      "evidence": "cut a garlic head down the middle",
+      "in_nutrition": false,
+      "excluded_reason": "aromatic in the cavity; not eaten",
+      "t": 68.4
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "rosemary-fresh",
+      "text": "10-12 sprigs fresh rosemary (8 in the cavity, the rest in the pan)",
+      "quantity": 10,
+      "unit": "sprig",
+      "basis": "stated",
+      "evidence": "10 to 12 sprigs of rosemary, sage, and thyme",
+      "in_nutrition": false,
+      "excluded_reason": "aromatic in the cavity and pan; not eaten",
+      "t": 61.29
+    },
+    {
+      "group": "Aromatics",
+      "ingredient": "sage-fresh",
+      "text": "10-12 sprigs fresh sage (8 in the cavity, the rest in the pan)",
+      "quantity": 10,
+      "unit": "sprig",
+      "basis": "stated",
+      "evidence": "10 to 12 sprigs of rosemary, sage, and thyme",
+      "in_nutrition": false,
+      "excluded_reason": "aromatic in the cavity and pan; not eaten",
+      "t": 61.29
+    },
+    {
+      "group": "Roasting pan",
+      "ingredient": "onion",
+      "text": "Extra onions along the edge of the pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add extra onions along the edge",
+      "in_nutrition": false,
+      "excluded_reason": "in the pan for gravy drippings; not served",
+      "t": 367.38
+    },
+    {
+      "group": "Roasting pan",
+      "ingredient": "lemon-juice",
+      "text": "1 lemon, halved, in the pan",
+      "quantity": 1,
+      "unit": "lemon",
+      "basis": "stated",
+      "evidence": "one whole lemon halved",
+      "in_nutrition": false,
+      "excluded_reason": "in the pan for gravy drippings; not served",
+      "t": 369.81
+    },
+    {
+      "group": "Roasting pan",
+      "ingredient": "chicken-broth",
+      "text": "4 cups chicken stock, in the pan",
+      "quantity": 4,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "four cups of chicken stock",
+      "in_nutrition": false,
+      "excluded_reason": "pan liquid; becomes the drippings for gravy, not served with the turkey",
+      "t": 376.98
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "rosemary-fresh",
+      "text": "Fresh rosemary, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "garnish this with some rosemary",
+      "in_nutrition": false,
+      "excluded_reason": "garnish with no amount",
+      "t": 526.17
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "cranberries",
+      "text": "Fresh cranberries, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a smattering of fresh cranberries",
+      "in_nutrition": false,
+      "excluded_reason": "garnish with no amount",
+      "t": 534.66
+    }
+  ],
+  "steps": [
+    {
+      "t": 7,
+      "text": "Heat the oven to 450°F. Make sure the turkey is fully thawed (allow 2-3 days in the fridge) and let it sit on the counter about an hour to take the chill off."
+    },
+    {
+      "t": 41,
+      "text": "Drain any juices and pat the turkey completely dry inside and out."
+    },
+    {
+      "t": 49,
+      "text": "Quarter the onion and halve the garlic head crosswise; have the rosemary and sage sprigs ready."
+    },
+    {
+      "t": 81,
+      "text": "Mash the softened butter with the salt and cracked pepper until evenly mixed."
+    },
+    {
+      "t": 191,
+      "text": "Fill the cavity with the onion and garlic."
+    },
+    {
+      "t": 216,
+      "text": "Slide your hands under the breast and leg skin without tearing it, then push butter under the skin and spread it evenly from the outside."
+    },
+    {
+      "t": 291,
+      "text": "Tuck 8 sprigs each of rosemary and sage into the cavity."
+    },
+    {
+      "t": 301,
+      "text": "Rub the rest of the butter all over the turkey, top and bottom."
+    },
+    {
+      "t": 311,
+      "text": "Tie the legs with kitchen twine (remove any plastic hock lock and pop-up timer) and pin any torn skin closed so the meat stays covered."
+    },
+    {
+      "t": 357,
+      "text": "Set the turkey directly in the roasting pan with the remaining herb sprigs (plus extra onions and a halved lemon if you want richer drippings for gravy). Pour in the chicken stock and sprinkle the skin with a little more salt and pepper."
+    },
+    {
+      "t": 404,
+      "text": "Roast 15 minutes at 450°F, then lower to 325°F and roast 10-12 minutes per pound (about 2 hours for a 12 lb bird)."
+    },
+    {
+      "t": 431,
+      "text": "Baste with the pan juices about every 30 minutes."
+    },
+    {
+      "t": 457,
+      "text": "If the tips brown too fast, shield them with foil."
+    },
+    {
+      "t": 482,
+      "text": "It is done when the thickest part of the thigh, not touching bone, reads 165°F."
+    },
+    {
+      "t": 502,
+      "text": "Rest at least 15-20 minutes before carving; strain the pan juices for gravy if you like."
+    },
+    {
+      "t": 521,
+      "text": "Move to a platter, garnish with rosemary and fresh cranberries, then carve."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "slug": "macaroni-salad-preppy-kitchen",
+  "market": "US",
+  "title": "Creamy Macaroni Salad",
+  "summary": "Elbow macaroni tossed with crunchy celery, bell pepper, vinegar-mellowed red onion, pickles, eggs and parsley in a tangy sour cream, mayo and Dijon dressing.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/KBHUxOg1h2M.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 9,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": null,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Quick and Delicious Macaroni Salad Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/macaroni-salad/ (Classic Macaroni Salad; serves 8 to 10; prep 10 min, chill 1 hr, total 1 hr 10 min; no cook time listed). Servings: 8 to 10 on the card; we use 9, the midpoint. Times: prep 10 from the card; cook time left null because the card gives none (the pasta boils for the package time). Chilling (1 hour, or overnight) is left out of prep (house rule 13). Amounts: the video gives the dressing amounts and says '1/2 a cup of basically everything' for the chopped vegetables; the pasta has no amount in the video, so the card's 8 oz (226 g) is used. The card's grams are used for the 1/2-cup vegetables, the pickles, mayonnaise and sour cream. Celery: the card gives 1 cup (150 g), double the video's general 1/2 cup; the card is used because the video never gives a celery amount of its own. Bell pepper colour is not stated anywhere; red is our choice. Pickles: he says any pickle works and that his is not a tart, acidic one (possibly a sweet pickle); dill pickles and dill pickle juice are our default, matching the card's plain 'pickles'. Eggs: the recipe says 2 (video and card); he adds a third for himself, which we do not count. Parsley (1/4 cup) is in the video but not on the card's ingredient list; counted as he adds it. The extra herb garnish has no amount and is left out. Vinegar: 2 Tbsp in all, split into 1 Tbsp soaking the onions (which go into the salad with it) and 1 Tbsp in the dressing; white is the first-named option. Sugar is optional but listed in the dressing and on the card, so it counts. Salt is kosher per the card. Salt in the pasta water is left out. He suggests blanched asparagus as an optional add-in; not included.",
+  "ingredients": [
+    {
+      "group": "Salad",
+      "ingredient": "pasta-dry",
+      "text": "8 oz (226 g) dry elbow macaroni",
+      "quantity": 226,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "then we add the pasta",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/macaroni-salad/",
+      "amount_note": "No amount in the video. Card: '8 ounces (226g) dry elbow macaroni'.",
+      "t": 24.33
+    },
+    {
+      "group": "Salad",
+      "ingredient": "salt",
+      "text": "Salt for the pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "bring to a boil and then salt liberally",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water",
+      "t": 20.75
+    },
+    {
+      "group": "Salad",
+      "ingredient": "bell-pepper-red",
+      "text": "1/2 cup (65 g) finely chopped bell pepper",
+      "quantity": 65,
+      "unit": "g",
+      "preparation": "seeded, finely chopped",
+      "basis": "stated",
+      "evidence": "1 2 a cup of basically everything ... start with the bell pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/macaroni-salad/",
+      "amount_note": "Video: '1/2 a cup of basically everything', starting with the bell pepper; card: '½ cup (65g) finely chopped bell pepper'. The card's grams are used. The colour is not stated in the video or on the card; red is our choice.",
+      "t": 33.93
+    },
+    {
+      "group": "Salad",
+      "ingredient": "celery",
+      "text": "1 cup (150 g) finely chopped celery",
+      "quantity": 150,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "not a giant piece of celery",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/macaroni-salad/",
+      "amount_note": "The video shows celery but gives no amount of its own beyond '1/2 a cup of basically everything'. Card: '1 cup (150g) finely chopped celery', which is used (it is twice the video's general 1/2 cup).",
+      "t": 61.03
+    },
+    {
+      "group": "Salad",
+      "ingredient": "onion-red",
+      "text": "1/2 cup (60 g) finely diced red onion",
+      "quantity": 60,
+      "unit": "g",
+      "preparation": "finely diced",
+      "basis": "stated",
+      "evidence": "and now tamed red onions",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/macaroni-salad/",
+      "amount_note": "Video: '1/2 a cup of basically everything' and the red onions are named at 301 s; card: '½ cup (60g) finely diced red onion'. The card's grams are used.",
+      "t": 301.09
+    },
+    {
+      "group": "Salad",
+      "ingredient": "white-vinegar",
+      "text": "1 Tbsp white vinegar, to soak the onion",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "this recipe has two tablespoons of vinegar ... i'm adding about a tablespoon right now to my onions",
+      "amount_note": "Half of the recipe's 2 Tbsp; the onions sit in it to mellow and go into the salad with it. White is the first-named option (white or cider; card: white vinegar).",
+      "t": 91.62
+    },
+    {
+      "group": "Salad",
+      "ingredient": "dill-pickle",
+      "text": "1/2 cup (70 g) chopped pickles",
+      "quantity": 70,
+      "unit": "g",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "i want 1 2 a cup of pickles",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/macaroni-salad/",
+      "amount_note": "Video: 1/2 cup of pickles, any kind; card: '½ cup (70g) finely chopped pickles'. The card's grams are used. He says his pickle is not a tart, acidic one, so it may be a sweet pickle; dill is our default (the card just says pickles).",
+      "t": 109.64
+    },
+    {
+      "group": "Salad",
+      "ingredient": "egg",
+      "text": "2 hard-boiled eggs, peeled and chopped",
+      "quantity": 2,
+      "unit": "large",
+      "preparation": "hard-boiled, peeled, chopped",
+      "basis": "stated",
+      "evidence": "two hard boiled eggs in the recipe",
+      "amount_note": "The recipe amount is 2 (video and card: '2 hard-boiled eggs'); he adds a third for himself ('I love hard-boiled eggs, so I'm adding three'), which is not counted. Size not stated; large assumed.",
+      "t": 146.76
+    },
+    {
+      "group": "Salad",
+      "ingredient": "parsley",
+      "text": "1/4 cup chopped fresh parsley",
+      "quantity": "1/4",
+      "unit": "cup",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "we're gonna add 1 4 of a cup right into the bowl",
+      "amount_note": "He first says 1/2 cup, then corrects himself to 1/4 cup. Not on the card (the card lists 2-3 Tbsp herbs as an optional add-in).",
+      "t": 206.79
+    },
+    {
+      "group": "Salad",
+      "ingredient": "parsley",
+      "text": "More fresh herbs, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "garnish with more fresh herbs",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 334.76
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "mayonnaise",
+      "text": "1/2 cup (104 g) mayonnaise",
+      "quantity": 104,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "add 1 2 a cup of mayonnaise",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/macaroni-salad/",
+      "amount_note": "Video: 1/2 cup; card: '½ cup (104g) mayonnaise'. The card's grams are used.",
+      "t": 219.93
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "pickle-brine",
+      "text": "1/4 cup pickle juice",
+      "quantity": 60,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "1 4 cup of pickle juice",
+      "amount_note": "Video: 1/4 cup; card: '¼ cup (60mL) pickle juice'. 1/4 cup of brine weighed at about 1 g/mL = 60 g (our conversion).",
+      "t": 236.84
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "sour-cream",
+      "text": "3/4 cup (180 g) sour cream",
+      "quantity": 180,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3 4 of a cup of sour cream",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/macaroni-salad/",
+      "amount_note": "Video: 3/4 cup; card: '¾ cup (180g) sour cream'. The card's grams are used.",
+      "t": 240.43
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "white-vinegar",
+      "text": "1 Tbsp white vinegar (the rest of the 2 Tbsp)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add the remaining tablespoon of vinegar",
+      "amount_note": "The other half of the recipe's 2 Tbsp; white or cider, white is first named (card: white vinegar).",
+      "t": 244.04
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "dijon-mustard",
+      "text": "2 Tbsp Dijon mustard",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two tablespoons of dijon mustard",
+      "t": 259.64
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "sugar",
+      "text": "2 tsp granulated sugar (optional)",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of sugar",
+      "amount_note": "He calls it optional but lists it as he builds the dressing, and the card includes it; counted.",
+      "t": 262.15
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "kosher-salt",
+      "text": "1/2 tsp kosher salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1 2 a teaspoon of salt",
+      "amount_note": "Video: 1/2 tsp salt; card: '½ teaspoon kosher salt'.",
+      "t": 272.579
+    },
+    {
+      "group": "Dressing",
+      "ingredient": "black-pepper",
+      "text": "1/2 tsp freshly ground black pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "1 2 a teaspoon of pepper",
+      "t": 279.533
+    }
+  ],
+  "steps": [
+    {
+      "t": 19,
+      "text": "Bring a large pot of water to a boil, salt it well and cook the elbow macaroni until tender."
+    },
+    {
+      "t": 33,
+      "text": "While it cooks, finely chop the bell pepper, celery, red onion and pickles into small, even bite-size pieces (about 1/2 cup each of pepper, onion and pickles; the card uses 1 cup celery). Save the pickle juice."
+    },
+    {
+      "t": 91,
+      "text": "Toss the chopped red onion with 1 Tbsp of the vinegar and let it sit to take the edge off."
+    },
+    {
+      "t": 146,
+      "text": "Peel and chop the hard-boiled eggs and set them aside. Chop the parsley and add 1/4 cup to the vegetables."
+    },
+    {
+      "t": 219,
+      "text": "In a large bowl, whisk the mayonnaise, pickle juice, sour cream, the remaining 1 Tbsp vinegar, Dijon, sugar, salt and pepper."
+    },
+    {
+      "t": 293,
+      "text": "Drain the pasta and rinse it under cold water to stop the cooking. Add it to the vegetables with the soaked onions."
+    },
+    {
+      "t": 313,
+      "text": "Pour the dressing over and toss, then fold in the eggs gently at the end."
+    },
+    {
+      "t": 334,
+      "text": "Spoon into a serving dish and garnish with more fresh herbs. The card suggests chilling at least an hour (overnight is better); it keeps up to 4 days."
+    }
+  ]
+}

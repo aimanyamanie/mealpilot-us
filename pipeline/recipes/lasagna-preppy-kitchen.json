@@ -1,0 +1,350 @@
+{
+  "slug": "lasagna-preppy-kitchen",
+  "market": "US",
+  "title": "Easy Meat Lasagna",
+  "summary": "A classic American red-sauce lasagna: a sausage-and-beef tomato sauce, a ricotta-egg-parsley filling and dried noodles layered three times, topped with fresh mozzarella and Parmesan and baked until bubbly.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/QZloaLmvSP0.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 70,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Lasagna Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/lasagna/ (12 servings; prep 30 min, cook 1 h 10 min, plus 15 min rest; total 1 h 55 min). Almost every amount is stated in the video. Where the video and the card differ, the video wins: garlic 7 cloves (card 3, which he calls a minimum), fresh mozzarella 16 oz sliced (card 2 cups / 8 oz sliced or shredded). From the card: the onion size (1 medium) and the noodle weight (12 noodles = 284 g; video '12 or so sheets'). He says '28 ounces or a full pound' of crushed tomatoes; we count 28 oz (the card's 28-oz can). Ground beef: 'ground beef' in the video, 'lean ground beef' on the card with no ratio; 90/10 is our reading. Italian seasoning uses the italian-herb-blend slug (dried-oregano proxy). Fresh mozzarella uses USDA whole-milk mozzarella (no fresh-mozzarella record). Salt: the card says only 'salt', so table salt. Not counted: red pepper flakes (1/2 tsp, he would add them but doesn't for the kids); lemon zest (he adds 'a little bit' to the sauce, optional, no amount here or on the card; he also suggests more zest or other herbs in the cheese, optional); olive oil or spray for the pan (optional, he skips it); salt in the pasta water (house rule 4); mushrooms (a suggestion only). He boils the whole box of noodles in case some break; only the 12 used count. A salad or vegetables on the side are suggested, not counted. Times from the card: bake 30 min covered at 375°F, 15 min uncovered, optional 2-3 min broil; rest 15 min before slicing (not in the times). It can be assembled ahead and frozen unbaked, then thawed overnight in the fridge and baked at 375°F.",
+  "ingredients": [
+    {
+      "group": "Meat sauce",
+      "ingredient": "italian-sausage",
+      "text": "3/4 lb Italian sausage, casings removed",
+      "quantity": "3/4",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "three quarters of a pound ... of a nice italian sausage",
+      "t": 14.34
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "beef-ground-90",
+      "text": "3/4 lb lean ground beef",
+      "quantity": "3/4",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "three quarters of a pound ... of ground beef",
+      "amount_note": "Amount from the video. He says only 'ground beef'; the card says 'lean ground beef' with no ratio, so 90/10 is our reading.",
+      "t": 30.03
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "garlic",
+      "text": "7 cloves garlic, minced (card: 3, as a minimum)",
+      "quantity": 7,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "2, 4, 6, 7 cloves of garlic",
+      "amount_note": "He uses 7 cloves in the video ('my recipe calls for three, but that means minimum three'); the transcript wins over the card's 3 cloves.",
+      "t": 44.4
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "onion",
+      "text": "1 medium onion, diced",
+      "quantity": 1,
+      "unit": "medium",
+      "basis": "stated",
+      "evidence": "just one onion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/lasagna/",
+      "amount_note": "Video: 'just one onion'; size from the card line '1 medium onion, diced'.",
+      "t": 80.1
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "tomato-paste",
+      "text": "6 oz tomato paste",
+      "quantity": 6,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "six ounces of tomato paste",
+      "t": 214.47
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "tomatoes-crushed",
+      "text": "28 oz crushed tomatoes",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "add in 28 ounces or a full pound ... of crushed tomatoes",
+      "amount_note": "He says '28 ounces or a full pound'; 28 oz is a 28-oz can (card: 1 can, 28 oz / 794 g), so the 'full pound' is a slip.",
+      "t": 259.2
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "sugar",
+      "text": "1 tbsp granulated sugar",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon ... of granulated sugar",
+      "t": 264.78
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "italian-herb-blend",
+      "text": "1 tbsp Italian seasoning",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a nice tablespoon of italian seasoning",
+      "qualifier": "leaves",
+      "t": 273.33
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "basil-dried",
+      "text": "1 tsp dried basil",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a teaspoon of dried basil",
+      "qualifier": "leaves",
+      "t": 276.33
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "tomato-sauce",
+      "text": "15 oz tomato sauce",
+      "quantity": 15,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "15 ounces of tomato sauce",
+      "t": 278.61
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "salt",
+      "text": "1 1/2 tsp salt",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one and a half teaspoons of salt",
+      "t": 284.94
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "black-pepper",
+      "text": "3/4 tsp cracked black pepper",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "three quarters of a teaspoon ... of cracked black pepper",
+      "qualifier": "ground",
+      "t": 291.48
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "chili-flakes",
+      "text": "1/2 tsp red pepper flakes (optional, for heat)",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a ... teaspoon of red pepper flakes",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 298.59
+    },
+    {
+      "group": "Meat sauce",
+      "ingredient": "lemon-zest",
+      "text": "A little lemon zest (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit ... of lemon zest",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 365.1
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "pasta-dry",
+      "text": "12 lasagna noodles (284 g)",
+      "quantity": 284,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "needs like 12 or so sheets",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/lasagna/",
+      "amount_note": "Video: 'like 12 or so sheets' (he boils the whole box in case some break). Card: '12 lasagna noodles (284 g)'.",
+      "t": 381.12
+    },
+    {
+      "group": "Noodles",
+      "ingredient": "salt",
+      "text": "Salt for the pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "fill it with water salt liberally",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water (house rule)",
+      "t": 331.53
+    },
+    {
+      "group": "Cheese filling",
+      "ingredient": "ricotta",
+      "text": "15 oz ricotta",
+      "quantity": 15,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "a 15 ounce container ... of beautiful fresh ricotta",
+      "t": 431.61
+    },
+    {
+      "group": "Cheese filling",
+      "ingredient": "egg",
+      "text": "1 large egg",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one large egg",
+      "t": 447.094
+    },
+    {
+      "group": "Cheese filling",
+      "ingredient": "parsley",
+      "text": "1 generous tbsp chopped fresh parsley",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a generous tablespoon ... of freshly chopped parsley",
+      "t": 454.44
+    },
+    {
+      "group": "Cheese filling",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of salt",
+      "t": 463.32
+    },
+    {
+      "group": "Cheese filling",
+      "ingredient": "black-pepper",
+      "text": "1/4 tsp cracked black pepper",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one quarter teaspoon of ... cracked black pepper",
+      "qualifier": "ground",
+      "t": 465.0
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "mozzarella-whole-milk",
+      "text": "16 oz fresh mozzarella, sliced (card: 8 oz)",
+      "quantity": 16,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "16 ounces ... of fresh mozzarella sliced",
+      "amount_note": "Video: 16 oz fresh mozzarella, counted (transcript wins). The card lists 2 cups (8 oz / 226 g) sliced or shredded mozzarella. USDA whole-milk mozzarella stands in for fresh mozzarella.",
+      "t": 493.26
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "parmigiano-reggiano",
+      "text": "1/4 cup freshly grated Parmesan",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a quarter cup of ... freshly graded parmesan",
+      "qualifier": "grated",
+      "t": 633.66
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "olive-oil",
+      "text": "Olive oil or cooking spray for the pan (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly grease ... your pan with olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 498.6
+    }
+  ],
+  "steps": [
+    {
+      "t": 5,
+      "text": "Heat the oven to 375°F. Warm a large Dutch oven over medium-high heat."
+    },
+    {
+      "t": 14,
+      "text": "Squeeze the sausage out of its casings into the pot, add the ground beef and break it up with a wooden spoon. Brown it evenly, stirring now and then, 6-8 minutes, breaking up any big chunks."
+    },
+    {
+      "t": 143,
+      "text": "Add the diced onion and minced garlic and cook about 5 minutes, stirring often, until the onion is soft and translucent."
+    },
+    {
+      "t": 212,
+      "text": "Stir in the tomato paste and cook it briefly so it coats the meat."
+    },
+    {
+      "t": 259,
+      "text": "Add the crushed tomatoes, sugar, Italian seasoning, dried basil, tomato sauce, salt and pepper (plus red pepper flakes if you like heat). Bring to a simmer, then lower to medium-low and simmer about 25 minutes until thickened. Taste and adjust; a little lemon zest is optional."
+    },
+    {
+      "t": 329,
+      "text": "Meanwhile bring a large pot of well-salted water to a boil and cook the noodles just to al dente, as they finish in the oven. Drain and rinse with cold water to stop the cooking."
+    },
+    {
+      "t": 429,
+      "text": "For the cheese filling, stir together the ricotta, egg, chopped parsley, salt and pepper in a bowl."
+    },
+    {
+      "t": 491,
+      "text": "In a 9x13-inch dish, spread 2 cups of meat sauce, then a layer of noodles (trim to fit), then half the ricotta mixture."
+    },
+    {
+      "t": 539,
+      "text": "Add 2 more cups of sauce, a second layer of noodles and the rest of the ricotta mixture."
+    },
+    {
+      "t": 587,
+      "text": "Spread half the remaining sauce, add the last layer of noodles and cover with the rest of the sauce."
+    },
+    {
+      "t": 620,
+      "text": "Lay the mozzarella slices over the top and sprinkle with the grated Parmesan."
+    },
+    {
+      "t": 641,
+      "text": "Cover with foil and bake 30 minutes, then uncover and bake about 15 minutes more until golden and bubbling; broil 2-3 minutes for extra color if you like."
+    },
+    {
+      "t": 664,
+      "text": "Let the lasagna rest 15 minutes before slicing into pieces."
+    }
+  ]
+}

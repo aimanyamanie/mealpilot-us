@@ -1,0 +1,174 @@
+{
+  "slug": "banana-pancakes-preppy-kitchen",
+  "market": "US",
+  "title": "Fluffy Banana Pancakes",
+  "summary": "Soft, cakey pancakes with two mashed ripe bananas folded into a simple milk batter, cooked over medium-low heat in a little butter.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/NbGPOTDf6Jc.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Super Fluffy Banana Pancakes' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/banana-pancakes/ (no servings, yield or times on the card; it says about 1/4 cup batter per pancake, while the video uses 1/3 cup). The card's ingredients match the video. From the card: 2 very ripe bananas (the video never says how many), whole milk and unsalted butter (the video says only 'milk' and 'butter'). Bananas: no size on the card; medium assumed. Servings: 4, our estimate: the batter is roughly 3 cups, so about 8-9 pancakes at 1/3 cup each, 2 per serving. Times are our estimates: about 10 minutes to melt the butter and mix, and about 15 minutes of cooking in batches (about 2 minutes on the first side, less on the second). If the bananas are not ripe he bakes them in their skins for 10 minutes at 350°F first; not in the times. Vanilla: he calls it optional but adds it, so it counts. Pan butter: he melts 'a little pad' of butter for the first batch; we count 1 pat, and later batches may use a little more. Not counted: the alternatives he mentions (low-fat or almond milk; an extra half banana in place of the egg; a stingy half teaspoon of fine salt). No toppings are shown.",
+  "ingredients": [
+    {
+      "group": "Batter",
+      "ingredient": "flour-all-purpose",
+      "text": "1 cup (120 g) all-purpose flour",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one cup or 120 ... grams of all-purpose flour",
+      "t": 24.56
+    },
+    {
+      "group": "Batter",
+      "ingredient": "baking-powder",
+      "text": "2 1/2 tsp baking powder",
+      "quantity": "2 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two and a half ... teaspoons of baking powder",
+      "t": 51.039
+    },
+    {
+      "group": "Batter",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of salt",
+      "t": 55.36
+    },
+    {
+      "group": "Batter",
+      "ingredient": "sugar",
+      "text": "2 Tbsp granulated sugar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two tablespoons of ... granulated sugar",
+      "t": 69.04
+    },
+    {
+      "group": "Batter",
+      "ingredient": "banana",
+      "text": "2 very ripe bananas, mashed with a fork",
+      "quantity": 2,
+      "unit": "medium",
+      "preparation": "peeled, mashed (some chunks are fine)",
+      "basis": "stated",
+      "evidence": "these bananas are",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/banana-pancakes/",
+      "amount_note": "The video never says how many bananas; card: '2 very ripe bananas, peeled'. No size on the card; medium assumed.",
+      "t": 65.36
+    },
+    {
+      "group": "Batter",
+      "ingredient": "egg",
+      "text": "1 egg",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "plop one egg right in there",
+      "t": 120.24
+    },
+    {
+      "group": "Batter",
+      "ingredient": "milk-whole",
+      "text": "1 cup milk",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup of milk",
+      "amount_note": "Video: 'one cup of milk' (regular, low-fat or almond); the card says whole milk, which we use.",
+      "t": 122.799
+    },
+    {
+      "group": "Batter",
+      "ingredient": "vanilla-extract",
+      "text": "1 tsp vanilla extract (optional; he adds it)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "an optional teaspoon of ... vanilla",
+      "t": 130.64
+    },
+    {
+      "group": "Batter",
+      "ingredient": "butter-unsalted",
+      "text": "3 Tbsp butter, melted",
+      "quantity": 3,
+      "unit": "tbsp",
+      "preparation": "melted",
+      "basis": "stated",
+      "evidence": "melt three ... tablespoons of butter",
+      "amount_note": "Type not said in the video; the card says unsalted.",
+      "t": 17.68
+    },
+    {
+      "group": "For the pan",
+      "ingredient": "butter-unsalted",
+      "text": "A little pat of butter for the pan",
+      "quantity": 1,
+      "unit": "pat",
+      "basis": "stated",
+      "evidence": "a little pad of butter",
+      "amount_note": "One pat for the first batch, as said in the video; later batches may use a little more.",
+      "t": 168.319
+    }
+  ],
+  "steps": [
+    {
+      "t": 18,
+      "text": "Melt the butter and set it aside to cool a little."
+    },
+    {
+      "t": 23,
+      "text": "Whisk the flour (spooned and levelled, or weighed), baking powder, salt and sugar in a bowl and set aside."
+    },
+    {
+      "t": 83,
+      "text": "If your bananas aren't very ripe, bake them in their skins at 350°F for 10 minutes until soft."
+    },
+    {
+      "t": 105,
+      "text": "Mash the bananas with a fork, leaving some small chunks."
+    },
+    {
+      "t": 120,
+      "text": "Whisk in the egg, milk, vanilla and melted butter."
+    },
+    {
+      "t": 148,
+      "text": "Heat a pan over medium-low heat. Pour the wet mix into the dry and fold gently just until combined; don't overmix."
+    },
+    {
+      "t": 166,
+      "text": "Melt a little butter in the pan, then add about 1/3 cup of batter per pancake, nudging it into a round."
+    },
+    {
+      "t": 184,
+      "text": "Cook about 2 minutes, until golden underneath with bubbles on top, then flip and cook the second side briefly. Repeat with the rest of the batter."
+    }
+  ]
+}

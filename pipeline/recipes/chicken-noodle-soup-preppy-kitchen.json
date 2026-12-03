@@ -1,0 +1,272 @@
+{
+  "slug": "chicken-noodle-soup-preppy-kitchen",
+  "market": "US",
+  "title": "Easy Chicken Noodle Soup with Lemon",
+  "summary": "Onion, carrots, celery and plenty of garlic softened in browned butter, simmered with chicken breasts, bay and thyme in chicken stock, then finished with torn chicken, egg noodles, parsley, dill and a whole lemon.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/O2XXgo_u7b0.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 35,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Chicken Noodle Soup Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/chicken-noodle-soup/ (8 to 10 servings; prep 10 minutes, cook 35 minutes; card: 1/4 cup butter (57 g), 1 onion, 3 carrots, 3 celery ribs, 4 garlic cloves, 2 lb boneless skinless chicken breasts (900 g), 2 bay leaves, 8 cups chicken stock, 1/4 tsp ground black pepper, salt to taste (the steps say 3/4 tsp), 2 cups wide egg noodles (90 g), parsley for garnish; dill, thyme and the juice and rinds of a lemon are optional add-ins in the notes). Servings: 8, the low end of the card's 8 to 10. Times: the card's 10 and 35 minutes (the video: about 8 minutes for the vegetables, about 20 minutes to poach the chicken, 5-8 minutes for the noodles). From the card (no amount in the video): butter 57 g, 3 carrots (entered as medium; no size given), 2 bay leaves (removed), 1/4 tsp black pepper ('salt and pepper' in the video). Egg noodles: he says about 2 cups; we enter the card's grams for the same 2 cups (90 g, wide egg noodles), basis stated + creator_recipe, since a cup of dry noodles is a loose measure. Garlic: he says the recipe calls for 4 cloves but he is 'feeling seven or eight'; we count 7, the low end of his range (judgment call). Salt: 3/4 tsp stated; he then adds 'a little bit more' with no amount, not counted. Lemon: he adds the juice of a whole lemon at the end (counted as 1 lemon, juice), plus 'a little bit' of lemon zest with no amount (not counted). Not counted: fresh thyme (no amount; he strips some leaves and ties the rest into a bundle that is fished out), the fresh dill (optional, he adds it but gives no amount), and any water or extra stock to top up the pot. He shreds the cooked chicken by hand. Variations he mentions but does not use: bone-in chicken, thighs or leg quarters, a whole chicken, store-bought mirepoix, peas or other vegetables, a rosemary sprig, cooking noodles separately when freezing.",
+  "ingredients": [
+    {
+      "group": "Soup",
+      "ingredient": "butter-unsalted",
+      "text": "1/4 cup (57 g) butter",
+      "quantity": 57,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "get the butter heated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-noodle-soup/",
+      "amount_note": "No amount in the video. Card: '¼ cup butter (57g)'.",
+      "t": 123.99
+    },
+    {
+      "group": "Soup",
+      "ingredient": "onion",
+      "text": "1 onion, diced",
+      "quantity": 1,
+      "unit": "whole",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "starting off with one onion",
+      "t": 14.82
+    },
+    {
+      "group": "Soup",
+      "ingredient": "carrot",
+      "text": "3 carrots, peeled and chopped",
+      "quantity": 3,
+      "unit": "medium",
+      "preparation": "peeled and chopped",
+      "basis": "stated",
+      "evidence": "when you chop the carrots",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-noodle-soup/",
+      "amount_note": "No count in the video. Card: '3 carrots peeled and chopped'; no size given, entered as medium.",
+      "t": 150.0
+    },
+    {
+      "group": "Soup",
+      "ingredient": "celery",
+      "text": "3 celery ribs, chopped",
+      "quantity": 120,
+      "unit": "g",
+      "preparation": "chopped",
+      "basis": "estimated",
+      "evidence": "we also want three celery ribs",
+      "t": 165.28,
+      "amount_source": "our_estimate",
+      "amount_note": "3 ribs converted at 40 g each (USDA 169988 medium stalk) = 120 g."
+    },
+    {
+      "group": "Soup",
+      "ingredient": "garlic",
+      "text": "7 garlic cloves, minced (he says seven or eight)",
+      "quantity": 7,
+      "unit": "clove",
+      "preparation": "smashed and minced",
+      "basis": "stated",
+      "evidence": "i'm feeling seven or eight garlic cloves",
+      "amount_note": "He says the recipe calls for 4 cloves but he is using 'seven or eight'; we count 7, the low end. The card says 4 cloves.",
+      "t": 77.36
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-breast-boneless",
+      "text": "2 lb boneless, skinless chicken breasts (about 3)",
+      "quantity": 2,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "two pounds of boneless, skinless chicken breasts",
+      "t": 316.54
+    },
+    {
+      "group": "Soup",
+      "ingredient": "bay-leaf",
+      "text": "2 bay leaves",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "grab some bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "removed before serving",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-noodle-soup/",
+      "amount_note": "No count in the video. Card: '2 bay leaves'.",
+      "t": 347.79
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-broth",
+      "text": "8 cups chicken stock",
+      "quantity": 8,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about eight cups of chicken stock",
+      "t": 361.45
+    },
+    {
+      "group": "Soup",
+      "ingredient": "thyme-fresh",
+      "text": "Fresh thyme, some leaves stripped in, the rest tied in a bundle",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add some fresh thyme right now",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 449.87
+    },
+    {
+      "group": "Soup",
+      "ingredient": "lemon-zest",
+      "text": "A little lemon zest",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of lemon zest",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 510.97
+    },
+    {
+      "group": "Soup",
+      "ingredient": "salt",
+      "text": "3/4 tsp salt, plus more to taste",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "about three quarters of a teaspoon of salt",
+      "t": 568.55
+    },
+    {
+      "group": "Soup",
+      "ingredient": "black-pepper",
+      "text": "1/4 tsp black pepper",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "i'm gonna add some salt and pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-noodle-soup/",
+      "amount_note": "No amount in the video. Card: '¼ teaspoon ground black pepper'.",
+      "t": 566.51
+    },
+    {
+      "group": "Soup",
+      "ingredient": "egg-noodles-dry",
+      "text": "2 cups (90 g) wide egg noodles",
+      "quantity": 90,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about two cups of egg noodles",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-noodle-soup/",
+      "amount_note": "Video: about 2 cups. Card: '2 cups wide egg noodles (90g)', the same amount; we use the card's grams.",
+      "t": 588.34
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parsley",
+      "text": "2 tbsp fresh parsley, chopped",
+      "quantity": 2,
+      "unit": "tbsp",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "chop two tablespoons or more",
+      "t": 655.22
+    },
+    {
+      "group": "To finish",
+      "ingredient": "dill-fresh",
+      "text": "Fresh dill, chopped (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some fresh dill today",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 661.44
+    },
+    {
+      "group": "To finish",
+      "ingredient": "lemon-juice",
+      "text": "Juice of 1 lemon",
+      "quantity": 1,
+      "unit": "lemon",
+      "qualifier": "yields",
+      "basis": "stated",
+      "evidence": "i'm gonna add the whole lemon in here",
+      "t": 682.2
+    }
+  ],
+  "steps": [
+    {
+      "t": 7,
+      "text": "Dice the onion, mince the garlic, and cut the carrots and celery into bite-size but not thin pieces."
+    },
+    {
+      "t": 123,
+      "text": "Melt the butter in a large pot or Dutch oven over medium heat and let it lightly brown."
+    },
+    {
+      "t": 203,
+      "text": "Add the onion, carrots and celery, then the garlic. Cook, stirring often, about 8 minutes, until the onion is translucent."
+    },
+    {
+      "t": 331,
+      "text": "Push the vegetables aside, add the chicken breasts, then the bay leaves and chicken stock."
+    },
+    {
+      "t": 371,
+      "text": "Bring to a simmer, then lower to medium-low and cook until the chicken reaches 160-165°F, about 20 minutes."
+    },
+    {
+      "t": 449,
+      "text": "Add fresh thyme, either stripped leaves or a tied bundle you can fish out later."
+    },
+    {
+      "t": 486,
+      "text": "Lift out the chicken and let it cool a few minutes. Grate a little lemon zest into the soup."
+    },
+    {
+      "t": 517,
+      "text": "Tear the chicken into bite-size pieces and return it to the pot."
+    },
+    {
+      "t": 563,
+      "text": "Season with about 3/4 teaspoon salt and some pepper, then taste and adjust."
+    },
+    {
+      "t": 586,
+      "text": "Raise the heat to medium, add the egg noodles and simmer 5-8 minutes, until just al dente; add water or stock if the soup gets low."
+    },
+    {
+      "t": 651,
+      "text": "Stir in chopped parsley, dill if using, and the juice of a lemon. Remove the bay leaves and thyme bundle, taste once more and serve."
+    }
+  ]
+}

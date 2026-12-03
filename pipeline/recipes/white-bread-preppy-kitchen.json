@@ -1,0 +1,190 @@
+{
+  "slug": "white-bread-preppy-kitchen",
+  "market": "US",
+  "title": "Soft Homemade White Bread",
+  "summary": "A soft, pillowy sandwich loaf from a simple stand-mixer dough of flour, warm water, active dry yeast, a little sugar and melted butter; the recipe makes two loaves.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/bhKKYduCNZg.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 16,
+  "servings_basis": "estimated",
+  "prep_minutes": 20,
+  "cook_minutes": 30,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy White Bread Recipe | So Soft!' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/white-bread/ (servings: 2 loaves; prep 20 min, cook 30 min, rise 1 h 10 min, total 2 h). Servings: the recipe makes two loaves (stated); following house rule 15 a whole loaf is not a sensible serving, so we count 8 slices per loaf, 16 servings in all (estimated; 8 slices per loaf is what his brioche loaf card uses). Times are the card's; the video bakes 30-35 minutes at 350F. Not in the times: about 5 minutes for the yeast to foam, a 40-50 minute first rise and a 25-30 minute second rise. The video states every dough amount and matches the card. Yeast: 2 packets of active dry yeast entered as 14 g (7 g per packet). Salt: he says 'salt', entered as table salt. Butter: he says 'melted butter'; the card says unsalted. The bowl oil, pan spray and dusting flour are excluded (no amounts; greasing and dusting). The melted butter brushed on the loaves before baking is optional, but he does it, so it is counted at our estimate of 1 Tbsp for both loaves. Variation he mentions but does not make: replace half the water with milk (1 cup milk, 1 cup water) for a richer, softer loaf; he also says the dough can be shaped into burger buns. Course: a sandwich and toast bread eaten on its own, so 'side' rather than a component.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "2 cups warm water (110-120F)",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "we're going to add 2 cups ... of warm water",
+      "t": 7.2
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "2 Tbsp granulated sugar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "we're going to add 2 tbsp of sugar",
+      "t": 23.56
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-active-dry",
+      "text": "2 packets (14 g) active dry yeast",
+      "quantity": 14,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "active dry ... yeast I want two packets of this",
+      "amount_note": "2 packets of active dry yeast at 7 g (1/4 oz) each, the standard US packet; the card says '2 (0.25-ounce/7g) packets'.",
+      "t": 28.88
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "6 cups (720 g) all-purpose flour",
+      "quantity": 720,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "want 6 cups or 720 G",
+      "t": 76.36
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "2 tsp salt",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "to add 2 teaspoons of salt to my flour",
+      "t": 96.92
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "4 Tbsp (56 g) unsalted butter, melted and slightly cooled",
+      "quantity": 4,
+      "unit": "tbsp",
+      "preparation": "melted, not hot",
+      "basis": "stated",
+      "evidence": "to add four tablespoons of melted butter",
+      "t": 117.24
+    },
+    {
+      "group": "Rising and shaping",
+      "ingredient": "canola-oil",
+      "text": "Oil for greasing the bowl",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "bowl lightly greased with some oil",
+      "in_nutrition": false,
+      "excluded_reason": "greasing, amount not stated",
+      "t": 322.8
+    },
+    {
+      "group": "Rising and shaping",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour for the work surface",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "we're going to lightly ... flour the",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 369.56
+    },
+    {
+      "group": "Rising and shaping",
+      "ingredient": "canola-oil",
+      "text": "Cooking spray or butter for the loaf pans",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "grab your loaf pan ... spray the",
+      "in_nutrition": false,
+      "excluded_reason": "greasing, amount not stated",
+      "t": 426.759
+    },
+    {
+      "group": "Topping",
+      "ingredient": "butter-unsalted",
+      "text": "Melted butter for brushing the loaves (optional; about 1 Tbsp)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "preparation": "melted",
+      "basis": "estimated",
+      "amount_source": "our_estimate",
+      "evidence": "brush my loaves ... with melted butter",
+      "amount_note": "Optional, but he brushes both loaves on camera, so it is counted (house rule 11). Neither the video nor the card ('additional melted butter if desired') gives an amount; 1 Tbsp for two loaves is our estimate.",
+      "t": 525.959
+    }
+  ],
+  "steps": [
+    {
+      "t": 6,
+      "text": "In a stand-mixer bowl, combine the warm water (110-120F), sugar and both packets of active dry yeast; stir and leave about 5 minutes until foamy. If it does not foam, the yeast is dead and you need to start again."
+    },
+    {
+      "t": 74,
+      "text": "Measure the flour (by weight, or spooned and leveled) and mix in the salt."
+    },
+    {
+      "t": 107,
+      "text": "Add the flour and salt to the yeast, then the melted butter (warm, not hot)."
+    },
+    {
+      "t": 137,
+      "text": "With the dough hook, mix on low about a minute into a shaggy dough, scraping the bowl once."
+    },
+    {
+      "t": 184,
+      "text": "Knead on medium-low for 5-7 minutes until smooth, tacky but not sticky, and springing back when pressed."
+    },
+    {
+      "t": 321,
+      "text": "Put the dough in a lightly oiled large bowl, turn it to coat, cover and let rise somewhere warm for 40-50 minutes until nearly doubled."
+    },
+    {
+      "t": 364,
+      "text": "Punch the dough down on a lightly floured counter and divide it in two."
+    },
+    {
+      "t": 392,
+      "text": "Shape each half into about a 9 x 12-inch rectangle, roll it up tightly from the short end, pinch the seams and tuck the ends under."
+    },
+    {
+      "t": 427,
+      "text": "Set each loaf in a greased loaf pan, cover loosely and let rise 25-30 minutes until just above the rim. Heat the oven to 350F meanwhile."
+    },
+    {
+      "t": 512,
+      "text": "Check the proof with an oiled fingertip (the dent should spring back slowly), then brush the tops with melted butter if you like."
+    },
+    {
+      "t": 533,
+      "text": "Bake 30-35 minutes until the tops are golden brown, then cool completely before slicing."
+    }
+  ]
+}

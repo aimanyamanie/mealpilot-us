@@ -1,0 +1,303 @@
+{
+  "slug": "orange-chicken-preppy-kitchen",
+  "market": "US",
+  "title": "Crispy Orange Chicken",
+  "summary": "Bite-size chicken breast dipped in egg, coated in flour and cornstarch and shallow-fried until crisp, then tossed in a glossy sweet-and-tangy fresh orange sauce with zest and chili flakes.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/-222Dutomek.json"
+  },
+  "cuisine": "Chinese-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Orange Chicken' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/orange-chicken/ (Orange Chicken; 6 servings; prep 15 min, cook 20 min, total 35 min; no gram weights). It matches the video. The site also has an air-fryer version (https://preppykitchen.com/air-fryer-orange-chicken/), not used. Servings: 6, stated on the card; he says four breasts makes a lot and leaves leftovers. Chicken: 4 boneless, skinless breasts with no weight in the video or on the card; 8 oz each (2 lb in all) is our estimate. He says dark meat also works. Coating (house rule 3): the 2 eggs count at 50% (1 egg); the generous 1/2 cup flour and 1/2 cup cornstarch count at 25% (2 Tbsp each). 'A little' salt in the dredge is our estimate of 1/2 tsp, counted at 25% (1/8 tsp); the pepper has no amount and is left out. Frying (house rule 2): about an inch of oil is excluded and 99 g of absorbed oil is added (10% of the coated raw weight; arithmetic in the line). The oil type is not named; canola is assumed. Sauce: all of it goes onto the chicken, so it counts in full. Zest of about 2 oranges = 12 g, our estimate (6 g per orange). The slurry water is not given in the video; the card's 2 Tbsp is used. The card offers 2 garlic cloves instead of garlic powder, white vinegar instead of rice vinegar and tamari instead of soy sauce; the video uses garlic powder, rice vinegar and soy sauce. Not counted: chopped green onions to finish (no amount); rice to serve (card, no amount). He mentions a few spoonfuls of orange marmalade as an optional shortcut for more orange flavour but does not add it.",
+  "ingredients": [
+    {
+      "group": "Orange sauce",
+      "ingredient": "orange-zest",
+      "text": "Zest of about 2 oranges",
+      "quantity": 12,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "i want the zest of about two oranges",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: zest of about two oranges; card: 'Zest of 2 oranges'. About 6 g (1 Tbsp) per orange is our estimate: 2 x 6 = 12 g.",
+      "t": 22.55
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "orange-juice",
+      "text": "1 cup fresh orange juice (pulp is fine)",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "you'll want a cup of orange juice",
+      "t": 28.29
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "soy-sauce",
+      "text": "3 Tbsp soy sauce",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "three tablespoons of soy sauce",
+      "t": 48.36
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "sesame-oil",
+      "text": "1 tsp toasted sesame oil",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a teaspoon of toasted sesame oil",
+      "t": 52.03
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "sugar",
+      "text": "1/2 cup granulated sugar",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half a cup of sugar",
+      "t": 56.52
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "rice-vinegar",
+      "text": "1/4 cup rice vinegar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a quarter cup of rice vinegar",
+      "t": 72.72
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "chili-flakes",
+      "text": "A generous 1/2 tsp red chili flakes",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "generous half a teaspoon of red chili flakes",
+      "t": 74.57
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "garlic-powder",
+      "text": "1/2 tsp garlic powder",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of garlic powder",
+      "t": 79.78
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "ginger-ground",
+      "text": "1/2 tsp ground ginger",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of ground ginger",
+      "t": 82.02
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "cornstarch",
+      "text": "1 Tbsp cornstarch, for the slurry",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of corn starch",
+      "t": 116.17
+    },
+    {
+      "group": "Orange sauce",
+      "ingredient": "water",
+      "text": "2 Tbsp water (or orange juice), for the slurry",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "either water or more orange juice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/orange-chicken/",
+      "amount_note": "No amount in the video. Card: '1 tbsp cornstarch (for a slurry with 2 tbsp water or orange juice)'. Water is the first-named option.",
+      "t": 113.31
+    },
+    {
+      "group": "Chicken and coating",
+      "ingredient": "chicken-breast-boneless",
+      "text": "4 boneless, skinless chicken breasts, cut into bite-size pieces (about 2 lb)",
+      "quantity": 32,
+      "unit": "oz",
+      "preparation": "cut into bite-size pieces",
+      "basis": "estimated",
+      "evidence": "four boneless skinless chicken breasts",
+      "amount_source": "our_estimate",
+      "amount_note": "4 breasts stated (video and card); no weight anywhere. 8 oz per breast is our estimate: 4 x 8 = 32 oz (907 g).",
+      "t": 127.07
+    },
+    {
+      "group": "Chicken and coating",
+      "ingredient": "egg",
+      "text": "2 large eggs, whisked (egg coating)",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "we need two eggs in a medium sized bowl",
+      "amount_source": "our_estimate",
+      "amount_note": "2 eggs stated (video and card); the chicken is tossed in them before the dredge, so they count at 50% as an egg wash (house rule 3): 2 x 0.5 = 1 egg.",
+      "t": 172.24
+    },
+    {
+      "group": "Chicken and coating",
+      "ingredient": "flour-all-purpose",
+      "text": "A generous 1/2 cup all-purpose flour (dry dredge)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a generous half cup of flour",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 cup stated ('generous'; card: 1/2 cup flour); 25% counted as dredge that sticks (house rule 3): 1/2 cup x 0.25 = 1/8 cup = 2 Tbsp.",
+      "t": 197.5
+    },
+    {
+      "group": "Chicken and coating",
+      "ingredient": "cornstarch",
+      "text": "1/2 cup cornstarch (dry dredge)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "we're gonna add half a cup of cornstarch",
+      "amount_source": "our_estimate",
+      "amount_note": "1/2 cup stated (card same); 25% counted as dredge that sticks (house rule 3): 1/2 cup x 0.25 = 2 Tbsp.",
+      "t": 200.6
+    },
+    {
+      "group": "Chicken and coating",
+      "ingredient": "salt",
+      "text": "A little salt in the dredge",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "add a little bit of salt and pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "'A little' salt, no amount (not on the card). Our estimate: 1/2 tsp in the dredge, 25% counted (house rules 3 and 4): 1/8 tsp.",
+      "t": 212.28
+    },
+    {
+      "group": "Chicken and coating",
+      "ingredient": "black-pepper",
+      "text": "A little black pepper in the dredge",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add a little bit of salt and pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 212.28
+    },
+    {
+      "group": "Frying and finish",
+      "ingredient": "canola-oil",
+      "text": "Oil for frying, about 1 inch deep in a large pan, at 350°F",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "i have about an inch of oil",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 193.39
+    },
+    {
+      "group": "Frying and finish",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 99,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "i have about an inch of oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw weight of the fried food with its counted coating (house rule 2): chicken 907.2 g (our 32 oz estimate) + egg 50 g (1 large) + flour 15.6 g (2 Tbsp at 125 g per cup) + cornstarch 16 g (2 Tbsp at 128 g per cup) + salt 0.75 g (1/8 tsp at 6 g per tsp) = 989.6 g; x 0.10 = 99.0 g. The oil type is not named; neutral (canola) oil assumed.",
+      "t": 193.39
+    },
+    {
+      "group": "Frying and finish",
+      "ingredient": "green-onion",
+      "text": "Chopped green onions, to finish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sprinkle in some chopped green onions",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 385.05
+    }
+  ],
+  "steps": [
+    {
+      "t": 17,
+      "text": "Zest two oranges, then juice enough oranges to get 1 cup of juice (pulp is fine; remove the seeds)."
+    },
+    {
+      "t": 48,
+      "text": "Stir the juice with the soy sauce, sesame oil, sugar, rice vinegar, chili flakes, garlic powder and ground ginger. Keep the zest separate. Set aside."
+    },
+    {
+      "t": 99,
+      "text": "Make a slurry with 1 Tbsp cornstarch and about 2 Tbsp water or orange juice; keep it for the end."
+    },
+    {
+      "t": 124,
+      "text": "Cut the chicken breasts into even bite-size pieces (smaller or larger only changes the frying time)."
+    },
+    {
+      "t": 168,
+      "text": "Whisk the eggs in a bowl, add the chicken and mix until every piece is coated."
+    },
+    {
+      "t": 193,
+      "text": "Heat about an inch of oil in a large pan over medium-high heat. In another bowl whisk the flour, cornstarch and a little salt and pepper."
+    },
+    {
+      "t": 225,
+      "text": "Toss the egg-coated chicken in the flour mixture in batches, keeping one hand for the chicken and one for the tongs."
+    },
+    {
+      "t": 254,
+      "text": "With the oil at 350°F, fry in uncrowded batches for a couple of minutes per side until golden, then drain on a wire rack."
+    },
+    {
+      "t": 316,
+      "text": "Meanwhile bring the sauce to a boil in a large skillet over medium-high heat, stir in the orange zest, then the slurry, and cook about 4 minutes, stirring now and then, until clear and thickened."
+    },
+    {
+      "t": 354,
+      "text": "Add all the fried chicken to the sauce and toss until coated, warming the sauce over low heat first if it has cooled."
+    },
+    {
+      "t": 383,
+      "text": "Sprinkle with chopped green onions, toss once more and serve (the card suggests rice)."
+    }
+  ]
+}

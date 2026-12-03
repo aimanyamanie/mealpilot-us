@@ -1,0 +1,156 @@
+{
+  "slug": "pasta-dough-preppy-kitchen",
+  "market": "US",
+  "title": "Fresh Egg Pasta Dough",
+  "summary": "A simple fresh pasta dough of flour, eggs, olive oil and salt mixed in a well on the counter, kneaded until silky, rested, then rolled by machine or rolling pin and cut into noodles or sheets.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/2TwfHlYGrsY.json"
+  },
+  "cuisine": "Italian",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 35,
+  "cook_minutes": 3,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Pasta Dough Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/pasta-dough-recipe/ (6 servings; prep 35 min, cook 3 min, rest 30 min on the card; the card's steps say rest 1 to 3 hours at room temperature, or up to 24 hours in the fridge). The video gives the same amounts as the card: 2 cups (240 g) flour, 3 large eggs, 1/2 teaspoon salt, 1 tablespoon olive oil. Course: component (fresh pasta to be sauced or used in lasagna or ravioli), so no meal slots; servings are the card's 6. Not counted: the extra flour (up to 1/4 cup) he says to knead in only if the dough is too sticky (the card writes the flour as 2 to 2 1/4 cups for the same reason; he does not say he added it); the teaspoon of olive oil he suggests only if the dough stays dry; dusting flour or semolina for rolling and cutting; salt in the cooking water. Variations: he makes a second, identical batch with 00 flour (silkier and easier to roll by hand); we write one recipe, the all-purpose version, as on the card. He also shows rolling with a stand-mixer roller (setting 7, or 8 for very thin; the card says 6), cutting fettuccine, hand-rolling with a pin, forming nests to freeze (about 1 month; cook from frozen) and shaping garganelli on a gnocchi board. Cook in well-salted boiling water 3 to 5 minutes depending on thickness.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "2 cups (240 g) all-purpose flour (or 00 flour)",
+      "quantity": 240,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two cups or 240 grams of flour",
+      "t": 8.25
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg",
+      "text": "3 large eggs",
+      "quantity": 3,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "into my well, i'm adding three eggs",
+      "t": 72.66
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "1/2 teaspoon salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of salt",
+      "t": 80.79
+    },
+    {
+      "group": "Dough",
+      "ingredient": "olive-oil",
+      "text": "1 tablespoon olive oil",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "adding a tablespoon of olive oil",
+      "t": 83.73
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "Up to 1/4 cup more flour, only if the dough is too sticky",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "you can add in up to a quarter cup of flour",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 190.41
+    },
+    {
+      "group": "For rolling",
+      "ingredient": "semolina",
+      "text": "Flour or semolina, for dusting",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "you can also use semolina flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 433.41
+    },
+    {
+      "group": "For cooking",
+      "ingredient": "salt",
+      "text": "Salt, for the cooking water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "salt well",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water",
+      "t": 745.8
+    }
+  ],
+  "steps": [
+    {
+      "t": 8,
+      "text": "Pile the flour on a clean counter and make a wide, deep well in the middle with high walls."
+    },
+    {
+      "t": 72,
+      "text": "Crack the eggs into the well and add the salt and olive oil."
+    },
+    {
+      "t": 109,
+      "text": "Beat the eggs with a fork, gradually pulling in flour from the inside walls until the center thickens."
+    },
+    {
+      "t": 143,
+      "text": "Once the well can't hold, fold everything together with a bench scraper (or your hands) into a shaggy dough."
+    },
+    {
+      "t": 186,
+      "text": "If the dough feels wet or sticky, knead in extra flour a tablespoon at a time, up to 1/4 cup; if it stays dry, knead in about a teaspoon of olive oil."
+    },
+    {
+      "t": 273,
+      "text": "Knead by hand for 10 to 15 minutes, folding and pushing forward, until the dough is smooth, elastic and springs back when poked."
+    },
+    {
+      "t": 365,
+      "text": "Wrap the dough and let it rest 1 to 3 hours at room temperature, or refrigerate overnight."
+    },
+    {
+      "t": 424,
+      "text": "Cut the dough into 4 pieces. Flatten one piece, dust with flour or semolina and pass it through the widest roller setting two or three times; fold in thirds and pass again a couple of times."
+    },
+    {
+      "t": 484,
+      "text": "Work down one setting at a time, passing at least twice at each and dusting lightly, supporting the sheet on the back of your hand. Stop at setting 7 (or 8 for very thin); cut long sheets into manageable lengths."
+    },
+    {
+      "t": 562,
+      "text": "Use the sheets for lasagna or ravioli, or flour both sides and run them through a fettuccine cutter. Without a machine, roll the dough thin on a floured surface with a rolling pin, fold loosely with flour and cut into strips, then unfold them."
+    },
+    {
+      "t": 661,
+      "text": "To freeze, twirl portions into nests, freeze on parchment, then store airtight for about a month and cook from frozen."
+    },
+    {
+      "t": 742,
+      "text": "Cook in a large pot of well-salted boiling water for 3 to 5 minutes, depending on thickness, until tender."
+    }
+  ]
+}

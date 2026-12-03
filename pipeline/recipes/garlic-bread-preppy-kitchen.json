@@ -1,0 +1,148 @@
+{
+  "slug": "garlic-bread-preppy-kitchen",
+  "market": "US",
+  "title": "Easy Parsley Garlic Bread",
+  "summary": "Halved baguettes spread generously with butter in which minced garlic has been gently cooked, plus fresh parsley, then topped with Parmesan, baked briefly and broiled until golden.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/wBFrmiDDIek.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 10,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Easiest Garlic Bread Recipe!' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/garlic-bread/ (8 servings; prep 10 min, cook 10 min). Bread: in the video he uses two smaller baguettes and says the blog uses one much larger loaf; the card gives 1 loaf French bread, 16 oz (450 g). The butter, garlic, parsley and Parmesan amounts are the same in both, so we take the card's 450 g as the bread weight (estimated; about 225 g per smaller baguette). Butter: the video says 10 tablespoons of unsalted butter plus 1/4 teaspoon salt (he says he used unsalted butter today); the card says 10 tablespoons salted butter and also prints '(85 g)', which does not match 10 tablespoons (about 142 g), so we follow the video's 10 tablespoons and do not use the 85 g. Parsley: the video says 'three to four or so tablespoons'; we use the card's 3 tablespoons. Parmesan: the video and card both say 1/4 cup grated; we use the card's weight, 20 g, because freshly grated cheese is much lighter than USDA's packaged grated cup (100 g per cup). Baking: video 350°F for 5 minutes, then broil about 5 more minutes; the card says broil 1 to 2 minutes, so watch it. The bread can be buttered ahead and baked right before dinner.",
+  "ingredients": [
+    {
+      "group": "Bread",
+      "ingredient": "french-bread",
+      "text": "2 smaller baguettes (or 1 large 16 oz / 450 g loaf of French bread), halved lengthwise",
+      "quantity": 450,
+      "unit": "g",
+      "preparation": "halved lengthwise",
+      "basis": "estimated",
+      "evidence": "these are two smaller baguettes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/garlic-bread/",
+      "amount_note": "Video: two smaller baguettes, no weight. Card: '1 loaf French bread, 16 oz (450 g)', with the same butter, garlic, parsley and Parmesan amounts as the video. We use 450 g for the two baguettes (about 225 g each).",
+      "t": 17.31
+    },
+    {
+      "group": "Garlic butter",
+      "ingredient": "butter-unsalted",
+      "text": "10 tablespoons unsalted butter",
+      "quantity": 10,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "melt 10 tablespoons of butter",
+      "t": 82.95
+    },
+    {
+      "group": "Garlic butter",
+      "ingredient": "garlic",
+      "text": "4 garlic cloves, minced",
+      "quantity": 4,
+      "unit": "clove",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "you want four cloves for this",
+      "t": 35.72
+    },
+    {
+      "group": "Garlic butter",
+      "ingredient": "salt",
+      "text": "1/4 teaspoon salt (because the butter is unsalted)",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "i'm adding in a 1/4 teaspoon of salt",
+      "t": 194.52
+    },
+    {
+      "group": "Garlic butter",
+      "ingredient": "parsley",
+      "text": "3 tablespoons finely chopped flat-leaf parsley",
+      "quantity": 3,
+      "unit": "tbsp",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "three to four or so tablespoons of parsley",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/garlic-bread/",
+      "amount_note": "Video: 'three to four or so tablespoons'; card: '3 tablespoons finely chopped parsley', which we use.",
+      "t": 123.43
+    },
+    {
+      "group": "Topping",
+      "ingredient": "parmigiano-reggiano",
+      "text": "1/4 cup grated Parmesan (20 g)",
+      "quantity": 20,
+      "unit": "g",
+      "preparation": "freshly grated",
+      "basis": "stated",
+      "evidence": "1/4 cup of grated parmesan",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/garlic-bread/",
+      "amount_note": "Video: 1/4 cup grated Parmesan; card: '1/4 cup grated Parmesan (20 g)'. Same amount; we use the card's weight because USDA's grated cup (100 g) is packaged cheese and overstates fresh gratings.",
+      "t": 267.02
+    }
+  ],
+  "steps": [
+    {
+      "t": 6,
+      "text": "Heat the oven to 350°F."
+    },
+    {
+      "t": 9,
+      "text": "Split the bread lengthwise with a serrated knife and set the halves cut side up on a baking sheet."
+    },
+    {
+      "t": 33,
+      "text": "Smash and peel the garlic, then mince it finely."
+    },
+    {
+      "t": 80,
+      "text": "Melt the butter in a small skillet over medium-low heat. Meanwhile, finely chop the parsley."
+    },
+    {
+      "t": 169,
+      "text": "Add the garlic to the melted butter and cook about 2 minutes, stirring so it doesn't brown. Stir in the salt."
+    },
+    {
+      "t": 205,
+      "text": "Take the pan off the heat and stir in the parsley."
+    },
+    {
+      "t": 218,
+      "text": "Spoon the garlic butter over the cut sides of the bread, then brush it into any bare spots and pour over what's left."
+    },
+    {
+      "t": 267,
+      "text": "Scatter the grated Parmesan evenly over the top."
+    },
+    {
+      "t": 287,
+      "text": "Bake 5 minutes, then switch to broil and toast until the edges and cheese are golden (up to about 5 minutes; watch closely)."
+    },
+    {
+      "t": 300,
+      "text": "Slice into pieces and serve warm."
+    }
+  ]
+}

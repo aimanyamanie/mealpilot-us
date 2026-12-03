@@ -1,0 +1,251 @@
+{
+  "slug": "chicken-alfredo-preppy-kitchen",
+  "market": "US",
+  "title": "Creamy Chicken Alfredo",
+  "summary": "Pan-seared chicken breast sliced over fettuccine in an American-style Alfredo sauce of butter, heavy cream and plenty of garlic, thickened with finely grated Parmesan and loosened with pasta water.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/F7CU0qBdj04.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Chicken Alfredo Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/chicken-alfredo/ (6 servings; prep 10 min, cook 20 min, total 30 min). The video states nearly every amount. Garlic: the card says 3 cloves; he calls that a floor and uses 9 small cloves (about 1/4 cup minced), which we count. Black pepper on the chicken: he says 3/4 tsp salt and then 'same with the pepper', which is unclear; the card's 1/4 tsp is used. Searing fat: 1 tbsp butter and 2 tbsp olive oil are stated, but he drains the fat from the pan before making the sauce, so half of each is counted (our estimate; no house rule covers drained pan fat). Butter is unsalted per the card. Chicken: 1 lb boneless skinless breasts (the card gives 1 lb, no count); he halves thick breasts horizontally and sears them in two batches, about 7 minutes per side on his propane burner. He says you can double the chicken; not counted. Parmesan: 90 g (about 1 cup) finely grated on a microplane. Not counted: salt in the pasta water ('at least a couple teaspoons', house rule 4); the reserved pasta water (he reserves 1 cup, the card says 1/2 cup; added only as needed to loosen the sauce, amount used not stated); the parsley garnish (no amount here or on the card). He uses store-bought fettuccine and mentions homemade pasta as an option.",
+  "ingredients": [
+    {
+      "group": "Pasta",
+      "ingredient": "pasta-dry",
+      "text": "1 lb dried fettuccine",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "add one pound ... of fettuccini to my boiling water",
+      "t": 285.63
+    },
+    {
+      "group": "Pasta",
+      "ingredient": "salt",
+      "text": "At least 2 tsp salt for the pasta water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "add in at least a couple teaspoons",
+      "in_nutrition": false,
+      "excluded_reason": "salt in pasta-cooking water (house rule)",
+      "t": 16.253
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-breast-boneless",
+      "text": "1 lb boneless, skinless chicken breasts, halved horizontally if thick",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "we want a pound of chicken",
+      "t": 75.66
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "salt",
+      "text": "3/4 tsp salt",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "three quarters of a teaspoon",
+      "t": 123.33
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "black-pepper",
+      "text": "1/4 tsp ground black pepper",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "same with the pepper",
+      "qualifier": "ground",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-alfredo/",
+      "amount_note": "Video: 'same with the pepper', unclear whether that means the same 3/4 tsp. Card: '1/4 tsp ground black pepper', used.",
+      "t": 130.86
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "butter-unsalted",
+      "text": "1 tbsp butter, for searing (half counted)",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "one tablespoon of butter",
+      "amount_source": "our_estimate",
+      "amount_note": "1 tbsp stated (card: unsalted). He drains the fat from the pan after searing, so we count half (1/2 tbsp) as what stays on the chicken and in the pan (our estimate).",
+      "t": 154.853
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "olive-oil",
+      "text": "2 tbsp olive oil, for searing (half counted)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "two tablespoons of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "2 tbsp stated. He drains the fat from the pan after searing, so we count half (1 tbsp) as what stays on the chicken and in the pan (our estimate).",
+      "t": 156.75
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 cup (113 g) unsalted butter",
+      "quantity": 113,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one half a cup ... of butter, 113 grams",
+      "amount_note": "113 g from the video; unsalted from the card.",
+      "t": 324.293
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "heavy-cream",
+      "text": "2 cups (480 ml) heavy cream",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two cups of heavy cream, ... 480 mils",
+      "qualifier": "fluid",
+      "t": 328.02
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "9 cloves garlic, minced (card: 3, as a minimum)",
+      "quantity": 9,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "a conservative nine cloves of garlic",
+      "amount_note": "He uses 9 small cloves in the video (about 1/4 cup minced) and calls the card's 3 cloves 'an absolute floor'; the transcript wins.",
+      "t": 62.4
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of salt",
+      "t": 453.683
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "black-pepper",
+      "text": "1/2 tsp cracked black pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "half a teaspoon of ... cracked black pepper",
+      "qualifier": "ground",
+      "t": 453.683
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "parmigiano-reggiano",
+      "text": "90 g (1 cup) finely grated Parmesan",
+      "quantity": 90,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "i want 90 grams or one cup",
+      "t": 378.6
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "water",
+      "text": "Reserved pasta water, to loosen the sauce",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "reserve a cup ... of the pasta water",
+      "in_nutrition": false,
+      "excluded_reason": "added as needed; amount used not stated",
+      "t": 473.19
+    },
+    {
+      "group": "To finish",
+      "ingredient": "parsley",
+      "text": "Chopped fresh parsley, to sprinkle",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sprinkle ... of parsley",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 616.53
+    }
+  ],
+  "steps": [
+    {
+      "t": 6,
+      "text": "Bring a large pot of water to a boil over medium-high heat and salt it generously."
+    },
+    {
+      "t": 24,
+      "text": "Smash, peel and finely mince the garlic. If the chicken breasts are thick, slice them in half horizontally so they cook through in the pan."
+    },
+    {
+      "t": 121,
+      "text": "Season the chicken on both sides with salt and pepper."
+    },
+    {
+      "t": 154,
+      "text": "Heat the butter and olive oil in a large skillet over medium-high until the butter melts and sizzles. Sear the chicken in two batches, about 7 minutes per side, until golden and cooked through; set aside."
+    },
+    {
+      "t": 285,
+      "text": "Add the fettuccine to the boiling water and cook to al dente, stirring so it doesn't stick."
+    },
+    {
+      "t": 310,
+      "text": "Pour the fat out of the skillet and wipe it lightly, keeping the browned bits (wash it if they are blackened)."
+    },
+    {
+      "t": 323,
+      "text": "Add the butter, heavy cream and all the garlic and cook over medium, stirring often, until the butter melts."
+    },
+    {
+      "t": 413,
+      "text": "Turn the heat to low and simmer, stirring often, about 5 minutes until slightly thickened. Season with salt and pepper and keep simmering."
+    },
+    {
+      "t": 471,
+      "text": "Reserve a cup of pasta water, then drain the pasta."
+    },
+    {
+      "t": 528,
+      "text": "Over low heat, gradually whisk the finely grated Parmesan into the sauce until melted and smooth, then take it off the heat."
+    },
+    {
+      "t": 574,
+      "text": "Slice the chicken. Add the pasta to the sauce and toss to coat; if the sauce tightens, loosen it with a splash of hot pasta water."
+    },
+    {
+      "t": 616,
+      "text": "Top with the sliced chicken and a sprinkle of chopped parsley and serve."
+    }
+  ]
+}

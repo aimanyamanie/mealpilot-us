@@ -1,0 +1,161 @@
+{
+  "slug": "sourdough-bread-preppy-kitchen",
+  "market": "US",
+  "title": "Sourdough Bread (Dutch Oven Boule)",
+  "summary": "A crusty, open-crumbed sourdough loaf made from just starter, bread flour, water and salt, built with stretch-and-folds, a long bulk rise and an overnight cold proof, then baked in a very hot cast-iron pot.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/DiI-1PF_Mr0.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "servings": 16,
+  "servings_basis": "estimated",
+  "prep_minutes": 30,
+  "cook_minutes": 40,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Amazing Sourdough Bread Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/sourdough-bread/ (1 loaf; prep 9 hours, which includes the rises, cook 40 min, total 9 h 40 min). Every dough amount is stated in the video: 120 g starter, 310 ml (1 1/3 cups) water at 90°F, 500 g bread flour, 2 tsp fine sea salt. Salt: the card lists '16 grams fine sea salt, about 2 teaspoons' and says the loaf is salted at about 2.9% of the flour; the video says 2 teaspoons, and the transcript wins, so 2 tsp of salt (about 12 g at USDA's 6 g per tsp) is counted. If the card's 16 g is right, the loaf has about 4 g more salt (0.25 g per serving). Servings: the card gives 1 loaf, not portions. We set 16 slices (estimated): about 942 g of dough bakes to roughly 800 g, about 16 x 50 g (the usual US bread serving). Course: a crusty loaf eaten as bread (he serves it with butter and salt), so side with breakfast, lunch and dinner slots rather than a component (our call, as for the existing sourdough boule). Times: cook 40 min is stated (20 min covered at 500°F, then 20 min uncovered at 450°F; the card adds 195-205°F inside). prep_minutes 30 is our estimate of hands-on work (mixing, four stretch-and-fold sets, shaping, scoring); the card's 9-hour prep includes the rises. Not in the times (house rule 13): 1 h autolyse rest; stretch-and-folds 20 min apart (four sets, or just two); bulk rise 6-12 h on the counter (he does about 6 h), faster in a warm spot; cold proof in the fridge up to 36 h (he does 12 h), or a short room-temperature rise then 1 h in the fridge; about 1 h on the counter while the pot preheats for 1 h at 500°F; cooling completely. Starter: he opens with a short sketch of how to make a starter (1/4 cup filtered water and 1/2 cup whole wheat flour, then feedings of 1/2 cup all-purpose flour and 1/4 cup water over 4-5 days, discarding some); that is a separate process and is not counted. Only the 120 g of active starter in the dough counts (sourdough-starter slug, a bread-flour proxy that overstates the starter's energy because a starter is about half water). Water: 310 ml stated (the card writes 310 grams). Excluded: flour sprinkled on the dough while shaping, on the towel-lined bowl and on the bottom before baking (dusting flour, house rule 15); the water used to wet hands; and the butter and salt he spreads on a slice to taste it (served alongside, no amount).",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "sourdough-starter",
+      "text": "120 g (1/2 cup) active sourdough starter",
+      "quantity": 120,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "half a cup ... or 120 grams of starter",
+      "t": 90.39
+    },
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "1 1/3 cups (310 ml) warm filtered water, about 90°F",
+      "quantity": 310,
+      "unit": "ml",
+      "basis": "stated",
+      "evidence": "1 1/3 cups or 310 mils ... of 90 degree, so warm, not hot water",
+      "t": 119.49
+    },
+    {
+      "group": "Dough",
+      "ingredient": "bread-flour",
+      "text": "500 g (4 cups plus 2 tbsp) bread flour",
+      "quantity": 500,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "adding 500 grams or four cups ... plus two tablespoons of bread flour",
+      "t": 154.89
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "2 tsp fine sea salt (card: 16 g)",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of fine sea salt",
+      "amount_note": "Video: 2 teaspoons, counted. The card says 16 g, 'about 2 teaspoons'; at USDA's 6 g per tsp, 2 tsp is about 12 g.",
+      "t": 183.75
+    },
+    {
+      "group": "Shaping",
+      "ingredient": "bread-flour",
+      "text": "Flour for dusting the dough, towel and bowl",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "Grab a little bit of flour",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 597.6
+    },
+    {
+      "group": "To serve",
+      "ingredient": "butter-unsalted",
+      "text": "Butter and a sprinkle of salt, for the slices",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "Slather in butter, sprinkle with salt",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side; amount not stated",
+      "t": 969.15
+    }
+  ],
+  "steps": [
+    {
+      "t": 7,
+      "text": "The night before, take your starter out of the fridge, feed it and leave it on the counter so it is active and bubbly when you mix."
+    },
+    {
+      "t": 90,
+      "text": "Put 120 g of active starter in a large bowl and stir in 310 ml of warm (about 90°F) chlorine-free water until the starter is broken up."
+    },
+    {
+      "t": 154,
+      "text": "Add the bread flour and fine sea salt and mix with a wet hand or spatula just until a shaggy dough forms; some dry flour can remain."
+    },
+    {
+      "t": 256,
+      "text": "Cover with a damp towel and let it rest at room temperature for about an hour (autolyse)."
+    },
+    {
+      "t": 289,
+      "text": "With wet hands, lift one side of the dough and fold it over, turn the bowl a quarter turn and repeat for four folds. Cover and rest 20 minutes."
+    },
+    {
+      "t": 372,
+      "text": "Repeat the set of four stretches and folds every 20 minutes, about four sets in all (two is fine for a less chewy loaf)."
+    },
+    {
+      "t": 484,
+      "text": "Shape the dough into a rough ball, put it in a clean bowl, cover and let it rise 6-12 hours on the counter (or less in a warm spot) until well puffed and a wet fingertip poke springs back mostly."
+    },
+    {
+      "t": 577,
+      "text": "Loosen the dough with a wet spatula and turn it out onto the counter. Dust the top with flour, flip it, gather the edges into the middle and pinch them together."
+    },
+    {
+      "t": 641,
+      "text": "Flip it seam-side down and drag it toward you on the counter, turning as you go, to make a tight ball. Dust lightly with flour."
+    },
+    {
+      "t": 681,
+      "text": "Line a small round bowl or colander with a smooth towel, flour it well and set the dough in smooth side down. Cover and refrigerate up to 36 hours (he does 12) for more sour flavor."
+    },
+    {
+      "t": 752,
+      "text": "Take the dough out to warm up on the counter while a cast-iron pot with its lid preheats in a 500°F oven for about an hour (use an old pot; it will darken)."
+    },
+    {
+      "t": 830,
+      "text": "Dust the bottom with flour, put parchment on top, flip the loaf out onto it, remove the towel and score the top shallowly."
+    },
+    {
+      "t": 869,
+      "text": "Using the parchment as a sling, lower the loaf into the hot pot, cover and bake 20 minutes at 500°F."
+    },
+    {
+      "t": 908,
+      "text": "Lower the oven to 450°F, take off the lid and bake about 20 minutes more, until deep golden brown."
+    },
+    {
+      "t": 919,
+      "text": "Lift the loaf out with the parchment and cool it completely on a wire rack before slicing."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "slug": "chicken-wings-preppy-kitchen",
+  "market": "US",
+  "title": "Easy Baked Chicken Wings",
+  "summary": "Split wings patted dry and tossed with a garlic powder, paprika, pepper and baking powder rub, baked hot until crisp, then tossed with melted butter and the pan drippings.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/nbIwmixBIxk.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Chicken Wings Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/chicken-wings/ (6 servings; prep 10 min, cook 20 min, cool 10 min). Servings and times are the card's; he bakes at 425°F for about 20 minutes (bigger wings longer, to 165°F inside), with an optional 2-3 minute broil at the end. Every amount is stated in the video and matches the card: 2 tsp garlic powder, 2 tsp paprika (smoked or regular), 2 tsp ground pepper, 1 tsp salt (kosher per the card), 1 Tbsp baking powder, about 4 lb wings, 1/4 cup butter. Wings: about 4 lb, entered as bought, bone-in (house rule 12); he buys whole wings, splits them and removes the tips (for stock), and the card says '4 pounds chicken wings, split with tips removed'; the lead converts to edible weight. The rub: he sets a spoonful aside, tosses the wings in the rest and sprinkles what is left in the bowl over the top; the whole rub is counted as going on the wings. Butter: melted and mixed with the scraped pan drippings, then drizzled over the wings and tossed; made for the dish and fully used, so counted in full. He adds 'a little bit more salt' to the butter; we estimate 1/4 tsp table salt (house rule 4). Garlic salt and fresh garlic in the butter are only mentioned, not added; not included. The baking spray used to grease the sheet has no amount and is not counted. Ranch is mentioned but not served; not included.",
+  "ingredients": [
+    {
+      "group": "Spice rub",
+      "ingredient": "garlic-powder",
+      "text": "2 tsp garlic powder",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of garlic powder",
+      "t": 20.34
+    },
+    {
+      "group": "Spice rub",
+      "ingredient": "paprika",
+      "text": "2 tsp paprika (smoked or regular)",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "adding two teaspoons of paprika",
+      "t": 22.619
+    },
+    {
+      "group": "Spice rub",
+      "ingredient": "black-pepper",
+      "text": "2 tsp ground black pepper",
+      "quantity": 2,
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "two teaspoons of ground pepper",
+      "t": 28.74
+    },
+    {
+      "group": "Spice rub",
+      "ingredient": "kosher-salt",
+      "text": "1 tsp kosher salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one teaspoon of salt",
+      "amount_note": "Amount from the video; the card specifies kosher salt.",
+      "t": 45.0
+    },
+    {
+      "group": "Spice rub",
+      "ingredient": "baking-powder",
+      "text": "1 Tbsp baking powder",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a tablespoon of baking powder",
+      "t": 49.32
+    },
+    {
+      "group": "Wings",
+      "ingredient": "chicken-wing",
+      "text": "About 4 lb chicken wings, split into drums and flats, tips removed, patted dry",
+      "quantity": 1125,
+      "unit": "g",
+      "preparation": "split, tips removed, patted dry",
+      "basis": "stated",
+      "evidence": "you want about four pounds",
+      "amount_note": "As bought, bone-in. Video: 'about four pounds' (whole wings or pre-split); card: '4 pounds chicken wings (1.8 kg), split with tips removed'. As bought: 4 lb = 1814 g. Counted 1125 g after 38% bone and connective tissue, USDA SR28 refuse for NDB 05100 (tips included in the as-bought weight).",
+      "t": 81.9
+    },
+    {
+      "group": "Butter finish",
+      "ingredient": "butter-unsalted",
+      "text": "1/4 cup unsalted butter, melted",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a quarter cup of butter",
+      "amount_note": "Video: a quarter cup of butter (he says salted works too); card: 1/4 cup unsalted butter, melted. Mixed with the pan drippings and all tossed with the wings.",
+      "t": 261.12
+    },
+    {
+      "group": "Butter finish",
+      "ingredient": "salt",
+      "text": "A little more salt, stirred into the butter",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "i'm going to add a little bit more salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video; not on the card. Our estimate: 1/4 tsp table salt (house rule 4).",
+      "t": 329.639
+    }
+  ],
+  "steps": [
+    {
+      "t": 6,
+      "text": "Heat the oven to 425°F and grease a rimmed baking sheet with baking spray."
+    },
+    {
+      "t": 13,
+      "text": "In a large bowl, whisk the garlic powder, paprika, pepper, salt and baking powder."
+    },
+    {
+      "t": 74,
+      "text": "If using whole wings, cut through the joints to separate the drums and flats, and remove the tips (save them for stock)."
+    },
+    {
+      "t": 160,
+      "text": "Pat the wings very dry with paper towels. Put them in the bowl with the rub and toss until coated, sprinkling any rub left in the bowl over the top."
+    },
+    {
+      "t": 210,
+      "text": "Spread the wings on the sheet with space between them so they roast rather than steam. Bake about 20 minutes, until 165°F inside; larger wings take longer. For extra crispness, broil 2 to 3 minutes at the end."
+    },
+    {
+      "t": 259,
+      "text": "Shortly before they're done, melt the butter in the microwave at half power."
+    },
+    {
+      "t": 271,
+      "text": "Move the wings to a large bowl. Scrape the spiced drippings from the pan into the butter, add a little salt, then drizzle over the wings and toss to coat."
+    }
+  ]
+}

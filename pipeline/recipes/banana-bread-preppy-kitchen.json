@@ -1,0 +1,184 @@
+{
+  "slug": "banana-bread-preppy-kitchen",
+  "market": "US",
+  "title": "Brown Sugar Banana Bread",
+  "summary": "A tender loaf of creamed butter and brown sugar with a hint of cinnamon, made with bananas baked in their peels until soft so any bananas can be used right away.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Ob8eL4mMOys.json"
+  },
+  "cuisine": "American",
+  "course": "snack",
+  "meal_slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 10,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 50,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Banana Bread Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/banana-bread/ ('Moist Banana Bread Recipe'; 'Servings: 10 servings / 1 loaf'; prep 10 minutes, cook 50 minutes, cool 20 minutes, total 1 hour 20 minutes; 9x5-inch loaf pan, 350°F). Servings and times are the card's (rule 15: 10 slices from one loaf); the video bakes 50-60 minutes. Not in the times: baking the bananas in their peels first (350°F, 10-12 minutes) and cooling them, and the 20-minute cool in the pan. The video states the flour, salt, cinnamon, baking soda, brown sugar, butter and vanilla. The card is a slightly updated version: 210 g flour (video 215 g) and 165 g brown sugar (video 150 g); the video amounts are used. Taken from the card because the video gives no amount: the bananas (1 3/4 cups / 430 g mashed, about 3 large) and the eggs (he cracks in 'our eggs' one at a time without a count; card: 2 large eggs). We judged the card close enough to the video's version to call these stated (judgment call). Bananas: entered as mashed flesh with the raw-banana slug; his are baked in the peel until blackened and pudding-soft, which loses a little water (minor). Salt: kosher salt in the video (he says to halve it if using fine salt; the card just says salt). Brown sugar: 3/4 cup packed, 150 g in the video; light or dark per the card. Pan: he says 'nine by 13 inch loaf pan', a slip; the card says 9x5-inch loaf pan. Not counted: the butter for greasing the pan (very light, no amount); he says parchment or baking spray also work.",
+  "ingredients": [
+    {
+      "group": "Dry ingredients",
+      "ingredient": "flour-all-purpose",
+      "text": "1 3/4 cups (215 g) all-purpose flour",
+      "quantity": 215,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 3/4 cups of flour ... that's 215 grams",
+      "amount_note": "Video: 215 g; the card now says 210 g ('1¾ cups all-purpose flour (210g)'). The transcript wins.",
+      "t": 37.13
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "kosher-salt",
+      "text": "1 tsp kosher salt (half as much if fine salt)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "using a teaspoon of kosher salt",
+      "t": 52.43
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "cinnamon",
+      "text": "1/2 tsp ground cinnamon",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "1/2 teaspoon of ground cinnamon",
+      "t": 63.83
+    },
+    {
+      "group": "Dry ingredients",
+      "ingredient": "baking-soda",
+      "text": "1 tsp baking soda",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a teaspoon of baking soda",
+      "t": 71.35
+    },
+    {
+      "group": "Batter",
+      "ingredient": "banana",
+      "text": "1 3/4 cups (430 g) mashed very ripe bananas (about 3 large), baked in the peel first",
+      "quantity": 430,
+      "unit": "g",
+      "preparation": "baked in the peel at 350°F for 10-12 minutes, cooled, peeled and mashed",
+      "basis": "stated",
+      "evidence": "plop those bananas in there",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/banana-bread/",
+      "amount_note": "No amount in the video. Card: '1¾ cups mashed ripe bananas (430g/about 3 large bananas)'; the card's grams are used.",
+      "t": 88.69
+    },
+    {
+      "group": "Batter",
+      "ingredient": "brown-sugar",
+      "text": "3/4 cup (150 g) brown sugar, packed",
+      "quantity": 150,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "3/4 of a cup of brown sugar packed tightly ... that's 150 grams",
+      "amount_note": "Video: 150 g; the card now says 165 g ('¾ cup light or dark brown sugar (165g)'). The transcript wins.",
+      "t": 143.59
+    },
+    {
+      "group": "Batter",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 cup unsalted butter, room temperature",
+      "quantity": "1/2",
+      "unit": "cup",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "half cup of room temperature ... unsalted butter",
+      "t": 149.49
+    },
+    {
+      "group": "Batter",
+      "ingredient": "egg",
+      "text": "2 large eggs, room temperature",
+      "quantity": 2,
+      "unit": "large",
+      "preparation": "room temperature",
+      "basis": "stated",
+      "evidence": "crack our eggs in one at a time",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/banana-bread/",
+      "amount_note": "Video: 'our eggs', no count. Card: '2 large eggs'.",
+      "t": 196.77
+    },
+    {
+      "group": "Batter",
+      "ingredient": "vanilla-extract",
+      "text": "1 tsp vanilla extract",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a teaspoon of a nice vanilla",
+      "t": 205.16
+    },
+    {
+      "group": "Pan",
+      "ingredient": "butter-unsalted",
+      "text": "Butter for greasing the pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "just really lightly with butter",
+      "in_nutrition": false,
+      "excluded_reason": "greasing the pan; amount not stated",
+      "t": 301.55
+    }
+  ],
+  "steps": [
+    {
+      "t": 13,
+      "text": "If the bananas are not overripe, bake them in their peels on a baking sheet at 350°F for 10-12 minutes, until black and very soft inside. Let them cool."
+    },
+    {
+      "t": 37,
+      "text": "Whisk the flour, salt, cinnamon and baking soda and set aside."
+    },
+    {
+      "t": 88,
+      "text": "Peel the bananas into a bowl and mash them to a paste, leaving some chunks if you like."
+    },
+    {
+      "t": 143,
+      "text": "Beat the butter, then add the brown sugar, breaking up any lumps, and cream until lighter and fluffy."
+    },
+    {
+      "t": 192,
+      "text": "Scrape the bowl, then beat in the eggs one at a time, followed by the vanilla. A slightly broken-looking batter is fine."
+    },
+    {
+      "t": 227,
+      "text": "Mix in the mashed bananas."
+    },
+    {
+      "t": 256,
+      "text": "Fold in the dry ingredients by hand just until combined, without overmixing."
+    },
+    {
+      "t": 299,
+      "text": "Lightly grease a 9x5-inch loaf pan with butter, spread in the batter and level it."
+    },
+    {
+      "t": 327,
+      "text": "Bake at 350°F for 50-60 minutes, until a skewer in the center comes out clean and the top springs back."
+    }
+  ]
+}

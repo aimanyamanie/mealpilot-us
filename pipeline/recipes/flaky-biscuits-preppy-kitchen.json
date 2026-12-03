@@ -1,0 +1,152 @@
+{
+  "slug": "flaky-biscuits-preppy-kitchen",
+  "market": "US",
+  "title": "Tall, Flaky Butter Biscuits",
+  "summary": "Hand-mixed biscuits with plenty of cold butter and cold milk, folded and stacked four times for layers, frozen briefly, then baked tall and golden.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/u9rjIag6W-s.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Flaky Biscuits' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/biscuit-recipe/ (servings 'about 12', prep 25 min, cook 20 min, 425°F; the video gives no oven temperature). Servings: 12 from the card; the video does not count the biscuits (one biscuit per serving, house rule 15). All dough amounts are stated in the video and match the card except salt: the video says 2 tsp, the card 2 1/2 tsp; the video wins. Butter: 'cold butter' in the video, unsalted on the card, which we use. Milk: 'cold milk' in both, no fat level; whole milk assumed. Not in the times: at least 20 minutes in the freezer before baking (the cut biscuits can also be frozen and baked later). His first bake toppled because the dough was over an inch thick; he re-made them at an inch or a little less (about 3/4 inch). Not counted: flour for the counter and the cutter (dusting flour, house rule 15). The card's optional melted butter brushed on after baking is not stated in the video (he only mentions 'one final touch'), so it is left out; so is the butter he likes to eat them with.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "4 cups (480 g) all-purpose flour",
+      "quantity": 480,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "four cups ... or 480 grams of all purpose flour",
+      "t": 7.463
+    },
+    {
+      "group": "Dough",
+      "ingredient": "baking-powder",
+      "text": "1 Tbsp baking powder",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of baking powder",
+      "t": 27.704
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "2 tsp salt",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "Two teaspoons of salt",
+      "amount_note": "Video: 2 tsp; card: 2 1/2 tsp. The video wins.",
+      "t": 31.98
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "2 Tbsp granulated sugar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two tablespoons of granulated sugar",
+      "t": 37.68
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "1 cup (226 g) very cold butter, cubed",
+      "quantity": 226,
+      "unit": "g",
+      "preparation": "very cold, cubed",
+      "basis": "stated",
+      "evidence": "one cup ... or 226 grams of cold butter",
+      "amount_note": "Type not said in the video; the card says unsalted.",
+      "t": 44.091
+    },
+    {
+      "group": "Dough",
+      "ingredient": "milk-whole",
+      "text": "1 1/3 cups (320 ml) cold milk",
+      "quantity": 320,
+      "unit": "ml",
+      "preparation": "cold",
+      "basis": "stated",
+      "evidence": "one and a third cups or 320 mils",
+      "amount_note": "Fat level not said in the video or on the card; whole milk assumed.",
+      "t": 206.02
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour for the counter and the cutter",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "onto your floured counter",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 257.31
+    }
+  ],
+  "steps": [
+    {
+      "t": 7,
+      "text": "Whisk the flour, baking powder, salt and sugar in a large bowl."
+    },
+    {
+      "t": 44,
+      "text": "Cut the very cold butter into cubes and toss them in the flour so they don't clump."
+    },
+    {
+      "t": 117,
+      "text": "With your hands, break and press the butter into the flour until crumbly, leaving pieces between pea and almond size. Chill the bowl briefly if the butter softens."
+    },
+    {
+      "t": 200,
+      "text": "Pour in the cold milk, spreading it around, and mix just until moistened; the dough will look wet and shaggy."
+    },
+    {
+      "t": 257,
+      "text": "Turn it onto a floured counter and pat into a rectangle about 1 inch thick."
+    },
+    {
+      "t": 289,
+      "text": "Fold it over, cut it in half, stack the halves and pat out again. Repeat for four folds in all."
+    },
+    {
+      "t": 386,
+      "text": "Pat to a final rectangle about 3/4 to 1 inch thick; thicker biscuits may topple."
+    },
+    {
+      "t": 407,
+      "text": "Cut rounds with a floured cutter, pressing straight down without sealing the edges, flouring and wiping the cutter each time. Set on a baking sheet and use the scraps too."
+    },
+    {
+      "t": 478,
+      "text": "Freeze the biscuits for at least 20 minutes (they can also be frozen and baked later)."
+    },
+    {
+      "t": 493,
+      "text": "Bake about 20 minutes, until golden brown."
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "slug": "eggs-benedict-preppy-kitchen",
+  "market": "US",
+  "title": "Easy Eggs Benedict",
+  "summary": "Toasted English muffin halves topped with seared Canadian bacon and a poached egg, finished with a quick whisked hollandaise and chives.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/c8T_gtzHa5g.json"
+  },
+  "cuisine": "American",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Eggs Benedict Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/eggs-benedict/ (4 servings; prep 5 min, cook 20 min, total 25 min). One serving is one English muffin half with two slices of Canadian bacon, one poached egg and hollandaise. The video states every hollandaise amount, and they match the card (the card says unsalted butter). From the card: 4 large eggs to poach (the video shows two cracked into bowls and four muffin halves, no count), 2 English muffins (114 g) and 8 slices Canadian bacon (136 g; the video uses two slices per muffin half). The hollandaise is a quick version: yolks whisked pale, then lemon, seasonings and melted butter whisked in off the heat; it is made for these four and spooned on generously, so it is counted in full. Cayenne is his first choice; paprika is the alternative. He says the raw yolks can be pasteurized first. Not counted: the 1/4 tsp vinegar in the poaching water and the chive garnish (no amount). English muffins are store-bought in the video (he also has a homemade recipe). Variations he mentions: regular bacon or smoked salmon instead of Canadian bacon, white pepper instead of black, and a coddled egg instead of poaching. Poach 3-5 minutes in barely simmering water.",
+  "ingredients": [
+    {
+      "group": "Hollandaise",
+      "ingredient": "butter-unsalted",
+      "text": "1/4 cup unsalted butter, melted",
+      "quantity": "1/4",
+      "unit": "cup",
+      "preparation": "melted",
+      "basis": "stated",
+      "evidence": "melt a quarter cup of butter",
+      "t": 7.86
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "egg-yolk",
+      "text": "4 egg yolks",
+      "quantity": 4,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "I'm gonna separate four eggs ... I'm using the egg yolks",
+      "t": 17.1
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "lemon-juice",
+      "text": "1 Tbsp fresh lemon juice",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "one tablespoon of fresh lemon juice",
+      "t": 86.61
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "salt",
+      "text": "1/4 tsp salt",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a quarter teaspoon of salt",
+      "t": 100.2
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "cayenne",
+      "text": "1/8 tsp cayenne (or paprika)",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "An eighth of a teaspoon of cayenne",
+      "t": 104.4
+    },
+    {
+      "group": "Hollandaise",
+      "ingredient": "black-pepper",
+      "text": "1/8 tsp black pepper",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "an eighth of a teaspoon of black pepper",
+      "t": 109.129
+    },
+    {
+      "group": "Poached eggs",
+      "ingredient": "white-vinegar",
+      "text": "1/4 tsp vinegar, for the poaching water",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "stir in a quarter teaspoon of vinegar",
+      "in_nutrition": false,
+      "excluded_reason": "in the poaching water, not eaten",
+      "t": 347.85
+    },
+    {
+      "group": "Poached eggs",
+      "ingredient": "egg",
+      "text": "4 large eggs, very fresh",
+      "quantity": 4,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "let's crack our egg into a small bowl",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/eggs-benedict/",
+      "amount_note": "No count in the video (one egg per muffin half, four halves); card: '4 large eggs'.",
+      "t": 253.463
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "english-muffin",
+      "text": "2 English muffins, split with a fork and toasted",
+      "quantity": 114,
+      "unit": "g",
+      "preparation": "split and toasted",
+      "basis": "stated",
+      "evidence": "for those English muffins",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/eggs-benedict/",
+      "amount_note": "The video toasts four halves; card: '2 English muffins (114g)'. We use the card's weight.",
+      "t": 290.61
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "canadian-bacon",
+      "text": "8 slices Canadian bacon",
+      "quantity": 136,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "grab two slices of your Canadian bacon",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/eggs-benedict/",
+      "amount_note": "The video uses two slices per muffin half (four halves); card: '8 slices Canadian bacon (136g)'. We use the card's weight.",
+      "t": 431.55
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "chives",
+      "text": "Chopped fresh chives, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "Garnish with some fresh chives",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 447.42
+    }
+  ],
+  "steps": [
+    {
+      "t": 5,
+      "text": "Melt the butter in a small pot over medium heat. Meanwhile, separate the four egg yolks (save the whites for another use)."
+    },
+    {
+      "t": 36,
+      "text": "Whisk the yolks by hand or with a mixer until thick and pale yellow."
+    },
+    {
+      "t": 84,
+      "text": "Whisk in the lemon juice, then the salt, cayenne and black pepper."
+    },
+    {
+      "t": 144,
+      "text": "Drizzle in the melted butter while whisking, about a minute, until the hollandaise is thick. Set aside."
+    },
+    {
+      "t": 276,
+      "text": "Bring a large pot of water to a boil, then lower it to the gentlest simmer. Heat a large pan over medium-high and split the English muffins with a fork."
+    },
+    {
+      "t": 311,
+      "text": "Sear the Canadian bacon about 2 minutes per side, in batches."
+    },
+    {
+      "t": 345,
+      "text": "Stir the vinegar into the simmering water, tip in each egg from a small bowl and poach 3-5 minutes, depending on how runny you want the yolk. Toast the muffin halves meanwhile."
+    },
+    {
+      "t": 430,
+      "text": "On each muffin half, layer two slices of Canadian bacon and a poached egg, spoon over plenty of hollandaise and garnish with chives."
+    }
+  ]
+}

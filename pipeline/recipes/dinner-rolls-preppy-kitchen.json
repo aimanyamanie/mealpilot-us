@@ -1,0 +1,246 @@
+{
+  "slug": "dinner-rolls-preppy-kitchen",
+  "market": "US",
+  "title": "Soft Buttery Dinner Rolls",
+  "summary": "Pillowy, slightly sweet yeast rolls enriched with milk, butter, sugar and an egg, shaped into 15 tight balls, baked in a glass dish and brushed with butter.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/zIc3LaFCMKg.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 15,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Quick Dinner Rolls Recipe' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/dinner-rolls/ (Dinner Rolls; 15 rolls; prep 15 min, cook 20 min, rise 1 hr 45 min, total 2 hr 20 min). It matches the video's ingredients and amounts. Servings: 15 rolls, stated in the video (15 pieces of about 55 g) and on the card; one roll is one serving. Times: prep 15 and cook 20 from the card; the two rises (45-60 min, then 30-45 min) are left out of prep (house rule 13). Flour: the dough gets 420 g plus the 2 Tbsp he adds to fix stickiness (counted, since it goes into the dough). Flour for the work surface, oil for the bowl and butter for the dish have no amounts and are left out. The 2 Tbsp of butter brushed on after baking is optional on the card but he does it, so it counts. The final sprinkle of salt is optional with no amount; left out. Butter is entered as unsalted per the card (the video just says butter). Milk is whole milk (video and card). Variations he mentions but does not make: 2-3 Tbsp fresh herbs such as rosemary or thyme, up to a head of roasted garlic, or about 1/4 cup cheese, kneaded in before the first rise; and an overnight rise in the fridge after shaping. Not included (one recipe per video). He notes a metal pan gives a crustier roll than glass or ceramic.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "milk-whole",
+      "text": "1 cup (240 ml) whole milk, warmed to about 110°F",
+      "quantity": 1,
+      "unit": "cup",
+      "preparation": "warmed to about 110°F",
+      "basis": "stated",
+      "evidence": "1 cup of whole milk 240 ms",
+      "t": 59.32
+    },
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "1 packet (7 g) instant yeast",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one packet of instant yeast",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/dinner-rolls/",
+      "amount_note": "Video: one packet of instant yeast. Card: '1 packet (0.25 oz / 7 g) instant yeast, rapid rise'; the card's 7 g is used.",
+      "t": 80.64
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "1 1/2 cups (180 g) all-purpose flour, for the first mix",
+      "quantity": 180,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one and 1 2 cups or 180 g",
+      "amount_note": "Part of the 3 1/2 cups (420 g) total; the transcript gives the grams.",
+      "t": 22.359
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "5 Tbsp (71 g) softened butter",
+      "quantity": 71,
+      "unit": "g",
+      "preparation": "softened",
+      "basis": "stated",
+      "evidence": "5 tablespoons or seven 71 g of softened butter",
+      "amount_note": "Video: 5 Tbsp or 71 g; the card says unsalted.",
+      "t": 116.68
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "3 Tbsp granulated sugar",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "sugar sugar really gives you a softer texture ... so three tablespoons",
+      "t": 141.4
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg",
+      "text": "1 large egg",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one egg for a little bit of richness",
+      "amount_note": "Video: one egg; card: 1 large egg, room temperature.",
+      "t": 155.68
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one teaspoon of salt",
+      "t": 161.879
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "1 3/4 cups (210 g) all-purpose flour, for the dough hook",
+      "quantity": 210,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 and 3 4 or 210 gram of allpurpose",
+      "amount_note": "Rest of the 3 1/2 cups (420 g) total; he adds it at 231 s.",
+      "t": 28.96
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "About 2 Tbsp extra flour, added because the dough was sticky",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "that was just two tablespoons of flour",
+      "amount_note": "He adds 1 Tbsp, then a second, until the dough no longer sticks to a clean finger; mixed into the dough, so counted. The card says to add it only if needed.",
+      "t": 335.16
+    },
+    {
+      "group": "Dough",
+      "ingredient": "canola-oil",
+      "text": "A little oil for the rising bowl",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "you don't need tons of oil",
+      "in_nutrition": false,
+      "excluded_reason": "greasing the bowl, amount not stated",
+      "t": 420.12
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour for the work surface",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly flour our surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 480.319
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "Butter (or baking spray) for the 9x13-inch dish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "i buttered my 99 by 13in pan",
+      "in_nutrition": false,
+      "excluded_reason": "greasing the pan, amount not stated",
+      "t": 598.519
+    },
+    {
+      "group": "Finish",
+      "ingredient": "butter-unsalted",
+      "text": "About 2 Tbsp butter, brushed on the hot rolls",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "brush with about two tablespoons or so of butter",
+      "amount_note": "Video: about 2 Tbsp; card: '2 tablespoons unsalted butter, melted (optional)'. He brushes it on in the video, so it counts (house rule 11).",
+      "t": 703.88
+    },
+    {
+      "group": "Finish",
+      "ingredient": "salt",
+      "text": "A sprinkle of salt on top (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sprinkle of added salt is optional",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 715.56
+    }
+  ],
+  "steps": [
+    {
+      "t": 6,
+      "text": "Weigh out 420 g (3 1/2 cups) of all-purpose flour in two bowls: 180 g for the first mix and 210 g for later. If using cups, fluff, spoon in and level; do not scoop."
+    },
+    {
+      "t": 56,
+      "text": "In a stand-mixer bowl (warmed with hot water on a cold day), stir the warm milk (about 110°F) with the instant yeast."
+    },
+    {
+      "t": 110,
+      "text": "Add the 180 g of flour, the softened butter a spoonful at a time, the sugar, the egg and the salt. Mix with the paddle on medium-low for about a minute until combined."
+    },
+    {
+      "t": 229,
+      "text": "Switch to the dough hook, add the remaining 210 g of flour and mix on medium for about 2 minutes."
+    },
+    {
+      "t": 257,
+      "text": "If the dough sticks to a clean finger, add flour 1 Tbsp at a time (about 2 Tbsp here), mixing a minute between additions, until it is tacky but not sticky."
+    },
+    {
+      "t": 345,
+      "text": "Mix about 2 minutes more, until the dough gathers around the hook. Add herbs, cheese or garlic now if you like."
+    },
+    {
+      "t": 411,
+      "text": "Turn the dough in a lightly oiled bowl, cover with a damp cloth and let it rise somewhere warm for 45 to 60 minutes, until doubled."
+    },
+    {
+      "t": 475,
+      "text": "Punch the dough down, turn it onto a lightly floured surface and divide it into 15 pieces of about 55 g."
+    },
+    {
+      "t": 547,
+      "text": "Pinch the edges of each piece together, then roll it seam-side down on a clean, unfloured counter under a cupped hand into a tight ball."
+    },
+    {
+      "t": 598,
+      "text": "Butter a 9x13-inch glass or ceramic dish and set the balls in rows of three with a little space between them."
+    },
+    {
+      "t": 648,
+      "text": "Cover and let rise 30 to 45 minutes until about doubled; heat the oven to 350°F toward the end. (Or refrigerate overnight at this point and bake the next day.)"
+    },
+    {
+      "t": 684,
+      "text": "Bake at 350°F for about 20 minutes, until deep golden."
+    },
+    {
+      "t": 700,
+      "text": "Brush the hot rolls with about 2 Tbsp of butter, sprinkle with a little salt if you like, and let them cool slightly before serving."
+    }
+  ]
+}

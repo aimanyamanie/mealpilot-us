@@ -1,0 +1,335 @@
+{
+  "slug": "chicken-enchiladas-preppy-kitchen",
+  "market": "US",
+  "title": "Chicken Enchiladas with Homemade Red Sauce",
+  "summary": "Flour tortillas rolled around shredded chicken cooked with onion, garlic and a quick homemade chili-tomato enchilada sauce, then covered in more sauce and Mexican-blend cheese and baked until melty.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/jRlTxTNRo1s.json"
+  },
+  "cuisine": "Tex-Mex",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 20,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Chicken Enchiladas' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/chicken-enchiladas/ (servings 8; prep 15 min, cook 20 min, total 35 min). Its sauce is a separate card, https://preppykitchen.com/enchilada-sauce/ (yield 3 cups; prep 5 min, cook 5 min), which the enchilada card calls for as '1 batch homemade enchilada sauce, or 2 (10-ounce/285g) cans, divided'. Servings: 8 enchiladas = 8 servings, stated on the card and matching the video (eight tortillas). Times are the card's; the sauce adds about 10 minutes but is made while the onion is prepped. Sauce: the whole batch is made for the dish and used up (a little in the filling, a spoonful on each tortilla, the rest poured over), so every sauce line counts in full (house rule 10). Chili powder: he says he 'normally' adds 3 Tbsp (also the card's amount) but adds 2 Tbsp plus a little for his milder family; we use 3 Tbsp. Cumin: he minced whole cumin seeds because that was all he had; the card says ground cumin; qualifier left out. Tomato sauce: 1 cup in the video vs 8 oz (226 g) on the card; the video's cup is used. Stock: chicken; vegetable stock for a vegetarian version. Salt in the sauce: 'about half a teaspoon' (video); pepper to taste is not counted. Oil for the roux: olive oil, as he uses. Filling oil: 'three tablespoons of oil' with no type; the card's first option, vegetable oil, is used (canola-oil). Onion: 'one medium onion' (the card says 225 g, which is a large onion; we use one medium). Salt and pepper for the onions: card amounts (1/2 tsp, 1/4 tsp). Chicken: 1 1/2 lb cooked, shredded (he shredded his ahead; a rotisserie chicken works). Tortillas and cheese: the card's weights (567 g for 8 large 8-inch flour tortillas; 340 g for 3 cups Mexican blend) for the amounts he describes. He uses flour tortillas because he prefers them to store-bought corn tortillas; corn is the traditional choice. Not counted (no amounts): cilantro, sour cream and avocado garnishes. Store-bought enchilada sauce (2 ten-ounce cans per the card) is an alternative to the homemade sauce and is not listed.",
+  "ingredients": [
+    {
+      "group": "Enchilada sauce (all used)",
+      "ingredient": "chili-powder",
+      "text": "3 Tbsp chili powder (2 Tbsp plus a little for a milder sauce)",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "normally I would add three tablespoons of chili powder",
+      "amount_note": "Stated as his normal amount and on the sauce card ('3 tablespoons chili powder'). For a milder family batch in the video he adds 'just two and a little blessing of extra'.",
+      "t": 42.67
+    },
+    {
+      "group": "Enchilada sauce (all used)",
+      "ingredient": "cumin",
+      "text": "1 tsp cumin (ground, or whole seeds finely minced)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "One teaspoon of cumin",
+      "t": 51.9
+    },
+    {
+      "group": "Enchilada sauce (all used)",
+      "ingredient": "cinnamon",
+      "text": "1/4 tsp ground cinnamon",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "One quarter teaspoon of cinnamon",
+      "t": 61.73
+    },
+    {
+      "group": "Enchilada sauce (all used)",
+      "ingredient": "garlic-powder",
+      "text": "1 tsp garlic powder",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one teaspoon of garlic powder",
+      "t": 70.31
+    },
+    {
+      "group": "Enchilada sauce (all used)",
+      "ingredient": "oregano-dried",
+      "text": "1/4 tsp dried oregano",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "qualifier": "leaves",
+      "basis": "stated",
+      "evidence": "a quarter teaspoon of oregano, dried please",
+      "t": 74.71
+    },
+    {
+      "group": "Enchilada sauce (all used)",
+      "ingredient": "olive-oil",
+      "text": "3 Tbsp olive oil (or vegetable oil)",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "I'm adding three tablespoons of oil ... I'm using olive today",
+      "t": 86.43
+    },
+    {
+      "group": "Enchilada sauce (all used)",
+      "ingredient": "flour-all-purpose",
+      "text": "3 Tbsp all-purpose flour",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "three tablespoons of flour",
+      "t": 99.31
+    },
+    {
+      "group": "Enchilada sauce (all used)",
+      "ingredient": "tomato-sauce",
+      "text": "1 cup tomato sauce",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "One cup of tomato sauce",
+      "amount_note": "Video: one cup; the sauce card says 8 ounces (226 g). The transcript's amount is used.",
+      "t": 125.96
+    },
+    {
+      "group": "Enchilada sauce (all used)",
+      "ingredient": "chicken-broth",
+      "text": "2 cups chicken stock (or vegetable stock)",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two cups of chicken stock",
+      "t": 152.43
+    },
+    {
+      "group": "Enchilada sauce (all used)",
+      "ingredient": "salt",
+      "text": "About 1/2 tsp salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "about half a teaspoon of salt",
+      "t": 188.0
+    },
+    {
+      "group": "Enchilada sauce (all used)",
+      "ingredient": "apple-cider-vinegar",
+      "text": "About 2 tsp apple cider vinegar",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "two teaspoons of apple cider vinegar",
+      "t": 191.55
+    },
+    {
+      "group": "Enchilada sauce (all used)",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "adding some salt and pepper to taste",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 182.12
+    },
+    {
+      "group": "Chicken filling",
+      "ingredient": "canola-oil",
+      "text": "3 Tbsp oil (vegetable or olive)",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "Add three tablespoons of oil",
+      "amount_note": "Video: 'three tablespoons of oil', type not named for the skillet; card: '3 tablespoons vegetable or olive oil'. The first-named option (vegetable oil) is used.",
+      "t": 294.93
+    },
+    {
+      "group": "Chicken filling",
+      "ingredient": "onion",
+      "text": "1 medium onion, minced",
+      "quantity": 1,
+      "unit": "medium",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "one medium onion",
+      "amount_note": "Video: 'one medium onion' (he notes his is large and may not use all of it); card: '1 medium onion, diced (225g)'. The transcript's count is used.",
+      "t": 218.06
+    },
+    {
+      "group": "Chicken filling",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt, for the onions",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "you can season with salt and pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-enchiladas/",
+      "amount_note": "Video: 'a little bit' at the start, no amount; card: '½ teaspoon salt, plus more to taste'.",
+      "t": 310.21
+    },
+    {
+      "group": "Chicken filling",
+      "ingredient": "black-pepper",
+      "text": "1/4 tsp ground black pepper, for the onions",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "you can season with salt and pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-enchiladas/",
+      "amount_note": "No amount in the video; card: '¼ teaspoon ground black pepper, plus more to taste'.",
+      "t": 310.21,
+      "qualifier": "ground"
+    },
+    {
+      "group": "Chicken filling",
+      "ingredient": "garlic",
+      "text": "5 cloves garlic, minced",
+      "quantity": 5,
+      "unit": "clove",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "about five cloves of garlic",
+      "t": 215.37
+    },
+    {
+      "group": "Chicken filling",
+      "ingredient": "chicken-breast-cooked",
+      "text": "1 1/2 lb cooked shredded chicken (or a shredded rotisserie chicken)",
+      "quantity": "1 1/2",
+      "unit": "lb",
+      "preparation": "shredded",
+      "basis": "stated",
+      "evidence": "adding a pound and a half of my shredded chicken",
+      "amount_note": "Cooked weight. Card: '1½ pounds cooked shredded chicken breasts (675g)'.",
+      "t": 330.69
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "flour-tortilla",
+      "text": "8 large (8-inch) flour tortillas",
+      "quantity": 567,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "I'm gonna do flour today ... onto each tortilla",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-enchiladas/",
+      "amount_note": "Video: one tortilla per enchilada, eight in all (each gets one eighth of the chicken; 'the other seven enchiladas'); card: '8 large 8-inch flour tortillas (567g)'. The card's weight is used.",
+      "t": 433.81
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "mexican-blend-cheese",
+      "text": "About 3 cups shredded Mexican-blend cheese, divided",
+      "quantity": 340,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about three cups or so of a Mexican blend",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/chicken-enchiladas/",
+      "amount_note": "Video: 'about three cups'; card: '3 cups Mexican-blend shredded cheese (340g)'. The card's weight for the same 3 cups is used.",
+      "t": 395.8
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "cilantro",
+      "text": "Chopped cilantro, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "Garnish with cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 503.43
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "sour-cream",
+      "text": "Sour cream, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sour cream",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 503.43
+    },
+    {
+      "group": "Toppings",
+      "ingredient": "avocado",
+      "text": "Sliced avocado, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "avocado",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 503.43
+    }
+  ],
+  "steps": [
+    {
+      "t": 31,
+      "text": "Stir the chili powder, cumin, cinnamon, garlic powder and dried oregano together in a small bowl."
+    },
+    {
+      "t": 84,
+      "text": "Heat 3 Tbsp olive oil in a medium saucepan over medium-high heat. Whisk in the flour and cook for about a minute without letting it brown."
+    },
+    {
+      "t": 114,
+      "text": "Whisk in the spice mix to bloom it for a few seconds, then whisk in the tomato sauce until thick and smooth."
+    },
+    {
+      "t": 152,
+      "text": "Pour in the stock slowly while whisking fast. Let the sauce simmer, whisking now and then, until it starts to thicken, then season with about 1/2 tsp salt, pepper and 2 tsp cider vinegar. It thickens further as it cools and bakes."
+    },
+    {
+      "t": 212,
+      "text": "Mince the garlic and the onion."
+    },
+    {
+      "t": 289,
+      "text": "Heat 3 Tbsp oil in a large skillet over medium-high heat. Cook the onion with a little salt and pepper for about 5 minutes, stirring often, until translucent, then stir in the garlic."
+    },
+    {
+      "t": 330,
+      "text": "Add the shredded chicken and stir until warmed through, then mix in some of the enchilada sauce (the card suggests about 1/3 cup) and take the pan off the heat. Heat the oven to 350°F."
+    },
+    {
+      "t": 436,
+      "text": "Spread a spoonful of sauce over each tortilla, add an eighth of the chicken and a sprinkle of cheese, roll it up and lay it seam-side down in a 9x13-inch casserole dish. Repeat to make 8."
+    },
+    {
+      "t": 474,
+      "text": "Spoon or pour the rest of the sauce over the enchiladas and scatter the remaining cheese on top."
+    },
+    {
+      "t": 495,
+      "text": "Bake at 350°F for about 20 minutes, until the cheese is melted. Garnish with cilantro, sour cream or avocado."
+    }
+  ]
+}

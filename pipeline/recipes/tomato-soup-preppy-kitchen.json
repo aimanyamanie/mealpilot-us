@@ -1,0 +1,215 @@
+{
+  "slug": "tomato-soup-preppy-kitchen",
+  "market": "US",
+  "title": "Rich and Creamy Tomato Soup",
+  "summary": "Canned whole tomatoes simmered with softened onion, plenty of garlic, vegetable stock, a little sugar and dried herbs, then blended smooth and finished with heavy cream.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/szjZ3vqwyXE.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 60,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Rich and Creamy Tomato Soup Recipe | SO Easy!' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/tomato-soup/ (6 servings; prep 10 min, cook 1 hour). Servings and times are the card's; the video's steps (about 8 min onion, 5 min garlic, a boil then 30 min simmer, blending) fit the hour. Amounts stated in the video: 2 Tbsp butter, 3 Tbsp olive oil, six cloves garlic, 3 cups stock, 1 Tbsp sugar, a pinch of dried thyme; these match the card except where noted. Tomatoes: the video says 'two cans' without a size; the card gives 2 x 28 oz (794 g) cans, so 1588 g is used (creator_recipe). Onion: the video says 'one and a little bit extra' of yellow onion and the card says 1 yellow onion; we estimate 1 1/4 medium onions. Stock: he uses vegetable stock (the card says water or chicken stock); 3 cups, stated in the video. Black pepper: the video says 'at least 1/4 of a teaspoon' and the card says 1/2 tsp; the transcript wins, so 1/4 tsp. Salt: a generous pinch while simmering and more to taste at the end, no amount in the video or on the card ('salt to taste'); we estimate 1 tsp table salt in all (house rule 4). Oregano: 'a little bit' of dried oregano with the pinch of thyme, not on the card; we estimate one pinch. The dried herbs are his own additions, not on the card, but he adds them in the video, so they count. Cream: the video says only 'a little bit of cream'; the card's 3/4 cup heavy cream is used. Torn basil to finish is a garnish with no amount (card: 'fresh basil, chopped', no amount): excluded (house rule 8). Croutons or crusty bread are suggested for serving; no amount, not included. He warns that over-blending olive oil can turn it bitter and suggests vegetable oil as an alternative; olive oil is counted.",
+  "ingredients": [
+    {
+      "group": "Soup",
+      "ingredient": "butter-unsalted",
+      "text": "2 Tbsp unsalted butter",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two tablespoons of butter right into the pot",
+      "t": 87.87
+    },
+    {
+      "group": "Soup",
+      "ingredient": "olive-oil",
+      "text": "3 Tbsp olive oil",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "three tablespoons of olive oil",
+      "t": 91.36
+    },
+    {
+      "group": "Soup",
+      "ingredient": "onion",
+      "text": "1 to 1 1/4 yellow onions, chopped",
+      "quantity": "1 1/4",
+      "unit": "medium",
+      "preparation": "chopped",
+      "basis": "estimated",
+      "evidence": "chopping up one and a little bit extra ... of yellow onion",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'one and a little bit extra' of yellow onion; card: 1 yellow onion, chopped. Size not given; we estimate 1 1/4 medium onions.",
+      "t": 30.25
+    },
+    {
+      "group": "Soup",
+      "ingredient": "garlic",
+      "text": "6 cloves garlic, smashed and minced",
+      "quantity": 6,
+      "unit": "clove",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "six cloves or more of garlic",
+      "t": 58.15
+    },
+    {
+      "group": "Soup",
+      "ingredient": "tomatoes-canned-whole",
+      "text": "2 cans (28 oz each) whole peeled tomatoes, with juice",
+      "quantity": 1588,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "two cans of whole peeled tomatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/tomato-soup/",
+      "amount_note": "Video: 'two cans of whole peeled tomatoes', size not said; card: '2 (28-ounce/794g) cans whole peeled tomatoes'. 2 x 794 g = 1588 g.",
+      "t": 7.223
+    },
+    {
+      "group": "Soup",
+      "ingredient": "vegetable-broth",
+      "text": "3 cups vegetable stock",
+      "quantity": 3,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "i'm using veggie stock today ... which would be three cups in total",
+      "amount_note": "Video: 3 cups vegetable stock. Card: 3 cups water or chicken stock (720 ml).",
+      "t": 204.27
+    },
+    {
+      "group": "Soup",
+      "ingredient": "sugar",
+      "text": "1 Tbsp granulated sugar",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add a tablespoon of sugar",
+      "t": 216.303
+    },
+    {
+      "group": "Soup",
+      "ingredient": "black-pepper",
+      "text": "At least 1/4 tsp ground black pepper",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "at least 1/4 of a teaspoon",
+      "amount_note": "Video: 'at least 1/4 of a teaspoon'; the card says 1/2 tsp. The transcript wins.",
+      "t": 241.26
+    },
+    {
+      "group": "Soup",
+      "ingredient": "salt",
+      "text": "Salt: a generous pinch while simmering, more to taste at the end",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a generous pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or on the card ('salt to taste'). Our estimate: 1 tsp table salt in all, the generous pinch plus final seasoning (house rule 4).",
+      "t": 256.22
+    },
+    {
+      "group": "Soup",
+      "ingredient": "thyme-dried",
+      "text": "A pinch of dried thyme",
+      "quantity": 1,
+      "unit": "pinch",
+      "qualifier": "leaves",
+      "basis": "stated",
+      "evidence": "a pinch of dried thyme",
+      "t": 283.203
+    },
+    {
+      "group": "Soup",
+      "ingredient": "oregano-dried",
+      "text": "A little dried oregano",
+      "quantity": 1,
+      "unit": "pinch",
+      "qualifier": "leaves",
+      "basis": "estimated",
+      "evidence": "a little bit of oregano",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a little bit of oregano', no amount; not on the card. We estimate one pinch, like the thyme.",
+      "t": 283.203
+    },
+    {
+      "group": "Finish",
+      "ingredient": "heavy-cream",
+      "text": "3/4 cup heavy cream",
+      "quantity": "3/4",
+      "unit": "cup",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "finishing this off with a little bit of cream",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/tomato-soup/",
+      "amount_note": "Video: 'a little bit of cream', no amount; card: '3/4 cup heavy cream (180ml)'.",
+      "t": 346.77
+    },
+    {
+      "group": "Finish",
+      "ingredient": "basil-fresh",
+      "text": "Torn fresh basil, to finish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little torn basil to finish it off",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 382.89
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "Chop the onion, then smash, peel and mince the garlic."
+    },
+    {
+      "t": 88,
+      "text": "In a large Dutch oven over medium heat, melt the butter with the olive oil. Add the onion and cook, stirring now and then, about 8 minutes until soft and translucent."
+    },
+    {
+      "t": 158,
+      "text": "Add the garlic and cook about 5 minutes, stirring often so it turns fragrant without burning."
+    },
+    {
+      "t": 187,
+      "text": "Pour in the tomatoes with all their juice, then the stock, the sugar, the black pepper and a generous pinch of salt."
+    },
+    {
+      "t": 272,
+      "text": "Stir in the dried thyme and oregano, bring to a boil, then lower to a simmer for about 30 minutes so it reduces and the flavors deepen."
+    },
+    {
+      "t": 314,
+      "text": "Blend with an immersion blender just until smooth; don't over-blend, which can make olive oil taste bitter."
+    },
+    {
+      "t": 347,
+      "text": "Stir in the cream, taste, and adjust salt and pepper. Ladle into bowls and top with torn basil."
+    }
+  ]
+}

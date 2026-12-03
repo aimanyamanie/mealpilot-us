@@ -1,0 +1,274 @@
+{
+  "slug": "vegetable-soup-preppy-kitchen",
+  "market": "US",
+  "title": "Easy Vegetable Soup",
+  "summary": "A forgiving, brothy vegetable soup of onion, carrots, celery and garlic cooked down with diced tomatoes and fresh thyme, then simmered in vegetable stock with potatoes, green beans and corn and finished with peas and parsley.",
+  "chef": {
+    "slug": "preppy-kitchen",
+    "name": "Preppy Kitchen (John Kanell)",
+    "youtube_channel_id": "UCTvYEid8tmg0jqGPDkehc_Q",
+    "youtube_url": "https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q",
+    "website_url": "https://preppykitchen.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/SE-DptWxDKw.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 60,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Easy Vegetable Soup Recipe | Beyond Easy!' on the Preppy Kitchen channel (UCTvYEid8tmg0jqGPDkehc_Q). Written recipe: https://preppykitchen.com/vegetable-soup/ (8 servings; prep 10 min, cook 1 hour). Servings and times are the card's. Amounts stated in the video: about 3 Tbsp olive oil, six garlic cloves (at least), three carrots, about 1 Tbsp fresh thyme, two 14-oz cans diced tomatoes (the card's single 28-oz can is the same amount), about two cups green beans, six cups vegetable stock, 1 1/2 cups frozen corn, about 1 1/2 cups frozen peas, and a first teaspoon of salt. From the card (no amount in the video): 1 yellow onion (size not given; medium assumed), 2 celery stalks, 1 lb potatoes, 3/4 tsp black pepper, 2 bay leaves (he says 'a few'), 1/4 cup chopped parsley. The card's corn and peas lines lost their cup numbers on the page we read, but their grams (214 g and 200 g) are shown and agree with his 1 1/2 cups; the green beans use the card's 260 g for 2 cups. Celery: the card's 2 stalks are converted by us at USDA's medium stalk (40 g) to 80 g, because there is no stalk unit. Carrots: three, size not given, so medium. Potatoes: he says to avoid russets and uses a thin-skinned potato that he peels; the type is not named, so the generic white potato record (potato-yukon slug) is used for the card's 1 lb. Salt: he adds a teaspoon, tastes, then adds 'a little bit more'; the card says 1 to 2 tsp; we use 1 1/2 tsp. The bay leaves are removed before serving. Stock: he uses vegetable stock (card: low-sodium vegetable broth). Variations he mentions but does not add: chickpeas, barley, kale, dill, cream, cheese, a swirl of pesto or romesco, harissa; not included.",
+  "ingredients": [
+    {
+      "group": "Soup base",
+      "ingredient": "olive-oil",
+      "text": "3 Tbsp olive oil",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about three tablespoons of olive oil",
+      "t": 141.17
+    },
+    {
+      "group": "Soup base",
+      "ingredient": "onion",
+      "text": "1 yellow onion, chopped",
+      "quantity": 1,
+      "unit": "medium",
+      "preparation": "chopped into small pieces",
+      "basis": "stated",
+      "evidence": "give my onion a nice chop",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/vegetable-soup/",
+      "amount_note": "No amount in the video; card: '1 yellow onion, chopped'. Size not given; medium assumed.",
+      "t": 27.62
+    },
+    {
+      "group": "Soup base",
+      "ingredient": "garlic",
+      "text": "6 cloves garlic, smashed and minced",
+      "quantity": 6,
+      "unit": "clove",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "i want six garlic cloves at least",
+      "t": 57.08
+    },
+    {
+      "group": "Soup base",
+      "ingredient": "celery",
+      "text": "2 celery stalks, finely chopped",
+      "quantity": 80,
+      "unit": "g",
+      "preparation": "chopped",
+      "basis": "estimated",
+      "evidence": "celery's gonna add a ton of flavor to this",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video; card: '2 celery stalks, chopped'. Our conversion: 2 x 40 g (USDA medium stalk) = 80 g, as there is no stalk unit.",
+      "t": 88.26
+    },
+    {
+      "group": "Soup base",
+      "ingredient": "carrot",
+      "text": "3 carrots, cut into half-moons",
+      "quantity": 3,
+      "unit": "medium",
+      "preparation": "halved or quartered, sliced into thick moons",
+      "basis": "stated",
+      "evidence": "three carrots",
+      "amount_note": "Video and card: 3 carrots; size not given, medium assumed.",
+      "t": 119.55
+    },
+    {
+      "group": "Soup base",
+      "ingredient": "thyme-fresh",
+      "text": "About 1 Tbsp fresh thyme, minced",
+      "quantity": 1,
+      "unit": "tbsp",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "i want about a tablespoon of thyme",
+      "t": 290.22
+    },
+    {
+      "group": "Soup base",
+      "ingredient": "tomatoes-canned-diced",
+      "text": "2 cans (14 oz each) diced tomatoes, with juice",
+      "quantity": 28,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "add in our diced tomatoes ... two 14 ounce cans",
+      "amount_note": "Video: two 14-oz cans; card: 1 can (28-ounce/794g). Same amount.",
+      "t": 293.7
+    },
+    {
+      "group": "Simmer",
+      "ingredient": "vegetable-broth",
+      "text": "6 cups vegetable stock",
+      "quantity": 6,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "using a vegetable stock, specifically six cups",
+      "amount_note": "Card: 6 cups low-sodium vegetable broth (1440ml).",
+      "t": 415.15
+    },
+    {
+      "group": "Simmer",
+      "ingredient": "potato-yukon",
+      "text": "1 lb thin-skinned potatoes, peeled and cut into bite-size pieces",
+      "quantity": 450,
+      "unit": "g",
+      "preparation": "peeled, diced",
+      "basis": "stated",
+      "evidence": "peel those potatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/vegetable-soup/",
+      "amount_note": "No amount in the video; card: '1 pound potatoes, diced (450g)'. Type not named (not russet, thin-skinned); generic white potato record.",
+      "t": 167.11
+    },
+    {
+      "group": "Simmer",
+      "ingredient": "green-beans",
+      "text": "About 2 cups fresh green beans, trimmed and cut into bite-size pieces",
+      "quantity": 260,
+      "unit": "g",
+      "preparation": "trimmed, chopped",
+      "basis": "stated",
+      "evidence": "just about two cups of green beans",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/vegetable-soup/",
+      "amount_note": "Video: 'just about two cups of green beans'; card: '2 cups chopped fresh green beans or frozen green beans (260g)'. Grams from the card.",
+      "t": 378.26
+    },
+    {
+      "group": "Simmer",
+      "ingredient": "corn-frozen",
+      "text": "1 1/2 cups frozen corn kernels",
+      "quantity": 214,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "1 1/2 cups of frozen corn kernels",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/vegetable-soup/",
+      "amount_note": "Video: 1 1/2 cups frozen corn kernels; card: '[cups] fresh or frozen corn (214g)' (cup number lost on the page). Grams from the card.",
+      "t": 424.14
+    },
+    {
+      "group": "Simmer",
+      "ingredient": "bay-leaf",
+      "text": "2 bay leaves",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "a few bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "removed before serving",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/vegetable-soup/",
+      "amount_note": "Video: 'a few bay leaves'; card: '2 bay leaves'.",
+      "t": 427.59
+    },
+    {
+      "group": "Simmer",
+      "ingredient": "salt",
+      "text": "1 to 2 tsp salt, to taste",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "starting off with a teaspoon ... a little bit more salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/vegetable-soup/",
+      "amount_note": "Video: a teaspoon, then 'a little bit more' after tasting; card: '1 to 2 teaspoons salt'. We use 1 1/2 tsp, the card's midpoint.",
+      "t": 442.59
+    },
+    {
+      "group": "Simmer",
+      "ingredient": "black-pepper",
+      "text": "3/4 tsp ground black pepper",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "and pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/vegetable-soup/",
+      "amount_note": "No amount in the video; card: '3/4 teaspoon ground black pepper'.",
+      "t": 445.95
+    },
+    {
+      "group": "Finish",
+      "ingredient": "peas-frozen",
+      "text": "About 1 1/2 cups frozen peas",
+      "quantity": 200,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "about 1 1/2 cups of frozen peas",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/vegetable-soup/",
+      "amount_note": "Video: about 1 1/2 cups frozen peas; card: '[cups] frozen peas (200g)' (cup number lost on the page). Grams from the card.",
+      "t": 488.0
+    },
+    {
+      "group": "Finish",
+      "ingredient": "parsley",
+      "text": "1/4 cup chopped fresh parsley, stirred in",
+      "quantity": "1/4",
+      "unit": "cup",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "we're gonna chop some parsley up",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://preppykitchen.com/vegetable-soup/",
+      "amount_note": "No amount in the video; card: '1/4 cup chopped fresh parsley'. Stirred into the soup, not a garnish.",
+      "t": 482.15
+    }
+  ],
+  "steps": [
+    {
+      "t": 28,
+      "text": "Chop the onion small, smash and mince the garlic, chop the celery finely, and cut the carrots into thick half-moons or quarter-moons."
+    },
+    {
+      "t": 141,
+      "text": "Heat the olive oil in a large pot or Dutch oven over medium-high heat until it shimmers. Add the onion and cook, stirring now and then, until translucent and starting to brown."
+    },
+    {
+      "t": 167,
+      "text": "Meanwhile, peel the potatoes if you like and cut them into bite-size pieces."
+    },
+    {
+      "t": 220,
+      "text": "Add the carrots, celery and garlic and cook about 5 minutes, stirring occasionally; turn the heat down if anything starts to burn."
+    },
+    {
+      "t": 294,
+      "text": "Add the diced tomatoes with their juice and the chopped thyme. Cook about 10 minutes, stirring now and then, so much of the liquid cooks off."
+    },
+    {
+      "t": 322,
+      "text": "Meanwhile, trim the green beans and cut them into bite-size pieces."
+    },
+    {
+      "t": 406,
+      "text": "Pour in the vegetable stock, then add the potatoes, green beans, corn and bay leaves. Season with salt and pepper, taste, and adjust."
+    },
+    {
+      "t": 462,
+      "text": "Bring to a boil, then lower to medium-low, partly cover, and simmer until the potatoes are tender, 10 to 30 minutes depending on their size; check every 10 minutes."
+    },
+    {
+      "t": 488,
+      "text": "Stir in the frozen peas and chopped parsley, remove the bay leaves, and serve."
+    }
+  ]
+}
