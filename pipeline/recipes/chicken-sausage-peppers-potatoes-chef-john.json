@@ -1,0 +1,254 @@
+{
+  "slug": "chicken-sausage-peppers-potatoes-chef-john",
+  "market": "US",
+  "title": "Roast Chicken, Sausage, Peppers and Potatoes",
+  "summary": "A one-pan roast of bone-in chicken thighs, hot Italian sausage, sweet peppers, onions and Yukon Gold potatoes, all tossed in the rendered sausage fat with dried herbs and roasted hot until caramelized and tender.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/5EKw4k8hkHA.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 70,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Chicken, Sausage, Peppers & Potatoes - How to Roast Chicken, Sausage, Peppers & Potatoes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2016/10/chicken-sausage-peppers-and-potatoes.html ('Ingredients for 6 portions'; no times or temperature in the post). Servings: 6 (stated). Times: cook 70 minutes = about 6 minutes browning the sausage (3 minutes per side, stated) plus about 1 hour at 450°F (stated), rounded; prep 25 minutes (slicing peppers, onions and potatoes, slashing the chicken, cutting the sausage, mixing) is our estimate; the sausage also cools a few minutes before slicing. Sausage: the post's '4 large Italian sausage links' (video: hot Italian) have no weight; we count 4 oz per link, 1 lb total (our estimate); the catalogue's Italian sausage record is mild pork sausage, a close proxy for hot. Chicken: the post says 6 to 8 bone-in, skin-on thighs with no weight; we use the midpoint, 7 thighs at about 6 oz each as bought = 42 oz (our estimate), entered with bone. Peppers: the post's '2 large handfuls' of seeded, cut sweet peppers (heirloom peppers in the video; he says any pepper, including bell pepper, works) is counted as 300 g of red bell pepper (our estimate and proxy). Onions: 1 small red onion and 1/2 yellow onion (post; yellow size not given, so medium). Potatoes: 4 large Yukon Golds, quartered (post). Olive oil: the post's 1 Tbsp for browning the sausage is counted as stated; the post says 'plus more as needed' and he adds two more drizzles in the video (one before mixing, one over the pan), each counted as 1 Tbsp (our estimate; judgment call, since the fat coating is central to the dish). Salt: the post's 2 tsp kosher salt, plus an extra sprinkle over the pan before roasting counted as 1/2 tsp (our estimate, house rule 4). Herbs: the post's 2 generous tsp of dried Italian herbs; he actually used an herbes de Provence blend, entered as herbes de Provence (a dried-thyme proxy record). Black pepper is 'to taste' with no amount and is excluded. The parsley garnish is optional with no amount and excluded. The pan drippings are eaten with the dish; nothing is drained.",
+  "ingredients": [
+    {
+      "group": "Sausage",
+      "ingredient": "olive-oil",
+      "text": "1 Tbsp olive oil, for browning the sausage",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a little bit of olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/10/chicken-sausage-peppers-and-potatoes.html",
+      "amount_note": "Video: 'a little bit of olive oil'; post: '1 tablespoon olive oil, plus more as needed'.",
+      "t": 33.399
+    },
+    {
+      "group": "Sausage",
+      "ingredient": "italian-sausage",
+      "text": "4 large hot Italian sausage links (about 1 lb)",
+      "quantity": 1,
+      "unit": "lb",
+      "preparation": "browned about 3 minutes per side, pierced, cut in 2-inch pieces",
+      "basis": "estimated",
+      "evidence": "four lengths of hot italian sausage",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/10/chicken-sausage-peppers-and-potatoes.html",
+      "amount_note": "Video: four links of hot Italian sausage; post: '4 large Italian sausage links'. No weight in either; 4 oz per link (the usual 4-per-pound link) = 1 lb is our estimate.",
+      "t": 35.44
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-bone-in",
+      "text": "6 to 8 bone-in, skin-on chicken thighs (about 7, 2 1/2 to 3 lb)",
+      "quantity": 964,
+      "unit": "g",
+      "preparation": "two deep slashes in the skin side, down to the bone",
+      "basis": "estimated",
+      "evidence": "bone in skin on chicken thighs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/10/chicken-sausage-peppers-and-potatoes.html",
+      "amount_note": "as bought, bone-in. Post: '6 to 8 bone-in, skin-on chicken thighs', no weight. Midpoint 7 thighs x about 6 oz each (our estimate) = 42 oz. As bought: 42 oz = 1191 g. Counted 964 g after 19% bone, USDA SR28 refuse for NDB 05092.",
+      "t": 130.44
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "bell-pepper-red",
+      "text": "2 large handfuls sweet peppers, seeded and cut in halves or quarters (about 300 g)",
+      "quantity": 300,
+      "unit": "g",
+      "preparation": "seeded, cut in halves or quarters",
+      "basis": "estimated",
+      "evidence": "some beautiful heirloom peppers",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/10/chicken-sausage-peppers-and-potatoes.html",
+      "amount_note": "Post: '2 large handfuls, seeded and cut sweet peppers'. 2 large handfuls = about 300 g (our estimate, roughly 2 1/2 medium bell peppers). Mixed heirloom sweet peppers in the video; red bell pepper is the proxy.",
+      "t": 170.319
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "onion-red",
+      "text": "1 small red onion, sliced",
+      "quantity": 1,
+      "unit": "small",
+      "preparation": "sliced",
+      "basis": "stated",
+      "evidence": "sliced onions both red",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/10/chicken-sausage-peppers-and-potatoes.html",
+      "amount_note": "Video: sliced red and yellow onions, no amounts; post: '1 sliced small red onion'.",
+      "t": 185.0
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "onion",
+      "text": "1/2 yellow onion, sliced",
+      "quantity": "1/2",
+      "unit": "medium",
+      "preparation": "sliced",
+      "basis": "stated",
+      "evidence": "red and yellow",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/10/chicken-sausage-peppers-and-potatoes.html",
+      "amount_note": "Post: '1/2 sliced yellow onion'. Size not given; medium assumed.",
+      "t": 186.84
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "potato-yukon",
+      "text": "4 large Yukon Gold potatoes, quartered",
+      "quantity": 4,
+      "unit": "large",
+      "preparation": "quartered",
+      "basis": "stated",
+      "evidence": "some quarter Yukon Golds",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/10/chicken-sausage-peppers-and-potatoes.html",
+      "amount_note": "Video: quartered Yukon Golds, no count; post: '4 large Yukon Gold potatoes, quartered'.",
+      "t": 193.879
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "kosher-salt",
+      "text": "2 tsp kosher salt",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some kosher salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/10/chicken-sausage-peppers-and-potatoes.html",
+      "amount_note": "No amount in the video; post: '2 teaspoons kosher salt, plus more as needed'.",
+      "t": 212.76
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "black-pepper",
+      "text": "Freshly ground black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "freshly ground black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 215.28
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "herbes-de-provence",
+      "text": "2 generous tsp dried Italian herbs (he used herbes de Provence)",
+      "quantity": 2,
+      "unit": "tsp",
+      "qualifier": "leaves",
+      "basis": "stated",
+      "evidence": "a fairly generous amount of dried Italian herbs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/10/chicken-sausage-peppers-and-potatoes.html",
+      "amount_note": "Video: 'a fairly generous amount'; post: '2 generous teaspoons dried Italian herbs (I actually used an \"Herb de Provence\" herb blend ...)'. Entered as level teaspoons, so slightly understated.",
+      "t": 218.0
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "olive-oil",
+      "text": "An extra drizzle of olive oil before mixing (about 1 Tbsp)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "one little extra drizzle of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'plus more as needed'; video: a little extra drizzle, no amount. 1 Tbsp is our estimate (judgment call: counted because he adds it and it coats everything).",
+      "t": 229.239
+    },
+    {
+      "group": "Before roasting",
+      "ingredient": "olive-oil",
+      "text": "A last drizzle of olive oil over the pan (about 1 Tbsp)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "one last drizzle of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'plus more as needed'; video: one last drizzle over the arranged pan, no amount. 1 Tbsp is our estimate.",
+      "t": 293.44
+    },
+    {
+      "group": "Before roasting",
+      "ingredient": "kosher-salt",
+      "text": "A little extra kosher salt over the pan (about 1/2 tsp)",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a little bit extra salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'plus more as needed'; video: a little extra salt over the pan. 1/2 tsp is our estimate (house rule 4).",
+      "t": 297.44
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parsley",
+      "text": "Freshly chopped Italian parsley, to garnish (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "freshly chopped Italian parsley",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, no amount",
+      "t": 337.16
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "Brown the sausage links in a little olive oil over medium heat for about 3 minutes, just to firm them up, not to cook them through."
+    },
+    {
+      "t": 60,
+      "text": "Turn the links, poke them with a knife so the fat runs out, and cook the second side about 3 minutes more."
+    },
+    {
+      "t": 88,
+      "text": "Let the sausage cool until safe to handle, cut it into roughly 2-inch pieces and return them to the pan with all the fat and juices. If the fat sets, warm the pan briefly to melt it again."
+    },
+    {
+      "t": 139,
+      "text": "Cut two deep slashes through the skin side of each chicken thigh, down to the bone; trim any unsightly fat if you like."
+    },
+    {
+      "t": 179,
+      "text": "In your largest bowl, combine the seeded, cut peppers, sliced red and yellow onions and quartered potatoes, then add the chicken and the sausage with every drop of its fat."
+    },
+    {
+      "t": 211,
+      "text": "Season with kosher salt, black pepper and the dried herbs, add a drizzle of olive oil, and mix thoroughly by hand for a few minutes until everything, especially the chicken, is coated in the fat."
+    },
+    {
+      "t": 269,
+      "text": "Transfer to a large heavy roasting pan. Space the chicken thighs evenly, skin side up, and turn the potatoes so they are exposed to the heat. Finish with another drizzle of oil and a little more salt."
+    },
+    {
+      "t": 305,
+      "text": "Roast in the center of a 450°F oven for about 1 hour, until the chicken and potatoes are fork tender and everything is well browned."
+    },
+    {
+      "t": 335,
+      "text": "Sprinkle with chopped parsley and serve with the pan drippings spooned over."
+    }
+  ]
+}

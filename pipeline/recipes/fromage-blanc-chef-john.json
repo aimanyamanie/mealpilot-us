@@ -1,0 +1,162 @@
+{
+  "slug": "fromage-blanc-chef-john",
+  "market": "US",
+  "title": "Homemade Fresh Cheese (Fromage Blanc)",
+  "summary": "Whole milk heated gently to 175 F, curdled with buttermilk and lemon juice, drained in cheesecloth, salted and chilled overnight into a soft, fresh farmer-style cheese for spreading on bread.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/jBPYopcoeqs.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Fresh Cheese (Fromage Blanc) - Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Auto-generated captions, quoted as they appear. Written recipe: https://foodwishes.blogspot.com/2008/06/you-dont-have-to-be-cheese-whiz-to-make.html (ingredients: 1 quart fresh whole milk, 1 cup active-culture buttermilk, 2 tsp lemon juice or white vinegar, more if needed, 3/4 tsp salt, or to taste; no servings or times). The video gives no amounts; all come from the post. A fresh cheese used like ricotta, cream cheese or cottage cheese (he eats it on bread), so course component (house rules 7 and 14). Judgment call on counting: as in the cheesy-stuffed-shells homemade ricotta, the milk, buttermilk and lemon juice are listed but not counted, because most of their volume leaves as whey; the drained cheese is counted instead as an estimated 250 g of whole-milk ricotta (proxy: USDA's acid-set whole-milk ricotta; there is no fromage blanc record). The 250 g yield is our estimate, not his (arithmetic on the line). The 3/4 tsp salt is mixed into the drained cheese, so it counts in full. Servings: about 250 g makes 8 servings of about 1 oz (2 generous Tbsp), estimated. If it doesn't curdle within about 30 seconds he adds another teaspoon of lemon juice (or vinegar); that conditional extra is not listed. Times are our estimates: 10 minutes hands-on (lining the colander, ladling, tying); about 20 minutes to bring the milk slowly to 175 F on very low heat. Not in the times: the 10-minute rest after curdling, 5 minutes draining in the colander, 30 minutes hanging, and an overnight chill (optional; it can be eaten right away). No rennet is used, so it is vegetarian. Not counted: the olive oil drizzle and black pepper he adds when serving (no amounts), and the bread he eats it with.",
+  "ingredients": [
+    {
+      "group": "Curds",
+      "ingredient": "milk-whole",
+      "text": "1 quart fresh whole milk",
+      "quantity": 1,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "we're going to pour our milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2008/06/you-dont-have-to-be-cheese-whiz-to-make.html",
+      "amount_note": "No amount in the video. Post: '1 quart fresh, local whole milk'.",
+      "in_nutrition": false,
+      "excluded_reason": "made into the cheese; the drained cheese is counted as the ricotta line",
+      "t": 23.8
+    },
+    {
+      "group": "Curds",
+      "ingredient": "buttermilk",
+      "text": "1 cup active-culture buttermilk",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "pour in your buttermilk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2008/06/you-dont-have-to-be-cheese-whiz-to-make.html",
+      "amount_note": "No amount in the video. Post: '1 cup active-culture buttermilk'.",
+      "in_nutrition": false,
+      "excluded_reason": "made into the cheese; the drained cheese is counted as the ricotta line",
+      "t": 57.359
+    },
+    {
+      "group": "Curds",
+      "ingredient": "lemon-juice",
+      "text": "2 tsp lemon juice (or white vinegar), more if needed",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "pour in your lemon juice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2008/06/you-dont-have-to-be-cheese-whiz-to-make.html",
+      "amount_note": "No amount in the video. Post: '2 tsp lemon juice or white vinegar, more if needed'.",
+      "in_nutrition": false,
+      "excluded_reason": "drains off with the whey",
+      "t": 58.6
+    },
+    {
+      "group": "Cheese",
+      "ingredient": "ricotta",
+      "text": "The drained fresh cheese (about 250 g, our estimate)",
+      "quantity": 250,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "you unwrap it and that is cheese",
+      "amount_source": "our_estimate",
+      "amount_note": "Yield not stated in the video or post. Estimate: 1 quart whole milk (976 g) + 1 cup buttermilk (245 g) = about 1,220 g of liquid; homemade acid-set ricotta yields about 20% (the cheesy-stuffed-shells file: 2,300 g liquid -> 450 g), so about 245 g; we count 250 g (about 1 cup) as USDA whole-milk ricotta (proxy for fromage blanc).",
+      "t": 142.64
+    },
+    {
+      "group": "Cheese",
+      "ingredient": "salt",
+      "text": "3/4 tsp salt, mixed into the drained cheese",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "i'm going to take my salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2008/06/you-dont-have-to-be-cheese-whiz-to-make.html",
+      "amount_note": "No amount in the video. Post: '3/4 tsp salt, or to taste'. Added after draining, so all of it stays in the cheese.",
+      "t": 157.36
+    },
+    {
+      "group": "To serve",
+      "ingredient": "olive-oil",
+      "text": "A little olive oil, drizzled over",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 184.599
+    },
+    {
+      "group": "To serve",
+      "ingredient": "black-pepper",
+      "text": "Freshly ground black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some fresh pepper",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 187.92
+    }
+  ],
+  "steps": [
+    {
+      "t": 23,
+      "text": "Pour the milk into a heavy saucepan over very low heat and bring it slowly to 175 F, stirring often so it doesn't scorch or form a skin; steam and small bubbles at the edge mean it is close."
+    },
+    {
+      "t": 55,
+      "text": "At 175 F, turn off the heat, add the buttermilk and lemon juice and stir very gently; the milk separates into curds and whey."
+    },
+    {
+      "t": 79,
+      "text": "If it hasn't curdled within about 30 seconds, add another teaspoon of lemon juice or vinegar."
+    },
+    {
+      "t": 86,
+      "text": "Leave it undisturbed for 10 minutes. Meanwhile line a colander with four layers of cheesecloth and set it over a stockpot."
+    },
+    {
+      "t": 101,
+      "text": "Ladle the curds into the cloth and let the whey drain for 5 minutes."
+    },
+    {
+      "t": 118,
+      "text": "Gather the cloth, tie it closed with string, hang it from a wooden spoon over the pot and let it drain for 30 minutes."
+    },
+    {
+      "t": 139,
+      "text": "Snip the string, unwrap the cheese and mix in the salt."
+    },
+    {
+      "t": 161,
+      "text": "Pack it into a crock and refrigerate overnight so it firms and the flavor develops, or eat it right away."
+    },
+    {
+      "t": 177,
+      "text": "To serve, unmold it onto a plate, drizzle with a little olive oil and add black pepper; eat it on bread or use it like ricotta or cream cheese."
+    }
+  ]
+}

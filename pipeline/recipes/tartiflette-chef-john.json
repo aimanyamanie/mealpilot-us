@@ -1,0 +1,233 @@
+{
+  "slug": "tartiflette-chef-john",
+  "market": "US",
+  "title": "Tartiflette (Potato, Bacon and Reblochon Casserole)",
+  "summary": "A French Alpine casserole of boiled, sliced russet potatoes layered with bacon and onions deglazed with white wine, spread with crème fraîche and baked under a whole washed-rind cheese until it melts into a sauce.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/ocgn6uIzxsU.json"
+  },
+  "cuisine": "French",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 75,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Tartiflette Recipe - French Potato, Bacon, and Cheese Casserole' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2016/03/tartiflette-french-potato-bacon-and.html ('Ingredients for about 8 portions'; bake at 375°F for 45 minutes, or until the potatoes are very tender). Servings: 8, stated by the post. Times: the 45-minute bake is stated; the rest is our estimate (about 30 minutes to simmer the potatoes while the bacon and onions cook, so 75 minutes of cooking in all, and 25 minutes hands-on for slicing, peeling and layering). He says his potatoes could have used another 5 to 10 minutes in the oven. Not in the times: cooling the potatoes before peeling, and the 10-15 minute rest before serving. The video gives no amounts; all come from the post. Potatoes: 3 lb russets, boiled in their skins and peeled once cool; the as-bought weight is counted, so the thin peeled skins are slightly overstated. Bacon: 12 oz thick-cut, counted at raw weight; he blots off some of the rendered fat with paper towels before adding the onions, so fat is somewhat overstated. Onions: '2 large onions'. Salt: the post says 'salt ... to taste'; he seasons the onions with kosher salt on camera (counted as 1 tsp, our estimate) and sprinkles a little salt on the first potato layer (counted as 1/4 tsp, our estimate), both under house rule 4. Cayenne: 'the obligatory shake', counted as 1 pinch (our estimate). Black pepper has no amount and is not counted. Not counted: the salt in the potato-boiling water and the butter for greasing the dish (no amount). Cheese: real Reblochon is a raw-milk cheese not sold in the US; he used a US washed-rind substitute (the post names Dancing Fern from Sequatchie Cove Creamery, and mentions half Gruyère and half Brie as another option, not counted). It is entered as a new reblochon ingredient with USDA Brie as the proxy, rind included (he serves and eats the rind). Crème fraîche: 3/4 cup; he calls it technically optional, but he adds it, so it counts (house rule 11). He serves the tartiflette as a main course with a watercress salad, which has no amounts and is left out.",
+  "ingredients": [
+    {
+      "group": "Potatoes",
+      "ingredient": "potato-russet",
+      "text": "3 lb russet potatoes, boiled in their skins, then peeled and sliced",
+      "quantity": 3,
+      "unit": "lb",
+      "preparation": "boiled in salted water with skins on, peeled, thickly sliced",
+      "basis": "stated",
+      "evidence": "boil some potatoes in their jackets in salted water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/03/tartiflette-french-potato-bacon-and.html",
+      "amount_note": "Post: '3 pounds russet potatoes, cooked with skins on, in salted water'. As-bought weight; the skins are peeled off after cooking.",
+      "t": 32.32
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "salt",
+      "text": "Salt for the potato cooking water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "please don't forget that salt",
+      "in_nutrition": false,
+      "excluded_reason": "salt in the cooking water, poured off",
+      "t": 37.32
+    },
+    {
+      "group": "Bacon and onions",
+      "ingredient": "bacon",
+      "text": "12 oz thick-cut bacon, cut into 1/2-inch pieces",
+      "quantity": 12,
+      "unit": "oz",
+      "preparation": "cut into 1/2-inch pieces",
+      "basis": "stated",
+      "evidence": "a whole bunch of sliced up bacon",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/03/tartiflette-french-potato-bacon-and.html",
+      "amount_note": "Post: '12 ounces thick-cut bacon, cut into 1/2-inch pieces'. Raw weight; some rendered fat is blotted off (see notes).",
+      "t": 80.56
+    },
+    {
+      "group": "Bacon and onions",
+      "ingredient": "onion",
+      "text": "2 large onions, thinly sliced",
+      "quantity": 2,
+      "unit": "large",
+      "preparation": "thinly sliced",
+      "basis": "stated",
+      "evidence": "a whole bunch of sliced onions",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/03/tartiflette-french-potato-bacon-and.html",
+      "amount_note": "Post: '2 large onions, sliced thin'.",
+      "t": 122.56
+    },
+    {
+      "group": "Bacon and onions",
+      "ingredient": "kosher-salt",
+      "text": "1 tsp kosher salt, for the onions",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season that up with some kosher salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'salt ... to taste'. He salts the onions on camera; 1 tsp is our estimate (house rule 4).",
+      "t": 132.52
+    },
+    {
+      "group": "Bacon and onions",
+      "ingredient": "black-pepper",
+      "text": "Freshly ground black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "freshly ground black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 134.04
+    },
+    {
+      "group": "Bacon and onions",
+      "ingredient": "cayenne",
+      "text": "1 pinch cayenne",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "the obligatory shakea cayenne",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'the obligatory shake' of cayenne; post: 'cayenne to taste'. Counted as 1 pinch (house rule 4).",
+      "t": 136.36
+    },
+    {
+      "group": "Bacon and onions",
+      "ingredient": "white-wine",
+      "text": "1/2 cup drinkable dry white wine",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "dump in some dry white wine",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/03/tartiflette-french-potato-bacon-and.html",
+      "amount_note": "Post: '1/2 cup drinkable white wine'. Cooking alcohol, counted (house rule 18).",
+      "t": 161.599
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "butter-unsalted",
+      "text": "Butter, for greasing the casserole dish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a buttered casserole dish",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; greasing the dish",
+      "t": 266.28
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "salt",
+      "text": "1/4 tsp salt, sprinkled on the first potato layer",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a little sprinkling of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "He adds 'a little sprinkling of salt' after tasting the potatoes; 1/4 tsp is our estimate (house rule 4).",
+      "t": 279.84
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "creme-fraiche",
+      "text": "3/4 cup crème fraîche",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "spreading over some creme fresh",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/03/tartiflette-french-potato-bacon-and.html",
+      "amount_note": "Post: '3/4 cup crème fraiche'. He calls it technically optional but adds it, so it counts (house rule 11).",
+      "t": 317.28
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "reblochon",
+      "text": "1 lb Reblochon or a similar washed-rind cheese, cut into quarters, rind on",
+      "quantity": 1,
+      "unit": "lb",
+      "preparation": "halved, then each half split horizontally",
+      "basis": "stated",
+      "evidence": "something called ron and",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/03/tartiflette-french-potato-bacon-and.html",
+      "amount_note": "Post: '1 pound Reblochon cheese, or something similar like Dancing Fern'. Captions render Reblochon as 'Ron'. Proxy: USDA Brie (new ingredient).",
+      "t": 198.84
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "Put the unpeeled potatoes in well-salted water, bring to a simmer over high heat, then lower the heat and cook until just tender when tested with a knife. Let them cool on a plate."
+    },
+    {
+      "t": 79,
+      "text": "Cook the bacon pieces in a cold, dry pan over medium to medium-high heat until most of the fat has rendered and the bacon is just short of crisp. Blot away some of the excess fat."
+    },
+    {
+      "t": 121,
+      "text": "Add the sliced onions, season with kosher salt, black pepper and a shake of cayenne, and cook over medium heat, stirring, until soft, sweet and golden."
+    },
+    {
+      "t": 160,
+      "text": "Pour in the white wine and cook for a minute or two, scraping the pan clean, then turn off the heat."
+    },
+    {
+      "t": 227,
+      "text": "Cut the cheese in half, then split each half horizontally into two thinner pieces, keeping the rind."
+    },
+    {
+      "t": 249,
+      "text": "Peel the cooled potatoes and cut them into fairly thick slices."
+    },
+    {
+      "t": 262,
+      "text": "Lay about 60 percent of the slices in a buttered 2 1/2-quart casserole dish and season lightly with salt if they need it."
+    },
+    {
+      "t": 289,
+      "text": "Spread the bacon, onion and wine mixture evenly over the potatoes and arrange the remaining slices on top, overlapping."
+    },
+    {
+      "t": 316,
+      "text": "Spread the crème fraîche over the potatoes and lay the cheese pieces on top, rind side up, peeling off any paper."
+    },
+    {
+      "t": 352,
+      "text": "Set the dish on a foil-lined sheet pan and bake in the center of a 375°F oven for about 45 minutes, until browned and the potatoes are fully tender."
+    },
+    {
+      "t": 391,
+      "text": "Let it cool for 10 to 15 minutes, then scoop out portions, rind included, and serve as a main course with a simple green salad."
+    }
+  ]
+}

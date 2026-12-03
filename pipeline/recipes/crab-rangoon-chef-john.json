@@ -1,0 +1,312 @@
+{
+  "slug": "crab-rangoon-chef-john",
+  "market": "US",
+  "title": "Crab Rangoon",
+  "summary": "Crisp fried wontons folded into four-cornered parcels around a creamy filling of equal parts cream cheese and crab, seasoned with green onion, garlic, soy, Worcestershire, fish sauce and a touch of sesame oil, served with a quick ketchup-sriracha sweet and sour dip.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/cajdSGcRpP4.json"
+  },
+  "cuisine": "American Chinese",
+  "course": "snack",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "servings_basis": "estimated",
+  "prep_minutes": 45,
+  "cook_minutes": 35,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Crab Rangoon - Crispy Crab & Cream Cheese Wonton Recipe' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2015/10/crab-rangoon-rhymes-with-swoon.html ('Ingredients for about 60 Crab Rangoons'; no times). Servings: the post's 60 is a piece count, not portions; we use 12 servings of 5 rangoons (estimated; same convention as the catalogue's other wontons). Times are our estimates: about 45 minutes hands-on (mixing the filling and folding 60 wontons at about 1 1/2 tsp of filling each) and about 35 minutes of frying (no more than six at a time, about 3 minutes per batch, so about 10 batches). Not in the times: chilling the filling 1-2 hours (optional; he recommends it) and the 1-2 minute rest after frying. Filling: the video states 1/2 lb cream cheese and an equal weight of crab (blue crab; he says imitation crab also works) and 1/4 tsp sesame oil; green onion (1/3 cup), soy (1 tsp), Worcestershire (1/2 tsp), fish sauce (1/2 tsp), black pepper (1/2 tsp) and salt (1/2 tsp; video: 'a big pinch') come from the post; the post's 'pinch cayenne' is counted as 1 pinch (estimated). The salt is entered as table salt (the post says 'salt'). Wrappers: 60 square wonton wrappers (post), entered by weight at 8 g each (our conversion). Frying: the post says canola oil for deep-frying at 350°F (video); the pot of oil is excluded and the absorbed oil counted at 10% of the raw weight of the filled wontons (house rule 2; arithmetic in the line's note). The water used to moisten the wrappers has no amount and no nutrients; excluded. Dipping sauce: served on the side, so excluded (house rule 1); the post's full sauce (1 cup ketchup, 1/4 [cup] rice vinegar, 2 Tbsp brown sugar, 1 Tbsp sriracha) is listed for reference; the post says he made only half of it in the video and that the full batch is enough for 60 rangoons; the post's '1/4 rice vinegar' has no unit, read as 1/4 cup. Variations he mentions only: imitation crab, other fillings (post: lobster or chicken), and the simpler triangle fold.",
+  "ingredients": [
+    {
+      "group": "Filling",
+      "ingredient": "cream-cheese",
+      "text": "8 oz (1/2 lb) cream cheese",
+      "quantity": 8,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "exactly one half pound of real cream cheese",
+      "amount_note": "Video: 'exactly one half pound'; post: 8 ounces.",
+      "t": 32.239
+    },
+    {
+      "group": "Filling",
+      "ingredient": "crab-meat",
+      "text": "8 oz crab meat (he uses blue crab), drained well",
+      "quantity": 8,
+      "unit": "oz",
+      "preparation": "drained well",
+      "basis": "stated",
+      "evidence": "an equal amount of crab meat",
+      "amount_note": "Video: an equal amount to the 1/2 lb of cream cheese, blue crab; post: '8 ounces crab meat, drained well'. Imitation crab is his alternative (not counted).",
+      "t": 35.68
+    },
+    {
+      "group": "Filling",
+      "ingredient": "green-onion",
+      "text": "1/3 cup sliced green onions, white and green parts",
+      "quantity": "1/3",
+      "unit": "cup",
+      "qualifier": "chopped",
+      "preparation": "sliced",
+      "basis": "stated",
+      "evidence": "a nice big handful of sliced green onions",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/crab-rangoon-rhymes-with-swoon.html",
+      "amount_note": "Video: 'a nice big handful'; post: '1/3 cup chopped green onions'.",
+      "t": 49.28
+    },
+    {
+      "group": "Filling",
+      "ingredient": "garlic",
+      "text": "1 clove garlic, finely crushed",
+      "quantity": 1,
+      "unit": "clove",
+      "preparation": "finely crushed",
+      "basis": "stated",
+      "evidence": "a clove of finely crushed garlic",
+      "t": 54.32
+    },
+    {
+      "group": "Filling",
+      "ingredient": "soy-sauce",
+      "text": "1 tsp soy sauce",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little bit of soy sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/crab-rangoon-rhymes-with-swoon.html",
+      "amount_note": "Video: 'a little bit'; post: '1 teaspoons soy sauce'.",
+      "t": 59.12
+    },
+    {
+      "group": "Filling",
+      "ingredient": "worcestershire-sauce",
+      "text": "1/2 tsp Worcestershire sauce",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some worcestershire sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/crab-rangoon-rhymes-with-swoon.html",
+      "amount_note": "No amount in the video; post: '1/2 teaspoon Worcestershire sauce'.",
+      "t": 62.0
+    },
+    {
+      "group": "Filling",
+      "ingredient": "fish-sauce",
+      "text": "1/2 tsp fish sauce",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little touch of asian fish sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/crab-rangoon-rhymes-with-swoon.html",
+      "amount_note": "Video: 'a little touch'; post: '1/2 teaspoon fish sauce'.",
+      "t": 64.72
+    },
+    {
+      "group": "Filling",
+      "ingredient": "sesame-oil",
+      "text": "1/4 tsp toasted sesame oil",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a quarter teaspoon of toasted sesame oil",
+      "t": 68.08
+    },
+    {
+      "group": "Filling",
+      "ingredient": "black-pepper",
+      "text": "1/2 tsp freshly ground black pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "freshly ground black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/crab-rangoon-rhymes-with-swoon.html",
+      "amount_note": "No amount in the video; post: '1/2 teaspoon freshly ground black pepper'.",
+      "t": 74.24
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cayenne",
+      "text": "Pinch of cayenne",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "some cayenne pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/crab-rangoon-rhymes-with-swoon.html",
+      "amount_note": "Video: 'some cayenne pepper'; post: 'pinch cayenne', entered as 1 pinch (house rule 17).",
+      "t": 76.4
+    },
+    {
+      "group": "Filling",
+      "ingredient": "salt",
+      "text": "1/2 tsp salt, or to taste",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a big pinch ... of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/crab-rangoon-rhymes-with-swoon.html",
+      "amount_note": "Video: 'a big pinch of salt'; post: '1/2 teaspoon salt, or to taste'.",
+      "t": 78.4
+    },
+    {
+      "group": "Wrapping",
+      "ingredient": "wonton-wrapper",
+      "text": "60 square wonton wrappers",
+      "quantity": 480,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "some wonton wrappers",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: '60 square wonton wrappers' (video: square, not round; about 1 1/2 tsp filling each). 60 x 8 g per 3 1/2-inch square wrapper (our conversion, as USDA's wonton wrapper portion) = 480 g.",
+      "t": 164.879
+    },
+    {
+      "group": "Wrapping",
+      "ingredient": "water",
+      "text": "A little water, to moisten the wrappers",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of water to moisten our wrappers",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 179.599
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Canola oil, for deep-frying at 350°F",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "fry those in 350 degree oil",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 283.68
+    },
+    {
+      "group": "Frying",
+      "ingredient": "canola-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 99,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "fry those in 350 degree oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw weight of the fried food (house rule 2). Filling: cream cheese 226.8 g + crab 226.8 g + green onion 1/3 cup chopped 33.3 g + garlic 3 g + soy sauce 1 tsp 5.3 g + fish sauce 1/2 tsp 3 g + Worcestershire 1/2 tsp 2.9 g + sesame oil 1/4 tsp 1.1 g + salt 1/2 tsp 3 g + black pepper 1/2 tsp 1.2 g + cayenne 0.1 g = 506.5 g. Wrappers: 60 x 8 g = 480 g. Total 986.5 g x 10% = 98.7, rounded to 99 g. Oil type: the post says canola.",
+      "t": 283.68
+    },
+    {
+      "group": "Dipping sauce (served on the side)",
+      "ingredient": "ketchup",
+      "text": "1 cup ketchup",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "american ketchup",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/crab-rangoon-rhymes-with-swoon.html",
+      "amount_note": "Post sauce: '1 cup ketchup' (full batch; he made half in the video).",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 140.16
+    },
+    {
+      "group": "Dipping sauce (served on the side)",
+      "ingredient": "sriracha",
+      "text": "1 Tbsp sriracha, or to taste",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "some sriracha hot sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/crab-rangoon-rhymes-with-swoon.html",
+      "amount_note": "Post sauce: '1 tablespoon sriracha hot sauce, or to taste' (full batch).",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 142.56
+    },
+    {
+      "group": "Dipping sauce (served on the side)",
+      "ingredient": "rice-vinegar",
+      "text": "1/4 cup rice vinegar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "some rice vinegar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/crab-rangoon-rhymes-with-swoon.html",
+      "amount_note": "Post sauce: '1/4 rice vinegar' (unit missing; read as 1/4 cup; full batch).",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 145.68
+    },
+    {
+      "group": "Dipping sauce (served on the side)",
+      "ingredient": "brown-sugar",
+      "text": "2 Tbsp brown sugar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a spoon of brown sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/10/crab-rangoon-rhymes-with-swoon.html",
+      "amount_note": "Post sauce: '2 tablespoons brown sugar' (full batch).",
+      "in_nutrition": false,
+      "excluded_reason": "served on the side",
+      "t": 148.319
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "In a bowl, combine the cream cheese and crab with the green onions, garlic, soy sauce, Worcestershire, fish sauce, sesame oil, black pepper, cayenne and salt."
+    },
+    {
+      "t": 81,
+      "text": "Mash and mix thoroughly with a fork, scrape down the sides, cover and chill for an hour or two to let the flavors develop (optional)."
+    },
+    {
+      "t": 133,
+      "text": "For the dip, whisk the ketchup, sriracha, rice vinegar and brown sugar together and set aside."
+    },
+    {
+      "t": 164,
+      "text": "Set out square wonton wrappers under a damp paper towel so they don't dry out, with a small bowl of water and the chilled filling."
+    },
+    {
+      "t": 187,
+      "text": "Moisten a wrapper all over with a wet finger and put about 1 1/2 teaspoons of filling in the center."
+    },
+    {
+      "t": 205,
+      "text": "Bring two opposite corners toward each other, then the other two, meeting at the bottom without pinching the tops. Then seal the four seams from the bottom up, pressing out air, especially where they meet in the center. Set the finished wontons on a dry plate."
+    },
+    {
+      "t": 283,
+      "text": "Fry no more than six at a time in 350°F oil for about 3 minutes, moving them around after the first minute, until deep golden brown and crisp."
+    },
+    {
+      "t": 329,
+      "text": "Drain on a rack and let them rest a minute or two before serving warm with the dipping sauce."
+    }
+  ]
+}

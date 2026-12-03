@@ -1,0 +1,153 @@
+{
+  "slug": "strawberry-ice-cream-chef-john",
+  "market": "US",
+  "title": "Fast and Easy Strawberry Ice Cream (No Eggs)",
+  "summary": "American-style strawberry ice cream with no egg custard: strawberries pureed with sugar, blended briefly with vanilla, a little salt, milk and heavy cream, churned in a countertop machine and frozen firm. Bright, fresh berry flavor.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/xDW-BZuEIns.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 9,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Strawberry Ice Cream -- Fast & Easy Strawberry Ice Cream - Eggless Ice Cream Recipe' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2014/05/strawberry-ice-cream-this-is-so-not.html (ingredients only; no servings, yield or times). The video gives no amounts except the cream-to-milk ratio ('twice as much heavy cream as milk'), which matches the post's 2 cups cream and 1 cup milk; all amounts are from the post. He mentions the French-style egg-custard method only to set it aside; this file is the eggless (American-style) version he makes. Servings: 9 is our estimate. He says the base fills his 1 1/2-quart ice-cream maker to the top (he couldn't fit the last couple of tablespoons), so about 6 cups of churned ice cream; 6 cups at 2/3 cup (the US label reference amount for ice cream) = 9 servings. Salt: post 'very tiny pinch of salt'; counted as 1 pinch (our estimate, house rule 4). Milk: post '1 cup milk'; he says whole milk in the video. Garnish: he tops the served ice cream with a whole strawberry; counted as 1 medium strawberry per serving (9), our estimate (house rule 8, a garnish with an amount). Not counted: the optional two drops of vegetable-based red food coloring he stirs in (no nutritional value; no ingredient line). Times: prep 10 min (trimming the berries, blending) and cook 20 min (the upper end of his 15-20 minutes of churning) are our estimates from the video. Not in the times: the pureed berries rest with the sugar for about 10 minutes, and the churned ice cream freezes at least 2-3 hours (or overnight) before serving. The machine is a countertop model with a 1 1/2-quart bowl kept in the freezer. The post notes that overblending the cream turns it to whipped cream and gives a mousse-like texture.",
+  "ingredients": [
+    {
+      "group": "Strawberry puree",
+      "ingredient": "strawberry",
+      "text": "12 ounces strawberries, rinsed and trimmed (about one basket)",
+      "quantity": 12,
+      "unit": "oz",
+      "preparation": "rinsed, green tops trimmed",
+      "basis": "stated",
+      "evidence": "trim our strawberries",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/05/strawberry-ice-cream-this-is-so-not.html",
+      "amount_note": "Post: '12 ounces trimmed strawberries (one of those baskets should get you close)'.",
+      "t": 29.599
+    },
+    {
+      "group": "Strawberry puree",
+      "ingredient": "sugar",
+      "text": "3/4 cup white sugar",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "we're going to add some sugar to this",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/05/strawberry-ice-cream-this-is-so-not.html",
+      "amount_note": "Video: 'some sugar... just a little'. Post: '3/4 cup white sugar'.",
+      "t": 51.28
+    },
+    {
+      "group": "Ice cream base",
+      "ingredient": "salt",
+      "text": "A very tiny pinch of salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "includes a pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a pinch... a few grains'; post: 'very tiny pinch of salt'. Counted as 1 pinch (house rule 4).",
+      "t": 82.479
+    },
+    {
+      "group": "Ice cream base",
+      "ingredient": "vanilla-extract",
+      "text": "1 teaspoon pure vanilla extract",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a spoon of pure vanilla extract",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/05/strawberry-ice-cream-this-is-so-not.html",
+      "amount_note": "Video: 'a spoon of pure vanilla extract'. Post: '1 tsp vanilla extract'.",
+      "t": 90.96
+    },
+    {
+      "group": "Ice cream base",
+      "ingredient": "milk-whole",
+      "text": "1 cup whole milk",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "use some whole milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/05/strawberry-ice-cream-this-is-so-not.html",
+      "amount_note": "Video: whole milk, with twice as much heavy cream as milk. Post: '1 cup milk'.",
+      "t": 103.6
+    },
+    {
+      "group": "Ice cream base",
+      "ingredient": "heavy-cream",
+      "text": "2 cups heavy cream",
+      "quantity": 2,
+      "unit": "cup",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "twice as much heavy cream is milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/05/strawberry-ice-cream-this-is-so-not.html",
+      "amount_note": "Video: 'twice as much heavy cream is milk'. Post: '2 cups heavy cream'.",
+      "t": 106.399
+    },
+    {
+      "group": "To serve",
+      "ingredient": "strawberry",
+      "text": "1 whole strawberry per serving, to garnish",
+      "quantity": 9,
+      "unit": "whole",
+      "basis": "estimated",
+      "evidence": "garnish with a whole berry",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: garnished 'with a whole berry'; not in the post. 1 medium strawberry per serving x 9 servings (our estimate).",
+      "t": 320.32
+    }
+  ],
+  "steps": [
+    {
+      "t": 29,
+      "text": "Rinse the strawberries and cut off the green tops, dropping them straight into a blender."
+    },
+    {
+      "t": 51,
+      "text": "Add the sugar, pulse until it gets going, then blend a few seconds to a smooth puree. Let it stand about 10 minutes."
+    },
+    {
+      "t": 80,
+      "text": "Add the pinch of salt, the vanilla, the milk and the heavy cream, and blend only 10-15 seconds, just enough to mix and thicken it very slightly. Blending longer whips the cream."
+    },
+    {
+      "t": 137,
+      "text": "Stir in a couple of drops of natural red food coloring if you want a deeper pink (optional)."
+    },
+    {
+      "t": 165,
+      "text": "Assemble a countertop ice-cream maker with its pre-frozen 1 1/2-quart bowl, start it, and pour in the base. Churn 15-20 minutes until thick. Have your storage container ready."
+    },
+    {
+      "t": 251,
+      "text": "Working quickly, scrape the ice cream off the paddle into the container, smooth it, press plastic wrap onto the surface, cover and freeze until solid, at least 2-3 hours or overnight."
+    },
+    {
+      "t": 316,
+      "text": "Scoop and serve, garnished with a whole strawberry."
+    }
+  ]
+}

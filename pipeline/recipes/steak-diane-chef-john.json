@@ -1,0 +1,296 @@
+{
+  "slug": "steak-diane-chef-john",
+  "market": "US",
+  "title": "Steak Diane with Cognac Cream Sauce",
+  "summary": "Thin beef tenderloin steaks seared rare, then finished in a flambéed pan sauce of shallots, Cognac, Dijon, Worcestershire, demi-glace and cream.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/IuPGQY0nEkI.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Steak Diane Recipe - How to Make a Steak Diane' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2016/05/steak-pauline-steak-formerly-known-as.html (titled 'Steak Pauline (The Steak Formerly Known as Diane)'; 'Ingredients for 2 portions'; no times). The post's ingredients match what he cooks. Servings: 2, stated in the post (one 8 oz steak each). Times: our estimates from the video's steps, times_basis estimated: prep 10 min (trimming and pounding the steaks, mincing the shallot, mixing the sauce base); cook 15 min = searing 2-3 minutes per side, 2-3 minutes for the shallots, the flambé, a couple of minutes to boil and reduce the sauce base, reducing with the cream, then gently finishing the steaks in the sauce. Not in the times: 15-20 minutes for the seasoned steaks to sit at room temperature. Amounts: the video states the Worcestershire ('a couple teaspoons'); the demi-glace is '1/2 cup' in the post (the auto captions give 'a/ cup'); all other amounts come from the post. Steak: beef tenderloin, trimmed and pounded to 1/2 inch; top sirloin is the cheaper option he mentions (alternative, not counted). Demi-glace: he uses a 'cheater' homemade demi-glace made without veal bones (shown in a later video); the branded beef demi-glace record stands in. The post's substitute, 2 cups rich low-sodium chicken broth reduced down, is listed as an excluded alternative. Cognac or brandy (1/4 cup) is flambéed and reduced in the sauce; counted as cooking alcohol (house rule 18), so its energy is overstated. Cayenne: the post's 'pinch' counted as 1 pinch (house rule 17); the few drops of hot sauce he says are traditional are an alternative, not counted. Salt: the kosher salt and pepper for the steaks are not measured; 1/2 tsp kosher salt for two 8 oz steaks is our estimate (house rule 4), plus the extra pinch of salt he stirs into the sauce at the end (1 pinch). Black pepper is to taste and not counted. Heavy cream: he says crème fraîche would also be great, but uses heavy cream; cream counted. Chives: the post's 2 tsp sliced chives counts (garnish with an amount, house rule 8). Not counted: the carved tomato rose on the plate (a decorative garnish, no amount).",
+  "ingredients": [
+    {
+      "group": "Steaks",
+      "ingredient": "beef-tenderloin",
+      "text": "2 beef tenderloin steaks (8 oz each), fully trimmed, pounded to 1/2 inch thick",
+      "quantity": 16,
+      "unit": "oz",
+      "preparation": "fully trimmed, pounded or butterflied to 1/2 inch thick",
+      "basis": "stated",
+      "evidence": "pieces of beef tenderloin",
+      "amount_note": "Video: 'a couple perfectly trimmed pieces of beef tenderloin'. Post: 'two (8-ounce) beef tenderloin steaks'; 2 x 8 oz = 16 oz.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/05/steak-pauline-steak-formerly-known-as.html",
+      "t": 40.8
+    },
+    {
+      "group": "Steaks",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, generously, for the steaks",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "kosher salt and freshly ground black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: season 'generously on both sides'; post: no amount. 1/2 tsp kosher salt for 1 lb of steak is our estimate (house rule 4).",
+      "t": 62.559
+    },
+    {
+      "group": "Steaks",
+      "ingredient": "black-pepper",
+      "text": "Freshly ground black pepper, for the steaks",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "kosher salt and freshly ground black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 62.559
+    },
+    {
+      "group": "Sauce base",
+      "ingredient": "dijon-mustard",
+      "text": "1 generous Tbsp Dijon mustard",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a nice spoon of dijon mustard",
+      "amount_note": "Video: 'a nice spoon of Dijon mustard'. Post: '1 generous tablespoon Dijon mustard'.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/05/steak-pauline-steak-formerly-known-as.html",
+      "t": 90.52
+    },
+    {
+      "group": "Sauce base",
+      "ingredient": "worcestershire-sauce",
+      "text": "2 tsp Worcestershire sauce",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little bit of wier sauce ... a couple teaspoons",
+      "amount_note": "Video: 'a couple teaspoons' ('Wier sauce' in the auto captions); post: '2 teaspoons Worcestershire sauce' agrees.",
+      "t": 98.52
+    },
+    {
+      "group": "Sauce base",
+      "ingredient": "tomato-paste",
+      "text": "1 tsp tomato paste",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little bit of tomato paste",
+      "amount_note": "Video: 'a little bit of tomato paste'. Post: '1 teaspoon tomato paste'.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/05/steak-pauline-steak-formerly-known-as.html",
+      "t": 109.759
+    },
+    {
+      "group": "Sauce base",
+      "ingredient": "cayenne",
+      "text": "A pinch of cayenne",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a little shake of cayenne",
+      "amount_note": "Video: 'a little shake of cayenne'; post: 'pinch cayenne pepper'. Counted as 1 pinch (house rule 17).",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/05/steak-pauline-steak-formerly-known-as.html",
+      "t": 114.36
+    },
+    {
+      "group": "Sauce base",
+      "ingredient": "hot-sauce",
+      "text": "A few drops of hot sauce, instead of cayenne",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a few drops of hot sauce",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 117.439
+    },
+    {
+      "group": "Sauce base",
+      "ingredient": "demi-glace",
+      "text": "1/2 cup demi-glace",
+      "quantity": "1/2",
+      "unit": "cup",
+      "preparation": "warmed",
+      "basis": "stated",
+      "evidence": "cup of our homemade demig glaze",
+      "amount_note": "Video: 'a/ cup of our homemade demig glaze' (auto captions drop the fraction). Post: '1/2 cup demi-glace'. Branded beef demi-glace record stands in for his homemade one.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/05/steak-pauline-steak-formerly-known-as.html",
+      "t": 125.479
+    },
+    {
+      "group": "Sauce base",
+      "ingredient": "chicken-broth",
+      "text": "2 cups rich low-sodium chicken broth, instead of demi-glace",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "nice rich chicken broth",
+      "amount_note": "Post: 'Or substitute 2 cups rich, low-sodium or salt-free chicken broth' (reduced longer).",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/05/steak-pauline-steak-formerly-known-as.html",
+      "t": 149.4
+    },
+    {
+      "group": "Cooking",
+      "ingredient": "canola-oil",
+      "text": "2 tsp vegetable oil",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little bit of vegetable oil",
+      "amount_note": "Video: 'a little bit of vegetable oil'. Post: '2 teaspoons vegetable oil'.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/05/steak-pauline-steak-formerly-known-as.html",
+      "t": 171.64
+    },
+    {
+      "group": "Cooking",
+      "ingredient": "butter-unsalted",
+      "text": "1 Tbsp unsalted butter, cold, in chunks",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a few chunks of cold butter",
+      "amount_note": "Video: 'a few chunks of cold butter' added with the steaks. Post: '1 tablespoon unsalted butter'.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/05/steak-pauline-steak-formerly-known-as.html",
+      "t": 184.28
+    },
+    {
+      "group": "Pan sauce",
+      "ingredient": "shallot",
+      "text": "3 Tbsp finely minced shallots",
+      "quantity": 3,
+      "unit": "tbsp",
+      "preparation": "finely minced",
+      "basis": "stated",
+      "evidence": "a nice big spoon of finely minced shallots",
+      "amount_note": "Video: 'a nice big spoon of finely minced shallots' (onion works too). Post: '3 tablespoons finely minced shallots'.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/05/steak-pauline-steak-formerly-known-as.html",
+      "t": 244.72
+    },
+    {
+      "group": "Pan sauce",
+      "ingredient": "brandy",
+      "text": "1/4 cup Cognac or brandy",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "pour in our conac or brandy",
+      "amount_note": "Video: 'cognac or brandy' ('conac' in the auto captions), flambéed. Post: '1/4 cup Cognac or brandy'. Cooking alcohol, counted (house rule 18).",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/05/steak-pauline-steak-formerly-known-as.html",
+      "t": 281.32
+    },
+    {
+      "group": "Pan sauce",
+      "ingredient": "heavy-cream",
+      "text": "1/4 cup heavy cream",
+      "quantity": "1/4",
+      "unit": "cup",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "as well as some heavy cream",
+      "amount_note": "Video: 'some heavy cream' (crème fraîche also suggested). Post: '1/4 cup heavy cream'.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/05/steak-pauline-steak-formerly-known-as.html",
+      "t": 165.44
+    },
+    {
+      "group": "Pan sauce",
+      "ingredient": "salt",
+      "text": "Another pinch of salt, to adjust the sauce",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "it did need another pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'another pinch of salt' stirred into the sauce after tasting. Counted as 1 pinch (house rule 4).",
+      "t": 392.759
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "chives",
+      "text": "2 tsp sliced fresh chives",
+      "quantity": 2,
+      "unit": "tsp",
+      "preparation": "sliced",
+      "basis": "stated",
+      "evidence": "a little bit of fresh chive",
+      "amount_note": "Video: 'a little bit of fresh chive'. Post: '2 teaspoon sliced fresh chives'.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/05/steak-pauline-steak-formerly-known-as.html",
+      "t": 439.4
+    }
+  ],
+  "steps": [
+    {
+      "t": 37,
+      "text": "Trim the tenderloin steaks of all outside fat and membrane and pound or butterfly them to about 1/2 inch thick. Season both sides generously with kosher salt and black pepper and leave at room temperature for 15-20 minutes."
+    },
+    {
+      "t": 87,
+      "text": "For the sauce base, stir together the Dijon, Worcestershire, tomato paste, a pinch of cayenne and the warmed demi-glace."
+    },
+    {
+      "t": 169,
+      "text": "Heat the oil in a pan over very high heat until it just starts to smoke. Add the steaks and drop a few chunks of cold butter around them."
+    },
+    {
+      "t": 203,
+      "text": "Sear 2-3 minutes per side until browned but still rare, then move the steaks to a plate."
+    },
+    {
+      "t": 241,
+      "text": "Lower the heat to medium, add the shallots and cook 2-3 minutes until they begin to soften."
+    },
+    {
+      "t": 275,
+      "text": "Turn off the heat, pour in the Cognac and, if you like, carefully ignite it with a long lighter; let the flames burn out."
+    },
+    {
+      "t": 309,
+      "text": "Turn the heat to high, add the sauce base, bring it to a boil and reduce for a couple of minutes."
+    },
+    {
+      "t": 323,
+      "text": "Stir in the heavy cream and any juices from the resting steaks, and boil until the sauce just starts to thicken."
+    },
+    {
+      "t": 366,
+      "text": "Return the steaks and their juices to the pan, turn the heat to low and simmer gently until heated through and done to your liking. Taste the sauce and add a pinch of salt if needed."
+    },
+    {
+      "t": 412,
+      "text": "Serve the steaks on hot plates with plenty of sauce spooned over, topped with fresh chives."
+    }
+  ]
+}

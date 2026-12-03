@@ -1,0 +1,220 @@
+{
+  "slug": "baked-apple-roses-chef-john",
+  "market": "US",
+  "title": "Baked Apple Roses",
+  "summary": "Thin, skin-on red apple slices softened in the microwave, lined up along a buttered, cinnamon-sugared strip of puff pastry, rolled into a rose and baked in a sugared ramekin until crisp and golden.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/QKOla0-aW5o.json"
+  },
+  "cuisine": "American",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 45,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Baked Apple Roses - How to Make a Rose-Shaped Apple Tart' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2015/05/baked-apple-roses-by-any-other-name-is.html ('For 2 Apple Roses'; bake at 400°F for about 45 minutes; no prep time). Servings: 2, one rose each (stated: the post and the video both make two). Times: cook 45 minutes is the stated bake; prep 25 minutes (slicing, coring, microwaving the apple, rolling and filling two strips) is our estimate. Not in the times: the 5-10 minute cool in the ramekins and the full cool on a rack. Pastry: he actually used trimmings of an experimental biscuit-dough 'rough puff' and says to treat it as puff pastry; the post lists puff pastry, so we count frozen puff pastry. The post gives no weight, only the size (2 strips, about 3 in wide by 12-14 in long, rolled just under 1/8 in thick); the weight is our estimate (arithmetic in the line's amount_note). Apple: the post's '1 large red apple', counted whole with skin (he leaves the skin on); the trimmed ends and the small cored centers are not deducted, so this slightly overstates the apple. Butter for the pastry is 'as needed' in the post; we estimate 1 Tbsp for spreading two strips. Cinnamon sugar: the post makes 1/4 cup sugar with 1 tsp cinnamon, 'as needed'; he says he went fairly light and that you could easily use twice as much as he did, so we count half the batch (2 Tbsp sugar, 1/2 tsp cinnamon) across his three sprinkles (on the butter, on the egg wash, on top). Egg wash: one egg beaten with a couple teaspoons of water (video), counted at 50% (house rule). Excluded for lack of an amount: the butter and white sugar used to coat the ramekins (thin film, excess shaken out), the flour for the work surface (dusting flour), and the optional powdered-sugar dusting he adds at the end. Variations he mentions only: sautéing the apple slices in butter instead of microwaving (post), and baking in a metal muffin pan at 375°F (post); neither is used here.",
+  "ingredients": [
+    {
+      "group": "Apple",
+      "ingredient": "apple",
+      "text": "1 large red apple, halved, thinly sliced with the skin on, cored",
+      "quantity": 1,
+      "unit": "large",
+      "preparation": "halved, ends trimmed, sliced very thin with skin on, centers cored",
+      "basis": "stated",
+      "evidence": "take a red apple",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/05/baked-apple-roses-by-any-other-name-is.html",
+      "amount_note": "Video: 'a red apple' (no size). Post: '1 large red apple' for 2 roses. Trimmed ends and cored centers not deducted.",
+      "t": 31.84
+    },
+    {
+      "group": "Pastry",
+      "ingredient": "puff-pastry",
+      "text": "2 strips puff pastry, about 3 x 12-14 inches, rolled just under 1/8 inch thick (about 7 oz)",
+      "quantity": 200,
+      "unit": "g",
+      "preparation": "rolled to about 3 x 13 inches, just under 1/8 inch thick",
+      "basis": "estimated",
+      "evidence": "a couple pieces ... of puff pastry",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: '2 pieces rectangular puff pastry, rolled less than 1/8-inch thick, about 3\" wide by 12 to 14\" long'; no weight. Our estimate: 2 x 3 in x 13 in (midpoint) = 78 sq in; a standard frozen sheet (about 245 g for about 90 sq in, roughly 1/8 in thick) is about 2.7 g per sq in, so 78 x 2.7 = 211 g, rounded down to 200 g because he rolls it slightly thinner.",
+      "t": 116.479
+    },
+    {
+      "group": "Pastry",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour, for the work surface",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "on a flowered surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 133.84
+    },
+    {
+      "group": "Pastry",
+      "ingredient": "butter-unsalted",
+      "text": "Melted butter, as needed, to spread on the pastry (about 1 Tbsp)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "preparation": "melted",
+      "basis": "estimated",
+      "evidence": "a little bit of melted butter",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a little bit of melted butter'; post: 'melted butter as needed'. 1 Tbsp to coat two 3 x 13 inch strips is our estimate. Type not given; unsalted assumed.",
+      "t": 166.04
+    },
+    {
+      "group": "Cinnamon sugar",
+      "ingredient": "sugar",
+      "text": "1/4 cup sugar (for cinnamon sugar, as needed; about half used)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "sprinkle on a very generous ... application of cinnamon sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/05/baked-apple-roses-by-any-other-name-is.html",
+      "amount_note": "Post: 'cinnamon sugar as needed (1/4 cup sugar with 1 tsp cinnamon)'. He says he went fairly light and you could easily put down twice as much, so we count half the batch: 2 Tbsp of the 1/4 cup, over all three sprinkles.",
+      "t": 178.879
+    },
+    {
+      "group": "Cinnamon sugar",
+      "ingredient": "cinnamon",
+      "text": "1 tsp ground cinnamon (for cinnamon sugar, as needed; about half used)",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "just sugar that has cinnamon",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/05/baked-apple-roses-by-any-other-name-is.html",
+      "amount_note": "Post: 'cinnamon sugar as needed (1/4 cup sugar with 1 tsp cinnamon)'. Half the batch counted, as for the sugar: 1/2 tsp.",
+      "t": 182.72
+    },
+    {
+      "group": "Egg wash",
+      "ingredient": "egg",
+      "text": "1 egg beaten with a couple teaspoons of water (egg wash)",
+      "quantity": "1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "an egg beaten with a couple teaspoons of water",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: one egg beaten with a couple teaspoons of water (not in the post). Egg wash counted at 50% (house rule): 1/2 large egg.",
+      "t": 257.16
+    },
+    {
+      "group": "Egg wash",
+      "ingredient": "water",
+      "text": "2 tsp water, for the egg wash",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a couple teaspoons of water",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a couple teaspoons of water' = 2 tsp; egg wash counted at 50% (house rule): 1 tsp.",
+      "t": 258.84
+    },
+    {
+      "group": "Ramekins",
+      "ingredient": "butter-unsalted",
+      "text": "Butter, to brush two ramekins",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "ramkin with butter",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 317.199
+    },
+    {
+      "group": "Ramekins",
+      "ingredient": "sugar",
+      "text": "White sugar, to dust the buttered ramekins (excess shaken out)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "Dust them with some white sugar",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 317.199
+    },
+    {
+      "group": "To finish",
+      "ingredient": "powdered-sugar",
+      "text": "Powdered sugar, for dusting (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little dusting of powdered sugar",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 410.16
+    }
+  ],
+  "steps": [
+    {
+      "t": 31,
+      "text": "Halve the apple, trim off the ends and, with a very sharp knife, cut even, very thin slices, leaving the skin on. Punch out the seedy centers with a small round cutter if you like."
+    },
+    {
+      "t": 76,
+      "text": "Spread the slices on a plate (overlapping is fine) and microwave about 45 seconds, just until they bend without breaking. Cover with plastic and a towel and let them keep softening while you prepare the pastry."
+    },
+    {
+      "t": 133,
+      "text": "On a lightly floured surface, roll the puff pastry very thin (just under 1/8 inch) and trim it with a pizza cutter into two strips about 3 inches wide and 12 to 15 inches long."
+    },
+    {
+      "t": 166,
+      "text": "Mix the sugar and cinnamon. Spread melted butter over each strip and sprinkle with cinnamon sugar, as lightly or heavily as you like."
+    },
+    {
+      "t": 213,
+      "text": "Starting about an inch in from one end, lay the apple slices along the top edge, overlapping, with the skin edge sticking out about 1/8 to 1/4 inch past the pastry."
+    },
+    {
+      "t": 243,
+      "text": "Fold the lower half of the strip up over the slices and press to seal the ends."
+    },
+    {
+      "t": 253,
+      "text": "Brush the folded strip with egg wash (egg beaten with a little water) and sprinkle with more cinnamon sugar."
+    },
+    {
+      "t": 271,
+      "text": "Roll the strip up loosely from one end into a rose shape, then wrap the bare end of pastry around the outside to hold it together. Repeat with the second strip."
+    },
+    {
+      "t": 312,
+      "text": "Brush two ramekins with butter, dust them with white sugar and tap out the excess. Set a rose in each and give the tops a last sprinkle of cinnamon sugar."
+    },
+    {
+      "t": 338,
+      "text": "Bake the ramekins directly on the rack in the center of a 400°F oven for about 45 minutes, until the pastry is well browned. Lift them out with tongs over a pan."
+    },
+    {
+      "t": 366,
+      "text": "Let them cool 5 to 10 minutes in the ramekins, nudge the apple petals into shape with tongs if you like, then loosen with a paring knife and unmold while still warm. If the pastry is pale, return them to the oven."
+    },
+    {
+      "t": 404,
+      "text": "Cool completely on a rack and finish with a light dusting of powdered sugar, if using."
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "slug": "sweet-hot-mustard-chicken-thighs-chef-john",
+  "market": "US",
+  "title": "Sweet Hot Mustard Baked Chicken Thighs",
+  "summary": "Bone-in chicken thighs slashed to the bone, marinated in a Dijon, brown sugar, vinegar and chipotle paste, then roasted hot on a bed of onion rings and glazed with the reduced pan juices.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Ch8-5XLXRew.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 45,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Sweet Hot Mustard Baked Chicken Thighs | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Auto-generated captions; quotes keep their wording. Written recipe: https://foodwishes.blogspot.com/2013/06/sweet-hot-mustard-chicken-thighs-good.html ('Sweet Hot Mustard Chicken Thighs – Good to the Bone'; ingredient list only, no servings and no times; it says to consider all the spices 'to taste'). Chicken: the post says 8-10 thighs with no weight; we take 8 at about 6 oz each as bought = 3 lb, entered as bought, bone-in (house rules 12 and 21). Servings: 4, our estimate of 2 thighs each. Times: prep about 15 minutes (slashing, mixing, bagging), our estimate; cook 45 minutes = 35-45 minutes at 450°F (stated) plus 3-4 minutes reducing the drippings. Marinating, at least 4 hours or overnight, is not in the times (house rule 13). The video gives no amounts; the marinade amounts come from the post. The marinade is a thick mustard paste that stays on the chicken, is roasted with it and returns as the reduced pan juices, so it is counted in full (house rule 3). He skims off most of the fat from the reduced drippings; the amount is unknown, so nothing is subtracted for it. Reducing the drippings is optional in the video. Salt on top: 'a little bit' on the skin, counted as 1/2 tsp (our estimate). Not counted (no amounts): the cayenne in the marinade ('very generous'; the post says 'cayenne to taste'), the dusting of cayenne on top, and the vegetable oil on the foil and sprayed or brushed on the skin. He says boneless thighs or chicken breasts also work with shorter cooking; not a separate recipe.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-bone-in",
+      "text": "8 bone-in, skin-on chicken thighs (about 3 lb)",
+      "quantity": 1102,
+      "unit": "g",
+      "preparation": "slashed twice to the bone",
+      "basis": "estimated",
+      "evidence": "skin on bone in chicken thighs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/06/sweet-hot-mustard-chicken-thighs-good.html",
+      "amount_note": "as bought, bone-in. No count or weight in the video; post: '8-10 chicken thighs' with no weight. We take the low end, 8 thighs, at about 6 oz each as bought = 48 oz = 3 lb (our estimate). As bought: 3 lb = 1361 g. Counted 1102 g after 19% bone, USDA SR28 refuse for NDB 05092.",
+      "t": 17.96
+    },
+    {
+      "group": "Sweet hot mustard marinade",
+      "ingredient": "dijon-mustard",
+      "text": "1/2 cup Dijon mustard",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "whole bunch of Dijon mustard",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/06/sweet-hot-mustard-chicken-thighs-good.html",
+      "amount_note": "Video: 'a whole bunch'. Post: '1/2 cup Dijon mustard'.",
+      "t": 71.759
+    },
+    {
+      "group": "Sweet hot mustard marinade",
+      "ingredient": "brown-sugar",
+      "text": "1/4 cup packed brown sugar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "qualifier": "packed",
+      "basis": "stated",
+      "evidence": "some brown sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/06/sweet-hot-mustard-chicken-thighs-good.html",
+      "amount_note": "Post: '1/4 cup packed brown sugar'.",
+      "t": 73.68
+    },
+    {
+      "group": "Sweet hot mustard marinade",
+      "ingredient": "red-wine-vinegar",
+      "text": "1/4 cup red wine vinegar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "whole bunch of red wine vinegar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/06/sweet-hot-mustard-chicken-thighs-good.html",
+      "amount_note": "Video: 'a whole bunch'. Post: '1/4 cup red wine vinegar'.",
+      "t": 75.96
+    },
+    {
+      "group": "Sweet hot mustard marinade",
+      "ingredient": "mustard-powder",
+      "text": "1 tsp dry mustard powder",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "dried mustard powder",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/06/sweet-hot-mustard-chicken-thighs-good.html",
+      "amount_note": "Post: '1 tsp mustard powder'.",
+      "t": 79.479
+    },
+    {
+      "group": "Sweet hot mustard marinade",
+      "ingredient": "chipotle-powder",
+      "text": "1/2 tsp ground dried chipotle",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "ground Chipotle",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/06/sweet-hot-mustard-chicken-thighs-good.html",
+      "amount_note": "Post: '1/2 tsp ground dry chipotle'.",
+      "t": 81.6
+    },
+    {
+      "group": "Sweet hot mustard marinade",
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some salt some freshly ground black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/06/sweet-hot-mustard-chicken-thighs-good.html",
+      "amount_note": "Post: '1 tsp salt' (the post says to treat all the spices as 'to taste').",
+      "t": 81.6
+    },
+    {
+      "group": "Sweet hot mustard marinade",
+      "ingredient": "black-pepper",
+      "text": "1 tsp freshly ground black pepper",
+      "quantity": 1,
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "freshly ground black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/06/sweet-hot-mustard-chicken-thighs-good.html",
+      "amount_note": "Post: '1 tsp freshly ground black pepper'.",
+      "t": 81.6
+    },
+    {
+      "group": "Sweet hot mustard marinade",
+      "ingredient": "cayenne",
+      "text": "Cayenne, a very generous shake",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "generous shaking of cayenne",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 86.799
+    },
+    {
+      "group": "Sweet hot mustard marinade",
+      "ingredient": "garlic",
+      "text": "4 cloves garlic, minced",
+      "quantity": 4,
+      "unit": "clove",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "minced up a whole bunch of garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/06/sweet-hot-mustard-chicken-thighs-good.html",
+      "amount_note": "Video: 'a whole bunch of garlic'. Post: '4 cloves minced garlic'.",
+      "t": 108.92
+    },
+    {
+      "group": "Roasting",
+      "ingredient": "onion",
+      "text": "1 onion, sliced into rings",
+      "quantity": 1,
+      "unit": "whole",
+      "preparation": "sliced into rings",
+      "basis": "stated",
+      "evidence": "regular raw onions cut in rings",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/06/sweet-hot-mustard-chicken-thighs-good.html",
+      "amount_note": "Post: '1 onion sliced into rings'. Roasted under the chicken and served with it.",
+      "t": 157.36
+    },
+    {
+      "group": "Roasting",
+      "ingredient": "canola-oil",
+      "text": "Vegetable oil, to lightly oil the foil",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "I've lightly oiled that foil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 161.36
+    },
+    {
+      "group": "Roasting",
+      "ingredient": "canola-oil",
+      "text": "Vegetable oil spray or brush, on top of the chicken",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of vegetable oil on top",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 171.2
+    },
+    {
+      "group": "Roasting",
+      "ingredient": "salt",
+      "text": "A little salt sprinkled over the skin",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "sprinkle a little bit of salt on top",
+      "amount_note": "Video: 'a little bit of salt on top'; no amount in the post. 1/2 tsp for 8 thighs is our estimate (house rule 4).",
+      "t": 191.12
+    },
+    {
+      "group": "Roasting",
+      "ingredient": "cayenne",
+      "text": "A light dusting of cayenne on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little dusting of cayenne",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 195.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 24,
+      "text": "Turn each thigh skin side up, bunch it up, and cut two slashes about an inch apart down to the bone. Put the thighs in a zip-top bag."
+    },
+    {
+      "t": 71,
+      "text": "Whisk the Dijon, brown sugar, red wine vinegar, mustard powder, chipotle, salt, pepper, a generous amount of cayenne and the minced garlic into a smooth marinade."
+    },
+    {
+      "t": 116,
+      "text": "Pour the marinade into the bag and massage it into every slash and surface. Seal and refrigerate at least 4 hours, ideally overnight."
+    },
+    {
+      "t": 150,
+      "text": "Line a sheet pan with lightly oiled foil, scatter the onion rings over it, and lay the thighs on top, skin up and evenly spaced."
+    },
+    {
+      "t": 171,
+      "text": "Brush or spray the skin with a little oil, then sprinkle with a little salt and a dusting of cayenne."
+    },
+    {
+      "t": 201,
+      "text": "Roast in the center of a 450°F oven for 35 to 45 minutes, depending on size, until browned and a knife slides into the meat easily."
+    },
+    {
+      "t": 236,
+      "text": "Move the chicken and onions to a platter. Pour the pan drippings into a small pot, boil on high for 3 to 4 minutes to reduce by about half, skimming off most of the fat (or skip this and use them as they are)."
+    },
+    {
+      "t": 259,
+      "text": "Spoon the reduced juices slowly over each thigh and serve."
+    }
+  ]
+}

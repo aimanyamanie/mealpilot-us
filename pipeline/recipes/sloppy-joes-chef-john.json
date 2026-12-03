@@ -1,0 +1,250 @@
+{
+  "slug": "sloppy-joes-chef-john",
+  "market": "US",
+  "title": "Sloppy Joes",
+  "summary": "Extra-lean ground beef crumbled fine with onion, garlic and green pepper, then slowly simmered with ketchup, brown sugar, mustard and water into a thick, sweet filling for burger buns.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/UzUqoLe4At0.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 55,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Sloppy Joes - Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2010/03/sloppy-joes-recipe-video.html ('Ingredients for 4-6 servings'; no times). Servings: 6, the high end of the post's 4-6 (about 4 oz raw lean beef per sandwich; 4 would also fit the post). Times: our estimates from the video: brown and crumble the beef from a cold pan (about 10 minutes), 2-3 minutes with the garlic and pepper, then simmer on low for 30 to 45 minutes until the water is gone, about 55 min cook; prep 10 min (dicing). Amounts: the transcript gives the beef (1 1/2 lb extra-lean), half an onion, one green bell pepper and the water (1 cup to deglaze, then 'one more cup'). The garlic, ketchup, brown sugar, mustard, Worcestershire, salt and pepper amounts come from the post (he says the exact amounts are on the site). Beef: 'extra lean' is the 95% lean USDA record. Mustard: 'Dijon or yellow'; the post lists Dijon, which is counted; yellow is the alternative, not counted. Worcestershire: the post's 'dash' is counted as one dash (estimated). Brown sugar: packed assumed. Salt: the post's 1 1/2 tsp ('or to taste') is counted as stated; the final salt and pepper adjustment has no amount; cayenne is to taste and not counted. Not counted: the hamburger buns he serves it on (no amount; served alongside, named here; sesame-seed buns optional) and the Tater Tots he serves next to it. Per serving, the numbers are for the filling only.",
+  "ingredients": [
+    {
+      "group": "Filling",
+      "ingredient": "beef-ground-lean",
+      "text": "1 1/2 lb extra-lean ground beef",
+      "quantity": "1 1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "a pound and a half of extra lean beef",
+      "t": 16.0
+    },
+    {
+      "group": "Filling",
+      "ingredient": "onion",
+      "text": "1/2 onion, diced",
+      "quantity": "1/2",
+      "unit": "whole",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "a half an onion",
+      "t": 16.0
+    },
+    {
+      "group": "Filling",
+      "ingredient": "garlic",
+      "text": "2 cloves garlic, minced",
+      "quantity": 2,
+      "unit": "clove",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "add some fresh garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/03/sloppy-joes-recipe-video.html",
+      "amount_note": "Post: '2 cloves garlic, minced'.",
+      "t": 48.92
+    },
+    {
+      "group": "Filling",
+      "ingredient": "bell-pepper-green",
+      "text": "1 green bell pepper, diced",
+      "quantity": 1,
+      "unit": "whole",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "a diced green bell pepper",
+      "t": 50.68
+    },
+    {
+      "group": "Filling",
+      "ingredient": "water",
+      "text": "1 cup water, to deglaze",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "add a cup of water",
+      "t": 60.039
+    },
+    {
+      "group": "Filling",
+      "ingredient": "ketchup",
+      "text": "3/4 cup ketchup",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "we have ketchup",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/03/sloppy-joes-recipe-video.html",
+      "amount_note": "Post: '3/4 cup ketchup'.",
+      "t": 72.439
+    },
+    {
+      "group": "Filling",
+      "ingredient": "brown-sugar",
+      "text": "2 Tbsp brown sugar",
+      "quantity": 2,
+      "unit": "tbsp",
+      "qualifier": "packed",
+      "basis": "stated",
+      "evidence": "we have brown sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/03/sloppy-joes-recipe-video.html",
+      "amount_note": "Post: '2 tablespoons brown sugar'; packed assumed for the weight.",
+      "t": 76.68
+    },
+    {
+      "group": "Filling",
+      "ingredient": "dijon-mustard",
+      "text": "1 tsp Dijon mustard",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "we have mustard dijon or yellow",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/03/sloppy-joes-recipe-video.html",
+      "amount_note": "Post: '1 teaspoon Dijon mustard'. Video: 'Dijon or yellow'.",
+      "t": 76.68
+    },
+    {
+      "group": "Filling",
+      "ingredient": "mustard-yellow",
+      "text": "Yellow mustard, instead of Dijon",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "dijon or yellow",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 81.759
+    },
+    {
+      "group": "Filling",
+      "ingredient": "worcestershire-sauce",
+      "text": "A dash of Worcestershire sauce",
+      "quantity": 1,
+      "unit": "dash",
+      "basis": "estimated",
+      "evidence": "a little bit of wishes sure",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/03/sloppy-joes-recipe-video.html",
+      "amount_note": "Post: 'dash of Worcestershire sauce' (captions: 'wishes sure'). One dash, estimated (house rule 17).",
+      "t": 81.759
+    },
+    {
+      "group": "Filling",
+      "ingredient": "black-pepper",
+      "text": "1/2 tsp ground black pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "some black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/03/sloppy-joes-recipe-video.html",
+      "amount_note": "Post: '1/2 teaspoon ground black pepper'.",
+      "t": 83.88
+    },
+    {
+      "group": "Filling",
+      "ingredient": "salt",
+      "text": "1 1/2 tsp salt",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2010/03/sloppy-joes-recipe-video.html",
+      "amount_note": "Post: '1 1/2 teaspoon salt, or to taste'. Salt type not given; table salt used.",
+      "t": 83.88
+    },
+    {
+      "group": "Filling",
+      "ingredient": "water",
+      "text": "1 more cup water, simmered off",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one more cup of water",
+      "amount_note": "His second cup of water (post: '2 cups water' in total).",
+      "t": 94.119
+    },
+    {
+      "group": "Filling",
+      "ingredient": "cayenne",
+      "text": "Cayenne, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little cayenne pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 130.879
+    },
+    {
+      "group": "To serve",
+      "ingredient": "hamburger-bun-white",
+      "text": "Hamburger buns (sesame seed optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "slap out on some hamburger buns",
+      "in_nutrition": false,
+      "excluded_reason": "served alongside, amount not stated",
+      "t": 164.959
+    }
+  ],
+  "steps": [
+    {
+      "t": 16,
+      "text": "Put the diced half onion and the ground beef in a cold pan, then turn the heat to medium."
+    },
+    {
+      "t": 28,
+      "text": "Cook, stirring and mashing constantly, until all the beef is broken into very small crumbs."
+    },
+    {
+      "t": 48,
+      "text": "Add the garlic and the diced green bell pepper and cook 2 to 3 minutes more."
+    },
+    {
+      "t": 60,
+      "text": "Pour in 1 cup of water and scrape up the browned meat juices from the bottom."
+    },
+    {
+      "t": 72,
+      "text": "Stir in the ketchup, brown sugar, mustard, Worcestershire, black pepper and salt, then add a second cup of water."
+    },
+    {
+      "t": 97,
+      "text": "Bring to a simmer, turn the heat to low and cook for 30 to 45 minutes, until the water has evaporated and the mixture is a thick paste."
+    },
+    {
+      "t": 124,
+      "text": "Taste and adjust the salt and pepper, adding a little cayenne if you like. It is done when a big mound holds its shape on a spatula."
+    },
+    {
+      "t": 164,
+      "text": "Pile onto hamburger buns and serve, ideally with Tater Tots."
+    }
+  ]
+}

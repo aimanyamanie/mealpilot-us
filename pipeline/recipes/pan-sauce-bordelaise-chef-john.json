@@ -1,0 +1,171 @@
+{
+  "slug": "pan-sauce-bordelaise-chef-john",
+  "market": "US",
+  "title": "Steak-Scrap Red Wine Pan Sauce (Bordelaise-Style)",
+  "summary": "Finely chopped steak trimmings browned with shallots, deglazed with red wine and simmered in chicken broth, then strained, reduced in the steak pan and finished with cold butter.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/NbSYPcWd0W4.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 100,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Pan Sauce \"Bordelaise\" - Red Wine Reduction Steak Sauce' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2014/03/pan-sauce-bordelaise-she-sears-strip.html ('Ingredients for 2 generous or 4 smaller portions of sauce'; no times). Component (house rule 7): the steak sauce from his Manhattan filet video; the steaks, their seasoning and searing fat are not part of this file, and the fond left in the steak pan is not counted. Servings: 4, the post's '4 smaller portions' (about 2 Tbsp each from roughly 1/2 cup of finished sauce; the post also allows 2 generous portions). Times: our estimates from the video: brown the meat scraps thoroughly from a cold pan and then the shallots (about 15 minutes), reduce the wine, simmer the broth on low for 1 to 1 1/2 hours (his took about 1 hour 15 minutes), then a few minutes reducing in the steak pan, about 100 min cook; prep 10 min (chopping the scraps, slicing shallots). The reduction can be made well ahead and chilled under its fat. Amounts: the transcript gives 'a couple cups' of chicken broth and pinches of salt and pepper; the scraps (8 oz), shallots (1/4 cup), red wine (1/2 cup) and butter (1 tbsp) come from the post. Exclusions: the beef scraps and the shallots are strained out and thrown away (the post says the simmered scraps are tasteless), and the fat on top of the strained reduction is removed, so the scraps and shallots are not counted; only the strained liquid (wine and broth), the salt, pepper and butter are. This likely understates the sauce a little, since some beef protein, gelatin and shallot sugar stay in the liquid. Salt: the pinch with the shallots is counted (house rule 4); the salt added in the steak pan ('some salt') and the final adjustment are to taste and not counted. Broth: unsalted or low-sodium chicken broth, ideally homemade, entered as homemade unsalted chicken stock; veal stock is the post's alternative.",
+  "ingredients": [
+    {
+      "group": "Meat-scrap reduction",
+      "ingredient": "beef-strip-steak",
+      "text": "8 oz trimmed New York strip scraps, chopped fine",
+      "quantity": 8,
+      "unit": "oz",
+      "preparation": "chopped very fine",
+      "basis": "stated",
+      "evidence": "reclaimed new york strip scraps",
+      "in_nutrition": false,
+      "excluded_reason": "strained out and discarded",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/03/pan-sauce-bordelaise-she-sears-strip.html",
+      "amount_note": "Post: '8 ounces trimmed beef scraps, chopped fine'.",
+      "t": 30.439
+    },
+    {
+      "group": "Meat-scrap reduction",
+      "ingredient": "salt",
+      "text": "A pinch of salt, with the shallots",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a little pinch of salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/03/pan-sauce-bordelaise-she-sears-strip.html",
+      "amount_note": "Video: 'a little pinch of salt'; post: 'pinch of salt'. One pinch (house rule 4).",
+      "t": 94.84
+    },
+    {
+      "group": "Meat-scrap reduction",
+      "ingredient": "shallot",
+      "text": "1/4 cup sliced shallots",
+      "quantity": "1/4",
+      "unit": "cup",
+      "preparation": "sliced",
+      "basis": "stated",
+      "evidence": "some sliced shallot",
+      "in_nutrition": false,
+      "excluded_reason": "strained out and discarded",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/03/pan-sauce-bordelaise-she-sears-strip.html",
+      "amount_note": "Post: '1/4 cup sliced shallots'.",
+      "t": 94.84
+    },
+    {
+      "group": "Meat-scrap reduction",
+      "ingredient": "red-wine",
+      "text": "1/2 cup red wine",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "dump in some red wine",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/03/pan-sauce-bordelaise-she-sears-strip.html",
+      "amount_note": "Post: '1/2 cup red wine (something from Bordeaux would be nice)'. Reduced until almost dry; cooking wine counts (house rule 18).",
+      "t": 122.52
+    },
+    {
+      "group": "Meat-scrap reduction",
+      "ingredient": "chicken-stock-homemade",
+      "text": "2 cups unsalted chicken broth",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a couple cups of chicken broth unsalted",
+      "amount_note": "Video: 'a couple cups', unsalted or low-sodium, ideally homemade; post: '2 cups rich chicken broth (unsalted or low-sodium) or veal stock'. Homemade unsalted stock slug used.",
+      "t": 149.519
+    },
+    {
+      "group": "Finish",
+      "ingredient": "black-pepper",
+      "text": "A pinch of freshly ground black pepper",
+      "quantity": 1,
+      "unit": "pinch",
+      "qualifier": "ground",
+      "basis": "estimated",
+      "evidence": "a little pinch of freshly ground black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "He says 'a little pinch'; one pinch counted (our estimate).",
+      "t": 264.199
+    },
+    {
+      "group": "Finish",
+      "ingredient": "salt",
+      "text": "Salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "another pinch of salt or two",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 322.0
+    },
+    {
+      "group": "Finish",
+      "ingredient": "butter-unsalted",
+      "text": "1 Tbsp cold butter",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a chunk of butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/03/pan-sauce-bordelaise-she-sears-strip.html",
+      "amount_note": "Video: 'a chunk of butter'; post: '1 tbsp cold butter'.",
+      "t": 292.44
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "Chop the steak trimmings very finely with a knife or cleaver, to something like coarse ground beef."
+    },
+    {
+      "t": 52,
+      "text": "Put the meat in a cold skillet, turn the heat to medium-high and cook, stirring and breaking it up, until the fat renders and the meat is deeply browned."
+    },
+    {
+      "t": 93,
+      "text": "Add the sliced shallots and a pinch of salt and keep cooking, lowering the heat to medium if needed, until the shallots are soft and golden brown."
+    },
+    {
+      "t": 122,
+      "text": "Pour in the red wine and cook, stirring, until it has almost completely evaporated."
+    },
+    {
+      "t": 149,
+      "text": "Add the unsalted chicken broth, bring to a simmer, then turn the heat to low and cook for 1 to 1 1/2 hours."
+    },
+    {
+      "t": 195,
+      "text": "Strain, pressing hard on the meat to get every drop; you want about 1 cup. Discard the solids and skim off the fat (or chill it under its fat for later)."
+    },
+    {
+      "t": 247,
+      "text": "After searing steaks, pour the reduction into the hot pan over medium-high heat, scraping up the browned bits. Add a pinch of pepper and a little salt and reduce until it thickens and shines."
+    },
+    {
+      "t": 289,
+      "text": "Turn off the heat and whisk in the cold butter until it disappears. Taste for salt and spoon around and over the steaks."
+    }
+  ]
+}

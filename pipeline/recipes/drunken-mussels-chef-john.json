@@ -1,0 +1,175 @@
+{
+  "slug": "drunken-mussels-chef-john",
+  "market": "US",
+  "title": "Drunken Mussels in Garlic, Lemon and White Wine",
+  "summary": "Mussels steamed in about 10 minutes in a broth of butter, garlic, red pepper flakes, lemon zest and white wine, finished with parsley and served with plenty of the broth.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/S4z2gmtUzHE.json"
+  },
+  "cuisine": "French",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 10,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Drunken Mussels Recipe - Mussels Steamed in a Garlic, Lemon & Wine Broth' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Auto-generated captions (asr-en); quotes keep the caption errors ('muscles', 'telium parsley'). Written recipe: https://foodwishes.blogspot.com/2012/05/drunken-mussels-way-fewer-than-12-steps.html ('For 2 Portions': 2 pounds mussels, 2 tbsp butter, 4-5 cloves garlic minced, red pepper flakes to taste, zest from one large lemon, 2 cups white wine, black pepper to taste, handful of chopped Italian parsley, grilled bread and lemon to garnish). Servings: 2, as the post states; the video's 'about a pound of mussels per person' agrees with the post's 2 lb. Times: cook 10 min from the video ('about 10 minutes start to finish' once prepped: about a minute sautéing, bringing the wine to a boil, then 3-6 minutes steaming); prep 15 min (scrubbing and debearding mussels, mincing garlic, zesting, chopping parsley) is our estimate. Mussels: entered as bought, in the shell; the lead converts to meat weight. Garlic: the post gives a range of 4-5 cloves; the low end (4) is counted. He used green garlic (white and light green parts) from the market and says regular garlic works just as well; regular garlic is counted, as the post lists. Butter: the post says 'butter'; unsalted assumed. Red pepper flakes: 'a big pinch' in the video, 'to taste' in the post; 2 pinches is our estimate. Lemon zest: 'zest from one large lemon' (post), cut in thin strands with a zester; about 1 Tbsp is our estimate. Parsley: 'a handful' (post), stirred into the pot; 1/4 cup chopped is our estimate. Wine: 2 cups white wine from the post; it is the broth that is ladled over and eaten with bread, so it is counted in full (house rule 18); it boils only briefly, so much of the alcohol remains. Black pepper: a few grinds, 'to taste'; not counted. No salt: he says the mussels are salty enough. Served with lemon and grilled (or toasted) bread; no amounts, so neither is counted. He notes the same method works with beer or sherry, or with clam juice or water instead of alcohol, and the post says clams also work; none of these were used.",
+  "ingredients": [
+    {
+      "group": "Mussels",
+      "ingredient": "mussel",
+      "text": "2 lb fresh mussels (such as P.E.I.), scrubbed and debearded",
+      "quantity": 272,
+      "unit": "g",
+      "preparation": "scrubbed, rinsed, beards removed",
+      "basis": "stated",
+      "evidence": "about a pound of muscles per person",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/05/drunken-mussels-way-fewer-than-12-steps.html",
+      "amount_note": "in the shell, as bought. Video: 'about a pound of mussels per person'; post: '2 pounds mussels' for 2 portions. As bought: 2 lb = 907 g. Counted 272 g as meat: 30% of the in-shell weight (our estimate, as in earlier batches).",
+      "t": 36.32
+    },
+    {
+      "group": "Broth",
+      "ingredient": "butter-unsalted",
+      "text": "2 Tbsp butter",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a chunk of butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/05/drunken-mussels-way-fewer-than-12-steps.html",
+      "amount_note": "Video: 'a chunk of butter'; post: '2 tbsp butter' (type not given; unsalted assumed).",
+      "t": 105.479
+    },
+    {
+      "group": "Broth",
+      "ingredient": "garlic",
+      "text": "4-5 cloves garlic, minced (green garlic in the video)",
+      "quantity": 4,
+      "unit": "clove",
+      "preparation": "finely minced",
+      "basis": "stated",
+      "evidence": "mince up some garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/05/drunken-mussels-way-fewer-than-12-steps.html",
+      "amount_note": "Video: 'some garlic' (he used the white and light parts of green garlic); post: '4-5 cloves of garlic minced'. Range; the low end (4) is counted.",
+      "t": 42.079
+    },
+    {
+      "group": "Broth",
+      "ingredient": "chili-flakes",
+      "text": "A big pinch of red pepper flakes",
+      "quantity": 2,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "my red pepper flakes ... a big pinch of those",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a big pinch'; post: 'red pepper flakes to taste'. A big pinch read as 2 pinches (our estimate).",
+      "t": 114.0
+    },
+    {
+      "group": "Broth",
+      "ingredient": "lemon-zest",
+      "text": "Zest of 1 large lemon, in thin strands",
+      "quantity": 1,
+      "unit": "tbsp",
+      "preparation": "removed with a zester (or grated)",
+      "basis": "estimated",
+      "evidence": "add my lemon zest",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'zest from one large lemon'. About 1 Tbsp for one large lemon is our estimate.",
+      "t": 123.799
+    },
+    {
+      "group": "Broth",
+      "ingredient": "white-wine",
+      "text": "2 cups dry white wine",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "quickly pour in your wine",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/05/drunken-mussels-way-fewer-than-12-steps.html",
+      "amount_note": "Video: 'pour in your wine', no amount; post: '2 cups white wine'.",
+      "t": 136.28
+    },
+    {
+      "group": "Broth",
+      "ingredient": "black-pepper",
+      "text": "Freshly ground black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a few turns of freshly ground black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 147.8
+    },
+    {
+      "group": "Finish",
+      "ingredient": "parsley",
+      "text": "A handful of chopped Italian parsley",
+      "quantity": "1/4",
+      "unit": "cup",
+      "preparation": "leaves shaved off the stems, roughly chopped",
+      "basis": "estimated",
+      "evidence": "dump in our telium parsley",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'handful of chopped Italian parsley'. 1/4 cup chopped is our estimate; it is stirred into the pot, so it is counted.",
+      "t": 203.68
+    }
+  ],
+  "steps": [
+    {
+      "t": 25,
+      "text": "Scrub and rinse the mussels well and pull off any beards. Drain them well."
+    },
+    {
+      "t": 42,
+      "text": "Prep everything first: finely mince the garlic, shave the parsley leaves off the stems with a knife and chop them roughly, and zest the lemon."
+    },
+    {
+      "t": 96,
+      "text": "Melt the butter in a stockpot with a tight-fitting lid over medium heat. Add the garlic and sizzle for about 30 seconds."
+    },
+    {
+      "t": 113,
+      "text": "Add the red pepper flakes for about 15 seconds, then the lemon zest for about 30 seconds, without letting the garlic brown."
+    },
+    {
+      "t": 136,
+      "text": "Pour in the wine to stop the cooking and add a few grinds of black pepper. Usually no salt is needed."
+    },
+    {
+      "t": 158,
+      "text": "Cover, turn the heat to high and bring to a boil. Add the mussels, cover again at once and give the pot a shake."
+    },
+    {
+      "t": 184,
+      "text": "Leave covered for 1 minute, stir, cover again for 2 minutes, then stir in the parsley and cover."
+    },
+    {
+      "t": 209,
+      "text": "Cook just until all the shells have opened, usually 1-3 minutes more, and take them off the heat right away. Discard any that stay closed."
+    },
+    {
+      "t": 240,
+      "text": "Transfer to a wide bowl, ladle over plenty of the broth and serve with lemon and grilled or toasted bread for dipping."
+    }
+  ]
+}

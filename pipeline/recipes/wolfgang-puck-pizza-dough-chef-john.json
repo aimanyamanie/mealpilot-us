@@ -1,0 +1,163 @@
+{
+  "slug": "wolfgang-puck-pizza-dough-chef-john",
+  "market": "US",
+  "title": "Wolfgang Puck's California Pizza Dough",
+  "summary": "A quick honey-sweetened yeast dough made with very warm water and olive oil, kneaded by hand, risen for about 35 minutes and divided into four balls for small, chewy-tender California-style pizzas.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/lz8HlqYn98Q.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": null,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Wolfgang Puck's Pizza Dough Recipe - Pizza Dough - Pizza' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2009/07/wolfgang-pucks-famous-california-pizza.html (Wolfgang Puck's recipe as published by Chef John; no servings or times in the ingredient list; the text says the dough doubled in 35 minutes). This file is the dough only (a component, house rule 7; one recipe per video for this batch). Servings: 4 dough balls, one per small 8-10 inch pizza (stated in the video). The cheese pizza he bakes as a demo is not written up: it has cornmeal on the pan, a brushing of extra-virgin olive oil, 'a couple tablespoons' of sauce, a light shake of red pepper flakes and light amounts of mozzarella, fontina and Parmesan, with no other amounts; baked on the oven floor at 450°F for 5 minutes, then on the middle rack for 4-5 minutes. Times: about 15 minutes hands-on (mixing, 5 minutes kneading, dividing and shaping), our estimate. Not in the times: 10 minutes for the yeast to dissolve, the 30-40 minute rise in a warm place, and the 20-30 minute proof after shaping. No baking here, so cook time is null. Amounts: yeast, honey, both waters (1/4 cup plus 3/4 cup = the post's 1 cup at 105°F) and the flour (about 3 cups in the end, of which 2 1/2 cups are stirred in and the rest kneaded in from the board) are stated in the video. Salt and olive oil are named in the video without amounts; the post's 1 tsp kosher salt and 1 Tbsp extra-virgin olive oil are used. Yeast: '1 package' counted as 7 g (batch rule). The honey is sage honey in the video; any honey works. Not counted: the bit of olive oil used to coat the rising bowl (greasing, no amount) and flour for shaping on the board (dusting flour). Leftover dough keeps 2-3 days in the fridge in zip-top bags.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "yeast-active-dry",
+      "text": "1 package (7 g) active dry yeast",
+      "quantity": 7,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "one package of dry active yeast",
+      "amount_note": "Video and post: 1 package dry active yeast; counted as 7 g (batch rule: 1 package = 7 g).",
+      "t": 23.4
+    },
+    {
+      "group": "Dough",
+      "ingredient": "honey",
+      "text": "1 tsp honey",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a teaspoon of honey",
+      "t": 23.4
+    },
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "1/4 cup very warm water (105°F), to dissolve the yeast",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of warm water",
+      "t": 28.64
+    },
+    {
+      "group": "Dough",
+      "ingredient": "kosher-salt",
+      "text": "1 tsp kosher salt",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "add our salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/07/wolfgang-pucks-famous-california-pizza.html",
+      "amount_note": "Video: salt, no amount; post: '1 teaspoon kosher salt'.",
+      "t": 40.84
+    },
+    {
+      "group": "Dough",
+      "ingredient": "olive-oil",
+      "text": "1 Tbsp extra-virgin olive oil",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "salt olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/07/wolfgang-pucks-famous-california-pizza.html",
+      "amount_note": "Video: olive oil, no amount; post: '1 tablespoon extra-virgin olive oil, plus more for brushing' (the brushing oil belongs to the pizza, not the dough).",
+      "t": 42.239
+    },
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "3/4 cup very warm water (105°F)",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "3/4 of a cup of equally warm water",
+      "amount_note": "With the 1/4 cup for the yeast this makes the post's 1 cup warm water (105°F).",
+      "t": 42.239
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "About 3 cups all-purpose flour (2 1/2 cups stirred in, the rest kneaded in)",
+      "quantity": 3,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "so this is going to get about 3 cups",
+      "amount_note": "Video: about 3 cups total (1 cup, another cup, to 2 1/2 cups in the bowl, then about 1/4 cup or more kneaded in from the board; 'just about three cups'). Post: 3 cups all-purpose flour.",
+      "t": 59.239
+    },
+    {
+      "group": "Dough",
+      "ingredient": "olive-oil",
+      "text": "A little olive oil, to coat the bowl",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "little bit of olive oil in a bowl",
+      "in_nutrition": false,
+      "excluded_reason": "greasing the bowl; amount not stated",
+      "t": 115.04
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour, for the board when shaping",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a lightly flowed board",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 193.959
+    }
+  ],
+  "steps": [
+    {
+      "t": 22,
+      "text": "Stir the yeast and honey into 1/4 cup of very warm (105°F) water and leave it 10 minutes to dissolve."
+    },
+    {
+      "t": 41,
+      "text": "Add the salt, olive oil, the remaining 3/4 cup of warm water and 1 cup of flour, and stir into a batter. Stir in another cup, then flour up to about 2 1/2 cups until it is too stiff to stir."
+    },
+    {
+      "t": 79,
+      "text": "Turn it out onto a board dusted with about 1/4 cup of flour and knead about 5 minutes, working in flour as needed (about 3 cups in all), until smooth, fairly firm and only very slightly sticky."
+    },
+    {
+      "t": 115,
+      "text": "Coat the dough with a little olive oil in a bowl, cover with a damp towel and leave in a warm place (an oven heated for 5 minutes and switched off) for 30 to 40 minutes, until nearly doubled."
+    },
+    {
+      "t": 137,
+      "text": "Turn it out onto a floured board, press it down to deflate and cut it into four pieces."
+    },
+    {
+      "t": 152,
+      "text": "Shape each piece into a ball by folding the outside down and tucking it underneath, turning as you go, six or seven times."
+    },
+    {
+      "t": 182,
+      "text": "Put the balls on a tray, cover with a towel and let them rest in a warm place for 20 to 30 minutes before stretching into 8-10 inch pizzas. Extra dough keeps 2 to 3 days in the fridge in zip-top bags."
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "slug": "cuban-sandwich-chef-john",
+  "market": "US",
+  "title": "Cuban Sandwich (Cubano)",
+  "summary": "Half a loaf of Cuban bread spread with a mayo-mustard sauce, layered with Swiss cheese, smoked ham, hot pulled pork and lengthwise dill pickles, then pressed and toasted in butter in a heavy pan until crisp.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/y1kpQv_m0b0.json"
+  },
+  "cuisine": "Cuban",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 1,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 8,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'The Cuban Sandwich - How to Make a Cubano Sandwich' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2017/01/the-cuban-sandwich-hold-mojo.html gives no amounts ('There are no amounts given, since you are the Mark of your Cuban...'), no servings and no times, so this video has no written recipe with amounts and every amount except the cheese slices is our estimate. The captions are auto-generated. Servings: he uses half a loaf of day-old Cuban bread (ends trimmed) for one sandwich, which he cuts in half; we enter one sandwich as 1 serving (estimated). Our estimates for one sandwich: bread 4 oz (half a homemade Cuban loaf with the ends trimmed, about a 10-inch piece); spread 1 Tbsp mayonnaise + 1 Tbsp yellow mustard ('equal parts', spread generously to the edges of both cut sides) and a pinch of cayenne ('a little shake'); ham 2 oz ('a few slices', thin); pork 4 oz cooked ('a very generous portion'); dill pickles 1 oz (about 3 thin lengthwise slices); butter 1 Tbsp for toasting ('a little bit of melted butter'). Cheese: 2 slices under the ham ('a couple slices', entered as 2, estimated) plus 'two more slices' on top (stated), weighed by USDA's Swiss slice portion; thin deli slices may weigh less. Proxies: Cuban bread uses the French/Vienna bread record (no USDA Cuban bread; Cuban bread is a similar white loaf, traditionally made with a little lard); the pork is his 'paper pork' (pulled roasted pork shoulder), entered on the new slug pork-shoulder-roasted (cooked weight); he says any pulled pork or carnitas works. Not counted: lard as the toasting fat (alternative; he used butter and says lard would be better 'next time'), and the taro chips served alongside (no amount; he suggests plantain chips). Times are our estimate: about 10 minutes to mix the spread, warm the pork and build the sandwich; 3-4 minutes per side in the pan (stated), so about 8 minutes of cooking. The pork must be hot before it goes in, or the bread burns before the middle heats through.",
+  "ingredients": [
+    {
+      "group": "Mustard-mayo spread",
+      "ingredient": "mayonnaise",
+      "text": "1 Tbsp mayonnaise (equal parts with the mustard)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "equal parts of ... mayonnaise and yellow mustard",
+      "amount_source": "our_estimate",
+      "amount_note": "He says equal parts with no amount; 1 Tbsp of each spread generously over both cut sides of half a loaf is our estimate.",
+      "t": 29.28
+    },
+    {
+      "group": "Mustard-mayo spread",
+      "ingredient": "mustard-yellow",
+      "text": "1 Tbsp yellow mustard (not Dijon)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "mayonnaise and yellow mustard",
+      "amount_source": "our_estimate",
+      "amount_note": "Equal parts with the mayonnaise; 1 Tbsp is our estimate.",
+      "t": 30.48
+    },
+    {
+      "group": "Mustard-mayo spread",
+      "ingredient": "cayenne",
+      "text": "A pinch of cayenne",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a little shake of cayenne",
+      "amount_source": "our_estimate",
+      "amount_note": "'A little shake'; one pinch is our estimate.",
+      "t": 39.44
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "french-bread",
+      "text": "1/2 loaf day-old Cuban bread, ends trimmed, split (about 4 oz)",
+      "quantity": 4,
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "a day-old loaf of ... cuban bread",
+      "amount_source": "our_estimate",
+      "amount_note": "He uses half a loaf per sandwich; no weight given. 4 oz (113 g) for half a homemade Cuban loaf with the ends trimmed is our estimate. Proxy: USDA French/Vienna bread.",
+      "t": 98.24
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "swiss-cheese",
+      "text": "2 slices Swiss cheese (bottom layer)",
+      "quantity": 2,
+      "unit": "slice",
+      "basis": "estimated",
+      "evidence": "starting with a ... couple slices of cheese",
+      "amount_source": "our_estimate",
+      "amount_note": "'A couple slices', entered as 2.",
+      "t": 139.132
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "ham",
+      "text": "2 oz thinly sliced ham, preferably smoked (a few slices)",
+      "quantity": 2,
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "followed by a few slices of ham",
+      "amount_source": "our_estimate",
+      "amount_note": "'A few slices' of thin ham; 2 oz is our estimate.",
+      "t": 142.532
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "pork-shoulder-roasted",
+      "text": "4 oz hot roasted or pulled pork, torn into pieces",
+      "quantity": 4,
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "a very generous portion of our broken up paper ... pork",
+      "amount_source": "our_estimate",
+      "amount_note": "'A very generous portion' of pre-cooked pork; 4 oz cooked weight is our estimate.",
+      "t": 156.412
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "dill-pickle",
+      "text": "Dill pickles, hand-sliced lengthwise (about 3 slices, 1 oz)",
+      "quantity": 1,
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "top that with our dill pickles",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; about 3 thin lengthwise slices, 1 oz, is our estimate.",
+      "t": 175.452
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "swiss-cheese",
+      "text": "2 more slices Swiss cheese (top layer)",
+      "quantity": 2,
+      "unit": "slice",
+      "basis": "stated",
+      "evidence": "two more slices of cheese",
+      "t": 187.052
+    },
+    {
+      "group": "To toast",
+      "ingredient": "butter-unsalted",
+      "text": "1 Tbsp butter, melted in the pan",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a little bit of ... melted butter",
+      "amount_source": "our_estimate",
+      "amount_note": "'Just a little bit of melted butter' in a cast iron pan for both sides; 1 Tbsp is our estimate.",
+      "t": 198.972
+    },
+    {
+      "group": "To toast",
+      "ingredient": "lard",
+      "text": "Or lard, for toasting",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "toast that in butter or lard",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 242.374
+    }
+  ],
+  "steps": [
+    {
+      "t": 25,
+      "text": "Stir together equal amounts of mayonnaise and yellow mustard with a little cayenne to make the spread."
+    },
+    {
+      "t": 51,
+      "text": "Get the fillings ready: dill pickles cut lengthwise by hand, sliced Swiss cheese, thin smoked ham, and pre-cooked roast or pulled pork torn into pieces and heated until steaming hot."
+    },
+    {
+      "t": 98,
+      "text": "Trim the ends off a day-old Cuban loaf, cut it in half crosswise and split one half open as evenly as you can."
+    },
+    {
+      "t": 126,
+      "text": "Spread the mustard-mayo all the way to the edges of both cut sides."
+    },
+    {
+      "t": 138,
+      "text": "Layer two slices of cheese, then the ham, then a generous heap of the hot pork, then the pickles and two more slices of cheese. Close the sandwich and press the top down."
+    },
+    {
+      "t": 195,
+      "text": "Toast in a little melted butter (or lard) in a heavy pan over medium heat, weighted with another pan or a foil-wrapped brick, 3-4 minutes per side, until the bread is crisp and browned and the filling is hot. A panini press also works."
+    },
+    {
+      "t": 265,
+      "text": "Cut in half and serve, with plantain or taro chips if you like."
+    }
+  ]
+}

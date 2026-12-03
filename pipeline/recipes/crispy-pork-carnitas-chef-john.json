@@ -1,0 +1,222 @@
+{
+  "slug": "crispy-pork-carnitas-chef-john",
+  "market": "US",
+  "title": "Crispy Slow-Roasted Spiced Pork Carnitas",
+  "summary": "Chunks of pork shoulder tossed with cinnamon, cumin, Chinese five-spice, garlic, orange and olive oil, roasted under foil until fork-tender, then broiled with their own fat until crisp.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/XUbXrOoj2J8.json"
+  },
+  "cuisine": "Mexican",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 225,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How To Make Crispy Slow-Roasted Spiced Pork Carnitas | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2014/10/crispy-pork-carnitas-these-little-meats.html ('Ingredients for 6 servings'; roast at 275 F for about 3 1/2 hours). Servings: 6, stated by the post. Times: cook 225 minutes = 3 1/2 hours covered roasting (stated in the video and post) plus about 15 minutes under the broiler (he broils 4-5 minutes, adds more fat, then 'another few minutes'; our estimate). Prep 20 minutes is our estimate (cutting the pork and fat, peeling the orange, mixing). The video names every ingredient but gives no amounts except the 2-inch cubes, 'a couple bay leaves' and 'a handful' of garlic; all amounts come from the post. Pork: 3 lb boneless pork butt with the rind removed, counted in full with all its fat; he keeps every piece of fat and drizzles the rendered fat back over the meat to crisp it, and some fat and juice is left in the bowl, so fat is somewhat overstated. Olive oil (1/4 cup) is counted in full for the same reason. The braising juices he drizzles over at the end are not counted separately: they come from the pork, orange and oil already counted. Orange: '1 orange, peel and juice'; the juice is counted as 86 g (USDA's juice of one orange, our conversion). Not counted: the orange peel, garlic cloves and bay leaves, which he removes after roasting ('get rid of the garlic cloves and orange peels and bay leaves'). Chinese five-spice uses the five-spice ingredient (anise-seed proxy). Black pepper is entered as ground. He serves it as tacos on warm corn tortillas with fire-roasted cherry tomato salsa, diced white onion, cilantro and lime; none has an amount, so they are left out of this recipe.",
+  "ingredients": [
+    {
+      "group": "Pork",
+      "ingredient": "pork-shoulder",
+      "text": "3 lb boneless pork butt (shoulder), rind removed, cut into 2-inch cubes, fat cut small",
+      "quantity": 3,
+      "unit": "lb",
+      "preparation": "rind removed, cut into 2-inch cubes; fat cut into small pieces",
+      "basis": "stated",
+      "evidence": "use something called pork shoulder also known as pork butt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/crispy-pork-carnitas-these-little-meats.html",
+      "amount_note": "Post: '3 pounds boneless pork butt (shoulder), rind removed, cut into 2-inch cubes'. All fat kept and counted.",
+      "t": 31.64
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "kosher-salt",
+      "text": "1 Tbsp kosher salt",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "start with some kosher salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/crispy-pork-carnitas-these-little-meats.html",
+      "amount_note": "Post: '1 tbsp kosher salt (this needs to be salted generously!)'.",
+      "t": 93.96
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "black-pepper",
+      "text": "1 tsp freshly ground black pepper",
+      "quantity": 1,
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "freshly ground black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/crispy-pork-carnitas-these-little-meats.html",
+      "amount_note": "Post: '1 tsp fresh ground black pepper'.",
+      "t": 95.96
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "cinnamon",
+      "text": "3/4 tsp ground cinnamon",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "we're going to do some cinnamon",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/crispy-pork-carnitas-these-little-meats.html",
+      "amount_note": "Post: '3/4 tsp cinnamon'.",
+      "t": 97.84
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "cumin",
+      "text": "1 tsp ground cumin",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "ground...cumin",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/crispy-pork-carnitas-these-little-meats.html",
+      "amount_note": "Post: '1 tsp ground cumin'.",
+      "t": 101.799
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "five-spice",
+      "text": "1/2 tsp Chinese five-spice powder",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some chinese five...spice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/crispy-pork-carnitas-these-little-meats.html",
+      "amount_note": "Post: '1/2 tsp Chinese 5-spice'.",
+      "t": 105.56
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "bay-leaf",
+      "text": "2 bay leaves, torn in half",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "a couple bay leaves that i broke in",
+      "in_nutrition": false,
+      "excluded_reason": "removed before serving",
+      "t": 113.439
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "garlic",
+      "text": "8 peeled whole garlic cloves",
+      "quantity": 8,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "a handful of...peeled whole garlic cloes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/crispy-pork-carnitas-these-little-meats.html",
+      "amount_note": "Post: '8 cloves peeled whole garlic'; video: 'a handful'.",
+      "in_nutrition": false,
+      "excluded_reason": "removed before serving",
+      "t": 117.32
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "orange-zest",
+      "text": "Peel of 1 orange, in large strips",
+      "quantity": 1,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "do some orange peel",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/crispy-pork-carnitas-these-little-meats.html",
+      "amount_note": "Post: '1 orange, peel and juice'.",
+      "in_nutrition": false,
+      "excluded_reason": "removed before serving",
+      "t": 123.84
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "orange-juice",
+      "text": "Juice of 1 orange",
+      "quantity": 86,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "cut that in half and squeeze in the juice",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: '1 orange, peel and juice'. Juice of one orange counted as 86 g (USDA's juice yield of one orange; our conversion).",
+      "t": 133.959
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "olive-oil",
+      "text": "1/4 cup olive oil (regular, not extra-virgin)",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "some olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/crispy-pork-carnitas-these-little-meats.html",
+      "amount_note": "Post: '1/4 cup olive oil'. Counted in full; it ends up in the fat drizzled back over the meat.",
+      "t": 143.08
+    }
+  ],
+  "steps": [
+    {
+      "t": 28,
+      "text": "Cut the pork shoulder into roughly even 2-inch chunks, separating along the natural seams, and cut the loose fat into small pieces; keep all of it."
+    },
+    {
+      "t": 82,
+      "text": "In a bowl, toss the pork and fat with kosher salt, black pepper, cinnamon, cumin, five-spice, torn bay leaves and whole peeled garlic."
+    },
+    {
+      "t": 121,
+      "text": "Add wide strips of orange peel, squeeze in the orange's juice, add the olive oil and mix thoroughly."
+    },
+    {
+      "t": 166,
+      "text": "Spread everything evenly in a heavy 9x13-inch baking dish, set it on a sheet pan and seal it tightly with heavy-duty foil."
+    },
+    {
+      "t": 196,
+      "text": "Roast in the middle of a 275°F oven for about 3 1/2 hours, until a fork slides into the meat with no effort."
+    },
+    {
+      "t": 226,
+      "text": "Drain the meat in a colander over a bowl, picking out the garlic, orange peel and bay leaves, and save the juices and fat."
+    },
+    {
+      "t": 257,
+      "text": "Return the pork to the pan, drizzle some of the reserved fat over every piece and broil on high 5 to 6 inches from the heat for 4 to 5 minutes."
+    },
+    {
+      "t": 284,
+      "text": "Drizzle on a little more fat and broil a few minutes more until the surface is crisp and crunchy."
+    },
+    {
+      "t": 315,
+      "text": "Pile the carnitas on a platter and spoon over some of the braising juices (reduced first if you like)."
+    },
+    {
+      "t": 348,
+      "text": "Serve in warm corn tortillas with salsa, a little diced white onion, cilantro and lime."
+    }
+  ]
+}

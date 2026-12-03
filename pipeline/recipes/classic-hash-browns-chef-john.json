@@ -1,0 +1,149 @@
+{
+  "slug": "classic-hash-browns-chef-john",
+  "market": "US",
+  "title": "Classic Diner Hash Browns",
+  "summary": "Grated russet potatoes, rinsed of starch and squeezed dry, then fried in clarified butter with salt, cayenne, pepper and paprika, flipped repeatedly until deeply crusty.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/pYhiIrlXY7I.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Hash Browns | Classic Breakfast Potatoes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2012/03/classic-diner-hash-browns-real-king-of.html ('Ingredients per person': 1 medium russet potato, 1 1/2 Tbsp clarified butter, and salt, pepper, cayenne and paprika to taste; no times). The post's ingredients match what he cooks. Servings: 2, stated: he uses two russets, one per person, and the post is per person; the post's per-person amounts are doubled. Times: our estimates, times_basis estimated: prep 10 min (peeling, grating, rinsing twice, draining and squeezing dry); cook 20 min (he stirs after about 5 minutes, then keeps flipping every 2-3 minutes and cooks his well done; no total is given). Clarified butter: ghee (USDA butter oil) is the record; he makes it by melting butter in the microwave and using only the clear fat. Salt: 'a generous sprinkling' in the video, 'to taste' in the post; 1/2 tsp table salt for two medium potatoes is our estimate and is counted (house rule 4). Cayenne, black pepper and paprika are to taste and not counted. The cold water for grating and rinsing is poured off and not counted. Not counted: the eggs (with cayenne) and ketchup he serves them with.",
+  "ingredients": [
+    {
+      "group": "Potatoes",
+      "ingredient": "potato-russet",
+      "text": "2 medium russet potatoes, peeled and grated",
+      "quantity": 2,
+      "unit": "medium",
+      "preparation": "peeled, grated on a box grater, rinsed twice, drained and squeezed dry",
+      "basis": "stated",
+      "evidence": "two russet potatoes",
+      "amount_note": "Video: 'two russet potatoes', one per person. Post: '1 medium russet potato, grated' per person gives the size; x 2 people.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/03/classic-diner-hash-browns-real-king-of.html",
+      "t": 13.36
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "water",
+      "text": "Cold water, for grating and rinsing",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "grate those into a bowl of cold water",
+      "in_nutrition": false,
+      "excluded_reason": "rinsing water, poured off",
+      "t": 31.84
+    },
+    {
+      "group": "Cooking",
+      "ingredient": "ghee",
+      "text": "3 Tbsp clarified butter",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "some clarified butter",
+      "amount_note": "Video: 'some clarified butter'. Post: '1 1/2 tbsp clarified butter' per person; x 2 people = 3 Tbsp.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/03/classic-diner-hash-browns-real-king-of.html",
+      "t": 86.0
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "salt",
+      "text": "Salt, a generous sprinkling",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a generous sprinkling of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a generous sprinkling of salt'; post: 'salt ... to taste'. 1/2 tsp table salt for 2 medium potatoes is our estimate (house rule 4).",
+      "t": 120.719
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "cayenne",
+      "text": "Cayenne pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some cayenne pepper of course",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 122.88
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "black-pepper",
+      "text": "Freshly ground black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "finely ground but freshly ground black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 125.439
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "paprika",
+      "text": "Paprika, a little, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of paprika",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 133.68
+    }
+  ],
+  "steps": [
+    {
+      "t": 13,
+      "text": "Peel the russets (one per person) and grate them on a sharp box grater into a bowl of cold water."
+    },
+    {
+      "t": 39,
+      "text": "Drain off the cloudy, starchy water, cover the potatoes with fresh cold water, stir and drain again; rinse a second time if needed."
+    },
+    {
+      "t": 69,
+      "text": "Drain well, then squeeze the shreds in paper towels so they are as dry as possible."
+    },
+    {
+      "t": 84,
+      "text": "Heat the clarified butter in a nonstick or well-seasoned cast-iron skillet over medium heat. When it is hot, add the potatoes and spread them out evenly."
+    },
+    {
+      "t": 113,
+      "text": "Leave them to start crusting while you season with salt, cayenne, black pepper and a little paprika."
+    },
+    {
+      "t": 149,
+      "text": "After about 5 minutes, turn the potatoes over. Keep cooking on medium, flipping every 2-3 minutes so the crust gets mixed back in and re-forms, until browned and crusty to your liking."
+    },
+    {
+      "t": 205,
+      "text": "Serve hot, with eggs and ketchup if you like."
+    }
+  ]
+}

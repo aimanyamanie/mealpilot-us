@@ -1,0 +1,251 @@
+{
+  "slug": "chicken-noodle-soup-chef-john",
+  "market": "US",
+  "title": "Classic Chicken Noodle Soup",
+  "summary": "A simple soup of carrot, celery and onion sweated in butter and schmaltz, then simmered in rich roasted chicken broth with wide egg noodles and cubed chicken breast.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/45WXFbSyGm4.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 30,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Chicken Noodle Soup - How to Make Classic Chicken Noodle Soup' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2012/02/classic-chicken-noodle-soup-thank.html ('Ingredients for 4-6 servings'; no times). The soup finishes his roasted chicken broth video: the broth, the schmaltz and the cooked chicken breast all come from that recipe. Servings: 6, the high end of the post's 4-6 (about 1 2/3 cups each from roughly 10 cups of soup; 4 would also fit the post). Times: our estimates from the video: sweat the vegetables 5-6 minutes, bring 2 quarts to a rolling boil, boil the noodles 5 minutes, then 5 more minutes with the chicken, about 30 min cook; prep 15 min (dicing, cubing the chicken). The broth and the cooked chicken from the earlier video are not in the times. Amounts: the transcript gives the butter, the chicken fat (1 Tbsp), the broth (2 quarts) and the noodles (4 oz). Butter: he says 'a couple tablespoons', the post says 1 tbsp; the transcript's 2 Tbsp is used (transcript wins). The diced carrot, celery and onion (1/2 cup each), the thyme (1/4 tsp) and the chicken (1 lb cooked breast) come from the post. Broth: his homemade roasted chicken broth, entered as homemade (unsalted) chicken stock; store-bought stock is his stated alternative. The noodle salt: he salts the broth to taste before adding the noodles, which cook in the soup, so it is not pasta water; no amount, not counted. Salt: the 'pinch of salt' on the vegetables is counted as one pinch (house rule 4); the final salt, black pepper and cayenne are to taste and not counted. Optional add-ins he mentions (a few mushrooms, half a red bell pepper) are not added in the video and not counted (house rule 11). No garnish: he says not to garnish it.",
+  "ingredients": [
+    {
+      "group": "Soup",
+      "ingredient": "butter-unsalted",
+      "text": "2 Tbsp butter",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "couple tablespoons of whole butter",
+      "amount_note": "Video: 'a couple tablespoons of whole butter'; the post says 1 tbsp. The transcript's 2 Tbsp is used.",
+      "t": 29.76
+    },
+    {
+      "group": "Soup",
+      "ingredient": "carrot",
+      "text": "1/2 cup diced carrot",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "chopped",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "diced carrots",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/02/classic-chicken-noodle-soup-thank.html",
+      "amount_note": "Post: '1/2 cup diced carrot'. Cup weight from the chopped portion.",
+      "t": 24.36
+    },
+    {
+      "group": "Soup",
+      "ingredient": "celery",
+      "text": "1/2 cup diced celery",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "chopped",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "celery and onions",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/02/classic-chicken-noodle-soup-thank.html",
+      "amount_note": "Post: '1/2 cup diced celery'.",
+      "t": 24.36
+    },
+    {
+      "group": "Soup",
+      "ingredient": "onion",
+      "text": "1/2 cup diced onion",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "chopped",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "diced carrots celery and onions",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/02/classic-chicken-noodle-soup-thank.html",
+      "amount_note": "Post: '1/2 cup diced onion'. Cup weight from the chopped portion.",
+      "t": 24.36
+    },
+    {
+      "group": "Soup",
+      "ingredient": "salt",
+      "text": "A pinch of salt, for the vegetables",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "He says 'a pinch of salt'; counted as one pinch (house rule 4).",
+      "t": 40.36
+    },
+    {
+      "group": "Soup",
+      "ingredient": "thyme-fresh",
+      "text": "1/4 tsp fresh thyme leaves",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "small pinch of fresh thyme",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/02/classic-chicken-noodle-soup-thank.html",
+      "amount_note": "Video: 'a small pinch of fresh thyme'; post: '1/4 tsp fresh thyme leaves or pinch of dried thyme'.",
+      "t": 42.24
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-fat",
+      "text": "1 Tbsp rendered chicken fat (schmaltz)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "1 tbsp of that reserved chicken fat",
+      "amount_note": "Saved from skimming his roasted chicken broth; the post also says 1 tbsp.",
+      "t": 48.76
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-stock-homemade",
+      "text": "2 quarts roasted chicken broth",
+      "quantity": 2,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "your 2 quarts of chicken broth",
+      "amount_note": "His homemade roasted chicken broth (previous video); regular chicken stock also works, he says. Homemade unsalted stock slug used.",
+      "t": 81.16
+    },
+    {
+      "group": "Soup",
+      "ingredient": "egg-noodles-dry",
+      "text": "4 oz dry wide egg noodles, broken up",
+      "quantity": 4,
+      "unit": "oz",
+      "preparation": "broken into shorter pieces",
+      "basis": "stated",
+      "evidence": "classic wide egg noodles...4 oz of noodle",
+      "t": 101.92
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-breast-cooked",
+      "text": "1 lb cooked chicken breast, cubed",
+      "quantity": 1,
+      "unit": "lb",
+      "preparation": "cubed",
+      "basis": "stated",
+      "evidence": "perfectly cooked chicken breast",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/02/classic-chicken-noodle-soup-thank.html",
+      "amount_note": "Post: '1 pound cooked chicken breast, cubed' (reserved from the broth video). Cooked weight.",
+      "t": 148.28
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "salt",
+      "text": "Salt, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "adjust for salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 128.64
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "maybe some black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 179.6
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "cayenne",
+      "text": "Cayenne, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "maybe a little cayenne",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 183.88
+    },
+    {
+      "group": "Optional",
+      "ingredient": "mushroom-white",
+      "text": "A few mushrooms, diced (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a few mushrooms",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 192.2
+    },
+    {
+      "group": "Optional",
+      "ingredient": "bell-pepper-red",
+      "text": "Half a red bell pepper, diced (optional)",
+      "quantity": "1/2",
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "half a red bell pepper",
+      "in_nutrition": false,
+      "excluded_reason": "optional, not added in the video",
+      "t": 196.2
+    }
+  ],
+  "steps": [
+    {
+      "t": 22,
+      "text": "Dice the carrots, celery and onion."
+    },
+    {
+      "t": 28,
+      "text": "Melt the butter in a soup pot over medium heat. When it starts to turn golden, add the vegetables, a pinch of salt, the thyme and the chicken fat."
+    },
+    {
+      "t": 70,
+      "text": "Cook, stirring, for 5 to 6 minutes, until the onions soften and turn translucent."
+    },
+    {
+      "t": 81,
+      "text": "Pour in the chicken broth, turn the heat to high and bring to a rolling boil."
+    },
+    {
+      "t": 100,
+      "text": "Break the egg noodles into shorter lengths. Taste the broth and adjust the salt, then add the noodles and boil for 5 minutes."
+    },
+    {
+      "t": 141,
+      "text": "Meanwhile cut the cooked chicken breast into cubes. Add it to the pot and cook 5 minutes more, until the noodles are tender and the chicken is hot."
+    },
+    {
+      "t": 176,
+      "text": "Season with salt, black pepper and a little cayenne, and serve without garnish."
+    }
+  ]
+}

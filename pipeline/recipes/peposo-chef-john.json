@@ -1,0 +1,248 @@
+{
+  "slug": "peposo-chef-john",
+  "market": "US",
+  "title": "Peposo (Tuscan Black Pepper Beef)",
+  "summary": "Bone-in short ribs rubbed with a garlic and tomato paste, coated in crushed and ground black pepper, then braised low and slow in Chianti with sage, rosemary and bay until fork tender, with the wine reduced into a dark peppery sauce.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/7qmt9rup6_I.json"
+  },
+  "cuisine": "Italian",
+  "course": "main",
+  "meal_slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 225,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Peposo - Tuscan Black Pepper Beef - Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2017/11/peposo-dellimpruneta-making-bad-beef.html ('Ingredients for 6 portions'; simmer covered on low about 3 1/2 hours, or until fork tender). Servings: 6, one short rib each (stated). Times: cook 225 minutes = the stated 3 1/2-hour braise plus about 15 minutes to come to a simmer and to reduce the sauce by half (our estimate); prep 20 minutes (salting, pounding the garlic paste, crushing the peppercorns, rubbing the meat) is our estimate. He notes the braise time varies; cook until a fork goes in easily. The salted beef sits while the garlic paste is made; no long rest. Beef: 6 bone-in short ribs, 'just about three pounds' (video; post: 8 to 10 oz each), entered as bought with bone; the bones are pulled out before serving. Salt: the post's 1 Tbsp kosher salt to coat the beef; the 'big pinch of salt' pounded with the garlic is not in the post, counted as 1/4 tsp kosher salt (our estimate). Pepper: 2 Tbsp whole peppercorns, crushed (video and post), plus the post's 1 Tbsp freshly ground pepper for 'a nice big spoon'; the extra grind he adds over the top in the pot has no amount and is excluded. Sage (3-4 leaves) and rosemary (3-4 small sprigs) are entered in grams at the midpoint (our conversion); the rosemary sprigs are not removed in the video, so the leaves are counted and the stems are not. Bay leaves are excluded (not eaten). Some fat is skimmed off the reduced sauce; not deducted (amount unknown). Salt to adjust the sauce is to taste and excluded. Served on polenta in the video (rice or pasta also suggested); no amount, so not included. The rosemary sprig on the plate is only for the photos and is excluded. Variations he mentions only: beef shank (traditional) or boneless short ribs; the post also mentions beef chuck in 2-inch pieces.",
+  "ingredients": [
+    {
+      "group": "Beef",
+      "ingredient": "beef-short-rib-bone-in",
+      "text": "6 bone-in beef short ribs (about 3 lb)",
+      "quantity": 912,
+      "unit": "g",
+      "basis": "stated",
+      "evidence": "i have six of these which is going to be just about three pounds",
+      "amount_note": "as bought, bone-in. Video: six short ribs, 'just about three pounds'; post: 6 short ribs, about 8 to 10 oz each. As bought: 3 lb = 1361 g. Counted 912 g after 33% bone (our estimate; USDA gives no short-rib bone yield).",
+      "t": 42.96
+    },
+    {
+      "group": "Beef",
+      "ingredient": "kosher-salt",
+      "text": "1 Tbsp kosher salt, to coat the beef",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "season these very generously with ... kosher salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/11/peposo-dellimpruneta-making-bad-beef.html",
+      "amount_note": "Video: 'very generously' (no amount); post: '1 tablespoon kosher salt to coat the beef'.",
+      "t": 48.239
+    },
+    {
+      "group": "Garlic paste",
+      "ingredient": "garlic",
+      "text": "8 cloves garlic, roughly chopped and pounded to a paste",
+      "quantity": 8,
+      "unit": "clove",
+      "preparation": "pounded to a paste in a mortar",
+      "basis": "stated",
+      "evidence": "these roughly chopped garlic cloves",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/11/peposo-dellimpruneta-making-bad-beef.html",
+      "amount_note": "Video gives no count; post: '8 cloves garlic, peeled and crushed'.",
+      "t": 70.64
+    },
+    {
+      "group": "Garlic paste",
+      "ingredient": "kosher-salt",
+      "text": "A big pinch of salt, pounded with the garlic",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "along with a big pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a big pinch of salt'; not in the post. Counted as 1/4 tsp kosher salt (our estimate; house rule 4).",
+      "t": 73.439
+    },
+    {
+      "group": "Garlic paste",
+      "ingredient": "tomato-paste",
+      "text": "About 1 Tbsp tomato paste",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "about a tablespoon of tomato paste",
+      "t": 87.759
+    },
+    {
+      "group": "Pepper",
+      "ingredient": "black-pepper",
+      "text": "2 Tbsp black peppercorns, freshly crushed",
+      "quantity": 2,
+      "unit": "tbsp",
+      "qualifier": "whole",
+      "preparation": "crushed under a small frying pan",
+      "basis": "stated",
+      "evidence": "a couple tablespoons of peppercorns",
+      "amount_note": "Video: 'a couple tablespoons of peppercorns' (post: 2 tablespoons), measured whole before crushing.",
+      "t": 133.76
+    },
+    {
+      "group": "Pepper",
+      "ingredient": "black-pepper",
+      "text": "1 Tbsp freshly ground black pepper",
+      "quantity": 1,
+      "unit": "tbsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "a nice big spoon of regular freshly ground black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/11/peposo-dellimpruneta-making-bad-beef.html",
+      "amount_note": "Video: 'a nice big spoon'; post: '1 tablespoon freshly ground black pepper'.",
+      "t": 166.239
+    },
+    {
+      "group": "Pepper",
+      "ingredient": "black-pepper",
+      "text": "A little more freshly ground black pepper over the top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little more freshly ground black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 201.12
+    },
+    {
+      "group": "Braise",
+      "ingredient": "sage-fresh",
+      "text": "3-4 fresh sage leaves",
+      "quantity": 2,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "three or four sage leaves",
+      "amount_source": "our_estimate",
+      "amount_note": "Video and post: 3-4 sage leaves. Midpoint 3.5 leaves at about 0.6 g each = 2 g (our conversion).",
+      "t": 213.2
+    },
+    {
+      "group": "Braise",
+      "ingredient": "rosemary-fresh",
+      "text": "3-4 small sprigs fresh rosemary",
+      "quantity": 2.5,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "small sprigs of rosemary",
+      "amount_source": "our_estimate",
+      "amount_note": "Video and post: 3-4 small sprigs. Midpoint 3.5 sprigs at about 0.7 g of leaves each = 2.5 g (our conversion; stems not counted). The sprigs braise in the pot and are not removed in the video.",
+      "t": 219.28
+    },
+    {
+      "group": "Braise",
+      "ingredient": "red-wine",
+      "text": "2 cups dry red wine, preferably Chianti",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a couple cups of wine",
+      "amount_note": "Video: 'a couple cups' of dry red wine, Chianti suggested; post: 2 cups. Cooking wine reduced into the sauce (house rule 18).",
+      "t": 238.799
+    },
+    {
+      "group": "Braise",
+      "ingredient": "bay-leaf",
+      "text": "2 bay leaves",
+      "quantity": 2,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "a couple bay leaves",
+      "in_nutrition": false,
+      "excluded_reason": "removed before serving (not eaten)",
+      "t": 260.639
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "kosher-salt",
+      "text": "Salt to taste, to adjust the sauce",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "tasting that sauce for seasoning",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 394.96
+    },
+    {
+      "group": "To serve",
+      "ingredient": "rosemary-fresh",
+      "text": "A rosemary sprig, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "finished up with a sprig of rosemary",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, no amount",
+      "t": 436.4
+    }
+  ],
+  "steps": [
+    {
+      "t": 46,
+      "text": "Season the short ribs generously on all sides with kosher salt and leave them in the bowl."
+    },
+    {
+      "t": 69,
+      "text": "In a mortar, pound the chopped garlic with a big pinch of salt to a paste, then work in the tomato paste."
+    },
+    {
+      "t": 106,
+      "text": "Rub the garlic-tomato paste thoroughly all over the beef."
+    },
+    {
+      "t": 129,
+      "text": "Crush the whole peppercorns by pressing and rubbing them under the bottom of a small pan, then toss them with the beef along with the ground black pepper until the meat is well coated."
+    },
+    {
+      "t": 187,
+      "text": "Arrange the ribs bone side down in a deep pan or Dutch oven with a tight-fitting lid, and grind a little more pepper over the top."
+    },
+    {
+      "t": 211,
+      "text": "Tuck in the sage leaves, rosemary sprigs and bay leaves, then pour in the red wine."
+    },
+    {
+      "t": 241,
+      "text": "Bring to a simmer over high heat, then turn the heat to low, cover and simmer gently for about 3 1/2 hours."
+    },
+    {
+      "t": 281,
+      "text": "After about 1 1/2 hours, turn the ribs onto their sides, and keep turning them every half hour or so until a fork slides in easily. Do not stop before they are fork tender."
+    },
+    {
+      "t": 348,
+      "text": "Move the beef to a bowl. Boil the braising liquid over high heat until reduced by about half and slightly thickened, skimming off some fat if you like. Meanwhile slide the bones out of the meat."
+    },
+    {
+      "t": 394,
+      "text": "Taste the sauce and adjust the salt, then return the beef and baste it with the sauce until hot. It can be made ahead and reheated."
+    },
+    {
+      "t": 417,
+      "text": "Serve over polenta, rice or pasta with plenty of the sauce spooned over."
+    }
+  ]
+}

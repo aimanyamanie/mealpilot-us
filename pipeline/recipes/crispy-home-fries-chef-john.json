@@ -1,0 +1,189 @@
+{
+  "slug": "crispy-home-fries-chef-john",
+  "market": "US",
+  "title": "Quick and Crispy Diner Home Fries",
+  "summary": "Russet potatoes are par-cooked in the microwave, cooled, cut into chunks and pan-fried in olive oil and butter with paprika and spices until crusty outside and fluffy inside.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/EM6_HAiUIlA.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "breakfast"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": null,
+  "cook_minutes": 16,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Quick & Crispy Home Fries - How to Make Crispy Diner-Style Home Fries' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2017/04/quick-and-crispy-home-fries-or-as-we.html ('Ingredients for 2 large portions'; no times). The post's ingredients match what he cooks. Servings: 2, stated in the post. Times: cook 16 min = the 4 minutes in the microwave he gives plus the 10-12 minutes of pan-frying he guesses (upper end used); prep is not given and left null. Not in the times: cooling the microwaved potatoes completely to room temperature (or chilling them in the fridge, which he says makes them even crispier); no time is given for that. Amounts: the video gives only the number of potatoes (three russets, 'rets' in the auto captions); the post gives the size (large) and the oil, butter and paprika amounts. Onion and garlic powder: the video and the post both say a (small) pinch; each counted as 1 pinch (estimated, house rule 17). Salt: 'to taste' in the post; 1/2 tsp table salt for about 1.1 kg of potatoes is our estimate and is counted (house rule 4). Black pepper and cayenne are to taste and not counted. Butter: salted or unsalted not said; unsalted record. Not counted: the chives he snips over (garnish with no amount; he says chive, green onion or another herb are all fine), the ketchup he eats them with, and the scrambled eggs and toast served alongside (separate dishes). He notes Yukon Gold also works but waxy red potatoes won't crisp as well.",
+  "ingredients": [
+    {
+      "group": "Potatoes",
+      "ingredient": "potato-russet",
+      "text": "3 large russet potatoes, peeled and quartered",
+      "quantity": 3,
+      "unit": "large",
+      "preparation": "peeled, quartered, microwaved until barely tender, cooled, each quarter cut in 6",
+      "basis": "stated",
+      "evidence": "three peeled rets",
+      "amount_note": "Video: 'three peeled rets' (russets; auto-caption error). Post: '3 large russet potatoes, peeled, quartered' gives the size.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/04/quick-and-crispy-home-fries-or-as-we.html",
+      "t": 36.6
+    },
+    {
+      "group": "Frying",
+      "ingredient": "olive-oil",
+      "text": "2 Tbsp olive oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "drizzle in some olive oil",
+      "amount_note": "Video: 'some olive oil'. Post: '2 tablespoons olive oil'.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/04/quick-and-crispy-home-fries-or-as-we.html",
+      "t": 161.08
+    },
+    {
+      "group": "Frying",
+      "ingredient": "butter-unsalted",
+      "text": "1 Tbsp butter",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add a couple slices of butter",
+      "amount_note": "Video: 'a couple slices of butter'. Post: '1 tablespoon butter'.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/04/quick-and-crispy-home-fries-or-as-we.html",
+      "t": 162.4
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "salt",
+      "text": "Salt, to taste",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season these with some salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'some salt'; post: 'salt ... to taste'. 1/2 tsp table salt for 3 large potatoes is our estimate (house rule 4).",
+      "t": 194.0
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "black-pepper",
+      "text": "Freshly ground black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "freshly ground black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 197.08
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "cayenne",
+      "text": "Cayenne, a little shake, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little shake of cayenne",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 202.2
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "onion-powder",
+      "text": "A small pinch of onion powder",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "small pinch of onion powder",
+      "amount_note": "Video: 'a small pinch of onion powder'; post: 'pinch onion powder'. Counted as 1 pinch (a pinch is a nominal amount, house rule 17).",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/04/quick-and-crispy-home-fries-or-as-we.html",
+      "t": 204.2
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "garlic-powder",
+      "text": "A small pinch of garlic powder",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "onion powder and garlic powder",
+      "amount_note": "Video: 'a small pinch of onion powder and garlic powder'; post: 'pinch garlic powder'. Counted as 1 pinch (house rule 17).",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/04/quick-and-crispy-home-fries-or-as-we.html",
+      "t": 206.2
+    },
+    {
+      "group": "Seasoning",
+      "ingredient": "paprika",
+      "text": "1/4 tsp paprika",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little bit of paika",
+      "amount_note": "Video: 'a little bit of paika' (paprika; auto-caption error). Post: '1/4 teaspoon paprika'.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/04/quick-and-crispy-home-fries-or-as-we.html",
+      "t": 213.04
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "chives",
+      "text": "Fresh chives, snipped, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "snip some chives over",
+      "in_nutrition": false,
+      "excluded_reason": "garnish with no amount",
+      "t": 322.88
+    }
+  ],
+  "steps": [
+    {
+      "t": 49,
+      "text": "Peel the russets and cut each into quarters. Spread the pieces out evenly on a plate."
+    },
+    {
+      "t": 78,
+      "text": "Microwave for about 4 minutes, covered if you have a cover, until a knife slides in but the pieces are not falling apart; time depends on potato size and microwave strength."
+    },
+    {
+      "t": 117,
+      "text": "Let the potatoes cool completely to room temperature (or chill them for later; cold potatoes crisp even better), then cut each quarter into about 6 chunks, flat side down."
+    },
+    {
+      "t": 156,
+      "text": "Set a nonstick pan over medium-high heat with the olive oil and butter. When the butter foam just begins to brown, swirl the pan and add the potatoes in an even layer."
+    },
+    {
+      "t": 190,
+      "text": "While a crust starts to form, season with salt, black pepper, a little cayenne, a pinch each of onion and garlic powder, and the paprika for color."
+    },
+    {
+      "t": 226,
+      "text": "Toss or flip the potatoes every couple of minutes, letting the bottoms re-crisp between flips and turning any stragglers by hand, for about 10-12 minutes in total; lower the heat to medium near the end if they get too hot."
+    },
+    {
+      "t": 316,
+      "text": "When they are crusty outside and fluffy inside, move them to a platter and garnish with chives or another herb if you like."
+    }
+  ]
+}

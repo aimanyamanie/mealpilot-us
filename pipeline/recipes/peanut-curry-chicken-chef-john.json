@@ -1,0 +1,363 @@
+{
+  "slug": "peanut-curry-chicken-chef-john",
+  "market": "US",
+  "title": "Peanut Curry Chicken",
+  "summary": "Chunks of spice-rubbed chicken thigh seared and simmered in a chicken-broth curry thickened with smooth peanut butter and a little ketchup, finished with zucchini, red and poblano peppers and roasted peanuts, and brightened with lime.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/F_dYsfrBKZo.json"
+  },
+  "cuisine": "Fusion",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 85,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Peanut Curry Chicken  - How to Make Chicken with Peanut Curry Sauce' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html ('Ingredients for 4 large portions'; no times). Servings: 4 large portions (stated). He says it is a composite of many peanut curries, not a specific national dish; the post says it was inspired by a West African peanut butter stew. Times: cook 85 minutes = searing the chicken in two batches (about 8 minutes), onion about 5 minutes, garlic and ginger 1 minute, spices 1 minute, then 30 minutes of simmering before the vegetables and about 35 minutes after (all stated except the searing, which we estimate), plus a few minutes to come to a simmer; prep 20 minutes (cutting chicken and vegetables, mixing spices) is our estimate. Optional, not timed: marinating the spiced chicken a few hours to overnight (he skips it). Amounts: the video states 3/4 cup smooth peanut butter and half a lime; every other amount comes from the post. The spice blend (including the 1 Tbsp kosher salt) is counted in full: half coats the chicken and half goes into the curry. Peanut butter: he uses an all-natural, sugar-free peanut butter, and adds the post's 1 packed Tbsp brown sugar because of that (he says supermarket peanut butter would not need it). The catalogue's peanut butter record is regular smooth peanut butter with salt, which contains some sugar, so the sugar is slightly overstated (proxy; judgment call). Chicken broth: the post's 'about 3 1/2 cups, depending on desired thickness'; the extra splash he says to add if it gets too thick is not counted. Poblano: '1 green poblano pepper' entered as 120 g (our conversion; the catalogue's poblano is a green-chili proxy record whose one-pepper weight is much smaller than a poblano). Red bell pepper: size not given, medium assumed. Vegetable oil: 2 Tbsp (post), entered as canola oil. Served over steamed rice in the video; no amount, so the rice is not included. Excluded garnishes with no amount: chopped cilantro and the few extra peanuts on top. The lime squeezed over (about half a lime, video) is counted.",
+  "ingredients": [
+    {
+      "group": "Spice blend",
+      "ingredient": "kosher-salt",
+      "text": "1 Tbsp kosher salt, plus more to taste",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "some kosher salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html",
+      "amount_note": "No amount in the video; post: '1 tablespoon kosher salt, plus more to taste'. He tasted the sauce and added no more.",
+      "t": 36.88
+    },
+    {
+      "group": "Spice blend",
+      "ingredient": "coriander",
+      "text": "2 tsp ground coriander",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some ground coriander",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html",
+      "amount_note": "No amount in the video; post: '2 teaspoons ground coriander'.",
+      "t": 38.399
+    },
+    {
+      "group": "Spice blend",
+      "ingredient": "cumin",
+      "text": "2 tsp ground cumin",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "ground cumin",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html",
+      "amount_note": "No amount in the video; post: '2 teaspoons ground cumin'.",
+      "t": 39.44
+    },
+    {
+      "group": "Spice blend",
+      "ingredient": "paprika",
+      "text": "1 tsp paprika (mild or hot)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "toss in a spoon of ... paprika",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html",
+      "amount_note": "Video: 'a spoon of paprika' (he uses mild); post: '1 teaspoon paprika'.",
+      "t": 45.6
+    },
+    {
+      "group": "Spice blend",
+      "ingredient": "turmeric",
+      "text": "1 tsp ground turmeric",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "do some ... tumeric",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html",
+      "amount_note": "No amount in the video; post: '1 teaspoon turmeric'.",
+      "t": 50.96
+    },
+    {
+      "group": "Spice blend",
+      "ingredient": "cayenne",
+      "text": "1/2 tsp cayenne",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "our old friend cayenne",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html",
+      "amount_note": "No amount in the video; post: '1/2 teaspoon cayenne'.",
+      "t": 57.12
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "2 1/2 lb boneless, skinless chicken thighs, cut in about 2-inch pieces",
+      "quantity": "2 1/2",
+      "unit": "lb",
+      "preparation": "cut in roughly 2-inch chunks",
+      "basis": "stated",
+      "evidence": "boneless skinless chicken thighs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html",
+      "amount_note": "No weight in the video; post: '2 1/2 pounds chicken boneless skinless chicken thighs'.",
+      "t": 80.88
+    },
+    {
+      "group": "Curry",
+      "ingredient": "canola-oil",
+      "text": "2 Tbsp vegetable oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "some vegetable oil over high heat",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html",
+      "amount_note": "No amount in the video; post: '2 tablespoons vegetable oil'. Entered as canola oil (unnamed neutral oil); it stays in the pot.",
+      "t": 127.92
+    },
+    {
+      "group": "Curry",
+      "ingredient": "onion",
+      "text": "1 large yellow onion, chopped",
+      "quantity": 1,
+      "unit": "large",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "one chopped onion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html",
+      "amount_note": "Video: one chopped onion (no size); post: '1 large yellow onion, chopped'.",
+      "t": 168.48
+    },
+    {
+      "group": "Curry",
+      "ingredient": "garlic",
+      "text": "6 cloves garlic, minced",
+      "quantity": 6,
+      "unit": "clove",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "some minced garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html",
+      "amount_note": "No amount in the video; post: '6 garlic cloves, minced'.",
+      "t": 184.08
+    },
+    {
+      "group": "Curry",
+      "ingredient": "ginger",
+      "text": "1 Tbsp finely grated fresh ginger",
+      "quantity": 1,
+      "unit": "tbsp",
+      "preparation": "finely grated",
+      "basis": "stated",
+      "evidence": "some finely grated ginger",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html",
+      "amount_note": "No amount in the video; post: '1 tablespoon finely grated ginger'.",
+      "t": 187.04
+    },
+    {
+      "group": "Curry",
+      "ingredient": "chicken-broth",
+      "text": "About 3 1/2 cups chicken broth, depending on desired thickness",
+      "quantity": "3 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "introduce our chicken broth",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html",
+      "amount_note": "No amount in the video; post: 'about 3 1/2 cups chicken broth, depending on desired thickness'. Any extra splash added later is not counted.",
+      "t": 215.12
+    },
+    {
+      "group": "Curry",
+      "ingredient": "ketchup",
+      "text": "1/2 cup ketchup",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "i'm going to use ketchup",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html",
+      "amount_note": "No amount in the video; post: '1/2 cup ketchup'.",
+      "t": 229.84
+    },
+    {
+      "group": "Curry",
+      "ingredient": "peanut-butter",
+      "text": "3/4 cup smooth peanut butter (all-natural, no sugar)",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about three quarters of a cup of smooth peanut butter",
+      "amount_note": "Video and post: 3/4 cup smooth peanut butter. He uses an all-natural, sugar-free one; the record is regular smooth peanut butter with salt (proxy; contains some sugar).",
+      "t": 252.56
+    },
+    {
+      "group": "Curry",
+      "ingredient": "brown-sugar",
+      "text": "1 packed Tbsp brown sugar (only with sugar-free peanut butter)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "qualifier": "packed",
+      "basis": "stated",
+      "evidence": "i'm going to add a spoon at this point",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html",
+      "amount_note": "Video: 'a spoon', because his peanut butter has no sugar; post: '1 packed tablespoon brown sugar' (not needed with regular peanut butter).",
+      "t": 272.16
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "zucchini",
+      "text": "1 lb zucchini, cut in chunks",
+      "quantity": 1,
+      "unit": "lb",
+      "preparation": "cut in chunks",
+      "basis": "stated",
+      "evidence": "silver zucchini",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html",
+      "amount_note": "No amount in the video (he uses pale 'silver' zucchini); post: '1 pound zucchini, cut into chunks'.",
+      "t": 304.96
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "bell-pepper-red",
+      "text": "1 red bell pepper, cubed",
+      "quantity": 1,
+      "unit": "medium",
+      "preparation": "cubed",
+      "basis": "stated",
+      "evidence": "some sweet red pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html",
+      "amount_note": "No amount in the video; post: '1 red bell pepper, cubed'. Size not given; medium assumed.",
+      "t": 310.0
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "poblano",
+      "text": "1 green poblano pepper, diced (about 120 g)",
+      "quantity": 120,
+      "unit": "g",
+      "preparation": "diced",
+      "basis": "estimated",
+      "evidence": "some green poblano pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html",
+      "amount_note": "Post: '1 green poblano pepper, diced'. 1 medium poblano = about 120 g (our conversion; the proxy record's one-pepper portion is a much smaller green chili).",
+      "t": 312.479
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "peanuts-roasted",
+      "text": "1/2 cup whole roasted peanuts",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "some whole roasted peanuts",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2015/09/peanut-curry-chicken-check-please.html",
+      "amount_note": "No amount in the video; post: '1/2 cup roasted peanuts'. Stirred into the curry with the vegetables.",
+      "t": 317.12
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cilantro",
+      "text": "Freshly chopped cilantro, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "freshly chopped cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, no amount",
+      "t": 411.039
+    },
+    {
+      "group": "To serve",
+      "ingredient": "peanuts-roasted",
+      "text": "A few more peanuts, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a few more peanuts",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, no amount",
+      "t": 412.639
+    },
+    {
+      "group": "To serve",
+      "ingredient": "lime-juice",
+      "text": "Juice of about 1/2 lime, squeezed over",
+      "quantity": "1/2",
+      "unit": "lime",
+      "basis": "stated",
+      "evidence": "about a half a lime",
+      "amount_note": "Video: he squeezes in about half a lime and suggests you do the same; post: 'fresh lime to garnish'.",
+      "t": 431.199
+    }
+  ],
+  "steps": [
+    {
+      "t": 35,
+      "text": "Mix the kosher salt, coriander, cumin, paprika, turmeric and cayenne. Set half aside for the curry."
+    },
+    {
+      "t": 79,
+      "text": "Cut the chicken thighs into roughly 2-inch chunks and toss thoroughly with the other half of the spice mix. Cook now, or cover and refrigerate a few hours or overnight."
+    },
+    {
+      "t": 125,
+      "text": "Heat the oil in a pot over high heat and sear the chicken in two batches, a couple of minutes per side, until browned. Move it to a bowl."
+    },
+    {
+      "t": 161,
+      "text": "Lower the heat to medium and cook the onion in the same pot for about 5 minutes, until translucent and lightly golden."
+    },
+    {
+      "t": 184,
+      "text": "Add the garlic and ginger and cook about a minute, then stir in the reserved spice mix and cook another minute."
+    },
+    {
+      "t": 215,
+      "text": "Pour in the chicken broth, return the chicken with its juices, and stir in the ketchup, peanut butter and brown sugar (skip the sugar if your peanut butter is sweetened)."
+    },
+    {
+      "t": 282,
+      "text": "Bring to a simmer over high heat, then reduce to low or medium-low and simmer gently for 30 minutes, stirring now and then."
+    },
+    {
+      "t": 336,
+      "text": "Stir in the zucchini, red pepper, poblano and peanuts and keep simmering 30 to 40 minutes, until the chicken and vegetables are fork tender. Stir occasionally and add a splash of broth if it gets too thick."
+    },
+    {
+      "t": 379,
+      "text": "Taste for salt and heat and adjust, then turn off the heat."
+    },
+    {
+      "t": 400,
+      "text": "Serve over steamed rice, topped with chopped cilantro and a few more peanuts, with a squeeze of lime over each bowl."
+    }
+  ]
+}

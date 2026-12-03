@@ -1,0 +1,336 @@
+{
+  "slug": "bolognese-sauce-chef-john",
+  "market": "US",
+  "title": "Slow-Simmered Bolognese Sauce",
+  "summary": "A Marcella Hazan-style meat sauce: ground beef cooked with a soffritto, reduced first with milk and then white wine, and simmered for hours with San Marzano tomatoes until thick.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/jMj8lNdFqV8.json"
+  },
+  "cuisine": "Italian",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 330,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Bolognese Sauce - Marcella Hazan-Inspired Meat Sauce Recipe - Rigatoni Bolognese' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2013/10/bolognese-sauce-hip-hip-hazan.html ('Bolognese Sauce - Hip Hip Hazan!'; 'Ingredients for 6 portions'; no times). Servings: 6 (post). This file is the sauce only, entered as a component: the pasta he tosses it with has no amount in the video or the post, so it is left out (house rule 26) and the dish is not counted as a full pasta main. Times are our estimates: prep about 15 minutes of dicing; cook about 330 minutes = the 4-6 hour simmer (he says about five hours, three at a minimum) plus about 30 minutes sweating the vegetables, browning the beef (about 5 minutes) and reducing the milk and wine. The video says almost no amounts; olive oil, butter, vegetables, beef, salt, nutmeg, milk and wine come from the post. Water: 'a couple cups' in the video (post: 2 cups, or as needed). Salt: the post's 1 1/2 tsp is taken as the total, covering the big pinch on the vegetables and the seasoning of the meat; the final 'adjust the seasoning' salt is not counted. Black pepper and cayenne are 'to taste' in the post and not counted. Ground beef: no lean percentage given (local grass-fed in the video); entered as 85/15, our choice. Milk: he uses 2% (post just says milk). Fat: he skimmed off most of the fat during the simmer ('I did skim off most of it'); the skimmed amount is unknown, so all fat is counted and the figures are on the high side. The post notes he has also made it with cubed chuck roast; not a separate recipe. No garlic, by design (Hazan tribute). Not counted: the mezzi rigatoni (traditionally tagliatelle), the Parmesan or Pecorino and the parsley on top (no amounts).",
+  "ingredients": [
+    {
+      "group": "Soffritto",
+      "ingredient": "olive-oil",
+      "text": "1 Tbsp olive oil",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a little bit of olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/10/bolognese-sauce-hip-hip-hazan.html",
+      "amount_note": "Video: 'a little bit of olive oil'. Post: '1 tbsp olive oil'.",
+      "t": 26.64
+    },
+    {
+      "group": "Soffritto",
+      "ingredient": "butter-unsalted",
+      "text": "2 Tbsp butter",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a little bit of butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/10/bolognese-sauce-hip-hip-hazan.html",
+      "amount_note": "Video: 'a little bit of butter'. Post: '2 tbsp butter' (salted or unsalted not said).",
+      "t": 26.64
+    },
+    {
+      "group": "Soffritto",
+      "ingredient": "onion",
+      "text": "1 cup finely diced onion",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "chopped",
+      "preparation": "finely diced",
+      "basis": "stated",
+      "evidence": "finely diced onions celery and carrots",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/10/bolognese-sauce-hip-hip-hazan.html",
+      "amount_note": "Post: '1 cup finely diced onions'.",
+      "t": 32.559
+    },
+    {
+      "group": "Soffritto",
+      "ingredient": "celery",
+      "text": "1/2 cup finely diced celery",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "chopped",
+      "preparation": "finely diced",
+      "basis": "stated",
+      "evidence": "finely diced onions celery and carrots",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/10/bolognese-sauce-hip-hip-hazan.html",
+      "amount_note": "Post: '1/2 cup finely diced celery'.",
+      "t": 32.559
+    },
+    {
+      "group": "Soffritto",
+      "ingredient": "carrot",
+      "text": "1/2 cup finely diced carrot",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "chopped",
+      "preparation": "finely diced",
+      "basis": "stated",
+      "evidence": "finely diced onions celery and carrots",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/10/bolognese-sauce-hip-hip-hazan.html",
+      "amount_note": "Post: '1/2 cup finely diced carrot'.",
+      "t": 32.559
+    },
+    {
+      "group": "Soffritto",
+      "ingredient": "salt",
+      "text": "A big pinch of salt for the vegetables (part of the 1 1/2 tsp below)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a big pinch of salt",
+      "in_nutrition": false,
+      "excluded_reason": "counted in the post's 1 1/2 tsp salt total",
+      "t": 43.6
+    },
+    {
+      "group": "Meat",
+      "ingredient": "beef-ground-85",
+      "text": "1 1/2 lb ground beef (grass-fed)",
+      "quantity": "1 1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "using ground beef",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/10/bolognese-sauce-hip-hip-hazan.html",
+      "amount_note": "No amount in the video; post: '1 1/2 lb ground beef'. Lean percentage not given (he used local grass-fed beef); entered as 85/15 (our choice).",
+      "t": 54.96
+    },
+    {
+      "group": "Meat",
+      "ingredient": "salt",
+      "text": "1 1/2 tsp salt",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "we're going to put in some salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/10/bolognese-sauce-hip-hip-hazan.html",
+      "amount_note": "Post: '1 1/2 tsp salt, or to taste'; taken as the total salt, including the big pinch on the vegetables.",
+      "t": 80.32
+    },
+    {
+      "group": "Meat",
+      "ingredient": "black-pepper",
+      "text": "Freshly ground black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "freshly ground black pepper and a little touch of cayenne",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 82.0
+    },
+    {
+      "group": "Meat",
+      "ingredient": "cayenne",
+      "text": "A touch of cayenne",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "freshly ground black pepper and a little touch of cayenne",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 82.0
+    },
+    {
+      "group": "Meat",
+      "ingredient": "nutmeg",
+      "text": "1/8 tsp freshly grated nutmeg",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "freshly grated nutmeg",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/10/bolognese-sauce-hip-hip-hazan.html",
+      "amount_note": "Post: '1/8 tsp ground nutmeg'.",
+      "t": 86.56
+    },
+    {
+      "group": "Liquids",
+      "ingredient": "milk-2-percent",
+      "text": "1 1/2 cups 2% milk",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "two percent the low-fat milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/10/bolognese-sauce-hip-hip-hazan.html",
+      "amount_note": "Video: 2% milk, no amount. Post: '1 1/2 cups milk'.",
+      "t": 104.24
+    },
+    {
+      "group": "Liquids",
+      "ingredient": "white-wine",
+      "text": "2 cups white wine",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "the white wine and a lot of it",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/10/bolognese-sauce-hip-hip-hazan.html",
+      "amount_note": "Video: 'a lot of it'. Post: '2 cups white wine'. Cooked down in the sauce (house rule 18).",
+      "t": 128.879
+    },
+    {
+      "group": "Liquids",
+      "ingredient": "tomatoes-canned-whole",
+      "text": "1 can (28 oz) San Marzano whole plum tomatoes, crushed by hand",
+      "quantity": 28,
+      "unit": "oz",
+      "preparation": "crushed by hand",
+      "basis": "stated",
+      "evidence": "a can of san marzano plum tomatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/10/bolognese-sauce-hip-hip-hazan.html",
+      "amount_note": "Video: one can. Post: '1 can San Marzano plum tomatoes (28-oz), about 3 cups'.",
+      "t": 154.8
+    },
+    {
+      "group": "Liquids",
+      "ingredient": "water",
+      "text": "2 cups water (rinsed through the tomato can)",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a couple cups of water",
+      "t": 176.56
+    },
+    {
+      "group": "Liquids",
+      "ingredient": "water",
+      "text": "Splashes of water, if it gets too thick",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "keep adding splashes of water",
+      "in_nutrition": false,
+      "excluded_reason": "as needed, amount not stated",
+      "t": 238.4
+    },
+    {
+      "group": "Finish",
+      "ingredient": "salt",
+      "text": "More salt to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "you may need more salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 254.239
+    },
+    {
+      "group": "To serve",
+      "ingredient": "pasta-dry",
+      "text": "Mezzi rigatoni (or tagliatelle)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "mezzy rigatoni",
+      "in_nutrition": false,
+      "excluded_reason": "serving suggestion, amount not stated",
+      "t": 272.96
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "A little grated Parmesan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little parmesan or a little pecorino",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 289.919
+    },
+    {
+      "group": "To serve",
+      "ingredient": "pecorino-romano",
+      "text": "Pecorino Romano, instead of the Parmesan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little pecorino romano",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 292.32
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parsley",
+      "text": "A touch of fresh parsley",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a touch of fresh parsley",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 294.08
+    }
+  ],
+  "steps": [
+    {
+      "t": 24,
+      "text": "Warm the olive oil and butter in a heavy pot over medium heat. When the butter melts, add the diced onion, celery and carrot with a big pinch of salt and cook, stirring, until soft and translucent."
+    },
+    {
+      "t": 53,
+      "text": "Add the ground beef and cook on medium for about 5 minutes, stirring and breaking it into fine crumbles."
+    },
+    {
+      "t": 77,
+      "text": "Season with the salt, black pepper, a touch of cayenne and the nutmeg, and stir it through."
+    },
+    {
+      "t": 98,
+      "text": "Pour in the milk, bring to a simmer and cook, stirring, until most of it has evaporated. Do not let it cook dry or it will scorch."
+    },
+    {
+      "t": 127,
+      "text": "Add the white wine, raise the heat to medium-high and simmer, stirring, until most of the wine is gone and the meat looks thick and pasty again."
+    },
+    {
+      "t": 155,
+      "text": "Crush the canned tomatoes by hand into a rough purée and add them to the pot. Swish about 2 cups of water around the can and add it too."
+    },
+    {
+      "t": 179,
+      "text": "Bring to a simmer, then turn the heat to low and keep it at the gentlest simmer for 4 to 6 hours (3 at the very least), stirring now and then, until thick. Skim off fat if you like, and add splashes of water if it thickens too soon."
+    },
+    {
+      "t": 249,
+      "text": "Turn off the heat, taste, and adjust the salt and pepper."
+    },
+    {
+      "t": 269,
+      "text": "Toss the sauce with hot pasta in the pot (traditionally tagliatelle; mezzi rigatoni here) and serve with a little grated Parmesan or Pecorino and some parsley."
+    }
+  ]
+}

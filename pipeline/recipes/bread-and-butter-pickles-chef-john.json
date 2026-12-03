@@ -1,0 +1,229 @@
+{
+  "slug": "bread-and-butter-pickles-chef-john",
+  "market": "US",
+  "title": "Bread and Butter Pickles",
+  "summary": "Sliced small cucumbers, onion and red chili cured with kosher salt for crunch, rinsed, then brought just to a simmer in a sweet turmeric-and-spice vinegar brine and chilled in jars.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/0yOA1WnlpWY.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 32,
+  "servings_basis": "estimated",
+  "prep_minutes": 20,
+  "cook_minutes": 10,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Bread & Butter Pickles - How to Make Great Depression-Style Sweet Pickles' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2014/08/bread-butter-pickles-one-of-great.html ('Ingredients for about 2 pints'; no servings or times). The video states the cucumbers ('a couple pounds', matching the post's 2 lbs) and the sugar ('a couple cups', matching the post's 2 cups); every other amount is from the post. Peppers: the video uses red Fresno chilies, the post 2 red jalapeños; both are entered on the red-chili slug (Fresno/red jalapeño size, 14 g each). He says any pepper works and green bell pepper is the original choice. Onion: the post's '1/2 yellow onion' has no size, so medium is used. Brine share (our estimate; there is no house rule for pickling brine): the pickles stay in the sweet brine in the jar and soak it up, so we count 50% of the sugar, vinegar and water, from the vegetables' water (roughly 750-850 g after salting) against the brine's roughly 540 g of liquid once they equilibrate; this is higher than the 25% used for quick-pickled red onions because these sit in a heavy syrup and bread-and-butter pickles are known to be sweet. The spices and garlic stay in the jar with the pickles and are counted in full. Salt: the 3 Tbsp kosher salt draws water out and is rinsed off for 3-4 minutes; he says the vegetables keep 'the perfect amount', so we count 25% (our estimate). Servings (house rule 14, estimated): about 2 pints, roughly 1 kg of pickles, gives 32 servings of about 1 oz (30 g), the usual pickle portion. Times are our estimate: about 20 minutes to slice, mix and rinse; about 10 minutes for the brine (heat to a simmer, 2 minutes, then add the vegetables and bring almost back to a simmer). Waiting, not in prep (house rule 13): salt cure 2-4 hours in the fridge (he prefers 2), stirring once or twice; cool to room temperature, then chill. They keep a long time in the fridge in jars (or years if water-bath canned) and are said to improve after a couple of days.",
+  "ingredients": [
+    {
+      "group": "Vegetables",
+      "ingredient": "cucumber",
+      "text": "2 lb pickling or other small firm cucumbers (mini/Persian), sliced 1/4 inch thick",
+      "quantity": 2,
+      "unit": "lb",
+      "preparation": "sliced into 1/4-inch rounds",
+      "basis": "stated",
+      "evidence": "i'm only doing a couple pounds",
+      "t": 50.879
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "onion",
+      "text": "1/2 yellow onion, sliced",
+      "quantity": "1/2",
+      "unit": "medium",
+      "preparation": "sliced",
+      "basis": "stated",
+      "evidence": "some sliced onions and peppers",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/08/bread-butter-pickles-one-of-great.html",
+      "amount_note": "Post: '1/2 yellow onion, sliced' (no size; medium used). The video gives no amount.",
+      "t": 77.119
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "red-chili",
+      "text": "2 red Fresno chilies or red jalapeños, sliced",
+      "quantity": 2,
+      "unit": "pepper",
+      "preparation": "sliced",
+      "basis": "stated",
+      "evidence": "some red fresno chilies",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/08/bread-butter-pickles-one-of-great.html",
+      "amount_note": "Post: '2 red jalapeno pepper, sliced'; the video uses red Fresno chilies of the same size. The video gives no amount.",
+      "t": 82.159
+    },
+    {
+      "group": "Vegetables",
+      "ingredient": "kosher-salt",
+      "text": "3 Tbsp kosher salt, for curing (rinsed off; 25% counted)",
+      "quantity": "3/4",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "pour over a ton of kosher ... salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/08/bread-butter-pickles-one-of-great.html",
+      "amount_note": "Post: '3 tbsp kosher salt'. Most is rinsed off after curing; 25% (3/4 Tbsp) counted as the share the vegetables keep (our estimate).",
+      "t": 97.439
+    },
+    {
+      "group": "Brine",
+      "ingredient": "sugar",
+      "text": "2 cups sugar (50% counted)",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "a couple cups of sugar",
+      "amount_note": "2 cups stated in the video ('a couple cups', matching the post); 50% (1 cup) counted as the share the pickles take up from the jar brine (our estimate, see notes).",
+      "t": 185.2
+    },
+    {
+      "group": "Brine",
+      "ingredient": "mustard-seed",
+      "text": "1 Tbsp mustard seeds (golden or brown)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "some mustard seed",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/08/bread-butter-pickles-one-of-great.html",
+      "amount_note": "Post: '1 tbsp mustard seeds'. The video gives no amount.",
+      "t": 189.12
+    },
+    {
+      "group": "Brine",
+      "ingredient": "celery-seed",
+      "text": "1 tsp celery seeds",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some celery ... seed",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/08/bread-butter-pickles-one-of-great.html",
+      "amount_note": "Post: '1 teaspoon celery seeds'. The video gives no amount.",
+      "t": 192.959
+    },
+    {
+      "group": "Brine",
+      "ingredient": "black-pepper",
+      "text": "1 tsp black peppercorns",
+      "quantity": 1,
+      "unit": "tsp",
+      "qualifier": "whole",
+      "basis": "stated",
+      "evidence": "some black peppercorns",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/08/bread-butter-pickles-one-of-great.html",
+      "amount_note": "Post: '1 tsp black peppercorns'. The video gives no amount.",
+      "t": 196.0
+    },
+    {
+      "group": "Brine",
+      "ingredient": "cloves",
+      "text": "1/8 tsp ground cloves",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little pinch of ... ground cloves",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/08/bread-butter-pickles-one-of-great.html",
+      "amount_note": "Post: '1/8 tsp ground cloves'; the video says 'a little pinch'.",
+      "t": 196.0
+    },
+    {
+      "group": "Brine",
+      "ingredient": "turmeric",
+      "text": "1/2 tsp ground turmeric",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "put in some turmeric",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/08/bread-butter-pickles-one-of-great.html",
+      "amount_note": "Post: '1/2 teaspoon turmeric'. The video gives no amount.",
+      "t": 202.08
+    },
+    {
+      "group": "Brine",
+      "ingredient": "garlic",
+      "text": "2 cloves garlic, sliced",
+      "quantity": 2,
+      "unit": "clove",
+      "preparation": "thinly sliced",
+      "basis": "stated",
+      "evidence": "freshly sliced garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/08/bread-butter-pickles-one-of-great.html",
+      "amount_note": "Post: '2 cloves garlic, sliced'. The video gives no amount.",
+      "t": 214.799
+    },
+    {
+      "group": "Brine",
+      "ingredient": "white-vinegar",
+      "text": "2 cups white distilled vinegar (50% counted)",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "plain white distilled ... vinegar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/08/bread-butter-pickles-one-of-great.html",
+      "amount_note": "Post: '2 cups white distilled vinegar'; 50% (1 cup) counted as the share the pickles take up from the jar brine (our estimate, see notes).",
+      "t": 218.72
+    },
+    {
+      "group": "Brine",
+      "ingredient": "water",
+      "text": "1/4 cup water (50% counted)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a little bit of water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/08/bread-butter-pickles-one-of-great.html",
+      "amount_note": "Post: '1/4 cup water'; 50% (2 Tbsp) counted as the share the pickles take up (our estimate, see notes).",
+      "t": 226.08
+    }
+  ],
+  "steps": [
+    {
+      "t": 46,
+      "text": "Slice the cucumbers into 1/4-inch rounds and put them in a bowl with the sliced onion and chilies."
+    },
+    {
+      "t": 97,
+      "text": "Toss with the kosher salt, cover and refrigerate 2-4 hours, stirring once or twice, until the vegetables have released a lot of liquid and the skins look slightly shriveled."
+    },
+    {
+      "t": 159,
+      "text": "Drain in a colander and rinse very thoroughly under cold running water for 3-4 minutes; leave to drain."
+    },
+    {
+      "t": 182,
+      "text": "In a saucepan combine the sugar, mustard seeds, celery seeds, peppercorns, ground cloves, turmeric, garlic, vinegar and water."
+    },
+    {
+      "t": 233,
+      "text": "Bring to a simmer over medium-high heat, stirring, and simmer 2 minutes."
+    },
+    {
+      "t": 244,
+      "text": "Add the drained vegetables; the brine should just cover them. Heat only until small bubbles appear around the edge, then turn off the heat before it simmers again."
+    },
+    {
+      "t": 268,
+      "text": "Cool to room temperature, then pack into jars and refrigerate. They keep a long time chilled, or can be water-bath canned."
+    }
+  ]
+}

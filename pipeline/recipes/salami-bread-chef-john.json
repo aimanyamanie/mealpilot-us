@@ -1,0 +1,184 @@
+{
+  "slug": "salami-bread-chef-john",
+  "market": "US",
+  "title": "Salami Bread",
+  "summary": "Pizza dough rolled thin, layered with spicy salami, crushed tomato, Parmigiano and fresh herbs, rolled into a log, slashed and baked into a swirled stuffed loaf.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/KhEpHnQVXHc.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "snack",
+  "meal_slots": [
+    "lunch",
+    "snack"
+  ],
+  "servings": 6,
+  "servings_basis": "estimated",
+  "prep_minutes": 20,
+  "cook_minutes": 30,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Salami Bread - How to Make a Stuffed Bread Recipe' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2016/06/salami-bread-great-reason-to-not-make.html ('Ingredients for one salami bread', a loaf about 14 inches long; bake at 400 F for 25 to 30 minutes; no servings and no prep time). Servings: 6 is our estimate (slices of one 14-inch loaf made from about 14 oz of dough). Times: cook 30 min is the bake (video and post: 25 to 30 minutes at 400 F); prep 20 min is our estimate (rolling, filling, rolling up, slashing). Not in the times: the rise of about 1 to 1 1/2 hours under a dry towel (his took 1 hour 15 minutes) and cooling completely on a rack before slicing. Amounts: the transcript gives the salami (nine slices of spicy salami, soppressata; the post says 8-10) and the tomato ('three or four tablespoons' of crushed San Marzano tomatoes; the post says 1/4 cup), midpoint 3 1/2 Tbsp. Dough: the post gives a 12 to 16 oz ball, midpoint 14 oz. He used store-bought whole wheat pizza dough; it is entered with the catalogue's plain pizza dough as a proxy (he says regular pizza dough would probably look better). Parmigiano-Reggiano: no amount in the video or the post ('to cover'); since it is the only cheese and a main filling, we estimate 1/2 cup grated for the generous layer and 1/8 cup for the light dusting on top (house rule 23; extra_portions puts 1 cup grated at 100 g, likely high for fresh gratings). Not counted: the chopped parsley and oregano (a scattering, no amount), the light brushing of olive oil (no amount), flour for rolling and the light flour dusting on top (dusting flour), and the water brushed on the edges to seal. Variation (not a separate recipe in this batch): the next morning he slices it, fries the slices in olive oil and serves them as croutons with a salad and with a fried egg; he also suggests splitting it for an Italian sub, or other fillings such as ham and Fontina or mozzarella with grapes.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "pizza-dough",
+      "text": "12 to 16 oz ball of store-bought pizza dough (whole wheat in the video)",
+      "quantity": 14,
+      "unit": "oz",
+      "basis": "estimated",
+      "evidence": "ready to use whole wheat pizza dough",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/06/salami-bread-great-reason-to-not-make.html",
+      "amount_note": "Post: '12 to 16 ounce ball of pre-made pizza dough'; midpoint 14 oz counted (our pick in the range). The video uses whole wheat pizza dough; the catalogue's plain pizza dough is the proxy.",
+      "t": 34.96
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour, for rolling and for dusting the top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "enough flow to work with",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 60.039
+    },
+    {
+      "group": "Filling",
+      "ingredient": "salami-genoa",
+      "text": "9 slices spicy salami (soppressata)",
+      "quantity": 9,
+      "unit": "slice",
+      "basis": "stated",
+      "evidence": "nine slices of spicy salami",
+      "amount_note": "Video: nine slices (soppressata). The post says 8-10 slices.",
+      "t": 90.68
+    },
+    {
+      "group": "Filling",
+      "ingredient": "tomatoes-crushed",
+      "text": "3 to 4 Tbsp crushed San Marzano tomatoes",
+      "quantity": "3 1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "three or four tablespoons of tomato product",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'the last three or four tablespoons' of crushed San Marzano tomatoes; midpoint 3 1/2 Tbsp (our pick). The post says 1/4 cup tomato sauce or other crushed tomato product.",
+      "t": 112.32
+    },
+    {
+      "group": "Filling",
+      "ingredient": "parmigiano-reggiano",
+      "text": "Freshly grated Parmigiano-Reggiano, a generous layer",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "grated",
+      "basis": "estimated",
+      "evidence": "parmesano regano...generous layer freshly grated",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/06/salami-bread-great-reason-to-not-make.html",
+      "amount_note": "Post: 'freshly grated Parmigiano-Reggiano to cover', no amount. 1/2 cup grated is our estimate for a generous layer over the rolled-out dough; the cheese is a core filling, so it is counted (house rule 23).",
+      "t": 141.48
+    },
+    {
+      "group": "Filling",
+      "ingredient": "parsley",
+      "text": "Freshly chopped Italian parsley, scattered",
+      "quantity": null,
+      "unit": null,
+      "preparation": "chopped",
+      "basis": "to_taste",
+      "evidence": "italian part parsley",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 178.08
+    },
+    {
+      "group": "Filling",
+      "ingredient": "oregano-fresh",
+      "text": "Freshly chopped oregano, scattered",
+      "quantity": null,
+      "unit": null,
+      "preparation": "chopped",
+      "basis": "to_taste",
+      "evidence": "some nice fresh oregano",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 179.68
+    },
+    {
+      "group": "Topping",
+      "ingredient": "olive-oil",
+      "text": "Olive oil, a light brushing",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a very light brushing with olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 272.28
+    },
+    {
+      "group": "Topping",
+      "ingredient": "parmigiano-reggiano",
+      "text": "A light dusting of grated Parmigiano-Reggiano on top",
+      "quantity": "1/8",
+      "unit": "cup",
+      "qualifier": "grated",
+      "basis": "estimated",
+      "evidence": "a little dusting with some more parmesan",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount; about 2 Tbsp (1/8 cup) grated is our estimate for the light dusting on the loaf.",
+      "t": 295.52
+    }
+  ],
+  "steps": [
+    {
+      "t": 54,
+      "text": "Press and stretch the pizza dough into a rough rectangle on a lightly floured surface, then roll it out about 3/8 inch thick and scrape away the excess flour."
+    },
+    {
+      "t": 90,
+      "text": "Lay the salami slices over the dough in rows, leaving at least an inch of bare dough around the sides and a couple of inches at the bottom edge."
+    },
+    {
+      "t": 110,
+      "text": "Spread the crushed tomatoes over the salami, cover with a generous layer of grated Parmigiano-Reggiano and scatter over the chopped parsley and oregano."
+    },
+    {
+      "t": 186,
+      "text": "Brush the bare edges with water, then roll the dough up snugly without stretching it, tucking in the sides, and finish seam side down."
+    },
+    {
+      "t": 217,
+      "text": "Move the roll to a baking sheet lined with a silicone mat and straighten it."
+    },
+    {
+      "t": 245,
+      "text": "Dust the top lightly with flour, cover with a dry towel and let rise 1 to 1 1/2 hours, until nearly doubled. Heat the oven to 400 F."
+    },
+    {
+      "t": 270,
+      "text": "Brush the top and sides lightly with olive oil, cut slashes about an inch deep across the top and sprinkle with a little more Parmigiano."
+    },
+    {
+      "t": 311,
+      "text": "Bake in the center of the oven for 25 to 30 minutes, until well browned."
+    },
+    {
+      "t": 340,
+      "text": "Cool completely on a rack before slicing."
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "slug": "persian-rice-chef-john",
+  "market": "US",
+  "title": "Persian Steamed Rice with Crispy Potatoes",
+  "summary": "Basmati rice parboiled for 7 minutes, then steamed for 45 minutes over a layer of sliced potatoes that turn crisp and golden, finished with saffron rice on top.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/OuPABfgsa4g.json"
+  },
+  "cuisine": "Persian",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 10,
+  "cook_minutes": 55,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Persian Rice - How to Make Perfect Steamed Rice' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2014/12/persian-rice-sorry-measuring-cups.html ('Ingredients for 8 Portions'; no times). The post's ingredients match what he cooks. In the video he says there is no measuring and calls it a technique, but the post gives amounts, so it is written as a recipe. Servings: 8, stated in the post. Times: cook 55 min = the 7-minute parboil (plus a minute or two to return to a boil), a few minutes for the oil and potatoes to start sizzling, and the stated 45-minute covered steam; prep 10 min (rinsing the rice, peeling and slicing the potato, grinding the saffron) is our estimate; times_basis estimated. Not in the times: bringing the 3 quarts of water to a boil. Parboiling water and its salt (post: 3 quarts water with 3 Tbsp salt) are drained off and not counted, like pasta-cooking water (house rule 4); some salt stays in the rice, so sodium is understated. Salt on the potato slices: 'salt to taste' in the post; 1/4 tsp table salt is our estimate and is counted (house rule 4). Butter: the post says '5 or 6 slices of butter'; we read a slice as about 1/2 Tbsp cut from a stick, midpoint 5.5 slices = 2 3/4 Tbsp (our estimate); salted or unsalted not said, unsalted record. Oil: the post says 'olive or vegetable oil'; olive oil (first named, and used in the video) is counted. Potato: '1 russets potato' with no size, entered as medium. Cumin: he uses ground cumin (he says seeds are more authentic); 1 pinch. Saffron: 1 pinch ground and mixed with 1 1/2 Tbsp hot water, used to color a couple of spoonfuls of the rice. The crispy rice and potato crust (tahdig) from the bottom of the pot is served with the dish and is part of the counted rice and potato. Not counted: the chopped parsley garnish (no amount) and the chicken fesenjan (chicken stewed with walnuts and pomegranate) he serves it under, a separate dish. A kitchen towel or two paper towels go under the lid to absorb steam.",
+  "ingredients": [
+    {
+      "group": "Parboiling",
+      "ingredient": "water",
+      "text": "3 quarts water, for boiling the rice",
+      "quantity": 3,
+      "unit": "quart",
+      "basis": "stated",
+      "evidence": "bring some salted water to a boil",
+      "amount_note": "Post: '3 quarts water, brought to a boil with 3 tablespoons of salt'.",
+      "in_nutrition": false,
+      "excluded_reason": "boiling water, drained off",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/12/persian-rice-sorry-measuring-cups.html",
+      "t": 24.039
+    },
+    {
+      "group": "Parboiling",
+      "ingredient": "salt",
+      "text": "3 Tbsp salt, for the boiling water",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "we're going to salt that water",
+      "amount_note": "Post: '3 quarts water, brought to a boil with 3 tablespoons of salt'.",
+      "in_nutrition": false,
+      "excluded_reason": "salt in the boiling water, drained off",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/12/persian-rice-sorry-measuring-cups.html",
+      "t": 33.44
+    },
+    {
+      "group": "Rice",
+      "ingredient": "rice-long-grain-dry",
+      "text": "2 cups basmati rice, rinsed very well",
+      "quantity": 2,
+      "unit": "cup",
+      "preparation": "rinsed very well, parboiled 7 minutes, drained",
+      "basis": "stated",
+      "evidence": "rice called basmati ... a couple cups",
+      "amount_note": "Video: 'a couple cups' of basmati. Post: '2 cups basmati rice, rinsed very well'.",
+      "t": 41.76
+    },
+    {
+      "group": "Potato base",
+      "ingredient": "olive-oil",
+      "text": "2 Tbsp olive oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a little bit of olive oil",
+      "amount_note": "Video: 'a little bit of olive oil'. Post: '2 tablespoons olive or vegetable oil'; olive oil (first named, used in the video) counted.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/12/persian-rice-sorry-measuring-cups.html",
+      "t": 103.96
+    },
+    {
+      "group": "Potato base",
+      "ingredient": "potato-russet",
+      "text": "1 russet potato, peeled and cut into 1/4-inch slices",
+      "quantity": 1,
+      "unit": "medium",
+      "preparation": "peeled, sliced 1/4 inch thick",
+      "basis": "stated",
+      "evidence": "peeled in sliced rusted potatoes",
+      "amount_note": "Video: peeled, sliced russet potatoes ('rusted' in the auto captions), about 1/4 inch thick, covering the bottom of the pot. Post: '1 russets potato, peeled, cut into 1/4-inch slices'; no size given, entered as medium.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/12/persian-rice-sorry-measuring-cups.html",
+      "t": 113.159
+    },
+    {
+      "group": "Potato base",
+      "ingredient": "salt",
+      "text": "Salt, to taste, on the potatoes",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season the tops of those potatoes with some salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'some salt'; post: 'salt to taste'. 1/4 tsp table salt is our estimate (house rule 4).",
+      "t": 120.039
+    },
+    {
+      "group": "Potato base",
+      "ingredient": "cumin",
+      "text": "A pinch of ground cumin",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a little pinch of ground cumin",
+      "amount_note": "Video: 'a little pinch of ground cumin'; post: 'pinch of ground cumin'. Counted as 1 pinch (house rule 17).",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/12/persian-rice-sorry-measuring-cups.html",
+      "t": 124.439
+    },
+    {
+      "group": "Steaming",
+      "ingredient": "butter-unsalted",
+      "text": "5 or 6 slices of butter, for the top",
+      "quantity": "2 3/4",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "add some slices of butter",
+      "amount_note": "Video: 'some slices of butter'. Post: '5 or 6 slices of butter for top'. Midpoint 5.5 slices at about 1/2 Tbsp each (cut from a stick) = 2 3/4 Tbsp, our reading.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/12/persian-rice-sorry-measuring-cups.html",
+      "t": 168.4
+    },
+    {
+      "group": "Saffron rice",
+      "ingredient": "saffron",
+      "text": "A pinch of saffron, ground",
+      "quantity": 1,
+      "unit": "pinch",
+      "preparation": "ground to a powder",
+      "basis": "estimated",
+      "evidence": "one pinch of saffron",
+      "amount_note": "Video: 'one pinch of saffron'; post: 'pinch of saffron, ground and mixed with 1 1/2 tablespoons hot water'. Counted as 1 pinch (house rule 17).",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/12/persian-rice-sorry-measuring-cups.html",
+      "t": 192.56
+    },
+    {
+      "group": "Saffron rice",
+      "ingredient": "water",
+      "text": "1 1/2 Tbsp hot water, for the saffron",
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a little splash of hot water",
+      "amount_note": "Video: 'a little splash of hot water'. Post: 'mixed with 1 1/2 tablespoons hot water'.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/12/persian-rice-sorry-measuring-cups.html",
+      "t": 205.2
+    },
+    {
+      "group": "Garnish",
+      "ingredient": "parsley",
+      "text": "Chopped parsley, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of chopped parsley",
+      "in_nutrition": false,
+      "excluded_reason": "garnish with no amount",
+      "t": 311.4
+    }
+  ],
+  "steps": [
+    {
+      "t": 24,
+      "text": "Bring a large pot of well-salted water to a boil over high heat."
+    },
+    {
+      "t": 38,
+      "text": "Rinse the basmati in a strainer very thoroughly to wash off the surface starch."
+    },
+    {
+      "t": 59,
+      "text": "Add the rice to the boiling water and set a timer for 7 minutes, stirring a couple of times so it doesn't stick."
+    },
+    {
+      "t": 79,
+      "text": "Drain the rice without rinsing it; it should still be well under halfway cooked inside. Let it drain while you prepare the pot."
+    },
+    {
+      "t": 100,
+      "text": "Rinse out the pot, set it over medium-high heat with the oil, and once hot cover the bottom with the potato slices. Season them with salt and a pinch of ground cumin."
+    },
+    {
+      "t": 139,
+      "text": "When the potatoes are sizzling, spoon the rice in gently without packing it down, and even it out."
+    },
+    {
+      "t": 163,
+      "text": "Turn the heat to low and dot the top with slices of butter. Lay two paper towels (or a clean kitchen towel) over the pot, put the lid on and steam for 45 minutes without peeking."
+    },
+    {
+      "t": 190,
+      "text": "Meanwhile grind the saffron to a powder, add the hot water and mix; move it to a small bowl."
+    },
+    {
+      "t": 238,
+      "text": "Stir a couple of spoonfuls of the cooked rice into the saffron water until bright yellow."
+    },
+    {
+      "t": 251,
+      "text": "Spoon the rest of the rice onto a platter in a high mound and scatter the saffron rice over the top."
+    },
+    {
+      "t": 273,
+      "text": "Lift out the browned, crusty potatoes (and any crisp rice from the bottom) and arrange them around the rice. Finish with a little chopped parsley."
+    }
+  ]
+}

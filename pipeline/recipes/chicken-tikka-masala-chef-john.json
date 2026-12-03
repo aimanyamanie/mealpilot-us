@@ -1,0 +1,405 @@
+{
+  "slug": "chicken-tikka-masala-chef-john",
+  "market": "US",
+  "title": "Quick Coconut Chicken Tikka Masala",
+  "summary": "A fast tikka masala: spice-rubbed boneless chicken thighs browned in clarified butter, then simmered in a tomato, ginger and garlic sauce made creamy with coconut milk. Served over white rice.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/NshiJSNBWNs.json"
+  },
+  "cuisine": "British Indian",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 50,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Quick & Easy Chicken Tikka Masala – Creamy Chicken Curry Recipe' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html ('Chicken Tikka Masala – God Save the Curry'; 'Ingredients for 4 portions'; no times). Servings: 4 (post). A stripped-down version with no yogurt marinade and no tandoor step; thighs instead of the usual breast (the post says breast can be substituted). Times are our estimates from the video: prep about 15 minutes (mixing the spices, chopping, grating); cook about 50 minutes = browning the chicken (about 8), onions 5-6, tomato paste 5-6, garlic and ginger 1, simmer 15, then 10-15 more with the chicken. The video gives almost no amounts; everything but the clarified butter and the onion comes from the post. Clarified butter: 'a couple tablespoons' in the video, '2 or 3 tablespoons' in the post; the transcript's 2 Tbsp is used. Ginger: the post's 'rounded' tablespoon is entered as a level 1 Tbsp. Chicken broth: the post gives 1/2 to 1 cup, or as needed; the midpoint 3/4 cup is counted. Coconut milk: one 13.5-oz can (post), entered as 13.5 oz as written; heavy cream (about 1 2/3 cups) is the alternative, not counted. Smoked paprika uses the plain paprika record. Rice: the post lists 4 cups steamed rice in the ingredients for the 4 portions, so it is counted (1 cup each). Not counted: the final salt to taste, and the lime and cilantro garnish (no amounts).",
+  "ingredients": [
+    {
+      "group": "Spiced chicken",
+      "ingredient": "chicken-thigh-boneless",
+      "text": "1 1/2 lb boneless, skinless chicken thighs",
+      "quantity": "1 1/2",
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "boneless skinless chicken thighs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "No amount in the video; post: '1 1/2 pounds skinless, boneless chicken thighs'.",
+      "t": 30.24
+    },
+    {
+      "group": "Spiced chicken",
+      "ingredient": "canola-oil",
+      "text": "1 Tbsp vegetable oil",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "drizzle that with vegetable oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "Post: '1 tablespoon vegetable oil'.",
+      "t": 36.68
+    },
+    {
+      "group": "Spiced chicken",
+      "ingredient": "kosher-salt",
+      "text": "2 tsp kosher salt",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "start with some salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "Post: '2 teaspoons kosher salt'.",
+      "t": 40.12
+    },
+    {
+      "group": "Spiced chicken",
+      "ingredient": "black-pepper",
+      "text": "1/2 tsp freshly ground black pepper",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "freshly ground black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "Post: '1/2 teaspoon black pepper'.",
+      "t": 43.2
+    },
+    {
+      "group": "Spiced chicken",
+      "ingredient": "turmeric",
+      "text": "1 tsp ground turmeric",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some turmeric",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "Post: '1 teaspoons ground turmeric'.",
+      "t": 44.719
+    },
+    {
+      "group": "Spiced chicken",
+      "ingredient": "garam-masala",
+      "text": "2 tsp garam masala",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some garam masala",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "Post: '2 teaspoons garam masala'.",
+      "t": 48.879
+    },
+    {
+      "group": "Spiced chicken",
+      "ingredient": "cumin",
+      "text": "2 tsp ground cumin",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "cumin and some coriander",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "Post: '2 teaspoons ground cumin'.",
+      "t": 55.68
+    },
+    {
+      "group": "Spiced chicken",
+      "ingredient": "coriander",
+      "text": "1 tsp ground coriander",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "cumin and some coriander",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "Post: '1 teaspoon ground coriander'.",
+      "t": 55.68
+    },
+    {
+      "group": "Spiced chicken",
+      "ingredient": "cayenne",
+      "text": "1/4 tsp cayenne",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "toss in some cayenne",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "Post: '1/4 tsp cayenne pepper'.",
+      "t": 58.84
+    },
+    {
+      "group": "Spiced chicken",
+      "ingredient": "paprika",
+      "text": "1 tsp smoked paprika",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some smoked paprika",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "Post: '1 teaspoon smoked paprika'. USDA has no smoked paprika; plain paprika record.",
+      "t": 60.48
+    },
+    {
+      "group": "Spiced chicken",
+      "ingredient": "cardamom",
+      "text": "1/8 tsp ground cardamom",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "ground cardamon",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "Post: '1/8 teaspoon ground cardamom'.",
+      "t": 62.96
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "ghee",
+      "text": "2 Tbsp clarified butter",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a couple tablespoons",
+      "amount_note": "Video: 'a couple tablespoons' of clarified butter; the post says '2 or 3 tablespoons'. The transcript's 2 Tbsp is used.",
+      "t": 101.119
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "onion",
+      "text": "1 onion, chopped",
+      "quantity": 1,
+      "unit": "whole",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "one chopped onion",
+      "t": 136.64
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomato-paste",
+      "text": "1/4 cup tomato paste",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "add some tomato paste",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "Post: '1/4 cup tomato paste'.",
+      "t": 160.84
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "garlic",
+      "text": "4 garlic cloves, finely grated",
+      "quantity": 4,
+      "unit": "clove",
+      "preparation": "finely grated",
+      "basis": "stated",
+      "evidence": "crushed garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "Video: 'a whole bunch of crushed garlic'. Post: '4 garlic cloves, finely grated'.",
+      "t": 184.56
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "ginger",
+      "text": "1 rounded Tbsp finely grated peeled ginger",
+      "quantity": 1,
+      "unit": "tbsp",
+      "preparation": "peeled, finely grated",
+      "basis": "stated",
+      "evidence": "freshly grated ginger",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "Post: '1 rounded tbsp finely grated peeled ginger'; entered as a level Tbsp.",
+      "t": 184.56
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "tomatoes-crushed",
+      "text": "1 cup crushed tomatoes (or tomato purée)",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "dump in some crushed tomatoes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "Post: '1 cup crushed tomatoes or tomato puree'.",
+      "t": 195.08
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "coconut-milk",
+      "text": "1 can (13.5 oz) coconut milk",
+      "quantity": "13.5",
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "stir in some coconut milk",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "Post: '1 can (13.5-oz) coconut milk, or about 1 2/3 cups heavy cream'. Entered as the post writes it, 13.5 oz (US cans are usually labeled 13.5 fl oz).",
+      "t": 225.04
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "heavy-cream",
+      "text": "About 1 2/3 cups heavy cream, instead of the coconut milk",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "regular heavy cream",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 215.92
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "chicken-broth",
+      "text": "1/2 to 1 cup chicken broth (3/4 cup counted)",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "a nice big splash of chicken",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "Video: 'a nice big splash'. Post: '1/2 to 1 cup chicken broth, or as needed'; midpoint 3/4 cup counted (our pick in the range).",
+      "t": 226.84
+    },
+    {
+      "group": "Finish",
+      "ingredient": "chili-flakes",
+      "text": "1/2 tsp crushed red pepper flakes",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "hot red chili flakes",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "Post: '1/2 teaspoon crushed red pepper flakes'.",
+      "t": 260.4
+    },
+    {
+      "group": "Finish",
+      "ingredient": "cilantro",
+      "text": "2 Tbsp freshly chopped cilantro",
+      "quantity": 2,
+      "unit": "tbsp",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "freshly chopped cilantro",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "Post: '2 tablespoons freshly chopped cilantro'.",
+      "t": 261.799
+    },
+    {
+      "group": "Finish",
+      "ingredient": "salt",
+      "text": "Salt to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "it might need a pinch of salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 292.919
+    },
+    {
+      "group": "To serve",
+      "ingredient": "rice-white-cooked",
+      "text": "4 cups steamed white rice",
+      "quantity": 4,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "some white rice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/10/chicken-tikka-masala-god-save-curry.html",
+      "amount_note": "No amount in the video; the post's ingredient list ends with '4 cups steamed rice' for the 4 portions.",
+      "t": 299.84
+    },
+    {
+      "group": "To serve",
+      "ingredient": "lime-juice",
+      "text": "Lime wedges",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "garnish that with some lime",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 322.12
+    },
+    {
+      "group": "To serve",
+      "ingredient": "cilantro",
+      "text": "Cilantro leaves, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "garnish with some cilantro",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 334.68
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "Put the boneless chicken thighs in a bowl and drizzle with the oil. Mix all the spices together first (salt, pepper, turmeric, garam masala, cumin, coriander, cayenne, smoked paprika, cardamom), then toss them with the chicken until evenly coated."
+    },
+    {
+      "t": 86,
+      "text": "Heat the clarified butter in a heavy skillet on high and brown the thighs well on both sides, toasting the spices. Move them to a bowl to rest."
+    },
+    {
+      "t": 135,
+      "text": "In the same pan, cook the chopped onion over medium-high for 5 to 6 minutes, until soft and translucent."
+    },
+    {
+      "t": 161,
+      "text": "Stir in the tomato paste and cook for 5 to 6 minutes, until it starts to caramelize on the bottom of the pan."
+    },
+    {
+      "t": 184,
+      "text": "Add the garlic and ginger and cook for about a minute."
+    },
+    {
+      "t": 191,
+      "text": "Deglaze with the crushed tomatoes, scraping the browned bits off the pan. Stir in the coconut milk and the chicken broth, bring to a simmer, then lower to medium-low and simmer about 15 minutes, stirring now and then."
+    },
+    {
+      "t": 242,
+      "text": "Meanwhile, cut the cooled chicken into bite-size pieces, two or three per thigh."
+    },
+    {
+      "t": 258,
+      "text": "Add the chili flakes, chopped cilantro and the chicken with its juices. Simmer on medium-low another 10 to 15 minutes, until the chicken is very tender. Taste for salt."
+    },
+    {
+      "t": 298,
+      "text": "Serve over steamed white rice, garnished with lime and cilantro."
+    }
+  ]
+}

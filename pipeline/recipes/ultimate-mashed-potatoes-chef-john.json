@@ -1,0 +1,182 @@
+{
+  "slug": "ultimate-mashed-potatoes-chef-john",
+  "market": "US",
+  "title": "Ultimate Buttery Mashed Potatoes",
+  "summary": "Holiday mashed potatoes in the French pomme purée style: russets mashed over low heat, then whisked with a full pound of room-temperature butter, a quarter at a time, and loosened with a splash of hot milk.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/C0gWH2E4lWg.json"
+  },
+  "cuisine": "American",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 35,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Ultimate Mashed Potatoes - Ultra Luxurious Buttery Mashed Potatoes for the Holidays' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Auto-generated captions, quoted as they appear. Written recipe: https://foodwishes.blogspot.com/2013/11/ultimate-mashed-potatoes-not-your-every.html ('Ingredients for 8 portions': 3 1/4 pounds russet potatoes (3 or 4), 1 pound unsalted butter, 1/4 cup hot milk, salt and pepper to taste; no times). Servings: 8, stated in both the video ('about eight generous portions') and the post. Potatoes: the post's 3 1/4 lb is the as-bought weight; in the video his three potatoes were just over a pound each, about 3 lb once peeled and trimmed. We count the video's 3 lb (the transcript wins, and it is the weight that is eaten); the potato-russet slug is a raw flesh-and-skin proxy. The post says red potatoes will not work (too waxy). Butter: 1 lb, stated in the video ('European butter'; the post says unsalted). USDA unsalted butter has more water than European-style butter, so fat may be slightly understated. Milk: whole milk assumed (the post says milk); the captions read 'a/4 cup', the post says 1/4 cup. Salt: the very generously salted cooking water is not counted (drained off, house rule 4). For the mash, 'some salt' is counted as 1 tsp and 'a little more salt' at the end as 1/4 tsp (our estimates; the potatoes already took up some salt from the water). Cayenne: 'the obligatory shake' is counted as 1 pinch (our estimate). Black pepper ('some pepper') is not counted. Times are our estimates: 15 minutes prep (peel, quarter, rinse, cube the butter); about 35 minutes cooking (boil until very tender, then about 10 minutes of mashing and whisking). The butter should sit out to reach about 60-65 F. Not counted: the few chives he allows only for photos (no amount). The post warns these are soft, so go easy with gravy.",
+  "ingredients": [
+    {
+      "group": "Potatoes",
+      "ingredient": "potato-russet",
+      "text": "3 lb russet potatoes, peeled and quartered (about 3 1/4 lb as bought, 3 potatoes)",
+      "quantity": 3,
+      "unit": "lb",
+      "preparation": "peeled, quartered, rinsed",
+      "basis": "stated",
+      "evidence": "i'm gonna have about 3 lbs of potatoes",
+      "t": 37.28
+    },
+    {
+      "group": "Potatoes",
+      "ingredient": "salt",
+      "text": "Salt, very generously, for the cooking water",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "cold water that we're going to generously salt",
+      "in_nutrition": false,
+      "excluded_reason": "salt in the cooking water, drained off (house rule 4)",
+      "t": 83.759
+    },
+    {
+      "group": "Mash",
+      "ingredient": "butter-unsalted",
+      "text": "1 lb European-style unsalted butter, cut in chunks, at room temperature",
+      "quantity": 1,
+      "unit": "lb",
+      "preparation": "cut into chunks, room temperature (60-65 F)",
+      "basis": "stated",
+      "evidence": "one pound of european butter",
+      "t": 105.2
+    },
+    {
+      "group": "Mash",
+      "ingredient": "salt",
+      "text": "Some salt, after the first mashing",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "dump in some pepper and some salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video ('some salt') or the post ('salt to taste'). 1 tsp is our estimate for 3 lb of potatoes already cooked in salted water (house rule 4).",
+      "t": 206.28
+    },
+    {
+      "group": "Mash",
+      "ingredient": "black-pepper",
+      "text": "Some black pepper",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "dump in some pepper and some salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 206.28
+    },
+    {
+      "group": "Mash",
+      "ingredient": "milk-whole",
+      "text": "1/4 cup hot milk",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a splash of hot milk just like a/4 cup",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/11/ultimate-mashed-potatoes-not-your-every.html",
+      "amount_note": "The captions read 'a/4 cup' (garbled). Post: '1/4 cup hot milk', which we use. Whole milk assumed.",
+      "t": 254.879
+    },
+    {
+      "group": "Mash",
+      "ingredient": "salt",
+      "text": "A little more salt, to finish",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "it did need a little more salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a little more salt'). 1/4 tsp is our estimate (house rule 4).",
+      "t": 279.4
+    },
+    {
+      "group": "Mash",
+      "ingredient": "cayenne",
+      "text": "A shake of cayenne",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "the obligatory shake kayenne",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('the obligatory shake'); not in the post. 1 pinch is our estimate, as for 'a healthy shake' in the Scotch eggs file.",
+      "t": 280.759
+    },
+    {
+      "group": "To serve (optional)",
+      "ingredient": "chives",
+      "text": "A few chives",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "possibly a few chives",
+      "in_nutrition": false,
+      "excluded_reason": "optional garnish, amount not stated",
+      "t": 292.08
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "Choose russet potatoes of the same size. Peel and quarter them, cutting a tapered potato a little off-center so the pieces come out even."
+    },
+    {
+      "t": 64,
+      "text": "Rinse the cut potatoes very well, drain, and put them in a pot of cold water salted very generously."
+    },
+    {
+      "t": 90,
+      "text": "Bring to a boil on the highest heat, then hold a steady simmer until a knife slides in with almost no effort."
+    },
+    {
+      "t": 101,
+      "text": "Meanwhile cut the butter into chunks and let it come to room temperature, about 60 to 65 F."
+    },
+    {
+      "t": 165,
+      "text": "Drain the potatoes very thoroughly, return them to the pot and set it over medium-low heat."
+    },
+    {
+      "t": 182,
+      "text": "Break them up with a wire masher, with no butter or milk yet."
+    },
+    {
+      "t": 204,
+      "text": "Add pepper, salt and a quarter of the butter and mash until the butter almost disappears, keeping the heat on medium-low throughout."
+    },
+    {
+      "t": 228,
+      "text": "Switch to a whisk and beat in the rest of the butter a quarter at a time, letting each addition nearly disappear before the next."
+    },
+    {
+      "t": 250,
+      "text": "Whisk in the hot milk to loosen and lighten the mash."
+    },
+    {
+      "t": 263,
+      "text": "Taste and adjust the salt, add a shake of cayenne, then turn off the heat and serve, with at most a few chives on top."
+    }
+  ]
+}

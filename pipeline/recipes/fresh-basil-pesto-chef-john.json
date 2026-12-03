@@ -1,0 +1,153 @@
+{
+  "slug": "fresh-basil-pesto-chef-john",
+  "market": "US",
+  "title": "Mortar-and-Pestle Basil Pesto",
+  "summary": "Raw basil pesto pounded by hand: garlic crushed to a paste with coarse salt, then basil, raw pine nuts and Parmigiano-Reggiano worked in, finished with mild extra-virgin olive oil. Intense and peppery; for bread, pasta or pizza.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/6-dOZezSwwM.json"
+  },
+  "cuisine": "Italian",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 25,
+  "cook_minutes": null,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Pesto - How to Make \"Real\" Fresh Basil Pesto' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2017/05/proper-pesto.html (no servings or times). The transcript has no captions for the first minute, where the basil is introduced. Servings (house rule 14): the batch is roughly 1 cup (1/2 cup oil plus the basil paste, pine nuts and cheese), so 8 servings of 2 Tbsp, our estimate. Times: about 25 minutes hands-on (picking the basil, grating the cheese, pounding everything in the mortar), our estimate; nothing is cooked. Garlic: the video says 'between four and six cloves depending on my mood'; we use the post's 4. Salt: the video says 'a large pinch' of coarse kosher or sea salt; the post's 1/4 tsp kosher salt is used. Basil: the post says '1 large bunch basil (about 4-5 ounces)'; we count the midpoint, 4.5 oz. That weight is for the bunch, and he picks off the leaves (small bits of stem and flower are fine), so this somewhat overstates the basil eaten; the nutrition effect is small. Pine nuts: raw, not toasted; 3 Tbsp from the post (no amount in the video). Parmigiano-Reggiano: 2 oz (stated in the video and post); he shows that 2 oz microplaned is about 1 1/2 cups, not 1/2 cup, and prefers it to pecorino. Olive oil: 'about a half a cup' of mild extra-virgin olive oil (video and post), added about a tablespoon at a time. Not counted: the extra drizzle of olive oil on top to slow oxidizing (no amount). Served in the video on sliced bread, and he describes tossing it raw with warm pasta, a little extra olive oil and pasta water; neither has amounts, so they are left out.",
+  "ingredients": [
+    {
+      "group": "Pesto",
+      "ingredient": "garlic",
+      "text": "4 cloves garlic, peeled (he uses 4 to 6)",
+      "quantity": 4,
+      "unit": "clove",
+      "preparation": "peeled",
+      "basis": "stated",
+      "evidence": "peeled garlic cloves and I'll generally use between four and six",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/05/proper-pesto.html",
+      "amount_note": "Video: 'between four and six cloves depending on my mood'; post: '4 cloves garlic peeled', which we use (low end of his range).",
+      "t": 65.28
+    },
+    {
+      "group": "Pesto",
+      "ingredient": "kosher-salt",
+      "text": "1/4 tsp coarse kosher salt (a large pinch)",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a large pinch of CH kosher salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/05/proper-pesto.html",
+      "amount_note": "Video: 'a large pinch' of coarse kosher or sea salt; post: '1/4 teaspoon kosher salt', which we use.",
+      "t": 130.879
+    },
+    {
+      "group": "Pesto",
+      "ingredient": "basil-fresh",
+      "text": "1 large bunch basil (about 4-5 oz), leaves picked",
+      "quantity": 4.5,
+      "unit": "oz",
+      "preparation": "leaves picked (small bits of stem and flower are fine)",
+      "basis": "estimated",
+      "evidence": "besides the basil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/05/proper-pesto.html",
+      "amount_note": "No amount in the captioned part of the video; post: '1 large bunch basil (about 4-5 ounces)'. Midpoint 4.5 oz. The weight is for the bunch; the picked leaves weigh less (see notes).",
+      "t": 64.119
+    },
+    {
+      "group": "Pesto",
+      "ingredient": "pine-nuts",
+      "text": "3 Tbsp raw pine nuts (not toasted)",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "some pine nuts which in my opinion should be raw",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/05/proper-pesto.html",
+      "amount_note": "No amount in the video; post: '3 tablespoons pine nuts'.",
+      "t": 83.32
+    },
+    {
+      "group": "Pesto",
+      "ingredient": "parmigiano-reggiano",
+      "text": "2 oz Parmigiano-Reggiano, finely grated on a microplane (about 1 1/2 cups unpacked)",
+      "quantity": 2,
+      "unit": "oz",
+      "preparation": "grated on a microplane",
+      "basis": "stated",
+      "evidence": "2 ounces of real parmesan",
+      "amount_note": "Video and post: 2 oz (about 1 1/2 cups microplaned, unpacked).",
+      "t": 71.96
+    },
+    {
+      "group": "Pesto",
+      "ingredient": "olive-oil",
+      "text": "About 1/2 cup mild extra-virgin olive oil",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "about a half a cup of extra virgin olive oil",
+      "amount_note": "Video: 'about a half a cup'; post: '1/2 cup mild extra virgin olive oil'.",
+      "t": 289.12
+    },
+    {
+      "group": "Pesto",
+      "ingredient": "olive-oil",
+      "text": "A little extra olive oil, drizzled on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "drizzle a little bit extra olive oil over the top",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 338.72
+    }
+  ],
+  "steps": [
+    {
+      "t": 97,
+      "text": "Pick the basil leaves off the stems and finely grate the Parmigiano-Reggiano; weigh 2 oz rather than measuring by the cup."
+    },
+    {
+      "t": 127,
+      "text": "Pound the garlic in a mortar with the coarse salt until it becomes a paste."
+    },
+    {
+      "t": 158,
+      "text": "Add the basil in three or four large handfuls, pounding each until it breaks down before adding the next, and keep working until you have a fairly fine paste."
+    },
+    {
+      "t": 222,
+      "text": "Add the raw pine nuts and pound them in."
+    },
+    {
+      "t": 230,
+      "text": "Add the cheese in about three additions, working each one in with the pestle."
+    },
+    {
+      "t": 289,
+      "text": "Work in the olive oil about a tablespoon at a time until it is emulsified."
+    },
+    {
+      "t": 335,
+      "text": "Serve from the mortar or a bowl with a little extra olive oil drizzled on top. Best raw, for example on sliced bread."
+    },
+    {
+      "t": 391,
+      "text": "For pasta, don't heat the pesto: put some in a warm bowl with a little olive oil, add the hot pasta and a splash of pasta water, and toss in the bowl."
+    }
+  ]
+}

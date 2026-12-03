@@ -1,0 +1,68 @@
+{
+  "slug": "clotted-cream-chef-john",
+  "market": "US",
+  "title": "Homemade Clotted Cream",
+  "summary": "Good heavy cream baked in a shallow dish in a very low oven for 12 hours, cooled and chilled overnight, then lifted off its thin liquid as a thick, nutty, buttery spread for scones and biscuits.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/LDyyAb6lB48.json"
+  },
+  "cuisine": "British",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 16,
+  "servings_basis": "estimated",
+  "prep_minutes": null,
+  "cook_minutes": 720,
+  "times_basis": "stated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Clotted Cream | Devonshire Cream Recipe | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Auto-generated captions (asr-en), quoted as they appear. Written recipe: https://foodwishes.blogspot.com/2017/04/the-names-cream-clotted-cream.html ('4 cups heavy cream', an 8 x 8-inch baking dish, bake at 175-180 F for 12 hours, chill overnight; no servings or yield). The video's 'two pints' of heavy cream equals the post's 4 cups. He stresses the best cream you can find (the post: grass-fed, 36-40% fat, not ultra-pasteurized); USDA heavy cream stands in. A spread, so course component (house rules 7 and 14). Servings: neither source gives a yield; we estimate about 2 cups of clotted cream from 4 cups of cream, i.e. 16 servings of 2 Tbsp (estimated). The thin milky liquid under the clots is poured off and saved for baking scones or biscuits, so it is not part of this spread; we still count all of the cream because the liquid's volume is not stated. Most of the fat stays in the clots, so fat and calories per serving are about right, but protein, sugar and water are somewhat overstated. Times: cook 720 min is the stated 12 hours in an oven at 175-200 F (the post: 175-180 F is ideal; at 200 F check after 10 hours); prep is not given and is left null. Not in the times: at least 1 hour cooling on the counter, then chilling overnight before separating. Mixing the buttery top crust into the clots is optional; he keeps it on top. Not in this recipe: the scones or biscuits and the strawberry jam he serves it with (the jam is a separate video).",
+  "ingredients": [
+    {
+      "group": "Clotted cream",
+      "ingredient": "heavy-cream",
+      "text": "2 pints (4 cups) best-quality heavy cream, not ultra-pasteurized",
+      "quantity": 2,
+      "unit": "pint",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "two pints of the best heavy cream you can find",
+      "amount_note": "Video: 'two pints'; post: '4 cups heavy cream' (the same amount). The thin liquid poured off after chilling is not separated out; all the cream is counted (see notes).",
+      "t": 39.44
+    }
+  ],
+  "steps": [
+    {
+      "t": 52,
+      "text": "Pour the cream into a shallow glass or ceramic baking dish about 8 or 9 inches square, so it sits roughly 1 1/2 to 2 inches deep."
+    },
+    {
+      "t": 76,
+      "text": "Start late in the evening: set the dish in the center of an oven heated to 175-200°F and leave it, uncovered and untouched, for 12 hours."
+    },
+    {
+      "t": 103,
+      "text": "Let the dish cool to room temperature on the counter, at least an hour."
+    },
+    {
+      "t": 119,
+      "text": "Cover and refrigerate overnight until completely cold."
+    },
+    {
+      "t": 138,
+      "text": "Lift the thick clotted layer off with a spoon. Pour the thin liquid underneath into a bowl and save it for baking scones or biscuits."
+    },
+    {
+      "t": 193,
+      "text": "Pack the clotted cream into a container, folding in the golden top crust or leaving it on top, as you prefer. Serve on scones or biscuits with jam."
+    }
+  ]
+}

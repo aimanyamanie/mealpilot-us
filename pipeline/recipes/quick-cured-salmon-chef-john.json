@@ -1,0 +1,126 @@
+{
+  "slug": "quick-cured-salmon-chef-john",
+  "market": "US",
+  "title": "Quick Cured Salmon",
+  "summary": "Thin slices of fresh salmon dunked for just 3 minutes in a cold salt-and-sugar brine, blotted and chilled, for a firm, gravlax-like texture without the days of curing.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/bFoIJCDEqGw.json"
+  },
+  "cuisine": "Scandinavian",
+  "course": "snack",
+  "meal_slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": 20,
+  "cook_minutes": 0,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Quick Cured Salmon - How to Cure Salmon in 3 Minutes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2014/04/quick-cured-salmon-3-minutes-but-i-want.html ('Brine for to cure about 1 pound of salmon': 2 1/2 cups cold water, 1/2 cup kosher salt (Diamond Crystal), 1/3 cup sugar; no servings or times). The video gives no amounts; the brine amounts and the 1 lb of salmon come from the post. Salmon: 'about 1 pound' per the post, a skin-on center-cut fillet with pin bones removed; the skin and any gray flesh are cut away, so the 1 lb counted slightly overstates what is eaten. Servings: 4 (about 4 oz of salmon each, as a starter or bagel topping) is our estimate. Times: prep 20 min (skinning, trimming, slicing about 1/4 inch thick, brining in batches of 5-6 slices for 3 minutes each, blotting) is our estimate; there is no cooking. Not in the times: chilling at least 2-3 hours, ideally overnight, before serving. Brine: poured off and the slices are blotted dry, so the water, salt and sugar are not counted (house rule 3); some salt and sugar do go into the fish, so sodium is understated. Food safety: the post says frozen salmon (which kills parasites) works and that he uses 'sushi grade' fresh salmon from a reputable source. Ways to serve, shown in the video with no amounts and not counted: dipped in soy sauce stirred with a little grated ginger; as a crudo with micro herb salad, green goddess dressing and grated horseradish; on pumpernickel everything flatbread with cream cheese and chives. The post also suggests dill, tarragon, chervil or thyme after the cure, or smoked salt, chipotle or smoked paprika (not used in the video). Course: entered as a snack (it is also used like lox, so it could be treated as a component; judgment call). One recipe only, per this batch's cap.",
+  "ingredients": [
+    {
+      "group": "Brine (poured off)",
+      "ingredient": "water",
+      "text": "2 1/2 cups cold water",
+      "quantity": "2 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "pour some fresh cold water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/04/quick-cured-salmon-3-minutes-but-i-want.html",
+      "amount_note": "Video: 'some fresh cold water'; post: '2 1/2 cups cold water'.",
+      "in_nutrition": false,
+      "excluded_reason": "brine, poured off (house rule 3)",
+      "t": 32.239
+    },
+    {
+      "group": "Brine (poured off)",
+      "ingredient": "kosher-salt",
+      "text": "1/2 cup kosher salt (Diamond Crystal)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a whole bunch of kosher salts",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/04/quick-cured-salmon-3-minutes-but-i-want.html",
+      "amount_note": "Video: 'a whole bunch of kosher salts'; post: '1/2 cup Kosher salt - I used Diamond Crystal brand'.",
+      "in_nutrition": false,
+      "excluded_reason": "brine, poured off (house rule 3)",
+      "t": 36.48
+    },
+    {
+      "group": "Brine (poured off)",
+      "ingredient": "sugar",
+      "text": "1/3 cup white sugar",
+      "quantity": "1/3",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a fairly decent amount of white sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/04/quick-cured-salmon-3-minutes-but-i-want.html",
+      "amount_note": "Video: 'a fairly decent amount of white sugar'; post: '1/3 cup sugar'.",
+      "in_nutrition": false,
+      "excluded_reason": "brine, poured off (house rule 3)",
+      "t": 37.6
+    },
+    {
+      "group": "Salmon",
+      "ingredient": "salmon",
+      "text": "About 1 lb fresh center-cut salmon fillet, skin on, pin bones removed",
+      "quantity": 1,
+      "unit": "lb",
+      "preparation": "skinned, trimmed and sliced about 1/4 inch thick",
+      "basis": "stated",
+      "evidence": "one beautiful piece of salmon",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/04/quick-cured-salmon-3-minutes-but-i-want.html",
+      "amount_note": "No weight in the video; the post's brine is 'to cure about 1 pound of salmon'. Counted as 1 lb of salmon; the skin and trimmings are inside that weight.",
+      "t": 66.56
+    }
+  ],
+  "steps": [
+    {
+      "t": 30,
+      "text": "Make the brine: stir the kosher salt and sugar into the cold water until fully dissolved and the brine turns clear again. Set aside."
+    },
+    {
+      "t": 67,
+      "text": "Use a skin-on, center-cut piece of salmon with the pin bones out. Cut down either side of the thin strip of connective tissue in the middle, to the skin but not through it."
+    },
+    {
+      "t": 95,
+      "text": "Turn the knife flat and slide it between the flesh and skin to free each section. Trim off any gray flesh where it met the skin."
+    },
+    {
+      "t": 129,
+      "text": "Cut the salmon crosswise into slices about 1/4 inch thick, keeping them even so the 3-minute cure works."
+    },
+    {
+      "t": 146,
+      "text": "Brine 5 or 6 slices at a time for exactly 3 minutes, moving them around now and then."
+    },
+    {
+      "t": 178,
+      "text": "Lift the slices onto a rack or paper towels and blot them so they are moist but not wet. Repeat with the rest."
+    },
+    {
+      "t": 200,
+      "text": "Arrange the slices on a platter, wrap tightly and refrigerate until ice cold, at least 2-3 hours and preferably overnight, so the texture firms and the color deepens."
+    },
+    {
+      "t": 244,
+      "text": "Serve cold: dipped in soy sauce with a little ginger, as a crudo with herbs, or on flatbread with cream cheese and chives."
+    }
+  ]
+}

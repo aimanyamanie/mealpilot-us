@@ -1,0 +1,292 @@
+{
+  "slug": "shooters-sandwich-chef-john",
+  "market": "US",
+  "title": "Shooter's Sandwich (Pressed Steak and Mushroom Loaf)",
+  "summary": "A hollowed round loaf brushed with a Dijon-horseradish sauce and packed with seared ribeye, brandy-caramelized mushrooms and shallots, and a layer of pâté, then pressed overnight in the fridge and cut into wedges.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/sta-kHfOzeE.json"
+  },
+  "cuisine": "British",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Shooter's Sandwich - Pressed Steak & Mushroom Sandwich - Great for Tailgating, Hunting & Picnics' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2013/12/the-shooters-sandwich-tally-ho-indeed.html ('Ingredients for 8 Portions'; the post says he did not measure anything and the amounts 'should be close enough'; no times). Servings: 8, stated by the post. Times are our estimates: about 30 minutes hands-on (chopping mushrooms and shallots, hollowing the loaf, pounding the steaks, assembling and wrapping) and 30 minutes of cooking (mushrooms cooked wet then dry and browned, shallots, brandy, a few minutes of searing and deglazing). Not in the times: cooling the mushrooms to room temperature and pressing under heavy weights in the fridge for at least 6 hours, preferably overnight. Steak (judgment call): the video states two ribeyes of 'about 10 oz each' (before trimming), and by house rule the transcript amount wins, so 20 oz is counted. He says on camera the sandwich needed 'at least 50% more meat', and the post asks for '2 at least 16 to 18-oz well-trimmed beef steaks (rib eye, NY strip, or top-sirloin)'; following the post would add 12-16 oz of ribeye (roughly 1,000-1,300 kcal for the batch). The 10 oz is untrimmed weight entered against USDA's trimmed ribeye record, so fat is slightly overstated. Amounts said in the video: the two 10 oz steaks, about 1/2 cup minced shallots and a couple of tablespoons of brandy; all others come from the post. Mustard sauce: the captions read 'some Dijon mustard. One, two, three, or four big spoons of very hot extra spicy horseradish', which is ambiguous; we follow the post (3 Tbsp Dijon, 1 Tbsp extra-hot horseradish, 1 Tbsp mayo). It is spread over the whole inside of the loaf and counted in full. Butter: the post's 1 Tbsp total, used in two parts (with the oil, then for the shallots). Brandy: he names brandy first (also cognac, Marsala or port; the post says brandy or sherry); counted as cooking alcohol (house rule 18). Salt: a 'big pinch' on the mushrooms, counted as 2 pinches, and generous seasoning on the steaks, counted as 1 tsp kosher salt (our estimates, house rule 4). Cayenne: 'a little bit', counted as 1 pinch (our estimate). Not counted: black pepper and the final salt adjustment (no amounts), the vegetable oil for searing (no amount; a thin film in the pan), and the splash of water used to deglaze the steak pan (the reduced drippings go into the mushrooms). Pâté: the post says '3-4 oz fine pate, optional'; he adds 'a few ounces' of foie gras pâté on camera, so it counts (house rule 11), entered at 3 oz, the low end. Bread: the post says '1 round loaf of crusty bread' with no weight; he cuts off the top quarter as a lid and digs out all the soft crumb. We assume a 1 1/2 lb (680 g) loaf and count half of it, 340 g, for the crust shell and lid (our estimate); it is entered as French bread.",
+  "ingredients": [
+    {
+      "group": "Mushroom filling",
+      "ingredient": "mushroom-white",
+      "text": "1 1/2 lb button mushrooms, finely chopped",
+      "quantity": "1 1/2",
+      "unit": "lb",
+      "preparation": "finely chopped",
+      "basis": "stated",
+      "evidence": "prep the mushroom...filling",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/12/the-shooters-sandwich-tally-ho-indeed.html",
+      "amount_note": "Post: '1 1/2 pound button mushrooms'.",
+      "t": 30.88
+    },
+    {
+      "group": "Mushroom filling",
+      "ingredient": "olive-oil",
+      "text": "1 Tbsp olive oil",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a little bit of olive oil and butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/12/the-shooters-sandwich-tally-ho-indeed.html",
+      "amount_note": "Post: '1 tbsp olive oil'.",
+      "t": 46.559
+    },
+    {
+      "group": "Mushroom filling",
+      "ingredient": "butter-unsalted",
+      "text": "1 Tbsp butter, divided",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a little bit of olive oil and butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/12/the-shooters-sandwich-tally-ho-indeed.html",
+      "amount_note": "Post: '1 tbsp butter, divided' (part with the oil, part for the shallots). Not said whether salted; unsalted assumed.",
+      "t": 46.559
+    },
+    {
+      "group": "Mushroom filling",
+      "ingredient": "salt",
+      "text": "1 big pinch salt, for the mushrooms",
+      "quantity": 2,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a big pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a big pinch of salt'; post: 'salt and pepper to taste'. Counted as 2 pinches (house rule 4).",
+      "t": 54.8
+    },
+    {
+      "group": "Mushroom filling",
+      "ingredient": "shallot",
+      "text": "1/2 cup minced shallots",
+      "quantity": 8,
+      "unit": "tbsp",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "about a/2 cup of minced shallots",
+      "amount_note": "Video: 'about 1/2 cup' (captions: 'a/2 cup'); post: '1/2 cup minced shallots'. Entered as 8 Tbsp because USDA's shallot portion is per tablespoon chopped.",
+      "t": 81.92
+    },
+    {
+      "group": "Mushroom filling",
+      "ingredient": "brandy",
+      "text": "2 Tbsp brandy (or cognac, Marsala or port)",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a couple tablespoons of...brandy",
+      "amount_note": "Video: 'a couple tablespoons'; post: '2 tbsp brandy or sherry'. Cooking alcohol, counted (house rule 18); the other spirits are alternatives.",
+      "t": 109.28
+    },
+    {
+      "group": "Mushroom filling",
+      "ingredient": "cayenne",
+      "text": "1 pinch cayenne",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a little bit of cayenne",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a little bit of cayenne'; post: 'cayenne to taste'. Counted as 1 pinch (house rule 4).",
+      "t": 123.759
+    },
+    {
+      "group": "Mushroom filling",
+      "ingredient": "black-pepper",
+      "text": "Freshly ground black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some freshly...ground black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 125.6
+    },
+    {
+      "group": "Mustard sauce",
+      "ingredient": "dijon-mustard",
+      "text": "3 Tbsp Dijon mustard",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "start with some dijon mustard",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/12/the-shooters-sandwich-tally-ho-indeed.html",
+      "amount_note": "Post: '3 tbsp Dijon mustard'. The captions' 'one, two, three, or four big spoons' is ambiguous (see notes).",
+      "t": 143.76
+    },
+    {
+      "group": "Mustard sauce",
+      "ingredient": "horseradish-prepared",
+      "text": "1 Tbsp extra-hot prepared horseradish",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "big spoons of very hot extra spicy horseradish",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/12/the-shooters-sandwich-tally-ho-indeed.html",
+      "amount_note": "Post: '1 tbsp extra hot horseradish'.",
+      "t": 145.239
+    },
+    {
+      "group": "Mustard sauce",
+      "ingredient": "mayonnaise",
+      "text": "1 Tbsp mayonnaise",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add a spoon of mayonnaise",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/12/the-shooters-sandwich-tally-ho-indeed.html",
+      "amount_note": "Video: 'a spoon of mayonnaise'; post: '1 tbsp mayo'.",
+      "t": 153.2
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "french-bread",
+      "text": "1 round loaf crusty bread (about 1 1/2 lb), top cut off and soft inside removed",
+      "quantity": 340,
+      "unit": "g",
+      "preparation": "top quarter cut off as a lid, crumb dug out",
+      "basis": "estimated",
+      "evidence": "some kind of round loaf of crusty bread",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: '1 round loaf of crusty bread', no weight. We assume a 1 1/2 lb (680 g) loaf and count half, 340 g, as the crust shell and lid left after the crumb is removed.",
+      "t": 168.64
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "beef-ribeye",
+      "text": "2 ribeye steaks, about 10 oz each, trimmed and pounded to the size of the loaf",
+      "quantity": 20,
+      "unit": "oz",
+      "preparation": "trimmed of fat and gristle, pounded thin",
+      "basis": "stated",
+      "evidence": "two what i thought were large...ribeye steaks they were about 10 oz",
+      "amount_note": "Video: two ribeyes 'about 10 oz each' before trimming. He says it needed at least 50% more meat; the post asks for 2 steaks of at least 16-18 oz each (see notes). Transcript amount used (house rule 17).",
+      "t": 220.64
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "kosher-salt",
+      "text": "1 tsp kosher salt, for the steaks",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season it generously with salt and...pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'season it generously with salt and pepper'; post: 'salt and pepper to taste'. 1 tsp kosher salt for 20 oz of steak is our estimate (house rule 4).",
+      "t": 240.0
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "canola-oil",
+      "text": "A little vegetable oil, for searing",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of vegetable oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 243.28
+    },
+    {
+      "group": "Sandwich",
+      "ingredient": "foie-gras-pate",
+      "text": "3 oz foie gras pâté, sliced",
+      "quantity": 3,
+      "unit": "oz",
+      "preparation": "sliced",
+      "basis": "stated",
+      "evidence": "slice up a...few ounces of that",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/12/the-shooters-sandwich-tally-ho-indeed.html",
+      "amount_note": "Post: '3-4 oz fine pate, optional'; video: 'a few ounces'. He adds it, so it counts (house rule 11); entered at the low end, 3 oz.",
+      "t": 317.919
+    }
+  ],
+  "steps": [
+    {
+      "t": 33,
+      "text": "Slice, dice and then finely chop the mushrooms."
+    },
+    {
+      "t": 47,
+      "text": "Heat the olive oil and part of the butter in a large skillet, add the mushrooms and a big pinch of salt, and cook on high heat until their liquid comes out and fully evaporates."
+    },
+    {
+      "t": 75,
+      "text": "Lower the heat to medium, clear a space in the center, add the rest of the butter and the shallots and cook them for a couple of minutes until translucent, then stir them into the mushrooms."
+    },
+    {
+      "t": 98,
+      "text": "Keep cooking on medium until everything is well browned and caramelized."
+    },
+    {
+      "t": 108,
+      "text": "Deglaze with the brandy and cook for a minute or two to burn off the alcohol. Turn off the heat, season with cayenne and black pepper, and let cool to room temperature before tasting for salt."
+    },
+    {
+      "t": 143,
+      "text": "Stir together the Dijon, extra-hot horseradish and mayonnaise."
+    },
+    {
+      "t": 169,
+      "text": "Cut the top quarter off a round crusty loaf to make a lid and scoop out all the soft bread inside."
+    },
+    {
+      "t": 195,
+      "text": "Coat every bit of the inside of the shell and the underside of the lid with the mustard sauce."
+    },
+    {
+      "t": 221,
+      "text": "Trim the steaks, pound them to roughly the size of the loaf's interior and season generously with salt and pepper."
+    },
+    {
+      "t": 242,
+      "text": "Sear in a very hot pan with a little vegetable oil for a couple of minutes per side, to medium."
+    },
+    {
+      "t": 270,
+      "text": "Off the heat, add a splash of water to the pan, reduce to a tablespoon or two and stir the drippings into the mushrooms."
+    },
+    {
+      "t": 285,
+      "text": "Lay the larger steak in the bottom of the loaf, pack the mushroom mixture firmly on top, cover with slices of pâté, then add the second steak and the lid."
+    },
+    {
+      "t": 339,
+      "text": "Wrap loosely in plastic wrap so air can escape, then in foil. Set it between two sheet pans, weigh it down with the heaviest pans you have and press in the fridge for at least 6 hours, ideally overnight."
+    },
+    {
+      "t": 397,
+      "text": "Unwrap, cut into wedges and serve cold."
+    }
+  ]
+}

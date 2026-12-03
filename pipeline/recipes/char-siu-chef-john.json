@@ -1,0 +1,270 @@
+{
+  "slug": "char-siu-chef-john",
+  "market": "US",
+  "title": "Chinese Barbecue Pork (Char Siu)",
+  "summary": "Pork shoulder marinated overnight in a boiled hoisin, soy, honey and five-spice sauce, then slow-cooked over indirect heat and basted until shiny, caramelized and sliceable.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/IT7dUC-8PR0.json"
+  },
+  "cuisine": "Chinese",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 150,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Chinese Barbecue Pork (Char Siu) Recipe - How to Make Chinese-Style BBQ Pork' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2017/06/chinese-barbecue-pork-char-siu-take.html ('Ingredients for six portions'; no prep or cook time; roast between 275 and 300 F to an internal 185-190 F, on the grill over indirect heat or in the oven, finishing under the broiler). Servings: 6, stated by the post. Times: cook 150 min is the video's 'about 2 and 1/2 hours' on the grill (plus a 1-minute boil of the sauce); prep 15 min is our estimate (whisking the sauce, cutting the pork). Not in the times: cooling the sauce to room temperature, and marinating 4 to 12 hours in the fridge (he recommends overnight). Amounts: the transcript names the sauce ingredients but gives no amounts ('a spoon' of five-spice, 'a few cloves' of garlic, 'one spoon' of food coloring); all amounts come from the post. Pork: the captions garble the weight ('three PB roast'); the post's 3 lb boneless pork butt is used; he prefers shoulder over loin. Sauce share: the same boiled sauce is the marinade, the basting sauce brushed on during cooking and the final glaze (boiled first, for safety); the pork is wiped of excess before grilling and the share that ends up eaten is not stated, so every sauce line is counted at 50% (house rule 10; our estimate), with the full batch amount in the text. Wine: he lists Chinese rice wine or plum wine, then sake or dry sherry as substitutes, and says he is using sake, so sake is the line (same USDA record as our rice-wine proxy; cooked in the sauce, so counted, house rule 18). Brown sugar: he uses light brown sugar; packed is assumed for the cup weight. Pink curing salt: optional, but he adds it (house rule 11), counted at 50% like the rest of the sauce. Red food coloring: optional, he adds one spoon; not counted, as it has no nutrient data (it adds no nutrition). Kosher salt sprinkled on both sides before grilling: no amount ('fairly generously'), not counted. Grilled green onions on the platter: garnish with no amount, excluded. Serving: he suggests serving it any way you would serve barbecued pork or ham, his favorite being on steamed buns with hot Chinese mustard and chopped green onion; not part of this recipe and not counted. Texture note from the video: this is sliced like a ham or roast pork, not pulled pork.",
+  "ingredients": [
+    {
+      "group": "Pork",
+      "ingredient": "pork-shoulder",
+      "text": "3 lb boneless pork shoulder (butt), cut into 4 pieces lengthwise",
+      "quantity": 3,
+      "unit": "lb",
+      "preparation": "cut into 4 equal pieces",
+      "basis": "stated",
+      "evidence": "a big old piece of pork shoulder",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/06/chinese-barbecue-pork-char-siu-take.html",
+      "amount_note": "Captions garble the weight ('this three PB roast', likely 'three-pound roast'); post: '3 pounds boneless pork butt, cut into 4 sections lengthwise'. Boneless, so no bone conversion.",
+      "t": 137.08
+    },
+    {
+      "group": "Char siu sauce (marinade, basting and glaze; 50% counted)",
+      "ingredient": "hoisin-sauce",
+      "text": "1/3 cup hoisin sauce",
+      "quantity": "1/6",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "some hoison sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/06/chinese-barbecue-pork-char-siu-take.html",
+      "amount_note": "Post: '1/3 cup hoisin sauce' (full batch, kept in text). The sauce is the marinade, then the basting sauce and the final glaze; the excess is wiped off before grilling and the share eaten is not stated, so 50% is counted (house rule 10): 1/6 cup.",
+      "t": 36.16
+    },
+    {
+      "group": "Char siu sauce (marinade, basting and glaze; 50% counted)",
+      "ingredient": "ketchup",
+      "text": "1/3 cup ketchup",
+      "quantity": "1/6",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "dump in some ketchup",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/06/chinese-barbecue-pork-char-siu-take.html",
+      "amount_note": "Post: '1/3 cup ketchup' (full batch, kept in text). The sauce is the marinade, then the basting sauce and the final glaze; the excess is wiped off before grilling and the share eaten is not stated, so 50% is counted (house rule 10): 1/6 cup.",
+      "t": 42.64
+    },
+    {
+      "group": "Char siu sauce (marinade, basting and glaze; 50% counted)",
+      "ingredient": "soy-sauce",
+      "text": "2/3 cup soy sauce",
+      "quantity": "1/3",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "a whole bunch of soy",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/06/chinese-barbecue-pork-char-siu-take.html",
+      "amount_note": "Post: '2/3 cup soy sauce' (full batch, kept in text). The sauce is the marinade, then the basting sauce and the final glaze; the excess is wiped off before grilling and the share eaten is not stated, so 50% is counted (house rule 10): 1/3 cup.",
+      "t": 47.719
+    },
+    {
+      "group": "Char siu sauce (marinade, basting and glaze; 50% counted)",
+      "ingredient": "brown-sugar",
+      "text": "1/3 cup light brown sugar",
+      "quantity": "1/6",
+      "unit": "cup",
+      "qualifier": "packed",
+      "basis": "estimated",
+      "evidence": "some brown sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/06/chinese-barbecue-pork-char-siu-take.html",
+      "amount_note": "Post: '1/3 cup brown sugar' (full batch, kept in text). The sauce is the marinade, then the basting sauce and the final glaze; the excess is wiped off before grilling and the share eaten is not stated, so 50% is counted (house rule 10): 1/6 cup; packed assumed (the post does not say).",
+      "t": 49.8
+    },
+    {
+      "group": "Char siu sauce (marinade, basting and glaze; 50% counted)",
+      "ingredient": "honey",
+      "text": "1/2 cup honey",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "also add some honey",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/06/chinese-barbecue-pork-char-siu-take.html",
+      "amount_note": "Post: '1/2 cup honey' (full batch, kept in text). The sauce is the marinade, then the basting sauce and the final glaze; the excess is wiped off before grilling and the share eaten is not stated, so 50% is counted (house rule 10): 1/4 cup.",
+      "t": 56.64
+    },
+    {
+      "group": "Char siu sauce (marinade, basting and glaze; 50% counted)",
+      "ingredient": "sake",
+      "text": "1/2 cup Chinese rice wine (he uses sake)",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "chinese wine...saki which is what i'm using",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/06/chinese-barbecue-pork-char-siu-take.html",
+      "amount_note": "Post: '1/2 cup Chinese rice wine (can sub sake, or dry sherry)' (full batch, kept in text). The sauce is the marinade, then the basting sauce and the final glaze; the excess is wiped off before grilling and the share eaten is not stated, so 50% is counted (house rule 10): 1/4 cup. He uses sake in the video, so sake is the ingredient.",
+      "t": 69.0
+    },
+    {
+      "group": "Char siu sauce (marinade, basting and glaze; 50% counted)",
+      "ingredient": "garlic",
+      "text": "4 garlic cloves, crushed",
+      "quantity": 2,
+      "unit": "clove",
+      "preparation": "crushed",
+      "basis": "estimated",
+      "evidence": "a few cloves of crushed garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/06/chinese-barbecue-pork-char-siu-take.html",
+      "amount_note": "Post: '4 garlic cloves, crushed' (full batch, kept in text). The sauce is the marinade, then the basting sauce and the final glaze; the excess is wiped off before grilling and the share eaten is not stated, so 50% is counted (house rule 10): 2 cloves.",
+      "t": 79.52
+    },
+    {
+      "group": "Char siu sauce (marinade, basting and glaze; 50% counted)",
+      "ingredient": "five-spice",
+      "text": "1 tsp Chinese five-spice powder",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a spoon of chinese five spice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/06/chinese-barbecue-pork-char-siu-take.html",
+      "amount_note": "Post: '1 teaspoon five-spice powder' (full batch, kept in text). The sauce is the marinade, then the basting sauce and the final glaze; the excess is wiped off before grilling and the share eaten is not stated, so 50% is counted (house rule 10): 1/2 tsp. Video: 'a spoon'.",
+      "t": 83.72
+    },
+    {
+      "group": "Char siu sauce (marinade, basting and glaze; 50% counted)",
+      "ingredient": "black-pepper",
+      "text": "1/2 tsp freshly ground black pepper",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "estimated",
+      "evidence": "fresh ground black pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/06/chinese-barbecue-pork-char-siu-take.html",
+      "amount_note": "Post: '1/2 teaspoon freshly ground black pepper' (full batch, kept in text). The sauce is the marinade, then the basting sauce and the final glaze; the excess is wiped off before grilling and the share eaten is not stated, so 50% is counted (house rule 10): 1/4 tsp.",
+      "t": 89.52
+    },
+    {
+      "group": "Char siu sauce (marinade, basting and glaze; 50% counted)",
+      "ingredient": "cayenne",
+      "text": "1/4 tsp cayenne",
+      "quantity": "1/8",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a little touch of cayenne",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/06/chinese-barbecue-pork-char-siu-take.html",
+      "amount_note": "Post: '1/4 teaspoon cayenne' (full batch, kept in text). The sauce is the marinade, then the basting sauce and the final glaze; the excess is wiped off before grilling and the share eaten is not stated, so 50% is counted (house rule 10): 1/8 tsp.",
+      "t": 89.52
+    },
+    {
+      "group": "Char siu sauce (marinade, basting and glaze; 50% counted)",
+      "ingredient": "curing-salt",
+      "text": "1/8 tsp pink curing salt (optional; he adds it)",
+      "quantity": "1/16",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "very tiny amount of pink salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/06/chinese-barbecue-pork-char-siu-take.html",
+      "amount_note": "Post: '1/8 teaspoon pink curing salt, optional' (full batch, kept in text). The sauce is the marinade, then the basting sauce and the final glaze; the excess is wiped off before grilling and the share eaten is not stated, so 50% is counted (house rule 10): 1/16 tsp. Optional, but he adds it in the video (house rule 11).",
+      "t": 95.56
+    },
+    {
+      "group": "Char siu sauce (marinade, basting and glaze; 50% counted)",
+      "ingredient": "food-coloring-red",
+      "text": "1 to 2 tsp red food coloring (optional; he adds 1 spoon)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "one spoon of this very optional red food coloring",
+      "in_nutrition": false,
+      "excluded_reason": "food coloring; no nutrient data",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/06/chinese-barbecue-pork-char-siu-take.html",
+      "amount_note": "Video: 'one spoon'; post: '1 or 2 teaspoons red food coloring, optional'.",
+      "t": 205.48
+    },
+    {
+      "group": "Pork",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, to season the pork before grilling",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sprinkle each side with some kosher salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 276.32
+    },
+    {
+      "group": "To serve",
+      "ingredient": "green-onion",
+      "text": "Grilled green onions, for the platter",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "garnished with some grilled green onions",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 416.199
+    }
+  ],
+  "steps": [
+    {
+      "t": 34,
+      "text": "Put the hoisin, ketchup, soy sauce, brown sugar, honey, rice wine (or sake), crushed garlic, five-spice, black pepper, cayenne and the optional pink curing salt in a saucepan."
+    },
+    {
+      "t": 108,
+      "text": "Whisk over medium-high heat, bring to a boil and boil for exactly one minute. Turn off the heat and let the sauce cool to room temperature."
+    },
+    {
+      "t": 157,
+      "text": "Cut the pork shoulder into four even pieces: halve it lengthwise, then halve each half, following any natural seams."
+    },
+    {
+      "t": 195,
+      "text": "Stir the optional red food coloring into the cooled sauce, add the pork and turn it until every surface is coated. Cover and marinate in the fridge for 4 to 12 hours, ideally overnight."
+    },
+    {
+      "t": 257,
+      "text": "Lift the pork out, wiping off the excess, and save all the leftover sauce. Season both sides of the pork with kosher salt."
+    },
+    {
+      "t": 283,
+      "text": "Set up the grill for indirect heat (or use the oven) at 275 to 300 F, closer to 275. Cook the pork covered for about 45 minutes, then turn it."
+    },
+    {
+      "t": 328,
+      "text": "Keep cooking, turning and brushing with the reserved sauce now and then, until the pork is caramelized and reaches 185 to 190 F inside, about 2 1/2 hours in total."
+    },
+    {
+      "t": 398,
+      "text": "Boil the remaining sauce before it touches the cooked meat, then glaze the hot pork one last time and move it to a platter with grilled green onions."
+    },
+    {
+      "t": 442,
+      "text": "Slice and serve, for example on steamed buns with hot Chinese mustard and green onion."
+    }
+  ]
+}

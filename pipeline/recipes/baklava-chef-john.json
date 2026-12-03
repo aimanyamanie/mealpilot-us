@@ -1,0 +1,232 @@
+{
+  "slug": "baklava-chef-john",
+  "market": "US",
+  "title": "Walnut and Pistachio Baklava",
+  "summary": "A 9-inch round baklava with three layers of cinnamon-spiced walnuts and pistachios between buttered filo, cut into diamonds, baked until deep golden and soaked with a honey, clove, vanilla and orange blossom syrup.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/bFtDkG74l9w.json"
+  },
+  "cuisine": "Greek",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 16,
+  "servings_basis": "estimated",
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Baklava Recipe - How to Make Baklava from Scratch' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Auto-generated captions (asr-en); quotes keep the caption errors ('felo', 'oneir', 'ser'). Written recipe: https://foodwishes.blogspot.com/2017/07/baklava-so-good-its-nuts.html ('Makes one 9-inch round Baklava': 16 sheets homemade filo (or 1 package frozen, defrosted), 1 stick melted unsalted butter; syrup of 1 1/2 cups sugar, 3/4 cup water, 1/4 cup honey, 3 whole cloves, 1/4 tsp vanilla, 1 1/2 tsp orange blossom water; nuts: 2 1/2 cups walnut halves, 1 cup shelled pistachios, 1 1/2 tsp cinnamon; bake at 350°F about 1 hour, rest 5 minutes, apply syrup; no servings). The video states the stick of butter and the 3 cloves; every other amount is from the post. The video's layers match the post's 16 sheets: 5-6 on the bottom, 2 buttered sheets between each of the three nut layers, and 6 on top. Servings: 16 pieces is our estimate; he cuts the round into irregular diamonds with 3-4 cuts each way and the post gives no count (house rule 15). Times: cook 60 min (bake about 1 hour at 350°F, stated; the post says start checking at 45 minutes); prep 30 min (processing nuts, layering, cutting, making the syrup) is our estimate. Not in the times: about 1 hour in the fridge before cutting, 5 minutes rest before the syrup, and cooling to room temperature before serving; making homemade filo (he made his the night before, from a separate video) is not included either. Filo: no sheet unit exists, so 16 sheets are entered as 304 g at about 19 g per sheet, our estimate based on a standard store sheet; his homemade sheets for a 9-inch round may weigh more or less, so the lead should review. Store-bought phyllo is the proxy for his homemade filo (new slug phyllo-dough in drafts/new_k11.csv). Walnuts: '2 1/2 cups walnut halves'; USDA gives cup weights for chopped or ground walnuts, not halves, so no qualifier is set and the lead should pick the portion (a cup of halves is lighter than a cup of chopped). Pistachios: 'shelled pistachios', raw or roasted not stated; the existing dry-roasted record is used. Butter: one stick (8 Tbsp), all of it drizzled between the layers and brushed on top, counted in full. Syrup: all of it is ladled over the hot baklava and soaks in, so it is counted in full; he says it is about 25% less syrup than most recipes. Whole cloves: simmered in the syrup and not eaten, so not counted. Orange blossom water: tap water is the proxy (new slug orange-blossom-water); the post offers orange and lemon peel as a substitute (not used). Grated pistachio on top: optional garnish with no amount, not counted.",
+  "ingredients": [
+    {
+      "group": "Nut mixture",
+      "ingredient": "walnuts",
+      "text": "2 1/2 cups walnut halves",
+      "quantity": "2 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "some walnuts",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/07/baklava-so-good-its-nuts.html",
+      "amount_note": "Video: 'some walnuts'; post: '2 1/2 cups walnut halves'. Measured as halves before processing; no qualifier set (USDA cup portions are for chopped or ground walnuts), for the lead to pick.",
+      "t": 37.0,
+      "qualifier": "shelled (50 halves)"
+    },
+    {
+      "group": "Nut mixture",
+      "ingredient": "pistachios-roasted",
+      "text": "1 cup shelled pistachios",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "walnuts and pistachio",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/07/baklava-so-good-its-nuts.html",
+      "amount_note": "Video: 'some walnuts and pistachio'; post: '1 cup shelled pistachios' (raw or roasted not stated).",
+      "t": 37.0
+    },
+    {
+      "group": "Nut mixture",
+      "ingredient": "cinnamon",
+      "text": "1 1/2 tsp ground cinnamon",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a spoon of cinnamon",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/07/baklava-so-good-its-nuts.html",
+      "amount_note": "Video: 'a spoon of cinnamon'; post: '1 1/2 teaspoons cinnamon'.",
+      "t": 46.039
+    },
+    {
+      "group": "Pastry",
+      "ingredient": "phyllo-dough",
+      "text": "16 sheets filo (phyllo) dough, homemade or thawed frozen",
+      "quantity": 304,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "made some felo dough",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/07/baklava-so-good-its-nuts.html",
+      "amount_note": "Post: '16 sheets homemade filo/phyllo dough (or 1 package frozen filo/phyllo dough, defrosted)'; the video's layering also comes to 16 sheets (6 + 2 + 2 + 6). No sheet unit exists, so converted at about 19 g per sheet (our estimate for a standard store sheet): 16 x 19 = 304 g. His homemade sheets may differ.",
+      "t": 67.96
+    },
+    {
+      "group": "Pastry",
+      "ingredient": "butter-unsalted",
+      "text": "1 stick (1/2 cup) unsalted butter, melted",
+      "quantity": 8,
+      "unit": "tbsp",
+      "preparation": "melted",
+      "basis": "stated",
+      "evidence": "a stick of unsalted butter",
+      "amount_note": "Video: 'a stick of unsalted butter'; post: '1 stick (1/2-cup) melted unsalted butter'. 1 stick = 8 Tbsp (house rule 22); all of it is used.",
+      "t": 98.28
+    },
+    {
+      "group": "Syrup",
+      "ingredient": "sugar",
+      "text": "1 1/2 cups sugar",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a little bit of sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/07/baklava-so-good-its-nuts.html",
+      "amount_note": "Video: 'a little bit of sugar'; post: '1 1/2 cups sugar'.",
+      "t": 393.36
+    },
+    {
+      "group": "Syrup",
+      "ingredient": "cloves",
+      "text": "3 whole cloves",
+      "quantity": 3,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "three whole cloves",
+      "in_nutrition": false,
+      "excluded_reason": "whole spice, not eaten",
+      "t": 395.639
+    },
+    {
+      "group": "Syrup",
+      "ingredient": "honey",
+      "text": "1/4 cup honey",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a spoon of honey",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/07/baklava-so-good-its-nuts.html",
+      "amount_note": "Video: 'a spoon of honey' (his was crystallized); post: '1/4 cup honey'.",
+      "t": 398.039
+    },
+    {
+      "group": "Syrup",
+      "ingredient": "water",
+      "text": "3/4 cup cold water",
+      "quantity": "3/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "pour in some nice cold ... fresh water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/07/baklava-so-good-its-nuts.html",
+      "amount_note": "Video: 'some nice cold fresh water'; post: '3/4 cup water'.",
+      "t": 404.84
+    },
+    {
+      "group": "Syrup",
+      "ingredient": "vanilla-extract",
+      "text": "1/4 tsp pure vanilla extract",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "pure vanilla extract",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/07/baklava-so-good-its-nuts.html",
+      "amount_note": "Video: 'a little touch of pure vanilla extract'; post: '1/4 teaspoon vanilla'.",
+      "t": 438.24
+    },
+    {
+      "group": "Syrup",
+      "ingredient": "orange-blossom-water",
+      "text": "1 1/2 tsp orange blossom water",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "orange blossom water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/07/baklava-so-good-its-nuts.html",
+      "amount_note": "Video: no amount; post: '1 1/2 teaspoons orange blossom water (or sub some orange and lemon peel)'. The substitute is not counted.",
+      "t": 442.8
+    },
+    {
+      "group": "Finish",
+      "ingredient": "pistachios-roasted",
+      "text": "A little grated pistachio, on top (optional)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "grade over a little bit of pistachio",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 534.36
+    }
+  ],
+  "steps": [
+    {
+      "t": 35,
+      "text": "Pulse the walnuts, pistachios and cinnamon in a food processor until coarsely ground but not powdery. Divide into thirds."
+    },
+    {
+      "t": 66,
+      "text": "Have the filo ready (homemade or thawed store-bought) and keep it covered with a barely damp towel while you work. Melt the butter."
+    },
+    {
+      "t": 102,
+      "text": "Butter the bottom of a 9-inch round pan (any deep pan works). Lay in 5-6 sheets of filo, drizzling about 1 Tbsp of butter over every second sheet rather than brushing it."
+    },
+    {
+      "t": 174,
+      "text": "Spread one third of the nuts over the base, then 2 sheets of filo, both buttered."
+    },
+    {
+      "t": 206,
+      "text": "Add the second third of the nuts, 2 more buttered sheets, then the last third of the nuts."
+    },
+    {
+      "t": 235,
+      "text": "Finish with 5-6 sheets on top, buttering at least every second sheet, and use the rest of the butter to coat the top generously (you can brush gently now)."
+    },
+    {
+      "t": 312,
+      "text": "Cover and refrigerate about 1 hour, until the butter is firm, then cut all the way through into diamonds with 3-4 cuts one way and 3-4 diagonal cuts the other."
+    },
+    {
+      "t": 377,
+      "text": "Bake in the center of a 350°F oven for about 1 hour, until the top is a shade past golden brown (the bottom will be one shade darker)."
+    },
+    {
+      "t": 389,
+      "text": "While it bakes, put the sugar, cloves, honey and water in a pot over medium-high heat, stirring, and take it off the heat as soon as it boils. Stir in the vanilla and orange blossom water."
+    },
+    {
+      "t": 482,
+      "text": "Let the baked baklava sit 5 minutes, then ladle all the syrup over it while it is still hot."
+    },
+    {
+      "t": 510,
+      "text": "Let it cool to room temperature before serving. Grate a little pistachio over the top if you like."
+    }
+  ]
+}

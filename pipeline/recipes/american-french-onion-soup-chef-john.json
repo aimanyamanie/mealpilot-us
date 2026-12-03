@@ -1,0 +1,257 @@
+{
+  "slug": "american-french-onion-soup-chef-john",
+  "market": "US",
+  "title": "American French Onion Soup",
+  "summary": "French onion soup made easier: chunky-cut onions caramelized mostly in a hot oven, deglazed with sherry, simmered in half beef and half chicken broth, then topped with a buttered crouton and a cheddar-Monterey Jack blend and broiled.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Ptauy20rLjg.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 15,
+  "cook_minutes": 140,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How To Make American French Onion Soup | Food Wishes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Auto-generated captions (asr-en), quoted as they appear. Written recipe: https://foodwishes.blogspot.com/2012/04/american-french-onion-soup-easy-just.html ('Ingredients for about 2 1/2 quarts of soup'; no servings, no times). Servings: 8 is our estimate, about 1 1/4 cups of soup per bowl from 2 1/2 quarts. The video states only the six large onions and the half-beef, half-chicken broth split; every other amount is from the post. Butter: post '1/2 stick unsalted butter' = 4 Tbsp. Salt on the onions: he adds 'a big pinch'; counted as 1/2 tsp (our estimate for six large onions, house rule 4); the final salt and black pepper adjustment is to taste and not counted. Sherry vinegar: post '1 or 2 tsps sherry vinegar, or to taste'; the 1 1/2 tsp midpoint is counted (estimated); the post suggests first-timers add it to taste to the finished soup instead. Sherry: post '3 tbsps dry sherry wine', counted (cooking alcohol, house rule 18; reduced until nearly evaporated). Thyme: post '3-4 sprigs'; not counted (sprigs; stems discarded, leaves negligible). Broth: post 4 cups each of beef and chicken broth; he used packaged organic broth. If the soup simmers longer than an hour he adds a splash of stock or water to hold the level (not counted). Croutons (house rule 23, a core part of the dish, so estimated): neither source gives amounts ('buttered croutons'; in the video French bread painted generously with melted butter and toasted under the broiler or in a hot oven). We count one 30 g slice of French bread per bowl (8 slices, 240 g) and 1 tsp melted butter per slice (8 tsp), both our estimates. Cheese: post 'about 1/3 cup per bowl' of a 50/50 blend of shredded extra-sharp cheddar and Monterey Jack; for 8 bowls that is 2 2/3 cups, 1 1/3 cups of each (estimated, scaled from the post's per-bowl amount by our servings). USDA sharp cheddar stands in for extra-sharp. Cayenne: he sprinkles 'a little' on top; not counted (garnish with no amount). Times: our estimates from the video: about an hour browning the onions at 425 F (stirring every 15-20 minutes), roughly 10 minutes finishing them on the stove and deglazing, at least an hour of simmering, a few minutes toasting the croutons and 5-6 minutes under the broiler = about 140 min cook; prep 15 min is our estimate for peeling and cutting the onions.",
+  "ingredients": [
+    {
+      "group": "Soup",
+      "ingredient": "onion",
+      "text": "6 large yellow onions, cut into large dice",
+      "quantity": 6,
+      "unit": "large",
+      "preparation": "halved, cut into large rectangles",
+      "basis": "stated",
+      "evidence": "six yellow onions large yellow onions",
+      "t": 16.64
+    },
+    {
+      "group": "Soup",
+      "ingredient": "butter-unsalted",
+      "text": "1/2 stick (4 tablespoons) unsalted butter",
+      "quantity": 4,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "melt a big chunk of butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/04/american-french-onion-soup-easy-just.html",
+      "amount_note": "Video: 'a big chunk of butter'. Post: '1/2 stick unsalted butter' = 4 tbsp (1 stick = 8 tbsp).",
+      "t": 68.64
+    },
+    {
+      "group": "Soup",
+      "ingredient": "salt",
+      "text": "A big pinch of salt, for the onions",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "with a big pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a big pinch of salt'; post: 'salt and pepper to taste'. 1/2 tsp for six large onions is our estimate (house rule 4).",
+      "t": 70.159
+    },
+    {
+      "group": "Soup",
+      "ingredient": "sherry-dry",
+      "text": "3 tablespoons dry sherry (not cooking wine)",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "i'm adding some sherry wine",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/04/american-french-onion-soup-easy-just.html",
+      "amount_note": "Video: 'just a little splash'. Post: '3 tbsps dry sherry wine (do NOT use cooking wine)'.",
+      "t": 144.08
+    },
+    {
+      "group": "Soup",
+      "ingredient": "sherry-vinegar",
+      "text": "1 or 2 teaspoons sherry vinegar, or to taste",
+      "quantity": "1 1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "smaller splash of sherry vinegar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/04/american-french-onion-soup-easy-just.html",
+      "amount_note": "Post: '1 or 2 tsps sherry vinegar, or to taste'. Midpoint 1 1/2 tsp counted (our choice).",
+      "t": 148.64
+    },
+    {
+      "group": "Soup",
+      "ingredient": "thyme-fresh",
+      "text": "3-4 sprigs fresh thyme",
+      "quantity": "3 1/2",
+      "unit": "sprig",
+      "basis": "stated",
+      "evidence": "toss in a few sprigs of thyme",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/04/american-french-onion-soup-easy-just.html",
+      "amount_note": "Post: '3-4 sprigs fresh thyme'.",
+      "in_nutrition": false,
+      "excluded_reason": "herb sprigs; the stems are discarded and the leaves weigh almost nothing",
+      "t": 180.56
+    },
+    {
+      "group": "Soup",
+      "ingredient": "beef-broth",
+      "text": "4 cups high-quality beef broth",
+      "quantity": 4,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "i like half beef half chicken",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/04/american-french-onion-soup-easy-just.html",
+      "amount_note": "Video: half beef, half chicken, no volume. Post: '4 cups high-quality beef broth'.",
+      "t": 184.239
+    },
+    {
+      "group": "Soup",
+      "ingredient": "chicken-broth",
+      "text": "4 cups high-quality chicken broth",
+      "quantity": 4,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "half beef half chicken",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/04/american-french-onion-soup-easy-just.html",
+      "amount_note": "Video: half beef, half chicken, no volume. Post: '4 cups high-quality chicken broth'.",
+      "t": 184.239
+    },
+    {
+      "group": "Soup",
+      "ingredient": "black-pepper",
+      "text": "Salt and black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "adjusted the seasoning with salt and black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 234.0
+    },
+    {
+      "group": "Crouton and cheese",
+      "ingredient": "french-bread",
+      "text": "French bread, 1 slice per bowl (8 slices, about 30 g each)",
+      "quantity": 240,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "take some french bread",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or post ('buttered croutons'). One 30 g slice per bowl x 8 bowls = 240 g, our estimate.",
+      "t": 246.959
+    },
+    {
+      "group": "Crouton and cheese",
+      "ingredient": "butter-unsalted",
+      "text": "Melted butter, painted generously on the bread",
+      "quantity": 8,
+      "unit": "tsp",
+      "preparation": "melted",
+      "basis": "estimated",
+      "evidence": "paint it with melted butter generously",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount. 1 tsp per slice x 8 slices = 8 tsp, our estimate.",
+      "t": 246.959
+    },
+    {
+      "group": "Crouton and cheese",
+      "ingredient": "cheddar",
+      "text": "Shredded extra-sharp cheddar (half of about 1/3 cup cheese per bowl)",
+      "quantity": "1 1/3",
+      "unit": "cup",
+      "qualifier": "shredded",
+      "preparation": "shredded",
+      "basis": "estimated",
+      "evidence": "extra sharp cheddar from new york",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/04/american-french-onion-soup-easy-just.html",
+      "amount_note": "Post: 'shredded extra-sharp cheddar and Monterey Jack cheese (you'll need about 1/3 cup per bowl)'; video: half of each. 1/3 cup x 8 bowls (our servings) = 2 2/3 cups, half cheddar = 1 1/3 cups.",
+      "t": 275.44
+    },
+    {
+      "group": "Crouton and cheese",
+      "ingredient": "monterey-jack",
+      "text": "Shredded Monterey Jack (half of about 1/3 cup cheese per bowl)",
+      "quantity": "1 1/3",
+      "unit": "cup",
+      "qualifier": "shredded",
+      "preparation": "shredded",
+      "basis": "estimated",
+      "evidence": "delicious monterey jack so i have half",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2012/04/american-french-onion-soup-easy-just.html",
+      "amount_note": "Post: 'shredded extra-sharp cheddar and Monterey Jack cheese (you'll need about 1/3 cup per bowl)'; video: half of each. 1/3 cup x 8 bowls (our servings) = 2 2/3 cups, half Monterey Jack = 1 1/3 cups.",
+      "t": 279.919
+    },
+    {
+      "group": "Crouton and cheese",
+      "ingredient": "cayenne",
+      "text": "A little cayenne, sprinkled on top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "sprinkle a little cayenne",
+      "in_nutrition": false,
+      "excluded_reason": "garnish with no amount",
+      "t": 285.6
+    }
+  ],
+  "steps": [
+    {
+      "t": 16,
+      "text": "Peel and halve the onions. Instead of thin slices, cut each half across at its widest point, then turn and make 4 or 5 cuts the other way, giving large rectangular pieces."
+    },
+    {
+      "t": 61,
+      "text": "Melt the butter in your largest oven-safe skillet over medium heat, add the onions and a big pinch of salt, and stir to coat."
+    },
+    {
+      "t": 93,
+      "text": "Move the pan to a 425°F oven and roast until the onions are deeply caramelized, about an hour, stirring every 15-20 minutes."
+    },
+    {
+      "t": 126,
+      "text": "Return the pan to medium heat on the stove and keep cooking until the onions brown on the bottom and a dark fond forms."
+    },
+    {
+      "t": 142,
+      "text": "Deglaze with the sherry and a smaller splash of sherry vinegar, scraping the bottom and sides, and cook until the liquid has nearly evaporated."
+    },
+    {
+      "t": 176,
+      "text": "Move everything to a soup pot with the thyme sprigs and the beef and chicken broth. Bring to a boil over high heat, skimming any foam or fat."
+    },
+    {
+      "t": 212,
+      "text": "Lower the heat and simmer at least an hour, adding a splash of stock or water if it reduces too far. Season with salt and black pepper and keep warm on low."
+    },
+    {
+      "t": 241,
+      "text": "For the croutons, brush slices of French bread generously with melted butter and toast them under the broiler or in a hot oven until crisp."
+    },
+    {
+      "t": 256,
+      "text": "Ladle the soup into heat-proof bowls or crocks, set a crouton on top and cover it completely with the mixed cheddar and Monterey Jack. Add a light sprinkle of cayenne if you like."
+    },
+    {
+      "t": 289,
+      "text": "Broil about 6 inches from the heat for 5-6 minutes, until the cheese is melted and browned."
+    }
+  ]
+}

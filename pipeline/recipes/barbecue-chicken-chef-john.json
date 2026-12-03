@@ -1,0 +1,201 @@
+{
+  "slug": "barbecue-chicken-chef-john",
+  "market": "US",
+  "title": "Grilled Barbecue Chicken Halves",
+  "summary": "Slashed chicken halves marinated in rice vinegar, garlic and barbecue sauce, dusted with a simple dry rub, marked skin side down, then grill-roasted skin side up under the lid while brushing on layers of sauce so the glaze never burns.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/vpS5mHJBQDE.json"
+  },
+  "cuisine": "American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 40,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Barbecue Chicken - Easy Barbecue Chicken Recipe' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Auto-generated captions (asr-en). Written recipe: https://foodwishes.blogspot.com/2009/08/kinder-and-gentler-barbecue-chicken.html (2 chicken halves; 1/4 cup rice vinegar; 2 tbsp barbecue sauce plus more for brushing; 2 cloves crushed garlic; rub of 1 tbsp salt, 1 tsp black pepper, 2 tsp paprika, 1 tsp onion powder, 1/2 tsp cayenne; no servings or times). The video states only the 1/4 cup rice vinegar and 'a few tablespoons' of sauce; he says the rub is on the website, and every other amount comes from the post. Chicken: one whole chicken cut in half; no weight in the video or the post, so 4 lb as bought is our estimate (the size Chef John's Greek lemon chicken post gives for a whole chicken). He cuts off the wings at the first joint and grills them separately as his snack; they are inside the whole-chicken weight. Servings: 4 (each half split into a breast and a leg portion) is our estimate; the post lists 2 halves but no servings. Times: cook 40 min from the video (3-4 minutes marking the skin side, then about 35 minutes skin side up under a closed lid, depending on size; done at 170°F); prep 10 min (slashing, pat-drying, rubbing) is our estimate. Not in the times: 1 hour marinating in the fridge and building the fire. Marinade (rice vinegar, garlic, 2 Tbsp sauce): poured off and the chicken is patted dry, so not counted (house rule 3). Dry rub: counted in full at the post's amounts, although he only 'dusts' the chicken and may not use it all; the 1 Tbsp of salt (post says 'salt'; table salt counted) makes this fairly salty, so the lead may want to review. Brushing sauce: 'plus more for brushing', no amount; the brushed glaze is the core of the dish (house rule 23), so we estimate 1/2 cup, brushed on every 6-7 minutes over about 35 minutes. Sauce: he used his own San Francisco-style sauce (red wine, chocolate, coffee); any barbecue sauce works, and an ordinary bottled sauce is the proxy (new slug barbecue-sauce in drafts/new_k11.csv).",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-whole",
+      "text": "1 whole chicken (about 4 lb), cut in half",
+      "quantity": 1234,
+      "unit": "g",
+      "preparation": "deep slashes in the breast, thigh and leg; wings cut off at the first joint and grilled separately",
+      "basis": "estimated",
+      "evidence": "a whole chicken that was cut in half",
+      "amount_source": "our_estimate",
+      "amount_note": "as bought, bone-in. Neither the video nor the post gives a weight ('2 chicken halves'); 4 lb is our estimate, the size Chef John's Greek lemon chicken post gives for a whole chicken. The wings he grills separately are included. As bought: 4 lb = 1814 g. Counted 1234 g after 32% bone and refuse, USDA SR28 refuse for NDB 05006 (whole broiler).",
+      "t": 15.679
+    },
+    {
+      "group": "Marinade (poured off)",
+      "ingredient": "garlic",
+      "text": "2 cloves garlic, crushed",
+      "quantity": 2,
+      "unit": "clove",
+      "preparation": "crushed",
+      "basis": "stated",
+      "evidence": "i have crushed garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/08/kinder-and-gentler-barbecue-chicken.html",
+      "amount_note": "Video: 'crushed garlic', no count; post: '2 cloves crushed garlic'.",
+      "in_nutrition": false,
+      "excluded_reason": "marinade, poured off; chicken patted dry (house rule 3)",
+      "t": 40.879
+    },
+    {
+      "group": "Marinade (poured off)",
+      "ingredient": "rice-vinegar",
+      "text": "1/4 cup rice vinegar",
+      "quantity": "1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "1/4 cup of rice vinegar",
+      "in_nutrition": false,
+      "excluded_reason": "marinade, poured off; chicken patted dry (house rule 3)",
+      "t": 40.879
+    },
+    {
+      "group": "Marinade (poured off)",
+      "ingredient": "barbecue-sauce",
+      "text": "2 Tbsp barbecue sauce",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a few tablespoons ... of barbecue sauce",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/08/kinder-and-gentler-barbecue-chicken.html",
+      "amount_note": "Video: 'a few tablespoons'; post: '2 tbsp San Francisco-style barbecue sauce, plus more for brushing'.",
+      "in_nutrition": false,
+      "excluded_reason": "marinade, poured off; chicken patted dry (house rule 3)",
+      "t": 44.079
+    },
+    {
+      "group": "Dry rub",
+      "ingredient": "salt",
+      "text": "1 Tbsp salt",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a very basic barbecue dry rub",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/08/kinder-and-gentler-barbecue-chicken.html",
+      "amount_note": "The video says the rub ingredients are on the website; post rub: '1 tbsp salt' (type not given; table salt assumed). Counted in full.",
+      "t": 86.799
+    },
+    {
+      "group": "Dry rub",
+      "ingredient": "black-pepper",
+      "text": "1 tsp ground black pepper",
+      "quantity": 1,
+      "unit": "tsp",
+      "qualifier": "ground",
+      "basis": "stated",
+      "evidence": "a very basic barbecue dry rub",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/08/kinder-and-gentler-barbecue-chicken.html",
+      "amount_note": "Post rub: '1 tsp black pepper'. Counted in full.",
+      "t": 86.799
+    },
+    {
+      "group": "Dry rub",
+      "ingredient": "paprika",
+      "text": "2 tsp paprika",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a very basic barbecue dry rub",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/08/kinder-and-gentler-barbecue-chicken.html",
+      "amount_note": "Post rub: '2 tsp paprika'. Counted in full.",
+      "t": 86.799
+    },
+    {
+      "group": "Dry rub",
+      "ingredient": "onion-powder",
+      "text": "1 tsp onion powder",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a very basic barbecue dry rub",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/08/kinder-and-gentler-barbecue-chicken.html",
+      "amount_note": "Post rub: '1 tsp onion powder'. Counted in full.",
+      "t": 86.799
+    },
+    {
+      "group": "Dry rub",
+      "ingredient": "cayenne",
+      "text": "1/2 tsp cayenne",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a very basic barbecue dry rub",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2009/08/kinder-and-gentler-barbecue-chicken.html",
+      "amount_note": "Post rub: '1/2 tsp cayenne'. Counted in full.",
+      "t": 86.799
+    },
+    {
+      "group": "Glaze",
+      "ingredient": "barbecue-sauce",
+      "text": "Barbecue sauce, for brushing (about 1/2 cup, our estimate)",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "keep brushing on my barbecue sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'plus more for brushing', no amount. He brushes a coat on every 6-7 minutes for about 35 minutes (about 5 coats on two halves); 1/2 cup in all is our estimate. Counted because the glaze is the core of the dish (house rule 23).",
+      "t": 122.24
+    }
+  ],
+  "steps": [
+    {
+      "t": 15,
+      "text": "Start with a whole chicken cut in half. Make deep slashes: two in the breast, two in the thigh and one in the leg. Cut off the wings at the first joint and keep them to grill separately."
+    },
+    {
+      "t": 41,
+      "text": "Mix the crushed garlic, rice vinegar and a couple of tablespoons of barbecue sauce in a bowl. Turn the chicken in it until coated, leave it slashed side down and refrigerate for 1 hour."
+    },
+    {
+      "t": 77,
+      "text": "Lift the chicken out and pat it dry with paper towels, then dust all over with the dry rub (salt, black pepper, paprika, onion powder and cayenne)."
+    },
+    {
+      "t": 101,
+      "text": "On a hot grill, sear the skin side for 3-4 minutes, just until it has dark grill marks."
+    },
+    {
+      "t": 115,
+      "text": "Turn the chicken skin side up and leave it that way for the rest of the cooking. Brush on barbecue sauce, close the lid and nearly close the vents."
+    },
+    {
+      "t": 122,
+      "text": "Every 6-7 minutes, brush on another coat of sauce and close the lid again, building a thick glaze. Do not turn the chicken, or the sauce will burn."
+    },
+    {
+      "t": 135,
+      "text": "Cook about 35 minutes in all, depending on size, until the thickest part reaches 170°F. Grill the wings alongside."
+    },
+    {
+      "t": 186,
+      "text": "Take the chicken off the grill and serve."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "creme-fraiche-chef-john",
+  "market": "US",
+  "title": "Homemade Crème Fraîche",
+  "summary": "Heavy cream cultured with a few spoonfuls of live buttermilk at warm room temperature for a day, then chilled another day until thick, tangy and slightly nutty; it can be simmered without curdling.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Z-635txQuig.json"
+  },
+  "cuisine": "French",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 17,
+  "servings_basis": "estimated",
+  "prep_minutes": 5,
+  "cook_minutes": 0,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Homemade Sour Cream! How to Make Creme Fraiche' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2011/03/homemade-creme-fraiche-nobodys-ever.html (ingredients: 2 cups heavy cream, 3 tablespoons cultured buttermilk; leave in a warm spot, about 70-75 F, for 24 hours or until thick, then refrigerate 24 hours; keeps a week or two; no servings). A cultured cream used as an ingredient or topping, so course component (house rules 7 and 14). Servings: 2 cups + 3 Tbsp is about 35 Tbsp, so about 17 servings of 2 Tbsp (estimated). The video states the 3 tablespoons of cultured buttermilk; the cream amount (he just pours it in) comes from the post. The post asks for pasteurized, not ultra-pasteurized, heavy whipping cream and buttermilk with live cultures. Nothing is drained off, so both lines count in full. He does not heat the cream first (many recipes do, to speed the culture). Times: 5 minutes prep is our estimate; no cooking. Not in the times: about 24 hours culturing in a warm spot (he used his oven with the light on) and 24 hours in the fridge before using. He mentions churning it into butter but does not do it here.",
+  "ingredients": [
+    {
+      "group": "Crème fraîche",
+      "ingredient": "heavy-cream",
+      "text": "2 cups heavy whipping cream (pasteurized, not ultra-pasteurized)",
+      "quantity": 2,
+      "unit": "cup",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "pour in heavy whipping cream",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/03/homemade-creme-fraiche-nobodys-ever.html",
+      "amount_note": "No amount in the video (he just pours it in). Post: '2 cups heavy cream', used as is.",
+      "t": 34.16
+    },
+    {
+      "group": "Crème fraîche",
+      "ingredient": "buttermilk",
+      "text": "3 tablespoons cultured buttermilk (with live cultures)",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "add 3 tablespoons of cultured buttermilk",
+      "t": 37.48
+    }
+  ],
+  "steps": [
+    {
+      "t": 26,
+      "text": "Use a very clean jar, sterilized by dipping it in boiling water for a few minutes."
+    },
+    {
+      "t": 34,
+      "text": "Pour in the heavy cream and stir in the cultured buttermilk; no need to warm the cream first."
+    },
+    {
+      "t": 67,
+      "text": "Cover the jar with a coffee filter held on with a rubber band, so it can breathe but stays free of dust."
+    },
+    {
+      "t": 78,
+      "text": "Leave it in a warm spot, about 70 to 75 F, for about 24 hours, until it has thickened."
+    },
+    {
+      "t": 110,
+      "text": "Wipe the rim clean, put the lid on and refrigerate for another 24 hours; it keeps thickening and turns tangier."
+    },
+    {
+      "t": 171,
+      "text": "Use it like sour cream or stir it into hot dishes and sauces, where it can simmer without separating. It keeps a week or two in the fridge."
+    }
+  ]
+}

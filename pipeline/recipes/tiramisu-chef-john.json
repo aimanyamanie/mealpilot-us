@@ -1,0 +1,222 @@
+{
+  "slug": "tiramisu-chef-john",
+  "market": "US",
+  "title": "Individual Tiramisu Cups",
+  "summary": "Espresso-and-Marsala-dipped ladyfingers layered in glasses with a light mascarpone mixture made from a cooked Marsala sabayon and whipped egg whites, chilled overnight and finished with cocoa and shaved dark chocolate.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/t9EAm1-Y2q0.json"
+  },
+  "cuisine": "Italian",
+  "course": "dessert",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 30,
+  "cook_minutes": 6,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Tiramisu Recipe - How to Make Tiramisu - Valentine's Dessert' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2014/02/tiramisu-it-will-pick-you-up-and-not.html ('Ingredients for 2 large or 4 small portions'; no times). Servings: 2, stated (he makes two large cups in the video; the post says the same batch also makes 4 small cups or can be layered in a square dish as one cake). Times are our estimates: about 30 minutes hands-on (separating eggs, whipping whites, cutting and dipping ladyfingers, assembling) and 6 minutes of cooking (he says the yolks take 'about five or six minutes' over the double boiler, plus another half minute). Not in the times: chilling overnight (he says 4-6 hours at the least). Amounts said in the video: two large eggs, 'a couple tablespoons' of Marsala in the espresso and 'another tablespoon' of Marsala in the yolks; the rest come from the post. Marsala: the post lists only the 2 Tbsp for the dipping espresso; the extra 1 Tbsp whisked into the yolks is from the video and is counted (house rule 18; he suggests rum, brandy or Baileys as alternatives, not counted). Dipping liquid: the 1/2 cup espresso with 2 Tbsp Marsala is counted in full although the ladyfingers are dipped only briefly and some is left over (espresso has almost no calories; the leftover Marsala overstates a little). Ladyfingers: the post says '10 or 12'; we use 10, the low end, because the video's cups take about 9 whole cookies (2 halves at the bottom, 5 around the side and 2 across the top in each of two cups). Mascarpone: the post gives '3/4 cup mascarpone cheese (6 oz)'; we enter the 6 oz weight. Salt: 'a tiny pinch', counted as 1 pinch (our estimate, house rule 4). Not counted: the cocoa dusting and the grated dark chocolate on top (garnish with no amount, house rule 8; the post lists them without amounts), and the salted-caramel chocolate hearts he suggests serving alongside. Cream cheese can replace mascarpone, the post says; not counted (alternative).",
+  "ingredients": [
+    {
+      "group": "Dipping espresso",
+      "ingredient": "espresso",
+      "text": "1/2 cup freshly brewed espresso",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "we're gonna need...some espresso and ideally freshly brewed",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/02/tiramisu-it-will-pick-you-up-and-not.html",
+      "amount_note": "Post: '1/2 cup espresso with 2 tbsp Marsala wine for dipping cookies'. Counted in full although some is left after dipping (nearly calorie-free).",
+      "t": 27.92
+    },
+    {
+      "group": "Dipping espresso",
+      "ingredient": "marsala-wine",
+      "text": "2 Tbsp Marsala wine, stirred into the espresso",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a couple tablespoons of...marsala",
+      "amount_note": "Video: 'a couple tablespoons'; post: '2 tbsp Marsala wine'. Counted in full although some dipping liquid is left over.",
+      "t": 54.079
+    },
+    {
+      "group": "Mascarpone mixture",
+      "ingredient": "egg-yolk",
+      "text": "2 large egg yolks",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "separate two large eggs",
+      "t": 73.6
+    },
+    {
+      "group": "Mascarpone mixture",
+      "ingredient": "sugar",
+      "text": "2 Tbsp plus 1 tsp white sugar",
+      "quantity": 7,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "add some white sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/02/tiramisu-it-will-pick-you-up-and-not.html",
+      "amount_note": "Post: '2 tablespoons plus one teaspoon white sugar' = 7 tsp.",
+      "t": 89.52
+    },
+    {
+      "group": "Mascarpone mixture",
+      "ingredient": "marsala-wine",
+      "text": "1 Tbsp Marsala wine, whisked into the yolks",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "another tablespoon of the...aforementioned marsala wine",
+      "amount_note": "Stated in the video; the post's list does not include this extra tablespoon.",
+      "t": 91.759
+    },
+    {
+      "group": "Mascarpone mixture",
+      "ingredient": "mascarpone",
+      "text": "3/4 cup (6 oz) mascarpone cheese",
+      "quantity": 6,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "the mascarpone...cheese",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/02/tiramisu-it-will-pick-you-up-and-not.html",
+      "amount_note": "Post: '3/4 cup mascarpone cheese (6 oz)'; the weight is entered.",
+      "t": 142.56
+    },
+    {
+      "group": "Mascarpone mixture",
+      "ingredient": "vanilla-extract",
+      "text": "1/2 tsp vanilla",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "along with some vanilla",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/02/tiramisu-it-will-pick-you-up-and-not.html",
+      "amount_note": "Post: '1/2 tsp vanilla'. Extract assumed.",
+      "t": 151.76
+    },
+    {
+      "group": "Mascarpone mixture",
+      "ingredient": "salt",
+      "text": "1 tiny pinch salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a tiny pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a tiny pinch of salt'; post: 'pinch of salt'. Counted as 1 pinch (house rule 4).",
+      "t": 158.08
+    },
+    {
+      "group": "Mascarpone mixture",
+      "ingredient": "egg-white",
+      "text": "2 large egg whites, whipped to stiff peaks",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "there's our two weights we separated",
+      "amount_note": "The whites of the two large eggs separated earlier; captions read 'weights' for 'whites'.",
+      "t": 176.08
+    },
+    {
+      "group": "Assembly",
+      "ingredient": "ladyfingers",
+      "text": "10 ladyfinger cookies, cut in half",
+      "quantity": 10,
+      "unit": "whole",
+      "basis": "stated",
+      "evidence": "prep our...ladyfingers",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2014/02/tiramisu-it-will-pick-you-up-and-not.html",
+      "amount_note": "Post: '10 or 12 ladyfinger cookies, broken in half if making cups'. We use 10, the low end; the video's two cups hold about 9 cookies (18 halves).",
+      "t": 240.879
+    },
+    {
+      "group": "Topping",
+      "ingredient": "cocoa-powder",
+      "text": "Cocoa powder, for dusting",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "dusting of cocoa over the top",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 382.24
+    },
+    {
+      "group": "Topping",
+      "ingredient": "chocolate-dark",
+      "text": "Dark chocolate, grated over the top",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "grate a little bit of dark chocolate",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 389.28
+    }
+  ],
+  "steps": [
+    {
+      "t": 49,
+      "text": "Pour freshly brewed espresso into a shallow bowl, stir in 2 Tbsp Marsala and set it aside for dipping."
+    },
+    {
+      "t": 73,
+      "text": "Separate two eggs, keeping the whites completely free of yolk. Add the sugar and another tablespoon of Marsala to the yolks and whisk until thick and foamy."
+    },
+    {
+      "t": 104,
+      "text": "Set the bowl over barely simmering water and whisk for 5 to 6 minutes until the mixture is pale, thick and holds a trail; lift the bowl off now and then so the eggs don't scramble."
+    },
+    {
+      "t": 141,
+      "text": "Off the heat, whisk in the mascarpone, vanilla and a tiny pinch of salt until completely smooth."
+    },
+    {
+      "t": 174,
+      "text": "With a clean whisk, beat the egg whites to stiff peaks."
+    },
+    {
+      "t": 204,
+      "text": "Stir-fold half the whites into the mascarpone mixture to lighten it, then gently fold in the rest until just combined."
+    },
+    {
+      "t": 241,
+      "text": "Score each ladyfinger in the middle with a serrated knife and snap it in half."
+    },
+    {
+      "t": 276,
+      "text": "Spoon some mascarpone mixture into each glass. Dip ladyfinger halves very briefly in the espresso, flipping once or twice, and lay two on top."
+    },
+    {
+      "t": 302,
+      "text": "Fill the glass halfway with the mixture, stand dipped halves upright around the inside, lay two more across, and finish with mixture to the top. Tap to settle."
+    },
+    {
+      "t": 338,
+      "text": "Wrap and refrigerate overnight (at least 4 to 6 hours) so the cookies soften."
+    },
+    {
+      "t": 364,
+      "text": "Unwrap, wipe the rims, dust with cocoa and grate a little dark chocolate over the top."
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "slug": "crepes-chef-john",
+  "market": "US",
+  "title": "Classic French Crepes",
+  "summary": "Thin, tender French crepes from a simple whisked batter of eggs, flour, milk and oil, rested for an hour and cooked one at a time in a lightly oiled nonstick pan.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/C1DgmbMMOgA.json"
+  },
+  "cuisine": "French",
+  "course": "breakfast",
+  "meal_slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 10,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 12,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'How to Make Crepes' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Auto-generated captions (asr-en); quotes keep the caption errors. Written recipe: https://foodwishes.blogspot.com/2008/06/how-to-make-crepes-even-messed-up-ones.html (lists 1 cup flour, 2 eggs, 1 1/4 cup milk, 2 tbsp oil, 1/4 tsp salt; no servings or times). The video states every amount and they match the post, so all lines are stated from the transcript. Servings: 10, one crepe each, because he says the batch makes 'about 10' crepes (house rule 15); he also warns the first few may be wrecked. Times: prep 5 min (whisking the batter) and cook 12 min (about 1 minute per crepe in one pan, from his 45 seconds plus 15-30 seconds per crepe) are our estimates. Not in the times: the batter rests 1 hour in the fridge, and the crepes cool completely before wrapping. Milk: he says 'just regular milk' and that low fat also works; whole milk is counted. Flour: 'flour' in both video and post; all-purpose assumed. Salt: he says a pinch, 'about a quarter teaspoon'; counted as 1/4 tsp table salt. Not counted: the extra milk to thin the batter if it is too thick after resting (no amount), and the spray or paper-towel film of oil on the pan (no amount; very little). Course: entered as a breakfast crepe; he presents this as step one and promises a filled-crepe dish later, so the plain crepe could also be treated as a component (judgment call). He uses a 12-inch nonstick pan and says a 9-10 inch pan is better; about 1/4 cup batter per crepe.",
+  "ingredients": [
+    {
+      "group": "Batter",
+      "ingredient": "egg",
+      "text": "2 large eggs",
+      "quantity": 2,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "you can take a couple eggs",
+      "amount_note": "Video: 'a couple eggs'; post: '2 eggs' (size not given; large assumed).",
+      "t": 16.4
+    },
+    {
+      "group": "Batter",
+      "ingredient": "flour-all-purpose",
+      "text": "1 cup all-purpose flour",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "add a cup of flour",
+      "amount_note": "Video and post: 1 cup flour (type not named; all-purpose assumed).",
+      "t": 20.96
+    },
+    {
+      "group": "Batter",
+      "ingredient": "milk-whole",
+      "text": "1 1/4 cups milk",
+      "quantity": "1 1/4",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "a cup plus a quarter cup ... of just regular milk",
+      "amount_note": "Video and post: 1 1/4 cups. He says regular milk (low fat also works); whole milk assumed.",
+      "t": 26.0
+    },
+    {
+      "group": "Batter",
+      "ingredient": "canola-oil",
+      "text": "2 Tbsp vegetable oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "two tablespoons of vegetable oil",
+      "t": 32.719
+    },
+    {
+      "group": "Batter",
+      "ingredient": "salt",
+      "text": "A pinch of salt (about 1/4 tsp)",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a pinch of salt about ... quarter teaspoon",
+      "t": 34.48
+    },
+    {
+      "group": "Batter",
+      "ingredient": "milk-whole",
+      "text": "A little more milk, to thin the batter if needed",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "thick add some more milk",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 59.52
+    },
+    {
+      "group": "Cooking",
+      "ingredient": "canola-oil",
+      "text": "A little vegetable oil, sprayed or wiped on the pan",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little spray of vegetable oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 70.64
+    }
+  ],
+  "steps": [
+    {
+      "t": 18,
+      "text": "Whisk the eggs briefly, then add the flour, milk, oil and salt and whisk until completely smooth (a blender also works). Strain if you like."
+    },
+    {
+      "t": 49,
+      "text": "Cover and refrigerate the batter for 1 hour."
+    },
+    {
+      "t": 58,
+      "text": "After resting, check the thickness: it should be about like heavy cream. If it is thicker, whisk in a little more milk."
+    },
+    {
+      "t": 68,
+      "text": "Heat a nonstick pan (ideally 9-10 inches) over medium heat and wipe it with a thin film of oil."
+    },
+    {
+      "t": 79,
+      "text": "Pour in about 1/4 cup of batter and swirl at once to coat the bottom of the pan."
+    },
+    {
+      "t": 109,
+      "text": "When the top looks dry, after about 45 seconds, slide a spatula underneath and turn the crepe. Cook the second side 15-30 seconds, until lightly blistered with a few brown spots."
+    },
+    {
+      "t": 148,
+      "text": "Move each crepe to a plate to cool and stack them as you go. Repeat with the rest of the batter (about 10 crepes)."
+    },
+    {
+      "t": 163,
+      "text": "Once completely cool, wrap the stack and refrigerate until you fill and serve them."
+    }
+  ]
+}

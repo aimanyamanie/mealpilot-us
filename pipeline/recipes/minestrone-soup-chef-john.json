@@ -1,0 +1,362 @@
+{
+  "slug": "minestrone-soup-chef-john",
+  "market": "US",
+  "title": "Minestrone with Cranberry Beans and Chard",
+  "summary": "A big Italian vegetable soup built on pancetta, onion, celery and garlic, simmered in broth with crushed plum tomatoes, fresh cranberry beans, cabbage, chickpeas and Swiss chard, and finished with ditalini.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/eHk6NSLGAkc.json"
+  },
+  "cuisine": "Italian",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 25,
+  "cook_minutes": 90,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Minestrone Soup Recipe - Italian Vegetable and Pasta Soup' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2011/11/minestrone-soup-is-once-in-lifetime.html (an ingredient list matching the video; no servings or times). Servings: 8 is our estimate (about 14 cups of finished soup from 6 cups of liquid, a 28 oz can of tomatoes, two kinds of beans, cabbage, a bunch of chard and 2/3 cup pasta; he calls it a giant pot), about 1 3/4 cups each as a main. The video states the garlic (about four cloves), the cranberry beans ('just over a cup', counted as the post's 1 cup) and the ditalini (2/3 cup); the other amounts come from the post. Ranges: cabbage '2 or 3 cups', midpoint 2 1/2 cups (estimated). Conversions: one bunch of Swiss chard counted as 340 g (12 oz, our estimate; he calls it a nice big bunch); the 15 oz can of garbanzo beans counted as 240 g drained (our estimate, as in the Moroccan beef stew file). Onion: the post's '1 diced onion' entered as 1 medium. Proxies: pancetta (no USDA pancetta record), fresh shelled cranberry beans (no USDA fresh record; see the new-ingredient note), and the dried Italian herb blend (his was thyme, oregano, rosemary and basil). Ditalini: entered as cups of dry pasta with the elbow-macaroni cup weight (closest shape). Salt: the 'big pinch' counted as 1/2 tsp and the later 'added more salt' as 1/4 tsp (our estimates, house rule 4); the chicken broth also carries salt. Not counted: red pepper flakes and black pepper (to taste, no amount), the extra water he adds whenever the soup gets thick (no amount, and water adds no nutrients), and the toppings at serving: a drizzle of extra virgin olive oil, a light dusting of Parmigiano-Reggiano and chopped Italian parsley (no amounts; the oil and cheese would add fat). The 'big hunk of bread' served alongside is not counted. Variations he suggests (not used): all canned beans instead of fresh cranberry beans, diced or crushed tomatoes instead of plum, and adding carrot, green beans or bell pepper. Times are our estimates: 25 minutes prep (chopping, shelling the beans, washing and cutting the chard); about 90 minutes cooking (pancetta and vegetables about 10 minutes, about 45 minutes simmering until the beans are tender, 15 minutes for the chard, 15 for the pasta). Contains pork (pancetta); Parmigiano, if used, has animal rennet.",
+  "ingredients": [
+    {
+      "group": "Soup base",
+      "ingredient": "pancetta",
+      "text": "3 oz pancetta, chopped",
+      "quantity": 3,
+      "unit": "oz",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "a handful of chopped panetta",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/11/minestrone-soup-is-once-in-lifetime.html",
+      "amount_note": "Video: 'a handful' (captions: 'Panetta'). Post: '3 oz pancetta'.",
+      "t": 21.84
+    },
+    {
+      "group": "Soup base",
+      "ingredient": "olive-oil",
+      "text": "2 tbsp olive oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "a little bit of olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/11/minestrone-soup-is-once-in-lifetime.html",
+      "amount_note": "Video: 'a little bit of olive oil'. Post: '2 tbsp olive oil'.",
+      "t": 28.0
+    },
+    {
+      "group": "Soup base",
+      "ingredient": "onion",
+      "text": "1 onion, diced",
+      "quantity": 1,
+      "unit": "medium",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "throw in your onions",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/11/minestrone-soup-is-once-in-lifetime.html",
+      "amount_note": "Post: '1 diced onion'; no size given, entered as medium (our reading).",
+      "t": 35.16
+    },
+    {
+      "group": "Soup base",
+      "ingredient": "celery",
+      "text": "1 cup diced celery",
+      "quantity": 1,
+      "unit": "cup",
+      "qualifier": "chopped",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "dump in dice celery",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/11/minestrone-soup-is-once-in-lifetime.html",
+      "amount_note": "Post: '1 cup diced celery'.",
+      "t": 38.04
+    },
+    {
+      "group": "Soup base",
+      "ingredient": "garlic",
+      "text": "4 garlic cloves, minced",
+      "quantity": 4,
+      "unit": "clove",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "i think i had like four cloves worth",
+      "t": 55.84
+    },
+    {
+      "group": "Soup base",
+      "ingredient": "chicken-broth",
+      "text": "4 cups chicken broth",
+      "quantity": 4,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "in our chicken broth and some water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/11/minestrone-soup-is-once-in-lifetime.html",
+      "amount_note": "Post: '4 cups chicken broth'.",
+      "t": 68.08
+    },
+    {
+      "group": "Soup base",
+      "ingredient": "water",
+      "text": "2 cups water",
+      "quantity": 2,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "in our chicken broth and some water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/11/minestrone-soup-is-once-in-lifetime.html",
+      "amount_note": "Post: '2 cups water, plus more as needed'. The extra water is a separate line.",
+      "t": 68.08
+    },
+    {
+      "group": "Soup base",
+      "ingredient": "tomatoes-canned-whole",
+      "text": "One 28 oz can plum tomatoes, crushed by hand",
+      "quantity": 28,
+      "unit": "oz",
+      "preparation": "crushed with your fingers, with the juice",
+      "basis": "stated",
+      "evidence": "one can of plum tomatoes that i crushed",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/11/minestrone-soup-is-once-in-lifetime.html",
+      "amount_note": "Video: 'one can'. Can size from the post: '1 (28-oz) can plum tomatoes, crushed fine'.",
+      "t": 72.24
+    },
+    {
+      "group": "Beans and vegetables",
+      "ingredient": "cranberry-beans-fresh",
+      "text": "1 cup freshly shucked cranberry (shelling) beans",
+      "quantity": 1,
+      "unit": "cup",
+      "preparation": "shelled from the pods",
+      "basis": "stated",
+      "evidence": "i had about just over a cup of cranberry beans",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/11/minestrone-soup-is-once-in-lifetime.html",
+      "amount_note": "Video: 'just over a cup'. Post: '1 cup freshly shucked cranberry beans (aka shelling beans)', which we use.",
+      "t": 98.079
+    },
+    {
+      "group": "Beans and vegetables",
+      "ingredient": "cabbage-green",
+      "text": "2 to 3 cups chopped cabbage",
+      "quantity": "2 1/2",
+      "unit": "cup",
+      "qualifier": "chopped",
+      "preparation": "chopped",
+      "basis": "estimated",
+      "evidence": "some chopped cabbage",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/11/minestrone-soup-is-once-in-lifetime.html",
+      "amount_note": "Video: 'some chopped cabbage'. Post: '2 or 3 cups chopped cabbage'; midpoint 2 1/2 cups counted (our pick in the range). Green cabbage assumed.",
+      "t": 109.32
+    },
+    {
+      "group": "Beans and vegetables",
+      "ingredient": "chili-flakes",
+      "text": "Red pepper flakes, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some red pepper flakes",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 114.88
+    },
+    {
+      "group": "Beans and vegetables",
+      "ingredient": "italian-herb-blend",
+      "text": "1 tsp dried Italian herb blend (thyme, oregano, rosemary, basil)",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some dry italian herbs",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2011/11/minestrone-soup-is-once-in-lifetime.html",
+      "amount_note": "Post: '1 tsp dried Italian herb blend (mine was thyme, oregano, rosemary, basil)'.",
+      "t": 116.479,
+      "qualifier": "leaves"
+    },
+    {
+      "group": "Beans and vegetables",
+      "ingredient": "salt",
+      "text": "A big pinch of salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "a big pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('a big pinch'; post: salt to taste). 1/2 tsp is our estimate for a big pot of soup (house rule 4).",
+      "t": 119.68
+    },
+    {
+      "group": "Beans and vegetables",
+      "ingredient": "chickpeas-canned",
+      "text": "One 15 oz can garbanzo beans, drained and rinsed",
+      "quantity": 240,
+      "unit": "g",
+      "preparation": "drained and rinsed",
+      "basis": "estimated",
+      "evidence": "a can of drained and rinsed garbanzo beans",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a can'; post: '1 (15-oz) can garbanzo beans, drained'. A 15 oz can drains to about 240 g (our conversion; same figure as the Moroccan beef stew file).",
+      "t": 123.479
+    },
+    {
+      "group": "Beans and vegetables",
+      "ingredient": "water",
+      "text": "More water, whenever the soup gets too thick",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "you'll notice me adding water here",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 181.76
+    },
+    {
+      "group": "Greens and pasta",
+      "ingredient": "swiss-chard",
+      "text": "1 big bunch Swiss chard, washed well, stems diced and leaves chopped",
+      "quantity": 340,
+      "unit": "g",
+      "preparation": "stems finely diced, leaves roughly chopped",
+      "basis": "estimated",
+      "evidence": "a nice big bunch of swiss chard",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a nice big bunch'; post: '1 bunch swiss chard, chopped'. No weight given; 340 g (12 oz) for a big bunch is our estimate.",
+      "t": 154.4
+    },
+    {
+      "group": "Greens and pasta",
+      "ingredient": "black-pepper",
+      "text": "Black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "i added some black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 230.519
+    },
+    {
+      "group": "Greens and pasta",
+      "ingredient": "salt",
+      "text": "More salt, to taste, before the pasta goes in",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "i tasted for salt and added more salt",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount ('added more salt'). 1/4 tsp is our estimate (house rule 4).",
+      "t": 233.4
+    },
+    {
+      "group": "Greens and pasta",
+      "ingredient": "pasta-dry",
+      "text": "2/3 cup dry ditalini",
+      "quantity": "2/3",
+      "unit": "cup",
+      "qualifier": "elbow",
+      "basis": "stated",
+      "evidence": "like 2/3 of a cup here is enough",
+      "t": 222.36
+    },
+    {
+      "group": "To serve",
+      "ingredient": "olive-oil",
+      "text": "Extra virgin olive oil, drizzled over each bowl",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some extra virgin olive oil just drizzle it right over the top",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 264.56
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parmigiano-reggiano",
+      "text": "A light dusting of grated Parmigiano-Reggiano",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a light dusting of regano parmesan",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 273.84
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parsley",
+      "text": "Chopped fresh Italian parsley",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some italian parsley",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 282.8
+    }
+  ],
+  "steps": [
+    {
+      "t": 19,
+      "text": "In a Dutch oven over medium heat, cook the chopped pancetta in the olive oil until it is just about to brown."
+    },
+    {
+      "t": 35,
+      "text": "Add the onion and celery and cook about 4 minutes, until the onion starts to turn translucent."
+    },
+    {
+      "t": 53,
+      "text": "Stir in the minced garlic and cook about 1 minute without letting it brown."
+    },
+    {
+      "t": 64,
+      "text": "Add the chicken broth, the water and the plum tomatoes crushed by hand, and bring to a simmer."
+    },
+    {
+      "t": 87,
+      "text": "Shell the cranberry beans from their pods and add them with the cabbage, red pepper flakes, dried herbs, a big pinch of salt and the drained, rinsed garbanzo beans."
+    },
+    {
+      "t": 137,
+      "text": "Once it simmers, lower the heat to medium-low and cook about 45 minutes, until the cranberry beans are tender, adding water whenever it gets too thick."
+    },
+    {
+      "t": 151,
+      "text": "Meanwhile wash the Swiss chard very thoroughly, dice the stems and roughly chop the leaves."
+    },
+    {
+      "t": 193,
+      "text": "When the beans are tender, stir in the chard and simmer about 15 minutes."
+    },
+    {
+      "t": 227,
+      "text": "Season with black pepper and salt before the pasta goes in, so the soup is fully seasoned."
+    },
+    {
+      "t": 240,
+      "text": "Add the ditalini, raise the heat to medium-high to keep a good simmer, and cook about 15 minutes, until the pasta is tender."
+    },
+    {
+      "t": 255,
+      "text": "Ladle into hot bowls and finish with a drizzle of extra virgin olive oil, a little grated Parmigiano-Reggiano and some parsley; serve with bread."
+    }
+  ]
+}

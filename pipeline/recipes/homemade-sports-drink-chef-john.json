@@ -1,0 +1,183 @@
+{
+  "slug": "homemade-sports-drink-chef-john",
+  "market": "US",
+  "title": "Homemade Honey-Citrus Sports Drink",
+  "summary": "A homemade electrolyte drink: honey, pink salt and a pinch of cayenne dissolved in warm water, then mixed with fresh orange, lime and lemon juice and cold water. Less sweet than the bottled kind.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/kehS5f3Fe5I.json"
+  },
+  "cuisine": "American",
+  "course": "drink",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 9,
+  "servings_basis": "estimated",
+  "prep_minutes": 10,
+  "cook_minutes": 2,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Make Your Own Sports Drink!  How to Make \"Greaterade\" - Homemade Sports Drink Recipe' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2016/03/homemade-sports-drink-because.html ('Homemade Sports Drink – Because Greaterade > Gatorade'; 'Ingredients for about 9 cups of Greaterade'; no servings or times). Servings: 9 one-cup servings, our estimate from the post's yield of about 9 cups. Times are our estimates: about 10 minutes to measure and squeeze the citrus, and a few minutes to warm the base (he says it takes about a minute); the base then cools to room temperature, which is not in the times. Amounts: the video states only the first cup of water; the rest comes from the post. Water: the post's 8 cups in all, split into the 1 cup for the base and the remaining 7. Juice: the video says to aim for about a cup of juice 'or a little bit over'; the post's 3/4 cup orange juice plus 2 limes and 2 lemons is used (the lime and lemon yields come from the per-fruit juice weights). Salt: Himalayan pink salt (he used a rounded 1/2 tsp of coarse salt; the post's 1/2 tsp fine is entered) with the table-salt record, not the curing-salt record. Cayenne: 'pinch' in the post, entered as one pinch. Calcium magnesium powder: an optional supplement that he does add (3/4 tsp per the post); listed but not counted, as it is not a food and has no USDA record, so calcium and magnesium are understated. Sugar is mentioned as an alternative to honey and not counted. He says it is less sweet than the commercial drink and invites adjusting sweetness, salt and juice.",
+  "ingredients": [
+    {
+      "group": "Base",
+      "ingredient": "water",
+      "text": "1 cup water, to dissolve the base",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "adding one cup of water",
+      "t": 32.599
+    },
+    {
+      "group": "Base",
+      "ingredient": "honey",
+      "text": "3 Tbsp honey",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "in my case honey",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/03/homemade-sports-drink-because.html",
+      "amount_note": "Video: honey, no amount. Post: '3 tablespoons honey, or other sweetener to taste'.",
+      "t": 43.12
+    },
+    {
+      "group": "Base",
+      "ingredient": "sugar",
+      "text": "Sugar, instead of the honey",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "you could certainly use regular sugar",
+      "in_nutrition": false,
+      "excluded_reason": "alternative",
+      "t": 44.76
+    },
+    {
+      "group": "Base",
+      "ingredient": "salt",
+      "text": "1/2 tsp fine Himalayan pink salt",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "himalayan pink salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/03/homemade-sports-drink-because.html",
+      "amount_note": "Post: '1/2 teaspoon fine Himalayan pink salt (mine was coarsely ground, so I used a rounded 1/2 teaspoon), or sea salt (or any pure salt)'. Entered as 1/2 tsp of fine salt with the table-salt record; Himalayan pink salt is ordinary rock salt, not curing salt (the post says so).",
+      "t": 66.84
+    },
+    {
+      "group": "Base",
+      "ingredient": "calcium-magnesium-powder",
+      "text": "3/4 tsp calcium magnesium powder",
+      "quantity": "3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a powdered calcium and magnesium supplement",
+      "in_nutrition": false,
+      "excluded_reason": "dietary supplement, no USDA food record",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/03/homemade-sports-drink-because.html",
+      "amount_note": "He adds it in the video ('optional but easy to find'). Post: '3/4 teaspoon calcium magnesium powder'. Not counted: a supplement, with no USDA food record.",
+      "t": 81.799
+    },
+    {
+      "group": "Base",
+      "ingredient": "cayenne",
+      "text": "A pinch of cayenne",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a little touch of cayenne",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/03/homemade-sports-drink-because.html",
+      "amount_note": "Video: 'a little touch'. Post: 'pinch cayenne'; entered as one pinch (house rule 17).",
+      "t": 95.36
+    },
+    {
+      "group": "Juice",
+      "ingredient": "orange-juice",
+      "text": "3/4 cup freshly squeezed orange juice, strained",
+      "quantity": "3/4",
+      "unit": "cup",
+      "preparation": "strained",
+      "basis": "stated",
+      "evidence": "start with some orange juice",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/03/homemade-sports-drink-because.html",
+      "amount_note": "Video: orange juice, strained of pulp, no amount. Post: '3/4 cup freshly squeezed orange juice'.",
+      "t": 141.12
+    },
+    {
+      "group": "Juice",
+      "ingredient": "lime-juice",
+      "text": "Juice of 2 limes",
+      "quantity": 2,
+      "unit": "lime",
+      "qualifier": "yields",
+      "preparation": "juiced",
+      "basis": "stated",
+      "evidence": "a couple limes",
+      "amount_note": "Video: 'a couple limes'; post: '2 limes, juiced'.",
+      "t": 156.44
+    },
+    {
+      "group": "Juice",
+      "ingredient": "lemon-juice",
+      "text": "Juice of 2 lemons",
+      "quantity": 2,
+      "unit": "lemon",
+      "qualifier": "yields",
+      "preparation": "juiced",
+      "basis": "stated",
+      "evidence": "a couple nice juicy lemons",
+      "amount_note": "Video: 'a couple nice juicy lemons'; post: '2 lemons, juiced'.",
+      "t": 157.84
+    },
+    {
+      "group": "Finish",
+      "ingredient": "water",
+      "text": "7 cups cold water (the rest of the 8 cups)",
+      "quantity": 7,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "dump in the rest of the water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/03/homemade-sports-drink-because.html",
+      "amount_note": "Post: '8 cups fresh cold water' in all; 1 cup goes into the base (line above), so the rest is 7 cups.",
+      "t": 178.68
+    }
+  ],
+  "steps": [
+    {
+      "t": 33,
+      "text": "Put 1 cup of the water in a small pot and add the honey, salt, calcium-magnesium powder and a pinch of cayenne."
+    },
+    {
+      "t": 103,
+      "text": "Whisk over low heat for about a minute, just until everything dissolves; do not let it simmer. Let the base cool to room temperature."
+    },
+    {
+      "t": 132,
+      "text": "Squeeze and strain the orange juice, then squeeze in the limes and lemons, for a little over a cup of juice in all."
+    },
+    {
+      "t": 172,
+      "text": "Stir the juice and the rest of the cold water into the cooled base. Taste and adjust the sweetness, salt or juice."
+    },
+    {
+      "t": 224,
+      "text": "Keep it in a pitcher in the fridge, or pour it into bottles to take along."
+    }
+  ]
+}

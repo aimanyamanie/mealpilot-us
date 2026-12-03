@@ -1,0 +1,308 @@
+{
+  "slug": "chicken-parmesan-chef-john",
+  "market": "US",
+  "title": "Chicken Parmesan with Ricotta-Cheddar Topping",
+  "summary": "Pounded chicken breasts breaded on a single plate, shallow-fried in olive oil, then topped with a ricotta and sharp cheddar spread and Parmigiano instead of mozzarella and baked in a very hot oven. Served on a ring of marinara.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/9C-vBXhaRgE.json"
+  },
+  "cuisine": "Italian-American",
+  "course": "main",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "servings_basis": "stated",
+  "prep_minutes": 20,
+  "cook_minutes": 20,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'New & Improved Chicken Parmesan - Chicken Parm Recipe' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2016/04/new-improved-chicken-parmesan-this-is.html ('For 2 portions'; no times). Servings: 2, one breast each (stated by the post). The video says almost no amounts, so the post supplies them; the post's ingredients match what he cooks. Times are our estimates: about 20 minutes hands-on (pounding, seasoning, plate breading, mixing the cheese spread) and about 20 minutes cooking (heating the oil, 2-3 minutes per side frying, then 10-12 minutes at 500°F, stated). The breaded cutlets can wait in the fridge before frying (not timed). Chicken: the post says 2 large boneless, skinless breasts with no weight; 8 oz each (16 oz total) is our estimate. Salt for the chicken: kosher salt with no amount ('to taste' in the post); 1/2 tsp for both breasts is our estimate (house rule 4); black pepper for the chicken is not counted. Breading (house rule 3): flour (post 1/2 cup) and plain dry breadcrumbs (post 3/4 cup) counted at 25% as a dry dredge, the single beaten egg at 50% as an egg wash. He sprinkles the flour and pours the egg directly on the plate to waste less, so 25% may understate the flour that sticks; we keep the house rule. Frying: the caption reads 'about a/ inch of olive oil', which we read as about 1/4 inch; the post says only 'olive oil for frying'. The oil is not served with the food, so it is treated as frying oil (house rule 2): excluded, with absorbed oil at 10% of the raw fried weight (arithmetic in the line). Cheese spread (post amounts): 1/2 cup ricotta, 1/2 cup shredded sharp white cheddar, 1/2 tsp olive oil, a pinch of cayenne; salt and pepper are 'to taste' in the post and 'a little pinch' each in the video, counted as 1 pinch each (estimated). The post suggests provolone, fontina or gruyere instead of cheddar, or veal instead of chicken (not counted). Parmigiano on top: 2 Tbsp grated (post). The final drizzle of olive oil over the tops has no amount and is excluded. Marinara: the post says only 'serve with hot marinara sauce' and the video plates the chicken on a pool of sauce (he recommends a ring instead); no amount or recipe is given. Because the sauce is a core part of chicken parm, we count 1/2 cup per portion (1 cup in total), our estimate, using the store-bought marinara record as the proxy (house rule 23 judgment call). Chopped Italian parsley is a garnish with no amount and is excluded.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "ingredient": "chicken-breast-boneless",
+      "text": "2 large boneless, skinless chicken breasts (about 8 oz each), pounded to an even thickness",
+      "quantity": 16,
+      "unit": "oz",
+      "preparation": "pounded between plastic to the thickness of the thin end",
+      "basis": "estimated",
+      "evidence": "pound our boneless skinless chicken breast",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: '2 large boneless, skinless chicken breasts'; the video does two breasts. No weight in either; 8 oz per large breast is our estimate: 2 x 8 = 16 oz.",
+      "t": 37.8
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "kosher-salt",
+      "text": "Kosher salt, to taste",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "season those up with kosher salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'salt ... to taste'; video: kosher salt, no amount. 1/2 tsp for both breasts (both sides) is our estimate (house rule 4).",
+      "t": 83.079
+    },
+    {
+      "group": "Chicken",
+      "ingredient": "black-pepper",
+      "text": "Freshly ground black pepper, to taste",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "some freshly ground black pepper",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 85.24
+    },
+    {
+      "group": "Breading",
+      "ingredient": "flour-all-purpose",
+      "text": "1/2 cup flour, sprinkled and pressed onto both sides",
+      "quantity": "1/8",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "sprinkle over and press in the flour",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: '1/2 cup flour'. 25% counted as dry dredge that sticks (house rule 3): 1/8 cup.",
+      "t": 93.88
+    },
+    {
+      "group": "Breading",
+      "ingredient": "egg",
+      "text": "1 egg, beaten and poured over the floured chicken",
+      "quantity": "1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "simply beat one single egg",
+      "amount_source": "our_estimate",
+      "amount_note": "Video and post: 1 beaten egg (size not given; large assumed). Egg wash counted at 50% (house rule 3): 1/2 egg.",
+      "t": 131.959
+    },
+    {
+      "group": "Breading",
+      "ingredient": "breadcrumbs",
+      "text": "3/4 cup plain dry breadcrumbs",
+      "quantity": "3/16",
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "some plain dry breadcrumbs",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: '3/4 cup plain bread crumbs'. 25% counted as dry dredge that sticks (house rule 3): 3/16 cup.",
+      "t": 163.92
+    },
+    {
+      "group": "Frying",
+      "ingredient": "olive-oil",
+      "text": "Olive oil for shallow-frying (about 1/4 inch deep)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "fry these in about a/ inch of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "frying oil; absorbed oil counted separately",
+      "t": 203.04
+    },
+    {
+      "group": "Frying",
+      "ingredient": "olive-oil",
+      "text": "Absorbed frying oil (our estimate)",
+      "quantity": 51.6,
+      "unit": "g",
+      "basis": "estimated",
+      "evidence": "fry these in about a/ inch of olive oil",
+      "amount_source": "our_estimate",
+      "amount_note": "10% of the raw fried weight (house rule 2). Chicken 16 oz = 453.6 g + salt 1.5 g (1/2 tsp kosher at 3 g/tsp) + counted coating: flour 15.6 g (1/8 cup at 125 g/cup) + egg 25 g + breadcrumbs 20.25 g (3/16 cup at 108 g/cup) = 515.95 g; x 10% = 51.6 g.",
+      "t": 203.04
+    },
+    {
+      "group": "Cheese spread",
+      "ingredient": "ricotta",
+      "text": "1/2 cup ricotta cheese",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "creamy and delicious Rota cheese",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/04/new-improved-chicken-parmesan-this-is.html",
+      "amount_note": "No amount in the video; post cheese-spread line: '1/2 cup ricotta cheese'. Whole-milk ricotta assumed.",
+      "t": 252.519
+    },
+    {
+      "group": "Cheese spread",
+      "ingredient": "cheddar",
+      "text": "1/2 cup shredded sharp white cheddar",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "shredded",
+      "basis": "stated",
+      "evidence": "the Tangy sharpness of cheddar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/04/new-improved-chicken-parmesan-this-is.html",
+      "amount_note": "No amount in the video; post: '1/2 cup shredded sharp white cheddar'.",
+      "t": 257.44
+    },
+    {
+      "group": "Cheese spread",
+      "ingredient": "black-pepper",
+      "text": "A pinch of freshly ground black pepper",
+      "quantity": 1,
+      "unit": "pinch",
+      "qualifier": "ground",
+      "basis": "estimated",
+      "evidence": "a little pinch of freshly ground black pepper",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a little pinch'; post: 'to taste'. Counted as 1 pinch (house rule 17).",
+      "t": 261.4
+    },
+    {
+      "group": "Cheese spread",
+      "ingredient": "cayenne",
+      "text": "A pinch of cayenne",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "as well as some cayenne",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/04/new-improved-chicken-parmesan-this-is.html",
+      "amount_note": "Video: 'some cayenne'; post: 'pinch of cayenne'. Counted as 1 pinch (house rule 17).",
+      "t": 262.88
+    },
+    {
+      "group": "Cheese spread",
+      "ingredient": "salt",
+      "text": "A little pinch of salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "a little pinch of salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Video: 'a little pinch of salt'; post: 'to taste'. Counted as 1 pinch (house rule 4).",
+      "t": 268.16
+    },
+    {
+      "group": "Cheese spread",
+      "ingredient": "olive-oil",
+      "text": "1/2 tsp olive oil",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "just a tiny drizzle of olive oil",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/04/new-improved-chicken-parmesan-this-is.html",
+      "amount_note": "Video: 'a tiny drizzle'; post cheese-spread line: '1/2 teaspoon olive oil'.",
+      "t": 269.96
+    },
+    {
+      "group": "Topping",
+      "ingredient": "parmigiano-reggiano",
+      "text": "2 Tbsp grated Parmigiano-Reggiano, for the top",
+      "quantity": 2,
+      "unit": "tbsp",
+      "qualifier": "grated",
+      "basis": "stated",
+      "evidence": "a nice dusting of real Pano regano",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2016/04/new-improved-chicken-parmesan-this-is.html",
+      "amount_note": "Video: 'a nice dusting'; post: '2 tablespoons Parmigiano-Reggiano for the top'.",
+      "t": 337.52
+    },
+    {
+      "group": "Topping",
+      "ingredient": "olive-oil",
+      "text": "A little drizzle of olive oil over the tops",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "those tops a little drizzle of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 354.12
+    },
+    {
+      "group": "To serve",
+      "ingredient": "marinara-sauce",
+      "text": "Hot marinara sauce, for serving (about 1/2 cup per portion)",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "estimated",
+      "evidence": "transferred that chicken onto my sauce",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'Serve with hot marinara sauce', no amount; the video plates the chicken on a pool of sauce. 1/2 cup per portion x 2 = 1 cup is our estimate (core part of the dish, house rule 23). Store-bought marinara record as proxy; he gives no sauce recipe.",
+      "t": 396.72
+    },
+    {
+      "group": "To serve",
+      "ingredient": "parsley",
+      "text": "Chopped Italian parsley, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "freshly chopped Italian parsley",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 400.28
+    }
+  ],
+  "steps": [
+    {
+      "t": 36,
+      "text": "Put the chicken breasts between two sheets of plastic and pound mostly the thick end, gently, until each breast is about as thin as its narrow end all over."
+    },
+    {
+      "t": 83,
+      "text": "Season both sides with kosher salt and black pepper."
+    },
+    {
+      "t": 93,
+      "text": "Leave the breasts on the plate, sprinkle flour over them and press it in, then turn and flour the other side. Brush off the excess."
+    },
+    {
+      "t": 130,
+      "text": "Beat one egg, pour it over the floured chicken on the same plate, and spread it with your fingers or a pastry brush until every floured spot is coated."
+    },
+    {
+      "t": 161,
+      "text": "Move the chicken into plain dry breadcrumbs, scatter more crumbs on top and press them in firmly on both sides and the edges. Refrigerate on a clean plate if you are breading ahead."
+    },
+    {
+      "t": 201,
+      "text": "Heat about 1/4 inch of olive oil over medium-high heat until the tip of a cutlet sizzles on contact, then fry the chicken 2 to 3 minutes per side until crisp and golden, flipping carefully so the crust stays on."
+    },
+    {
+      "t": 236,
+      "text": "Move the cutlets to a foil-lined baking sheet."
+    },
+    {
+      "t": 251,
+      "text": "Stir together the ricotta, shredded sharp cheddar, a pinch each of black pepper, cayenne and salt, and a small drizzle of olive oil."
+    },
+    {
+      "t": 304,
+      "text": "Divide the cheese mixture between the cutlets and spread it out a little, leaving some of the crispy crust showing. Do not put sauce under the cheese."
+    },
+    {
+      "t": 338,
+      "text": "Dust the tops with grated Parmigiano-Reggiano and drizzle with a little olive oil."
+    },
+    {
+      "t": 357,
+      "text": "Bake in the center of a 500°F oven for 10 to 12 minutes, until the cheese has melted and the chicken is cooked through. No resting is needed."
+    },
+    {
+      "t": 377,
+      "text": "Spoon hot marinara in a ring on each plate (not a full pool, so the bottom crust stays crisp), set the chicken in the middle and finish with chopped Italian parsley."
+    }
+  ]
+}

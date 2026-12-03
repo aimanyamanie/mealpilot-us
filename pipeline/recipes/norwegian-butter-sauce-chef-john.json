@@ -1,0 +1,130 @@
+{
+  "slug": "norwegian-butter-sauce-chef-john",
+  "market": "US",
+  "title": "Norwegian Butter Sauce (Sandefjordsmør)",
+  "summary": "A stable, creamy lemon butter sauce for fish: lemon juice is reduced almost dry, cream is reduced until it coats a spoon, then cold butter is whisked in and finished with cayenne and chopped parsley.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Pm0JqeChb_Q.json"
+  },
+  "cuisine": "Norwegian",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 4,
+  "servings_basis": "stated",
+  "prep_minutes": 5,
+  "cook_minutes": 12,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Norwegian Butter Sauce Recipe - How to Make Sandefjordsmør' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2017/02/norwegian-butter-sauce-better-know-as.html ('Ingredients for 4 servings'; no times). Servings: 4, stated by the post (a sauce for four portions of fish). Times are our estimates: a couple of minutes to reduce the lemon juice (stated), 5 to 6 minutes to reduce the cream (stated), and a few minutes to whisk in the butter, so about 12 minutes of cooking and 5 minutes to juice the lemons, cube the butter and chop the parsley. Amounts: 'a couple lemons' is said in the video; the cream, butter and parsley amounts come from the post. Lemon juice is reduced almost to nothing; the juice of 2 lemons is counted, as reducing removes only water. Salt: the post says 'salt and cayenne to taste'; he adds salt on camera, counted as 1/4 tsp (our estimate, house rule 4), and cayenne (used in place of the traditional white pepper), counted as 1 pinch (our estimate). Herbs: parsley is used; he says cilantro, dill or tarragon work too (alternatives, not counted). Not counted: the optional extra squeeze of lemon at the end and the extra pinch of parsley used as a garnish on the plate (no amounts). He serves it over pan-roasted salmon fillets cooked in butter, with turned potatoes; the salmon is shown only in passing with no amounts, so it is not written up as a recipe (house rule 24).",
+  "ingredients": [
+    {
+      "group": "Sauce",
+      "ingredient": "lemon-juice",
+      "text": "Juice of 2 lemons",
+      "quantity": 2,
+      "unit": "lemon",
+      "qualifier": "yields",
+      "basis": "stated",
+      "evidence": "a couple lemons",
+      "amount_note": "Video: 'a couple lemons'; post: '2 lemons, juiced'. Reduced almost dry; the full juice is counted.",
+      "t": 35.719
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "heavy-cream",
+      "text": "1/2 cup heavy cream",
+      "quantity": "1/2",
+      "unit": "cup",
+      "qualifier": "fluid",
+      "basis": "stated",
+      "evidence": "dump in our cream",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/norwegian-butter-sauce-better-know-as.html",
+      "amount_note": "Post: '1/2 cup heavy cream'. Reduced by about half; the full amount is counted.",
+      "t": 99.88
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "butter-unsalted",
+      "text": "5 Tbsp cold unsalted butter (grass-fed if possible), cubed",
+      "quantity": 5,
+      "unit": "tbsp",
+      "preparation": "cold, cut in cubes",
+      "basis": "stated",
+      "evidence": "start whisking in our butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/norwegian-butter-sauce-better-know-as.html",
+      "amount_note": "Post: '5 tablespoons cold unsalted, grass-fed butter, cut in cubes'.",
+      "t": 131.48
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "salt",
+      "text": "1/4 tsp salt",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "go ahead and add...some salt",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'salt and cayenne to taste'. He salts the sauce on camera; 1/4 tsp is our estimate (house rule 4).",
+      "t": 195.44
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "cayenne",
+      "text": "1 pinch cayenne",
+      "quantity": 1,
+      "unit": "pinch",
+      "basis": "estimated",
+      "evidence": "also known as cayenne",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'salt and cayenne to taste'. Counted as 1 pinch (house rule 4).",
+      "t": 202.84
+    },
+    {
+      "group": "Sauce",
+      "ingredient": "parsley",
+      "text": "2 generous Tbsp chopped Italian parsley",
+      "quantity": 2,
+      "unit": "tbsp",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "stir in our...freshly cho parsley",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/norwegian-butter-sauce-better-know-as.html",
+      "amount_note": "Post: '2 generous tablespoons chopped Italian parsley'; entered as 2 Tbsp.",
+      "t": 205.84
+    }
+  ],
+  "steps": [
+    {
+      "t": 45,
+      "text": "Squeeze the lemons into a small saucepan and reduce the juice over medium heat until it has almost, but not quite, disappeared. Watch it closely so it doesn't burn."
+    },
+    {
+      "t": 100,
+      "text": "Pour in the cream, raise the heat to medium-high and reduce for 5 to 6 minutes, until it is thick enough to coat the back of a spoon."
+    },
+    {
+      "t": 128,
+      "text": "Turn the heat to low and whisk in the cold butter two or three cubes at a time, adding more only as each batch emulsifies, until all of it is in."
+    },
+    {
+      "t": 194,
+      "text": "Season with salt and a little cayenne, then stir in the chopped parsley."
+    },
+    {
+      "t": 228,
+      "text": "Taste for salt and add a squeeze more lemon if you like. Keep the sauce in a warm spot (not on direct heat) until serving, and spoon it generously over cooked fish."
+    }
+  ]
+}

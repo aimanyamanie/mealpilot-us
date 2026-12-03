@@ -1,0 +1,166 @@
+{
+  "slug": "no-knead-french-baguette-chef-john",
+  "market": "US",
+  "title": "No-Knead French Baguettes",
+  "summary": "A very wet, four-ingredient no-knead dough with only a pinch of yeast, risen overnight, rolled into four small baguettes and baked very hot with steam and misting for a thin, crackly crust and a light, chewy crumb.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Q2rLPq8oYCc.json"
+  },
+  "cuisine": "French",
+  "course": "side",
+  "meal_slots": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 20,
+  "cook_minutes": 15,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'French Baguette - How to Make Baguettes at Home - No-Knead French Bread Recipe' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2013/10/perfect-french-baguette-at-home-only.html ('For 4 smaller or 2 large baguette': 1/4 tsp dry active yeast (he used Fleischmann's RapidRise), 1 1/2 cups water (325 grams), 1 3/4 tsp salt, 18 oz by weight all-purpose flour (500 grams), about 4 cups; rise 12-14 hours, shape, rise 1 to 1 1/2 hours, bake at 550 F about 15 minutes; no servings or prep time). The captions are auto-generated. The video states only the yeast (1/4 tsp, matching the post); water, salt and flour amounts come from the post, entered in its US units (he insists on weighing, so the flour is the post's 18 oz weight rather than 'about 4 cups'). Yeast type: the post says dry active yeast but he used RapidRise (instant); the instant/active dry yeast record covers both. Servings: the batch makes 4 small baguettes (or 2 large), about 825 g of dough; 8 servings of half a small baguette each is our estimate (house rule 15 would also allow 4 servings of one small baguette; we halved it because a whole small baguette is roughly 100 g of flour). Not counted: the flour for the work surface, hands, loaf tops and plastic wrap (dusting flour, house rule 15), the cornmeal on the baking mat (no amount; he wipes off the excess; house rule 23), the pan of water and the misting water (steam, not food), and the butter he spreads on a slice (serving suggestion, no amount). Times: the bake is about 15 minutes at 550 F (stated in the post; the captions' 'about 50 minutes total' is a caption error for 15); 20 minutes of hands-on mixing, shaping and slashing is our estimate. Rising: 12-14 hours in a turned-off oven until doubled, then 1 to 1 1/2 hours after shaping under floured plastic; cool completely before slicing. These are in the notes, not in prep (house rule 13). He bakes two loaves at a time on a half sheet pan.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "1/4 tsp dry yeast (active dry or instant)",
+      "quantity": "1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "small amount of yeast that's just a quarter teaspoon",
+      "t": 39.2
+    },
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "1 1/2 cups (325 g) room-temperature water",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "room temperature water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/10/perfect-french-baguette-at-home-only.html",
+      "amount_note": "Post: '1 1/2 cups water (325 grams)'. The video gives no amount.",
+      "t": 43.68
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "1 3/4 tsp salt",
+      "quantity": "1 3/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "going to add in some salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/10/perfect-french-baguette-at-home-only.html",
+      "amount_note": "Post: '1 3/4 tsp salt' (salt type not named, so table salt). The video gives no amount.",
+      "t": 54.719
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "18 oz (500 g) all-purpose flour, about 4 cups",
+      "quantity": 18,
+      "unit": "oz",
+      "basis": "stated",
+      "evidence": "regular all-purpose flour",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/10/perfect-french-baguette-at-home-only.html",
+      "amount_note": "Post: '18 oz by weight all-purpose flour (500 grams), about 4 cups'. He insists on weighing, so the weight is used. The video gives no amount.",
+      "t": 60.48
+    },
+    {
+      "group": "Shaping and baking",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour, for the work surface, hands, loaf tops and plastic wrap",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "very well-floured work surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 135.12
+    },
+    {
+      "group": "Shaping and baking",
+      "ingredient": "cornmeal",
+      "text": "Cornmeal, to dust the baking mat (excess wiped off)",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "dust with cornmeal",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 178.879
+    },
+    {
+      "group": "To serve",
+      "ingredient": "butter-unsalted",
+      "text": "Butter, to spread on the bread",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "put some butter on it",
+      "in_nutrition": false,
+      "excluded_reason": "serving suggestion, amount not stated",
+      "t": 432.0
+    }
+  ],
+  "steps": [
+    {
+      "t": 38,
+      "text": "Stir the yeast into room-temperature water in a mixing bowl (no need to let it sit), then add the salt and the all-purpose flour."
+    },
+    {
+      "t": 63,
+      "text": "Mix with a wooden spoon, working the dough against the sides of the bowl, until it is a very thick, very sticky dough that pulls away from the bowl."
+    },
+    {
+      "t": 101,
+      "text": "Cover with plastic and a towel and leave in a turned-off oven for 12-14 hours, until doubled."
+    },
+    {
+      "t": 121,
+      "text": "Scrape the dough out onto a well-floured surface to knock out the air, flour the top and your hands, pat it into a rectangle and cut it into 4 roughly equal pieces."
+    },
+    {
+      "t": 175,
+      "text": "Line a half sheet pan with a baking mat and dust it with cornmeal."
+    },
+    {
+      "t": 185,
+      "text": "Lightly flour each piece, roll it up, then roll it under your fingers from the center outward into a long thin loaf. Place seam side down on the pan; wipe away the loose cornmeal with a damp paper towel."
+    },
+    {
+      "t": 245,
+      "text": "Dust the loaves generously with flour, drape loosely with floured plastic wrap and let rise 1 to 1 1/2 hours, until almost doubled."
+    },
+    {
+      "t": 288,
+      "text": "Heat the oven to 550 F (or its highest setting) with a pan of water on the bottom rack."
+    },
+    {
+      "t": 305,
+      "text": "Snip angled cuts along each loaf with scissors held upright and press the points down. Mist the loaves with water."
+    },
+    {
+      "t": 346,
+      "text": "Bake about 15 minutes, misting the loaves quickly at about 5 minutes and again at about 10 minutes, turning the pan at the second misting, until well browned."
+    },
+    {
+      "t": 394,
+      "text": "Cool completely on a rack before slicing with a serrated knife."
+    }
+  ]
+}

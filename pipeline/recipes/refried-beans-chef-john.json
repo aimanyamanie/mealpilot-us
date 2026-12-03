@@ -1,0 +1,223 @@
+{
+  "slug": "refried-beans-chef-john",
+  "market": "US",
+  "title": "Refried Pinto Beans with Lard",
+  "summary": "Soaked pinto beans simmered with garlic and epazote, then mashed in lard with browned onion, serrano and chipotle, loosened with the bean cooking liquid until smooth and well seasoned.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Al7F5xG4rAw.json"
+  },
+  "cuisine": "Mexican",
+  "course": "side",
+  "meal_slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 15,
+  "cook_minutes": 120,
+  "times_basis": "estimated",
+  "difficulty": "easy",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Ultimate Refried Beans - How to Make Refried Beans for Nachos & Burritos' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2017/02/refried-beans-cooked-well-not-twice.html ('Ingredients for 8 portions refried beans'; simmer the beans 1 1/2 to 2 hours; no prep time). The captions are auto-generated (the serrano is captioned 'Sano pepper'). The video states the beans (1 lb) and the lard (1/2 cup), matching the post. From the post: 1/2 tsp dried epazote (the video's 'a couple pinches' is not a measured amount), 4 garlic cloves, 9 cups water, 1 1/2 cups diced onion, 2 tsp kosher salt, 2 Tbsp minced serrano, 1 tsp ground chipotle. Water: all 9 cups are entered because he adds all the reserved cooking liquid back ('I generally use it all'); some boils off, and water carries no nutrients. Final salt: he stirs in more salt at the end ('fairly generous seasoning', post) with no amount; it is entered as to taste and not counted, so sodium is understated. Proxy: epazote uses the new slug epazote-dried (dried oregano is his named substitute and the fallback record). Serrano uses the fresh green chili record. Not counted: the queso fresco crumbled on top and the marjoram sprig (garnish, no amount). Variation mentioned, not entered: loosening the beans for nachos and topping with cheese and sliced peppers under the broiler (no amounts). Times: soak the beans in cold water overnight (10-12 hours; he calls it possibly optional), not in prep (house rule 13); the 1 1/2 hour simmer is stated, and about 30 minutes for the onion and the mashing is our estimate, so cook time 120 minutes is estimated; 15 minutes hands-on prep is our estimate.",
+  "ingredients": [
+    {
+      "group": "Beans",
+      "ingredient": "pinto-beans-dry",
+      "text": "1 lb dry pinto beans, soaked overnight and drained",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "one pound of pinto beans",
+      "t": 30.199
+    },
+    {
+      "group": "Beans",
+      "ingredient": "garlic",
+      "text": "4 whole peeled garlic cloves",
+      "quantity": 4,
+      "unit": "clove",
+      "basis": "stated",
+      "evidence": "some peeled garlic",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/refried-beans-cooked-well-not-twice.html",
+      "amount_note": "Post: '4 whole garlic cloves'. The video gives no amount.",
+      "t": 55.32
+    },
+    {
+      "group": "Beans",
+      "ingredient": "epazote-dried",
+      "text": "1/2 tsp dried epazote (or dried oregano)",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a couple pinches of that",
+      "amount_note": "Post: '1/2 teaspoon dry epazote, or teaspoon of dried oregano'. The video says 'a couple pinches', which is not a measured amount (a pinch is our estimate under the guide), so the post's 1/2 tsp is used.",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/refried-beans-cooked-well-not-twice.html",
+      "t": 66.64,
+      "qualifier": "leaves"
+    },
+    {
+      "group": "Beans",
+      "ingredient": "water",
+      "text": "9 cups cold water (all of the cooking liquid goes back into the beans)",
+      "quantity": 9,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "nice cold fresh ... water",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/refried-beans-cooked-well-not-twice.html",
+      "amount_note": "Post: '9 cups cold water' and 'reserved bean liquid, as needed (I usually use all of it)'. The video gives no amount.",
+      "t": 77.88
+    },
+    {
+      "group": "Refrying",
+      "ingredient": "lard",
+      "text": "1/2 cup lard",
+      "quantity": "1/2",
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "melt about a half a cup of lard",
+      "t": 132.239
+    },
+    {
+      "group": "Refrying",
+      "ingredient": "onion",
+      "text": "1 1/2 cups diced onion",
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "qualifier": "chopped",
+      "preparation": "diced",
+      "basis": "stated",
+      "evidence": "toss in our diced onion",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/refried-beans-cooked-well-not-twice.html",
+      "amount_note": "Post: '1 1/2 cups diced onions'. The video gives no amount.",
+      "t": 168.159
+    },
+    {
+      "group": "Refrying",
+      "ingredient": "kosher-salt",
+      "text": "2 tsp kosher salt (with the onion)",
+      "quantity": 2,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "as well as some kosher salt",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/refried-beans-cooked-well-not-twice.html",
+      "amount_note": "Post: '2 teaspoons Kosher salt'. The video gives no amount.",
+      "t": 168.159
+    },
+    {
+      "group": "Refrying",
+      "ingredient": "green-chili",
+      "text": "2 Tbsp minced serrano pepper",
+      "quantity": 2,
+      "unit": "tbsp",
+      "qualifier": "chopped",
+      "preparation": "minced",
+      "basis": "stated",
+      "evidence": "minced up sano pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/refried-beans-cooked-well-not-twice.html",
+      "amount_note": "Post: '2 tablespoons minced Serrano pepper'. The video gives no amount (captions: 'Sano pepper').",
+      "t": 198.239
+    },
+    {
+      "group": "Refrying",
+      "ingredient": "chipotle-powder",
+      "text": "1 tsp ground chipotle",
+      "quantity": 1,
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "a little bit of dried ... chipotle pepper",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2017/02/refried-beans-cooked-well-not-twice.html",
+      "amount_note": "Post: '1 teaspoon ground chipotle'. The video gives no amount.",
+      "t": 204.92
+    },
+    {
+      "group": "Refrying",
+      "ingredient": "kosher-salt",
+      "text": "More salt, to taste, at the end",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "stirred in some salt",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated",
+      "t": 382.599
+    },
+    {
+      "group": "To serve",
+      "ingredient": "queso-fresco",
+      "text": "Crumbled queso fresco, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a little bit of queso fresco",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 408.479
+    },
+    {
+      "group": "To serve",
+      "ingredient": "marjoram-fresh",
+      "text": "Marjoram or epazote sprig, to garnish",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "by oregano i mean margam",
+      "in_nutrition": false,
+      "excluded_reason": "garnish, amount not stated",
+      "t": 420.319
+    }
+  ],
+  "steps": [
+    {
+      "t": 27,
+      "text": "Soak the pinto beans in cold water overnight (10-12 hours), then drain."
+    },
+    {
+      "t": 49,
+      "text": "Put the beans in a pot with the garlic, the dried epazote (or oregano) and the cold water. Do not salt yet."
+    },
+    {
+      "t": 87,
+      "text": "Bring to a boil over high heat, stir, then lower the heat and simmer uncovered about 1 1/2 hours, until the beans are very soft. Keep all of the cooking liquid."
+    },
+    {
+      "t": 130,
+      "text": "In a wide pan, melt the lard over medium-high heat. Add the onion and kosher salt and cook until the onion starts to brown."
+    },
+    {
+      "t": 196,
+      "text": "Stir in the serrano and ground chipotle and cook 1 minute."
+    },
+    {
+      "t": 224,
+      "text": "Lift the beans into the pan with a spider and mash about half of them with a spoon or potato masher."
+    },
+    {
+      "t": 262,
+      "text": "Lower the heat to medium and keep stirring and mashing, adding the cooking liquid a little at a time until the beans are as smooth or chunky, and as loose or thick, as you like; he uses all of the liquid."
+    },
+    {
+      "t": 366,
+      "text": "Taste and season well with more salt."
+    },
+    {
+      "t": 388,
+      "text": "Serve topped with crumbled queso fresco and a herb sprig. For nachos, keep them loose enough to spoon over chips, top with cheese and peppers, and broil."
+    }
+  ]
+}

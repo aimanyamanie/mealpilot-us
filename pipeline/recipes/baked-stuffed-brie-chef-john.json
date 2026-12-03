@@ -1,0 +1,158 @@
+{
+  "slug": "baked-stuffed-brie-chef-john",
+  "market": "US",
+  "title": "Baked Stuffed Brie with Cranberries and Walnuts (Brie en Croûte)",
+  "summary": "A small wheel of brie split in half with string, filled with chopped dried cranberries and walnuts, wrapped in puff pastry with a decorative top, frozen for an hour and baked until golden and runny inside. A holiday party appetizer.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/Tkzz9dW9Yms.json"
+  },
+  "cuisine": "French",
+  "course": "snack",
+  "meal_slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "servings_basis": "estimated",
+  "prep_minutes": 25,
+  "cook_minutes": 20,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Baked Stuffed Brie - Brie en Croute stuffed with Cranberries & Walnuts' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2015/12/baked-stuffed-brie-filled-with.html (no servings; freeze 1 hour, bake at 425°F for 20 minutes). The post gives few amounts ('handful' of each filling, 'enough puff pastry to cover'), so several lines are our estimates. Brie: the post says '1 small wheel of brie (about 6 to 8 inches is perfect)' and the video says he uses 'the smaller wheel'; no weight is given. By volume a 6-8 inch wheel about 1 1/4 inches thick would weigh roughly 1 1/4 to 2 1/2 lb, but he calls it small and fills it with only about 1/4 cup of each filling, so we count 1 lb (16 oz), our estimate at the small end; this line drives most of the nutrition and is uncertain. Servings: 8 party portions of about 2 oz brie with pastry, our estimate (the post gives none). Times: the bake is stated (20 minutes at 425°F, up to 25 if not leaking); about 25 minutes hands-on (splitting, stuffing, rolling, wrapping, decorating) is our estimate. Not in the times: the critical 1-hour freeze before baking (the post: if frozen solid, bake at 400°F for about 10 minutes longer). Cranberries: the video says 'about 1/4 cup, third of a cup' of chopped dried cranberries (he didn't measure); we count 1/4 cup, the first-named amount (judgment call; the post says only 'handful'). Walnuts: no amount in the video; the post says 'handful of chopped walnuts'; 1/4 cup chopped is our estimate, matching the cranberries he puts on the other half. Puff pastry: one thawed sheet of frozen puff pastry, rolled to 1/8 inch, with the excess trimmed off and some extra (almost frozen) pastry cut for the bunch-of-grapes design; the trimmings and the design roughly balance, so we count one standard sheet, 245 g (half of a 17.3 oz two-sheet package), our estimate. Egg wash: 1 egg beaten with 1 tsp water (stated in the video and post), brushed inside the wrap and over the outside; counted at 50% (house rule 3). Flour for the work surface is excluded (dusting flour). He suggests other fillings (any dried fruit and nuts; savory sliced ham or sauteed mushrooms; the post mentions candied pecans and caramelized mushrooms); not counted. Served with crostini and sliced fuyu persimmons, which he says are good to eat with it; neither has an amount, so both are left out.",
+  "ingredients": [
+    {
+      "group": "Stuffed brie",
+      "ingredient": "brie",
+      "text": "1 small wheel of brie (about 6 inches; about 1 lb), cold, split in half horizontally",
+      "quantity": 16,
+      "unit": "oz",
+      "preparation": "cold from the fridge, scored around the side and split in half with string",
+      "basis": "estimated",
+      "evidence": "one whole wheel libris and I'm using the smaller wheel",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: '1 small wheel of brie (about 6 to 8 inches is perfect)'; no weight in the post or video. 1 lb (16 oz) is our estimate for a small wheel (see notes).",
+      "t": 43.239
+    },
+    {
+      "group": "Stuffed brie",
+      "ingredient": "cranberries-dried",
+      "text": "About 1/4 to 1/3 cup chopped dried cranberries",
+      "quantity": "1/4",
+      "unit": "cup",
+      "preparation": "chopped",
+      "basis": "stated",
+      "evidence": "I didn't measure 1/4 cup thir of a cup of chopped dried cranberries",
+      "amount_note": "Video: 'about ... 1/4 cup, third of a cup' (not measured); we count the first-named 1/4 cup. Post: 'handful of dried cranberries, chopped'.",
+      "t": 122.039
+    },
+    {
+      "group": "Stuffed brie",
+      "ingredient": "walnuts",
+      "text": "A handful of finely chopped walnuts (about 1/4 cup)",
+      "quantity": "1/4",
+      "unit": "cup",
+      "qualifier": "chopped",
+      "preparation": "finely chopped, with a few larger chunks",
+      "basis": "estimated",
+      "evidence": "I'm going to do some walnuts",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'handful of chopped walnuts'; no amount in the video. 1/4 cup chopped is our estimate, matching the cranberries on the other half.",
+      "t": 128.479
+    },
+    {
+      "group": "Pastry",
+      "ingredient": "puff-pastry",
+      "text": "1 sheet frozen puff pastry, thawed, rolled 1/8 inch thick (plus extra for the design)",
+      "quantity": 245,
+      "unit": "g",
+      "preparation": "rolled to 1/8 inch; excess trimmed; extra cut very cold for the decoration",
+      "basis": "estimated",
+      "evidence": "a sheet of frozen puff pastry",
+      "amount_source": "our_estimate",
+      "amount_note": "Post: 'enough puff pastry to cover (1/8-inch thick), plus extra for design'; video: one sheet, trimmed, plus extra pieces for the grapes. One standard sheet = 245 g (half of a 17.3 oz package) is our estimate; trimmings and design roughly balance.",
+      "t": 176.239
+    },
+    {
+      "group": "Pastry",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour, for the work surface",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a flowered work surface with a little more flower",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 180.56
+    },
+    {
+      "group": "Egg wash",
+      "ingredient": "egg",
+      "text": "1 egg, beaten with 1 tsp water",
+      "quantity": "1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "one egg beaten with like a teaspoon of water",
+      "amount_source": "our_estimate",
+      "amount_note": "Video and post: 1 egg beaten with 1 tsp water (size not given; large assumed). Egg wash counted at 50% (house rule 3): 1/2 egg.",
+      "t": 213.84
+    },
+    {
+      "group": "Egg wash",
+      "ingredient": "water",
+      "text": "1 tsp water, for the egg wash",
+      "quantity": "1/2",
+      "unit": "tsp",
+      "basis": "estimated",
+      "evidence": "one egg beaten with like a teaspoon of water",
+      "amount_source": "our_estimate",
+      "amount_note": "Video and post: 1 tsp water in the egg wash. Counted at 50% (house rule 3): 1/2 tsp.",
+      "t": 213.84
+    }
+  ],
+  "steps": [
+    {
+      "t": 50,
+      "text": "Work with the brie straight from the fridge so it is cold and firm. Score the side all the way around, about 1/8 inch deep, starting exactly halfway up."
+    },
+    {
+      "t": 74,
+      "text": "Lay kitchen string or plain dental floss in the score line, cross the ends over once, and pull them in opposite directions to cut the wheel cleanly into two halves."
+    },
+    {
+      "t": 118,
+      "text": "Press chopped dried cranberries into the cut face of one half and chopped walnuts into the other, then put the cranberry half back on top, pressing any loose pieces back in."
+    },
+    {
+      "t": 176,
+      "text": "Roll a thawed sheet of puff pastry on a floured surface to about 1/8 inch thick. Set the brie in the center and trim off obvious excess."
+    },
+    {
+      "t": 209,
+      "text": "Beat the egg with the water. Brush some on the pastry, fold the sides up over the brie, pinch off extra dough where it overlaps so it isn't thick underneath, then flip it seam side down and gently press the sides."
+    },
+    {
+      "t": 263,
+      "text": "Move it to a pan and brush all over with egg wash. Cut decorations (for example a bunch of grapes with a stem and vine) from very cold extra puff pastry with clean cuts, place them on top and egg-wash them too. Lightly scratch the surface with a fork if you like."
+    },
+    {
+      "t": 389,
+      "text": "Freeze for exactly one hour before baking; this lets the crust brown before the cheese runs out."
+    },
+    {
+      "t": 402,
+      "text": "Bake on a parchment-lined sheet in the center of a 425°F oven for about 20 minutes (up to 25) until well browned and a little cheese starts to leak."
+    },
+    {
+      "t": 445,
+      "text": "Move it straight to a platter or board, no cooling needed, and serve with crostini (and sliced fuyu persimmons if you like)."
+    }
+  ]
+}

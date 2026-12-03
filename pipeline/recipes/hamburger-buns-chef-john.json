@@ -1,0 +1,211 @@
+{
+  "slug": "hamburger-buns-chef-john",
+  "market": "US",
+  "title": "Homemade Sesame Hamburger Buns",
+  "summary": "Soft, buttery yeast buns: a quick sponge, then egg, melted butter, sugar and salt kneaded into a sticky dough, shaped into eight discs set close together, brushed with egg wash, topped with sesame seeds and baked.",
+  "chef": {
+    "slug": "chef-john",
+    "name": "Chef John (Food Wishes)",
+    "youtube_channel_id": "UCRIZtPl9nb9RiXc9btSTQNw",
+    "youtube_url": "https://www.youtube.com/channel/UCRIZtPl9nb9RiXc9btSTQNw",
+    "website_url": "https://foodwishes.blogspot.com"
+  },
+  "source": {
+    "kind": "youtube_transcript",
+    "transcript_file": "data/transcripts/ace-TXcX6GY.json"
+  },
+  "cuisine": "American",
+  "course": "component",
+  "meal_slots": [],
+  "servings": 8,
+  "servings_basis": "stated",
+  "prep_minutes": 25,
+  "cook_minutes": 16,
+  "times_basis": "estimated",
+  "difficulty": "medium",
+  "extracted_by": "Claude (Opus 5.5), from the transcript",
+  "notes": "Video: 'Hamburger Buns - How to Make Homemade Burger Buns' on the Food Wishes channel (UCRIZtPl9nb9RiXc9btSTQNw). Written recipe: https://foodwishes.blogspot.com/2013/07/homemade-hamburger-buns-oh-my-god-becky.html ('Ingredients for 8 large hamburger buns'; bake at 375 F for 15-17 minutes; no prep time). Servings: 8 buns, stated; course is component (house rule 7: buns are only used inside other dishes). The video states the yeast (1 package), the first 1/2 cup of flour, the water (1 cup), the egg (1), the 8 pieces, and the egg wash (1 egg + 1 Tbsp milk). From the post: butter 3 Tbsp, sugar 3 Tbsp, salt 1 1/4 tsp, and the total flour, 1 lb (about 3 1/2 cups), of which 1/2 cup goes into the sponge first; the flour is entered as one 1 lb line. Yeast: the post says 1 package (2 1/2 tsp) dry active yeast (he used RapidRise); entered as 1 package on the instant/active dry yeast record (7.2 g per packet). Egg wash: counted at 50% (house rule 3): 1/2 egg and 1/2 Tbsp milk; the milk type is not given, so whole milk is our pick. Sesame seeds: no amount in the video or the post, but he calls them essential ('don't even think of calling these hamburger buns' without them), so we count 1 Tbsp for 8 buns (our estimate, house rule 23). Not counted: the few drops of olive oil for the rising bowl (no amount, mostly stays in the bowl), and the flour for the work surface and the light dusting before the rise (dusting flour, house rule 15). Times: about 25 minutes hands-on (sponge, mixing, shaping, egg wash) is our estimate; he says the actual work is maybe 10 minutes, but the total takes about 4 hours. Waiting time, not in prep (house rule 13): sponge 10-15 minutes, first rise about 2 hours in a turned-off oven, second rise about 1 hour under loosely draped plastic, then cool completely. Bake about 16 minutes at 375 F (stated). The buns are set out in a 2-1-2-1-2 pattern so they bake slightly joined.",
+  "ingredients": [
+    {
+      "group": "Dough",
+      "ingredient": "yeast-instant",
+      "text": "1 package (2 1/2 tsp per the post) dry active yeast",
+      "quantity": 1,
+      "unit": "package",
+      "basis": "stated",
+      "evidence": "one package of dry active yeast",
+      "t": 30.039
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "1 lb all-purpose flour (about 3 1/2 cups), 1/2 cup of it for the sponge",
+      "quantity": 1,
+      "unit": "lb",
+      "basis": "stated",
+      "evidence": "half a cup of ... allpurpose flour",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/07/homemade-hamburger-buns-oh-my-god-becky.html",
+      "amount_note": "Post: '1 pound all-purpose flour (about 3 1/2 cups)' with 'add a 1/2 cup of the flour to the yeast and water, and then the remainder before kneading'. The video states the 1/2 cup for the sponge, which matches; the total is from the post.",
+      "t": 34.399
+    },
+    {
+      "group": "Dough",
+      "ingredient": "water",
+      "text": "1 cup very warm water",
+      "quantity": 1,
+      "unit": "cup",
+      "basis": "stated",
+      "evidence": "one cup of very warm water",
+      "t": 35.44
+    },
+    {
+      "group": "Dough",
+      "ingredient": "egg",
+      "text": "1 large egg",
+      "quantity": 1,
+      "unit": "large",
+      "basis": "stated",
+      "evidence": "one whole egg",
+      "t": 60.0
+    },
+    {
+      "group": "Dough",
+      "ingredient": "butter-unsalted",
+      "text": "3 Tbsp butter, melted",
+      "quantity": 3,
+      "unit": "tbsp",
+      "preparation": "melted",
+      "basis": "stated",
+      "evidence": "some melted butter",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/07/homemade-hamburger-buns-oh-my-god-becky.html",
+      "amount_note": "Post: '3 tablespoons butter'. The video gives no amount.",
+      "t": 61.8
+    },
+    {
+      "group": "Dough",
+      "ingredient": "sugar",
+      "text": "3 Tbsp sugar",
+      "quantity": 3,
+      "unit": "tbsp",
+      "basis": "stated",
+      "evidence": "some sugar",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/07/homemade-hamburger-buns-oh-my-god-becky.html",
+      "amount_note": "Post: '3 tablespoons sugar'. The video gives no amount.",
+      "t": 61.8
+    },
+    {
+      "group": "Dough",
+      "ingredient": "salt",
+      "text": "1 1/4 tsp salt",
+      "quantity": "1 1/4",
+      "unit": "tsp",
+      "basis": "stated",
+      "evidence": "some salt of course",
+      "amount_source": "creator_recipe",
+      "amount_url": "https://foodwishes.blogspot.com/2013/07/homemade-hamburger-buns-oh-my-god-becky.html",
+      "amount_note": "Post: '1 1/4 teaspoons salt' (type not named, so table salt). The video gives no amount.",
+      "t": 61.8
+    },
+    {
+      "group": "Dough",
+      "ingredient": "olive-oil",
+      "text": "A few drops of olive oil, for the bowl",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "a few drops of olive oil",
+      "in_nutrition": false,
+      "excluded_reason": "amount not stated; greases the bowl",
+      "t": 165.72
+    },
+    {
+      "group": "Dough",
+      "ingredient": "flour-all-purpose",
+      "text": "Flour, for the work surface and a light dusting",
+      "quantity": null,
+      "unit": null,
+      "basis": "to_taste",
+      "evidence": "lightly flowered work surface",
+      "in_nutrition": false,
+      "excluded_reason": "dusting flour",
+      "t": 140.68
+    },
+    {
+      "group": "Topping",
+      "ingredient": "egg",
+      "text": "1 egg beaten with 1 Tbsp milk, for brushing (half counted)",
+      "quantity": "1/2",
+      "unit": "large",
+      "basis": "estimated",
+      "evidence": "one ... beaten egg plus a tablespoon of milk",
+      "amount_source": "our_estimate",
+      "amount_note": "1 egg stated; 50% counted as egg wash that stays on the buns (house rule 3).",
+      "t": 294.84
+    },
+    {
+      "group": "Topping",
+      "ingredient": "milk-whole",
+      "text": "1 Tbsp milk, in the egg wash (half counted)",
+      "quantity": "1/2",
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "a tablespoon of milk",
+      "amount_source": "our_estimate",
+      "amount_note": "1 Tbsp stated; 50% counted as egg wash (house rule 3). Milk type not given; whole milk is our pick.",
+      "t": 296.199
+    },
+    {
+      "group": "Topping",
+      "ingredient": "sesame-seeds-raw",
+      "text": "Sesame seeds, sprinkled on top (about 1 Tbsp)",
+      "quantity": 1,
+      "unit": "tbsp",
+      "basis": "estimated",
+      "evidence": "shake on some sesame seeds",
+      "amount_source": "our_estimate",
+      "amount_note": "No amount in the video or the post; 1 Tbsp for 8 buns is our estimate. Counted because he treats the seeds as essential (house rule 23).",
+      "t": 327.12
+    }
+  ],
+  "steps": [
+    {
+      "t": 28,
+      "text": "In a stand mixer bowl, whisk the yeast, 1/2 cup of the flour and the very warm (bath-temperature) water. Let stand 10-15 minutes until foamy."
+    },
+    {
+      "t": 57,
+      "text": "Add the egg, melted butter, sugar and salt and whisk well, then add the rest of the flour."
+    },
+    {
+      "t": 83,
+      "text": "Knead with the dough hook on low for 5-6 minutes, checking after a couple of minutes: the dough should be very soft and tacky but not smear onto a spatula. Add a little flour only if needed; slightly too sticky is better than too dry."
+    },
+    {
+      "t": 161,
+      "text": "Lightly oil the bowl, turn the dough in it, cover with foil and let rise about 2 hours in a turned-off oven, until doubled."
+    },
+    {
+      "t": 181,
+      "text": "Turn the dough onto a lightly floured surface, pat out the air into a rectangle and cut it into 8 equal pieces."
+    },
+    {
+      "t": 210,
+      "text": "Shape each piece into a smooth little ball, evening out the sizes, then pat each into a disc about 1/2 inch thick on a lined baking sheet, set out in a 2-1-2-1-2 pattern."
+    },
+    {
+      "t": 264,
+      "text": "Dust very lightly with flour, drape loosely with plastic (no pressure) and let rise about 1 hour at room temperature."
+    },
+    {
+      "t": 290,
+      "text": "Heat the oven to 375 F. Beat the egg with the milk and brush the buns very gently, then sprinkle with sesame seeds."
+    },
+    {
+      "t": 339,
+      "text": "Bake about 16 minutes, until golden. Cool completely before pulling the buns apart and slicing."
+    }
+  ]
+}
